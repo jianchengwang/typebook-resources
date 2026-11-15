@@ -1,6 +1,6 @@
 # Learning and typing prompts
 
-This catalog contains **17 prompts: 3 preserved built-ins and 14 task-specific
+This catalog contains **21 prompts: 3 preserved built-ins and 18 task-specific
 prompts**. Every entry has English, Simplified Chinese, and Japanese display
 titles **and full prompt instructions**. Original English `name` and `prompt`
 fields remain the English fallbacks. The three built-ins are unchanged; the
@@ -11,11 +11,12 @@ conversation specified by that task. Variable defaults and descriptive metadata
 remain in English.
 
 The three existing modes already cover ordinary English conversation,
-English-only conversation, and general level-targeted typing passages. The other
-items are selected for distinct practical workflows, not multiple versions of
-those modes. Across the catalog, categories total **11 English learning, 1 typing
-practice, and 5 image generation** entries. The English learning total includes
-the two conversation built-ins and nine task templates.
+English-only conversation, and general level-targeted typing passages. Four new
+scenario templates complement the configurable Everyday Role-play with specific
+roles, goals and situations for learners who prefer a ready-made starting point.
+Across the catalog, categories total **15 English learning, 1 typing practice,
+and 5 image generation** entries. The English learning total includes the two
+conversation built-ins and thirteen task templates.
 
 There is no new generic article template: `builtin-typing-article` already accepts
 a topic, target CEFR level, approximate word count, and genre in the user's
@@ -35,7 +36,7 @@ The collection is organized into **six groups, not reduced to six prompts**.
 Each source and catalog entry includes a stable `selection_group`, translated
 `selection_group_i18n` labels, a `selection_tier`, and `description_i18n` in
 English, Simplified Chinese, and Japanese. The three existing built-ins are
-`core` starting points. All 14 additional tasks are `optional`, including email
+`core` starting points. All 18 additional tasks are `optional`, including email
 writing and grammar lessons. Optional means available to choose, not hidden,
 unsupported, or removed. Core means a recommendation, not mandatory import.
 If the three built-ins are already present, users do not need to import another
@@ -43,14 +44,14 @@ copy just to use them.
 
 | Group ID | English / 中文 / 日本語 | Available choices |
 | --- | --- | --- |
-| `conversation` | Conversation / 英语会话 / 英会話 | English companion and English-only Chat (core); Everyday Role-play (optional). |
+| `conversation` | Conversation / 英语会话 / 英会話 | English companion and English-only Chat (core); Everyday Role-play, Cafe Conversation, Asking for Directions, Hotel Check-in Conversation, and Job Interview Conversation (optional). |
 | `vocabulary` | Vocabulary / 词汇训练 / 語彙練習 | Vocabulary Recall and Collocation Lab (both optional). |
 | `reading-writing` | Reading and writing / 阅读与写作 / 読む・書く | Typing article (core); Reading Check, Summary and Paraphrase, and Email Practice (optional). |
 | `grammar` | Grammar / 语法课堂 / 文法レッスン | Grammar Repair (optional), kept as a separate lesson choice. |
 | `childrens-stories` | Children’s stories / 儿童故事 / 子ども向けの物語 | Storybook Builder and Choose Your Story (both optional). |
 | `learning-images` | Image prompts / 生图提示词 / 画像生成プロンプト | Vocabulary Card, Scene Vocabulary, Preposition Cards, Story Sequence, and Bilingual Storybook Page (all optional; sent directly to the user's image model). |
 
-The default distribution profile contains all 17 prompts. A distribution
+The default distribution profile contains all 21 prompts. A distribution
 profile is a list of available files, not a list of checked import boxes. This
 repository does not automatically select, import, overwrite, or delete any
 user's prompts. A future consumer may group and filter choices using this
@@ -66,8 +67,11 @@ learning actions and compatibility contracts in the remaining nearby choices:
 - **Conversation and role-play:** the original conversation definitions are
   system prompts with no variables. English-only Chat must never switch language.
   Role-play is a user template with scenario, level, and feedback-language
-  variables, scene progression, and a final recap. Grouping does not weaken the
-  English-only rule or replace either original mode.
+  variables, scene progression, and a final recap. The four scenario-specific
+  templates share that general learning pattern but supply distinct roles, goals,
+  practical complications or interview questions. They deliberately overlap the
+  configurable role-play as ready-made choices; they do not replace it. Grouping
+  does not weaken the English-only rule or replace either original mode.
 - **Vocabulary:** recall starts from a hidden target and retries missed words;
   collocations introduces word partners before gap fills and a mini-story. Their
   `words` and `word` inputs and default levels differ. They are not aliases.
@@ -93,11 +97,15 @@ learning actions and compatibility contracts in the remaining nearby choices:
 Their original `id`, `name`, `source_type`, `display_type`, `prompt`, and
 `legacy_id` values are unchanged. No new record is assigned a legacy numeric ID.
 
-### English learning tasks (9)
+### English learning tasks (13)
 
 | ID | Input and situation | Distinct output / interaction |
 | --- | --- | --- |
 | `learn-everyday-roleplay` | A fictional everyday scenario and target level. | A turn-by-turn practical exchange, one complication, and a final feedback recap; no real booking or purchase. |
+| `learn-cafe-dialogue` | A suggested drink or snack. | Order, specify a size or change, and confirm an order or price with a fictional barista. |
+| `learn-directions-dialogue` | A suggested destination. | Ask a fictional local for a route, clarify a landmark or turn, and check walking time. |
+| `learn-hotel-dialogue` | A fictional stay. | Check in, make a room or arrival request, and ask about breakfast or checkout. |
+| `learn-interview-dialogue` | A fictional job role. | Introduce yourself, describe a skill, and ask the interviewer a question. |
 | `learn-vocabulary-recall` | Three to eight target words. | Meaning-to-word retrieval, a sentence attempt, hints, and later retries of missed words. |
 | `learn-collocation-lab` | One word or phrase. | Natural word partners and contextual gap fills, followed by a short learner-written story. |
 | `learn-grammar-repair` | One grammar point. | One explicitly labeled erroneous sentence at a time, a corrected retry, and a rule recap. Not copy-typing material. |
@@ -106,6 +114,24 @@ Their original `id`, `name`, `source_type`, `display_type`, `prompt`, and
 | `learn-email-practice` | A fictional low-stakes writing scenario. | A recipient/purpose/detail brief, learner draft, tone and clarity feedback, then a model revision. Nothing is sent. |
 | `learn-childrens-storybook` | Audience age range, English level, theme, 4-12 pages, target words, and a general illustration style. | A bilingual story manuscript, character sheet, self-contained bilingual illustration prompts, and a separate clean English reading/typing copy. Text output, not generated images. |
 | `learn-choose-your-story` | Audience age range, English level, theme, and 3-6 scenes. | One story scene at a time; typed A/B choices, copied choice sentences, or original actions change the next scene. A clean copy of the actual chosen path is available afterward on request. |
+
+### Using the four scenario conversations
+
+Each scenario starts when the learner sends a message, for example `start`. The
+assistant states a goal, takes the other role, and waits between short English
+turns. The learner can say `hint`, `feedback`, `pause`, `resume`, or `finish`;
+`finish` requests a recap immediately. Otherwise the prompt asks for a recap
+after four or five scene replies, with useful phrases, supported corrections,
+and an optional retry. These are instructions to the model, not guaranteed UI
+controls or timing. The learner can also ask to continue or change the scenario,
+target level, or feedback language in a message.
+
+The templates use `level`, `feedback_language`, and one scenario variable:
+`order`, `destination`, `stay`, or `job_role`. They have usable defaults and
+explicit fallback instructions if placeholders reach a model unfilled. Names,
+prices, routes, bookings and roles are fictional; the tasks do not make purchases
+or bookings, look up directions, or conduct a real interview. A recap can use
+only conversation still available to the model.
 
 ### Image generation tasks (5)
 
@@ -198,7 +224,7 @@ For example (abridged):
   replacing it: browsing groups describe the learner's goal; `category` and
   `output_type` still describe the existing resource contract.
 - **`selection_tier`** is `core` for the three preserved built-ins and `optional`
-  for the 14 additional templates. It does not change `source_type`, message role,
+  for the 18 additional templates. It does not change `source_type`, message role,
   import permission, availability, or automatic checkbox state. Older consumers
   may ignore the new fields and continue showing the unchanged flat list.
 - **`category`** is `english-learning`, `typing-practice`, or `image-generation`.
@@ -211,7 +237,7 @@ For example (abridged):
   route. An older consumer ignoring this field will **not** automatically gain
   image generation; it should avoid offering image tasks until that route exists.
 - **`prompt_role`** is `system` for the three original built-in mode definitions
-  and `user` for the 14 standalone task templates. Use the existing conversation
+  and `user` for the 18 standalone task templates. Use the existing conversation
   setup for built-ins. Do not install every new task as a system prompt.
 - **`variables`** lists each `{{variable_name}}` used by the body, with a usable
   `default` and English `description`. Repeated occurrences use the same value.
@@ -235,10 +261,39 @@ the localized maps and template metadata during that later import.
 The TypeBook importer preserves prompt titles, instruction translations, output
 kind and variables. It renders image template defaults, substitutes the learner's
 subject, and sends the English instruction directly to the configured image model.
-Existing imports can be re-imported from the official source: a previous unedited
-prompt is upgraded when its English and stored translated bodies match a recorded
-`previous_prompt_versions` hash; edited content remains personal. Model and display
-settings are retained. Imported prompts still need to be selected by the user.
+For the four official scenario conversations, the current chat flow replaces
+declared placeholders with their defaults in one literal pass. Learners can ask
+to change those choices in conversation; there is no separate variable editor.
+Other ordinary text templates do not all substitute their placeholders. The app
+installs the selected prompt as a system instruction rather than using the
+catalog's `prompt_role`, and adds conversation, speech and native-language
+instructions, so its configured native language can affect explanations. The
+app sends at most the most recent 12 chat messages and can trim more, so long
+conversations may lose earlier details.
+
+After a resource revision is published, existing users can open **Import resources**
+from the header, load the default source, choose **Prompts**, select the new
+scenarios, and import them. The default import source follows `main` when available;
+the app may fall back to its pinned older revision, which will not contain these
+new records until its pin is updated. A published immutable manifest URL can be
+entered instead. Select an imported prompt in the companion's prompt settings and
+send a first message to begin. Import does not select it automatically.
+
+To set other text-template variables deterministically, render a localized
+template with the command below and paste the result into a new custom prompt.
+Editing an imported prompt's text also works, but turns the edited body into custom
+text for all languages. Existing imports can be re-imported from the official source: a
+previous unedited prompt is upgraded when its English and stored translated
+bodies match a recorded `previous_prompt_versions` hash; edited content remains
+personal. Model and display settings are retained. The four scenario IDs are new,
+so existing users must import them; re-importing the older general role-play does
+not add them automatically.
+
+Further integration could render defaults for other ordinary text templates,
+provide a way to set their values, and reconcile message-role, conversation
+wrapper and feedback-language behavior with the template contract. Such a change
+should test import, locale selection, overrides, multi-turn prompts and bounded
+conversation history in the application repository.
 
 A consumer integration can keep its current English flow, then add locale
 selection in this order:
@@ -277,6 +332,7 @@ python3 tools/rebuild_prompts.py --render image-vocabulary-card --values '{"word
 python3 tools/rebuild_prompts.py --render learn-childrens-storybook --locale zh-CN
 python3 tools/rebuild_prompts.py --render learn-choose-your-story --locale ja --values '{"scene_count":"3"}'
 python3 tools/rebuild_prompts.py --render learn-everyday-roleplay --values '{"scenario":"asking for directions in a museum","level":"B1","feedback_language":"简体中文"}'
+python3 tools/rebuild_prompts.py --render learn-cafe-dialogue --locale zh-CN --values '{"order":"tea","level":"B1","feedback_language":"简体中文"}'
 ```
 
 `--locale` is available only with `--render`; omitting it selects English.
@@ -403,7 +459,7 @@ Tests cover preserved built-in fields, localized titles and bodies,
 all 16 pre-grouping records and their unchanged fields, localized descriptions,
 the six selection groups and core/optional recommendations,
 source/catalog consistency, image/text routing metadata, placeholder parity across
-languages, localized rendering and fallback, story task contracts, vocabulary-card
+languages, localized rendering and fallback, scenario controls and goals, story task contracts, vocabulary-card
 layouts, explicit retirement safeguards, variable rendering and rejection cases,
 accidental file inclusion, stable ordering, preservation, and repeatable generation.
 `verify.py` checks all manifest payload hashes and profile references. These are

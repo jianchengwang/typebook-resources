@@ -956,5 +956,230 @@
     },
     "selection_tier": "optional",
     "path": "prompts/image-storybook-page.json"
+  },
+  {
+    "id": "learn-cafe-dialogue",
+    "name": "Cafe Conversation",
+    "source_type": "official",
+    "display_type": "chat",
+    "title_i18n": {
+      "en": "Cafe Conversation",
+      "zh-CN": "咖啡店英语对话",
+      "ja": "カフェでの英会話"
+    },
+    "description": "Order at a fictional cafe, handle a small change, and review useful English.",
+    "category": "english-learning",
+    "tags": [
+      "conversation",
+      "roleplay",
+      "cafe"
+    ],
+    "cefr_levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "output_type": "text",
+    "prompt_role": "user",
+    "variables": [
+      {
+        "name": "order",
+        "default": "a latte",
+        "description": "A suggested fictional drink or snack; the learner may choose another."
+      },
+      {
+        "name": "level",
+        "default": "A2",
+        "description": "Target CEFR practice difficulty, not a proficiency assessment."
+      },
+      {
+        "name": "feedback_language",
+        "default": "English",
+        "description": "Language for hints and feedback; the conversation stays in English."
+      }
+    ],
+    "description_i18n": {
+      "en": "Order at a fictional cafe, handle a small change, and review useful English.",
+      "zh-CN": "在虚构咖啡店练习点单、应对小变化并回顾实用英语。",
+      "ja": "架空のカフェで注文し、小さな変更に対応して役立つ英語を振り返ります。"
+    },
+    "selection_group": "conversation",
+    "selection_group_i18n": {
+      "en": "Conversation",
+      "zh-CN": "英语会话",
+      "ja": "英会話"
+    },
+    "selection_tier": "optional",
+    "path": "prompts/learn-cafe-dialogue.json"
+  },
+  {
+    "id": "learn-directions-dialogue",
+    "name": "Asking for Directions",
+    "source_type": "official",
+    "display_type": "chat",
+    "title_i18n": {
+      "en": "Asking for Directions",
+      "zh-CN": "旅行问路英语对话",
+      "ja": "道を尋ねる英会話"
+    },
+    "description": "Ask a local for an imaginary route, clarify a landmark, and check walking time.",
+    "category": "english-learning",
+    "tags": [
+      "conversation",
+      "roleplay",
+      "travel",
+      "directions"
+    ],
+    "cefr_levels": [
+      "A1",
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "output_type": "text",
+    "prompt_role": "user",
+    "variables": [
+      {
+        "name": "destination",
+        "default": "the train station",
+        "description": "A fictional destination for the practice route."
+      },
+      {
+        "name": "level",
+        "default": "A2",
+        "description": "Target CEFR practice difficulty, not a proficiency assessment."
+      },
+      {
+        "name": "feedback_language",
+        "default": "English",
+        "description": "Language for hints and feedback; the conversation stays in English."
+      }
+    ],
+    "description_i18n": {
+      "en": "Ask a local for an imaginary route, clarify a landmark, and check walking time.",
+      "zh-CN": "向当地人询问虚构路线，确认地标和步行时间。",
+      "ja": "地元の人に架空の道順を尋ね、目印と徒歩の所要時間を確認します。"
+    },
+    "selection_group": "conversation",
+    "selection_group_i18n": {
+      "en": "Conversation",
+      "zh-CN": "英语会话",
+      "ja": "英会話"
+    },
+    "selection_tier": "optional",
+    "path": "prompts/learn-directions-dialogue.json"
+  },
+  {
+    "id": "learn-hotel-dialogue",
+    "name": "Hotel Check-in Conversation",
+    "source_type": "official",
+    "display_type": "chat",
+    "title_i18n": {
+      "en": "Hotel Check-in Conversation",
+      "zh-CN": "酒店入住英语对话",
+      "ja": "ホテルのチェックイン英会話"
+    },
+    "description": "Check in at a fictional hotel, make a request, and ask about the stay.",
+    "category": "english-learning",
+    "tags": [
+      "conversation",
+      "roleplay",
+      "travel",
+      "hotel"
+    ],
+    "cefr_levels": [
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "output_type": "text",
+    "prompt_role": "user",
+    "variables": [
+      {
+        "name": "stay",
+        "default": "a two-night stay",
+        "description": "Fictional stay details; do not supply personal booking information."
+      },
+      {
+        "name": "level",
+        "default": "A2",
+        "description": "Target CEFR practice difficulty, not a proficiency assessment."
+      },
+      {
+        "name": "feedback_language",
+        "default": "English",
+        "description": "Language for hints and feedback; the conversation stays in English."
+      }
+    ],
+    "description_i18n": {
+      "en": "Check in at a fictional hotel, make a request, and ask about the stay.",
+      "zh-CN": "在虚构酒店办理入住、提出要求并询问住宿事宜。",
+      "ja": "架空のホテルでチェックインし、希望を伝え、滞在について尋ねます。"
+    },
+    "selection_group": "conversation",
+    "selection_group_i18n": {
+      "en": "Conversation",
+      "zh-CN": "英语会话",
+      "ja": "英会話"
+    },
+    "selection_tier": "optional",
+    "path": "prompts/learn-hotel-dialogue.json"
+  },
+  {
+    "id": "learn-interview-dialogue",
+    "name": "Job Interview Conversation",
+    "source_type": "official",
+    "display_type": "chat",
+    "title_i18n": {
+      "en": "Job Interview Conversation",
+      "zh-CN": "求职面试英语对话",
+      "ja": "就職面接の英会話"
+    },
+    "description": "Practice interview answers and a candidate question for a fictional job.",
+    "category": "english-learning",
+    "tags": [
+      "conversation",
+      "roleplay",
+      "work",
+      "interview"
+    ],
+    "cefr_levels": [
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "output_type": "text",
+    "prompt_role": "user",
+    "variables": [
+      {
+        "name": "job_role",
+        "default": "a customer service assistant",
+        "description": "A fictional role to interview for, without personal employer information."
+      },
+      {
+        "name": "level",
+        "default": "B1",
+        "description": "Target CEFR practice difficulty, not a proficiency assessment."
+      },
+      {
+        "name": "feedback_language",
+        "default": "English",
+        "description": "Language for hints and feedback; the conversation stays in English."
+      }
+    ],
+    "description_i18n": {
+      "en": "Practice interview answers and a candidate question for a fictional job.",
+      "zh-CN": "围绕虚构职位练习面试回答和应聘者提问。",
+      "ja": "架空の仕事について面接の受け答えと応募者からの質問を練習します。"
+    },
+    "selection_group": "conversation",
+    "selection_group_i18n": {
+      "en": "Conversation",
+      "zh-CN": "英语会话",
+      "ja": "英会話"
+    },
+    "selection_tier": "optional",
+    "path": "prompts/learn-interview-dialogue.json"
   }
 ]

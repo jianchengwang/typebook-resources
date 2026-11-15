@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-11-09-bilingual-learning-images",
+  "revision": "2026-11-15-scenario-dialogues",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -32,20 +32,20 @@
     },
     "prompts": {
       "path": "catalogs/prompts.json",
-      "bytes": 30910,
-      "sha256": "7f69c0eb70209971df634fa591073b63443b75767c504360ee63602b86e07bea"
+      "bytes": 37833,
+      "sha256": "2aadf05b40dee8790d3c6b63a12d4d119f34be14de83c17eb159616da96c2ef3"
     },
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 380,
-      "sha256": "486658f70d9ecd66c43f34d99c0b81aba2b1ca4e0dfd08b17d347beb25f837e6"
+      "sha256": "d7cc047ded978df7bc80d51e27bf1295fa4e98be5627135870542c9cdb765ed0"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 185100,
-      "sha256": "ecad2566f26b1e9cfbc75b0b38fa66837a490015072c3a55c198df784ed3f99e"
+      "bytes": 185392,
+      "sha256": "ba2da93fe528a344ace6a73ef8e08df3547344c1ea35923a5bca4fe28b0287dd"
     }
   },
   "counts": {
@@ -56,7 +56,7 @@
     "chapters": 2351,
     "dictionaries": 28,
     "dictionary_entries": 81119,
-    "prompts": 17,
+    "prompts": 21,
     "live2d_models": 8,
     "live2d_files": 158,
     "cloudflare_objects_verified": 218,
@@ -64,7 +64,7 @@
     "archived_standalone_chapters": 100,
     "stored_chapter_payloads": 2387
   },
-  "total_bytes": 360422670,
+  "total_bytes": 360479544,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -79,12 +79,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 264882,
-    "sha256": "df22d81234f8ec61ec6d8ecaa41853f3aca4ca4b3a370bb7c45665952f3233bb"
+    "bytes": 265050,
+    "sha256": "10bec973295ebb079ffc5c64d3b0100358eb5742bb7d0c12e6638d9133ea936e"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 717827,
-    "sha256": "dd4019da6c80cf645a162562fdfdf504ce75dbd1325f1e453a5e99568e49b499"
+    "bytes": 718611,
+    "sha256": "b0526b066eb858a5413ae1e783b4ff5446ea22750ccb86d160fd0bf80e5b2b89"
   }
 }

@@ -51,6 +51,12 @@ PRIOR_DIGESTS = {
 REVISED_PROMPTS = {'image-preposition-cards', 'image-scene-vocabulary', 'image-story-sequence',
                    'image-vocabulary-card', 'learn-childrens-storybook'}
 NEW_PROMPTS = {'image-storybook-page'}
+SCENARIO_PROMPTS = {
+    'learn-cafe-dialogue': ('order', 'a latte', 'A2'),
+    'learn-directions-dialogue': ('destination', 'the train station', 'A2'),
+    'learn-hotel-dialogue': ('stay', 'a two-night stay', 'A2'),
+    'learn-interview-dialogue': ('job_role', 'a customer service assistant', 'B1'),
+}
 SELECTION_FIELDS = {'description_i18n', 'selection_group', 'selection_group_i18n', 'selection_tier'}
 SELECTION_BASELINE_DIGESTS = {
  'builtin-english-companion': 'cc777972a104c943aa2a4fbdaaaa7756f14c47e422cc909c8578b3cb00f1d442',
@@ -90,9 +96,9 @@ class PromptTests(unittest.TestCase):
             'files': [{'path': name, 'source': {'kind': 'preserved-source'}} for name in files]}))
 
     def test_sources_and_counts(self):
-        self.assertEqual(len(self.sources), 17)
+        self.assertEqual(len(self.sources), 21)
         counts = {c: sum(p['category'] == c for p in self.sources) for c in prompts.CATEGORIES}
-        self.assertEqual(counts, {'english-learning': 11, 'typing-practice': 1, 'image-generation': 5})
+        self.assertEqual(counts, {'english-learning': 15, 'typing-practice': 1, 'image-generation': 5})
         for p in self.sources:
             prompts.validate_prompt(p)
             self.assertEqual(set(p['title_i18n']), {'en', 'zh-CN', 'ja'})
@@ -103,7 +109,8 @@ class PromptTests(unittest.TestCase):
             self.assertNotEqual(p['name'], p['title_i18n']['ja'])
 
     def test_unmodified_prompt_fields_remain_unchanged(self):
-        self.assertEqual({p['id'] for p in self.sources}, set(SELECTION_BASELINE_DIGESTS) | REVISED_PROMPTS | NEW_PROMPTS)
+        self.assertEqual({p['id'] for p in self.sources},
+                         set(SELECTION_BASELINE_DIGESTS) | REVISED_PROMPTS | NEW_PROMPTS | set(SCENARIO_PROMPTS))
         for p in self.sources:
             if p['id'] not in SELECTION_BASELINE_DIGESTS:
                 continue
@@ -114,7 +121,7 @@ class PromptTests(unittest.TestCase):
 
     def test_six_selection_groups_keep_every_independent_task(self):
         expected = {
-            'conversation': {'builtin-english-companion', 'builtin-english-only', 'learn-everyday-roleplay'},
+            'conversation': {'builtin-english-companion', 'builtin-english-only', 'learn-everyday-roleplay'} | set(SCENARIO_PROMPTS),
             'vocabulary': {'learn-vocabulary-recall', 'learn-collocation-lab'},
             'reading-writing': {'builtin-typing-article', 'learn-reading-check', 'learn-summary-paraphrase', 'learn-email-practice'},
             'grammar': {'learn-grammar-repair'},
@@ -125,7 +132,7 @@ class PromptTests(unittest.TestCase):
         for group, ids in expected.items():
             self.assertEqual({p['id'] for p in self.sources if p['selection_group'] == group}, ids)
         self.assertEqual({p['id'] for p in self.sources if p['selection_tier'] == 'core'}, set(LEGACY_DIGESTS))
-        self.assertEqual(sum(p['selection_tier'] == 'optional' for p in self.sources), 14)
+        self.assertEqual(sum(p['selection_tier'] == 'optional' for p in self.sources), 18)
         for p in self.sources:
             self.assertEqual(set(p['description_i18n']), prompts.LOCALES)
             self.assertEqual(p['description_i18n']['en'], p['description'])
@@ -133,6 +140,48 @@ class PromptTests(unittest.TestCase):
         by_id = {p['id']: p for p in self.sources}
         for pid in ('learn-email-practice', 'learn-grammar-repair'):
             self.assertEqual(by_id[pid]['selection_tier'], 'optional')
+
+    def test_scenario_dialogues_render_overrides_in_every_locale(self):
+        by_id = {p['id']: p for p in self.sources}
+        for pid, (subject, default, level) in SCENARIO_PROMPTS.items():
+            prompt = by_id[pid]
+            self.assertEqual((prompt['category'], prompt['display_type'], prompt['output_type'],
+                              prompt['prompt_role'], prompt['selection_tier']),
+                             ('english-learning', 'chat', 'text', 'user', 'optional'))
+            self.assertEqual([v['name'] for v in prompt['variables']], [subject, 'level', 'feedback_language'])
+            self.assertEqual([v['default'] for v in prompt['variables']], [default, level, 'English'])
+            for locale, fallback in (('en', 'unfilled placeholder'), ('zh-CN', '未填写的占位符'),
+                                     ('ja', '未入力のプレースホルダー')):
+                with self.subTest(pid=pid, locale=locale):
+                    body = prompt['prompt_i18n'][locale]
+                    self.assertIn(fallback, body)
+                    for command in ('hint', 'feedback', 'pause', 'resume', 'finish'):
+                        self.assertIn('"' + command + '"', body)
+                    rendered = prompts.render_prompt(prompt, {
+                        subject: 'fictional custom context', 'level': 'B2', 'feedback_language': 'Japanese'
+                    }, locale)
+                    for value in ('fictional custom context', 'B2', 'Japanese'):
+                        self.assertIn(value, rendered)
+                    self.assertNotIn('{{', rendered)
+                    self.assertNotIn('}}', rendered)
+                    self.assertIn(default, prompts.render_prompt(prompt, locale=locale))
+
+    def test_scenario_dialogues_keep_distinct_goals_and_simulation_boundaries(self):
+        expectations = {
+            'learn-cafe-dialogue': ('confirm the order or price', 'do not place an order'),
+            'learn-directions-dialogue': ('approximate walking time', 'do not claim access to a real map'),
+            'learn-hotel-dialogue': ('ask about breakfast or checkout', 'do not ask for identification'),
+            'learn-interview-dialogue': ('ask one question about the role', 'do not invent my qualifications'),
+        }
+        by_id = {p['id']: p for p in self.sources}
+        for pid, phrases in expectations.items():
+            with self.subTest(pid=pid):
+                body = by_id[pid]['prompt'].lower()
+                for phrase in phrases:
+                    self.assertIn(phrase, body)
+                self.assertIn('wait for my reply', body)
+                self.assertIn('after four or five of my scene replies', body)
+                self.assertIn('only if supported by my words', body)
 
     def test_invalid_selection_metadata_rejected(self):
         for key, value in [('selection_group', 'unknown'), ('selection_group', []),

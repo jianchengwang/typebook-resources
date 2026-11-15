@@ -162,7 +162,11 @@
     "learn-vocabulary-recall",
     "learn-childrens-storybook",
     "learn-choose-your-story",
-    "image-storybook-page"
+    "image-storybook-page",
+    "learn-cafe-dialogue",
+    "learn-directions-dialogue",
+    "learn-hotel-dialogue",
+    "learn-interview-dialogue"
   ],
   "models": [
     "live2d:1"
@@ -3328,12 +3332,16 @@
     "prompts/image-story-sequence.json",
     "prompts/image-storybook-page.json",
     "prompts/image-vocabulary-card.json",
+    "prompts/learn-cafe-dialogue.json",
     "prompts/learn-childrens-storybook.json",
     "prompts/learn-choose-your-story.json",
     "prompts/learn-collocation-lab.json",
+    "prompts/learn-directions-dialogue.json",
     "prompts/learn-email-practice.json",
     "prompts/learn-everyday-roleplay.json",
     "prompts/learn-grammar-repair.json",
+    "prompts/learn-hotel-dialogue.json",
+    "prompts/learn-interview-dialogue.json",
     "prompts/learn-reading-check.json",
     "prompts/learn-summary-paraphrase.json",
     "prompts/learn-vocabulary-recall.json",
@@ -3344,5 +3352,5 @@
     "xlsx.mjs",
     "yuki-avatar.png"
   ],
-  "payload_bytes": 106179613
+  "payload_bytes": 106227324
 }

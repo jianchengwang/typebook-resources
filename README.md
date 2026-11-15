@@ -12,7 +12,7 @@ the application source remains in its existing repository.
 | Additional starter articles | 3 original articles retained in the official catalog |
 | Books | 100 public entries: 96 new English-original readers + 3 retained books + one 100-story anthology; 2,387 reading sections; 100 standalone records retained for compatibility |
 | Dictionaries | 28 dictionaries, 81,119 entries |
-| Learning prompts | 3 preserved built-ins + 14 distinct English learning, image and children's story tasks; titles and prompt bodies in English, Chinese and Japanese |
+| Learning prompts | 3 preserved built-ins + 18 English learning, image and children's story tasks, including four practical conversation scenarios; titles and prompt bodies in English, Chinese and Japanese |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 
@@ -66,11 +66,12 @@ Application integration is separate; this resource update does not deploy the si
 
 ## Learning and typing prompts
 
-The 17-prompt catalog preserves the original 3 built-ins and includes 14 focused
-task templates across six browsing groups: conversation, vocabulary,
-reading/writing, grammar, children's stories, and image prompts. Across all
-entries, there are 11 English learning prompts, 1 English passage typing prompt
-and 5 image generation prompts.
+The 21-prompt catalog preserves the original 3 built-ins and includes 18 task
+templates across six browsing groups: conversation, vocabulary, reading/writing,
+grammar, children's stories, and image prompts. Four conversation templates
+provide focused practice at a cafe, asking for directions, checking in at a hotel,
+and interviewing for a job. Across all entries, there are 15 English learning
+prompts, 1 English passage typing prompt and 5 image generation prompts.
 
 Image tasks cover vocabulary cards, scenes, spatial relationships, four-panel
 stories, and a single illustrated storybook page. They request readable English
@@ -82,7 +83,10 @@ individual illustrated pages; it does not generate those images itself.
 All prompts include `title_i18n` and `prompt_i18n` maps for `en`, `zh-CN` and `ja`,
 plus localized descriptions and group labels, output types and placeholder
 metadata. The application can import the prompts and route image templates to
-the configured image model. See [task selection, field contracts and local
+the configured image model. In TypeBook, the four new scenario prompts fill their
+declared defaults automatically; learners can change the scenario or difficulty
+in conversation. Other ordinary text templates do not all render placeholders.
+See [task selection, field contracts, current integration limits and local
 rendering](docs/prompts.md).
 
 ## Layout
@@ -144,9 +148,11 @@ browser runtimes: all books, dictionaries, prompts and demo/starter texts, plus
 the Yuki model. Original Gutenberg HTML audit sources are retained in the full
 repository but excluded from the default practice bundle. The other seven models can be loaded on demand.
 
-TypeBook's selected default source is this public repository. The application
-pins a specific commit and verifies downloaded catalogs and text payloads.
-The default profile also describes a possible smaller bundled distribution.
+TypeBook's resource import dialog follows this public repository's `main` by
+default, with a pinned commit as a fallback, and verifies downloaded catalogs and
+text payloads. A published commit URL provides a reproducible snapshot. New
+prompts must be published and explicitly imported before existing users can
+select them. The default profile also describes a possible smaller bundled distribution.
 Load individual dictionaries, chapters and models only when opened;
 shipping static files does not require downloading all of them at startup.
 

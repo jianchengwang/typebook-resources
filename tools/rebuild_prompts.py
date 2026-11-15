@@ -207,7 +207,7 @@ def make_plan(root, remove_ids=()):
     # This descriptive revision is supplied only on an intentional catalog update.
     # Later book-only imports preserve it when their generated book data is unchanged.
     if outputs["catalogs/prompts.json"] != (root / "catalogs/prompts.json").read_bytes():
-        manifest["revision"] = "2026-11-09-bilingual-learning-images"
+        manifest["revision"] = "2026-11-15-scenario-dialogues"
     finish_manifest(manifest, outputs)
     return outputs
 
