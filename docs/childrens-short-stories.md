@@ -13,8 +13,8 @@ stories under 100 words as well as non-narrative picture-book rhymes, pattern dr
 and vocabulary cards were filtered out, leaving complete narrative folktales, fables
 and everyday stories. All original 100 short readers remain fully preserved in
 `catalogs/standalone-readers.json` for compatibility. The four original books now
-expose 90 chapters in the public catalog (2,351 chapters across all 100 catalog
-books), while 2,387 unique chapter payloads remain stored.
+expose 90 chapters in the public catalog (2,405 chapters across all 118 catalog
+books), while 2,441 unique chapter payloads remain stored.
 
 ## Structure and rights
 
@@ -33,7 +33,7 @@ books), while 2,387 unique chapter payloads remain stored.
 
 ## Preservation and old-to-new mapping
 
-`catalogs/books.json` contains only the four public books. The former standalone
+`catalogs/books.json` contains the public books, including the anthology. The former standalone
 short-reader records, including their IDs and covers, are in
 `catalogs/standalone-readers.json`. `manifest.compatibility.archived_books` points
 to that file; it is not a second public browsing catalog. All source files,
@@ -43,7 +43,7 @@ original Markdown, licenses and covers remain present and integrity-checked.
 `source_chapter_id`, the anthology book/chapter ID and chapter number, and the
 unchanged body path/hash/size. The new chapter ID is the old numeric chapter ID
 plus 100000. Its identity does not depend on position, so a later editorial reorder
-does not change IDs. The default profile lists only the four public book IDs,
+does not change IDs. The default profile lists only the public book IDs,
 while retaining the old files and archive for recovery/compatibility.
 
 This is **not an automatic progress migration or deletion**. Existing local

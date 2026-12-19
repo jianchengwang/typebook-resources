@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-11-15-scenario-dialogues",
+  "revision": "2026-12-20-first-readers",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -12,8 +12,8 @@
     },
     "books": {
       "path": "catalogs/books.json",
-      "bytes": 2607717,
-      "sha256": "24cae2a30d0368f5ebb73735c577c6ead14c08b3e34ae62f3e9425d698005bbd"
+      "bytes": 2671162,
+      "sha256": "ae0d22aebd82646f38a3d1f9e26bfe04062053ee394b8c7d74160a30e08026c1"
     },
     "collections": {
       "path": "catalogs/collections.json",
@@ -38,22 +38,22 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 380,
-      "sha256": "d7cc047ded978df7bc80d51e27bf1295fa4e98be5627135870542c9cdb765ed0"
+      "sha256": "a59a190a024a28ad8e49bc93782c3fa7544a19b95878afc9c6d667d32660baed"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 185392,
-      "sha256": "ba2da93fe528a344ace6a73ef8e08df3547344c1ea35923a5bca4fe28b0287dd"
+      "bytes": 189552,
+      "sha256": "c3befe91d4d73785ad8b5854c25077ce9d008051a88ec97d4963141adcded913"
     }
   },
   "counts": {
     "collections": 1,
     "demo_articles": 3,
     "additional_starter_articles": 3,
-    "books": 100,
-    "chapters": 2351,
+    "books": 118,
+    "chapters": 2405,
     "dictionaries": 28,
     "dictionary_entries": 81119,
     "prompts": 21,
@@ -62,9 +62,9 @@
     "cloudflare_objects_verified": 218,
     "archived_standalone_books": 100,
     "archived_standalone_chapters": 100,
-    "stored_chapter_payloads": 2387
+    "stored_chapter_payloads": 2441
   },
-  "total_bytes": 360479544,
+  "total_bytes": 360652989,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -79,12 +79,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 265050,
-    "sha256": "10bec973295ebb079ffc5c64d3b0100358eb5742bb7d0c12e6638d9133ea936e"
+    "bytes": 268905,
+    "sha256": "8b21079ae7bbb6e6659c9c5a311af3a970b36421850de8cc18c4ed0d2b56f011"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 718611,
-    "sha256": "b0526b066eb858a5413ae1e783b4ff5446ea22750ccb86d160fd0bf80e5b2b89"
+    "bytes": 733535,
+    "sha256": "b1aa9a8fe9bc04b972b9224011a98fdf00e87b5600470c84234660c3151ff11c"
   }
 }

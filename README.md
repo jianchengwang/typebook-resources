@@ -10,7 +10,7 @@ the application source remains in its existing repository.
 | --- | --- |
 | Demo anthology | 3 original articles |
 | Additional starter articles | 3 original articles retained in the official catalog |
-| Books | 100 public entries: 96 new English-original readers + 3 retained books + one 100-story anthology; 2,387 reading sections; 100 standalone records retained for compatibility |
+| Books | 118 public entries, including 18 First Readers, 96 English originals for young readers, 3 retained books and one 64-story anthology. 2,405 public reading sections. 100 standalone records retained for compatibility |
 | Dictionaries | 28 dictionaries, 81,119 entries |
 | Learning prompts | 3 preserved built-ins + 18 English learning, image and children's story tasks, including four practical conversation scenarios; titles and prompt bodies in English, Chinese and Japanese |
 | Live2D models | 8 models, 158 files |
@@ -24,8 +24,7 @@ Original books:
 
 The November 2026 reader addition contains 100 short English children’s stories
 from Hugging Face’s GlotStoryBook dataset, individually verified as CC BY 3.0
-or CC BY 4.0. They are now presented as **Children's Short Stories / 儿童短故事合集**, one complete
-story per chapter, rather than 100 separate one-chapter books. The three original
+or CC BY 4.0. The public **Children's Short Stories / 儿童短故事合集** anthology presents 64 of these stories, one complete story per chapter. The three original
 long-form readers remain independent. Old standalone IDs, source files and covers
 are preserved in a compatibility catalog, not repeated in the default book picker.
 See [the anthology structure and import notes](docs/childrens-short-stories.md) and
@@ -35,6 +34,13 @@ For the original three books, chapter boundaries and content are preserved as cu
 does not assert that every edition's original chapter structure is represented.
 Dictionary JSON, chapter text, images and model binaries retain their original
 bytes. Git attributes disable newline conversion for payload files.
+
+## First Readers
+
+[18 illustrated short books](docs/first-readers.md) add three reading bands.
+Each has three linked chapters with a comprehension question and a line from the story
+to check the answer. All 54 chapters use plain English for reading aloud and typing.
+Titles and short descriptions are available in English, Simplified Chinese and Japanese.
 
 ## English-original children and youth readers
 
@@ -59,7 +65,7 @@ workflow](docs/english-original-readers.md).
 
 ## Multilingual book titles
 
-All 100 public books and 100 archived standalone records include `title_i18n` with `en`, `zh-CN` and `ja` display titles.
+All 118 public books and 100 archived standalone records include `title_i18n` with `en`, `zh-CN` and `ja` display titles.
 The existing English `title`, chapter text and original credits are unchanged.
 See [the field contract and reproducible editing workflow](docs/book-titles.md).
 Application integration is separate; this resource update does not deploy the site.
@@ -130,6 +136,7 @@ It contains no API keys, credentials, private user content or user progress.
 Python 3 is sufficient; no npm installation or backend is needed.
 
 ```sh
+python3 tools/rebuild_first_readers.py --check
 python3 tools/import_gutenberg_readers.py --check
 python3 tools/rebuild_prompts.py --check
 python3 tools/verify.py

@@ -7,6 +7,12 @@ TypeBook installation, plus existing frontend public assets.
 This repository does not grant a new blanket license over third-party texts,
 dictionaries, Live2D models, Cubism components, images or browser runtimes.
 
+## TypeBook First Readers
+
+The [First Readers series](first-readers.md) contains new stories, exercises and SVG covers
+created for this project with AI assistance. Its `typebook-original` value records provenance.
+No existing third-party book or image is included in the series.
+
 ## Recorded attribution
 
 - Demo anthology attribution and copy policy are preserved in the article
