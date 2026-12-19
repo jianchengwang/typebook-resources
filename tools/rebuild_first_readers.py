@@ -21,7 +21,7 @@ def label(text, maximum=256):
 
 
 def validate_check(check, text):
-    require(isinstance(check, dict) and set(check) == {'question', 'choices', 'answer', 'evidence'},
+    require(isinstance(check, dict) and set(check) == {'question', 'choices', 'answer', 'evidence', 'vocabulary'},
             'Invalid reading check')
     choices = check['choices']
     require(label(check['question'], 160) and check['question'].endswith('?'), 'Invalid question')
@@ -29,6 +29,15 @@ def validate_check(check, text):
             and len({c.casefold() for c in choices}) == 3, 'Invalid choices')
     require(type(check['answer']) is int and 0 <= check['answer'] < 3, 'Invalid answer')
     require(label(check['evidence']) and check['evidence'] in text, 'Evidence is missing from the chapter')
+    word = check['vocabulary']
+    require(isinstance(word, dict) and set(word) == {'term', 'meaning'}, 'Invalid vocabulary')
+    term = word['term']
+    require(label(term, 48) and re.fullmatch(r"[a-z]+(?:[ '-][a-z]+)*", term)
+            and re.search(r'\b' + re.escape(term) + r'\b', check['evidence'], re.IGNORECASE),
+            'Vocabulary must appear in the quoted line')
+    meanings = word['meaning']
+    require(isinstance(meanings, dict) and set(meanings) == {'en', 'zh-CN', 'ja'}
+            and all(label(v, 140) for v in meanings.values()), 'Missing word meaning')
 
 
 def read_series(root, config):

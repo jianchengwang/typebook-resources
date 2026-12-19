@@ -23,6 +23,7 @@ class FirstReaderTests(unittest.TestCase):
         chapters = [c for book in self.books for c in book['chapters']]
         self.assertEqual(len({c['body']['sha256'] for c in chapters}), 54)
         self.assertEqual(len({c['reading_check']['question'] for c in chapters}), 54)
+        self.assertEqual(len({c['reading_check']['vocabulary']['term'] for c in chapters}), 54)
         for book in self.books:
             self.assertEqual(book['word_count'], sum(c['word_count'] for c in book['chapters']))
             self.assertTrue(book['practice']['not_cefr_tested'])
@@ -37,6 +38,13 @@ class FirstReaderTests(unittest.TestCase):
                        {'evidence': 'Not in this book.'}, {'evidence': ''}):
             with self.subTest(change=change), self.assertRaises(ValueError):
                 first.validate_check({**check, **change}, check['evidence'])
+
+    def test_vocabulary_requires_a_whole_word_or_phrase_and_three_meanings(self):
+        check = self.books[0]['chapters'][0]['reading_check']
+        for change in ({'term': 'old'}, {'term': 'moon'}, {'term': 'cold.'},
+                       {'meaning': {'en': 'not warm'}}, {'term': 'cold', 'meaning': []}):
+            with self.subTest(change=change), self.assertRaises(ValueError):
+                first.validate_check({**check, 'vocabulary': {**check['vocabulary'], **change}}, check['evidence'])
 
     def test_broken_source_rejected(self):
         for change in ({'number': 2}, {'slug': '../escape'}, {'level': 3}, {'description_i18n': {'en': 'Only'}}):

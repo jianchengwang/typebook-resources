@@ -19,7 +19,10 @@ Existing consumers can read the chapter bodies as ordinary text. `practice.first
 an optional integer from 1 through 3. Titles and descriptions are localized in English, Simplified
 Chinese and Japanese. Each optional chapter `reading_check` contains an English `question`, three
 distinct strings in `choices`, a zero-based `answer` and verbatim `evidence` from that chapter.
-Clients should omit a malformed or stale check. Only the story is in the text to be typed.
+Each check includes a vocabulary card with a `term` found in the quoted line and a `meaning` in
+English, Simplified Chinese and Japanese. The series introduces 54 different words and phrases.
+Clients should accept older checks without cards and omit malformed or stale exercises.
+Only the story is in the text to be typed.
 
 ## Maintenance
 

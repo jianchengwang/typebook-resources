@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-20-first-readers",
+  "revision": "2026-12-20-first-reader-words",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -12,8 +12,8 @@
     },
     "books": {
       "path": "catalogs/books.json",
-      "bytes": 2671162,
-      "sha256": "ae0d22aebd82646f38a3d1f9e26bfe04062053ee394b8c7d74160a30e08026c1"
+      "bytes": 2684405,
+      "sha256": "1ee993ab8469955641fb8a7914c9fffe546fb6fd265f2065d5c2b1032da9f28d"
     },
     "collections": {
       "path": "catalogs/collections.json",
@@ -45,7 +45,7 @@
     "default": {
       "path": "profiles/default.json",
       "bytes": 189552,
-      "sha256": "c3befe91d4d73785ad8b5854c25077ce9d008051a88ec97d4963141adcded913"
+      "sha256": "ef3ab19da4b867fba0f9dc8036ab67c05a60d225eab53be0e087995e2ed807f0"
     }
   },
   "counts": {
@@ -64,7 +64,7 @@
     "archived_standalone_chapters": 100,
     "stored_chapter_payloads": 2441
   },
-  "total_bytes": 360652989,
+  "total_bytes": 360681770,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -85,6 +85,6 @@
   "file_inventory": {
     "path": "catalogs/files.json",
     "bytes": 733535,
-    "sha256": "b1aa9a8fe9bc04b972b9224011a98fdf00e87b5600470c84234660c3151ff11c"
+    "sha256": "24e692f90b99dbc752de33fc553c8dab47d8fce1aa599eb71edf94c03451a92b"
   }
 }
