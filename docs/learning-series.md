@@ -15,6 +15,12 @@ The people, institutions, research observations, prices, travel arrangements, co
 
 A book can be useful to several age groups. Each path refers to the same book and dictionary IDs, so overlapping paths need only one copy. The classes include conversation, school, campus life, family, work, travel, writing and stories.
 
+## Standalone dialogues
+
+Four additional dictionaries cover family and classroom conversations, friendships and school clubs, campus life and research presentations, and daily errands and workplace communication. Each course has 12 lessons with two short exchanges per lesson. Learners can begin with a useful phrase, type a line that contains it and reply to that line. In the reply exercise, `example` preserves the preceding line even if the learner shuffles the entries.
+
+`dict:840000` through `dict:840003` use `practice.dialogue` and `practice.lesson_count`. They can be imported without a reader. `tools/dialogues/<slug>.json` provides the translated exchanges. `study.turn` distinguishes `phrase`, `lead` and `reply`, while `study.kind` keeps phrase and sentence filters compatible with companion dictionaries.
+
 ## Data and compatibility
 
 - `tools/reading_series.json` owns the paths, localized labels and study tags. `tools/series/<slug>.json` holds chapter metadata, reading checks and translated typing items. Each new chapter has its own UTF-8 text file in `books/learning-series/<slug>/chapters/` and each book has an original SVG cover.

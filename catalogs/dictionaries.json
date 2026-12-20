@@ -1433,5 +1433,203 @@
       "sha256": "c6dbbd01bb03c2728b73d439a6a0e4859a07ab90b76e18ac1e1f5ac08eed392f",
       "bytes": 14577
     }
+  },
+  {
+    "id": "dict:840000",
+    "legacy_id": 840000,
+    "revision": 1,
+    "license_status": "typebook-original",
+    "source": {
+      "import_id": "typebook-learning-series-v1",
+      "path": "tools/dialogues/little-chats.json"
+    },
+    "cover": {
+      "path": "dictionaries/dialogues/little-chats.svg",
+      "sha256": "625eb16dd9573ccb0d60969dc343d0fe19373f70bbdb7e0f524884607c71370d",
+      "bytes": 1149
+    },
+    "name": "Little Chats",
+    "title_i18n": {
+      "en": "Little Chats",
+      "zh-CN": "开口说英语 · 家庭和课堂",
+      "ja": "はじめての会話・家と教室"
+    },
+    "difficulty": "easy",
+    "description": "Ask to join a game, share supplies, talk about feelings and tell someone what happened.",
+    "description_i18n": {
+      "en": "Ask to join a game, share supplies, talk about feelings and tell someone what happened.",
+      "zh-CN": "从打招呼、借彩笔开始，练习加入游戏、表达感受和讲一件小事。",
+      "ja": "あいさつや色鉛筆の貸し借りから、遊びに誘うこと、気持ちを伝えること、出来事を話すことまで。"
+    },
+    "word_count": 72,
+    "practice": {
+      "dialogue": true,
+      "audiences": [
+        "children"
+      ],
+      "scenes": [
+        "family",
+        "school",
+        "conversation",
+        "daily"
+      ],
+      "difficulty": "beginner",
+      "lesson_count": 12,
+      "not_cefr_tested": true
+    },
+    "body": {
+      "path": "dictionaries/dialogues/little-chats.json",
+      "sha256": "119137641d36ca78bf4f7973a00160d9521c14842e8a8d7f6978bbb5c19e628e",
+      "bytes": 28258
+    }
+  },
+  {
+    "id": "dict:840001",
+    "legacy_id": 840001,
+    "revision": 1,
+    "license_status": "typebook-original",
+    "source": {
+      "import_id": "typebook-learning-series-v1",
+      "path": "tools/dialogues/after-class.json"
+    },
+    "cover": {
+      "path": "dictionaries/dialogues/after-class.svg",
+      "sha256": "983f17a06a6c6380ec8c4ab11c11b52b73ac9c866c7ba50ca53b69f4bf304f65",
+      "bytes": 1087
+    },
+    "name": "After Class",
+    "title_i18n": {
+      "en": "After Class",
+      "zh-CN": "放学以后 · 朋友和社团",
+      "ja": "放課後の会話・友だちと部活"
+    },
+    "difficulty": "medium",
+    "description": "Make plans, ask for help with a project and sort out a misunderstanding with a friend.",
+    "description_i18n": {
+      "en": "Make plans, ask for help with a project and sort out a misunderstanding with a friend.",
+      "zh-CN": "约朋友、做小组作业、排练演出，再试着解释误会、提出不同意见。",
+      "ja": "友だちとの約束、共同課題、発表の練習、誤解の解き方や意見の伝え方を学びます。"
+    },
+    "word_count": 72,
+    "practice": {
+      "dialogue": true,
+      "audiences": [
+        "teens"
+      ],
+      "scenes": [
+        "school",
+        "daily",
+        "conversation",
+        "writing"
+      ],
+      "difficulty": "intermediate",
+      "lesson_count": 12,
+      "not_cefr_tested": true
+    },
+    "body": {
+      "path": "dictionaries/dialogues/after-class.json",
+      "sha256": "458265b8dde0fc3ad0162c7cc9b4278fbf78328fd70a5ce99fb1178882c7365a",
+      "bytes": 30107
+    }
+  },
+  {
+    "id": "dict:840002",
+    "legacy_id": 840002,
+    "revision": 1,
+    "license_status": "typebook-original",
+    "source": {
+      "import_id": "typebook-learning-series-v1",
+      "path": "tools/dialogues/campus-talk.json"
+    },
+    "cover": {
+      "path": "dictionaries/dialogues/campus-talk.svg",
+      "sha256": "8ef2f6147bce326b0bb18fb70dc7375783a3573615f89aab3ad1d2c79b96c19a",
+      "bytes": 1086
+    },
+    "name": "Campus Talk",
+    "title_i18n": {
+      "en": "Campus Talk",
+      "zh-CN": "校园对话 · 从选课到答辩",
+      "ja": "キャンパス会話・履修から研究発表まで"
+    },
+    "difficulty": "medium",
+    "description": "Find your way around campus, compare sources, rehearse an argument and respond to questions.",
+    "description_i18n": {
+      "en": "Find your way around campus, compare sources, rehearse an argument and respond to questions.",
+      "zh-CN": "从问路、选课和室友协商，逐步练到引用资料、论证观点和回答提问。",
+      "ja": "道案内や履修登録、ルームメイトとの相談から、資料の引用や研究発表の質疑応答まで。"
+    },
+    "word_count": 72,
+    "practice": {
+      "dialogue": true,
+      "audiences": [
+        "college"
+      ],
+      "scenes": [
+        "campus",
+        "school",
+        "writing",
+        "conversation"
+      ],
+      "difficulty": "intermediate",
+      "lesson_count": 12,
+      "not_cefr_tested": true
+    },
+    "body": {
+      "path": "dictionaries/dialogues/campus-talk.json",
+      "sha256": "5aff7bbf3eeaf2ebc0e9fbaf95f708aaa12c8bf9d3f2ea9ca32fd73612f628b4",
+      "bytes": 31519
+    }
+  },
+  {
+    "id": "dict:840003",
+    "legacy_id": 840003,
+    "revision": 1,
+    "license_status": "typebook-original",
+    "source": {
+      "import_id": "typebook-learning-series-v1",
+      "path": "tools/dialogues/lets-talk.json"
+    },
+    "cover": {
+      "path": "dictionaries/dialogues/lets-talk.svg",
+      "sha256": "52236e89816cf504fbbc6d19cb87563896cc6806266c0ae59ccdd3d41b4c05ef",
+      "bytes": 1122
+    },
+    "name": "Let's Talk",
+    "title_i18n": {
+      "en": "Let's Talk",
+      "zh-CN": "生活与职场 · 沟通和协商",
+      "ja": "暮らしと仕事・相談と交渉"
+    },
+    "difficulty": "medium",
+    "description": "Handle errands, change a booking, agree on priorities, negotiate a deadline and follow up in writing.",
+    "description_i18n": {
+      "en": "Handle errands, change a booking, agree on priorities, negotiate a deadline and follow up in writing.",
+      "zh-CN": "从日常办事、改订行程，练到商定工作重点、协商交期和书面跟进。",
+      "ja": "日々の用事や予約の変更から、仕事の優先順位、納期の交渉、文書での確認まで。"
+    },
+    "word_count": 72,
+    "practice": {
+      "dialogue": true,
+      "audiences": [
+        "adults"
+      ],
+      "scenes": [
+        "daily",
+        "conversation",
+        "travel",
+        "work",
+        "writing",
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "lesson_count": 12,
+      "not_cefr_tested": true
+    },
+    "body": {
+      "path": "dictionaries/dialogues/lets-talk.json",
+      "sha256": "ed692df29bdf546ece7544944749586c26dcccc61648506db6450c2bca6e4362",
+      "bytes": 31499
+    }
   }
 ]

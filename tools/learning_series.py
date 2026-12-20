@@ -1,4 +1,4 @@
-"""Build paired, classroom-sized reading and typing courses from editorial sources."""
+"""Build reading, typing and dialogue courses from editorial sources."""
 import json
 import re
 from xml.etree import ElementTree
@@ -41,6 +41,66 @@ def entries(drills, title, lesson, text):
         **({'example': sentence} if kind != 'sentence' else {}),
         'study': {'lesson': lesson, 'kind': kind, 'title_i18n': title},
     } for d, kind in zip(drills, KINDS)]
+
+
+def dialogue_entries(lessons, slug):
+    require(isinstance(lessons, list) and len(lessons) == 12, 'Expected 12 lessons: ' + slug)
+    result = []
+    turns = ('phrase', 'lead', 'reply')
+    for number, lesson in enumerate(lessons, 1):
+        context = f'{slug} lesson {number}'
+        title = lesson.get('title')
+        pairs = lesson.get('pairs')
+        require(lesson.get('lesson') == number and localized(title)
+                and isinstance(pairs, list) and len(pairs) == 2, 'Invalid dialogue lesson: ' + context)
+        for pair in pairs:
+            require(isinstance(pair, dict) and set(pair) == set(turns)
+                    and all(localized(x) and x['en'].isascii() for x in pair.values()),
+                    'Missing dialogue text or translation: ' + context)
+            phrase, lead, reply = [pair[key]['en'] for key in turns]
+            require(' ' in phrase and re.search(r'\b' + re.escape(phrase) + r'\b', lead, re.I)
+                    and len(phrase) < len(lead) - 1, 'Missing phrase in dialogue: ' + context)
+            require(all(s[0].isupper() and s[-1] in '.?!' and 2 <= len(s.split()) <= 18 for s in (lead, reply)),
+                    'Invalid dialogue line: ' + context)
+            for turn in turns:
+                item = pair[turn]
+                result.append({
+                    'name': item['en'], 'trans': [item['zh-CN']], 'trans_ja': item['ja'],
+                    **({'example': lead} if turn != 'lead' else {}),
+                    'study': {'lesson': number, 'kind': 'chunk' if turn == 'phrase' else 'sentence',
+                              'turn': turn, 'title_i18n': title},
+                })
+    require(len({row['name'].casefold() for row in result}) == len(result), 'Repeated exercise in ' + slug)
+    return result
+
+
+def dialogue_dictionary(root, course, number, support, payloads, generated):
+    slug, audiences, scenes = course['slug'], course['audiences'], course['scenes']
+    require(number == course['number'] and re.fullmatch('[a-z]+(?:-[a-z]+)*', slug), 'Invalid dialogue ID')
+    require(audiences and set(audiences) <= set(AUDIENCES) and scenes and set(scenes) <= set(SCENES)
+            and course['difficulty'] in BANDS, 'Invalid dialogue guide: ' + slug)
+    titles, descriptions = course['title_i18n'], course['description_i18n']
+    require(localized(titles) and localized(descriptions), 'Missing locale: ' + slug)
+    source = f'tools/dialogues/{slug}.json'
+    require(source not in support, 'Duplicate dialogue course: ' + slug)
+    support.add(source)
+    lessons = json.loads(safe_path(root, source).read_text(encoding='utf-8'))
+    words = dialogue_entries(lessons, slug)
+    cover_path, dict_path = [f'dictionaries/dialogues/{slug}.{ext}' for ext in ('svg', 'json')]
+    cover = safe_path(root, cover_path).read_bytes()
+    require(ElementTree.fromstring(cover).tag == '{http://www.w3.org/2000/svg}svg', 'Missing SVG: ' + slug)
+    payloads.update({cover_path, dict_path})
+    generated[dict_path] = json_bytes(words)
+    public_id = 840000 + number
+    return {
+        'id': f'dict:{public_id}', 'legacy_id': public_id, 'revision': 1, 'license_status': 'typebook-original',
+        'source': {'import_id': SERIES, 'path': source}, 'cover': body_ref(cover_path, cover),
+        'name': titles['en'], 'title_i18n': titles, 'difficulty': BANDS[course['difficulty']],
+        'description': descriptions['en'], 'description_i18n': descriptions, 'word_count': len(words),
+        'practice': {'dialogue': True, 'audiences': audiences, 'scenes': scenes, 'difficulty': course['difficulty'],
+                     'lesson_count': len(lessons), 'not_cefr_tested': True},
+        'body': body_ref(dict_path, generated[dict_path]),
+    }
 
 
 def assemble(root, first_readers, validate_check):
@@ -143,6 +203,8 @@ def assemble(root, first_readers, validate_check):
             'practice': {**guide, 'paired_id': book_id}, 'word_count': len(words),
             'body': body_ref(dict_path, generated[dict_path]),
         })
+    for number, course in enumerate(config['dialogues']):
+        dictionaries.append(dialogue_dictionary(root, course, number, support, payloads, generated))
     return books, dictionaries, generated, payloads, support, config['revision']
 
 

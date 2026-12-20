@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-20-learning-series",
+  "revision": "2026-12-20-dialogues",
   "paths": {
     "children": [
       "first-readers",
@@ -427,6 +427,106 @@
         "writing"
       ],
       "difficulty": "advanced"
+    }
+  ],
+  "dialogues": [
+    {
+      "number": 0,
+      "slug": "little-chats",
+      "title_i18n": {
+        "en": "Little Chats",
+        "zh-CN": "开口说英语 · 家庭和课堂",
+        "ja": "はじめての会話・家と教室"
+      },
+      "description_i18n": {
+        "en": "Ask to join a game, share supplies, talk about feelings and tell someone what happened.",
+        "zh-CN": "从打招呼、借彩笔开始，练习加入游戏、表达感受和讲一件小事。",
+        "ja": "あいさつや色鉛筆の貸し借りから、遊びに誘うこと、気持ちを伝えること、出来事を話すことまで。"
+      },
+      "audiences": [
+        "children"
+      ],
+      "scenes": [
+        "family",
+        "school",
+        "conversation",
+        "daily"
+      ],
+      "difficulty": "beginner"
+    },
+    {
+      "number": 1,
+      "slug": "after-class",
+      "title_i18n": {
+        "en": "After Class",
+        "zh-CN": "放学以后 · 朋友和社团",
+        "ja": "放課後の会話・友だちと部活"
+      },
+      "description_i18n": {
+        "en": "Make plans, ask for help with a project and sort out a misunderstanding with a friend.",
+        "zh-CN": "约朋友、做小组作业、排练演出，再试着解释误会、提出不同意见。",
+        "ja": "友だちとの約束、共同課題、発表の練習、誤解の解き方や意見の伝え方を学びます。"
+      },
+      "audiences": [
+        "teens"
+      ],
+      "scenes": [
+        "school",
+        "daily",
+        "conversation",
+        "writing"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "number": 2,
+      "slug": "campus-talk",
+      "title_i18n": {
+        "en": "Campus Talk",
+        "zh-CN": "校园对话 · 从选课到答辩",
+        "ja": "キャンパス会話・履修から研究発表まで"
+      },
+      "description_i18n": {
+        "en": "Find your way around campus, compare sources, rehearse an argument and respond to questions.",
+        "zh-CN": "从问路、选课和室友协商，逐步练到引用资料、论证观点和回答提问。",
+        "ja": "道案内や履修登録、ルームメイトとの相談から、資料の引用や研究発表の質疑応答まで。"
+      },
+      "audiences": [
+        "college"
+      ],
+      "scenes": [
+        "campus",
+        "school",
+        "writing",
+        "conversation"
+      ],
+      "difficulty": "intermediate"
+    },
+    {
+      "number": 3,
+      "slug": "lets-talk",
+      "title_i18n": {
+        "en": "Let's Talk",
+        "zh-CN": "生活与职场 · 沟通和协商",
+        "ja": "暮らしと仕事・相談と交渉"
+      },
+      "description_i18n": {
+        "en": "Handle errands, change a booking, agree on priorities, negotiate a deadline and follow up in writing.",
+        "zh-CN": "从日常办事、改订行程，练到商定工作重点、协商交期和书面跟进。",
+        "ja": "日々の用事や予約の変更から、仕事の優先順位、納期の交渉、文書での確認まで。"
+      },
+      "audiences": [
+        "adults"
+      ],
+      "scenes": [
+        "daily",
+        "conversation",
+        "travel",
+        "work",
+        "writing",
+        "family"
+      ],
+      "difficulty": "intermediate"
     }
   ]
 }

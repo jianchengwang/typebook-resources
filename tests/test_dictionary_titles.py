@@ -33,8 +33,11 @@ class DictionaryTitleTests(unittest.TestCase):
         with self.assertRaises(ValueError):localized_dictionaries(self.rows,self.titles)
     def test_real_catalog(self):
         rows=json.loads((ROOT/'catalogs/dictionaries.json').read_text());titles=json.loads((ROOT/'tools/dictionary_titles.json').read_text())
-        self.assertEqual(len([r for r in rows if not r.get('practice', {}).get('series')]), 28)
-        self.assertEqual(len(rows), 45)
+        guides = [r.get('practice', {}) for r in rows]
+        self.assertEqual(sum(not (g.get('series') or g.get('dialogue')) for g in guides), 28)
+        self.assertEqual(sum(bool(g.get('series')) for g in guides), 17)
+        self.assertEqual(sum(bool(g.get('dialogue')) for g in guides), 4)
+        self.assertEqual(len(rows), 49)
         self.assertEqual(localized_dictionaries(rows,titles),rows)
         for row in rows:self.assertEqual(set(row['title_i18n']),{'en','zh-CN','ja'})
 

@@ -70,6 +70,52 @@ class LearningSeriesTests(unittest.TestCase):
         for steps in stages.values():
             self.assertEqual(sorted(steps), list(range(1, len(steps)+1)))
 
+    def test_dialogues_are_independent_ordered_exchanges(self):
+        sets = [d for d in read('catalogs/dictionaries.json') if d.get('practice', {}).get('dialogue')]
+        self.assertEqual([d['id'] for d in sets], [f'dict:{840000+i}' for i in range(4)])
+        seen = set()
+        for course, age in zip(sets, courses.AUDIENCES):
+            guide = course['practice']
+            self.assertNotIn('paired_id', guide)
+            self.assertNotIn('series', guide)
+            self.assertEqual(guide['audiences'], [age])
+            self.assertIn('conversation', guide['scenes'])
+            self.assertEqual(guide['lesson_count'], 12)
+            rows = read(course['body']['path'])
+            self.assertEqual(len(rows), course['word_count'])
+            self.assertEqual(len(rows), 72)
+            self.assertEqual(rows, courses.dialogue_entries(read(course['source']['path']), age))
+            for i in range(0, len(rows), 3):
+                phrase, lead, reply = rows[i:i+3]
+                self.assertEqual([item['study']['turn'] for item in rows[i:i+3]], ['phrase', 'lead', 'reply'])
+                self.assertEqual([item['study']['kind'] for item in rows[i:i+3]], ['chunk', 'sentence', 'sentence'])
+                self.assertIn(phrase['name'].casefold(), lead['name'].casefold())
+                self.assertEqual(phrase['example'], lead['name'])
+                self.assertEqual(reply['example'], lead['name'])
+                self.assertNotIn('example', lead)
+                for item in rows[i:i+3]:
+                    self.assertEqual(item['study']['lesson'], 1+i//6)
+                    self.assertTrue(courses.localized(item['study']['title_i18n']))
+                    self.assertTrue(item['trans'][0] and item['trans_ja'])
+                    self.assertNotIn(item['name'].casefold(), seen)
+                    seen.add(item['name'].casefold())
+        self.assertEqual(len(seen), 288)
+
+    def test_dialogue_validation(self):
+        original = read('tools/dialogues/after-class.json')
+        for change in [
+            lambda rows: rows[0]['pairs'][0]['reply'].pop('ja'),
+            lambda rows: rows[0]['pairs'][0]['phrase'].update(en='new hero'),
+            lambda rows: rows[0]['pairs'][0].pop('reply'),
+            lambda rows: rows[0]['pairs'].pop(),
+            lambda rows: rows[1].update(lesson=1),
+            lambda rows: rows[1].update(pairs=rows[0]['pairs']),
+        ]:
+            rows = copy.deepcopy(original)
+            change(rows)
+            with self.assertRaises(ValueError):
+                courses.dialogue_entries(rows, 'after-class')
+
     def test_all_short_editions_and_evidence_preserved(self):
         shorts = [b for b in self.public if b.get('source', {}).get('import_id') == first.SERIES]
         combined = self.series[0]['chapters']
