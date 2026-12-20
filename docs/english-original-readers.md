@@ -2,7 +2,7 @@
 
 This collection adds complete historical English-original books, not generated
 retellings or graded adaptations. The public catalog also keeps the existing
-three long-form readers and the separate 100-story children's anthology. Old
+three long-form readers and the separate 64-story children's anthology. Old
 single-story IDs remain in the compatibility archive rather than filling the
 book picker with one-story entries.
 

@@ -103,7 +103,18 @@ def dialogue_dictionary(root, course, number, support, payloads, generated):
     }
 
 
-def assemble(root, first_readers, validate_check):
+def first_reader_checks(lesson, number, count):
+    level = lesson.get('level')
+    additional = lesson.get('additional_checks')
+    require(type(level) is int and 1 <= level <= 3 and level == (number - 1) // 6 + 1,
+            f'Invalid reading level for story {number}')
+    low, high = {1: (45, 105), 2: (120, 195), 3: (225, 345)}[level]
+    require(low <= count <= high, f'Story {number} outside reading band')
+    require(isinstance(additional, list) and len(additional) == 2, f'Missing checks for story {number}')
+    return {'additional_checks': additional, 'practice': {'first_reader_level': level, 'not_cefr_tested': True}}
+
+
+def assemble(root, validate_check):
     config = json.loads(safe_path(root, SOURCE).read_text(encoding='utf-8'))
     require(config['schema_version'] == 1 and clean(config['revision']), 'Unknown course format')
     books, dictionaries, generated = [], [], {}
@@ -131,31 +142,24 @@ def assemble(root, first_readers, validate_check):
         source = f'tools/series/{slug}.json'
         support.add(source)
         lessons = json.loads(safe_path(root, source).read_text(encoding='utf-8'))
-        require(len(lessons) == (len(first_readers) if number == 0 else 12), 'Missing lessons: ' + slug)
+        require(len(lessons) == (18 if slug == 'first-readers' else 12), 'Missing lessons: ' + slug)
         chapters, words = [], []
         for i, lesson in enumerate(lessons, 1):
             path = f'{folder}/chapters/{i:03}.txt'
             require(lesson['number'] == i and type(lesson['number']) is int, 'Unordered lesson: ' + path)
             payloads.add(path)
-            extra = {}
-            if number == 0:
-                original = first_readers[i - 1]
-                parts = original['chapters']
-                title = original['title_i18n']
-                text = '\n\n'.join(safe_path(root, p['body']['path']).read_text(encoding='utf-8').strip()
-                                  for p in parts) + '\n'
-                generated[path] = text.encode('utf-8')
-                checks = [p['reading_check'] for p in parts]
-                extra.update(additional_checks=checks[1:], practice=original['practice'], source_book_id=original['id'])
-            else:
-                title = lesson['title_i18n']
-                text = safe_path(root, path).read_bytes().decode('ascii')
-                checks = [lesson['reading_check']]
+            title = lesson['title_i18n']
+            text = safe_path(root, path).read_bytes().decode('ascii')
             require(localized(title) and text.isascii() and '\r' not in text and text == text.strip() + '\n'
                     and all(line.strip() == line for line in text.splitlines()) and text.count('"') % 2 == 0,
                     'Invalid title or chapter text: ' + path)
             count = len(re.findall(r"[A-Za-z]+(?:[-'][A-Za-z]+)*", text))
-            require(not number or 120 <= count <= 300, 'Chapter length outside reading band: ' + path)
+            extra = {}
+            if slug == 'first-readers':
+                extra = first_reader_checks(lesson, i, count)
+            else:
+                require(120 <= count <= 300, 'Chapter length outside reading band: ' + path)
+            checks = [lesson['reading_check'], *extra.get('additional_checks', [])]
             for check in checks:
                 validate_check(check, text)
                 require(check['question'] not in all_checks, 'Repeated question: ' + path)

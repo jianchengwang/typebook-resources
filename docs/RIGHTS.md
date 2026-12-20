@@ -9,7 +9,7 @@ dictionaries, Live2D models, Cubism components, images or browser runtimes.
 
 ## TypeBook First Readers
 
-The [First Readers series](first-readers.md) contains new stories, exercises and SVG covers
+The [First Readers series](first-readers.md) contains new stories, exercises and an SVG cover
 created for this project with AI assistance. Its `typebook-original` value records provenance.
 No existing third-party book or image is included in the series.
 

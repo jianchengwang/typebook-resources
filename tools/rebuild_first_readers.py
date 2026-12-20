@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Build First Readers, graded reading collections and companion dictionaries offline."""
+"""Build course materials, companion dictionaries and the official catalog offline."""
 import argparse
 import json
 import re
-from xml.etree import ElementTree
 
 from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
                                resource_files, safe_path, sha256, transaction_directory)
@@ -11,10 +10,7 @@ from manifest_io import finish_manifest, load_manifest
 import learning_series as courses
 import course_catalog
 
-SERIES = 'typebook-first-readers-v1'
-SOURCE = 'tools/first_readers.json'
-SUPPORT = {SOURCE, 'tools/rebuild_first_readers.py', 'tests/test_first_readers.py', 'docs/first-readers.md'}
-LENGTHS = {1: (15, 35), 2: (40, 65), 3: (75, 115)}
+SUPPORT = {'tools/rebuild_first_readers.py', 'tests/test_first_readers.py', 'docs/first-readers.md'}
 
 
 def label(text, maximum=256):
@@ -42,89 +38,14 @@ def validate_check(check, text):
             and all(label(v, 140) for v in meanings.values()), 'Missing word meaning')
 
 
-def read_series(root, config):
-    require(config['schema_version'] == 1 and config['books'], 'Empty or unknown First Readers edition')
-    books, files = [], set()
-
-    def payload(path):
-        file = safe_path(root, path)
-        require(not file.is_symlink() and path not in files, 'Invalid or repeated file: ' + path)
-        files.add(path)
-        return file.read_bytes()
-
-    for source in config['books']:
-        number, slug, level = source['number'], source['slug'], source['level']
-        require(type(number) is int and 1 <= number <= 9999, 'Invalid book number')
-        require(re.fullmatch(r'[a-z]+(?:-[a-z]+)*', slug), 'Invalid book slug')
-        require(type(level) is int and level in LENGTHS, 'Invalid level')
-        for field in ('title_i18n', 'description_i18n'):
-            translations = source[field]
-            require(set(translations) == {'en', 'zh-CN', 'ja'} and all(label(v) for v in translations.values()),
-                    'Missing or invalid translations: ' + slug)
-        folder = 'books/first-readers/' + slug
-        cover_path = folder + '/cover.svg'
-        cover = payload(cover_path)
-        require(ElementTree.fromstring(cover).tag == '{http://www.w3.org/2000/svg}svg', 'Missing SVG')
-        book_id = 820000 + number
-        chapters = []
-        require(len(source['chapters']) == 3, 'Expected three chapters: ' + slug)
-        for i, row in enumerate(source['chapters'], 1):
-            path = f'{folder}/chapters/{i:03}.txt'
-            data = payload(path)
-            text = data.decode('utf-8')
-            require(text.isascii() and '\r' not in text and text.strip() + '\n' == text
-                    and all(line == line.strip() for line in text.splitlines()), 'Check text: ' + path)
-            count = len(re.findall(r"[A-Za-z]+(?:[-'][A-Za-z]+)*", text))
-            low, high = LENGTHS[level]
-            require(low <= count <= high, 'Word count outside reading band: ' + path)
-            require(label(row['title']), 'Missing chapter title: ' + path)
-            validate_check(row['reading_check'], text)
-            chapter_id = book_id * 100 + i
-            chapters.append({
-                'id': f'chapter:{chapter_id}', 'legacy_id': chapter_id, 'book_id': book_id,
-                'chapter_number': i, 'title': row['title'], 'word_count': count, 'revision': 1,
-                'body': body_ref(path, data), 'reading_check': row['reading_check'],
-            })
-        books.append({
-            'id': f'book:{book_id}', 'legacy_id': book_id, 'title': source['title_i18n']['en'],
-            'title_i18n': source['title_i18n'], 'author': 'TypeBook',
-            'description': source['description_i18n']['en'], 'description_i18n': source['description_i18n'],
-            'tags': '["english-learning", "childrens-stories", "first-readers", "typing-practice"]',
-            'practice': {'first_reader_level': level, 'not_cefr_tested': True},
-            'word_count': sum(c['word_count'] for c in chapters), 'chapter_count': len(chapters),
-            'revision': 1, 'license_status': 'typebook-original',
-            'source': {'import_id': SERIES, 'path': SOURCE}, 'cover': body_ref(cover_path, cover),
-            'chapters': chapters,
-        })
-    require(len({b['id'] for b in books}) == len(books), 'Duplicate First Reader ID')
-    return books, files
-
-
 def make_plan(root):
     def read(path):
         return json.loads((root / path).read_text(encoding='utf-8'))
 
-    config = read(SOURCE)
-    readers, payloads = read_series(root, config)
     previous = read('catalogs/books.json')
-    existing = {b['id']: b for b in previous if b.get('source', {}).get('import_id') == SERIES}
-    require(existing.keys() <= {b['id'] for b in readers}, 'Removing a published reader is unsupported')
-    for book in readers:
-        old = existing.get(book['id'])
-        if old:
-            require(old['cover']['path'] == book['cover']['path'], 'A book ID cannot change source')
-            for chapter, before in zip(book['chapters'], old['chapters']):
-                chapter['revision'] = before['revision']
-                if chapter != before:
-                    chapter['revision'] += 1
-            book['revision'] = old['revision']
-            if book != old:
-                book['revision'] += 1
-
-    series, study, generated, paired, support, revision = courses.assemble(root, readers, validate_check)
-    # Preserve existing catalog order and keep the compatibility anthology last.
-    originals = courses.align_revisions(series, [b for b in previous if b['id'] not in existing])
-    books = readers + series + originals
+    series, study, generated, paired, support, revision = courses.assemble(root, validate_check)
+    originals = courses.align_revisions(series, previous)
+    books = series + originals
     previous_dicts = read('catalogs/dictionaries.json')
     dictionaries = courses.align_revisions(study, previous_dicts) + study
     index, sessions = course_catalog.build(root, series, study)
@@ -138,7 +59,7 @@ def make_plan(root):
     for rows in (all_books, chapters, dictionaries):
         require(len({row['id'] for row in rows}) == len(rows), 'Public or archive ID collision')
     titles = read('tools/book_titles.json')
-    for book in readers + series:
+    for book in series:
         titles['books'][book['id']] = book['title_i18n']
     summary = read('catalogs/summary.json')
     summary.update(courses=len(index), speaking_lessons=sum(c['lesson_count'] for c in index if c['mode'] == 'speaking'),
@@ -154,7 +75,7 @@ def make_plan(root):
     profile['books'] = [b['id'] for b in books]
     profile['dictionaries'] = [d['id'] for d in dictionaries]
     profile['courses'] = [c['id'] for c in index]
-    profile['files'] = sorted(set(profile['files']) | payloads | paired | sessions)
+    profile['files'] = sorted(set(profile['files']) | paired | sessions)
     profile['payload_bytes'] = sum(len(outputs[p]) if p in outputs else safe_path(root, p).stat().st_size
                                    for p in profile['files'])
     outputs['profiles/default.json'] = json_bytes(profile)
@@ -164,7 +85,7 @@ def make_plan(root):
     actual = {p.relative_to(root).as_posix() for p in resource_files(root)}
     actual |= generated.keys()
     require(not set(recorded) - actual, 'Missing recorded files')
-    extra = actual - set(recorded) - payloads - SUPPORT - paired - support
+    extra = actual - set(recorded) - SUPPORT - paired - support
     require(not extra, 'Unexpected new files: ' + str(sorted(extra)))
     files = []
     for path in sorted(actual):
@@ -172,7 +93,7 @@ def make_plan(root):
         require(not disk.is_symlink(), 'Symlinked resource: ' + path)
         data = outputs[path] if path in outputs else disk.read_bytes()
         item = dict(recorded.get(path, {}))
-        if path not in payloads | paired and path not in outputs and item.get('category') in ('book', 'dictionary'):
+        if path not in paired and path not in outputs and item.get('category') in ('book', 'dictionary'):
             require(sha256(data) == item['sha256'], 'Unrelated payload modified: ' + path)
         item.update(body_ref(path, data))
         if not item.get('content_type'):
@@ -184,8 +105,6 @@ def make_plan(root):
         if path in sessions:
             item.update(category='course', source={'kind': 'typebook-original', 'import_id': 'everyday-speaking-v1',
                                                    'provenance': course_catalog.SPEAKING + 'about.json'})
-        if path in payloads:
-            item.update(category='book', source={'kind': 'typebook-original', 'import_id': SERIES, 'provenance': SOURCE})
         if path in paired:
             item.update(category='dictionary' if path.startswith('dictionaries/') else 'book',
                         source={'kind': 'typebook-original', 'import_id': courses.SERIES,

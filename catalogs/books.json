@@ -1,2402 +1,8 @@
 [
   {
-    "id": "book:820001",
-    "legacy_id": 820001,
-    "title": "One Red Sock",
-    "title_i18n": {
-      "en": "One Red Sock",
-      "zh-CN": "一只红袜子",
-      "ja": "赤いくつしたがひとつ"
-    },
-    "author": "TypeBook",
-    "description": "Pip the cat helps Jo look for a missing sock. Practice colors and places.",
-    "description_i18n": {
-      "en": "Pip the cat helps Jo look for a missing sock. Practice colors and places.",
-      "zh-CN": "小猫皮普陪乔找袜子，学颜色和方位。",
-      "ja": "ねこのピップとジョーがくつしたを探します。色と位置のことばを練習します。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 1,
-      "not_cefr_tested": true
-    },
-    "word_count": 70,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/red-sock/cover.svg",
-      "sha256": "1ccb62f8d64ebef6c71bbf9bcd603be895f4ab65c0b8ffef0437e7b6953772f2",
-      "bytes": 1290
-    },
-    "chapters": [
-      {
-        "id": "chapter:82000101",
-        "legacy_id": 82000101,
-        "book_id": 820001,
-        "chapter_number": 1,
-        "title": "A Cold Foot",
-        "word_count": 24,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/red-sock/chapters/001.txt",
-          "sha256": "5b73942961ecbb769a09b7929c820fb2a86bb711964af315632dbdf4f5cf006f",
-          "bytes": 109
-        },
-        "reading_check": {
-          "question": "Which foot is cold?",
-          "choices": [
-            "The left foot",
-            "The right foot",
-            "Both feet"
-          ],
-          "answer": 1,
-          "evidence": "My right foot is cold.",
-          "vocabulary": {
-            "term": "cold",
-            "meaning": {
-              "en": "not warm",
-              "zh-CN": "冷的，凉的",
-              "ja": "冷たい"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000102",
-        "legacy_id": 82000102,
-        "book_id": 820001,
-        "chapter_number": 2,
-        "title": "Under the Bed",
-        "word_count": 23,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/red-sock/chapters/002.txt",
-          "sha256": "2c7a4718ecd3b543e640048b4dd30d7e2a8ec094652fdc0af69d580f12bd6635",
-          "bytes": 102
-        },
-        "reading_check": {
-          "question": "What is white?",
-          "choices": [
-            "The whole tail",
-            "The bed",
-            "The tip of the tail"
-          ],
-          "answer": 2,
-          "evidence": "It has a white tip.",
-          "vocabulary": {
-            "term": "tip",
-            "meaning": {
-              "en": "the very end of something",
-              "zh-CN": "尖端，末梢",
-              "ja": "先っぽ"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000103",
-        "legacy_id": 82000103,
-        "book_id": 820001,
-        "chapter_number": 3,
-        "title": "Six Warm Feet",
-        "word_count": 23,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/red-sock/chapters/003.txt",
-          "sha256": "d76cc22d1688625e411f700dc50cf3c563348aad1573213e534056273d9f0590",
-          "bytes": 97
-        },
-        "reading_check": {
-          "question": "Where is the sock when Pip rolls over?",
-          "choices": [
-            "On his head",
-            "On his tail",
-            "Under Jo's foot"
-          ],
-          "answer": 0,
-          "evidence": "My sock is on his head!",
-          "vocabulary": {
-            "term": "head",
-            "meaning": {
-              "en": "the part of your body with your face on it",
-              "zh-CN": "头",
-              "ja": "頭"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820002",
-    "legacy_id": 820002,
-    "title": "The Blue Boat",
-    "title_i18n": {
-      "en": "The Blue Boat",
-      "zh-CN": "小蓝船",
-      "ja": "青いふね"
-    },
-    "author": "TypeBook",
-    "description": "A paper boat takes its first passenger across a puddle. Practice movement words.",
-    "description_i18n": {
-      "en": "A paper boat takes its first passenger across a puddle. Practice movement words.",
-      "zh-CN": "一艘纸船载着第一位乘客穿过水洼，练习动作词。",
-      "ja": "紙のふねが初めてのお客さんを乗せて水たまりを渡ります。動きを表すことばを学びます。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 1,
-      "not_cefr_tested": true
-    },
-    "word_count": 66,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/blue-boat/cover.svg",
-      "sha256": "f7bff98b0f905fea1701ad6f731be77d1e1a3e2f7ba733cd50c7ff35c77e73b5",
-      "bytes": 1375
-    },
-    "chapters": [
-      {
-        "id": "chapter:82000201",
-        "legacy_id": 82000201,
-        "book_id": 820002,
-        "chapter_number": 1,
-        "title": "A Fold",
-        "word_count": 22,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/blue-boat/chapters/001.txt",
-          "sha256": "8bb862807cf8a84b4efd5c4a7934f8d0e104b6913dfe2472b404e5e3ecf876b3",
-          "bytes": 102
-        },
-        "reading_check": {
-          "question": "What color is the paper?",
-          "choices": [
-            "Yellow",
-            "Green",
-            "Blue"
-          ],
-          "answer": 2,
-          "evidence": "Dad gives me some blue paper.",
-          "vocabulary": {
-            "term": "paper",
-            "meaning": {
-              "en": "the thin material you draw or write on",
-              "zh-CN": "纸",
-              "ja": "紙"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000202",
-        "legacy_id": 82000202,
-        "book_id": 820002,
-        "chapter_number": 2,
-        "title": "All Aboard",
-        "word_count": 22,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/blue-boat/chapters/002.txt",
-          "sha256": "e0faa333b5e8d4039d8eff4f461dcd1a8b1cbbeec852e1162c7a9b8de8fd8cc7",
-          "bytes": 107
-        },
-        "reading_check": {
-          "question": "Who gets on the boat?",
-          "choices": [
-            "An ant",
-            "A bee",
-            "A frog"
-          ],
-          "answer": 0,
-          "evidence": "A small ant walks up a stick.",
-          "vocabulary": {
-            "term": "stick",
-            "meaning": {
-              "en": "a small, thin piece of wood",
-              "zh-CN": "小树枝，木棍",
-              "ja": "小枝"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000203",
-        "legacy_id": 82000203,
-        "book_id": 820002,
-        "chapter_number": 3,
-        "title": "A Good Wind",
-        "word_count": 22,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/blue-boat/chapters/003.txt",
-          "sha256": "d375edca08db831ac00032687a158da196ddaee969c4ca68eb61e7691fa25840",
-          "bytes": 99
-        },
-        "reading_check": {
-          "question": "What stops the boat?",
-          "choices": [
-            "A leaf",
-            "A stone",
-            "A stick"
-          ],
-          "answer": 1,
-          "evidence": "It stops at a stone.",
-          "vocabulary": {
-            "term": "stone",
-            "meaning": {
-              "en": "a small piece of rock",
-              "zh-CN": "石头",
-              "ja": "石"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820003",
-    "legacy_id": 820003,
-    "title": "Two Busy Boots",
-    "title_i18n": {
-      "en": "Two Busy Boots",
-      "zh-CN": "忙碌的小雨靴",
-      "ja": "ながぐつのいちにち"
-    },
-    "author": "TypeBook",
-    "description": "Listen for the sounds of a wet walk, from the front door to a tiny pond.",
-    "description_i18n": {
-      "en": "Listen for the sounds of a wet walk, from the front door to a tiny pond.",
-      "zh-CN": "从家门口走到小池塘，听雨靴一路发出的声音。",
-      "ja": "玄関から小さな池まで、雨の日の音を聞いてみましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 1,
-      "not_cefr_tested": true
-    },
-    "word_count": 63,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/two-boots/cover.svg",
-      "sha256": "ca80048622ef058d6b5f4e7d02bfa544a59c44e18d8d211d314bd87200fbf9a2",
-      "bytes": 1177
-    },
-    "chapters": [
-      {
-        "id": "chapter:82000301",
-        "legacy_id": 82000301,
-        "book_id": 820003,
-        "chapter_number": 1,
-        "title": "Tap, Tap",
-        "word_count": 19,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/two-boots/chapters/001.txt",
-          "sha256": "37248f7d91b673dd2b98e861fec5c2c9c3a745b703968796c2fabb39e1ca8f37",
-          "bytes": 89
-        },
-        "reading_check": {
-          "question": "Who opens the door?",
-          "choices": [
-            "Dad",
-            "A friend",
-            "A teacher"
-          ],
-          "answer": 0,
-          "evidence": "Dad opens the door.",
-          "vocabulary": {
-            "term": "opens",
-            "meaning": {
-              "en": "moves a door so you can go through",
-              "zh-CN": "打开（门）",
-              "ja": "（ドアを）開ける"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000302",
-        "legacy_id": 82000302,
-        "book_id": 820003,
-        "chapter_number": 2,
-        "title": "Squish",
-        "word_count": 20,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/two-boots/chapters/002.txt",
-          "sha256": "8d8ff1ee0385c2ec502a67e27303dee0d9397c10606f187155a07056e7ca2f88",
-          "bytes": 102
-        },
-        "reading_check": {
-          "question": "Where does a boot get stuck?",
-          "choices": [
-            "On the floor",
-            "In the mud",
-            "In a tree"
-          ],
-          "answer": 1,
-          "evidence": "We walk in the mud.",
-          "vocabulary": {
-            "term": "mud",
-            "meaning": {
-              "en": "soft, wet earth",
-              "zh-CN": "泥，烂泥",
-              "ja": "泥"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000303",
-        "legacy_id": 82000303,
-        "book_id": 820003,
-        "chapter_number": 3,
-        "title": "Hush",
-        "word_count": 24,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/two-boots/chapters/003.txt",
-          "sha256": "d49d37f195e19ee817cb97f4c3a5ed94158cb22210cc8be776ce3b3ea78a3ac7",
-          "bytes": 118
-        },
-        "reading_check": {
-          "question": "Who jumps in first?",
-          "choices": [
-            "Dad",
-            "The child",
-            "The frog"
-          ],
-          "answer": 2,
-          "evidence": "Plop! The frog jumps in.",
-          "vocabulary": {
-            "term": "jumps",
-            "meaning": {
-              "en": "pushes off the ground with its feet",
-              "zh-CN": "跳起来",
-              "ja": "ぴょんと跳ぶ"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820004",
-    "legacy_id": 820004,
-    "title": "A Window for the Moon",
-    "title_i18n": {
-      "en": "A Window for the Moon",
-      "zh-CN": "给月亮开扇窗",
-      "ja": "お月さまのまど"
-    },
-    "author": "TypeBook",
-    "description": "A bedtime game with a paper moon, a box and one sleepy bear.",
-    "description_i18n": {
-      "en": "A bedtime game with a paper moon, a box and one sleepy bear.",
-      "zh-CN": "纸月亮、纸箱和困困的小熊，玩一场睡前游戏。",
-      "ja": "紙のお月さまと箱と眠たいくまの、寝る前の遊びです。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 1,
-      "not_cefr_tested": true
-    },
-    "word_count": 63,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/moon-window/cover.svg",
-      "sha256": "39393356bae98fb298970f5d077639333b0922e791f7e0af782cb0932fe2726f",
-      "bytes": 1337
-    },
-    "chapters": [
-      {
-        "id": "chapter:82000401",
-        "legacy_id": 82000401,
-        "book_id": 820004,
-        "chapter_number": 1,
-        "title": "Bear's Bed",
-        "word_count": 21,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/moon-window/chapters/001.txt",
-          "sha256": "e1c705bb73590dd4a6eb61036ed541a0a7e0851ff14e72f23e66009773175242",
-          "bytes": 84
-        },
-        "reading_check": {
-          "question": "Where is the bed?",
-          "choices": [
-            "In a bag",
-            "In a box",
-            "On a shelf"
-          ],
-          "answer": 1,
-          "evidence": "My bear has a bed in a box.",
-          "vocabulary": {
-            "term": "bear",
-            "meaning": {
-              "en": "a toy that looks like a big furry animal",
-              "zh-CN": "玩具熊",
-              "ja": "ぬいぐるみのクマ"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000402",
-        "legacy_id": 82000402,
-        "book_id": 820004,
-        "chapter_number": 2,
-        "title": "A Round Hole",
-        "word_count": 20,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/moon-window/chapters/002.txt",
-          "sha256": "f7c900959817f243a958d5a5a60b64f3034d333964756c90bb033a5d5540d55c",
-          "bytes": 94
-        },
-        "reading_check": {
-          "question": "What shape is the hole?",
-          "choices": [
-            "Round",
-            "Square",
-            "Long and thin"
-          ],
-          "answer": 0,
-          "evidence": "Mum cuts a round hole in the box.",
-          "vocabulary": {
-            "term": "hole",
-            "meaning": {
-              "en": "an opening you can see through",
-              "zh-CN": "洞，孔",
-              "ja": "穴"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000403",
-        "legacy_id": 82000403,
-        "book_id": 820004,
-        "chapter_number": 3,
-        "title": "Two Moons",
-        "word_count": 22,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/moon-window/chapters/003.txt",
-          "sha256": "9e2293b60ed5afeda15f234dc3593f73ae117c226be81eebdafc120d2a5aecfc",
-          "bytes": 101
-        },
-        "reading_check": {
-          "question": "Where does Bear see his moon?",
-          "choices": [
-            "In a book",
-            "On his pillow",
-            "In his window"
-          ],
-          "answer": 2,
-          "evidence": "Bear sees the moon in his window.",
-          "vocabulary": {
-            "term": "window",
-            "meaning": {
-              "en": "an opening in a wall that lets in light",
-              "zh-CN": "窗户",
-              "ja": "窓"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820005",
-    "legacy_id": 820005,
-    "title": "The Bus on the Rug",
-    "title_i18n": {
-      "en": "The Bus on the Rug",
-      "zh-CN": "地毯上的公交车",
-      "ja": "じゅうたんの上のバス"
-    },
-    "author": "TypeBook",
-    "description": "Count seats and passengers on a very short bus ride.",
-    "description_i18n": {
-      "en": "Count seats and passengers on a very short bus ride.",
-      "zh-CN": "坐上客厅里的小巴士，数一数座位和乘客。",
-      "ja": "リビングのバスで、席と乗客の数を数えましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 1,
-      "not_cefr_tested": true
-    },
-    "word_count": 68,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/little-bus/cover.svg",
-      "sha256": "ff7cd3540c50efa2ffdce62bba7c304e2f275d39875a046fe96a55cd215d5cb9",
-      "bytes": 1370
-    },
-    "chapters": [
-      {
-        "id": "chapter:82000501",
-        "legacy_id": 82000501,
-        "book_id": 820005,
-        "chapter_number": 1,
-        "title": "Three Chairs",
-        "word_count": 24,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/little-bus/chapters/001.txt",
-          "sha256": "a55724ccd463843a1dca9983b8505bb381d57042c889e02c0687a5bdda3c365f",
-          "bytes": 107
-        },
-        "reading_check": {
-          "question": "What does the driver hold?",
-          "choices": [
-            "A book",
-            "A cup",
-            "A plate"
-          ],
-          "answer": 2,
-          "evidence": "I hold a round plate.",
-          "vocabulary": {
-            "term": "plate",
-            "meaning": {
-              "en": "a flat dish for food",
-              "zh-CN": "盘子",
-              "ja": "お皿"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000502",
-        "legacy_id": 82000502,
-        "book_id": 820005,
-        "chapter_number": 2,
-        "title": "Room for One",
-        "word_count": 21,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/little-bus/chapters/002.txt",
-          "sha256": "f397dfd2d05aa31ee181257b6d983f772fa8d91989565adeea9afbfab88300b7",
-          "bytes": 105
-        },
-        "reading_check": {
-          "question": "Who sits behind the driver?",
-          "choices": [
-            "The sister",
-            "Grandpa",
-            "The driver"
-          ],
-          "answer": 0,
-          "evidence": "My sister gets on. She sits behind me.",
-          "vocabulary": {
-            "term": "behind",
-            "meaning": {
-              "en": "at the back of someone or something",
-              "zh-CN": "在……后面",
-              "ja": "〜の後ろに"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000503",
-        "legacy_id": 82000503,
-        "book_id": 820005,
-        "chapter_number": 3,
-        "title": "Next Stop",
-        "word_count": 23,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/little-bus/chapters/003.txt",
-          "sha256": "e6cf162833647e2f7521ce9753b8f3c8878c889a6e5c40f2c8879e1b47fd1f9a",
-          "bytes": 124
-        },
-        "reading_check": {
-          "question": "Where is the bus going?",
-          "choices": [
-            "The park",
-            "The kitchen",
-            "The garden"
-          ],
-          "answer": 1,
-          "evidence": "Next stop, the kitchen.",
-          "vocabulary": {
-            "term": "kitchen",
-            "meaning": {
-              "en": "the room where you cook",
-              "zh-CN": "厨房",
-              "ja": "台所"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820006",
-    "legacy_id": 820006,
-    "title": "The Last Pear",
-    "title_i18n": {
-      "en": "The Last Pear",
-      "zh-CN": "最后一只梨",
-      "ja": "さいごのナシ"
-    },
-    "author": "TypeBook",
-    "description": "Two friends try to reach a pear. Learn the words high, low and half.",
-    "description_i18n": {
-      "en": "Two friends try to reach a pear. Learn the words high, low and half.",
-      "zh-CN": "两个朋友想摘树上的梨，学会说高、低和一半。",
-      "ja": "ふたりでナシをひとつ。高い、低い、半分の言い方を学びます。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 1,
-      "not_cefr_tested": true
-    },
-    "word_count": 66,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/pear-tree/cover.svg",
-      "sha256": "143f75111c025fc14e27d77b577a0ff8ffccc0dac298ed92954671bd8ec0b276",
-      "bytes": 1308
-    },
-    "chapters": [
-      {
-        "id": "chapter:82000601",
-        "legacy_id": 82000601,
-        "book_id": 820006,
-        "chapter_number": 1,
-        "title": "Too High",
-        "word_count": 22,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/pear-tree/chapters/001.txt",
-          "sha256": "d20abda2cf3bba98b78acd081c877c1462a1eff4af3fa7ffee0d3f979c6fbd3d",
-          "bytes": 105
-        },
-        "reading_check": {
-          "question": "What do the fingers touch?",
-          "choices": [
-            "A leaf",
-            "The pear",
-            "The ground"
-          ],
-          "answer": 0,
-          "evidence": "My fingers touch a leaf.",
-          "vocabulary": {
-            "term": "fingers",
-            "meaning": {
-              "en": "the parts of your hand you use to pick things up",
-              "zh-CN": "手指",
-              "ja": "手の指"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000602",
-        "legacy_id": 82000602,
-        "book_id": 820006,
-        "chapter_number": 2,
-        "title": "Down Low",
-        "word_count": 23,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/pear-tree/chapters/002.txt",
-          "sha256": "446550bd914f49b426bd34d9b8b78c2635f4639b1d1a8241b47a7f0605310b77",
-          "bytes": 112
-        },
-        "reading_check": {
-          "question": "What makes the branch bend?",
-          "choices": [
-            "A ball",
-            "Max",
-            "A bird"
-          ],
-          "answer": 2,
-          "evidence": "A bird lands on the branch.",
-          "vocabulary": {
-            "term": "branch",
-            "meaning": {
-              "en": "a part of a tree that grows out to the side",
-              "zh-CN": "树枝",
-              "ja": "木の枝"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000603",
-        "legacy_id": 82000603,
-        "book_id": 820006,
-        "chapter_number": 3,
-        "title": "Two Smiles",
-        "word_count": 21,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/pear-tree/chapters/003.txt",
-          "sha256": "e19acaf68cea4876a65f684e09f42020c14e31d1a22e1a827450c5f67cd7465f",
-          "bytes": 96
-        },
-        "reading_check": {
-          "question": "How do the friends share the pear?",
-          "choices": [
-            "One takes it all",
-            "Each gets half",
-            "They give it away"
-          ],
-          "answer": 1,
-          "evidence": "One half for Max. One half for me.",
-          "vocabulary": {
-            "term": "half",
-            "meaning": {
-              "en": "one of two equal parts",
-              "zh-CN": "一半",
-              "ja": "半分"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820007",
-    "legacy_id": 820007,
-    "title": "The Seed Post Office",
-    "title_i18n": {
-      "en": "The Seed Post Office",
-      "zh-CN": "种子邮局",
-      "ja": "たねの郵便局"
-    },
-    "author": "TypeBook",
-    "description": "A puzzling letter grows into a reply. Follow the steps from planting to harvest.",
-    "description_i18n": {
-      "en": "A puzzling letter grows into a reply. Follow the steps from planting to harvest.",
-      "zh-CN": "一封奇怪的信竟然长出了回信，跟着阿米从播种走到收获。",
-      "ja": "ふしぎな手紙から返事が育ちます。種まきから収穫までを追ってみましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 2,
-      "not_cefr_tested": true
-    },
-    "word_count": 145,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/seed-post/cover.svg",
-      "sha256": "41c4a404e84ba13af163aba1e38b69eba66e54ea6396cf0d310ddb9b83af2432",
-      "bytes": 1178
-    },
-    "chapters": [
-      {
-        "id": "chapter:82000701",
-        "legacy_id": 82000701,
-        "book_id": 820007,
-        "chapter_number": 1,
-        "title": "A Letter That Rattles",
-        "word_count": 46,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/seed-post/chapters/001.txt",
-          "sha256": "43b39c50da17401260aef6ef68cba53c24dd7197f66bf30907cdce73a91e3f48",
-          "bytes": 239
-        },
-        "reading_check": {
-          "question": "What makes the letter rattle?",
-          "choices": [
-            "A little bell",
-            "A dry bean",
-            "Some coins"
-          ],
-          "answer": 1,
-          "evidence": "Inside is a dry brown bean and a note.",
-          "vocabulary": {
-            "term": "bean",
-            "meaning": {
-              "en": "a seed that can grow into a new plant",
-              "zh-CN": "豆子",
-              "ja": "豆"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000702",
-        "legacy_id": 82000702,
-        "book_id": 820007,
-        "chapter_number": 2,
-        "title": "A Slow Reply",
-        "word_count": 48,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/seed-post/chapters/002.txt",
-          "sha256": "416e262da93da7365d248a46a818062b4feed0f30330e87f03b92b7e16bd6a67",
-          "bytes": 240
-        },
-        "reading_check": {
-          "question": "When does Ami first see green?",
-          "choices": [
-            "On Monday",
-            "On Friday",
-            "On Tuesday"
-          ],
-          "answer": 2,
-          "evidence": "On Tuesday she sees a green hook.",
-          "vocabulary": {
-            "term": "hook",
-            "meaning": {
-              "en": "a shape that bends like the letter J",
-              "zh-CN": "弯钩，这里指豆芽弯弯的样子",
-              "ja": "かぎの形。ここでは曲がった芽のこと"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000703",
-        "legacy_id": 82000703,
-        "book_id": 820007,
-        "chapter_number": 3,
-        "title": "Return Post",
-        "word_count": 51,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/seed-post/chapters/003.txt",
-          "sha256": "7327072f0735204c9ca42390cd930a8fc86906f1d7bee4d516a6344c076b1bd7",
-          "bytes": 249
-        },
-        "reading_check": {
-          "question": "How many beans does Ami send back?",
-          "choices": [
-            "Five",
-            "One",
-            "Six"
-          ],
-          "answer": 0,
-          "evidence": "She keeps one and puts five in a letter.",
-          "vocabulary": {
-            "term": "letter",
-            "meaning": {
-              "en": "a message you write and send to someone",
-              "zh-CN": "信，信件",
-              "ja": "手紙"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820008",
-    "legacy_id": 820008,
-    "title": "Who Took the Ding?",
-    "title_i18n": {
-      "en": "Who Took the Ding?",
-      "zh-CN": "谁拿走了叮当声？",
-      "ja": "チリンはどこへ？"
-    },
-    "author": "TypeBook",
-    "description": "A bicycle bell goes quiet. Follow the clues and name the tools in the garage.",
-    "description_i18n": {
-      "en": "A bicycle bell goes quiet. Follow the clues and name the tools in the garage.",
-      "zh-CN": "自行车铃不响了，跟着线索找原因，认识车库里的工具。",
-      "ja": "自転車のベルが鳴りません。手がかりを追いながら、ガレージの道具を覚えます。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 2,
-      "not_cefr_tested": true
-    },
-    "word_count": 145,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/lost-sound/cover.svg",
-      "sha256": "a0ce196a3be71d6a139b186c4e0627bdd43d10b70367d150e2775231b8d0d95c",
-      "bytes": 1326
-    },
-    "chapters": [
-      {
-        "id": "chapter:82000801",
-        "legacy_id": 82000801,
-        "book_id": 820008,
-        "chapter_number": 1,
-        "title": "A Quiet Ride",
-        "word_count": 47,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/lost-sound/chapters/001.txt",
-          "sha256": "16a7037f837777ab2a792a0c72958f4c3a334d5291baa435b9967a52e607565b",
-          "bytes": 244
-        },
-        "reading_check": {
-          "question": "What does the bell sound like today?",
-          "choices": [
-            "Click, click",
-            "Ding, ding",
-            "Tap, tap"
-          ],
-          "answer": 0,
-          "evidence": "Click, click.",
-          "vocabulary": {
-            "term": "click",
-            "meaning": {
-              "en": "a short, sharp sound a small part can make",
-              "zh-CN": "咔哒声",
-              "ja": "カチッという音"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000802",
-        "legacy_id": 82000802,
-        "book_id": 820008,
-        "chapter_number": 2,
-        "title": "In the Bell",
-        "word_count": 49,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/lost-sound/chapters/002.txt",
-          "sha256": "d4a4d5c26eb9d680efe282eb7637e72a3fb644ad1797974019c83a5d31cb6f8f",
-          "bytes": 262
-        },
-        "reading_check": {
-          "question": "Where did the string come from?",
-          "choices": [
-            "Dad's chair",
-            "A school bag",
-            "A parade ribbon"
-          ],
-          "answer": 2,
-          "evidence": "Yesterday he tied a blue ribbon to his bike for the school parade.",
-          "vocabulary": {
-            "term": "parade",
-            "meaning": {
-              "en": "a line of people moving together in a celebration",
-              "zh-CN": "庆祝游行",
-              "ja": "お祝いの行進"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000803",
-        "legacy_id": 82000803,
-        "book_id": 820008,
-        "chapter_number": 3,
-        "title": "The Right Answer",
-        "word_count": 49,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/lost-sound/chapters/003.txt",
-          "sha256": "99fb47f45a534ec7e75aca93d9c1ee99077c0f52709d95db9f91860a34ee74dc",
-          "bytes": 251
-        },
-        "reading_check": {
-          "question": "What does Mo's brother use to answer?",
-          "choices": [
-            "A second bicycle",
-            "A spoon and a glass",
-            "A pair of shoes"
-          ],
-          "answer": 1,
-          "evidence": "His brother has a spoon and a glass.",
-          "vocabulary": {
-            "term": "glass",
-            "meaning": {
-              "en": "a clear cup for drinking",
-              "zh-CN": "玻璃杯",
-              "ja": "ガラスのコップ"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820009",
-    "legacy_id": 820009,
-    "title": "Owl's Early Breakfast",
-    "title_i18n": {
-      "en": "Owl's Early Breakfast",
-      "zh-CN": "猫头鹰的早饭",
-      "ja": "フクロウの朝ごはん"
-    },
-    "author": "TypeBook",
-    "description": "Does breakfast have to happen in the morning? Tell time with Owl and Hen.",
-    "description_i18n": {
-      "en": "Does breakfast have to happen in the morning? Tell time with Owl and Hen.",
-      "zh-CN": "早饭一定要在早上吃吗？跟猫头鹰和母鸡一起学时间。",
-      "ja": "朝ごはんは朝に食べるもの？フクロウとめんどりの時計を見てみましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 2,
-      "not_cefr_tested": true
-    },
-    "word_count": 140,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/owl-hours/cover.svg",
-      "sha256": "1cd91bc14343dd4c36b3af46d289f64681a845c0a9edd3aed5bff75566a760e9",
-      "bytes": 1329
-    },
-    "chapters": [
-      {
-        "id": "chapter:82000901",
-        "legacy_id": 82000901,
-        "book_id": 820009,
-        "chapter_number": 1,
-        "title": "An Invitation",
-        "word_count": 46,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/owl-hours/chapters/001.txt",
-          "sha256": "78916a54dbc42760f895ba6a2c0634361d704a90135a88b7eedf32f548647716",
-          "bytes": 231
-        },
-        "reading_check": {
-          "question": "What does Hen make for breakfast?",
-          "choices": [
-            "Hot soup",
-            "Fresh bread",
-            "Corn cakes"
-          ],
-          "answer": 2,
-          "evidence": "I will make hot corn cakes.",
-          "vocabulary": {
-            "term": "corn",
-            "meaning": {
-              "en": "a plant with rows of sweet yellow seeds",
-              "zh-CN": "玉米",
-              "ja": "トウモロコシ"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000902",
-        "legacy_id": 82000902,
-        "book_id": 820009,
-        "chapter_number": 2,
-        "title": "A Knock at Six",
-        "word_count": 47,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/owl-hours/chapters/002.txt",
-          "sha256": "9bd9a4fa8d6d8966d0e1f960f332e01a600a039d7fd8742aea914779d0c19637",
-          "bytes": 229
-        },
-        "reading_check": {
-          "question": "Why does Owl say good morning?",
-          "choices": [
-            "He has just woken up",
-            "He is going to bed",
-            "He has no watch"
-          ],
-          "answer": 0,
-          "evidence": "I just woke up.",
-          "vocabulary": {
-            "term": "woke up",
-            "meaning": {
-              "en": "stopped sleeping",
-              "zh-CN": "醒来了，是 wake up 的过去式",
-              "ja": "目を覚ました。wake up の過去形"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82000903",
-        "legacy_id": 82000903,
-        "book_id": 820009,
-        "chapter_number": 3,
-        "title": "One Table",
-        "word_count": 47,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/owl-hours/chapters/003.txt",
-          "sha256": "8fdb515cd06b8ff610252894c042cbca065487910b19811660ac4ad3a50557e2",
-          "bytes": 248
-        },
-        "reading_check": {
-          "question": "When will they meet next week?",
-          "choices": [
-            "At noon",
-            "At six in the morning",
-            "At six in the evening"
-          ],
-          "answer": 1,
-          "evidence": "Six in the morning.",
-          "vocabulary": {
-            "term": "morning",
-            "meaning": {
-              "en": "the early part of the day, before noon",
-              "zh-CN": "早晨，上午",
-              "ja": "朝、午前中"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820010",
-    "legacy_id": 820010,
-    "title": "The Button Club",
-    "title_i18n": {
-      "en": "The Button Club",
-      "zh-CN": "纽扣俱乐部",
-      "ja": "ボタン・クラブ"
-    },
-    "author": "TypeBook",
-    "description": "Three children sort a tin of buttons and discover an unusual way to play. Compare size, color and sound.",
-    "description_i18n": {
-      "en": "Three children sort a tin of buttons and discover an unusual way to play. Compare size, color and sound.",
-      "zh-CN": "三个孩子给纽扣分类，却发明了一种新玩法。练习比较大小、颜色和声音。",
-      "ja": "三人でボタンを分けているうちに、新しい遊びを思いつきます。大きさや色、音を比べます。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 2,
-      "not_cefr_tested": true
-    },
-    "word_count": 149,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/button-club/cover.svg",
-      "sha256": "103b9a559ac749daec49762c5634cc1fa1390690ab82f78f5bf88af9529b9c92",
-      "bytes": 1604
-    },
-    "chapters": [
-      {
-        "id": "chapter:82001001",
-        "legacy_id": 82001001,
-        "book_id": 820010,
-        "chapter_number": 1,
-        "title": "The Red Tin",
-        "word_count": 51,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/button-club/chapters/001.txt",
-          "sha256": "b126baac040a7149dade2a7ee8a434687ab1856b3e1fb47095a8a2bdb296d61f",
-          "bytes": 253
-        },
-        "reading_check": {
-          "question": "Where do the children meet?",
-          "choices": [
-            "In the garden",
-            "Under the stairs",
-            "On the roof"
-          ],
-          "answer": 1,
-          "evidence": "On rainy days, Nell, Kit and Bo meet under the stairs.",
-          "vocabulary": {
-            "term": "stairs",
-            "meaning": {
-              "en": "a set of steps that take you up or down",
-              "zh-CN": "楼梯",
-              "ja": "階段"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001002",
-        "legacy_id": 82001002,
-        "book_id": 820010,
-        "chapter_number": 2,
-        "title": "Stripes",
-        "word_count": 50,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/button-club/chapters/002.txt",
-          "sha256": "7b8e4acd8f418d5d80077a145a312646bbc9e170aa95dd2769347ed27e3c2b47",
-          "bytes": 244
-        },
-        "reading_check": {
-          "question": "Why is the last button hard to sort?",
-          "choices": [
-            "It has two colors",
-            "It is too heavy",
-            "It has no holes"
-          ],
-          "answer": 0,
-          "evidence": "That works until Bo finds a button with red and green stripes.",
-          "vocabulary": {
-            "term": "stripes",
-            "meaning": {
-              "en": "long, narrow bands of color",
-              "zh-CN": "条纹",
-              "ja": "しま模様"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001003",
-        "legacy_id": 82001003,
-        "book_id": 820010,
-        "chapter_number": 3,
-        "title": "A Rain Band",
-        "word_count": 48,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/button-club/chapters/003.txt",
-          "sha256": "747b2e017211b11ec526744e75d41d053b96405e82209a281acda59ec31f44ae",
-          "bytes": 239
-        },
-        "reading_check": {
-          "question": "How do they sort the buttons in the end?",
-          "choices": [
-            "By size",
-            "By color",
-            "By sound"
-          ],
-          "answer": 2,
-          "evidence": "One goes clop, one goes ting, and one goes shhh when Kit shakes it in a paper cup.",
-          "vocabulary": {
-            "term": "shakes",
-            "meaning": {
-              "en": "moves something quickly back and forth",
-              "zh-CN": "摇动",
-              "ja": "振る"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820011",
-    "legacy_id": 820011,
-    "title": "A Line at the Bakery",
-    "title_i18n": {
-      "en": "A Line at the Bakery",
-      "zh-CN": "面包店门前的队伍",
-      "ja": "パン屋さんの行列"
-    },
-    "author": "TypeBook",
-    "description": "A curious queue forms before the bakery opens. Practice asking for things politely.",
-    "description_i18n": {
-      "en": "A curious queue forms before the bakery opens. Practice asking for things politely.",
-      "zh-CN": "面包店还没开门，外面就排起了奇怪的队伍。学会礼貌地提出请求。",
-      "ja": "開店前のパン屋さんに不思議な行列ができます。ていねいな頼み方を練習します。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 2,
-      "not_cefr_tested": true
-    },
-    "word_count": 146,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/bakery-line/cover.svg",
-      "sha256": "c2559d1b3deae02f6369749cf91820c74d0f8ff711ea1cd55da7cb47af47c392",
-      "bytes": 1292
-    },
-    "chapters": [
-      {
-        "id": "chapter:82001101",
-        "legacy_id": 82001101,
-        "book_id": 820011,
-        "chapter_number": 1,
-        "title": "First in Line",
-        "word_count": 49,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/bakery-line/chapters/001.txt",
-          "sha256": "4beb07985cf5363999fbc4654bf3063e6b98b0e1f94d072ce543a27e5b09fb6a",
-          "bytes": 258
-        },
-        "reading_check": {
-          "question": "What does the girl ask for?",
-          "choices": [
-            "Yesterday's bread",
-            "A blue cap",
-            "Warm rolls"
-          ],
-          "answer": 0,
-          "evidence": "May I have yesterday's bread, please?",
-          "vocabulary": {
-            "term": "bread",
-            "meaning": {
-              "en": "food made by baking dough",
-              "zh-CN": "面包",
-              "ja": "パン"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001102",
-        "legacy_id": 82001102,
-        "book_id": 820011,
-        "chapter_number": 2,
-        "title": "More Baskets",
-        "word_count": 46,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/bakery-line/chapters/002.txt",
-          "sha256": "6c346209efe4c558c41e807cdc0db09f7d3450fb714d0977f0cd4c96b2e06023",
-          "bytes": 238
-        },
-        "reading_check": {
-          "question": "Where does the woman work?",
-          "choices": [
-            "At a school",
-            "At the soup kitchen",
-            "On a farm"
-          ],
-          "answer": 1,
-          "evidence": "She runs the soup kitchen next door.",
-          "vocabulary": {
-            "term": "next door",
-            "meaning": {
-              "en": "in the building right beside this one",
-              "zh-CN": "在隔壁",
-              "ja": "すぐ隣に"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001103",
-        "legacy_id": 82001103,
-        "book_id": 820011,
-        "chapter_number": 3,
-        "title": "Crunch",
-        "word_count": 51,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/bakery-line/chapters/003.txt",
-          "sha256": "47a0dfd01f69acc44d9ca71ca53ee4f0bce0ca13d1b9fc934e3f9ff7cb5a394a",
-          "bytes": 268
-        },
-        "reading_check": {
-          "question": "How does the bread get crunchy?",
-          "choices": [
-            "It sits in the sun",
-            "It goes in the soup",
-            "Mr. Park toasts it"
-          ],
-          "answer": 2,
-          "evidence": "Mr. Park adds a little oil and toasts the pieces in his oven.",
-          "vocabulary": {
-            "term": "oven",
-            "meaning": {
-              "en": "the hot part of a kitchen used for baking",
-              "zh-CN": "烤箱",
-              "ja": "オーブン"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820012",
-    "legacy_id": 820012,
-    "title": "A Kite for Two",
-    "title_i18n": {
-      "en": "A Kite for Two",
-      "zh-CN": "两个人的风筝",
-      "ja": "ふたりのたこ"
-    },
-    "author": "TypeBook",
-    "description": "A windy day, a paper kite and two neighbors on opposite sides of a fence. Learn directions and requests.",
-    "description_i18n": {
-      "en": "A windy day, a paper kite and two neighbors on opposite sides of a fence. Learn directions and requests.",
-      "zh-CN": "大风天，一只纸风筝搭起了邻居间的友谊。练习方向和请求。",
-      "ja": "風の強い日、塀をはさんだふたりがたこで出会います。方向やお願いの表現を学びます。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 2,
-      "not_cefr_tested": true
-    },
-    "word_count": 149,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/kite-mail/cover.svg",
-      "sha256": "da670b0d1a227a2ca2473e00f823a88bcf763d8f43b93e790a0db06b97d096bf",
-      "bytes": 1294
-    },
-    "chapters": [
-      {
-        "id": "chapter:82001201",
-        "legacy_id": 82001201,
-        "book_id": 820012,
-        "chapter_number": 1,
-        "title": "Over the Fence",
-        "word_count": 45,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/kite-mail/chapters/001.txt",
-          "sha256": "604a1be504b14b1b787ebd284f6a2d7a0ded0b68f2184a8e433326e2e8972480",
-          "bytes": 231
-        },
-        "reading_check": {
-          "question": "What takes the kite over the fence?",
-          "choices": [
-            "A bird",
-            "A child",
-            "A gust of wind"
-          ],
-          "answer": 2,
-          "evidence": "A sudden gust takes it over the fence.",
-          "vocabulary": {
-            "term": "gust",
-            "meaning": {
-              "en": "a sudden, strong rush of wind",
-              "zh-CN": "一阵强风",
-              "ja": "急に吹く強い風"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001202",
-        "legacy_id": 82001202,
-        "book_id": 820012,
-        "chapter_number": 2,
-        "title": "Left or Right",
-        "word_count": 53,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/kite-mail/chapters/002.txt",
-          "sha256": "e95776acd1a06bca5b599b55e7f91f6c21793ef1423c817edccfdd7d276266bb",
-          "bytes": 258
-        },
-        "reading_check": {
-          "question": "Which way does Lina walk?",
-          "choices": [
-            "Toward the apple tree",
-            "Toward the gate",
-            "Away from the tree"
-          ],
-          "answer": 0,
-          "evidence": "Walk toward the apple tree.",
-          "vocabulary": {
-            "term": "toward",
-            "meaning": {
-              "en": "in the direction of something",
-              "zh-CN": "朝着，向着",
-              "ja": "〜のほうへ"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001203",
-        "legacy_id": 82001203,
-        "book_id": 820012,
-        "chapter_number": 3,
-        "title": "A New Eye",
-        "word_count": 51,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/kite-mail/chapters/003.txt",
-          "sha256": "ff1aef4f1ca449f63edc3ebe327e6ff065c4f8af0746d240b8095af4a560c7f6",
-          "bytes": 236
-        },
-        "reading_check": {
-          "question": "Who holds the reel this time?",
-          "choices": [
-            "Lina",
-            "Sam",
-            "Both children"
-          ],
-          "answer": 1,
-          "evidence": "Lina gives him the reel.",
-          "vocabulary": {
-            "term": "reel",
-            "meaning": {
-              "en": "a wheel to wind kite string around",
-              "zh-CN": "风筝线轮",
-              "ja": "たこ糸を巻く糸巻き"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820013",
-    "legacy_id": 820013,
-    "title": "The Bell in the Fog",
-    "title_i18n": {
-      "en": "The Bell in the Fog",
-      "zh-CN": "雾中的铃声",
-      "ja": "霧の中のベル"
-    },
-    "author": "TypeBook",
-    "description": "A ferry is late, and a familiar sound comes from the wrong direction. Use clues to follow the mystery.",
-    "description_i18n": {
-      "en": "A ferry is late, and a familiar sound comes from the wrong direction. Use clues to follow the mystery.",
-      "zh-CN": "渡船迟到了，熟悉的铃声却从另一个方向传来。跟着声音寻找线索。",
-      "ja": "遅れている船のベルが思わぬ方角から聞こえます。音を手がかりに謎を解きましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 3,
-      "not_cefr_tested": true
-    },
-    "word_count": 267,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/fog-bell/cover.svg",
-      "sha256": "b3e5b7efc8160b8859f85ad51ec42ca3eb8a87f357fa5fca1cf0c5498be8de9a",
-      "bytes": 1337
-    },
-    "chapters": [
-      {
-        "id": "chapter:82001301",
-        "legacy_id": 82001301,
-        "book_id": 820013,
-        "chapter_number": 1,
-        "title": "An Empty Pier",
-        "word_count": 88,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/fog-bell/chapters/001.txt",
-          "sha256": "0ac3cc19dbf6373d591498b1f68759308884516be5a6b71d3788beadd089dfa9",
-          "bytes": 446
-        },
-        "reading_check": {
-          "question": "Why was the first ferry delayed?",
-          "choices": [
-            "The tickets ran out",
-            "There was thick fog",
-            "The pier was broken"
-          ],
-          "answer": 1,
-          "evidence": "A sign on the window said the first ferry would leave when the fog cleared.",
-          "vocabulary": {
-            "term": "ferry",
-            "meaning": {
-              "en": "a boat that carries people across water",
-              "zh-CN": "渡船",
-              "ja": "渡し船、フェリー"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001302",
-        "legacy_id": 82001302,
-        "book_id": 820013,
-        "chapter_number": 2,
-        "title": "Behind the Window",
-        "word_count": 87,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/fog-bell/chapters/002.txt",
-          "sha256": "40677b074d0ca9b6061180986a8bd3ad78b6a3b6d3f20c3eb40d5193fc7eef75",
-          "bytes": 469
-        },
-        "reading_check": {
-          "question": "Which clue points toward the pie shop?",
-          "choices": [
-            "The smell of apples",
-            "The color of a ticket",
-            "The number of suitcases"
-          ],
-          "answer": 0,
-          "evidence": "This time a warm smell of apples came in with the sound.",
-          "vocabulary": {
-            "term": "smell",
-            "meaning": {
-              "en": "something you notice with your nose",
-              "zh-CN": "气味",
-              "ja": "におい"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001303",
-        "legacy_id": 82001303,
-        "book_id": 820013,
-        "chapter_number": 3,
-        "title": "A Stamp for the Baker",
-        "word_count": 92,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/fog-bell/chapters/003.txt",
-          "sha256": "0ca0a7e4f0c97ab34f8058db77b240af7ac033f982aac7ee0e6e4389dfdf5c3e",
-          "bytes": 459
-        },
-        "reading_check": {
-          "question": "What actually made the two rings?",
-          "choices": [
-            "A bicycle bell",
-            "The ferry",
-            "A kitchen timer"
-          ],
-          "answer": 2,
-          "evidence": "On a shelf above him sat a shiny new timer.",
-          "vocabulary": {
-            "term": "timer",
-            "meaning": {
-              "en": "a clock that tells you when a set time is up",
-              "zh-CN": "计时器",
-              "ja": "タイマー"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820014",
-    "legacy_id": 820014,
-    "title": "A Shadow with Ears",
-    "title_i18n": {
-      "en": "A Shadow with Ears",
-      "zh-CN": "长耳朵的影子",
-      "ja": "耳のあるかげ"
-    },
-    "author": "TypeBook",
-    "description": "A shadow play goes wrong just before opening night. Follow a small experiment with light and distance.",
-    "description_i18n": {
-      "en": "A shadow play goes wrong just before opening night. Follow a small experiment with light and distance.",
-      "zh-CN": "皮影戏开场前出了岔子。跟着小演员试一试光和距离的关系。",
-      "ja": "影絵の本番直前に問題が起きました。光と距離の小さな実験を追いましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 3,
-      "not_cefr_tested": true
-    },
-    "word_count": 266,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/shadow-show/cover.svg",
-      "sha256": "0621d4f132e15ada38966eb5dfd03033f6b9a018ae0734c4c2fd74f24e133bed",
-      "bytes": 1157
-    },
-    "chapters": [
-      {
-        "id": "chapter:82001401",
-        "legacy_id": 82001401,
-        "book_id": 820014,
-        "chapter_number": 1,
-        "title": "The Smallest Part",
-        "word_count": 90,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/shadow-show/chapters/001.txt",
-          "sha256": "4ca4d49550d9b5844b1d5d5dae5c74bd82631f512193ce47bef956c2ee70af33",
-          "bytes": 454
-        },
-        "reading_check": {
-          "question": "Why can't the teacher spot the rabbit?",
-          "choices": [
-            "Its shadow is tiny",
-            "The lamp is off",
-            "The rabbit is torn"
-          ],
-          "answer": 0,
-          "evidence": "The rabbit was smaller than a leaf.",
-          "vocabulary": {
-            "term": "leaf",
-            "meaning": {
-              "en": "one of the flat, usually green parts of a plant",
-              "zh-CN": "叶子",
-              "ja": "葉っぱ"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001402",
-        "legacy_id": 82001402,
-        "book_id": 820014,
-        "chapter_number": 2,
-        "title": "Too Much Rabbit",
-        "word_count": 85,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/shadow-show/chapters/002.txt",
-          "sha256": "12e435af8677bfa3e0b69aac5213bbac8ee33ef56bc866be50466067ad54b054",
-          "bytes": 447
-        },
-        "reading_check": {
-          "question": "Which move made the shadow smaller?",
-          "choices": [
-            "Bending the ears",
-            "Walking toward the lamp",
-            "Walking toward the sheet"
-          ],
-          "answer": 2,
-          "evidence": "She took one step toward the sheet. The ears got smaller.",
-          "vocabulary": {
-            "term": "sheet",
-            "meaning": {
-              "en": "a large, thin piece of cloth",
-              "zh-CN": "一大块布，这里用作幕布",
-              "ja": "ここではスクリーンにした大きな布"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001403",
-        "legacy_id": 82001403,
-        "book_id": 820014,
-        "chapter_number": 3,
-        "title": "Two Chalk Marks",
-        "word_count": 91,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/shadow-show/chapters/003.txt",
-          "sha256": "00d5b3143953d51d36bf1d2f4db56ba7fe99c4268005039ce5271f8e56ffad34",
-          "bytes": 483
-        },
-        "reading_check": {
-          "question": "What are the two marks for?",
-          "choices": [
-            "To show the fox where to run",
-            "To help Bea change the rabbit's size",
-            "To hold the sheet in place"
-          ],
-          "answer": 1,
-          "evidence": "One marked the spot for an ordinary rabbit. The other was much closer to the lamp.",
-          "vocabulary": {
-            "term": "ordinary",
-            "meaning": {
-              "en": "usual, with nothing special about it",
-              "zh-CN": "普通的，平常的",
-              "ja": "ふつうの"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820015",
-    "legacy_id": 820015,
-    "title": "The Rain Map",
-    "title_i18n": {
-      "en": "The Rain Map",
-      "zh-CN": "雨水地图",
-      "ja": "雨の地図"
-    },
-    "author": "TypeBook",
-    "description": "A shortcut leaves a trail of wet socks. Read a map that changes every time it rains.",
-    "description_i18n": {
-      "en": "A shortcut leaves a trail of wet socks. Read a map that changes every time it rains.",
-      "zh-CN": "抄近路上学总会弄湿袜子。读一张下雨就会变化的地图。",
-      "ja": "近道を通るとぬれてしまうくつした。雨のたびに変わる地図を読んでみましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 3,
-      "not_cefr_tested": true
-    },
-    "word_count": 267,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/rain-map/cover.svg",
-      "sha256": "228b89a6945ffa1efbe1869baa4c561736fb871cfac325bcd0cdb4559bcd6944",
-      "bytes": 1242
-    },
-    "chapters": [
-      {
-        "id": "chapter:82001501",
-        "legacy_id": 82001501,
-        "book_id": 820015,
-        "chapter_number": 1,
-        "title": "An Island at the Gate",
-        "word_count": 89,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/rain-map/chapters/001.txt",
-          "sha256": "0890d8b72abb8ea87d0b694888dbec1383f59022344e899a7a2f862ad8f8f5bc",
-          "bytes": 444
-        },
-        "reading_check": {
-          "question": "Which route goes through the green gate?",
-          "choices": [
-            "The library route",
-            "Both routes",
-            "The shortcut"
-          ],
-          "answer": 2,
-          "evidence": "The short way went straight across the park to a green gate.",
-          "vocabulary": {
-            "term": "straight",
-            "meaning": {
-              "en": "without turning to either side",
-              "zh-CN": "径直地",
-              "ja": "まっすぐに"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001502",
-        "legacy_id": 82001502,
-        "book_id": 820015,
-        "chapter_number": 2,
-        "title": "Blue Pencil",
-        "word_count": 85,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/rain-map/chapters/002.txt",
-          "sha256": "f05b19cfc7c8df0e204becc63e8a069424e9c0877d254097baf639f3cfc433bc",
-          "bytes": 431
-        },
-        "reading_check": {
-          "question": "Why does Em add times to the map?",
-          "choices": [
-            "The puddles change during the day",
-            "The school has a new clock",
-            "The library closes at lunch"
-          ],
-          "answer": 0,
-          "evidence": "Half the blue patches on their map were gone.",
-          "vocabulary": {
-            "term": "patches",
-            "meaning": {
-              "en": "small areas that look different from what is around them",
-              "zh-CN": "（地图上）一小块一小块的色斑",
-              "ja": "周りと色が違う部分、ここでは地図の色のついたところ"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001503",
-        "legacy_id": 82001503,
-        "book_id": 820015,
-        "chapter_number": 3,
-        "title": "A Useful Mistake",
-        "word_count": 93,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/rain-map/chapters/003.txt",
-          "sha256": "26de92bf003605fb3d8e048864a6c2da2fc205607295ee8be78d4cef58dff6d3",
-          "bytes": 473
-        },
-        "reading_check": {
-          "question": "What explains the puddle that stayed on sunny days?",
-          "choices": [
-            "A deep hole",
-            "A leaking pipe",
-            "A garden hose"
-          ],
-          "answer": 1,
-          "evidence": "He found a leaking pipe beside the swings.",
-          "vocabulary": {
-            "term": "leaking",
-            "meaning": {
-              "en": "letting water out through a hole or crack",
-              "zh-CN": "漏水的",
-              "ja": "水が漏れている"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820016",
-    "legacy_id": 820016,
-    "title": "The Third Chair",
-    "title_i18n": {
-      "en": "The Third Chair",
-      "zh-CN": "第三把椅子",
-      "ja": "三つ目のいす"
-    },
-    "author": "TypeBook",
-    "description": "A new player joins a noisy duet without playing a single note. Notice how the musicians listen to each other.",
-    "description_i18n": {
-      "en": "A new player joins a noisy duet without playing a single note. Notice how the musicians listen to each other.",
-      "zh-CN": "两人合奏多了一位不发声的伙伴。留心小乐手们怎样学会互相倾听。",
-      "ja": "にぎやかな二重奏に、音を出さない仲間が加わります。お互いの音の聞き方に注目しましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 3,
-      "not_cefr_tested": true
-    },
-    "word_count": 268,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/third-chair/cover.svg",
-      "sha256": "bf8c17d29fe2cdafee90db50934fe7509267e15c95c7ec7fe3076d3bb3befe64",
-      "bytes": 1292
-    },
-    "chapters": [
-      {
-        "id": "chapter:82001601",
-        "legacy_id": 82001601,
-        "book_id": 820016,
-        "chapter_number": 1,
-        "title": "A Race to the End",
-        "word_count": 89,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/third-chair/chapters/001.txt",
-          "sha256": "6e7028a029e49cd13ab3d214fdf196371443be3f2ef3f75d4d306fc724d24543",
-          "bytes": 466
-        },
-        "reading_check": {
-          "question": "How does the narrator know Jay is ahead?",
-          "choices": [
-            "He stops playing",
-            "He turns the page early",
-            "He counts to four"
-          ],
-          "answer": 1,
-          "evidence": "We began together, but halfway through the tune I heard Jay turn the page.",
-          "vocabulary": {
-            "term": "halfway",
-            "meaning": {
-              "en": "in the middle, between the start and the end",
-              "zh-CN": "在中途，到一半时",
-              "ja": "途中で、半分まで来たところで"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001602",
-        "legacy_id": 82001602,
-        "book_id": 820016,
-        "chapter_number": 2,
-        "title": "A Silent Job",
-        "word_count": 88,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/third-chair/chapters/002.txt",
-          "sha256": "3e9cc8fb0cf097850c5c947b81d575c9613e6b0df470d5759560c28719f139d7",
-          "bytes": 453
-        },
-        "reading_check": {
-          "question": "Why do the musicians speed up?",
-          "choices": [
-            "The music gets louder",
-            "Jay turns another page",
-            "Nora waves the spoon faster"
-          ],
-          "answer": 2,
-          "evidence": "She waved the spoon wildly, and both of us played faster and faster.",
-          "vocabulary": {
-            "term": "wildly",
-            "meaning": {
-              "en": "with big, quick movements that are hard to control",
-              "zh-CN": "大幅度地，猛烈地",
-              "ja": "勢いよく、大きく"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001603",
-        "legacy_id": 82001603,
-        "book_id": 820016,
-        "chapter_number": 3,
-        "title": "Before the First Note",
-        "word_count": 91,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/third-chair/chapters/003.txt",
-          "sha256": "ed4054e61ddb01f9f3141b75a19661e91f03735c32c26d09fb14ecf1d0fc58b6",
-          "bytes": 478
-        },
-        "reading_check": {
-          "question": "What changes before they start playing?",
-          "choices": [
-            "They can see each other",
-            "They get a new piano",
-            "Nora counts for them"
-          ],
-          "answer": 0,
-          "evidence": "I moved my chair so I could see Jay's hands.",
-          "vocabulary": {
-            "term": "moved",
-            "meaning": {
-              "en": "put something in a different place",
-              "zh-CN": "挪动了",
-              "ja": "場所を移した"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820017",
-    "legacy_id": 820017,
-    "title": "The Night Garden",
-    "title_i18n": {
-      "en": "The Night Garden",
-      "zh-CN": "夜里的花园",
-      "ja": "夜の花園"
-    },
-    "author": "TypeBook",
-    "description": "Two cousins watch a flower after dark and solve a puzzle without picking it. Practice making predictions.",
-    "description_i18n": {
-      "en": "Two cousins watch a flower after dark and solve a puzzle without picking it. Practice making predictions.",
-      "zh-CN": "表兄妹在天黑后观察一朵花，不摘花也能解开谜团。边读边练习预测。",
-      "ja": "いとこ同士で夜の花を観察し、摘まずに謎を解きます。続きを予想してみましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 3,
-      "not_cefr_tested": true
-    },
-    "word_count": 261,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/night-garden/cover.svg",
-      "sha256": "f9cc38197b6862724e8305ac1e3eeab7bd67401503e1aa01d07156a7ddbc384b",
-      "bytes": 1511
-    },
-    "chapters": [
-      {
-        "id": "chapter:82001701",
-        "legacy_id": 82001701,
-        "book_id": 820017,
-        "chapter_number": 1,
-        "title": "The Empty Picture",
-        "word_count": 87,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/night-garden/chapters/001.txt",
-          "sha256": "4167e04d611143d6e87cf40647da2c35336af9913d6d8c1438f40a5e18b050ba",
-          "bytes": 483
-        },
-        "reading_check": {
-          "question": "Why has Mei left a page blank?",
-          "choices": [
-            "She has not seen the flower yet",
-            "She has lost her pencils",
-            "The vine has no label"
-          ],
-          "answer": 0,
-          "evidence": "The label showed a great white flower, but all Mei ever saw were long green buds.",
-          "vocabulary": {
-            "term": "buds",
-            "meaning": {
-              "en": "small parts of a plant that have not opened into flowers yet",
-              "zh-CN": "花苞",
-              "ja": "つぼみ"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001702",
-        "legacy_id": 82001702,
-        "book_id": 820017,
-        "chapter_number": 2,
-        "title": "A Slow Umbrella",
-        "word_count": 87,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/night-garden/chapters/002.txt",
-          "sha256": "292cdfa43b9de2304e3be7dfe08b2e388b54365df8e8667db37a5c2c95137893",
-          "bytes": 458
-        },
-        "reading_check": {
-          "question": "How does Lin help Mei draw the white flower?",
-          "choices": [
-            "He turns on the light",
-            "He gives her dark paper",
-            "He holds the clock"
-          ],
-          "answer": 1,
-          "evidence": "Lin took a sheet of dark blue paper from his school bag and slid it under her hand.",
-          "vocabulary": {
-            "term": "slid",
-            "meaning": {
-              "en": "moved smoothly along a surface",
-              "zh-CN": "使……滑动，是 slide 的过去式",
-              "ja": "すべらせた。slide の過去形"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001703",
-        "legacy_id": 82001703,
-        "book_id": 820017,
-        "chapter_number": 3,
-        "title": "The Visitor",
-        "word_count": 87,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/night-garden/chapters/003.txt",
-          "sha256": "9623f91ff6a0b26b8de060bd10448e59a534352d85132886cdcccfc92fabd0cb",
-          "bytes": 480
-        },
-        "reading_check": {
-          "question": "Who is the visitor in Mei's picture?",
-          "choices": [
-            "Her grandfather",
-            "Her cousin",
-            "A moth"
-          ],
-          "answer": 2,
-          "evidence": "Mei had almost finished when a pale moth flew past her elbow.",
-          "vocabulary": {
-            "term": "moth",
-            "meaning": {
-              "en": "an insect like a butterfly that often flies at night",
-              "zh-CN": "飞蛾",
-              "ja": "ガ（蛾）"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
-    "id": "book:820018",
-    "legacy_id": 820018,
-    "title": "A Library at Sea",
-    "title_i18n": {
-      "en": "A Library at Sea",
-      "zh-CN": "海上图书馆",
-      "ja": "海の上の図書館"
-    },
-    "author": "TypeBook",
-    "description": "One book travels between two islands and comes back a little heavier. Trace the journey of a story.",
-    "description_i18n": {
-      "en": "One book travels between two islands and comes back a little heavier. Trace the journey of a story.",
-      "zh-CN": "一本书在两座岛之间旅行，回来时却变重了。追踪故事的旅程。",
-      "ja": "二つの島を旅した本が、少し重くなって戻ってきます。物語の行方を追いましょう。"
-    },
-    "tags": "[\"english-learning\", \"childrens-stories\", \"first-readers\", \"typing-practice\"]",
-    "practice": {
-      "first_reader_level": 3,
-      "not_cefr_tested": true
-    },
-    "word_count": 261,
-    "chapter_count": 3,
-    "revision": 2,
-    "license_status": "typebook-original",
-    "source": {
-      "import_id": "typebook-first-readers-v1",
-      "path": "tools/first_readers.json"
-    },
-    "cover": {
-      "path": "books/first-readers/library-sea/cover.svg",
-      "sha256": "54cea475fa2c7b7c529f439d48f8b8681f4f1f6a7a6cea4e4a0b892e4584b1cf",
-      "bytes": 1387
-    },
-    "chapters": [
-      {
-        "id": "chapter:82001801",
-        "legacy_id": 82001801,
-        "book_id": 820018,
-        "chapter_number": 1,
-        "title": "The Blank Page",
-        "word_count": 89,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/library-sea/chapters/001.txt",
-          "sha256": "09c21d183ebbf602aa63554a15192cfcd0fdacaa2a36cd617f4b0864bb8a1a59",
-          "bytes": 457
-        },
-        "reading_check": {
-          "question": "Why does Mum offer a piece of paper?",
-          "choices": [
-            "To wrap the book",
-            "To make a boat",
-            "To imagine a missing ending"
-          ],
-          "answer": 2,
-          "evidence": "I wanted to know where she went.",
-          "vocabulary": {
-            "term": "wanted",
-            "meaning": {
-              "en": "wished for something or hoped to do something",
-              "zh-CN": "想要",
-              "ja": "〜したいと思った"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001802",
-        "legacy_id": 82001802,
-        "book_id": 820018,
-        "chapter_number": 2,
-        "title": "A Loose Ending",
-        "word_count": 88,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/library-sea/chapters/002.txt",
-          "sha256": "dc40d49fe511f3dbf68300fffc98ec9f98573040d870c4ab58c975138c7f1e0a",
-          "bytes": 437
-        },
-        "reading_check": {
-          "question": "Where is the book going next?",
-          "choices": [
-            "North Island",
-            "The moon",
-            "A sock shop"
-          ],
-          "answer": 0,
-          "evidence": "Then she put the book in a box marked North Island.",
-          "vocabulary": {
-            "term": "marked",
-            "meaning": {
-              "en": "with a name or sign written on it",
-              "zh-CN": "标有，写着",
-              "ja": "〜と書かれた"
-            }
-          }
-        }
-      },
-      {
-        "id": "chapter:82001803",
-        "legacy_id": 82001803,
-        "book_id": 820018,
-        "chapter_number": 3,
-        "title": "A Heavier Book",
-        "word_count": 84,
-        "revision": 2,
-        "body": {
-          "path": "books/first-readers/library-sea/chapters/003.txt",
-          "sha256": "c876195324d58c078025036631ee16fbf4287354dfb8a76b8d1a27388fbbcac3",
-          "bytes": 440
-        },
-        "reading_check": {
-          "question": "What makes the book hard to close?",
-          "choices": [
-            "The yellow box",
-            "Extra pages from other readers",
-            "A broken cover"
-          ],
-          "answer": 1,
-          "evidence": "The envelope now held seven different endings.",
-          "vocabulary": {
-            "term": "envelope",
-            "meaning": {
-              "en": "a flat paper pocket for a letter",
-              "zh-CN": "信封",
-              "ja": "封筒"
-            }
-          }
-        }
-      }
-    ]
-  },
-  {
     "id": "book:830000",
     "legacy_id": 830000,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -2451,7 +57,7 @@
           "ja": "赤いくつしたがひとつ"
         },
         "word_count": 70,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/001.txt",
           "sha256": "697893915a1b479e885360c97963f6bb11c7b42073d5a4caabbc3cced34788af",
@@ -2516,8 +122,7 @@
         "practice": {
           "first_reader_level": 1,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820001"
+        }
       },
       {
         "id": "chapter:83000002",
@@ -2531,7 +136,7 @@
           "ja": "青いふね"
         },
         "word_count": 66,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/002.txt",
           "sha256": "6bbb185ebfa0375ee0089b7327a45858a902a9de36dd0a6ec132b18005c6ff65",
@@ -2596,8 +201,7 @@
         "practice": {
           "first_reader_level": 1,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820002"
+        }
       },
       {
         "id": "chapter:83000003",
@@ -2611,7 +215,7 @@
           "ja": "ながぐつのいちにち"
         },
         "word_count": 63,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/003.txt",
           "sha256": "7e387cb7c0189b9d69e50a2e6fb6c9864e033ad1d9cd22890790b7d84539434d",
@@ -2676,8 +280,7 @@
         "practice": {
           "first_reader_level": 1,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820003"
+        }
       },
       {
         "id": "chapter:83000004",
@@ -2691,7 +294,7 @@
           "ja": "お月さまのまど"
         },
         "word_count": 63,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/004.txt",
           "sha256": "c90e853caf484129782b2f68a55c63c3b7609684a30beb4f322e14832d496e62",
@@ -2756,8 +359,7 @@
         "practice": {
           "first_reader_level": 1,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820004"
+        }
       },
       {
         "id": "chapter:83000005",
@@ -2771,7 +373,7 @@
           "ja": "じゅうたんの上のバス"
         },
         "word_count": 68,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/005.txt",
           "sha256": "2d153f06b435b61792b50384fa0fd2abcb48b1af4331673f2b7a360f3b9baa62",
@@ -2836,8 +438,7 @@
         "practice": {
           "first_reader_level": 1,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820005"
+        }
       },
       {
         "id": "chapter:83000006",
@@ -2851,7 +452,7 @@
           "ja": "さいごのナシ"
         },
         "word_count": 66,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/006.txt",
           "sha256": "e788af1be9f897c0048d973f6eec8b6d006b13e82060bb1c5461ab461ee9668d",
@@ -2916,8 +517,7 @@
         "practice": {
           "first_reader_level": 1,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820006"
+        }
       },
       {
         "id": "chapter:83000007",
@@ -2931,7 +531,7 @@
           "ja": "たねの郵便局"
         },
         "word_count": 145,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/007.txt",
           "sha256": "0d713472eefb0fa4dc26a32465b0d0df10d485135ab4e1477a60b0dda2c4a17c",
@@ -2996,8 +596,7 @@
         "practice": {
           "first_reader_level": 2,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820007"
+        }
       },
       {
         "id": "chapter:83000008",
@@ -3011,7 +610,7 @@
           "ja": "チリンはどこへ？"
         },
         "word_count": 145,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/008.txt",
           "sha256": "67bed51a4c010b9cf178a3d264c4caa4a35bf4f708b25b89bd723e75a43ce3c7",
@@ -3076,8 +675,7 @@
         "practice": {
           "first_reader_level": 2,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820008"
+        }
       },
       {
         "id": "chapter:83000009",
@@ -3091,7 +689,7 @@
           "ja": "フクロウの朝ごはん"
         },
         "word_count": 140,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/009.txt",
           "sha256": "6c17bd4a9d0b175b0dee42409c7d2ed721a9218ddf2dd260f4a5e58e74ac74d2",
@@ -3156,8 +754,7 @@
         "practice": {
           "first_reader_level": 2,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820009"
+        }
       },
       {
         "id": "chapter:83000010",
@@ -3171,7 +768,7 @@
           "ja": "ボタン・クラブ"
         },
         "word_count": 149,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/010.txt",
           "sha256": "dfe9fb3292c4c8118c759324945a638a0569138d4c834d6ca858d71e359d9498",
@@ -3236,8 +833,7 @@
         "practice": {
           "first_reader_level": 2,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820010"
+        }
       },
       {
         "id": "chapter:83000011",
@@ -3251,7 +847,7 @@
           "ja": "パン屋さんの行列"
         },
         "word_count": 146,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/011.txt",
           "sha256": "debf29503e89b22b123ca74731c9f1989af6727b0a3a15b3c56323c97c72bca5",
@@ -3316,8 +912,7 @@
         "practice": {
           "first_reader_level": 2,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820011"
+        }
       },
       {
         "id": "chapter:83000012",
@@ -3331,7 +926,7 @@
           "ja": "ふたりのたこ"
         },
         "word_count": 149,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/012.txt",
           "sha256": "5df427c7347e68e167531648bf1448043a294c6c36e17f01b38999b204ad5ca2",
@@ -3396,8 +991,7 @@
         "practice": {
           "first_reader_level": 2,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820012"
+        }
       },
       {
         "id": "chapter:83000013",
@@ -3411,7 +1005,7 @@
           "ja": "霧の中のベル"
         },
         "word_count": 267,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/013.txt",
           "sha256": "532fbeac227b3413dfb30c81f2d9cd57f2c3b89646899a8b6a35a97c89654c3d",
@@ -3476,8 +1070,7 @@
         "practice": {
           "first_reader_level": 3,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820013"
+        }
       },
       {
         "id": "chapter:83000014",
@@ -3491,7 +1084,7 @@
           "ja": "耳のあるかげ"
         },
         "word_count": 266,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/014.txt",
           "sha256": "75049c73540acd851f735855d2753fe4e7335202b29549c3bfbb2851548b99b3",
@@ -3556,8 +1149,7 @@
         "practice": {
           "first_reader_level": 3,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820014"
+        }
       },
       {
         "id": "chapter:83000015",
@@ -3571,7 +1163,7 @@
           "ja": "雨の地図"
         },
         "word_count": 267,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/015.txt",
           "sha256": "be22a3a7164983246ad32d5ec2d6a2ad61f6501de3c360288bfa5612adc70e90",
@@ -3636,8 +1228,7 @@
         "practice": {
           "first_reader_level": 3,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820015"
+        }
       },
       {
         "id": "chapter:83000016",
@@ -3651,7 +1242,7 @@
           "ja": "三つ目のいす"
         },
         "word_count": 268,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/016.txt",
           "sha256": "a7fe1681f3bd4f314446801d5882c696294106693fee68b5fd8ebf066f633409",
@@ -3716,8 +1307,7 @@
         "practice": {
           "first_reader_level": 3,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820016"
+        }
       },
       {
         "id": "chapter:83000017",
@@ -3731,7 +1321,7 @@
           "ja": "夜の花園"
         },
         "word_count": 261,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/017.txt",
           "sha256": "30eb66757761dd82405000d6d960a60635286ab850ebdec7478c57da45a1b567",
@@ -3796,8 +1386,7 @@
         "practice": {
           "first_reader_level": 3,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820017"
+        }
       },
       {
         "id": "chapter:83000018",
@@ -3811,7 +1400,7 @@
           "ja": "海の上の図書館"
         },
         "word_count": 261,
-        "revision": 1,
+        "revision": 2,
         "body": {
           "path": "books/learning-series/first-readers/chapters/018.txt",
           "sha256": "2bacc21e2c264d0a48138247ee9b7712bb0723a3481d36f83bc4f01bb9e01f40",
@@ -3876,8 +1465,7 @@
         "practice": {
           "first_reader_level": 3,
           "not_cefr_tested": true
-        },
-        "source_book_id": "book:820018"
+        }
       }
     ]
   },

@@ -116,17 +116,18 @@ class LearningSeriesTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 courses.dialogue_entries(rows, 'after-class')
 
-    def test_all_short_editions_and_evidence_preserved(self):
-        shorts = [b for b in self.public if b.get('source', {}).get('import_id') == first.SERIES]
-        combined = self.series[0]['chapters']
-        self.assertEqual(len(shorts), len(combined))
-        self.assertEqual([c['practice']['first_reader_level'] for c in combined], [1]*6+[2]*6+[3]*6)
-        for short, chapter in zip(shorts, combined):
-            self.assertEqual(short['id'], chapter['source_book_id'])
-            self.assertEqual([c['reading_check'] for c in short['chapters']],
-                             [chapter['reading_check'], *chapter['additional_checks']])
-            expected = '\n\n'.join((ROOT / c['body']['path']).read_text().strip() for c in short['chapters'])
-            self.assertEqual(expected + '\n', (ROOT / chapter['body']['path']).read_text())
+    def test_first_readers_use_one_complete_story_per_lesson(self):
+        lessons = read('tools/series/first-readers.json')
+        chapters = self.series[0]['chapters']
+        self.assertEqual(len(lessons), len(chapters))
+        dictionary = self.dicts[self.series[0]['practice']['paired_id']]
+        drills = read(dictionary['body']['path'])
+        for lesson, chapter in zip(lessons, chapters):
+            self.assertEqual(lesson['title_i18n'], chapter['title_i18n'])
+            self.assertEqual(lesson['reading_check'], chapter['reading_check'])
+            self.assertEqual(lesson['additional_checks'], chapter['additional_checks'])
+            self.assertEqual([d['name'] for d in lesson['drills']],
+                             [d['name'] for d in drills if d['study']['lesson'] == lesson['number']])
 
     def test_reject_out_of_context_drills(self):
         row = read('tools/series/first-term.json')[0]

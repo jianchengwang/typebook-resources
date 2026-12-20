@@ -10,7 +10,7 @@ the application source remains in its existing repository.
 | --- | --- |
 | Demo anthology | 3 original articles |
 | Additional starter articles | 3 original articles retained in the official catalog |
-| Books | 135 public entries, including 17 learning series, 18 original First Readers editions, 96 English originals for young readers, 3 retained books and one 64-story anthology. 2,615 public reading sections. 100 standalone records retained for compatibility |
+| Books | 117 entries, including 17 course books and 100 library books (96 English originals for young readers, 3 retained books and one 64-story anthology). 2,561 public reading sections. 100 standalone records retained for compatibility |
 | Dictionaries | 49 dictionaries, 82,037 entries including 630 words, chunks and sentences from the learning series and 288 exercises from 96 short dialogues |
 | Courses | 22 courses in a separate index, including 17 reading pairs, 4 dialogue collections and a 72-lesson adult speaking course |
 | Learning prompts | 3 preserved built-ins + 18 English learning, image and children's story tasks, including four practical conversation scenarios; titles and prompt bodies in English, Chinese and Japanese |
@@ -42,14 +42,11 @@ The [course index](catalogs/courses.json) is discoverable via `manifest.catalogs
 
 ## Learning series
 
-[Seventeen paired books and dictionaries](docs/learning-series.md) offer suggested paths for children, teens, college students and adults. The 192 new chapters and 18 complete First Readers stories include 246 comprehension checks. Each chapter has a word, phrase and sentence for typing practice. The original short editions remain available for compatibility.
+[Seventeen paired books and dictionaries](docs/learning-series.md) offer suggested paths for children, teens, college students and adults. The 192 new chapters and 18 complete First Readers stories include 246 comprehension checks. Each chapter has a word, phrase and sentence for typing practice.
 
-## First Readers
-
-[18 illustrated short books](docs/first-readers.md) add three reading bands.
-Each has three linked chapters with a comprehension question and a line from the story
-to check the answer. All 54 chapters use plain English for reading aloud and typing.
-Titles and short descriptions are available in English, Simplified Chinese and Japanese.
+[First Readers](docs/first-readers.md) is the first children's course. Its 18 stories each
+have three comprehension checks and three typing exercises. The reading library lists
+the separate 64-story anthology and other general reading, with no duplicate course stories.
 
 ## English-original children and youth readers
 
@@ -74,7 +71,7 @@ workflow](docs/english-original-readers.md).
 
 ## Multilingual book titles
 
-All 135 public books and 100 archived standalone records include `title_i18n` with `en`, `zh-CN` and `ja` display titles.
+All 117 public books and 100 archived standalone records include `title_i18n` with `en`, `zh-CN` and `ja` display titles.
 The existing English `title`, chapter text and original credits are unchanged.
 See [the field contract and reproducible editing workflow](docs/book-titles.md).
 Application integration is separate; this resource update does not deploy the site.

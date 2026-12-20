@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-20-courses",
+  "revision": "2026-12-20-course-readers",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -12,8 +12,8 @@
     },
     "books": {
       "path": "catalogs/books.json",
-      "bytes": 2999136,
-      "sha256": "f5c3fd34f36ebca085003830dd36dd0dcc672f55c8c73541fb8ecb6a527346d4"
+      "bytes": 2921710,
+      "sha256": "58e07ec5df7c5221da87a3040b5fad700740aa441f1d74c21864a96b5352bb07"
     },
     "collections": {
       "path": "catalogs/collections.json",
@@ -38,27 +38,27 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 423,
-      "sha256": "bcfd3c62c186edf088f9e0e4c61adc0a55eb02fbdf7c2cbbc12733dc72b72307"
+      "sha256": "4401bda32b48c5a6de0849fcf7d6c525fd94f932f0b073f058818d17555ab53b"
     },
     "courses": {
       "path": "catalogs/courses.json",
       "bytes": 74225,
-      "sha256": "7e4009e75565f4617c3eaaa3638997f476149346ada3e0d31e80281ff7712840"
+      "sha256": "f7f6430bfa878925912ef95a34f2c52de05ae9bf0514a10532676b2f6fb6d315"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 206155,
-      "sha256": "7a3bb0db108eefa0d20b9681f4934f19e812fcccf3a23850d3887f5f658739b5"
+      "bytes": 201995,
+      "sha256": "e37b4106a3a129bcef96153fca89d024e539088e5338078441f33bcea4361c0c"
     }
   },
   "counts": {
     "collections": 1,
     "demo_articles": 3,
     "additional_starter_articles": 3,
-    "books": 135,
-    "chapters": 2615,
+    "books": 117,
+    "chapters": 2561,
     "dictionaries": 49,
     "dictionary_entries": 82037,
     "prompts": 21,
@@ -67,11 +67,11 @@
     "cloudflare_objects_verified": 218,
     "archived_standalone_books": 100,
     "archived_standalone_chapters": 100,
-    "stored_chapter_payloads": 2651,
+    "stored_chapter_payloads": 2597,
     "courses": 22,
     "speaking_lessons": 72
   },
-  "total_bytes": 362340557,
+  "total_bytes": 362180004,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -86,12 +86,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 284129,
-    "sha256": "6b088d9f3404f1c464efb34c4fd11e174373138deeb50a8b64e49a8314629a62"
+    "bytes": 280274,
+    "sha256": "88fb953f39a5e7e6edef46f258d2c8955543352c86cf8d9b035f78e128588d59"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 792780,
-    "sha256": "a54a3a704da91725dc80db4ae04e1d6cd7850141a96cf6db7ea143bec9fb03a1"
+    "bytes": 778414,
+    "sha256": "b15259e452b5c1fa6f1c3b521113d3ba5b68c4cb0890f34e226451ccce45293c"
   }
 }
