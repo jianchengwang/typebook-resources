@@ -21,7 +21,7 @@ A book can be useful to several age groups. Each path refers to the same book an
 
 Adults start with seven stages, each with six units of six lessons. The 252 scenarios draw on daily life in mainland China and Southeast Asia. The examples include morning routines, family and neighbors, buying food and eating out, clothing and shopping, housing and local services, commuting and travel, and making or adjusting plans. Names, prices, transit schedules and service arrangements belong to individual teaching scenarios. Learners ask hosts or staff about local expectations.
 
-The `sections` in `courses/everyday-speaking/about.json` define the order in the course. Each section includes a goal and an ordered list of unit IDs. Unit IDs, lesson numbers and the catalog's `titles` array are stable lookup keys for bookmarks and progress. Follow the ordered list for display and next-lesson navigation. Each unit's `focus` lists the English words and expression per lesson for previews and search.
+The `sections` in `courses/everyday-speaking/about.json` define the order in the course. Each section includes a goal and an ordered list of unit IDs. Units 1–42 and lessons 1–252 follow the learning sequence directly. The title at index 0 belongs to lesson 1. Store progress by course revision to keep unrelated lessons separate. Each unit's `focus` lists the English words and expression per lesson for previews and search.
 
 The `unit-XX.json` files contain English, simplified Chinese and Japanese text. Two `words` and one `phrase` have contextual meanings. The learner takes turns 2, 4, 6 and 8 of each conversation. Each word occurs in the conversation. The expression occurs verbatim in a learner reply. Each transfer task provides a new prompt, a goal with different details, and one possible answer for self-assessment. Other answers can also be valid. Speaking is self-assessed and the course grants no proficiency certificate.
 
@@ -31,12 +31,12 @@ The English teaching examples and contextual glosses are original. We used the [
 
 To reproduce the offline check, download the [general stats](https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv), [general forms](https://www.newgeneralservicelist.com/s/NGSL_12_lemmatized_for_research.csv), [spoken stats](https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_stats.csv) and [spoken forms](https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_lemmatized_for_research.csv) to a local folder. Run `python3 tools/check_speaking_vocabulary.py <folder>`. The script verifies all four original file hashes and uses lowercased written forms from the research lists, irrespective of sense.
 
-| Reference | Matches among 504 practice slots | Matches among 386 distinct written forms |
+| Reference | Matches among 504 practice slots | Matches among 418 distinct written forms |
 | --- | ---: | ---: |
-| NGSL first 1,000 | 377 | 278 |
-| All NGSL | 496 | 378 |
-| NGSL-Spoken | 336 | 241 |
-| Either list | 498 | 380 |
+| NGSL first 1,000 | 375 | 303 |
+| All NGSL | 491 | 405 |
+| NGSL-Spoken | 326 | 258 |
+| Either list | 495 | 409 |
 
 These overlapping counts describe the two highlighted words per lesson only. They do not measure whole-dialogue coverage, unique lemmas or learner proficiency. A few useful scenario terms such as “spoon” remain even where neither list provides a match.
 

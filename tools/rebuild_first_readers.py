@@ -49,6 +49,8 @@ def make_plan(root):
     previous_dicts = read('catalogs/dictionaries.json')
     dictionaries = courses.align_revisions(study, previous_dicts) + study
     index, sessions = course_catalog.build(root, series, study)
+    spoken = next(c for c in index if c['mode'] == 'speaking')
+    course_import = f"{spoken['slug']}-v{spoken['revision']}"
     generated[course_catalog.CATALOG] = json_bytes(index)
     support |= course_catalog.SUPPORT | {course_catalog.CATALOG} | sessions
     dict_titles = read('tools/dictionary_titles.json')
@@ -103,7 +105,7 @@ def make_plan(root):
         if path == course_catalog.CATALOG:
             item.update(category='catalog')
         if path in sessions:
-            item.update(category='course', source={'kind': 'typebook-original', 'import_id': 'everyday-speaking-v2',
+            item.update(category='course', source={'kind': 'typebook-original', 'import_id': course_import,
                                                    'provenance': course_catalog.SPEAKING + 'about.json'})
         if path in paired:
             item.update(category='dictionary' if path.startswith('dictionaries/') else 'book',

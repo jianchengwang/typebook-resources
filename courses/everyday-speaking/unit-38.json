@@ -1,512 +1,512 @@
 {
   "unit": 38,
   "title": {
-    "en": "A rush-hour commute",
-    "zh-CN": "早晚高峰坐地铁和公交",
-    "ja": "ラッシュ時の地下鉄とバス"
+    "en": "Visiting friends and welcoming guests",
+    "zh-CN": "拜访朋友与在家待客",
+    "ja": "友人宅を訪ねる・自宅に迎える"
   },
   "lessons": [
     {
       "number": 223,
       "title": {
-        "en": "The right exit for the office",
-        "zh-CN": "哪个出口离公司最近",
-        "ja": "オフィスに近い出口を探す"
+        "en": "Arriving early at a friend's flat",
+        "zh-CN": "比约定时间早到朋友家",
+        "ja": "約束より早く着いたら"
       },
       "words": [
         {
-          "en": "exit",
-          "zh-CN": "出口",
-          "ja": "出口"
+          "en": "early",
+          "zh-CN": "提早的",
+          "ja": "早い"
         },
         {
-          "en": "lead",
-          "zh-CN": "通向",
-          "ja": "通じる"
+          "en": "outside",
+          "zh-CN": "在外面",
+          "ja": "外に"
         }
       ],
       "phrase": {
-        "en": "the other side of",
-        "zh-CN": "……的另一边",
-        "ja": "〜の反対側"
+        "en": "a little early",
+        "zh-CN": "稍微早了点",
+        "ja": "少し早く"
       },
       "dialogue": [
         {
-          "en": "Do you need help with the station map?",
-          "zh-CN": "看地铁站地图需要帮忙吗？",
-          "ja": "駅の案内図を見ているんですね。何かお困りですか？"
+          "en": "We're still getting the food ready. Where are you now?",
+          "zh-CN": "我们还在准备吃的，你到哪儿了？",
+          "ja": "まだ料理の準備中なんだ。今どこ？"
         },
         {
-          "en": "Yes. Does this exit lead to the office towers?",
-          "zh-CN": "对。这个出口通往写字楼吗？",
-          "ja": "はい。この出口はオフィスビルのほうに出ますか？"
+          "en": "I'm outside your building. I'm a little early.",
+          "zh-CN": "我在你家楼下，早到了一点。",
+          "ja": "建物の前だよ。少し早く着いたんだ。"
         },
         {
-          "en": "Which tower are you looking for?",
-          "zh-CN": "您要找哪栋楼？",
-          "ja": "どのビルをお探しですか？"
+          "en": "The bus must have been quick today.",
+          "zh-CN": "今天公交挺快吧。",
+          "ja": "今日はバスが早かったんだね。"
         },
         {
-          "en": "Tower B, on the other side of the road from the mall.",
-          "zh-CN": "商场马路对面的 B 座。",
-          "ja": "ショッピングモールの向かいにあるB棟です。"
+          "en": "It was. Should I wait outside or come up?",
+          "zh-CN": "是啊。我在楼下等还是上来？",
+          "ja": "うん。外で待つ？それとも上がっていい？"
         },
         {
-          "en": "Take Exit Four. It connects to a covered walkway.",
-          "zh-CN": "走四号口，那里连着一条有顶棚的步道。",
-          "ja": "4番出口から屋根のある通路につながっています。"
+          "en": "Come up. I could use a hand with the fruit.",
+          "zh-CN": "上来吧，刚好能帮忙弄水果。",
+          "ja": "上がってきて。果物の用意を手伝ってもらえると助かるよ。"
         },
         {
-          "en": "Does that take me across the road?",
-          "zh-CN": "走那儿可以过马路吗？",
-          "ja": "そこを通れば道路を渡れますか？"
+          "en": "Of course. Do you need anything from the shop downstairs?",
+          "zh-CN": "当然。要我从楼下小店带点什么吗？",
+          "ja": "もちろん。下の店で何か買っていこうか？"
         },
         {
-          "en": "Yes. Stay on it until you see the bank.",
-          "zh-CN": "可以，一直走到看到银行。",
-          "ja": "はい。銀行が見えるまでそのまま進んでください。"
+          "en": "A bag of ice would be great, if they have any.",
+          "zh-CN": "有冰块的话，带一袋就太好了。",
+          "ja": "氷があれば一袋お願い。"
         },
         {
-          "en": "So I don't come down to street level until the bank?",
-          "zh-CN": "那我到了银行再下到地面，对吗？",
-          "ja": "では銀行のところまでは地上に下りなくていいんですね？"
+          "en": "I'll check first, then come straight up.",
+          "zh-CN": "我先去看看，然后直接上来。",
+          "ja": "先に見てからすぐ上がるね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Exit Four is closed for repairs. Are you trying to reach the mall or the offices?",
-          "zh-CN": "四号口在维修。您要去商场还是写字楼？",
-          "ja": "4番出口は工事中です。モールとオフィスのどちらへ行きますか？"
+          "en": "We're running twenty minutes behind and haven't reached home yet. Are you nearby?",
+          "zh-CN": "我们晚了二十分钟，还没到家。你就在附近吗？",
+          "ja": "20分遅れていてまだ家に着いてないんだ。近くにいる？"
         },
         "cue": {
-          "en": "Name the building and ask for another covered route to the far side of the road.",
-          "zh-CN": "说出楼栋，问有没有其他有遮挡的路能到马路对面。",
-          "ja": "ビル名を伝え、道路の反対側へ行ける別の屋根付き通路を聞きましょう。"
+          "en": "Reassure your host, name a place to wait and offer to buy something.",
+          "zh-CN": "让主人别着急，说个等候地点，并主动提出带点东西。",
+          "ja": "相手を安心させ、待つ場所を伝え、買い物を申し出ましょう。"
         },
         "model": {
-          "en": "I'm going to Tower B. Is there another covered way to get to the other side of the road?",
-          "zh-CN": "我去 B 座。还有其他带顶棚的路能到对面吗？",
-          "ja": "B棟へ行きます。道路の反対側に出る屋根付きの道は他にありますか？"
+          "en": "Take your time. I'll wait at the cafe downstairs. Would you like me to pick up some ice?",
+          "zh-CN": "不着急。我在楼下咖啡店等。要我顺便带点冰块吗？",
+          "ja": "急がなくていいよ。下のカフェで待つね。氷を買っていこうか？"
         }
       }
     },
     {
       "number": 224,
       "title": {
-        "en": "A fare gate won't let me out",
-        "zh-CN": "出站闸机打不开",
-        "ja": "改札を出られない"
+        "en": "At the door in Bangkok",
+        "zh-CN": "在曼谷朋友家门口问礼节",
+        "ja": "バンコクの友人宅の玄関で"
       },
       "words": [
         {
-          "en": "enter",
-          "zh-CN": "进入",
-          "ja": "入る"
+          "en": "shoes",
+          "zh-CN": "鞋子",
+          "ja": "靴"
         },
         {
-          "en": "station",
-          "zh-CN": "车站",
-          "ja": "駅"
+          "en": "inside",
+          "zh-CN": "在室内",
+          "ja": "中で"
         }
       ],
       "phrase": {
-        "en": "get through",
-        "zh-CN": "通过",
-        "ja": "通り抜ける"
+        "en": "take my shoes off",
+        "zh-CN": "脱鞋",
+        "ja": "靴を脱ぐ"
       },
       "dialogue": [
         {
-          "en": "What's the message on the gate?",
-          "zh-CN": "闸机上显示什么？",
-          "ja": "改札には何と表示されますか？"
+          "en": "Come in! It's good to see you again.",
+          "zh-CN": "快进来！又见到你真好。",
+          "ja": "どうぞ！また会えてうれしいよ。"
         },
         {
-          "en": "It says to ask for help. I can't get through.",
-          "zh-CN": "显示请联系工作人员。我出不去。",
-          "ja": "係員に連絡するよう出ていて、通れません。"
+          "en": "It's good to see you too. Should I take my shoes off here?",
+          "zh-CN": "我也是。我在这里脱鞋吗？",
+          "ja": "私もうれしい。ここで靴を脱げばいい？"
         },
         {
-          "en": "Did you enter with this card or your phone?",
-          "zh-CN": "您进站刷的是这张卡还是手机？",
-          "ja": "入るときはこのカードですか、スマホですか？"
+          "en": "Yes, please. You can put them on the lower shelf.",
+          "zh-CN": "好呀，放下面那层就行。",
+          "ja": "うん。下の段に置いてね。"
         },
         {
-          "en": "I think I used my phone at the first station.",
-          "zh-CN": "我记得进站时用的是手机。",
-          "ja": "最初の駅ではスマホを使ったと思います。"
+          "en": "Thanks. Do you wear slippers inside?",
+          "zh-CN": "谢谢。你们在家穿拖鞋吗？",
+          "ja": "ありがとう。家の中ではスリッパを履くの？"
         },
         {
-          "en": "Can you find the entry record on your phone?",
-          "zh-CN": "能在手机上找到进站记录吗？",
-          "ja": "スマホに入場記録はありますか？"
+          "en": "If you like. There are clean ones in the basket.",
+          "zh-CN": "看你习惯，篮子里有干净的。",
+          "ja": "好きなようにしていいよ。かごにきれいなのがあるよ。"
         },
         {
-          "en": "Yes, here it is. Should I use the same phone to exit?",
-          "zh-CN": "有，在这儿。出站也得用同一部手机吗？",
-          "ja": "はい、これです。出るときも同じスマホを使いますか？"
+          "en": "I'll take a pair. Where can I leave my wet umbrella?",
+          "zh-CN": "那我穿一双。湿伞放哪里？",
+          "ja": "じゃあ一足借りるね。ぬれた傘はどこに置けばいい？"
         },
         {
-          "en": "For this journey, yes. Try the gate next to me.",
-          "zh-CN": "这次是的，试试我旁边这台。",
-          "ja": "この乗車ではそうです。私の横の改札を試してください。"
+          "en": "There's a stand just outside the door.",
+          "zh-CN": "门外就有个伞架。",
+          "ja": "ドアのすぐ外に傘立てがあるよ。"
         },
         {
-          "en": "That worked. I got the card and the phone mixed up.",
-          "zh-CN": "可以了，是我把卡和手机弄混了。",
-          "ja": "通れました。カードとスマホを取り違えていました。"
+          "en": "I'll put it there so the floor stays dry.",
+          "zh-CN": "我放那儿，免得弄湿地板。",
+          "ja": "床がぬれないようにそこに置くね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "You have two travel cards. Do you know which one you used to enter?",
-          "zh-CN": "您有两张交通卡，还记得进站用的是哪张吗？",
-          "ja": "交通カードが2枚ありますね。入るときに使ったのはどちらですか？"
+          "en": "I've never visited your parents' home before. Do they have the same rules about shoes?",
+          "zh-CN": "我没去过你父母家。他们家进门也一样要脱鞋吗？",
+          "ja": "ご両親の家に行くのは初めてだよ。靴はここみたいに脱ぐのかな？"
         },
         "cue": {
-          "en": "Say you are unsure, name the station where you got on and ask for help checking.",
-          "zh-CN": "说明记不清，报出上车站名，请对方帮忙核对。",
-          "ja": "覚えていないと伝え、乗った駅の名前を挙げて確認を頼みましょう。"
+          "en": "Suggest asking at the door and give a polite question a visitor could use.",
+          "zh-CN": "建议到了门口先问，示范一句礼貌问法。",
+          "ja": "玄関で確認することを勧め、丁寧な聞き方を示しましょう。"
         },
         "model": {
-          "en": "I'm not sure. I got on at People's Square. Could you check which card I used?",
-          "zh-CN": "我不确定。我从人民广场站上车，能帮我查是哪张卡吗？",
-          "ja": "よく覚えていません。人民広場駅から乗りました。どちらを使ったか確認できますか？"
+          "en": "Let's ask when we get there. Excuse me, should I take my shoes off here?",
+          "zh-CN": "到门口问一下吧。请问我需要在这里脱鞋吗？",
+          "ja": "着いたら聞こう。すみません、ここで靴を脱いだほうがいいですか？"
         }
       }
     },
     {
       "number": 225,
       "title": {
-        "en": "Letting people off first",
-        "zh-CN": "高峰期先下后上",
-        "ja": "混雑時に降りる人を先に通す"
+        "en": "A small gift from home",
+        "zh-CN": "给朋友带点家乡特产",
+        "ja": "地元のお土産を手渡す"
       },
       "words": [
         {
-          "en": "room",
-          "zh-CN": "地方、空间",
-          "ja": "スペース"
+          "en": "home",
+          "zh-CN": "家乡",
+          "ja": "地元"
         },
         {
-          "en": "next",
-          "zh-CN": "下一站的",
-          "ja": "次の"
+          "en": "try",
+          "zh-CN": "品尝",
+          "ja": "味わってみる"
         }
       ],
       "phrase": {
-        "en": "let people off",
-        "zh-CN": "先让人下车",
-        "ja": "降りる人を先に通す"
+        "en": "I brought you",
+        "zh-CN": "我给你带了",
+        "ja": "〜を持ってきたよ"
       },
       "dialogue": [
         {
-          "en": "The train's here. Can we get on at this door?",
-          "zh-CN": "车来了，咱们能从这个门上吗？",
-          "ja": "電車が来たよ。このドアから乗れる？"
+          "en": "You didn't have to bring anything! What's in the box?",
+          "zh-CN": "人来就好了！盒子里是什么？",
+          "ja": "手ぶらでよかったのに！箱には何が入ってるの？"
         },
         {
-          "en": "Let's step aside and let people off first.",
-          "zh-CN": "咱们往旁边站站，让大家先下。",
-          "ja": "横によけて、先に降りる人を通そう。"
+          "en": "I brought you some tea from home.",
+          "zh-CN": "我给你带了些家乡的茶。",
+          "ja": "地元のお茶を持ってきたよ。"
         },
         {
-          "en": "It's still very crowded.",
-          "zh-CN": "还是好挤。",
-          "ja": "まだすごく混んでるね。"
+          "en": "Is this the tea we had when I visited Hangzhou?",
+          "zh-CN": "是我去杭州时咱们喝的那种吗？",
+          "ja": "杭州に行ったとき一緒に飲んだお茶？"
         },
         {
-          "en": "There's a little room near the back.",
-          "zh-CN": "后面还有点地方。",
-          "ja": "後ろのほうに少し空きがあるよ。"
+          "en": "Yes, from the same shop near the lake.",
+          "zh-CN": "是，就湖边那家店买的。",
+          "ja": "そう。湖のそばの同じ店で買ったよ。"
         },
         {
-          "en": "We're getting off at the next stop, aren't we?",
-          "zh-CN": "咱们下一站就下，对吧？",
-          "ja": "次の駅で降りるよね？"
+          "en": "I'd love to try it now. Shall I open it?",
+          "zh-CN": "我现在就想尝尝。拆开好吗？",
+          "ja": "さっそく飲んでみたいな。開けていい？"
         },
         {
-          "en": "Yes. Let's stay near the door but leave a path.",
-          "zh-CN": "对，靠门站吧，不过得留条路。",
-          "ja": "うん。ドアの近くにいて、通路は空けよう。"
+          "en": "Please do. I'd love to try it with you.",
+          "zh-CN": "当然，我也想跟你一起尝尝。",
+          "ja": "もちろん。一緒に味わいたいな。"
         },
         {
-          "en": "Excuse me, are you getting off too?",
-          "zh-CN": "不好意思，你们也下吗？",
-          "ja": "すみません、そちらも降りますか？"
+          "en": "Could you show me how you make it at home?",
+          "zh-CN": "能教我你们在家怎么泡吗？",
+          "ja": "家ではどうやっていれるか教えてくれる？"
         },
         {
-          "en": "Yes, we're getting off at the next stop too.",
-          "zh-CN": "对，我们也是下一站下。",
-          "ja": "はい、私たちも次で降ります。"
+          "en": "Sure. Let's start with a small pot and a few leaves.",
+          "zh-CN": "好啊，先拿一把小壶，放少量茶叶。",
+          "ja": "うん。まず小さな急須に茶葉を少し入れよう。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Could you move further inside? I need to get off at this stop.",
-          "zh-CN": "您能往里面挪挪吗？我这站要下。",
-          "ja": "もう少し奥に詰めてもらえますか。ここで降りたいんです。"
+          "en": "These little packets are lovely. Are they all for me or should I share them with the neighbors?",
+          "zh-CN": "这些小包装真好看。都是给我的还是要分给邻居？",
+          "ja": "かわいい小袋だね。全部私の分？それともご近所にも配るの？"
         },
         "cue": {
-          "en": "Say you are staying on and offer to step out of the way.",
-          "zh-CN": "说你还不下车，主动提出让路。",
-          "ja": "自分はまだ降りないと伝え、通り道を空けましょう。"
+          "en": "Explain which packets belong to the host and which one is for a neighbor who helped you.",
+          "zh-CN": "说明哪些送给主人，哪一包送给帮过你的邻居。",
+          "ja": "相手の分と、お世話になった近所の人に渡す分を伝えましょう。"
         },
         "model": {
-          "en": "I'm staying on. Let me step aside so you can get off.",
-          "zh-CN": "我还不下。我往旁边让一下，你先下。",
-          "ja": "私はまだ乗っています。降りられるように横によけますね。"
+          "en": "I brought you the two green packets. The red one is for the neighbor who helped me move.",
+          "zh-CN": "两包绿色的是给你的。红色那包是给帮我搬家的邻居的。",
+          "ja": "緑の二袋はあなたに。赤いのは引っ越しを手伝ってくれたご近所さんの分だよ。"
         }
       }
     },
     {
       "number": 226,
       "title": {
-        "en": "A bus stop has moved",
-        "zh-CN": "施工后公交站移位",
-        "ja": "工事でバス停が移動した"
+        "en": "Making a guest comfortable",
+        "zh-CN": "客人进门怎样招呼",
+        "ja": "来客にくつろいでもらう"
       },
       "words": [
         {
-          "en": "stop",
-          "zh-CN": "车站",
-          "ja": "バス停"
+          "en": "sit",
+          "zh-CN": "坐下",
+          "ja": "座る"
         },
         {
-          "en": "past",
-          "zh-CN": "经过、越过",
-          "ja": "通り過ぎて"
+          "en": "prefer",
+          "zh-CN": "更喜欢",
+          "ja": "〜のほうを好む"
         }
       ],
       "phrase": {
-        "en": "just past",
-        "zh-CN": "刚过……的地方",
-        "ja": "〜を過ぎてすぐ"
+        "en": "make yourself at home",
+        "zh-CN": "别拘束，当自己家",
+        "ja": "自分の家だと思ってくつろいで"
       },
       "dialogue": [
         {
-          "en": "Are you waiting for the number eighteen bus?",
-          "zh-CN": "您在等十八路吗？",
-          "ja": "18番のバスを待っていますか？"
+          "en": "Thanks for having me. Where should I sit?",
+          "zh-CN": "谢谢你请我来。我坐哪儿？",
+          "ja": "招いてくれてありがとう。どこに座ればいい？"
         },
         {
-          "en": "Yes. Has the stop moved?",
-          "zh-CN": "对。车站换地方了吗？",
-          "ja": "はい。バス停は移動したんですか？"
+          "en": "Anywhere you like. Make yourself at home.",
+          "zh-CN": "随便坐，别拘束。",
+          "ja": "好きなところへどうぞ。くつろいでね。"
         },
         {
-          "en": "They moved it because of the road work.",
-          "zh-CN": "修路，所以挪了。",
-          "ja": "道路工事で移りましたよ。"
+          "en": "Is it okay to sit by the fan?",
+          "zh-CN": "我坐风扇旁边行吗？",
+          "ja": "扇風機のそばに座ってもいい？"
         },
         {
-          "en": "I saw a sign just past the crossing. Is it there?",
-          "zh-CN": "我看到路口过去一点有块牌子，是那里吗？",
-          "ja": "交差点を過ぎてすぐの所に標識がありました。そこですか？"
+          "en": "Of course. Would you prefer cold water or warm tea?",
+          "zh-CN": "当然。你想喝凉水还是热茶？",
+          "ja": "もちろん。冷たい水と温かいお茶、どっちがいい？"
         },
         {
-          "en": "That's for buses going toward the hospital.",
-          "zh-CN": "那是往医院方向的车。",
-          "ja": "そちらは病院方面です。"
+          "en": "Cold water would be lovely. It's hot out there.",
+          "zh-CN": "凉水就好，外面太热了。",
+          "ja": "冷たい水がいいな。外は暑いね。"
         },
         {
-          "en": "I need the bus going the other way, toward the market.",
-          "zh-CN": "我坐反方向，去市场。",
-          "ja": "市場に行く反対方向のバスに乗りたいんです。"
+          "en": "Here you go. Would you like some ice in it?",
+          "zh-CN": "给你。想加点冰吗？",
+          "ja": "はいどうぞ。氷も入れる？"
         },
         {
-          "en": "Then keep going past the crossing to the fruit shop.",
-          "zh-CN": "那就过了路口继续往水果店走。",
-          "ja": "では交差点を過ぎて果物屋まで進んでください。"
+          "en": "No, this is perfect. Could I charge my phone somewhere?",
+          "zh-CN": "不用，正合适。我能在哪儿充下手机吗？",
+          "ja": "ううん、ちょうどいいよ。どこかでスマホを充電できる？"
         },
         {
-          "en": "Thanks. I'll look for the stop by the fruit shop.",
-          "zh-CN": "谢谢，我去水果店旁边找车站。",
-          "ja": "ありがとう。果物屋のそばでバス停を探します。"
+          "en": "There's a socket beside the sofa. I have a cable if you need one.",
+          "zh-CN": "沙发旁有插座。需要的话我有线。",
+          "ja": "ソファの横にコンセントがあるよ。必要ならケーブルもあるよ。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Is this the stop for the hospital? Someone told me it was by the fruit shop.",
-          "zh-CN": "去医院是在这儿坐吗？有人跟我说在水果店边。",
-          "ja": "ここが病院行きのバス停ですか。果物屋のそばだと聞きましたが。"
+          "en": "The fan is blowing right at me. Would you mind if I moved to the other chair?",
+          "zh-CN": "风扇正对着我吹。我能换到另一把椅子上吗？",
+          "ja": "扇風機の風が直接当たるんだ。別の椅子に移ってもいい？"
         },
         "cue": {
-          "en": "Explain which direction serves the fruit shop stop and where to find the hospital bus.",
-          "zh-CN": "说明水果店旁车站的行车方向，再指明在哪里坐去医院的车。",
-          "ja": "果物屋のそばのバス停の行き先と、病院行きに乗る場所を説明しましょう。"
+          "en": "Welcome the change and offer to adjust the fan as well.",
+          "zh-CN": "请客人随意换座，再提出调一下风扇。",
+          "ja": "自由に席を替えてよいと伝え、扇風機も調節しようと申し出ましょう。"
         },
         "model": {
-          "en": "The fruit shop stop is for the market. For the hospital, look for the sign just past the crossing.",
-          "zh-CN": "水果店旁那站去市场。要去医院，找刚过路口的那块牌子。",
-          "ja": "果物屋のバス停は市場行きです。病院行きは交差点を過ぎてすぐの標識を探してください。"
+          "en": "Please sit wherever you like. I can turn the fan away from you too.",
+          "zh-CN": "你想坐哪儿都行，我也可以把风扇转个方向。",
+          "ja": "好きなところに座ってね。扇風機の向きも変えられるよ。"
         }
       }
     },
     {
       "number": 227,
       "title": {
-        "en": "Avoiding stairs with Mum",
-        "zh-CN": "陪妈妈走无台阶的换乘路线",
-        "ja": "母と階段を使わずに乗り換える"
+        "en": "When the host offers more food",
+        "zh-CN": "主人劝菜时怎么回应",
+        "ja": "料理をもっと勧められたら"
       },
       "words": [
         {
-          "en": "stairs",
-          "zh-CN": "楼梯",
-          "ja": "階段"
+          "en": "full",
+          "zh-CN": "吃饱的",
+          "ja": "満腹の"
         },
         {
-          "en": "way",
-          "zh-CN": "路线",
-          "ja": "経路"
+          "en": "kind",
+          "zh-CN": "体贴的",
+          "ja": "親切な"
         }
       ],
       "phrase": {
-        "en": "without using",
-        "zh-CN": "不使用、不走",
-        "ja": "〜を使わずに"
+        "en": "I've had plenty",
+        "zh-CN": "我已经吃得很饱了",
+        "ja": "もう十分いただきました"
       },
       "dialogue": [
         {
-          "en": "You need to change to the orange line upstairs.",
-          "zh-CN": "你们得上楼换乘橙线。",
-          "ja": "上の階でオレンジラインに乗り換えます。"
+          "en": "You hardly touched the fish. Shall I give you another piece?",
+          "zh-CN": "你鱼吃得不多，再给你夹一块吧？",
+          "ja": "魚をあまり食べてないね。もう一切れどう？"
         },
         {
-          "en": "Is there a way up without using the stairs?",
-          "zh-CN": "有没有不用走楼梯的上楼路线？",
-          "ja": "階段を使わずに上に行けますか？"
+          "en": "That's very kind, but I'm full.",
+          "zh-CN": "你太客气了，不过我吃饱了。",
+          "ja": "ありがとう。でももうおなかいっぱい。"
         },
         {
-          "en": "There's an escalator around the corner.",
-          "zh-CN": "转角有自动扶梯。",
-          "ja": "角を曲がるとエスカレーターがあります。"
+          "en": "Are you sure? There's lots left.",
+          "zh-CN": "真的？还剩好多呢。",
+          "ja": "本当に？まだたくさんあるよ。"
         },
         {
-          "en": "My mum uses a wheelchair. Where's the nearest lift?",
-          "zh-CN": "我妈妈坐轮椅，最近的电梯在哪儿？",
-          "ja": "母は車いすを使っています。一番近いエレベーターはどこですか？"
+          "en": "I've had plenty. I especially loved the soup.",
+          "zh-CN": "我已经吃得很饱了，尤其喜欢那道汤。",
+          "ja": "もう十分いただいたよ。特にスープがおいしかった。"
         },
         {
-          "en": "At the far end of this platform, near the toilets.",
-          "zh-CN": "在站台另一头，洗手间旁边。",
-          "ja": "ホームの端のトイレの近くです。"
+          "en": "Would you like to take some soup home for tomorrow?",
+          "zh-CN": "要不要打包点汤，明天喝？",
+          "ja": "明日の分にスープを少し持って帰る？"
         },
         {
-          "en": "Does it go all the way to the orange line?",
-          "zh-CN": "能直接到橙线吗？",
-          "ja": "オレンジラインまで直通ですか？"
+          "en": "I'd love that, if you have some to spare.",
+          "zh-CN": "要是有多的，那就太好了。",
+          "ja": "余っているならぜひ。"
         },
         {
-          "en": "No, take it up one floor and follow the blue lift signs.",
-          "zh-CN": "不是，先上去一层，再跟着蓝色电梯标志走。",
-          "ja": "いいえ。1階分上がって、青いエレベーターの案内に沿って進んでください。"
+          "en": "I'll get a container. Do you want rice too?",
+          "zh-CN": "我去拿个盒子。米饭也要吗？",
+          "ja": "容器を持ってくるね。ご飯もいる？"
         },
         {
-          "en": "So we change lifts once. Is that right?",
-          "zh-CN": "也就是说要换一次电梯，对吗？",
-          "ja": "つまりエレベーターを一度乗り換えるんですね？"
+          "en": "Just the soup, thanks. I'll bring the container back on Sunday.",
+          "zh-CN": "只要汤就好，谢谢。我周日把盒子送回来。",
+          "ja": "スープだけで大丈夫。日曜に容器を返しに来るね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The lift by the toilets is out of service. Can you take the escalator instead?",
-          "zh-CN": "洗手间旁的电梯停用了，你们能坐扶梯吗？",
-          "ja": "トイレ横のエレベーターは停止中です。エスカレーターは使えますか？"
+          "en": "I can pack some fish for your family. Would that help?",
+          "zh-CN": "我可以给你家人打包些鱼，带点吗？",
+          "ja": "ご家族に魚を少し包もうか。どう？"
         },
         "cue": {
-          "en": "Explain the wheelchair requirement and ask staff to show an alternative route without stairs.",
-          "zh-CN": "说明轮椅通行需求，请工作人员指一条无台阶的替代路线。",
-          "ja": "車いすを使っていることを伝え、段差のない別の経路を案内してもらいましょう。"
+          "en": "Decline because you have a long journey and compliment a dish you enjoyed.",
+          "zh-CN": "说明回去路途远，婉拒打包，再夸一道喜欢的菜。",
+          "ja": "帰りが長いことを理由に丁寧に断り、おいしかった料理を一つ褒めましょう。"
         },
         "model": {
-          "en": "My mum uses a wheelchair. Could you show us another way to the orange line without any stairs?",
-          "zh-CN": "我妈妈坐轮椅。能给我们指一条不用走楼梯去橙线的其他路线吗？",
-          "ja": "母は車いすを使っています。階段を使わずオレンジラインに行く別の道を教えてください。"
+          "en": "That's very kind, but it's a long trip home. I really enjoyed the fish, especially the sauce.",
+          "zh-CN": "你太客气了，不过我回家路很远。鱼真好吃，尤其是那个酱汁。",
+          "ja": "ありがとう。でも帰り道が長いから遠慮するね。魚、特にたれがおいしかったよ。"
         }
       }
     },
     {
       "number": 228,
       "title": {
-        "en": "Missing the last connection",
-        "zh-CN": "末班车换乘来不及",
-        "ja": "最終の乗り継ぎに間に合わない"
+        "en": "Leaving in time for the last bus",
+        "zh-CN": "告辞并约下次回请",
+        "ja": "終バスに合わせていとまを告げる"
       },
       "words": [
         {
-          "en": "last",
-          "zh-CN": "最后一班的",
-          "ja": "最終の"
+          "en": "better",
+          "zh-CN": "最好（提出建议）",
+          "ja": "〜したほうがいい"
         },
         {
-          "en": "miss",
-          "zh-CN": "错过",
-          "ja": "乗り遅れる"
+          "en": "next",
+          "zh-CN": "下次的",
+          "ja": "次の"
         }
       ],
       "phrase": {
-        "en": "in case we miss",
-        "zh-CN": "万一我们错过",
-        "ja": "乗り遅れた場合に備えて"
+        "en": "we'd better go",
+        "zh-CN": "我们得走了",
+        "ja": "そろそろ失礼します"
       },
       "dialogue": [
         {
-          "en": "The last metro leaves at eleven ten. What's the time now?",
-          "zh-CN": "末班地铁十一点十分开。现在几点？",
-          "ja": "終電は11時10分だよ。今何時？"
+          "en": "Stay a little longer! We're about to cut the fruit.",
+          "zh-CN": "再坐一会儿吧！正要切水果呢。",
+          "ja": "もう少しいてよ。これから果物を切るところだよ。"
         },
         {
-          "en": "It's ten fifty-five. The bus is still two stops away.",
-          "zh-CN": "十点五十五，公交还有两站才到。",
-          "ja": "10時55分。バスはまだ二つ手前だよ。"
+          "en": "We'd better go soon. The last bus leaves at nine.",
+          "zh-CN": "我们得早点走，末班车九点开。",
+          "ja": "そろそろ出たほうがよさそう。最終バスが9時なんだ。"
         },
         {
-          "en": "How long is the walk from the bus stop to the platform?",
-          "zh-CN": "从公交站走到地铁站台要多久？",
-          "ja": "バス停からホームまでは徒歩何分？"
+          "en": "I can drive you to the stop.",
+          "zh-CN": "我可以开车送你们去车站。",
+          "ja": "バス停まで車で送るよ。"
         },
         {
-          "en": "About eight minutes if we use the north entrance.",
-          "zh-CN": "走北入口大约八分钟。",
-          "ja": "北口からなら8分くらい。"
+          "en": "Thanks, but it's only a short walk. Can I help clear up first?",
+          "zh-CN": "谢谢，走过去很近。我先帮你收拾一下吧？",
+          "ja": "ありがとう。でも歩いてすぐだよ。先に片付けを手伝おうか？"
         },
         {
-          "en": "What if the bus gets here after eleven?",
-          "zh-CN": "如果公交十一点后才到呢？",
-          "ja": "バスが11時を過ぎて着いたら？"
+          "en": "It's all done. Did you have a good time?",
+          "zh-CN": "都收好了。今天玩得开心吗？",
+          "ja": "もう終わったよ。楽しめた？"
         },
         {
-          "en": "Let's check the night bus in case we miss the last train.",
-          "zh-CN": "查查夜班公交吧，万一赶不上末班车呢。",
-          "ja": "終電を逃したときのために深夜バスを調べよう。"
+          "en": "We had a wonderful time. Come to our place next time.",
+          "zh-CN": "我们很开心，下次来我们家吧。",
+          "ja": "とても楽しかったよ。今度はうちに来てね。"
         },
         {
-          "en": "There's one at eleven thirty, but it stops across the river.",
-          "zh-CN": "十一点半有一班，不过停在河对岸。",
-          "ja": "11時半にあるけど、川の向こうまでだよ。"
+          "en": "How about next weekend?",
+          "zh-CN": "下周末怎么样？",
+          "ja": "来週末はどう？"
         },
         {
-          "en": "Then we could share a taxi for the last part of the trip.",
-          "zh-CN": "那最后一段咱俩可以拼车回去。",
-          "ja": "じゃあ最後だけ二人でタクシーに乗ろうよ。"
+          "en": "Saturday would be lovely. I'll send you the details tomorrow.",
+          "zh-CN": "周六挺好。明天我把具体安排发你。",
+          "ja": "土曜がいいね。詳しいことは明日送るよ。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "It's eleven oh five. The last train leaves at eleven ten, and the platform is eight minutes away. What now?",
-          "zh-CN": "现在十一点零五。末班车十一点十分开，走到站台要八分钟。怎么办？",
-          "ja": "今11時5分。終電は11時10分で、ホームまで8分かかるよ。どうする？"
+          "en": "You just missed the last bus. Shall I call you a car, or would you like to stay here tonight?",
+          "zh-CN": "你们刚错过末班车。要我叫车还是今晚住这儿？",
+          "ja": "最終バスが出ちゃったよ。車を呼ぼうか、それとも今夜は泊まる？"
         },
         "cue": {
-          "en": "Explain why the metro will not work and suggest a two-part route home.",
-          "zh-CN": "说明地铁为何赶不上，再提一个分两段回家的方案。",
-          "ja": "終電に間に合わない理由と、二つの交通手段を使う帰宅案を伝えましょう。"
+          "en": "Thank the host, choose an option and confirm the invitation for next Saturday.",
+          "zh-CN": "感谢主人，选择一种安排，再确认下周六的邀请。",
+          "ja": "お礼を言ってどちらかを選び、来週土曜の招待も確認しましょう。"
         },
         "model": {
-          "en": "We only have five minutes, so we'll miss the train. Let's take the night bus and share a taxi from there.",
-          "zh-CN": "只剩五分钟，赶不上地铁了。坐夜班车，再从那边拼辆出租车吧。",
-          "ja": "あと5分じゃ終電に間に合わないね。深夜バスに乗って、そこから一緒にタクシーで帰ろう。"
+          "en": "Thanks. A car would be great. We'd still love to have you over for dinner next Saturday.",
+          "zh-CN": "谢谢，帮我们叫辆车就好。下周六还是请你们来家里吃晚饭。",
+          "ja": "ありがとう。車をお願いできると助かるよ。来週の土曜はぜひうちで夕飯を食べようね。"
         }
       }
     }

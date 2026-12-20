@@ -1,512 +1,512 @@
 {
   "unit": 31,
   "title": {
-    "en": "Paying in shops and splitting bills",
-    "zh-CN": "扫码、找零和分账",
-    "ja": "店頭での支払いと割り勘"
+    "en": "Catching names and numbers on the move",
+    "zh-CN": "听清站名、车次和时间",
+    "ja": "駅名や便名と時刻を聞き取る"
   },
   "lessons": [
     {
       "number": 181,
       "title": {
-        "en": "Whose code do I scan?",
-        "zh-CN": "谁扫谁的码",
-        "ja": "どちらのコードを読み取る？"
+        "en": "Fifteen or fifty",
+        "zh-CN": "十五和五十听清楚了吗",
+        "ja": "15と50の聞き分け"
       },
       "words": [
         {
-          "en": "pay",
-          "zh-CN": "付款",
-          "ja": "支払う"
+          "en": "fifteen",
+          "zh-CN": "十五",
+          "ja": "十五"
         },
         {
-          "en": "code",
-          "zh-CN": "码、代码",
-          "ja": "コード"
+          "en": "fifty",
+          "zh-CN": "五十",
+          "ja": "五十"
         }
       ],
       "phrase": {
-        "en": "show you my code",
-        "zh-CN": "给你看我的付款码",
-        "ja": "自分のコードを見せる"
+        "en": "did you say",
+        "zh-CN": "你刚才说的是",
+        "ja": "今〜と言いましたか"
       },
       "dialogue": [
         {
-          "en": "That's twenty-eight yuan. How would you like to pay?",
-          "zh-CN": "一共二十八元。怎么支付？",
-          "ja": "28元です。お支払いはどうしますか？"
+          "en": "Take bus fifteen from the stop over there.",
+          "zh-CN": "去那边的车站坐十五路。",
+          "ja": "あちらの停留所から15番に乗ってください。"
         },
         {
-          "en": "I'll pay with my phone. Do I scan this code?",
-          "zh-CN": "手机支付。我扫这个码吗？",
-          "ja": "スマホで払います。このコードを読み取りますか？"
+          "en": "Sorry, did you say fifteen or fifty?",
+          "zh-CN": "不好意思，你说的是十五还是五十？",
+          "ja": "すみません、15ですか、50ですか？"
         },
         {
-          "en": "That's for the menu. I'll scan yours here.",
-          "zh-CN": "那是菜单码，我这里扫您的码。",
-          "ja": "それはメニュー用です。こちらでお客様のコードを読み取ります。"
+          "en": "Fifteen. One, five.",
+          "zh-CN": "十五，一、五。",
+          "ja": "15です。1と5です。"
         },
         {
-          "en": "So I just show you my code?",
-          "zh-CN": "那我出示付款码就行？",
-          "ja": "では私のコードをお見せするだけですね？"
+          "en": "One, five. Does it go to the museum?",
+          "zh-CN": "一、五。到博物馆吗？",
+          "ja": "1、5ですね。博物館に行きますか？"
         },
         {
-          "en": "Yes, with the screen facing me.",
-          "zh-CN": "对，屏幕朝我这边。",
-          "ja": "はい。画面をこちらに向けてください。"
+          "en": "Yes. Fifty goes to the airport.",
+          "zh-CN": "到。五十路是去机场的。",
+          "ja": "はい。50番は空港行きです。"
         },
         {
-          "en": "Is this bright enough?",
-          "zh-CN": "这个亮度够吗？",
-          "ja": "この明るさで大丈夫ですか？"
+          "en": "Do both buses stop here?",
+          "zh-CN": "两路车都在这儿停吗？",
+          "ja": "両方ともここに止まりますか？"
         },
         {
-          "en": "Yes, that's gone through. Would you like a receipt?",
-          "zh-CN": "可以，支付成功。要小票吗？",
-          "ja": "はい、決済できました。レシートは要りますか？"
+          "en": "They do. Check the number on the front.",
+          "zh-CN": "对，看车前面的号码。",
+          "ja": "はい。車両の前の番号を見てください。"
         },
         {
-          "en": "Yes, please. It's for my office.",
-          "zh-CN": "麻烦给我一张，公司要用。",
-          "ja": "はい、会社で必要なんです。"
+          "en": "Thanks. I'll look for the one that says fifteen.",
+          "zh-CN": "谢谢，我找写着十五的那辆。",
+          "ja": "ありがとう。15と書いてあるバスを探します。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Our scanner isn't working today. Can you scan the code on the counter?",
-          "zh-CN": "今天扫码枪坏了。您能扫柜台上的码吗？",
-          "ja": "今日は読み取り機が動きません。カウンターのコードを読み取れますか？"
+          "en": "The coach to the coast leaves from bay fourteen.",
+          "zh-CN": "去海边的大巴从十四号站台发车。",
+          "ja": "海辺に行くバスは14番乗り場から出ます。"
         },
         "cue": {
-          "en": "Agree and check how much to enter before paying.",
-          "zh-CN": "答应扫码，付款前确认输入多少金额。",
-          "ja": "了承し、支払う前に入力する金額を確認しましょう。"
+          "en": "Check whether you heard fourteen or forty, then repeat fourteen as two digits.",
+          "zh-CN": "确认十四还是四十，再把十四拆成两位数字复述。",
+          "ja": "14か40か確かめ、14を一桁ずつ復唱しましょう。"
         },
         "model": {
-          "en": "Sure. Is twenty-eight yuan the amount I should enter?",
-          "zh-CN": "好，需要输入的金额是二十八元吗？",
-          "ja": "はい。入力する金額は28元で合っていますか？"
+          "en": "Did you say fourteen or forty? Fourteen, as in one, four?",
+          "zh-CN": "您说的是十四还是四十？是十四，一、四吗？",
+          "ja": "14ですか、40ですか？14、つまり1と4ですね？"
         }
       }
     },
     {
       "number": 182,
       "title": {
-        "en": "Waiting for payment to go through",
-        "zh-CN": "支付显示处理中",
-        "ja": "決済が処理中のまま"
+        "en": "The stop after the bridge",
+        "zh-CN": "桥头和过桥后别听反",
+        "ja": "橋の手前か向こう側か"
       },
       "words": [
         {
-          "en": "screen",
-          "zh-CN": "屏幕",
-          "ja": "画面"
+          "en": "bridge",
+          "zh-CN": "桥",
+          "ja": "橋"
         },
         {
-          "en": "through",
-          "zh-CN": "完成、通过",
-          "ja": "完了して"
+          "en": "after",
+          "zh-CN": "在……之后",
+          "ja": "〜の後"
         }
       ],
       "phrase": {
-        "en": "has it gone through",
-        "zh-CN": "支付成功了吗",
-        "ja": "決済は通りましたか"
+        "en": "before or after",
+        "zh-CN": "之前还是之后",
+        "ja": "前ですか後ですか"
       },
       "dialogue": [
         {
-          "en": "I haven't seen your payment come in yet.",
-          "zh-CN": "我这边还没看到收款。",
-          "ja": "まだこちらで入金を確認できていません。"
+          "en": "Get off at the first stop after the bridge.",
+          "zh-CN": "过桥后第一站下。",
+          "ja": "橋を渡って最初の停留所で降りてください。"
         },
         {
-          "en": "My screen says it's still processing.",
-          "zh-CN": "我的屏幕显示还在处理中。",
-          "ja": "画面にはまだ処理中と出ています。"
+          "en": "Was that before or after the bridge?",
+          "zh-CN": "您说的是过桥前还是过桥后？",
+          "ja": "橋を渡る前ですか、後ですか？"
         },
         {
-          "en": "Could you try again?",
-          "zh-CN": "能再付一次吗？",
-          "ja": "もう一度試してもらえますか？"
+          "en": "After it. You'll see the river on your left.",
+          "zh-CN": "过桥后，左边能看到河。",
+          "ja": "渡った後です。左に川が見えます。"
         },
         {
-          "en": "Can we check the first payment before I try again?",
-          "zh-CN": "能先核实第一笔再试吗？",
-          "ja": "もう一度払う前に最初の決済を確認できますか？"
+          "en": "Do you know the name of the stop?",
+          "zh-CN": "您知道站名吗？",
+          "ja": "停留所の名前は分かりますか？"
         },
         {
-          "en": "Of course. What time did you pay?",
-          "zh-CN": "当然，您几点付的？",
-          "ja": "もちろん。何時に支払いましたか？"
+          "en": "It's River Park, not River Road.",
+          "zh-CN": "叫滨河公园，不是滨河路。",
+          "ja": "リバーパークです。リバーロードではありません。"
         },
         {
-          "en": "At two fifteen. Has it gone through now?",
-          "zh-CN": "两点一刻。现在成功了吗？",
-          "ja": "2時15分です。今は通りましたか？"
+          "en": "Could you point it out on this map?",
+          "zh-CN": "您能在这张地图上指一下吗？",
+          "ja": "この地図で指していただけますか？"
         },
         {
-          "en": "Yes, it's just come through. Once only.",
-          "zh-CN": "收到了，刚刚到账，就一笔。",
-          "ja": "はい、今確認できました。1回分だけです。"
+          "en": "Here, by the green circle.",
+          "zh-CN": "这儿，绿色圆圈旁边。",
+          "ja": "ここ、緑の丸の隣です。"
         },
         {
-          "en": "Thanks for checking. I'll close the app now.",
-          "zh-CN": "谢谢你核对。那我关掉应用了。",
-          "ja": "確認ありがとう。アプリを閉じますね。"
+          "en": "I see. I'll get off at River Park after we cross the bridge.",
+          "zh-CN": "明白了，过了桥在滨河公园下。",
+          "ja": "分かりました。橋を渡ったらリバーパークで降ります。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "My screen shows two payments for the same amount. Did you pay twice?",
-          "zh-CN": "我这边有两笔相同金额的收款。您付了两次吗？",
-          "ja": "同額の決済が2件あります。2回払いましたか？"
+          "en": "You need the stop just before the tunnel, by the library.",
+          "zh-CN": "要在隧道前面图书馆旁边那站下。",
+          "ja": "トンネルの手前、図書館のそばで降ります。"
         },
         "cue": {
-          "en": "Say you paid once and suggest checking both times and amounts together.",
-          "zh-CN": "说明你只付了一次，提议一起核对时间和金额。",
-          "ja": "支払いは1回だけだと伝え、両方の時刻と金額を一緒に確認しましょう。"
+          "en": "Repeat the landmark and check that you should get off before entering the tunnel.",
+          "zh-CN": "复述地标，确认进隧道之前就下车。",
+          "ja": "目印を復唱して、トンネルに入る前に降りるか確認しましょう。"
         },
         "model": {
-          "en": "I only paid once. Could we check the times and amounts together?",
-          "zh-CN": "我只付了一次。能一起核对一下时间和金额吗？",
-          "ja": "一度しか払っていません。時刻と金額を一緒に確認できますか？"
+          "en": "So I get off by the library, before the bus goes into the tunnel. Is that right?",
+          "zh-CN": "所以是在图书馆旁下，车进隧道之前就下，对吗？",
+          "ja": "図書館のそばで、バスがトンネルに入る前に降りるんですね？"
         }
       }
     },
     {
       "number": 183,
       "title": {
-        "en": "Checking the change",
-        "zh-CN": "核对现金找零",
-        "ja": "お釣りを確かめる"
+        "en": "A missed announcement",
+        "zh-CN": "站台广播没听清",
+        "ja": "ホームの放送を聞き逃す"
       },
       "words": [
         {
-          "en": "change",
-          "zh-CN": "找零",
-          "ja": "お釣り"
+          "en": "train",
+          "zh-CN": "列车",
+          "ja": "列車"
         },
         {
-          "en": "gave",
-          "zh-CN": "给了",
-          "ja": "渡した"
+          "en": "platform",
+          "zh-CN": "站台",
+          "ja": "ホーム"
         }
       ],
       "phrase": {
-        "en": "out of fifty",
-        "zh-CN": "用五十元付",
-        "ja": "50からの支払いで"
+        "en": "I didn't catch",
+        "zh-CN": "我没听清",
+        "ja": "聞き取れませんでした"
       },
       "dialogue": [
         {
-          "en": "That's thirty-two ringgit altogether.",
-          "zh-CN": "一共三十二林吉特。",
-          "ja": "全部で32リンギットです。"
+          "en": "Did you hear that announcement?",
+          "zh-CN": "刚才的广播你听见了吗？",
+          "ja": "今の放送を聞きましたか？"
         },
         {
-          "en": "Here's fifty. Do you have change?",
-          "zh-CN": "给您五十，能找开吗？",
-          "ja": "50で。お釣りはありますか？"
+          "en": "I didn't catch the last part. What did they say?",
+          "zh-CN": "最后一段没听清，说什么了？",
+          "ja": "最後が聞き取れませんでした。何と言っていましたか？"
         },
         {
-          "en": "Yes. Here's eight ringgit back.",
-          "zh-CN": "有，找您八林吉特。",
-          "ja": "はい、8リンギットのお返しです。"
+          "en": "Our train has moved to another platform.",
+          "zh-CN": "我们的车改站台了。",
+          "ja": "列車のホームが変わりました。"
         },
         {
-          "en": "Sorry, I think I gave you a fifty.",
-          "zh-CN": "不好意思，我记得我给的是五十。",
-          "ja": "すみません、50をお渡ししたと思います。"
+          "en": "Which platform do we need now?",
+          "zh-CN": "现在该去几号站台？",
+          "ja": "今度は何番ホームですか？"
         },
         {
-          "en": "Oh, let me check the note.",
-          "zh-CN": "哦，让我看看纸币。",
-          "ja": "あ、紙幣を確認しますね。"
+          "en": "Platform six, on the other side.",
+          "zh-CN": "六号，在对面。",
+          "ja": "反対側の6番です。"
         },
         {
-          "en": "Thirty-two out of fifty should leave eighteen, right?",
-          "zh-CN": "五十减三十二，应该找十八，对吧？",
-          "ja": "50から32を引いたら18ですよね？"
+          "en": "Has the departure time changed too?",
+          "zh-CN": "发车时间也变了吗？",
+          "ja": "発車時刻も変わりましたか？"
         },
         {
-          "en": "You're right. Here's the other ten.",
-          "zh-CN": "对，再找您十块。",
-          "ja": "そうですね。残りの10です。"
+          "en": "No, it's still ten twenty.",
+          "zh-CN": "没有，还是十点二十。",
+          "ja": "いいえ、10時20分のままです。"
         },
         {
-          "en": "That's eighteen now. Thank you.",
-          "zh-CN": "这下十八了，谢谢。",
-          "ja": "これで18です。ありがとう。"
+          "en": "We've got eight minutes. Let's take the stairs.",
+          "zh-CN": "还有八分钟，咱们走楼梯吧。",
+          "ja": "あと8分です。階段を使いましょう。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Your meal is twenty-seven ringgit. Here's twenty back from fifty.",
-          "zh-CN": "餐费二十七林吉特。收您五十，找您二十。",
-          "ja": "お食事は27リンギットです。50お預かりして20のお返しです。"
+          "en": "The boat announcement was hard to hear over the engine.",
+          "zh-CN": "发动机太响了，船上的广播听不清。",
+          "ja": "エンジン音で船内放送が聞き取りにくかったね。"
         },
         "cue": {
-          "en": "Politely say how much change you expected and what is missing.",
-          "zh-CN": "礼貌说出应找的金额和差额。",
-          "ja": "正しいお釣りと不足分を丁寧に伝えましょう。"
+          "en": "Say you missed the port name. Ask if the next stop is the island.",
+          "zh-CN": "说没听清港口名字，问下一站是不是那个岛。",
+          "ja": "港の名前を聞き逃したと伝え、次が島か聞きましょう。"
         },
         "model": {
-          "en": "Excuse me, I think my change should be twenty-three. I'm three ringgit short.",
-          "zh-CN": "不好意思，应该找我二十三吧。还差三林吉特。",
-          "ja": "すみません、お釣りは23ではないでしょうか。3リンギット足りません。"
+          "en": "I didn't catch the name of the port. Is the island our next stop?",
+          "zh-CN": "我没听清港口名，下一站是那个岛吗？",
+          "ja": "港の名前が聞き取れませんでした。次はあの島ですか？"
         }
       }
     },
     {
       "number": 184,
       "title": {
-        "en": "A discount that didn't appear",
-        "zh-CN": "优惠券怎么没减钱",
-        "ja": "クーポンの割引が反映されない"
+        "en": "Listening for a letter in a train number",
+        "zh-CN": "核对车次开头的字母",
+        "ja": "列車番号の頭文字を確認する"
       },
       "words": [
         {
-          "en": "total",
-          "zh-CN": "总额",
-          "ja": "合計"
+          "en": "letter",
+          "zh-CN": "字母",
+          "ja": "アルファベット"
         },
         {
-          "en": "count",
-          "zh-CN": "算入",
-          "ja": "数に入る"
+          "en": "ticket",
+          "zh-CN": "车票",
+          "ja": "切符"
         }
       ],
       "phrase": {
-        "en": "does it apply to",
-        "zh-CN": "它适用于……吗",
-        "ja": "〜も対象になりますか"
+        "en": "starts with",
+        "zh-CN": "以……开头",
+        "ja": "〜で始まる"
       },
       "dialogue": [
         {
-          "en": "You have a ten-yuan coupon. Do you want to use it?",
-          "zh-CN": "您有张十元券，要用吗？",
-          "ja": "10元のクーポンがあります。使いますか？"
+          "en": "Are you waiting for the train to Suzhou?",
+          "zh-CN": "您在等去苏州的列车吗？",
+          "ja": "蘇州行きの列車をお待ちですか？"
         },
         {
-          "en": "Yes. Does it apply to everything here?",
-          "zh-CN": "要。我这些东西都能用吗？",
-          "ja": "はい。ここにあるもの全部が対象ですか？"
+          "en": "Yes. The number on my ticket starts with a G.",
+          "zh-CN": "对，我票上的车次是 G 开头的。",
+          "ja": "はい。切符の列車番号は G で始まります。"
         },
         {
-          "en": "Only full-price items count toward the fifty-yuan minimum.",
-          "zh-CN": "只有原价商品计入满五十元的门槛。",
-          "ja": "50元の最低利用額に含まれるのは定価の商品だけです。"
+          "en": "Can you read the rest of the number?",
+          "zh-CN": "能念一下后面的数字吗？",
+          "ja": "続きの数字を読めますか？"
         },
         {
-          "en": "My total is sixty. How much of that counts?",
-          "zh-CN": "总共六十，有多少算在内？",
-          "ja": "合計は60です。そのうち対象はいくらですか？"
+          "en": "Two, six, one. Is that the train on the screen?",
+          "zh-CN": "二、六、一。是屏幕上那趟吗？",
+          "ja": "2、6、1です。画面の列車ですか？"
         },
         {
-          "en": "Forty-eight. The socks are already on sale.",
-          "zh-CN": "四十八，袜子已经打折了。",
-          "ja": "48です。靴下はすでに割引になっています。"
+          "en": "Look at the first letter. That one is a D.",
+          "zh-CN": "看第一个字母，那趟是 D。",
+          "ja": "最初の文字を見てください。あれは D です。"
         },
         {
-          "en": "I need a pen anyway. Does this one count?",
-          "zh-CN": "我正好要买支笔，这支算吗？",
-          "ja": "ちょうどペンも必要です。これは対象ですか？"
+          "en": "Oh, the digits are the same. Where's mine?",
+          "zh-CN": "噢，数字一样。我的车在哪儿？",
+          "ja": "数字は同じですね。私のはどこですか？"
         },
         {
-          "en": "Yes. That's three more, and now the coupon works.",
-          "zh-CN": "算，再加三元。现在券能用了。",
-          "ja": "はい。3元増えてクーポンが使えるようになりました。"
+          "en": "It's on the next line, below the clock.",
+          "zh-CN": "在下一行，时钟下面。",
+          "ja": "時計の下の次の行です。"
         },
         {
-          "en": "So the new total is fifty-three yuan after the discount?",
-          "zh-CN": "那优惠后一共五十三元，对吗？",
-          "ja": "では割引後の合計は53元ですね？"
+          "en": "There it is. G two six one. Thanks for pointing that out.",
+          "zh-CN": "找到了，是 G 二六一。谢谢提醒。",
+          "ja": "ありました。G261 です。教えてくれてありがとう。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "You need another eight yuan to use a five-yuan coupon. Would you like to add something?",
-          "zh-CN": "再买八元就能用五元券，要添点东西吗？",
-          "ja": "あと8元で5元引きのクーポンが使えます。何か追加しますか？"
+          "en": "There are two services with the number thirty. Which bus are you waiting for?",
+          "zh-CN": "有两趟车的号码里都有三十。您等哪一趟？",
+          "ja": "30の付くバスは2本あります。どちらをお待ちですか？"
         },
         "cue": {
-          "en": "Decline because you do not need anything else and request the current total.",
-          "zh-CN": "说明没有别的需要，不凑单了，问目前总额。",
-          "ja": "これ以上必要ないので断り、今の合計を聞きましょう。"
+          "en": "Say your bus is A30. Ask if it stops in the same place as B30.",
+          "zh-CN": "你等的是 A30，问是否和 B30 在同一地点停车。",
+          "ja": "A30を待っていると伝え、B30と同じ場所に止まるか聞きましょう。"
         },
         "model": {
-          "en": "No, thanks. I don't need anything else. What's the total without the coupon?",
-          "zh-CN": "不用了，谢谢。我没别的要买。不用券一共多少钱？",
-          "ja": "いいえ、他には必要ありません。クーポンなしだと合計はいくらですか？"
+          "en": "I'm waiting for A thirty. Does it stop in the same place as B thirty?",
+          "zh-CN": "我等 A30。它和 B30 在同一个地方停吗？",
+          "ja": "A30を待っています。B30と同じ場所に止まりますか？"
         }
       }
     },
     {
       "number": 185,
       "title": {
-        "en": "Splitting the bill with friends",
-        "zh-CN": "朋友聚餐怎么分账",
-        "ja": "友達と会計を分ける"
+        "en": "Reading the evening timetable",
+        "zh-CN": "把二十四小时制说清楚",
+        "ja": "24時間表示を言い換える"
       },
       "words": [
         {
-          "en": "share",
-          "zh-CN": "分摊的份额",
-          "ja": "負担分"
+          "en": "means",
+          "zh-CN": "意思是",
+          "ja": "意味する"
         },
         {
-          "en": "equal",
-          "zh-CN": "相等的",
-          "ja": "均等な"
+          "en": "night",
+          "zh-CN": "晚上",
+          "ja": "夜"
         }
       ],
       "phrase": {
-        "en": "split the bill",
-        "zh-CN": "分摊账单",
-        "ja": "割り勘にする"
+        "en": "in the evening",
+        "zh-CN": "在晚上",
+        "ja": "夜に"
       },
       "dialogue": [
         {
-          "en": "The restaurant only takes one payment per table.",
-          "zh-CN": "这家店每桌只能一起结账。",
-          "ja": "この店はテーブルごとにまとめ払いなんだって。"
+          "en": "The last shuttle is at twenty fifteen.",
+          "zh-CN": "末班接驳车是二十点十五分。",
+          "ja": "最終シャトルは20時15分です。"
         },
         {
-          "en": "I can pay first. Shall we split the bill afterwards?",
-          "zh-CN": "我可以先付，之后咱们再分账好吗？",
-          "ja": "先に私が払うよ。その後で割り勘にする？"
+          "en": "That means eight fifteen in the evening, right?",
+          "zh-CN": "也就是晚上八点十五分，对吗？",
+          "ja": "夜の8時15分ということですね？"
         },
         {
-          "en": "Sure. Four equal shares?",
-          "zh-CN": "行，四个人平分吗？",
-          "ja": "うん。4人で均等に分ける？"
+          "en": "Right. The one before it leaves at nineteen forty.",
+          "zh-CN": "对，前一班十九点四十分发车。",
+          "ja": "はい。その前は19時40分発です。"
         },
         {
-          "en": "Let's split the food into four equal parts.",
-          "zh-CN": "吃的按四个人平分吧。",
-          "ja": "食事代は4人で均等に分けよう。"
+          "en": "If we miss the seven forty, how long is the wait?",
+          "zh-CN": "如果错过七点四十那班，要等多久？",
+          "ja": "7時40分を逃すと何分待ちますか？"
         },
         {
-          "en": "What about the drinks? I just had water.",
-          "zh-CN": "那饮料呢？我只喝了水。",
-          "ja": "飲み物代は？私は水だけだったよ。"
+          "en": "Thirty-five minutes. The shop closes at eight.",
+          "zh-CN": "三十五分钟。小店八点关门。",
+          "ja": "35分です。売店は8時に閉まります。"
         },
         {
-          "en": "We can each pay for our own drink.",
-          "zh-CN": "饮料各付各的。",
-          "ja": "飲み物はそれぞれ自分の分を払おう。"
+          "en": "Is there somewhere to sit at night?",
+          "zh-CN": "晚上有地方坐吗？",
+          "ja": "夜も座れるところはありますか？"
         },
         {
-          "en": "The food was a hundred and sixty yuan.",
-          "zh-CN": "饭菜一百六十元。",
-          "ja": "食事代は160元だね。"
+          "en": "The waiting room stays open until the last bus leaves.",
+          "zh-CN": "候车室开到末班车发走。",
+          "ja": "待合室は最終便が出るまで開いています。"
         },
         {
-          "en": "Then your share is forty yuan if the water was free.",
-          "zh-CN": "那如果水免费，你那份是四十元。",
-          "ja": "水が無料なら、あなたの分は40元だよ。"
+          "en": "Then we can wait inside if we're late.",
+          "zh-CN": "那即使晚了也能在里面等。",
+          "ja": "では遅れても中で待てますね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "There are three of us. Food came to ninety and my tea was eight. How much do I owe you?",
-          "zh-CN": "我们三个人，饭菜九十，我的茶八块。我该给你多少？",
-          "ja": "3人で食事が90、私のお茶は8だったね。いくら払えばいい？"
+          "en": "Your ferry leaves at eighteen fifty. Please arrive twenty minutes early.",
+          "zh-CN": "渡轮十八点五十分开，请提前二十分钟到。",
+          "ja": "フェリーは18時50分発です。20分前にお越しください。"
         },
         "cue": {
-          "en": "Split the food equally and add just that person's tea.",
-          "zh-CN": "均分饭菜钱，再单独加上对方的茶钱。",
-          "ja": "食事代を均等に分け、その人のお茶代だけを加えましょう。"
+          "en": "Confirm both times in everyday English using a twelve-hour clock.",
+          "zh-CN": "用日常十二小时制说出开船时间和应到时间。",
+          "ja": "12時間制で出発時刻と到着すべき時刻を言いましょう。"
         },
         "model": {
-          "en": "Your share of the food is thirty. With your tea, that's thirty-eight yuan.",
-          "zh-CN": "饭菜你分摊三十，加上茶一共三十八元。",
-          "ja": "食事の分が30、お茶を入れて38元だよ。"
+          "en": "So the boat leaves at six fifty in the evening, and I should be here by six thirty.",
+          "zh-CN": "也就是傍晚六点五十开船，我六点半前要到。",
+          "ja": "夕方6時50分発で、6時半までに来ればいいんですね。"
         }
       }
     },
     {
       "number": 186,
       "title": {
-        "en": "A receipt for the whole table",
-        "zh-CN": "核对整桌小票和发票",
-        "ja": "全員分の明細と領収書を確認する"
+        "en": "Departure or arrival?",
+        "zh-CN": "发车和到达别弄反",
+        "ja": "出発と到着を聞き分ける"
       },
       "words": [
         {
-          "en": "company",
-          "zh-CN": "公司",
-          "ja": "会社"
+          "en": "arrival",
+          "zh-CN": "到达",
+          "ja": "到着"
         },
         {
-          "en": "copy",
-          "zh-CN": "副本",
-          "ja": "控え"
+          "en": "departure",
+          "zh-CN": "出发",
+          "ja": "出発"
         }
       ],
       "phrase": {
-        "en": "a copy of",
-        "zh-CN": "一份……的副本",
-        "ja": "〜の控え"
+        "en": "the time it leaves",
+        "zh-CN": "发车的时间",
+        "ja": "出発する時刻"
       },
       "dialogue": [
         {
-          "en": "Do you need the receipt or a company invoice?",
-          "zh-CN": "您要小票还是公司发票？",
-          "ja": "レシートと会社名入りの領収書、どちらが必要ですか？"
+          "en": "The express gets in at nine ten.",
+          "zh-CN": "快车九点十分到。",
+          "ja": "急行は9時10分に着きます。"
         },
         {
-          "en": "Both, please. Can I see a copy of the bill first?",
-          "zh-CN": "都要。能先给我看一下账单吗？",
-          "ja": "両方お願いします。先に会計の明細を見せていただけますか？"
+          "en": "Sorry, is that the time it leaves or the time it arrives?",
+          "zh-CN": "不好意思，那是出发时间还是到达时间？",
+          "ja": "すみません、それは出発時刻ですか、到着時刻ですか？"
         },
         {
-          "en": "Here you go. The total is two hundred and ten.",
-          "zh-CN": "给您，一共两百一十元。",
-          "ja": "こちらです。合計210元です。"
+          "en": "That's the arrival time at the airport.",
+          "zh-CN": "那是到机场的时间。",
+          "ja": "空港に着く時刻です。"
         },
         {
-          "en": "This shows two pots of tea. We only had one.",
-          "zh-CN": "这上面是两壶茶，我们只点了一壶。",
-          "ja": "お茶が二つになっていますが、一つしか頼んでいません。"
+          "en": "And what's the departure time from here?",
+          "zh-CN": "那从这儿几点出发？",
+          "ja": "ここを出るのは何時ですか？"
         },
         {
-          "en": "Sorry about that. I'll take fifteen yuan off.",
-          "zh-CN": "不好意思，给您减掉十五元。",
-          "ja": "失礼しました。15元引きます。"
+          "en": "Eight thirty. There's also a slower bus at eight.",
+          "zh-CN": "八点半。八点还有一班慢车。",
+          "ja": "8時半です。8時発の各停もあります。"
         },
         {
-          "en": "Thanks. Can you put my company name on the invoice?",
-          "zh-CN": "谢谢，发票能开公司抬头吗？",
-          "ja": "ありがとう。領収書の宛名を会社名にできますか？"
+          "en": "Which one gets to the airport first?",
+          "zh-CN": "哪班先到机场？",
+          "ja": "どちらが先に空港に着きますか？"
         },
         {
-          "en": "Yes. Please enter the details on this screen.",
-          "zh-CN": "可以，请在这个屏幕上填写信息。",
-          "ja": "はい。こちらの画面に詳細をご入力ください。"
+          "en": "The express. The other bus arrives at nine twenty.",
+          "zh-CN": "快车。另一班九点二十到。",
+          "ja": "急行です。もう一方は9時20分着です。"
         },
         {
-          "en": "I'll do that. Could you print a copy of the corrected bill too?",
-          "zh-CN": "好。能把更正后的账单也打印一份吗？",
-          "ja": "はい。訂正した明細も1部印刷していただけますか？"
+          "en": "Then I'll take the eight thirty express. It gets there ten minutes earlier.",
+          "zh-CN": "那我坐八点半的快车，能早到十分钟。",
+          "ja": "では8時半の急行にします。10分早く着きますね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I've taken the extra tea off. Should I send the invoice for two hundred and ten yuan now?",
-          "zh-CN": "多算的茶已经减掉了。现在发您二百一十元的发票吗？",
-          "ja": "余分なお茶代は引きました。210元で領収書を発行していいですか？"
+          "en": "The local leaves at seven and gets in at eight forty. The express leaves at seven twenty and arrives at eight thirty.",
+          "zh-CN": "慢车七点开，八点四十到。快车七点二十开，八点半到。",
+          "ja": "各停は7時発8時40分着、急行は7時20分発8時半着です。"
         },
         "cue": {
-          "en": "Correct the amount after removing fifteen yuan and ask for a new receipt too.",
-          "zh-CN": "说明扣掉十五元后的正确金额，再要一张新小票。",
-          "ja": "15元引いた後の正しい金額を伝え、レシートも新しくしてもらいましょう。"
+          "en": "You need to arrive by eight thirty-five. Choose a service and explain why the other one will not work.",
+          "zh-CN": "要在八点三十五前到，选车并解释另一班为什么不合适。",
+          "ja": "8時35分までに着く便を選び、もう一方では間に合わない理由を説明しましょう。"
         },
         "model": {
-          "en": "It should be a hundred and ninety-five yuan now. Could I get a new receipt as well?",
-          "zh-CN": "现在应该是一百九十五元。可以再给我一张新小票吗？",
-          "ja": "今は195元のはずです。新しいレシートもいただけますか？"
+          "en": "I'll take the seven twenty express. The local gets there five minutes too late.",
+          "zh-CN": "我坐七点二十的快车。慢车会晚到五分钟。",
+          "ja": "7時20分発の急行にします。各停では5分遅れます。"
         }
       }
     }

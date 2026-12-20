@@ -1,512 +1,512 @@
 {
   "unit": 24,
   "title": {
-    "en": "Cooking a meal together",
-    "zh-CN": "一起做家常饭",
-    "ja": "一緒に家庭料理を作る"
+    "en": "Online orders and returns",
+    "zh-CN": "网购、取件与退换",
+    "ja": "ネット通販と商品の受け取り・返品"
   },
   "lessons": [
     {
       "number": 139,
       "title": {
-        "en": "Measuring rice for four",
-        "zh-CN": "四个人量米煮饭",
-        "ja": "4人分の米を量る"
+        "en": "Reading the size chart",
+        "zh-CN": "看网购尺码表",
+        "ja": "サイズ表を読み解く"
       },
       "words": [
         {
-          "en": "cup",
-          "zh-CN": "量杯、一杯",
-          "ja": "カップ"
+          "en": "size",
+          "zh-CN": "尺码",
+          "ja": "サイズ"
         },
         {
-          "en": "four",
-          "zh-CN": "四",
-          "ja": "四"
+          "en": "measure",
+          "zh-CN": "测量",
+          "ja": "測る"
         }
       ],
       "phrase": {
-        "en": "one more cup",
-        "zh-CN": "再加一杯",
-        "ja": "もう1杯"
+        "en": "how do I measure",
+        "zh-CN": "我该怎样量",
+        "ja": "どう測ればいいですか"
       },
       "dialogue": [
         {
-          "en": "How much rice do we usually cook?",
-          "zh-CN": "平时咱们煮多少米？",
-          "ja": "いつもお米はどれくらい炊く？"
+          "en": "Are you looking at the size chart for the jacket?",
+          "zh-CN": "您在看外套的尺码表吗？",
+          "ja": "ジャケットのサイズ表をご覧ですか？"
         },
         {
-          "en": "One cup for the two of us.",
-          "zh-CN": "咱俩吃一杯。",
-          "ja": "二人分で1カップだよ。"
+          "en": "Yes. Is this the size of the jacket or my body?",
+          "zh-CN": "对，表里写的是衣服尺寸还是身体尺寸？",
+          "ja": "はい。これは服の寸法ですか、それとも体の寸法ですか？"
         },
         {
-          "en": "But your parents are coming for dinner.",
-          "zh-CN": "可你爸妈要来吃晚饭。",
-          "ja": "でも今日はご両親が来るよね。"
+          "en": "It's the jacket itself. Compare it with one you own.",
+          "zh-CN": "是衣服的。您可以跟自己的外套比一比。",
+          "ja": "服の寸法です。お手持ちのものと比べてください。"
         },
         {
-          "en": "Right. Let's add one more cup for them.",
-          "zh-CN": "对，给他们再加一杯。",
-          "ja": "そうだね。二人の分をもう1カップ足そう。"
+          "en": "How do I measure the width?",
+          "zh-CN": "宽度应该怎么量？",
+          "ja": "幅はどう測ればいいですか？"
         },
         {
-          "en": "Is that enough for four?",
-          "zh-CN": "四个人够吗？",
-          "ja": "4人分で足りる？"
+          "en": "Lay it flat and measure across the chest.",
+          "zh-CN": "把衣服平铺，横着量胸前的宽度。",
+          "ja": "平らに置いて胸の部分を横に測ります。"
         },
         {
-          "en": "Yes, two cups should feed all four of us.",
-          "zh-CN": "够，两杯应该够咱们四个吃。",
-          "ja": "うん、2カップで4人分になるよ。"
+          "en": "Mine is fifty centimeters across. Which size is closest?",
+          "zh-CN": "我的平铺量出来是五十厘米。哪个码最接近？",
+          "ja": "手持ちのものは身幅50センチです。どのサイズが近いですか？"
         },
         {
-          "en": "Where's the little measuring cup?",
-          "zh-CN": "那个小量杯在哪儿？",
-          "ja": "小さい計量カップはどこ？"
+          "en": "The medium is fifty-one. The large is fifty-four.",
+          "zh-CN": "中码五十一，大码五十四。",
+          "ja": "Mは51、Lは54センチです。"
         },
         {
-          "en": "Inside the rice cooker. I'll rinse the rice.",
-          "zh-CN": "在电饭煲里，我来淘米。",
-          "ja": "炊飯器の中だよ。お米は私がとぐね。"
+          "en": "I'll choose the medium. A little extra room is fine.",
+          "zh-CN": "我选中码，宽一点没关系。",
+          "ja": "Mにします。少しゆとりがあっても大丈夫です。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Two more friends are joining us. Is two cups of rice still enough?",
-          "zh-CN": "又有两个朋友要来，两杯米还够吗？",
-          "ja": "友達があと二人来るよ。お米は2カップで足りる？"
+          "en": "Our medium shirt is fifty centimeters across and the large is fifty-three. What do you normally wear?",
+          "zh-CN": "我们衬衫中码宽五十厘米，大码五十三。您平常穿多大的？",
+          "ja": "シャツの身幅はMが50センチ、Lが53センチです。普段はどれくらいですか？"
         },
         "cue": {
-          "en": "Allow one cup for every two people and give the new total for six.",
-          "zh-CN": "按两人一杯计算，说明六人一共要多少米。",
-          "ja": "二人で1カップとして、6人分の合計を伝えましょう。"
+          "en": "Explain yours measures fifty-two and choose the slightly larger option.",
+          "zh-CN": "说明平常穿的宽五十二厘米，选略宽一点的尺码。",
+          "ja": "手持ちの服は52センチだと伝え、少し広めのほうを選びましょう。"
         },
         "model": {
-          "en": "Let's add one more cup. Three cups should be enough for six people.",
-          "zh-CN": "再加一杯吧，三杯应该够六个人吃。",
-          "ja": "もう1カップ足そう。3カップで6人分になるよ。"
+          "en": "My shirt measures fifty-two centimeters across. I'll take the large for a little extra room.",
+          "zh-CN": "我的衬衫宽五十二厘米。要大码吧，稍微宽松点。",
+          "ja": "手持ちは身幅52センチです。少しゆとりのあるLにします。"
         }
       }
     },
     {
       "number": 140,
       "title": {
-        "en": "Getting the vegetables ready",
-        "zh-CN": "洗菜、切菜、分工",
-        "ja": "野菜の下ごしらえを分担する"
+        "en": "Changing a delivery address",
+        "zh-CN": "发货前改收货地址",
+        "ja": "発送前に届け先を変更する"
       },
       "words": [
         {
-          "en": "wash",
-          "zh-CN": "清洗",
-          "ja": "洗う"
+          "en": "address",
+          "zh-CN": "地址",
+          "ja": "住所"
         },
         {
-          "en": "thin",
-          "zh-CN": "薄的",
-          "ja": "薄い"
+          "en": "old",
+          "zh-CN": "旧的",
+          "ja": "以前の"
         }
       ],
       "phrase": {
-        "en": "cut them into",
-        "zh-CN": "把它们切成",
-        "ja": "それらを〜に切る"
+        "en": "sent it out",
+        "zh-CN": "把它寄出了",
+        "ja": "発送した"
       },
       "dialogue": [
         {
-          "en": "I've washed the tomatoes. What next?",
-          "zh-CN": "番茄洗好了，接下来呢？",
-          "ja": "トマトを洗ったよ。次は？"
+          "en": "Thanks for contacting us. What's wrong with the order?",
+          "zh-CN": "您好，订单有什么问题？",
+          "ja": "お問い合わせありがとうございます。ご注文はどうされましたか？"
         },
         {
-          "en": "Cut them into large pieces, please.",
-          "zh-CN": "麻烦切成大块。",
-          "ja": "大きめに切ってね。"
+          "en": "I used my old address. Have you sent it out yet?",
+          "zh-CN": "我填了旧地址，已经发货了吗？",
+          "ja": "以前の住所を入力しました。もう発送しましたか？"
         },
         {
-          "en": "Should I do the same with the ginger?",
-          "zh-CN": "姜也这样切吗？",
-          "ja": "しょうがも同じように切るの？"
+          "en": "It's packed but hasn't left the shop.",
+          "zh-CN": "已打包，还没出店。",
+          "ja": "梱包済みですが、まだ発送していません。"
         },
         {
-          "en": "No, we need thin slices of ginger.",
-          "zh-CN": "不用，姜要切薄片。",
-          "ja": "ううん、しょうがは薄切りにするよ。"
+          "en": "Can I change the address in the app?",
+          "zh-CN": "我能在应用里改地址吗？",
+          "ja": "アプリで住所を変更できますか？"
         },
         {
-          "en": "Will you do the greens?",
-          "zh-CN": "青菜你来弄吗？",
-          "ja": "青菜はお願いできる？"
+          "en": "Yes, open the order and select a different address.",
+          "zh-CN": "可以，打开这笔订单，选另一个地址。",
+          "ja": "はい、注文を開いて別の住所を選んでください。"
         },
         {
-          "en": "Sure. I'll wash them and take off the tough ends.",
-          "zh-CN": "好，我来洗，然后去掉老梗。",
-          "ja": "うん。洗って硬い根元を取るね。"
+          "en": "I've selected my new flat. Do I need to do anything else?",
+          "zh-CN": "我选了新家地址，还要做别的吗？",
+          "ja": "新しい家を選びました。他に何か必要ですか？"
         },
         {
-          "en": "Do we need all these vegetables?",
-          "zh-CN": "这些菜全都要用吗？",
-          "ja": "この野菜は全部使うの？"
+          "en": "Please check the phone number before you confirm.",
+          "zh-CN": "确认前请核对电话号码。",
+          "ja": "確定する前に電話番号をご確認ください。"
         },
         {
-          "en": "Keep half the greens for tomorrow's noodles.",
-          "zh-CN": "留一半青菜明天煮面。",
-          "ja": "青菜の半分は明日の麺に取っておいて。"
+          "en": "The number is right. I've saved the change.",
+          "zh-CN": "号码正确，修改已保存。",
+          "ja": "番号は合っています。変更を保存しました。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Should I slice all the carrots for the soup?",
-          "zh-CN": "煮汤的胡萝卜都切片吗？",
-          "ja": "スープ用のにんじんは全部薄切りでいい？"
+          "en": "Your parcel left this morning. We can't edit the address now. Would you like the delivery company's number?",
+          "zh-CN": "包裹早上发了，现在改不了地址。需要快递公司的电话吗？",
+          "ja": "荷物は今朝発送したので、住所を変更できません。配送会社の電話番号は必要ですか？"
         },
         "cue": {
-          "en": "Ask for chunks instead and save one carrot for tomorrow.",
-          "zh-CN": "改切成块，留一根明天用。",
-          "ja": "薄切りではなくぶつ切りにして、1本は明日用に残してもらいましょう。"
+          "en": "Accept the number and ask where to find the tracking number.",
+          "zh-CN": "接受电话号码，再问在哪儿看运单号。",
+          "ja": "電話番号を教えてもらい、追跡番号の確認場所を聞きましょう。"
         },
         "model": {
-          "en": "Please cut them into chunks and leave one carrot for tomorrow.",
-          "zh-CN": "麻烦切成块，给明天留一根。",
-          "ja": "ぶつ切りにして、1本は明日用に残してね。"
+          "en": "Yes, please. Where can I find the tracking number for this parcel?",
+          "zh-CN": "麻烦给我一下。这个包裹的运单号在哪儿看？",
+          "ja": "お願いします。この荷物の追跡番号はどこで分かりますか？"
         }
       }
     },
     {
       "number": 141,
       "title": {
-        "en": "Tomatoes and eggs in the wok",
-        "zh-CN": "学做番茄炒蛋",
-        "ja": "トマトと卵の炒め物を教わる"
+        "en": "A locker door that won't open",
+        "zh-CN": "快递柜打不开",
+        "ja": "宅配ロッカーが開かない"
       },
       "words": [
         {
-          "en": "oil",
-          "zh-CN": "食用油",
-          "ja": "油"
+          "en": "open",
+          "zh-CN": "打开",
+          "ja": "開く"
         },
         {
-          "en": "pan",
-          "zh-CN": "锅",
-          "ja": "フライパン"
+          "en": "correct",
+          "zh-CN": "正确的",
+          "ja": "正しい"
         }
       ],
       "phrase": {
-        "en": "put them back",
-        "zh-CN": "把它们放回去",
-        "ja": "元に戻す"
+        "en": "nothing happens",
+        "zh-CN": "没有反应",
+        "ja": "何も起きない"
       },
       "dialogue": [
         {
-          "en": "Do you know how to make tomato and egg stir-fry?",
-          "zh-CN": "你会做番茄炒蛋吗？",
-          "ja": "トマトと卵の炒め物は作れる？"
+          "en": "Are you standing at the parcel locker now?",
+          "zh-CN": "您现在就在快递柜旁吗？",
+          "ja": "今、宅配ロッカーの前にいますか？"
         },
         {
-          "en": "Not really. Do I heat the oil first?",
-          "zh-CN": "不太会。先把油烧热吗？",
-          "ja": "あまり。まず油を熱するの？"
+          "en": "Yes. I enter the code, but nothing happens.",
+          "zh-CN": "是的，输入取件码后没反应。",
+          "ja": "はい。番号を入れても何も起きません。"
         },
         {
-          "en": "Yes. Cook the eggs first, then take them out.",
-          "zh-CN": "对，先炒蛋，再盛出来。",
-          "ja": "うん。先に卵を炒めて取り出して。"
+          "en": "Does the screen show a door number?",
+          "zh-CN": "屏幕上有柜门号吗？",
+          "ja": "画面に扉の番号が出ますか？"
         },
         {
-          "en": "Do I use the same pan for the tomatoes?",
-          "zh-CN": "番茄也用这口锅炒吗？",
-          "ja": "トマトも同じフライパンで炒めるの？"
+          "en": "It says twelve, but that door won't open.",
+          "zh-CN": "显示十二号，可那个门打不开。",
+          "ja": "12と表示されますが、扉が開きません。"
         },
         {
-          "en": "Yes, cook them until they're soft.",
-          "zh-CN": "对，把番茄炒软。",
-          "ja": "うん、柔らかくなるまで炒めて。"
+          "en": "Are you at the locker by the gym or the one by the gate?",
+          "zh-CN": "您在健身房旁边还是大门旁边的柜子？",
+          "ja": "ジムの横と門の横、どちらのロッカーですか？"
         },
         {
-          "en": "When do I put the eggs back in?",
-          "zh-CN": "什么时候把鸡蛋放回去？",
-          "ja": "卵はいつ戻せばいい？"
+          "en": "By the gate. Is that the correct one?",
+          "zh-CN": "大门旁。是这个吗？",
+          "ja": "門の横です。ここで合っていますか？"
         },
         {
-          "en": "When you see the juice coming out.",
-          "zh-CN": "等番茄出汁儿了就放。",
-          "ja": "トマトの汁が出てきたらね。"
+          "en": "Yes. I'll try opening the door from here.",
+          "zh-CN": "对，我试试从这边开门。",
+          "ja": "はい。こちらから扉を開けてみます。"
         },
         {
-          "en": "I can see it now. I'll put them back.",
-          "zh-CN": "现在出汁儿了，我把鸡蛋放回去。",
-          "ja": "今出てきたよ。卵を戻すね。"
+          "en": "It's open now. I've got my parcel, thanks.",
+          "zh-CN": "开了。我拿到包裹了，谢谢。",
+          "ja": "開きました。受け取れました。ありがとう。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I've cooked the eggs, but the tomatoes are still hard. Should I mix them now?",
-          "zh-CN": "鸡蛋炒好了，番茄还硬着。现在就混在一起吗？",
-          "ja": "卵は炒めたけどトマトはまだ硬いよ。もう混ぜていい？"
+          "en": "The system says the door is open. Did you get your parcel?",
+          "zh-CN": "系统显示柜门开了，您拿到包裹了吗？",
+          "ja": "システムでは扉が開いています。荷物は受け取れましたか？"
         },
         "cue": {
-          "en": "Explain what to wait for and when to add the eggs again.",
-          "zh-CN": "说明要等到什么状态，再把鸡蛋放回去。",
-          "ja": "何を目安に卵を戻すか説明しましょう。"
+          "en": "Say door twelve opened but the locker was empty. Ask for a check.",
+          "zh-CN": "说明十二号门开了但里面是空的，请帮忙核查。",
+          "ja": "12番の扉は開いたものの中が空だったと伝え、確認を頼みましょう。"
         },
         "model": {
-          "en": "Wait until the tomatoes are soft and juicy. Then put the eggs back in.",
-          "zh-CN": "等番茄变软出汁儿，再把鸡蛋放回去。",
-          "ja": "トマトが柔らかくなって汁が出たら、卵を戻してね。"
+          "en": "Door twelve opened, but the locker was empty. Could you check where my parcel is?",
+          "zh-CN": "十二号门开了，可里面是空的。能帮我查一下包裹在哪儿吗？",
+          "ja": "12番は開きましたが、中は空でした。荷物がどこにあるか確認してもらえますか？"
         }
       }
     },
     {
       "number": 142,
       "title": {
-        "en": "A taste of the soup",
-        "zh-CN": "尝汤调味",
-        "ja": "スープの味見をする"
+        "en": "A different color from the order",
+        "zh-CN": "实物颜色和订单不符",
+        "ja": "注文と違う色が届いた"
       },
       "words": [
         {
-          "en": "taste",
-          "zh-CN": "尝味道",
-          "ja": "味見する"
+          "en": "wrong",
+          "zh-CN": "不对的",
+          "ja": "間違った"
         },
         {
-          "en": "salt",
-          "zh-CN": "盐",
-          "ja": "塩"
+          "en": "send",
+          "zh-CN": "寄送",
+          "ja": "送る"
         }
       ],
       "phrase": {
-        "en": "a little more",
-        "zh-CN": "再多一点",
-        "ja": "もう少し"
+        "en": "the wrong color",
+        "zh-CN": "不对的颜色",
+        "ja": "違う色"
       },
       "dialogue": [
         {
-          "en": "Could you taste the soup for me?",
-          "zh-CN": "能帮我尝尝汤吗？",
-          "ja": "ちょっとスープの味を見てくれる？"
+          "en": "Is there anything wrong with the shoes themselves?",
+          "zh-CN": "鞋子本身有问题吗？",
+          "ja": "靴そのものに問題がありますか？"
         },
         {
-          "en": "Sure. Let me get a clean spoon.",
-          "zh-CN": "好，我拿把干净的勺子。",
-          "ja": "うん。きれいなスプーンを取るね。"
+          "en": "They fit, but I received the wrong color.",
+          "zh-CN": "大小合适，不过发错颜色了。",
+          "ja": "サイズは合いますが、違う色が届きました。"
         },
         {
-          "en": "Does it need a little more salt?",
-          "zh-CN": "要不要再加点盐？",
-          "ja": "もう少し塩が要るかな？"
+          "en": "Which color did you select?",
+          "zh-CN": "您选了什么颜色？",
+          "ja": "どの色を選びましたか？"
         },
         {
-          "en": "Taste it again. It's already quite salty.",
-          "zh-CN": "你再尝尝，已经挺咸的了。",
-          "ja": "もう一度味見してみて。もう結構しょっぱいよ。"
+          "en": "I chose dark brown. These are black.",
+          "zh-CN": "我选的深棕色，收到的是黑色。",
+          "ja": "濃い茶色を選びました。届いたのは黒です。"
         },
         {
-          "en": "You're right. How can I fix it?",
-          "zh-CN": "还真是。怎么补救？",
-          "ja": "本当だね。どうしよう？"
+          "en": "Could you send a picture of the label on the box?",
+          "zh-CN": "可以发一张鞋盒标签的照片吗？",
+          "ja": "箱のラベルの写真を送っていただけますか？"
         },
         {
-          "en": "Let's add a little more water.",
-          "zh-CN": "再加点水吧。",
-          "ja": "水をもう少し足そう。"
+          "en": "Sure. Can you send the brown pair in the same size?",
+          "zh-CN": "好。可以换寄一双同码的棕色吗？",
+          "ja": "はい。同じサイズの茶色を送ってもらえますか？"
         },
         {
-          "en": "Is that better?",
-          "zh-CN": "这样好点了吗？",
-          "ja": "これでどう？"
+          "en": "We have one pair left. I'll hold it for you.",
+          "zh-CN": "还剩一双，我给您留着。",
+          "ja": "あと一足あるので取り置きします。"
         },
         {
-          "en": "Much better. We don't need any more salt.",
-          "zh-CN": "好多了，不用再加盐了。",
-          "ja": "ずっといいよ。もう塩はいらないね。"
+          "en": "Thanks. How do I send the black pair back?",
+          "zh-CN": "谢谢，黑色的怎么寄回去？",
+          "ja": "ありがとう。黒いほうはどう返送すればいいですか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The noodles taste fine, but the soup is a little plain. What would you add?",
-          "zh-CN": "面条味道刚好，汤有点淡。你想加点什么？",
-          "ja": "麺はちょうどいいけど、スープが薄いね。何を足す？"
+          "en": "We don't have brown in your size anymore. Would you like to keep the black ones at a discount?",
+          "zh-CN": "您穿的棕色没货了，打折留下黑色这双可以吗？",
+          "ja": "お客様のサイズの茶色は品切れです。黒を割引価格でお手元に残しますか？"
         },
         "cue": {
-          "en": "Suggest a little salt in your own bowl and another taste.",
-          "zh-CN": "提议只在自己碗里加一点盐再尝尝。",
-          "ja": "自分のおわんにだけ少し塩を足して、もう一度味見すると言いましょう。"
+          "en": "Politely decline the discount and ask how to get a full refund.",
+          "zh-CN": "婉拒折扣，问如何办理全额退款。",
+          "ja": "割引の提案を丁寧に断り、全額返金の手続きを聞きましょう。"
         },
         "model": {
-          "en": "I'll add a little salt to my bowl and taste it again.",
-          "zh-CN": "我往自己碗里加一点盐再尝尝。",
-          "ja": "自分の分に少し塩を入れて、もう一度味を見てみるよ。"
+          "en": "Thanks, but I'd rather return them. How do I get a full refund?",
+          "zh-CN": "谢谢，但我还是想退货。怎么申请全额退款？",
+          "ja": "ありがとう。でも返品したいです。全額返金の手続きはどうしますか？"
         }
       }
     },
     {
       "number": 143,
       "title": {
-        "en": "No coconut milk at home",
-        "zh-CN": "做咖喱时发现缺椰奶",
-        "ja": "カレー用のココナッツミルクがない"
+        "en": "A courier pickup from home",
+        "zh-CN": "预约上门取退件",
+        "ja": "返品の集荷を依頼する"
       },
       "words": [
         {
-          "en": "use",
-          "zh-CN": "使用",
-          "ja": "使う"
+          "en": "collect",
+          "zh-CN": "上门取件",
+          "ja": "集荷する"
         },
         {
-          "en": "instead",
-          "zh-CN": "改为、代替",
-          "ja": "代わりに"
+          "en": "between",
+          "zh-CN": "在……之间",
+          "ja": "〜の間に"
         }
       ],
       "phrase": {
-        "en": "use up",
-        "zh-CN": "用光",
-        "ja": "使い切る"
+        "en": "pick it up",
+        "zh-CN": "上门取走",
+        "ja": "引き取りに来る"
       },
       "dialogue": [
         {
-          "en": "Did we use up the coconut milk last night?",
-          "zh-CN": "昨晚椰奶是不是用完了？",
-          "ja": "昨夜ココナッツミルクを使い切った？"
+          "en": "I can collect your return this afternoon. Will you be home?",
+          "zh-CN": "今天下午可以上门取退件，您在家吗？",
+          "ja": "今日の午後に返品の集荷ができます。ご在宅ですか？"
         },
         {
-          "en": "We did. Did you want to make curry?",
-          "zh-CN": "用完了，你想做咖喱吗？",
-          "ja": "うん。カレーを作りたかったの？"
+          "en": "Only after three. Can you pick it up between three and five?",
+          "zh-CN": "三点后才在。能在三点到五点之间来取吗？",
+          "ja": "3時以降なら。3時から5時の間に来てもらえますか？"
         },
         {
-          "en": "Yes, the kind we had in Penang.",
-          "zh-CN": "对，想做咱们在槟城吃过的那种。",
-          "ja": "そう。ペナンで食べたみたいなの。"
+          "en": "I can come at four. Is it packed?",
+          "zh-CN": "四点可以，打包好了吗？",
+          "ja": "4時に行けます。梱包はお済みですか？"
         },
         {
-          "en": "I didn't mean to use up the last can.",
-          "zh-CN": "我本来没想把最后一罐都用掉的。",
-          "ja": "最後の一缶まで使うつもりじゃなかったんだ。"
+          "en": "Yes. Do I need to print a label?",
+          "zh-CN": "好了，要自己打印面单吗？",
+          "ja": "はい。伝票を印刷する必要はありますか？"
         },
         {
-          "en": "Can you get some at the shop downstairs?",
-          "zh-CN": "你能下楼去店里买点吗？",
-          "ja": "下の店で買ってきてくれる？"
+          "en": "No, I'll bring one. How many boxes should I collect?",
+          "zh-CN": "不用，我带过来。要取几个箱子？",
+          "ja": "いいえ、持参します。箱はいくつですか？"
         },
         {
-          "en": "It's closed. Could we make fried rice instead?",
-          "zh-CN": "关门了。要不改做炒饭？",
-          "ja": "閉まってるよ。代わりにチャーハンにしない？"
+          "en": "One small box. Please call me when you arrive.",
+          "zh-CN": "一个小箱子。到了请打电话给我。",
+          "ja": "小さな箱が一つです。着いたら電話してください。"
         },
         {
-          "en": "We have eggs, but is there any rice?",
-          "zh-CN": "鸡蛋倒是有，还有米饭吗？",
-          "ja": "卵はあるけど、ご飯は残ってる？"
+          "en": "Is the address still Building Five, flat six oh two?",
+          "zh-CN": "地址还是五号楼六零二吗？",
+          "ja": "住所は5号棟602号室でよろしいですか？"
         },
         {
-          "en": "Yes, we can use the rice in the fridge.",
-          "zh-CN": "有，可以用冰箱里的饭。",
-          "ja": "うん、冷蔵庫のご飯が使えるよ。"
+          "en": "That's right. Use the lift on the left.",
+          "zh-CN": "对，请坐左边的电梯。",
+          "ja": "はい。左側のエレベーターを使ってください。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "There's no rice left either. What else can we cook with the eggs?",
-          "zh-CN": "米饭也没有了，还能用鸡蛋做点什么？",
-          "ja": "ご飯も残ってないよ。卵で他に何が作れる？"
+          "en": "I won't reach you until six. Is there another time I can collect the return?",
+          "zh-CN": "我六点才能到您那儿。可以换个时间取件吗？",
+          "ja": "着くのは6時になりそうです。別の時間に集荷できますか？"
         },
         "cue": {
-          "en": "Suggest noodles instead and ask if there are any greens.",
-          "zh-CN": "改做面条，问还有没有青菜。",
-          "ja": "代わりに麺を提案して、青菜があるか聞きましょう。"
+          "en": "Say you leave at five and offer a two-hour window tomorrow morning.",
+          "zh-CN": "说明五点就出门，给出明早两小时的取件时段。",
+          "ja": "5時に出かけると伝え、明朝の2時間の枠を提案しましょう。"
         },
         "model": {
-          "en": "Let's make egg noodles instead. Do we have any greens to go with them?",
-          "zh-CN": "改做鸡蛋面吧，还有青菜能搭配吗？",
-          "ja": "代わりに卵入りの麺にしよう。添える青菜はある？"
+          "en": "I leave at five. Could you pick it up tomorrow between nine and eleven instead?",
+          "zh-CN": "我五点出门。能改成明天早上九点到十一点来取吗？",
+          "ja": "5時に出ます。代わりに明日の朝9時から11時の間に来てもらえますか？"
         }
       }
     },
     {
       "number": 144,
       "title": {
-        "en": "Everything on the table at six",
-        "zh-CN": "六点准时开饭",
-        "ja": "6時に食事をそろえる"
+        "en": "Following up on a return",
+        "zh-CN": "退件签收后跟进退款",
+        "ja": "返送後の返金状況を確認する"
       },
       "words": [
         {
-          "en": "ready",
-          "zh-CN": "准备好的",
-          "ja": "用意ができた"
+          "en": "received",
+          "zh-CN": "已收到",
+          "ja": "受け取った"
         },
         {
-          "en": "before",
-          "zh-CN": "在……之前",
-          "ja": "〜の前に"
+          "en": "account",
+          "zh-CN": "账户",
+          "ja": "口座"
         }
       ],
       "phrase": {
-        "en": "by the time",
-        "zh-CN": "到……的时候",
-        "ja": "〜する頃には"
+        "en": "according to",
+        "zh-CN": "根据",
+        "ja": "〜によると"
       },
       "dialogue": [
         {
-          "en": "Our guests will be here in twenty minutes. Are we on track?",
-          "zh-CN": "客人二十分钟后就到了。来得及吗？",
-          "ja": "あと20分でお客さんが来るよ。間に合いそう？"
+          "en": "What would you like to check about your return?",
+          "zh-CN": "退货方面您想查什么？",
+          "ja": "返品について何を確認しますか？"
         },
         {
-          "en": "The rice will be ready by the time they arrive.",
-          "zh-CN": "等他们到，饭就煮好了。",
-          "ja": "着く頃にはご飯が炊けているよ。"
+          "en": "According to the tracking page, you received my parcel on Monday.",
+          "zh-CN": "物流页显示，你们周一就签收了。",
+          "ja": "追跡ページによると、月曜日にそちらに届いています。"
         },
         {
-          "en": "What can I do before they get here?",
-          "zh-CN": "他们来之前我能做点什么？",
-          "ja": "みんなが来る前に何をすればいい？"
+          "en": "Yes, it passed our check yesterday.",
+          "zh-CN": "对，昨天验货通过了。",
+          "ja": "はい、昨日確認が完了しました。"
         },
         {
-          "en": "Set the table before you start the fish.",
-          "zh-CN": "先摆碗筷，再开始做鱼。",
-          "ja": "魚の調理を始める前に食器を並べてね。"
+          "en": "When will the money reach my account?",
+          "zh-CN": "款项什么时候能退到我的账户？",
+          "ja": "返金が口座に反映されるのはいつですか？"
         },
         {
-          "en": "What about the last dish?",
-          "zh-CN": "最后一道菜呢？",
-          "ja": "最後の一品は？"
+          "en": "The refund was sent this morning. It may take two working days.",
+          "zh-CN": "今天早上已退款，可能要两个工作日。",
+          "ja": "今朝返金処理をしました。2営業日かかる場合があります。"
         },
         {
-          "en": "I'll cook the greens just before we eat.",
-          "zh-CN": "快开饭时我再炒青菜。",
-          "ja": "食べる直前に青菜を炒めるよ。"
+          "en": "Does that include the delivery fee?",
+          "zh-CN": "运费也退了吗？",
+          "ja": "送料も含まれていますか？"
         },
         {
-          "en": "Should I put the soup out now?",
-          "zh-CN": "汤现在就端出去吗？",
-          "ja": "スープはもう出しておく？"
+          "en": "No, that's a separate refund. I'll check it now.",
+          "zh-CN": "不包括，运费另外退。我现在查一下。",
+          "ja": "いいえ、送料は別の返金です。今確認します。"
         },
         {
-          "en": "Let's wait. I want it to stay hot.",
-          "zh-CN": "等一下吧，我想让大家喝到热汤。",
-          "ja": "ちょっと待とう。温かいまま出したいから。"
+          "en": "Could you send me the amount and date for each refund?",
+          "zh-CN": "能把两笔退款各自的金额和日期发我吗？",
+          "ja": "それぞれの返金額と日付を送っていただけますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Our guests are half an hour late. The rice is done. Should I start the last two dishes?",
-          "zh-CN": "客人要晚到半小时。米饭好了，最后两道菜现在做吗？",
-          "ja": "お客さんが30分遅れるよ。ご飯は炊けたけど、残りの二品を作り始める？"
+          "en": "According to our records, the whole refund is complete. What seems to be missing?",
+          "zh-CN": "记录显示已全部退款。您少收到哪一部分？",
+          "ja": "記録では返金はすべて完了しています。どの分が不足していますか？"
         },
         "cue": {
-          "en": "Ask to keep the rice warm, delay the greens and get the table ready.",
-          "zh-CN": "请对方给米饭保温，青菜晚点炒，先摆好碗筷。",
-          "ja": "ご飯は保温し、青菜は後にして、食器を並べてもらいましょう。"
+          "en": "Confirm receipt of eighty yuan for the shoes, mention the missing ten-yuan fee and ask for the payment date.",
+          "zh-CN": "确认鞋款八十元已收，说明还差十元运费，询问退款日期。",
+          "ja": "靴代80元は受取済みで、送料10元が未着だと伝え、返金日を聞きましょう。"
         },
         "model": {
-          "en": "Keep the rice warm and leave the greens until later. Could you set the table now?",
-          "zh-CN": "米饭先保温，青菜晚点炒。现在能先把碗筷摆好吗？",
-          "ja": "ご飯は保温して、青菜は後にしよう。今、食器を並べてくれる？"
+          "en": "I received eighty yuan for the shoes, but not the ten-yuan delivery fee. When was that sent?",
+          "zh-CN": "鞋款八十元收到了，十元运费还没到。那笔是什么时候退的？",
+          "ja": "靴代80元は受け取りましたが、送料10元はまだです。いつ返金されましたか？"
         }
       }
     }

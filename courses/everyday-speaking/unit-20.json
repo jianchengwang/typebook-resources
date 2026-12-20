@@ -1,512 +1,512 @@
 {
   "unit": 20,
   "title": {
-    "en": "School runs and family messages",
-    "zh-CN": "接送孩子与家校沟通",
-    "ja": "送迎と学校からの連絡"
+    "en": "Trying on clothes and exchanging them",
+    "zh-CN": "到店试穿和换货",
+    "ja": "お店での試着と交換"
   },
   "lessons": [
     {
       "number": 115,
       "title": {
-        "en": "Morning drop-off",
-        "zh-CN": "早上送孩子上学",
-        "ja": "朝の学校への送り"
+        "en": "Finding the same shirt in another size",
+        "zh-CN": "同款衬衫换个尺码",
+        "ja": "同じシャツの別サイズ"
       },
       "words": [
         {
-          "en": "school",
-          "zh-CN": "学校",
-          "ja": "学校"
+          "en": "shirt",
+          "zh-CN": "衬衫",
+          "ja": "シャツ"
         },
         {
-          "en": "drive",
-          "zh-CN": "开车",
-          "ja": "車を運転する"
+          "en": "large",
+          "zh-CN": "大号的",
+          "ja": "大きい"
         }
       ],
       "phrase": {
-        "en": "drop her off",
-        "zh-CN": "开车送她过去",
-        "ja": "車で送り届ける"
+        "en": "do you have this in",
+        "zh-CN": "这款有没有某个尺码或颜色",
+        "ja": "これの〜はありますか"
       },
       "dialogue": [
         {
-          "en": "Can you take An to school today?",
-          "zh-CN": "今天你能送安安上学吗？",
-          "ja": "今日はアンを学校まで送れる？"
+          "en": "Are you looking for a work shirt?",
+          "zh-CN": "您在找上班穿的衬衫吗？",
+          "ja": "お仕事用のシャツをお探しですか？"
         },
         {
-          "en": "Yes, I can drop her off before work.",
-          "zh-CN": "行，上班前我可以送她。",
-          "ja": "うん。出勤前に送っていけるよ。"
+          "en": "Yes. Do you have this in a large?",
+          "zh-CN": "对，这款有大号吗？",
+          "ja": "はい。これのLサイズはありますか？"
         },
         {
-          "en": "Will you walk or drive?",
-          "zh-CN": "步行还是开车？",
-          "ja": "歩き？車？"
+          "en": "Only in white. Would that work?",
+          "zh-CN": "只有白色了，行吗？",
+          "ja": "白だけです。それでもよろしいですか？"
         },
         {
-          "en": "I'll drive. She's carrying a big project.",
-          "zh-CN": "我开车吧，她带了件很大的手工作品。",
-          "ja": "車で行くよ。大きな工作を持ってるから。"
+          "en": "I'd rather have the light blue one.",
+          "zh-CN": "我更想要浅蓝色的。",
+          "ja": "できれば水色がいいです。"
         },
         {
-          "en": "The school gate gets busy around eight.",
-          "zh-CN": "八点左右校门口很挤。",
-          "ja": "8時ごろは校門が混むよ。"
+          "en": "We might have one in the back.",
+          "zh-CN": "后面仓库可能还有一件。",
+          "ja": "奥に1枚あるかもしれません。"
         },
         {
-          "en": "Then we'll leave a little earlier.",
-          "zh-CN": "那我们早点出发。",
-          "ja": "じゃあ少し早めに出よう。"
+          "en": "Could you have a look for me?",
+          "zh-CN": "能帮我找一下吗？",
+          "ja": "見ていただけますか？"
         },
         {
-          "en": "Can you pick her up too?",
-          "zh-CN": "放学也能去接她吗？",
-          "ja": "迎えも行ける？"
+          "en": "Here you go. This is our last one.",
+          "zh-CN": "给您，最后一件了。",
+          "ja": "どうぞ。これが最後の1枚です。"
         },
         {
-          "en": "Not today. Could you do that?",
-          "zh-CN": "今天不行，你去接好吗？",
-          "ja": "今日は無理なんだ。お願いできる？"
+          "en": "Thanks. Where can I try it on?",
+          "zh-CN": "谢谢，在哪儿能试穿？",
+          "ja": "ありがとう。どこで試着できますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I can do the morning run. Can you get An after school?",
-          "zh-CN": "早上我来送，放学你能去接安安吗？",
-          "ja": "朝は私が送るよ。放課後はアンを迎えに行ける？"
+          "en": "This jacket comes in black and brown. What size do you wear?",
+          "zh-CN": "这件外套有黑色和棕色。您穿多大？",
+          "ja": "この上着は黒と茶色です。サイズはおいくつですか？"
         },
         "cue": {
-          "en": "Accept and confirm the pickup time and gate.",
-          "zh-CN": "答应去接，并确认时间和校门。",
-          "ja": "引き受けて、迎えの時刻と門を確認しましょう。"
+          "en": "Ask for a medium in brown. Say black is your second choice.",
+          "zh-CN": "要一件棕色中号的，没有的话黑色也行。",
+          "ja": "茶色のMサイズを頼み、なければ黒でもよいと伝えましょう。"
         },
         "model": {
-          "en": "Sure. Is it still four o'clock at the west gate?",
-          "zh-CN": "可以，还是四点在西门吗？",
-          "ja": "うん。いつもどおり4時に西門でいい？"
+          "en": "Do you have the brown one in a medium? If not, black is fine.",
+          "zh-CN": "这款有棕色中号吗？没有的话黑色也行。",
+          "ja": "茶色のMサイズはありますか？なければ黒でもいいです。"
         }
       }
     },
     {
       "number": 116,
       "title": {
-        "en": "A note in the parents' group",
-        "zh-CN": "家长群里的通知",
-        "ja": "保護者グループの連絡を読む"
+        "en": "In the fitting room",
+        "zh-CN": "试衣间里看合不合身",
+        "ja": "試着室でサイズを確かめる"
       },
       "words": [
         {
-          "en": "message",
-          "zh-CN": "消息",
-          "ja": "メッセージ"
+          "en": "arms",
+          "zh-CN": "手臂",
+          "ja": "腕"
         },
         {
-          "en": "group",
-          "zh-CN": "群组",
-          "ja": "グループ"
+          "en": "feel",
+          "zh-CN": "感觉",
+          "ja": "感じる"
         }
       ],
       "phrase": {
-        "en": "send it to me",
-        "zh-CN": "把它发给我",
-        "ja": "私に送る"
+        "en": "too tight around",
+        "zh-CN": "某个部位太紧",
+        "ja": "〜の辺りがきつすぎる"
       },
       "dialogue": [
         {
-          "en": "Did you see the message in the parents' group chat?",
-          "zh-CN": "你看到家长群里那条通知了吗？",
-          "ja": "保護者のグループチャットの連絡、見た？"
+          "en": "How does that jacket feel?",
+          "zh-CN": "这件外套穿着怎么样？",
+          "ja": "その上着、着心地はいかがですか？"
         },
         {
-          "en": "Which message? There are so many.",
-          "zh-CN": "哪条？消息太多了。",
-          "ja": "どの連絡？たくさん来ていて。"
+          "en": "It's too tight around the shoulders.",
+          "zh-CN": "肩膀这儿太紧了。",
+          "ja": "肩の辺りがきつすぎます。"
         },
         {
-          "en": "The teacher posted a list for tomorrow's trip.",
-          "zh-CN": "老师发了明天出游的物品清单。",
-          "ja": "先生が明日の遠足の持ち物リストを送ったよ。"
+          "en": "Can you raise your arms?",
+          "zh-CN": "胳膊能抬起来吗？",
+          "ja": "腕を上げられますか？"
         },
         {
-          "en": "Could you send it to me again?",
-          "zh-CN": "能再发给我一次吗？",
-          "ja": "もう一度送ってくれる？"
+          "en": "Only if I undo the top button.",
+          "zh-CN": "要解开最上面那颗扣子才能抬。",
+          "ja": "一番上のボタンを外せば上がります。"
         },
         {
-          "en": "Done. Look at the last line.",
-          "zh-CN": "发好了，看看最后一行。",
-          "ja": "送ったよ。最後の行を見て。"
+          "en": "Try this one. It's a wider cut.",
+          "zh-CN": "试试这件，版型宽些。",
+          "ja": "こちらは幅にゆとりがあります。"
         },
         {
-          "en": "Oh, each group needs a bag for rubbish.",
-          "zh-CN": "哦，每组都需要一个垃圾袋。",
-          "ja": "あ、グループごとにごみ袋が要るんだ。"
+          "en": "That's better. Can I see the back?",
+          "zh-CN": "这件好些，能看看背面吗？",
+          "ja": "こっちがいいです。後ろ姿を見られますか？"
         },
         {
-          "en": "Can you bring one for our group?",
-          "zh-CN": "你能帮我们这组带一个吗？",
-          "ja": "私たちのグループの分を持ってきてくれる？"
+          "en": "There's another mirror behind you.",
+          "zh-CN": "您身后还有一面镜子。",
+          "ja": "後ろにも鏡がありますよ。"
         },
         {
-          "en": "Yes. I'll put one in An's bag now.",
-          "zh-CN": "可以，我这就往安安书包里放一个。",
-          "ja": "うん。今アンのかばんに入れておくね。"
+          "en": "Now I see it. I like this fit.",
+          "zh-CN": "看到了。我喜欢这件的版型。",
+          "ja": "見えました。この感じが好きです。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Did the teacher send a map as well as the list?",
-          "zh-CN": "老师除了清单，还发地图了吗？",
-          "ja": "先生はリストのほかに地図も送った？"
+          "en": "Are those trousers the right length for you?",
+          "zh-CN": "这条裤子长度合适吗？",
+          "ja": "ズボンの丈は合っていますか？"
         },
         "cue": {
-          "en": "Say you only see the list and ask for the map.",
-          "zh-CN": "说只看到了清单，请对方把地图发来。",
-          "ja": "リストしか見ていないと伝え、地図を送ってもらいましょう。"
+          "en": "Say the length is fine but the waist is tight. Ask for the next size up.",
+          "zh-CN": "长度合适，腰太紧，请拿大一号的。",
+          "ja": "丈は合うけれど腰がきついので、一つ上のサイズを頼みましょう。"
         },
         "model": {
-          "en": "I only see the list. If you have the map, could you send it to me?",
-          "zh-CN": "我只看到清单。你有地图的话，能发给我吗？",
-          "ja": "リストしか見当たらないよ。地図があったら送ってくれる？"
+          "en": "The length is fine, but they're too tight around the waist. Can I try the next size up?",
+          "zh-CN": "长度正好，但腰太紧了。我能试试大一号的吗？",
+          "ja": "丈はちょうどいいですが腰がきつすぎます。一つ上を試せますか？"
         }
       }
     },
     {
       "number": 117,
       "title": {
-        "en": "A uniform for sports day",
-        "zh-CN": "运动会穿哪套校服",
-        "ja": "運動会の服装を確認する"
+        "en": "Two colors in daylight",
+        "zh-CN": "到自然光下比颜色",
+        "ja": "自然光で色を比べる"
       },
       "words": [
         {
-          "en": "wear",
-          "zh-CN": "穿",
-          "ja": "着る"
+          "en": "green",
+          "zh-CN": "绿色",
+          "ja": "緑色"
         },
         {
-          "en": "white",
-          "zh-CN": "白色的",
-          "ja": "白い"
+          "en": "different",
+          "zh-CN": "不同的",
+          "ja": "違う"
         }
       ],
       "phrase": {
-        "en": "they need to wear",
-        "zh-CN": "他们需要穿",
-        "ja": "着る必要がある"
+        "en": "in natural light",
+        "zh-CN": "在自然光下",
+        "ja": "自然光の下で"
       },
       "dialogue": [
         {
-          "en": "Do the children need to wear their uniforms tomorrow?",
-          "zh-CN": "孩子们明天要穿校服吗？",
-          "ja": "明日、子どもたちは制服を着ますか？"
+          "en": "Which color do you prefer?",
+          "zh-CN": "您喜欢哪种颜色？",
+          "ja": "どちらの色がお好きですか？"
         },
         {
-          "en": "They need to wear their sports shirts.",
-          "zh-CN": "要穿运动衫。",
-          "ja": "体操着のシャツを着ます。"
+          "en": "I can't tell if this is blue or green.",
+          "zh-CN": "我看不出这是蓝色还是绿色。",
+          "ja": "青か緑かよく分かりません。"
         },
         {
-          "en": "The white ones with the school name?",
-          "zh-CN": "印着校名的白色那件？",
-          "ja": "校名の入った白いものですか？"
+          "en": "It's green, but the lights here are yellow.",
+          "zh-CN": "是绿色的，不过店里的灯偏黄。",
+          "ja": "緑ですが、ここの照明は黄色っぽいです。"
         },
         {
-          "en": "Yes, the white shirt instead of the blue one.",
-          "zh-CN": "对，穿白的，不穿蓝的。",
-          "ja": "はい、青の代わりに白いほうです。"
+          "en": "Can I see both of them in natural light?",
+          "zh-CN": "能在自然光下看看这两件吗？",
+          "ja": "自然光で両方見てもいいですか？"
         },
         {
-          "en": "And what about shoes?",
-          "zh-CN": "鞋子呢？",
-          "ja": "靴はどうですか？"
+          "en": "Of course. Let's go over to the window.",
+          "zh-CN": "当然，我们去窗边。",
+          "ja": "もちろんです。窓際に行きましょう。"
         },
         {
-          "en": "Running shoes are fine.",
-          "zh-CN": "跑鞋就行。",
-          "ja": "運動靴で大丈夫です。"
+          "en": "They look so different here!",
+          "zh-CN": "到这边看差别好大！",
+          "ja": "ここで見るとずいぶん違いますね！"
         },
         {
-          "en": "Should I pack a change of clothes?",
-          "zh-CN": "要再带一套换洗衣服吗？",
-          "ja": "着替えも持たせたほうがいいですか？"
+          "en": "The green one looks good on you.",
+          "zh-CN": "您穿绿色挺好看的。",
+          "ja": "緑のほうがお似合いです。"
         },
         {
-          "en": "A dry shirt would be useful after the race.",
-          "zh-CN": "跑完步有件干爽的上衣换挺好。",
-          "ja": "競走の後に乾いたシャツがあると便利ですね。"
+          "en": "I'll take it. It matches my skirt.",
+          "zh-CN": "就要它吧，跟我那条裙子很搭。",
+          "ja": "これにします。手持ちのスカートに合います。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The white shirt is still wet. What should my son wear?",
-          "zh-CN": "白上衣还没干，我儿子穿什么好？",
-          "ja": "白いシャツがまだぬれています。息子は何を着ればいいでしょう？"
+          "en": "Does the color of this bag match your coat?",
+          "zh-CN": "这个包的颜色配你的外套吗？",
+          "ja": "このバッグの色はコートに合いますか？"
         },
         "cue": {
-          "en": "Suggest a plain white shirt and asking the teacher first.",
-          "zh-CN": "建议穿纯白上衣，先问一下老师。",
-          "ja": "無地の白いシャツを提案し、先に先生に確認するよう勧めましょう。"
+          "en": "Ask to take the bag to the window and compare it with your coat.",
+          "zh-CN": "问能否拿到窗边和自己的外套比一下。",
+          "ja": "窓際に持って行き、自分のコートと比べてよいか聞きましょう。"
         },
         "model": {
-          "en": "How about a plain white shirt instead? Let's check with the teacher first.",
-          "zh-CN": "换件纯白上衣怎么样？先问问老师吧。",
-          "ja": "代わりに無地の白いシャツはどうですか。先に先生に確認しましょう。"
+          "en": "May I take it to the window? I'd like to compare it with my coat in natural light.",
+          "zh-CN": "我能拿到窗边吗？想在自然光下跟我的外套比一下。",
+          "ja": "窓際に持って行っていいですか？自然光でコートと比べたいです。"
         }
       }
     },
     {
       "number": 118,
       "title": {
-        "en": "An early finish on Friday",
-        "zh-CN": "周五提前放学",
-        "ja": "金曜日の早い下校"
+        "en": "A price for two at the market",
+        "zh-CN": "夜市上两件一起买",
+        "ja": "夜市で2枚まとめて買う"
       },
       "words": [
         {
-          "en": "end",
-          "zh-CN": "结束",
-          "ja": "終わる"
+          "en": "buy",
+          "zh-CN": "买",
+          "ja": "買う"
         },
         {
-          "en": "usual",
-          "zh-CN": "平常的",
-          "ja": "いつもの"
+          "en": "offer",
+          "zh-CN": "给出优惠",
+          "ja": "提案する"
         }
       ],
       "phrase": {
-        "en": "earlier than usual",
-        "zh-CN": "比平时早",
-        "ja": "いつもより早く"
+        "en": "if I buy two",
+        "zh-CN": "如果我买两件",
+        "ja": "2枚買ったら"
       },
       "dialogue": [
         {
-          "en": "What time do classes end on Friday?",
-          "zh-CN": "周五几点放学？",
-          "ja": "金曜は授業が何時に終わりますか？"
+          "en": "These cotton tops are two hundred baht each.",
+          "zh-CN": "这些棉上衣一件两百泰铢。",
+          "ja": "この綿のトップスは1枚200バーツです。"
         },
         {
-          "en": "They end at three, earlier than usual.",
-          "zh-CN": "三点结束，比平时早。",
-          "ja": "いつもより早く、3時に終わります。"
+          "en": "Can you offer a better price if I buy two?",
+          "zh-CN": "我买两件能便宜点吗？",
+          "ja": "2枚買ったら少し安くなりますか？"
         },
         {
-          "en": "Does the school bus leave at three too?",
-          "zh-CN": "校车也是三点开吗？",
-          "ja": "スクールバスも3時に出ますか？"
+          "en": "I can do three hundred and sixty for two.",
+          "zh-CN": "两件可以算三百六。",
+          "ja": "2枚で360バーツならいいですよ。"
         },
         {
-          "en": "No, it leaves at the usual time.",
-          "zh-CN": "不，还是照常发车。",
-          "ja": "いいえ、いつもの時刻に出ます。"
+          "en": "Can I choose two different sizes?",
+          "zh-CN": "能选两个不同的尺码吗？",
+          "ja": "別々のサイズでもいいですか？"
         },
         {
-          "en": "So where will the children wait?",
-          "zh-CN": "那孩子们在哪儿等？",
-          "ja": "では子どもたちはどこで待つんですか？"
+          "en": "Yes, as long as they're from this rack.",
+          "zh-CN": "可以，只要都是这个架子上的。",
+          "ja": "はい、このラックの中なら大丈夫です。"
         },
         {
-          "en": "They can read in the library.",
-          "zh-CN": "可以在图书馆看书。",
-          "ja": "図書室で本を読めます。"
+          "en": "Then one small and one large, please.",
+          "zh-CN": "那就一件小号、一件大号吧。",
+          "ja": "ではSとLを1枚ずつください。"
         },
         {
-          "en": "Will a teacher be there?",
-          "zh-CN": "会有老师在吗？",
-          "ja": "先生もいますか？"
+          "en": "Would you like a bag?",
+          "zh-CN": "要袋子吗？",
+          "ja": "袋はいりますか？"
         },
         {
-          "en": "Yes, Mr. Wu will stay with them.",
-          "zh-CN": "有，吴老师会陪着他们。",
-          "ja": "はい、ウー先生がついています。"
+          "en": "No, thank you. I've got one with me.",
+          "zh-CN": "不用，谢谢，我自己带了。",
+          "ja": "いいえ、持ってきています。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Are lessons ending at three again next Monday?",
-          "zh-CN": "下周一也三点下课吗？",
-          "ja": "来週の月曜も3時に終わりますか？"
+          "en": "One scarf is eighty yuan. I can give you three for two hundred.",
+          "zh-CN": "围巾一条八十，三条算两百。",
+          "ja": "スカーフは1枚80元、3枚なら200元です。"
         },
         "cue": {
-          "en": "Explain Friday is different and Monday ends at four as usual.",
-          "zh-CN": "说明只有周五提前，周一照常四点结束。",
-          "ja": "早く終わるのは金曜だけで月曜は通常どおり4時だと説明しましょう。"
+          "en": "Say you only need two and ask if the seller would take 150 yuan for both.",
+          "zh-CN": "只需要两条，问两条一百五行不行。",
+          "ja": "2枚だけでよいと伝え、合わせて150元でよいか聞きましょう。"
         },
         "model": {
-          "en": "Only Friday ends early. On Monday, classes end at four as usual.",
-          "zh-CN": "只有周五提前放学。周一照常四点下课。",
-          "ja": "早く終わるのは金曜だけです。月曜はいつもどおり4時までです。"
+          "en": "I only need two. Would you take a hundred and fifty yuan for both?",
+          "zh-CN": "我只要两条，两条一百五行吗？",
+          "ja": "2枚だけ欲しいです。2枚で150元になりませんか？"
         }
       }
     },
     {
       "number": 119,
       "title": {
-        "en": "Someone else at pickup",
-        "zh-CN": "临时换人接孩子",
-        "ja": "迎えに行く人の変更"
+        "en": "Walking in new shoes",
+        "zh-CN": "试鞋时走几步",
+        "ja": "靴を履いて歩いてみる"
       },
       "words": [
         {
-          "en": "father",
-          "zh-CN": "父亲",
-          "ja": "父"
+          "en": "foot",
+          "zh-CN": "脚",
+          "ja": "足"
         },
         {
-          "en": "change",
-          "zh-CN": "变化、变更",
-          "ja": "変更"
+          "en": "pair",
+          "zh-CN": "一双",
+          "ja": "一足"
         }
       ],
       "phrase": {
-        "en": "a change of plan",
-        "zh-CN": "计划有变",
-        "ja": "予定の変更"
+        "en": "walk around in",
+        "zh-CN": "穿着走走",
+        "ja": "履いて歩き回る"
       },
       "dialogue": [
         {
-          "en": "Hello, this is An's teacher. Is everything all right?",
-          "zh-CN": "您好，我是安安的老师。有什么事吗？",
-          "ja": "こんにちは、アンの担任です。どうしましたか？"
+          "en": "Is that your usual size?",
+          "zh-CN": "这是您平时穿的码吗？",
+          "ja": "いつものサイズですか？"
         },
         {
-          "en": "There's been a change of plan for pickup.",
-          "zh-CN": "今天接孩子的安排有变。",
-          "ja": "今日のお迎えの予定が変わりました。"
+          "en": "Yes, but my right foot is a little bigger.",
+          "zh-CN": "是的，不过我右脚大一点。",
+          "ja": "はい、でも右足のほうが少し大きいです。"
         },
         {
-          "en": "Who will be coming today?",
-          "zh-CN": "今天谁来接？",
-          "ja": "今日はどなたが来ますか？"
+          "en": "Would you like to try both shoes?",
+          "zh-CN": "要两只都试一下吗？",
+          "ja": "両足とも履いてみますか？"
         },
         {
-          "en": "Her father will be there instead of me.",
-          "zh-CN": "她爸爸代我去接。",
-          "ja": "私の代わりに父親が行きます。"
+          "en": "Yes. Can I walk around in them?",
+          "zh-CN": "好，我能穿着走几步吗？",
+          "ja": "はい。履いて歩いてみてもいいですか？"
         },
         {
-          "en": "Is he on the pickup list?",
-          "zh-CN": "他在接送名单上吗？",
-          "ja": "お迎えの名簿に載っていますか？"
+          "en": "Sure. How do they feel now?",
+          "zh-CN": "可以，现在感觉怎样？",
+          "ja": "どうぞ。履き心地はいかがですか？"
         },
         {
-          "en": "Yes. His name is Liu Wei.",
-          "zh-CN": "在的，他叫刘伟。",
-          "ja": "はい、リウ・ウェイです。"
+          "en": "My toes touch the end on the right.",
+          "zh-CN": "右脚脚趾顶到鞋头了。",
+          "ja": "右足の指が先に当たります。"
         },
         {
-          "en": "Please remind him to bring his pickup card.",
-          "zh-CN": "请提醒他带接送卡。",
-          "ja": "お迎えカードを持ってくるようにお伝えください。"
+          "en": "Here's a pair half a size bigger.",
+          "zh-CN": "这双大半码。",
+          "ja": "こちらは半サイズ上です。"
         },
         {
-          "en": "I will. Does he still go to Gate Two?",
-          "zh-CN": "好的。他还是去二号门吗？",
-          "ja": "わかりました。いつもどおり2番ゲートですか？"
+          "en": "Much better. There's room for my toes now.",
+          "zh-CN": "好多了，现在脚趾有空间了。",
+          "ja": "ずっといいです。指先に余裕があります。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Who should I expect at Gate Two this afternoon?",
-          "zh-CN": "今天下午来二号门接孩子的是谁？",
-          "ja": "今日の午後、2番ゲートにはどなたがお迎えに来ますか？"
+          "en": "Will these shoes work for your walking tour?",
+          "zh-CN": "这些鞋适合你徒步旅行穿吗？",
+          "ja": "街歩きのツアーにこの靴はどうですか？"
         },
         "cue": {
-          "en": "Say you will come yourself today and confirm the card is needed.",
-          "zh-CN": "说明今天你本人来接，确认是否需要带接送卡。",
-          "ja": "今日は自分が行くと伝え、カードが必要か確認しましょう。"
+          "en": "Say your heel slips and ask to try a pair half a size smaller.",
+          "zh-CN": "说明不跟脚，想试小半码的。",
+          "ja": "かかとが浮くので半サイズ小さいものを頼みましょう。"
         },
         "model": {
-          "en": "I'll come myself today. Should I bring my pickup card?",
-          "zh-CN": "今天我自己来接。需要带接送卡吗？",
-          "ja": "今日は私が行きます。お迎えカードは必要ですか？"
+          "en": "My heel slips when I walk. Could I try a pair half a size smaller?",
+          "zh-CN": "走路的时候有点掉跟，能试试小半码的吗？",
+          "ja": "歩くとかかとが浮きます。半サイズ小さいものを試せますか？"
         }
       }
     },
     {
       "number": 120,
       "title": {
-        "en": "A club meeting runs late",
-        "zh-CN": "社团活动延迟结束",
-        "ja": "クラブ活動が長引いたら"
+        "en": "Exchanging a gift in person",
+        "zh-CN": "拿着小票给家人换衣服",
+        "ja": "贈り物の服を店頭で交換"
       },
       "words": [
         {
-          "en": "club",
-          "zh-CN": "社团",
-          "ja": "クラブ"
+          "en": "exchange",
+          "zh-CN": "换货",
+          "ja": "交換する"
         },
         {
-          "en": "later",
-          "zh-CN": "较晚、稍后",
-          "ja": "後で"
+          "en": "present",
+          "zh-CN": "礼物",
+          "ja": "贈り物"
         }
       ],
       "phrase": {
-        "en": "let me know",
-        "zh-CN": "告诉我一声",
-        "ja": "知らせて"
+        "en": "exchange it for",
+        "zh-CN": "把它换成",
+        "ja": "〜と交換する"
       },
       "dialogue": [
         {
-          "en": "The music club is still practicing. Are you outside?",
-          "zh-CN": "音乐社还在排练，你在外面了吗？",
-          "ja": "音楽クラブがまだ練習中だよ。もう外にいる？"
+          "en": "How can I help you today?",
+          "zh-CN": "您好，需要什么帮助？",
+          "ja": "いらっしゃいませ。どうされましたか？"
         },
         {
-          "en": "Yes, I'm waiting at the main gate.",
-          "zh-CN": "嗯，我在正门等。",
-          "ja": "うん、正門で待ってる。"
+          "en": "I bought this as a present for my dad.",
+          "zh-CN": "我买了这件送给爸爸。",
+          "ja": "これを父への贈り物に買いました。"
         },
         {
-          "en": "They need another twenty minutes.",
-          "zh-CN": "还要二十分钟。",
-          "ja": "あと20分かかるって。"
+          "en": "Is something wrong with it?",
+          "zh-CN": "有什么问题吗？",
+          "ja": "何か不具合がありましたか？"
         },
         {
-          "en": "Can you let me know when they finish?",
-          "zh-CN": "结束时能告诉我一声吗？",
-          "ja": "終わったら知らせてくれる？"
+          "en": "It's too small. Could I exchange it for a larger one?",
+          "zh-CN": "太小了，能换一件大点的吗？",
+          "ja": "小さすぎたので、大きいものに交換できますか？"
         },
         {
-          "en": "Of course. Shall we meet here later?",
-          "zh-CN": "当然。晚点还在这儿见吗？",
-          "ja": "もちろん。後でここで会う？"
+          "en": "Is the tag still on? Do you have the receipt?",
+          "zh-CN": "吊牌还在吗？有小票吗？",
+          "ja": "タグは付いていますか？レシートはありますか？"
         },
         {
-          "en": "Let's meet at the music room instead. It's raining.",
-          "zh-CN": "改在音乐教室见吧，下雨了。",
-          "ja": "雨だから音楽室で会おうよ。"
+          "en": "Yes, and here's the receipt on my phone.",
+          "zh-CN": "还在，电子小票在手机上。",
+          "ja": "はい。スマホにレシートがあります。"
         },
         {
-          "en": "Parents need to sign in at the office first.",
-          "zh-CN": "家长得先去办公室登记。",
-          "ja": "保護者は先に事務室で受付をするんだよ。"
+          "en": "We can get the right size here by Friday.",
+          "zh-CN": "我们周五前可以把合适的尺码调到这儿。",
+          "ja": "金曜までに合うサイズを取り寄せられます。"
         },
         {
-          "en": "Thanks. I'll sign in and come over later.",
-          "zh-CN": "谢谢，我先去登记，晚点再过来。",
-          "ja": "ありがとう。受付を済ませてからそちらに行くね。"
+          "en": "Great. Could you call me when it arrives?",
+          "zh-CN": "太好了，到货能给我打电话吗？",
+          "ja": "よかった。届いたら電話をもらえますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Practice ends at five fifteen, but the main gate closes at five. Where shall we meet?",
-          "zh-CN": "排练五点一刻结束，正门五点就关了。咱们在哪儿见？",
-          "ja": "練習は5時15分までだけど、正門は5時に閉まるよ。どこで会おう？"
+          "en": "Our other branch has your size. Would you like to go there today?",
+          "zh-CN": "另一家分店有您的尺码。您今天想过去吗？",
+          "ja": "別の店舗ならサイズがあります。今日行かれますか？"
         },
         "cue": {
-          "en": "Choose another gate, give a time and ask for a message if plans change.",
-          "zh-CN": "换个门，给出时间，提醒有变化就发消息。",
-          "ja": "別の門と時刻を決め、変更があれば連絡してもらいましょう。"
+          "en": "Say you cannot go today. Ask them to hold the item until tomorrow evening and send the address.",
+          "zh-CN": "说明今天去不了，请留到明晚并发来地址。",
+          "ja": "今日は行けないので、明日の夜までの取り置きと住所の送付を頼みましょう。"
         },
         "model": {
-          "en": "Let's meet at the side gate at five twenty. Please let me know if anything changes.",
-          "zh-CN": "五点二十分在侧门见吧，有变化告诉我一声。",
-          "ja": "5時20分に脇の門で会おう。変更があったら知らせてね。"
+          "en": "I can't go today. Could they hold it until tomorrow evening? Please send me the address too.",
+          "zh-CN": "我今天去不了，能帮我留到明晚吗？地址也请发给我。",
+          "ja": "今日は行けません。明日の夜まで取り置きできますか？住所も送ってください。"
         }
       }
     }

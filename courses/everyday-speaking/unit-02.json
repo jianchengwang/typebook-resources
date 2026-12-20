@@ -1,514 +1,514 @@
 {
   "unit": 2,
   "title": {
-    "en": "Make yourself understood",
-    "zh-CN": "听不清时怎么说",
-    "ja": "聞き返しと確認"
+    "en": "Breakfast on the street",
+    "zh-CN": "楼下的早餐摊",
+    "ja": "街角で買う朝ご飯"
   },
   "lessons": [
     {
       "number": 7,
       "title": {
-        "en": "Ask someone to slow down",
-        "zh-CN": "请对方放慢语速",
-        "ja": "ゆっくり話してもらう"
+        "en": "A bag of steamed buns",
+        "zh-CN": "买一袋包子",
+        "ja": "中華まんを買う"
       },
+      "words": [
+        {
+          "en": "two",
+          "zh-CN": "两个",
+          "ja": "二つ"
+        },
+        {
+          "en": "meat",
+          "zh-CN": "肉",
+          "ja": "肉"
+        }
+      ],
       "phrase": {
-        "en": "a bit more slowly",
-        "zh-CN": "再说慢一点",
-        "ja": "もう少しゆっくり"
+        "en": "one of each",
+        "zh-CN": "每种一个",
+        "ja": "一つずつ"
       },
       "dialogue": [
         {
-          "en": "We meet by the fountain at a quarter to nine.",
-          "zh-CN": "我们八点四十五在喷泉旁集合。",
-          "ja": "八時四十五分に噴水のそばで集合です。"
+          "en": "Morning! How many buns would you like?",
+          "zh-CN": "早！要几个包子？",
+          "ja": "おはようございます。中華まんはいくつにしますか？"
         },
         {
-          "en": "Sorry, could you say that a bit more slowly?",
-          "zh-CN": "抱歉，能说慢一点吗？",
-          "ja": "すみません、もう少しゆっくり言ってもらえますか？"
+          "en": "Two, please. What's in them?",
+          "zh-CN": "要两个。有什么馅儿？",
+          "ja": "二つください。中は何ですか？"
         },
         {
-          "en": "Of course. We meet by the fountain.",
-          "zh-CN": "当然，在喷泉旁集合。",
-          "ja": "もちろんです。噴水のそばで集合です。"
+          "en": "These have pork. Those have cabbage.",
+          "zh-CN": "这边是猪肉的，那边是白菜的。",
+          "ja": "こちらは豚肉、あちらは白菜です。"
         },
         {
-          "en": "Got it. What time was that?",
-          "zh-CN": "明白了。刚才说几点来着？",
-          "ja": "分かりました。時間は何時でしたか？"
+          "en": "Does the cabbage one have meat in it?",
+          "zh-CN": "白菜的里面有肉吗？",
+          "ja": "白菜のほうには肉が入っていますか？"
         },
         {
-          "en": "A quarter to nine.",
-          "zh-CN": "差一刻九点。",
-          "ja": "九時十五分前です。"
+          "en": "No, just cabbage and mushrooms.",
+          "zh-CN": "没有，只有白菜和香菇。",
+          "ja": "いいえ、白菜としいたけだけです。"
         },
         {
-          "en": "So that's eight forty-five, right?",
-          "zh-CN": "也就是八点四十五，对吗？",
-          "ja": "八時四十五分ですね？"
+          "en": "I'll have one of each.",
+          "zh-CN": "那就每种来一个。",
+          "ja": "では一つずつください。"
         },
         {
-          "en": "That's right. Bring a jacket.",
-          "zh-CN": "对。带件外套。",
-          "ja": "はい。上着を持ってきてください。"
+          "en": "In the same bag?",
+          "zh-CN": "装一个袋子吗？",
+          "ja": "同じ袋でいいですか？"
         },
         {
-          "en": "Okay, thanks for going over that.",
-          "zh-CN": "好的，谢谢你再讲一遍。",
-          "ja": "分かりました。もう一度説明してくれてありがとう。"
+          "en": "Separate bags, please. One is for my sister.",
+          "zh-CN": "请分开装，一个是给我妹妹的。",
+          "ja": "別々にお願いします。一つは妹の分です。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The tour leaves at a quarter past six.",
-          "zh-CN": "参观团六点一刻出发。",
-          "ja": "ツアーは六時十五分に出発します。"
+          "en": "We have chicken buns and vegetable buns today. How many?",
+          "zh-CN": "今天有鸡肉包和菜包，要几个？",
+          "ja": "今日は鶏肉まんと野菜まんです。いくつにしますか？"
         },
         "cue": {
-          "en": "Confirm the time in minutes and ask where to meet.",
-          "zh-CN": "用具体的小时和分钟确认时间，再问在哪里集合。",
-          "ja": "時刻を何時何分かで確認し、集合場所を聞きましょう。"
+          "en": "Order three in all, with just one chicken bun.",
+          "zh-CN": "共买三个，只有一个要鸡肉馅的。",
+          "ja": "全部で三つ、そのうち鶏肉は一つだけ注文しましょう。"
         },
         "model": {
-          "en": "That's six fifteen, right? Where do we meet?",
-          "zh-CN": "是六点十五分，对吧？在哪儿集合？",
-          "ja": "六時十五分ですね？どこに集合しますか？"
+          "en": "One chicken bun and two vegetable buns, please.",
+          "zh-CN": "一个鸡肉包、两个菜包，谢谢。",
+          "ja": "鶏肉まんを一つと野菜まんを二つください。"
         }
-      },
-      "words": [
-        {
-          "en": "say",
-          "zh-CN": "说",
-          "ja": "言う"
-        },
-        {
-          "en": "slowly",
-          "zh-CN": "慢慢地",
-          "ja": "ゆっくり"
-        }
-      ]
+      }
     },
     {
       "number": 8,
       "title": {
-        "en": "Spell a name",
-        "zh-CN": "拼出姓名",
-        "ja": "名前のつづりを伝える"
+        "en": "Warm soy milk",
+        "zh-CN": "来杯温豆浆",
+        "ja": "温かい豆乳を頼む"
       },
+      "words": [
+        {
+          "en": "warm",
+          "zh-CN": "温的",
+          "ja": "温かい"
+        },
+        {
+          "en": "sugar",
+          "zh-CN": "糖",
+          "ja": "砂糖"
+        }
+      ],
       "phrase": {
-        "en": "as in",
-        "zh-CN": "就像……里的那个字母",
-        "ja": "〜の頭文字の"
+        "en": "without sugar",
+        "zh-CN": "不加糖",
+        "ja": "砂糖なしで"
       },
       "dialogue": [
         {
-          "en": "Can I have your last name, please?",
-          "zh-CN": "请问您贵姓？",
-          "ja": "名字を教えていただけますか？"
+          "en": "Hot or cold soy milk?",
+          "zh-CN": "豆浆要热的还是凉的？",
+          "ja": "豆乳は温かいのと冷たいの、どちらになさいますか？"
         },
         {
-          "en": "It's Park.",
-          "zh-CN": "我姓朴。",
-          "ja": "パクです。"
+          "en": "Could I get it warm?",
+          "zh-CN": "能给我温的吗？",
+          "ja": "ぬるめにできますか？"
         },
         {
-          "en": "Did you say Clark?",
-          "zh-CN": "您说的是克拉克吗？",
-          "ja": "クラークさんですか？"
+          "en": "Sure. Sweet or plain?",
+          "zh-CN": "可以，甜的还是原味的？",
+          "ja": "はい。甘いのとプレーン、どちらにしますか？"
         },
         {
-          "en": "No, Park. P as in piano.",
-          "zh-CN": "不，是朴。P，钢琴那个词的首字母。",
-          "ja": "いいえ、パクです。ピアノのPです。"
+          "en": "Without sugar, please.",
+          "zh-CN": "请别加糖。",
+          "ja": "砂糖なしでお願いします。"
         },
         {
-          "en": "Could you spell the whole name?",
-          "zh-CN": "能把姓氏完整拼一下吗？",
-          "ja": "全部つづってもらえますか？"
+          "en": "Small or large?",
+          "zh-CN": "小杯还是大杯？",
+          "ja": "小さいサイズですか、大きいサイズですか？"
         },
         {
-          "en": "Sure. P, A, R, K.",
-          "zh-CN": "当然。P、A、R、K。",
-          "ja": "はい。P、A、R、Kです。"
+          "en": "A small one is fine.",
+          "zh-CN": "小杯就行。",
+          "ja": "小さいほうでいいです。"
         },
         {
-          "en": "And what name do you go by?",
-          "zh-CN": "平时大家怎么称呼您？",
-          "ja": "普段は何とお呼びすればいいですか？"
+          "en": "Would you like a straw?",
+          "zh-CN": "要吸管吗？",
+          "ja": "ストローは要りますか？"
         },
         {
-          "en": "Please call me Mina.",
-          "zh-CN": "叫我米娜就好。",
-          "ja": "ミナと呼んでください。"
+          "en": "No, thanks. I'll drink it here.",
+          "zh-CN": "不用，谢谢。我在这儿喝。",
+          "ja": "いえ、ここで飲みますから。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Is that Ben with a V?",
-          "zh-CN": "本这个名字是V开头吗？",
-          "ja": "ベンはVで始まりますか？"
+          "en": "What would you like to drink with your noodles?",
+          "zh-CN": "你吃面想配点什么喝的？",
+          "ja": "麺と一緒に何を飲みますか？"
         },
         "cue": {
-          "en": "Correct the first letter using a familiar word, then spell Ben.",
-          "zh-CN": "用一个熟悉的词解释首字母，再拼出 Ben。",
-          "ja": "身近な単語で頭文字を訂正し、Benのつづりを言いましょう。"
+          "en": "Order a large cold soy milk with no sugar.",
+          "zh-CN": "点一大杯无糖冰豆浆。",
+          "ja": "冷たい豆乳を大きいサイズで、砂糖抜きで頼みましょう。"
         },
         "model": {
-          "en": "It's B as in book. B, E, N.",
-          "zh-CN": "是B，书那个词的首字母。B、E、N。",
-          "ja": "本を表すbookのBです。B、E、Nです。"
+          "en": "A large cold soy milk without sugar, please.",
+          "zh-CN": "麻烦来一大杯冰豆浆，不加糖。",
+          "ja": "冷たい豆乳の大を砂糖なしでお願いします。"
         }
-      },
-      "words": [
-        {
-          "en": "call",
-          "zh-CN": "称呼",
-          "ja": "呼ぶ"
-        },
-        {
-          "en": "sure",
-          "zh-CN": "当然",
-          "ja": "もちろん"
-        }
-      ]
+      }
     },
     {
       "number": 9,
       "title": {
-        "en": "Check a phone number",
-        "zh-CN": "核对电话号码",
-        "ja": "電話番号を確認する"
+        "en": "An egg in my jianbing",
+        "zh-CN": "煎饼加个蛋",
+        "ja": "煎餅に卵を追加する"
       },
+      "words": [
+        {
+          "en": "egg",
+          "zh-CN": "鸡蛋",
+          "ja": "卵"
+        },
+        {
+          "en": "extra",
+          "zh-CN": "额外的",
+          "ja": "追加の"
+        }
+      ],
       "phrase": {
-        "en": "last four digits",
-        "zh-CN": "最后四位数字",
-        "ja": "下4桁"
+        "en": "a little less",
+        "zh-CN": "少一点",
+        "ja": "少し少なめに"
       },
       "dialogue": [
         {
-          "en": "You can reach me on five five five, zero one eight two.",
-          "zh-CN": "可以打五五五、零一八二找我。",
-          "ja": "連絡先は五五五、ゼロ一八二です。"
+          "en": "One jianbing with the usual toppings?",
+          "zh-CN": "来一套煎饼，照常加料吗？",
+          "ja": "いつもの具で煎餅を一つですか？"
         },
         {
-          "en": "Could you repeat the last four digits?",
-          "zh-CN": "请再说一遍最后四位好吗？",
-          "ja": "下四桁をもう一度お願いします。"
+          "en": "Yes, with an extra egg, please.",
+          "zh-CN": "对，麻烦多加个鸡蛋。",
+          "ja": "はい、卵を一つ追加してください。"
         },
         {
-          "en": "Zero, one, eight, two.",
-          "zh-CN": "零、一、八、二。",
-          "ja": "ゼロ、一、八、二です。"
+          "en": "Do you want chili sauce?",
+          "zh-CN": "加辣酱吗？",
+          "ja": "辛いソースも入れますか？"
         },
         {
-          "en": "Let me read it back to you.",
-          "zh-CN": "我给你念一遍确认一下。",
-          "ja": "復唱しますね。"
+          "en": "Just a little less than usual.",
+          "zh-CN": "比平时少放一点就好。",
+          "ja": "いつもより少し少なめに。"
         },
         {
-          "en": "Go ahead.",
-          "zh-CN": "请说。",
-          "ja": "どうぞ。"
+          "en": "How about green onions?",
+          "zh-CN": "葱呢？",
+          "ja": "ねぎはどうしますか？"
         },
         {
-          "en": "Five five five, zero one eight two.",
-          "zh-CN": "五五五、零一八二。",
-          "ja": "五五五、ゼロ一八二ですね。"
+          "en": "Lots, please. I love them.",
+          "zh-CN": "多放些，我爱吃。",
+          "ja": "たっぷりお願いします。好きなんです。"
         },
         {
-          "en": "Perfect. Text me when you arrive.",
-          "zh-CN": "没错。到了给我发信息。",
-          "ja": "合っています。着いたらメッセージをください。"
+          "en": "Shall I cut it in half?",
+          "zh-CN": "要帮你切成两半吗？",
+          "ja": "半分に切りましょうか？"
         },
         {
-          "en": "Will do. Thanks!",
-          "zh-CN": "好的，谢谢！",
-          "ja": "そうします。ありがとう！"
+          "en": "Yes, I'm sharing it with a friend.",
+          "zh-CN": "好，我和朋友分着吃。",
+          "ja": "はい、友達と分けるので。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The last four digits are zero, one, six, nine.",
-          "zh-CN": "最后四位是零、一、六、九。",
-          "ja": "下四桁はゼロ、一、六、九です。"
+          "en": "Do you want your usual egg and chili today?",
+          "zh-CN": "今天还照常加蛋加辣吗？",
+          "ja": "今日もいつもどおり卵と辛いソースを入れますか？"
         },
         "cue": {
-          "en": "Read the four digits back and ask if you can text.",
-          "zh-CN": "复述这四位数字，并问能不能发短信。",
-          "ja": "四桁を復唱して、ショートメッセージを送れるか聞きましょう。"
+          "en": "Ask for another egg and no chili this time.",
+          "zh-CN": "再加一个蛋，这次别放辣。",
+          "ja": "卵をもう一つ追加して、今回は辛いソースを抜いてもらいましょう。"
         },
         "model": {
-          "en": "Zero one six nine, right? Can I text you?",
-          "zh-CN": "零一六九，对吧？能给你发短信吗？",
-          "ja": "ゼロ一六九ですね。メッセージを送ってもいいですか？"
+          "en": "An extra egg, please, but no chili today.",
+          "zh-CN": "请多加个鸡蛋，今天别放辣。",
+          "ja": "卵をもう一つお願いします。今日は辛いソースなしで。"
         }
-      },
-      "words": [
-        {
-          "en": "repeat",
-          "zh-CN": "重复",
-          "ja": "繰り返す"
-        },
-        {
-          "en": "last",
-          "zh-CN": "最后的",
-          "ja": "最後の"
-        }
-      ]
+      }
     },
     {
       "number": 10,
       "title": {
-        "en": "Fifteen or fifty?",
-        "zh-CN": "分清十五和五十",
-        "ja": "十五と五十を聞き分ける"
+        "en": "Toast at a coffee shop in Penang",
+        "zh-CN": "槟城茶室点吐司",
+        "ja": "ペナンの喫茶店でトーストを頼む"
       },
+      "words": [
+        {
+          "en": "bread",
+          "zh-CN": "面包",
+          "ja": "パン"
+        },
+        {
+          "en": "side",
+          "zh-CN": "旁边",
+          "ja": "横"
+        }
+      ],
       "phrase": {
-        "en": "did you say",
-        "zh-CN": "您刚才说的是……吗",
-        "ja": "〜とおっしゃいましたか"
+        "en": "can I try some",
+        "zh-CN": "我可以尝点吗",
+        "ja": "少し試してもいいですか"
       },
       "dialogue": [
         {
-          "en": "That comes to fifteen dollars.",
-          "zh-CN": "一共十五美元。",
-          "ja": "合計十五ドルです。"
+          "en": "Have you tried kaya toast before?",
+          "zh-CN": "你以前吃过咖椰吐司吗？",
+          "ja": "カヤトーストを食べたことはありますか？"
         },
         {
-          "en": "Sorry, did you say fifteen or fifty?",
-          "zh-CN": "请问您说的是十五还是五十？",
-          "ja": "すみません、十五ですか、五十ですか？"
+          "en": "No. What's kaya?",
+          "zh-CN": "没有。咖椰是什么？",
+          "ja": "いいえ。カヤって何ですか？"
         },
         {
-          "en": "Fifteen. One, five.",
-          "zh-CN": "十五。一、五。",
-          "ja": "十五です。一、五です。"
+          "en": "It's a sweet coconut spread.",
+          "zh-CN": "是一种甜椰子酱。",
+          "ja": "ココナッツの甘いペーストです。"
         },
         {
-          "en": "Is that for both tickets?",
-          "zh-CN": "这是两张票的价钱吗？",
-          "ja": "二枚分の料金ですか？"
+          "en": "Can I try some on my bread?",
+          "zh-CN": "可以给我的面包抹一点尝尝吗？",
+          "ja": "パンに少し塗って食べてみてもいいですか？"
         },
         {
-          "en": "Yes, seven fifty each.",
-          "zh-CN": "对，一张七美元五角。",
-          "ja": "はい、一枚七ドル五十セントです。"
+          "en": "Sure. Would you like butter too?",
+          "zh-CN": "当然，也要黄油吗？",
+          "ja": "もちろん。バターもつけますか？"
         },
         {
-          "en": "Can I pay in cash?",
-          "zh-CN": "我能付现金吗？",
-          "ja": "現金で払えますか？"
+          "en": "Yes, but on the side, please.",
+          "zh-CN": "要，不过请单独放。",
+          "ja": "はい、でも別添えでお願いします。"
         },
         {
-          "en": "Of course. Do you need a receipt?",
-          "zh-CN": "当然。需要收据吗？",
-          "ja": "はい。レシートは必要ですか？"
+          "en": "Tea or coffee with that?",
+          "zh-CN": "配茶还是咖啡？",
+          "ja": "お飲み物は紅茶とコーヒー、どちらにしますか？"
         },
         {
-          "en": "Yes, please. Thanks for explaining.",
-          "zh-CN": "需要，谢谢您解释。",
-          "ja": "お願いします。説明してくださってありがとう。"
+          "en": "Coffee with milk, please.",
+          "zh-CN": "麻烦来杯加奶咖啡。",
+          "ja": "ミルク入りのコーヒーをください。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Delivery takes thirteen days.",
-          "zh-CN": "送货需要十三天。",
-          "ja": "配達には十三日かかります。"
+          "en": "Shall I put the kaya and butter on both pieces of toast?",
+          "zh-CN": "两片吐司都抹咖椰酱和黄油吗？",
+          "ja": "トーストは2枚ともカヤとバターを塗りますか？"
         },
         "cue": {
-          "en": "Ask whether the wait is thirteen days or thirty days.",
-          "zh-CN": "问清楚要等十三天还是三十天。",
-          "ja": "十三日待つのか三十日待つのか確認しましょう。"
+          "en": "Ask for butter on the toast and the kaya separately.",
+          "zh-CN": "吐司上抹黄油，咖椰酱另放。",
+          "ja": "バターをパンに塗り、カヤは別添えで頼みましょう。"
         },
         "model": {
-          "en": "Did you say thirteen days or thirty days?",
-          "zh-CN": "您说的是十三天还是三十天？",
-          "ja": "十三日とおっしゃいましたか、それとも三十日ですか？"
+          "en": "Butter on both, please. Could I have the kaya on the side?",
+          "zh-CN": "两片都抹黄油，咖椰酱能另放吗？",
+          "ja": "両方にバターを塗って、カヤは別添えにしていただけますか？"
         }
-      },
-      "words": [
-        {
-          "en": "both",
-          "zh-CN": "两张都",
-          "ja": "両方"
-        },
-        {
-          "en": "cash",
-          "zh-CN": "现金",
-          "ja": "現金"
-        }
-      ]
+      }
     },
     {
       "number": 11,
       "title": {
-        "en": "When a word is new",
-        "zh-CN": "没听懂一个词",
-        "ja": "知らない言葉を聞き返す"
+        "en": "A queue for rice noodles",
+        "zh-CN": "排队等米粉",
+        "ja": "米粉麺の屋台に並ぶ"
       },
+      "words": [
+        {
+          "en": "line",
+          "zh-CN": "队伍",
+          "ja": "列"
+        },
+        {
+          "en": "long",
+          "zh-CN": "长的",
+          "ja": "長い"
+        }
+      ],
       "phrase": {
-        "en": "what does",
-        "zh-CN": "……是什么意思",
-        "ja": "〜とはどういう意味ですか"
+        "en": "how long does it take",
+        "zh-CN": "要等多久",
+        "ja": "どれくらいかかりますか"
       },
       "dialogue": [
         {
-          "en": "You'll need a deposit for the bike.",
-          "zh-CN": "租自行车需要押金。",
-          "ja": "自転車を借りるには保証金が必要です。"
+          "en": "Are you here for the rice noodles?",
+          "zh-CN": "你也是来买米粉的吗？",
+          "ja": "米粉麺を買いに来たんですか？"
         },
         {
-          "en": "Sorry, what does deposit mean here?",
-          "zh-CN": "抱歉，这里的 deposit 是什么意思？",
-          "ja": "すみません、ここでのdepositとは何ですか？"
+          "en": "Yes. Is this the end of the line?",
+          "zh-CN": "对，这里是队尾吗？",
+          "ja": "はい。ここが最後尾ですか？"
         },
         {
-          "en": "It's money we hold until you return the bike.",
-          "zh-CN": "是我们保管到您还车时的一笔钱。",
-          "ja": "自転車が戻るまでお預かりするお金です。"
+          "en": "It is. You order first and pay over there.",
+          "zh-CN": "是，先点单，再去那边付钱。",
+          "ja": "そうです。先に注文して、向こうで払います。"
         },
         {
-          "en": "So I get it back when I bring the bike back?",
-          "zh-CN": "也就是说还车时会退给我？",
-          "ja": "では、自転車を返せばお金も戻りますか？"
+          "en": "How long does it take?",
+          "zh-CN": "要等多久？",
+          "ja": "どれくらいかかりますか？"
         },
         {
-          "en": "Yes, if the bike is in good condition.",
-          "zh-CN": "对，只要车况完好。",
-          "ja": "はい、自転車に損傷がなければお返しします。"
+          "en": "About five minutes today.",
+          "zh-CN": "今天大概五分钟。",
+          "ja": "今日は5分くらいですね。"
         },
         {
-          "en": "How much is the deposit?",
-          "zh-CN": "押金多少钱？",
-          "ja": "保証金はいくらですか？"
+          "en": "Good. That's not too long.",
+          "zh-CN": "那还好，不算久。",
+          "ja": "それならあまり待たずに済みますね。"
         },
         {
-          "en": "Twenty dollars. The rental is five.",
-          "zh-CN": "二十美元。租金五美元。",
-          "ja": "二十ドルです。レンタル料は五ドルです。"
+          "en": "Do you see that number on the board?",
+          "zh-CN": "看到牌子上的号码了吗？",
+          "ja": "あのボードの番号が見えますか？"
         },
         {
-          "en": "Okay, so I pay twenty-five now.",
-          "zh-CN": "好的，所以我现在要付二十五美元。",
-          "ja": "では今は二十五ドル払うんですね。"
+          "en": "Yes. I'll watch for my number.",
+          "zh-CN": "看到了，我会留意自己的号。",
+          "ja": "はい。自分の番号が出るのを見ておきます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "There's a small service fee.",
-          "zh-CN": "有一小笔服务费。",
-          "ja": "少額のサービス料がかかります。"
+          "en": "This line is for drinks. Did you want something else?",
+          "zh-CN": "这是买饮料的队伍，你要买别的吗？",
+          "ja": "こちらは飲み物の列です。他のものをお探しですか？"
         },
         "cue": {
-          "en": "Ask what a service fee is and whether it is included in the price.",
-          "zh-CN": "问服务费是什么，报价中是否已包含。",
-          "ja": "サービス料の意味と、料金に含まれているかを聞きましょう。"
+          "en": "Say you want noodles and ask where to line up.",
+          "zh-CN": "说你要买面，问应该在哪儿排队。",
+          "ja": "麺を買いたいと伝えて、並ぶ場所を聞きましょう。"
         },
         "model": {
-          "en": "What does service fee mean? Is it included in the price?",
-          "zh-CN": "服务费是什么意思？已经包含在价格里了吗？",
-          "ja": "サービス料とは何ですか？料金に含まれていますか？"
+          "en": "I'd like some noodles. Where's the end of that line?",
+          "zh-CN": "我想买碗面，那队的队尾在哪儿？",
+          "ja": "麺を買いたいんです。そちらの列の最後尾はどこですか？"
         }
-      },
-      "words": [
-        {
-          "en": "mean",
-          "zh-CN": "意思是",
-          "ja": "意味する"
-        },
-        {
-          "en": "deposit",
-          "zh-CN": "押金",
-          "ja": "保証金"
-        }
-      ]
+      }
     },
     {
       "number": 12,
       "title": {
-        "en": "Correct a mix-up",
-        "zh-CN": "发现听错后重新确认",
-        "ja": "聞き間違いを訂正する"
+        "en": "Breakfast for two to go",
+        "zh-CN": "带两份早饭回家",
+        "ja": "二人分の朝食を持ち帰る"
       },
+      "words": [
+        {
+          "en": "take",
+          "zh-CN": "拿走",
+          "ja": "持っていく"
+        },
+        {
+          "en": "both",
+          "zh-CN": "两个都",
+          "ja": "両方とも"
+        }
+      ],
       "phrase": {
-        "en": "just to make sure",
-        "zh-CN": "再确认一下",
-        "ja": "念のために"
+        "en": "to take away",
+        "zh-CN": "打包带走",
+        "ja": "持ち帰りで"
       },
       "dialogue": [
         {
-          "en": "Your pickup is on Thursday at four.",
-          "zh-CN": "您周四四点来取。",
-          "ja": "お受け取りは木曜の四時です。"
+          "en": "What can I get you this morning?",
+          "zh-CN": "今天早上要点什么？",
+          "ja": "今朝は何にしましょうか？"
         },
         {
-          "en": "I thought it was Tuesday.",
-          "zh-CN": "我以为是周二。",
-          "ja": "火曜だと思っていました。"
+          "en": "Two bowls of rice porridge to take away, please.",
+          "zh-CN": "两碗白粥，打包带走。",
+          "ja": "おかゆを二つ、持ち帰りでお願いします。"
         },
         {
-          "en": "Let me check. Is your name Mina Park?",
-          "zh-CN": "我查一下。您是米娜·朴吗？",
-          "ja": "確認します。ミナ・パクさんですか？"
+          "en": "Do you want an egg with each one?",
+          "zh-CN": "每碗配一个蛋吗？",
+          "ja": "両方に卵をつけますか？"
         },
         {
-          "en": "Yes. The order ends in sixteen.",
-          "zh-CN": "对，订单尾号是十六。",
-          "ja": "はい。注文番号の末尾は十六です。"
+          "en": "Just one egg. My dad wants plain porridge.",
+          "zh-CN": "只要一个蛋，我爸喝白粥。",
+          "ja": "卵は一つだけ。父の分はおかゆだけで。"
         },
         {
-          "en": "You're right. It's Tuesday at four, at the back desk.",
-          "zh-CN": "您说得对。周二四点去后面的柜台。",
-          "ja": "おっしゃるとおりです。火曜の四時に奥の窓口です。"
+          "en": "Anything to drink?",
+          "zh-CN": "还要喝点什么吗？",
+          "ja": "お飲み物は？"
         },
         {
-          "en": "Just to make sure, that's the desk by the stairs?",
-          "zh-CN": "确认一下，是楼梯旁的柜台吗？",
-          "ja": "念のため、階段のそばの窓口ですか？"
+          "en": "Two cups of soy milk, please.",
+          "zh-CN": "再来两杯豆浆。",
+          "ja": "豆乳を二つください。"
         },
         {
-          "en": "Exactly. Please bring your receipt.",
-          "zh-CN": "对，请带上收据。",
-          "ja": "はい。レシートをお持ちください。"
+          "en": "Both hot and sweet?",
+          "zh-CN": "两杯都要热的甜的吗？",
+          "ja": "両方とも温かくて甘いものでいいですか？"
         },
         {
-          "en": "Tuesday at four, by the stairs, with my receipt. Thanks!",
-          "zh-CN": "周二四点，楼梯旁，带收据。谢谢！",
-          "ja": "火曜の四時、階段のそば、レシートですね。ありがとう！"
+          "en": "Both hot, but only one with sugar.",
+          "zh-CN": "都要热的，只有一杯加糖。",
+          "ja": "両方温かいので、砂糖は一つだけにしてください。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "We'll meet at gate thirteen on Friday at five.",
-          "zh-CN": "周五五点在十三号门见。",
-          "ja": "金曜の五時に十三番ゲートで会いましょう。"
+          "en": "So that's two orders of toast and two sweet coffees for here?",
+          "zh-CN": "确认一下，两份吐司、两杯甜咖啡，在这儿吃？",
+          "ja": "トースト二つと甘いコーヒー二つ、店内でよろしいですか？"
         },
         "cue": {
-          "en": "Confirm the day and time, then check which gate you heard.",
-          "zh-CN": "确认日期和时间，再核对是十三号门还是三十号门。",
-          "ja": "曜日と時刻を確認し、十三番か三十番か聞きましょう。"
+          "en": "Correct the order. Take it away and get one coffee without sugar.",
+          "zh-CN": "纠正订单。要打包，其中一杯咖啡不加糖。",
+          "ja": "持ち帰りで、コーヒーの一つは砂糖なしだと訂正しましょう。"
         },
         "model": {
-          "en": "Friday at five, right? Was that gate thirteen or thirty?",
-          "zh-CN": "周五五点，对吧？是十三号门还是三十号门？",
-          "ja": "金曜の五時ですね。十三番ゲートですか、三十番ですか？"
+          "en": "It's to take away, and I'd like one coffee without sugar.",
+          "zh-CN": "要打包带走，有一杯咖啡不加糖。",
+          "ja": "持ち帰りです。コーヒーは一つ砂糖なしでお願いします。"
         }
-      },
-      "words": [
-        {
-          "en": "desk",
-          "zh-CN": "服务台",
-          "ja": "受付"
-        },
-        {
-          "en": "order",
-          "zh-CN": "订单",
-          "ja": "注文"
-        }
-      ]
+      }
     }
   ]
 }

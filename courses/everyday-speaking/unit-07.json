@@ -1,514 +1,514 @@
 {
   "unit": 7,
   "title": {
-    "en": "Calls and appointments",
-    "zh-CN": "电话与预约",
-    "ja": "電話と予約"
+    "en": "Meeting people in the neighborhood",
+    "zh-CN": "初到小区，认识邻居",
+    "ja": "引っ越し先でのごあいさつ"
   },
   "lessons": [
     {
       "number": 37,
       "title": {
-        "en": "Leave a phone message",
-        "zh-CN": "电话留言",
-        "ja": "伝言を頼む"
+        "en": "New faces in the lift",
+        "zh-CN": "电梯里遇见新邻居",
+        "ja": "エレベーターで初対面"
       },
+      "words": [
+        {
+          "en": "new",
+          "zh-CN": "新来的",
+          "ja": "新しい"
+        },
+        {
+          "en": "call",
+          "zh-CN": "称呼",
+          "ja": "呼ぶ"
+        }
+      ],
       "phrase": {
-        "en": "leave a message",
-        "zh-CN": "留言",
-        "ja": "伝言を残す"
+        "en": "you can call me",
+        "zh-CN": "可以叫我",
+        "ja": "〜と呼んでください"
       },
       "dialogue": [
         {
-          "en": "Good afternoon, West Street Studio.",
-          "zh-CN": "下午好，这里是西街工作室。",
-          "ja": "こんにちは。ウエスト通りスタジオです。"
+          "en": "Going up?",
+          "zh-CN": "上楼吗？",
+          "ja": "上ですか？"
         },
         {
-          "en": "Hi, could I speak to Maya, please?",
-          "zh-CN": "您好，请问玛雅在吗？",
-          "ja": "もしもし、マヤさんをお願いします。"
+          "en": "Yes, eight, please.",
+          "zh-CN": "对，麻烦按八楼。",
+          "ja": "はい、8階をお願いします。"
         },
         {
-          "en": "She's out until two.",
-          "zh-CN": "她外出了，两点才回来。",
-          "ja": "二時まで外出しています。"
+          "en": "Me too. Are you new here?",
+          "zh-CN": "我也去八楼。你是新搬来的吗？",
+          "ja": "私もです。引っ越してきたばかりですか？"
         },
         {
-          "en": "Could I leave a message?",
-          "zh-CN": "我能留个口信吗？",
-          "ja": "伝言をお願いできますか？"
+          "en": "Yes, we moved in yesterday.",
+          "zh-CN": "是啊，昨天刚搬来。",
+          "ja": "はい、昨日越してきました。"
         },
         {
-          "en": "Of course. Who's calling?",
-          "zh-CN": "当然。请问您是哪位？",
-          "ja": "もちろんです。お名前をお願いします。"
+          "en": "Welcome! I'm Lin. What's your name?",
+          "zh-CN": "欢迎！我姓林，你怎么称呼？",
+          "ja": "ようこそ！林です。お名前は？"
         },
         {
-          "en": "This is Lin from the book club.",
-          "zh-CN": "我是读书会的林。",
-          "ja": "読書会のリンです。"
+          "en": "I'm Chen Yu. You can call me Yu.",
+          "zh-CN": "我叫陈宇，叫我小宇就好。",
+          "ja": "陳宇です。ユウと呼んでください。"
         },
         {
-          "en": "What would you like me to tell her?",
-          "zh-CN": "需要我转告她什么？",
-          "ja": "何とお伝えしましょうか？"
+          "en": "Nice to meet you, Yu.",
+          "zh-CN": "小宇，认识你很高兴。",
+          "ja": "ユウさん、はじめまして。"
         },
         {
-          "en": "Please ask her to call me back about Saturday.",
-          "zh-CN": "麻烦请她给我回个电话，聊聊周六的事。",
-          "ja": "土曜の件で折り返し電話をいただきたいです。"
+          "en": "You too. Thanks for holding the door.",
+          "zh-CN": "我也是。谢谢你帮忙按着门。",
+          "ja": "こちらこそ。ドアを押さえてくれてありがとう。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Alex is in a meeting. Can I take a message?",
-          "zh-CN": "亚历克斯在开会。需要我帮忙转达吗？",
-          "ja": "アレックスは会議中です。伝言を承りましょうか？"
+          "en": "Hi, I'm May from upstairs. Are you visiting someone?",
+          "zh-CN": "你好，我是楼上的梅。你是来找人的吗？",
+          "ja": "こんにちは、上の階のメイです。どなたかに会いに来ましたか？"
         },
         "cue": {
-          "en": "Give your name and ask Alex to email you the new address.",
-          "zh-CN": "说出你的名字，请亚历克斯把新地址发到你的邮箱。",
-          "ja": "名乗って、新しい住所をメールで送るよう頼みましょう。"
+          "en": "Say you live on the sixth floor now and tell May what to call you.",
+          "zh-CN": "说你现在住六楼，告诉梅怎么称呼你。",
+          "ja": "今は6階に住んでいることと、呼び名を伝えましょう。"
         },
         "model": {
-          "en": "This is Mei. Could you ask Alex to email me the new address?",
-          "zh-CN": "我是梅。能请亚历克斯把新地址发邮件给我吗？",
-          "ja": "メイです。新しい住所をメールで送るようアレックスに伝えてもらえますか？"
+          "en": "I live on the sixth floor now. You can call me Yu.",
+          "zh-CN": "我现在住六楼，叫我小宇就好。",
+          "ja": "今は6階に住んでいます。ユウと呼んでください。"
         }
-      },
-      "words": [
-        {
-          "en": "speak",
-          "zh-CN": "说话、通话",
-          "ja": "話す"
-        },
-        {
-          "en": "ask",
-          "zh-CN": "请、请求",
-          "ja": "頼む"
-        }
-      ]
+      }
     },
     {
       "number": 38,
       "title": {
-        "en": "A poor connection",
-        "zh-CN": "电话信号不佳",
-        "ja": "電話が途切れるとき"
+        "en": "Getting a name right",
+        "zh-CN": "听准邻居的名字",
+        "ja": "ご近所の名前を聞き取る"
       },
+      "words": [
+        {
+          "en": "sorry",
+          "zh-CN": "不好意思",
+          "ja": "すみません"
+        },
+        {
+          "en": "say",
+          "zh-CN": "说",
+          "ja": "言う"
+        }
+      ],
       "phrase": {
-        "en": "breaking up",
-        "zh-CN": "声音断断续续",
-        "ja": "声が途切れている"
+        "en": "say that again",
+        "zh-CN": "再说一遍",
+        "ja": "もう一度言う"
       },
       "dialogue": [
         {
-          "en": "Can you hear me now?",
-          "zh-CN": "现在能听见我说话吗？",
-          "ja": "今は聞こえますか？"
+          "en": "I'm your neighbor from across the hall.",
+          "zh-CN": "我是你家对门的邻居。",
+          "ja": "向かいの部屋の者です。"
         },
         {
-          "en": "You're breaking up a little.",
-          "zh-CN": "你的声音有点断断续续。",
-          "ja": "少し声が途切れています。"
+          "en": "Hello! I'm Yu. And you are?",
+          "zh-CN": "你好，我是小宇。你呢？",
+          "ja": "こんにちは、ユウです。お名前は？"
         },
         {
-          "en": "I'll step outside. Is that better?",
-          "zh-CN": "我到外面去。好点了吗？",
-          "ja": "外に出ますね。よくなりましたか？"
+          "en": "My name's Lan.",
+          "zh-CN": "我叫兰。",
+          "ja": "ランです。"
         },
         {
-          "en": "Much better. I missed the last part.",
-          "zh-CN": "好多了。最后那部分我没听清。",
-          "ja": "ずっとよくなりました。最後の部分が聞こえませんでした。"
+          "en": "Sorry, could you say that again?",
+          "zh-CN": "不好意思，能再说一遍吗？",
+          "ja": "すみません、もう一度お願いできますか？"
         },
         {
-          "en": "I said the meeting room has changed.",
-          "zh-CN": "我刚才说会议室换了。",
-          "ja": "会議室が変わったと言いました。"
+          "en": "Lan. L, A, N.",
+          "zh-CN": "兰，拼作 L、A、N。",
+          "ja": "ランです。つづりは L、A、N です。"
         },
         {
-          "en": "Could you text me the room number?",
-          "zh-CN": "能把房间号发短信给我吗？",
-          "ja": "部屋番号をメッセージで送ってもらえますか？"
+          "en": "Lan, with an L?",
+          "zh-CN": "兰，是用 L 开头吗？",
+          "ja": "ランさん、最初は L ですか？"
         },
         {
-          "en": "Sure. It's room fourteen.",
-          "zh-CN": "可以，是十四号房。",
-          "ja": "はい、十四号室です。"
+          "en": "That's right. I get that a lot.",
+          "zh-CN": "对，经常有人问。",
+          "ja": "そうです。よく聞かれます。"
         },
         {
-          "en": "Fourteen. Got it now, thanks.",
-          "zh-CN": "十四号，听清了，谢谢。",
-          "ja": "十四号室ですね。今度は聞こえました。ありがとう。"
+          "en": "Thanks, Lan. I'll remember that.",
+          "zh-CN": "谢谢你，兰。我记住了。",
+          "ja": "ありがとう、ランさん。覚えました。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Did you catch the address?",
-          "zh-CN": "地址听清了吗？",
-          "ja": "住所は聞き取れましたか？"
+          "en": "You can call me Min. It's a little loud in here, isn't it?",
+          "zh-CN": "叫我敏就好。这里有点吵，是吧？",
+          "ja": "ミンと呼んでください。ここは少し騒がしいですね。"
         },
         "cue": {
-          "en": "Say the sound cut out and request the address by text.",
-          "zh-CN": "说声音中断了，请对方短信发地址。",
-          "ja": "音声が途切れたと伝え、住所をメッセージで送るよう頼みましょう。"
+          "en": "Ask to hear the name again. Check whether it starts with M.",
+          "zh-CN": "请对方再说一遍名字，确认是不是以 M 开头。",
+          "ja": "名前をもう一度聞き、最初が M か確かめましょう。"
         },
         "model": {
-          "en": "Sorry, the sound cut out. Could you text me the address?",
-          "zh-CN": "抱歉，刚才声音断了。能把地址发短信给我吗？",
-          "ja": "すみません、音が途切れました。住所をメッセージで送ってもらえますか？"
+          "en": "Could you say your name again? Does it start with M?",
+          "zh-CN": "能再说一遍你的名字吗？是 M 开头吗？",
+          "ja": "お名前をもう一度お願いします。最初は M ですか？"
         }
-      },
-      "words": [
-        {
-          "en": "text",
-          "zh-CN": "发短信",
-          "ja": "メッセージを送る"
-        },
-        {
-          "en": "part",
-          "zh-CN": "部分",
-          "ja": "部分"
-        }
-      ]
+      }
     },
     {
       "number": 39,
       "title": {
-        "en": "Book a haircut",
-        "zh-CN": "预约理发",
-        "ja": "美容院を予約する"
+        "en": "Where did you grow up?",
+        "zh-CN": "聊聊各自的家乡",
+        "ja": "育った町の話"
       },
+      "words": [
+        {
+          "en": "grew",
+          "zh-CN": "长大了",
+          "ja": "育った"
+        },
+        {
+          "en": "city",
+          "zh-CN": "城市",
+          "ja": "都市"
+        }
+      ],
       "phrase": {
-        "en": "an appointment for",
-        "zh-CN": "预约……",
-        "ja": "〜の予約"
+        "en": "grew up in",
+        "zh-CN": "在某地长大",
+        "ja": "〜で育った"
       },
       "dialogue": [
         {
-          "en": "Hello, Oak Street Salon. How can I help?",
-          "zh-CN": "您好，这里是橡树街发廊。需要什么服务？",
-          "ja": "オーク通り美容室です。ご用件をどうぞ。"
+          "en": "Are you from Guangzhou?",
+          "zh-CN": "你是广州人吗？",
+          "ja": "広州のご出身ですか？"
         },
         {
-          "en": "I'd like to make an appointment for a haircut.",
-          "zh-CN": "我想预约理发。",
-          "ja": "カットの予約をしたいです。"
+          "en": "No, I grew up in Nanning.",
+          "zh-CN": "不是，我在南宁长大。",
+          "ja": "いいえ、南寧で育ちました。"
         },
         {
-          "en": "What day would suit you?",
-          "zh-CN": "您哪天方便？",
-          "ja": "何曜日がよろしいですか？"
+          "en": "What brought you here?",
+          "zh-CN": "那你怎么来这儿了？",
+          "ja": "こちらに来たきっかけは？"
         },
         {
-          "en": "Do you have anything on Saturday morning?",
-          "zh-CN": "周六上午有空位吗？",
-          "ja": "土曜の午前中に空きはありますか？"
+          "en": "I came here for work.",
+          "zh-CN": "我来这边工作。",
+          "ja": "仕事で来ました。"
         },
         {
-          "en": "We have nine or eleven thirty.",
-          "zh-CN": "九点和十一点半都可以。",
-          "ja": "九時か十一時半なら空いています。"
+          "en": "How do you like the city so far?",
+          "zh-CN": "到目前为止觉得这座城市怎么样？",
+          "ja": "この町の印象はどうですか？"
         },
         {
-          "en": "I'll take eleven thirty, please.",
-          "zh-CN": "请给我约十一点半。",
-          "ja": "十一時半でお願いします。"
+          "en": "I love the food. Are you from here?",
+          "zh-CN": "我特别喜欢这里的吃的。你是本地人吗？",
+          "ja": "食べ物が大好きです。地元の方ですか？"
         },
         {
-          "en": "Can I get your name?",
-          "zh-CN": "请问您怎么称呼？",
-          "ja": "お名前をお願いします。"
+          "en": "Yes. My family lives nearby.",
+          "zh-CN": "对，我家人就住在附近。",
+          "ja": "はい。家族も近くに住んでいます。"
         },
         {
-          "en": "It's Lin Wang. That's Wang with a W.",
-          "zh-CN": "我叫林·王。王是W开头的Wang。",
-          "ja": "リン・ワンです。名字はWで始まるWangです。"
+          "en": "Then you must know a good place for noodles!",
+          "zh-CN": "那你肯定知道哪家面好吃！",
+          "ja": "じゃあ、おいしい麺のお店をご存じでしょうね！"
         }
       ],
       "task": {
         "prompt": {
-          "en": "We have openings on Tuesday and Thursday.",
-          "zh-CN": "周二和周四都有空位。",
-          "ja": "火曜と木曜に空きがあります。"
+          "en": "Did you grow up here in Penang, or did you move here later?",
+          "zh-CN": "你是在槟城长大的，还是后来搬来的？",
+          "ja": "ペナン育ちですか、それとも後から越してきましたか？"
         },
         "cue": {
-          "en": "Book a haircut on Thursday and ask about times after four.",
-          "zh-CN": "预约周四理发，问四点后有哪些时间可选。",
-          "ja": "木曜のカットを希望し、四時以降の空きを聞きましょう。"
+          "en": "Say you grew up in Ipoh and moved here last year to be near family.",
+          "zh-CN": "说明你在怡保长大，去年为了离家人近些搬来。",
+          "ja": "イポーで育ち、家族のそばに住むため昨年越してきたと話しましょう。"
         },
         "model": {
-          "en": "Thursday for a haircut, please. What times do you have after four?",
-          "zh-CN": "我想约周四理发。四点后有哪些时间？",
-          "ja": "木曜のカットでお願いします。四時以降は何時が空いていますか？"
+          "en": "I grew up in Ipoh. I moved here last year to be closer to my family.",
+          "zh-CN": "我在怡保长大，去年为了离家人近些搬来这里。",
+          "ja": "イポーで育ちました。家族の近くに住みたくて昨年こちらに来ました。"
         }
-      },
-      "words": [
-        {
-          "en": "appointment",
-          "zh-CN": "预约",
-          "ja": "予約"
-        },
-        {
-          "en": "make",
-          "zh-CN": "安排",
-          "ja": "手配する"
-        }
-      ]
+      }
     },
     {
       "number": 40,
       "title": {
-        "en": "Move an appointment",
-        "zh-CN": "改预约时间",
-        "ja": "予約を変更する"
+        "en": "A familiar face at school",
+        "zh-CN": "校门口碰到熟面孔",
+        "ja": "校門で見覚えのある人に会う"
       },
+      "words": [
+        {
+          "en": "class",
+          "zh-CN": "班级",
+          "ja": "クラス"
+        },
+        {
+          "en": "son",
+          "zh-CN": "儿子",
+          "ja": "息子"
+        }
+      ],
       "phrase": {
-        "en": "move my appointment",
-        "zh-CN": "改一下我的预约",
-        "ja": "予約の日時を変える"
+        "en": "I think we've met",
+        "zh-CN": "我想我们见过",
+        "ja": "お会いしたことがある気がします"
       },
       "dialogue": [
         {
-          "en": "Hi, are you calling about a booking?",
-          "zh-CN": "您好，您是来咨询预约的吗？",
-          "ja": "こんにちは。ご予約の件ですか？"
+          "en": "Hi! You live in Block Three, right?",
+          "zh-CN": "你好！你住三号楼，对吧？",
+          "ja": "こんにちは！3号棟の方ですよね？"
         },
         {
-          "en": "Yes. Could I move my appointment to next week?",
-          "zh-CN": "是的。能把我的预约改到下周吗？",
-          "ja": "はい。予約を来週に変更できますか？"
+          "en": "Yes. I think we've met before.",
+          "zh-CN": "对，我想我们以前见过。",
+          "ja": "はい。以前お会いしたことがありますね。"
         },
         {
-          "en": "When were you due to come in?",
-          "zh-CN": "您原来约的什么时候？",
-          "ja": "元のご予約はいつですか？"
+          "en": "At the school gate, maybe?",
+          "zh-CN": "也许在校门口？",
+          "ja": "校門の前でしょうか？"
         },
         {
-          "en": "This Friday at three, under the name Kim.",
-          "zh-CN": "本周五三点，预约人姓金。",
-          "ja": "今週金曜の三時、キムで予約しています。"
+          "en": "That's it. Is your son in Class Two?",
+          "zh-CN": "对了！你儿子在二班吗？",
+          "ja": "そうです。息子さんは2組ですか？"
         },
         {
-          "en": "I can offer Monday morning.",
-          "zh-CN": "可以安排在周一上午。",
-          "ja": "月曜の午前ならご案内できます。"
+          "en": "Yes, he's the boy in the yellow hat.",
+          "zh-CN": "对，戴黄帽子的男孩就是他。",
+          "ja": "はい、黄色い帽子の子です。"
         },
         {
-          "en": "Is there anything later in the day?",
-          "zh-CN": "当天晚点还有空位吗？",
-          "ja": "その日のもっと遅い時間に空きはありますか？"
+          "en": "My daughter is in his class.",
+          "zh-CN": "我女儿跟他同班。",
+          "ja": "うちの娘と同じクラスです。"
         },
         {
-          "en": "How does five thirty sound?",
-          "zh-CN": "五点半怎么样？",
-          "ja": "五時半はいかがですか？"
+          "en": "Oh, is that her by the tree?",
+          "zh-CN": "哦，树边那个是她吗？",
+          "ja": "あ、木のそばの子ですか？"
         },
         {
-          "en": "Monday at five thirty is perfect. Thank you.",
-          "zh-CN": "周一五点半正好，谢谢。",
-          "ja": "月曜の五時半がぴったりです。ありがとう。"
+          "en": "Yes, she's waving at us now.",
+          "zh-CN": "对，她正朝我们招手呢。",
+          "ja": "はい、今こちらに手を振っています。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "You're booked for tomorrow at ten. Is that still okay?",
-          "zh-CN": "您约了明天十点。还方便吗？",
-          "ja": "明日十時のご予約ですが、ご都合は大丈夫ですか？"
+          "en": "Have we met? Your face looks familiar.",
+          "zh-CN": "我们见过吗？你看着有点眼熟。",
+          "ja": "お会いしましたか？見覚えがあります。"
         },
         "cue": {
-          "en": "Explain that you have to work and ask to move it to Friday afternoon.",
-          "zh-CN": "解释明天要上班，问能否改到周五下午。",
-          "ja": "明日は仕事だと伝え、金曜の午後に変えられるか聞きましょう。"
+          "en": "Mention the school concert and say your daughters are in the same class.",
+          "zh-CN": "提到学校音乐会，说你们的女儿同班。",
+          "ja": "学校の音楽会で会い、娘同士は同じクラスだと伝えましょう。"
         },
         "model": {
-          "en": "I have to work tomorrow. Could I move it to Friday afternoon?",
-          "zh-CN": "我明天要上班。能改到周五下午吗？",
-          "ja": "明日は仕事です。金曜の午後に変更できますか？"
+          "en": "I think we met at the school concert. Our daughters are in the same class.",
+          "zh-CN": "应该是在学校音乐会上见过。咱们女儿是同班同学。",
+          "ja": "学校の音楽会でお会いしたと思います。娘同士が同じクラスです。"
         }
-      },
-      "words": [
-        {
-          "en": "move",
-          "zh-CN": "更改时间",
-          "ja": "日時を変更する"
-        },
-        {
-          "en": "perfect",
-          "zh-CN": "正合适的",
-          "ja": "ぴったりの"
-        }
-      ]
+      }
     },
     {
       "number": 41,
       "title": {
-        "en": "Cancel a reservation",
-        "zh-CN": "取消预订",
-        "ja": "予約を取り消す"
+        "en": "Joining the evening games",
+        "zh-CN": "加入楼下的羽毛球局",
+        "ja": "夕方のバドミントンに加わる"
       },
+      "words": [
+        {
+          "en": "play",
+          "zh-CN": "打球",
+          "ja": "プレーする"
+        },
+        {
+          "en": "game",
+          "zh-CN": "一局比赛",
+          "ja": "試合"
+        }
+      ],
       "phrase": {
-        "en": "need to cancel",
-        "zh-CN": "需要取消",
-        "ja": "取り消す必要がある"
+        "en": "mind if I join",
+        "zh-CN": "介意我加入吗",
+        "ja": "参加してもいいですか"
       },
       "dialogue": [
         {
-          "en": "Riverside Cafe. Are you calling to book a table?",
-          "zh-CN": "河畔咖啡馆。您要订位吗？",
-          "ja": "リバーサイドカフェです。お席のご予約ですか？"
+          "en": "Do you play badminton too?",
+          "zh-CN": "你也打羽毛球吗？",
+          "ja": "バドミントンをするんですか？"
         },
         {
-          "en": "Actually, I need to cancel a reservation.",
-          "zh-CN": "其实我想取消预订。",
-          "ja": "実は予約をキャンセルしたいんです。"
+          "en": "A little. Do you mind if I join you?",
+          "zh-CN": "打一点。介意我一起打吗？",
+          "ja": "少しだけ。混ざってもいいですか？"
         },
         {
-          "en": "What name is it under?",
-          "zh-CN": "用谁的名字订的？",
-          "ja": "どのお名前でご予約ですか？"
+          "en": "Of course not. We need one more player.",
+          "zh-CN": "当然不介意，我们还缺一个人。",
+          "ja": "もちろんです。あと一人必要なんです。"
         },
         {
-          "en": "Lee, for four people tonight at seven.",
-          "zh-CN": "李，今天晚上七点，四位。",
-          "ja": "リーです。今夜七時に四人で予約しています。"
+          "en": "Great. I'm a bit out of practice.",
+          "zh-CN": "太好了。我有点生疏了。",
+          "ja": "よかった。しばらくやってないんです。"
         },
         {
-          "en": "I found it. Would you like a different date?",
-          "zh-CN": "查到了。要改个日期吗？",
-          "ja": "確認できました。日程を変えますか？"
+          "en": "We're just playing for fun.",
+          "zh-CN": "我们就是玩玩。",
+          "ja": "遊びでやってるだけですよ。"
         },
         {
-          "en": "Not yet. I'll call back when I know our plans.",
-          "zh-CN": "暂时不用，等确定安排我再来电。",
-          "ja": "今は結構です。予定が決まったらまた電話します。"
+          "en": "Can I borrow a racket for one game?",
+          "zh-CN": "我能借支球拍打一局吗？",
+          "ja": "1試合だけラケットを借りてもいいですか？"
         },
         {
-          "en": "All canceled. Thanks for letting us know.",
-          "zh-CN": "已取消，谢谢您通知我们。",
-          "ja": "キャンセルしました。ご連絡ありがとうございます。"
+          "en": "Sure. Take the red one.",
+          "zh-CN": "当然，拿红色的那支。",
+          "ja": "どうぞ。赤いのを使ってください。"
         },
         {
-          "en": "Thank you. Sorry for the short notice.",
-          "zh-CN": "谢谢。抱歉这么晚才通知您。",
-          "ja": "ありがとう。急な連絡ですみません。"
+          "en": "Thanks. Which side am I on?",
+          "zh-CN": "谢谢。我站哪边？",
+          "ja": "ありがとう。私はどっち側ですか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Can you confirm the booking details?",
-          "zh-CN": "请您确认一下预订信息好吗？",
-          "ja": "ご予約の詳細を確認できますか？"
+          "en": "We walk around the park every evening. Would you like to come along?",
+          "zh-CN": "我们每天傍晚都绕公园散步。你想一起吗？",
+          "ja": "毎晩公園を一周しています。一緒にどうですか？"
         },
         "cue": {
-          "en": "Cancel a table for two at eight tonight under the name Chen.",
-          "zh-CN": "取消陈姓预订的今晚八点两人桌。",
-          "ja": "チェンの名前で予約した今夜八時の二人席をキャンセルしましょう。"
+          "en": "Ask to join tomorrow and check where everyone meets.",
+          "zh-CN": "问明天能不能加入，确认集合地点。",
+          "ja": "明日参加してもよいか聞いて、集合場所を確かめましょう。"
         },
         "model": {
-          "en": "I need to cancel a table for two at eight tonight. It's under Chen.",
-          "zh-CN": "我想取消今晚八点的两人桌。预订人姓陈。",
-          "ja": "今夜八時の二人席をキャンセルしたいです。チェンです。"
+          "en": "Do you mind if I join you tomorrow? Where does everyone meet?",
+          "zh-CN": "我明天能跟你们一起吗？大家在哪儿集合？",
+          "ja": "明日ご一緒していいですか？皆さんはどこに集まりますか？"
         }
-      },
-      "words": [
-        {
-          "en": "cancel",
-          "zh-CN": "取消",
-          "ja": "キャンセルする"
-        },
-        {
-          "en": "notice",
-          "zh-CN": "提前通知",
-          "ja": "事前の連絡"
-        }
-      ]
+      }
     },
     {
       "number": 42,
       "title": {
-        "en": "Confirm a delivery slot",
-        "zh-CN": "确认配送时间",
-        "ja": "配達時間を調整する"
+        "en": "Finding the right chat group",
+        "zh-CN": "进对楼栋群",
+        "ja": "自分の棟のグループに入る"
       },
+      "words": [
+        {
+          "en": "notice",
+          "zh-CN": "通知",
+          "ja": "お知らせ"
+        },
+        {
+          "en": "building",
+          "zh-CN": "楼栋",
+          "ja": "建物"
+        }
+      ],
       "phrase": {
-        "en": "could we make it",
-        "zh-CN": "能否把时间定在……",
-        "ja": "〜にできますか"
+        "en": "add me to",
+        "zh-CN": "把我加到",
+        "ja": "私を〜に追加する"
       },
       "dialogue": [
         {
-          "en": "I'm calling about your desk delivery tomorrow.",
-          "zh-CN": "我打电话来是想确认您明天的书桌配送。",
-          "ja": "明日の机の配達の件でお電話しました。"
+          "en": "Did you see the notice about the lift?",
+          "zh-CN": "你看到电梯的通知了吗？",
+          "ja": "エレベーターのお知らせを見ましたか？"
         },
         {
-          "en": "Thanks for calling. What time should I expect you?",
-          "zh-CN": "谢谢来电。大概几点能到？",
-          "ja": "お電話ありがとうございます。何時ごろ届きますか？"
+          "en": "No. Where was it posted?",
+          "zh-CN": "没有，发在哪儿了？",
+          "ja": "いいえ。どこに出ていましたか？"
         },
         {
-          "en": "Between eight and eleven in the morning.",
-          "zh-CN": "上午八到十一点。",
-          "ja": "午前八時から十一時の間です。"
+          "en": "In our building's group chat.",
+          "zh-CN": "在我们楼栋的群里。",
+          "ja": "この棟のグループチャットです。"
         },
         {
-          "en": "I'll be at work. Could we make it after four?",
-          "zh-CN": "那时我在上班。能改到四点以后吗？",
-          "ja": "仕事中なので、四時以降にできますか？"
+          "en": "Could you add me to the group?",
+          "zh-CN": "能把我拉进群吗？",
+          "ja": "私もグループに入れてもらえますか？"
         },
         {
-          "en": "We can do five to seven on Wednesday.",
-          "zh-CN": "可以安排周三五点到七点。",
-          "ja": "水曜の五時から七時なら可能です。"
+          "en": "Sure. Are you in the east or west section?",
+          "zh-CN": "可以。你住东区还是西区？",
+          "ja": "もちろん。東側と西側のどちらですか？"
         },
         {
-          "en": "Wednesday is fine. Do you have my apartment number?",
-          "zh-CN": "周三可以。你们有我的房号吗？",
-          "ja": "水曜で大丈夫です。部屋番号は分かりますか？"
+          "en": "The east section, next to the garden.",
+          "zh-CN": "东区，靠花园的那边。",
+          "ja": "庭に面した東側です。"
         },
         {
-          "en": "I have twelve B. Is that correct?",
-          "zh-CN": "我这里是12B，对吗？",
-          "ja": "十二のBと伺っています。合っていますか？"
+          "en": "I'll send you an invitation to that group.",
+          "zh-CN": "我发邀请给你进那个群。",
+          "ja": "そちらのグループの招待を送りますね。"
         },
         {
-          "en": "It's twenty B. Could you update that and text me the details?",
-          "zh-CN": "是20B。请更正一下，再发短信给我确认细节好吗？",
-          "ja": "二十のBです。訂正して詳細をメッセージで送っていただけますか？"
+          "en": "Thanks. When will the lift be back in service?",
+          "zh-CN": "谢谢。电梯什么时候能恢复使用？",
+          "ja": "ありがとう。エレベーターはいつ使えるようになりますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "We can deliver to number thirty this afternoon.",
-          "zh-CN": "今天下午可以送到三十号。",
-          "ja": "今日の午後に三十番地へお届けできます。"
+          "en": "I can send you the neighborhood news. Which group do you need?",
+          "zh-CN": "我可以把小区消息发给你。你需要进哪个群？",
+          "ja": "地域のお知らせを送れますよ。どのグループが必要ですか？"
         },
         "cue": {
-          "en": "Correct the address to thirteen and request tomorrow morning instead.",
-          "zh-CN": "把门牌号更正为十三号，并要求改到明天上午。",
-          "ja": "番地を十三に訂正し、明日の午前に変更を頼みましょう。"
+          "en": "Ask to join the group for Block Five and to see the latest water notice.",
+          "zh-CN": "请对方拉你进五号楼群，再发一下最新的用水通知。",
+          "ja": "5号棟のグループに入れてもらい、水道の最新のお知らせも頼みましょう。"
         },
         "model": {
-          "en": "It's number thirteen, not thirty. Could we make it tomorrow morning?",
-          "zh-CN": "是十三号，不是三十号。能改到明早吗？",
-          "ja": "三十番地ではなく十三番地です。明日の午前にできますか？"
+          "en": "Could you add me to the group for Block Five and send me the latest notice about the water supply?",
+          "zh-CN": "可以拉我进五号楼群，再把最新的供水通知发给我吗？",
+          "ja": "5号棟のグループに追加して、最新の給水のお知らせも送ってもらえますか？"
         }
-      },
-      "words": [
-        {
-          "en": "expect",
-          "zh-CN": "预期、预计",
-          "ja": "予定する"
-        },
-        {
-          "en": "details",
-          "zh-CN": "详情",
-          "ja": "詳細"
-        }
-      ]
+      }
     }
   ]
 }

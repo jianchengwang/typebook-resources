@@ -1,512 +1,512 @@
 {
   "unit": 36,
   "title": {
-    "en": "Home repairs in the rainy season",
-    "zh-CN": "雨季防潮与居家维修",
-    "ja": "雨の季節の住まいの修理"
+    "en": "Staying away from home",
+    "zh-CN": "异地住店与探亲",
+    "ja": "帰省や旅行での宿泊"
   },
   "lessons": [
     {
       "number": 211,
       "title": {
-        "en": "Rain coming through a window",
-        "zh-CN": "窗边渗雨怎么说",
-        "ja": "窓から雨が入ることを伝える"
+        "en": "A late arrival by train",
+        "zh-CN": "高铁晚点，保留房间",
+        "ja": "列車の遅れとチェックイン"
       },
       "words": [
         {
-          "en": "window",
-          "zh-CN": "窗户",
-          "ja": "窓"
+          "en": "late",
+          "zh-CN": "迟的",
+          "ja": "遅い"
         },
         {
-          "en": "corner",
-          "zh-CN": "角落",
-          "ja": "隅"
+          "en": "hold",
+          "zh-CN": "保留",
+          "ja": "取っておく"
         }
       ],
       "phrase": {
-        "en": "coming in through",
-        "zh-CN": "从……渗进来",
-        "ja": "〜から入ってくる"
+        "en": "check in",
+        "zh-CN": "办理入住",
+        "ja": "チェックインする"
       },
       "dialogue": [
         {
-          "en": "Where exactly is the water coming in?",
-          "zh-CN": "具体是从哪儿进水的？",
-          "ja": "どこから水が入ってきますか？"
+          "en": "Good evening. Are you calling about a reservation?",
+          "zh-CN": "晚上好，您是咨询预订吗？",
+          "ja": "こんばんは。ご予約についてですか？"
         },
         {
-          "en": "It's coming in through the bedroom window.",
-          "zh-CN": "水从卧室窗户渗进来。",
-          "ja": "寝室の窓から入ってきます。"
+          "en": "Yes. Our train is running late. Can we still check in tonight?",
+          "zh-CN": "对，高铁晚点了。我们今晚还能办入住吗？",
+          "ja": "はい。列車が遅れています。今夜まだチェックインできますか？"
         },
         {
-          "en": "Is the window fully closed?",
-          "zh-CN": "窗户关严了吗？",
-          "ja": "窓はしっかり閉まっていますか？"
+          "en": "What time do you expect to be here?",
+          "zh-CN": "预计几点到店？",
+          "ja": "何時ごろ到着の予定ですか？"
         },
         {
-          "en": "Yes. The bottom left corner is wet.",
-          "zh-CN": "关严了。左下角湿了。",
-          "ja": "はい。左下の隅がぬれています。"
+          "en": "Around eleven, maybe a little later.",
+          "zh-CN": "十一点左右，可能再晚一点。",
+          "ja": "11時ごろか、もう少し後です。"
         },
         {
-          "en": "Does it happen every time it rains?",
-          "zh-CN": "每次下雨都这样吗？",
-          "ja": "雨のたびにそうなりますか？"
+          "en": "May I have the name on the booking?",
+          "zh-CN": "麻烦说一下预订人的姓名。",
+          "ja": "ご予約のお名前をお願いします。"
         },
         {
-          "en": "Only when the wind blows from the east.",
-          "zh-CN": "只有刮东风时会这样。",
-          "ja": "東から風が吹くときだけです。"
+          "en": "It's Chen Li. Could you hold the room for us?",
+          "zh-CN": "陈丽。可以帮我们留房吗？",
+          "ja": "チェン・リーです。部屋を確保していただけますか？"
         },
         {
-          "en": "Can you send us a picture while it's raining?",
-          "zh-CN": "能趁着下雨拍张照片发给我们吗？",
-          "ja": "雨が降っているうちに写真を送れますか？"
+          "en": "Yes. Ring the bell by the side door when you arrive.",
+          "zh-CN": "可以，到时请按侧门的门铃。",
+          "ja": "はい。到着したら横の入り口のベルを鳴らしてください。"
         },
         {
-          "en": "Yes. I'll take one now and mark the corner.",
-          "zh-CN": "可以，我现在拍一张，把那个角标出来。",
-          "ja": "はい。今撮って、その部分に印をつけます。"
+          "en": "Thank you. We'll use the side door after eleven.",
+          "zh-CN": "谢谢。十一点以后我们就走侧门。",
+          "ja": "ありがとう。11時を過ぎたら横の入り口を使います。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The photo shows two windows. Which one needs checking, and when does it leak?",
-          "zh-CN": "照片里有两扇窗。要检查哪扇？什么时候漏水？",
-          "ja": "写真には窓が二つあります。どちらを確認しますか。いつ水が入りますか？"
+          "en": "The front desk closes at ten. Are you still coming this evening?",
+          "zh-CN": "前台十点下班，您今晚还来吗？",
+          "ja": "フロントは10時までです。今夜いらっしゃいますか？"
         },
         "cue": {
-          "en": "Identify the window next to the bed and describe the weather that causes the problem.",
-          "zh-CN": "指出床边那扇窗，说明在什么天气下会漏水。",
-          "ja": "ベッドの横の窓だと伝え、どんな天気で雨が入るか説明しましょう。"
+          "en": "Explain that your flight was delayed. Give an arrival time of midnight and ask how to get in.",
+          "zh-CN": "说明航班延误，预计午夜到，询问如何进门。",
+          "ja": "飛行機の遅れで深夜0時着になると伝え、入り方を聞きましょう。"
         },
         "model": {
-          "en": "It's the window next to the bed. Water comes in when it rains hard and the wind blows from the east.",
-          "zh-CN": "是床边那扇。雨大又刮东风时会进水。",
-          "ja": "ベッドの横の窓です。強い雨で東風が吹くと水が入ります。"
+          "en": "Our flight was delayed. We expect to arrive at midnight. How can we get in then?",
+          "zh-CN": "航班晚点了，预计午夜到。那时候怎么进门？",
+          "ja": "飛行機が遅れて深夜0時に着く予定です。その時間はどうやって入れますか？"
         }
       }
     },
     {
       "number": 212,
       "title": {
-        "en": "A damp smell in the wardrobe",
-        "zh-CN": "衣柜里有股潮味",
-        "ja": "クローゼットの湿ったにおい"
+        "en": "A room for two generations",
+        "zh-CN": "和妈妈出行要两张床",
+        "ja": "母と泊まる部屋のベッド"
       },
       "words": [
         {
-          "en": "smell",
-          "zh-CN": "气味",
-          "ja": "におい"
+          "en": "single",
+          "zh-CN": "单人的",
+          "ja": "シングルの"
         },
         {
-          "en": "wall",
-          "zh-CN": "墙",
-          "ja": "壁"
+          "en": "double",
+          "zh-CN": "双人的",
+          "ja": "ダブルの"
         }
       ],
       "phrase": {
-        "en": "smells like",
-        "zh-CN": "闻起来像",
-        "ja": "〜のようなにおいがする"
+        "en": "two single beds",
+        "zh-CN": "两张单人床",
+        "ja": "シングルベッド2台"
       },
       "dialogue": [
         {
-          "en": "Have you noticed anything unusual since the rainy season started?",
-          "zh-CN": "雨季开始后，你发现有什么异常吗？",
-          "ja": "雨の季節に入ってから変わったことはありますか？"
+          "en": "I've got a double room for you and your mother.",
+          "zh-CN": "为您和您母亲安排了一间大床房。",
+          "ja": "お母様とお二人でダブルのお部屋です。"
         },
         {
-          "en": "There's a strange smell in the wardrobe.",
-          "zh-CN": "衣柜里有股怪味。",
-          "ja": "クローゼットに変なにおいがします。"
+          "en": "Is that one large bed or two single beds?",
+          "zh-CN": "是一张大床还是两张单人床？",
+          "ja": "大きなベッド1台ですか、シングル2台ですか？"
         },
         {
-          "en": "Can you describe it?",
-          "zh-CN": "能描述一下吗？",
-          "ja": "どんなにおいですか？"
+          "en": "One large bed. Is that all right?",
+          "zh-CN": "一张大床，可以吗？",
+          "ja": "大きなベッド1台です。よろしいですか？"
         },
         {
-          "en": "It smells like wet clothes, even when it's empty.",
-          "zh-CN": "闻起来像湿衣服，衣柜空着也是这样。",
-          "ja": "空にしてもぬれた服のようなにおいがします。"
+          "en": "We'd prefer separate beds if you have them.",
+          "zh-CN": "如果有的话，我们想分开睡。",
+          "ja": "できれば別々のベッドがいいです。"
         },
         {
-          "en": "Is the wall behind it dry?",
-          "zh-CN": "柜子后面的墙是干的吗？",
-          "ja": "後ろの壁は乾いていますか？"
+          "en": "There's a twin room on the third floor.",
+          "zh-CN": "三楼有间双床房。",
+          "ja": "3階にツインルームがあります。"
         },
         {
-          "en": "I'm not sure. The wardrobe is fixed to the wall.",
-          "zh-CN": "不清楚。柜子是固定在墙上的。",
-          "ja": "分かりません。クローゼットは壁に固定されています。"
+          "en": "Is it near the lift? My mum can't walk very far.",
+          "zh-CN": "离电梯近吗？我妈妈走不了太远。",
+          "ja": "エレベーターに近いですか？母が長く歩けないんです。"
         },
         {
-          "en": "I'll ask someone to come and check it.",
-          "zh-CN": "我会请人过来检查。",
-          "ja": "点検の人を手配します。"
+          "en": "It's the second door on the right as you come out.",
+          "zh-CN": "出电梯右手边第二间。",
+          "ja": "降りて右側の2番目の部屋です。"
         },
         {
-          "en": "Could they check the wall in the next room too?",
-          "zh-CN": "能把隔壁房间那面墙也检查一下吗？",
-          "ja": "隣の部屋の壁も見てもらえますか？"
+          "en": "That sounds ideal. Is there any difference in price?",
+          "zh-CN": "那很合适，价格有差别吗？",
+          "ja": "それがよさそうです。料金に差はありますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Is the smell only in the wardrobe, or is it in other rooms too?",
-          "zh-CN": "只有衣柜里有味道吗，其他房间也有？",
-          "ja": "においはクローゼットだけですか。他の部屋でもしますか？"
+          "en": "We have a room with bunk beds and a room with one double bed. Which would you like?",
+          "zh-CN": "有上下铺的房间和大床房，您想要哪种？",
+          "ja": "二段ベッドの部屋とダブルベッドの部屋があります。どちらにしますか？"
         },
         "cue": {
-          "en": "Report a similar smell near the bathroom and ask to check both places.",
-          "zh-CN": "说明浴室旁也有类似的气味，请两处一起检查。",
-          "ja": "浴室のそばでも似たにおいがすると伝え、両方の確認を頼みましょう。"
+          "en": "Ask if there is another option with two separate beds at floor level. Explain why you need it.",
+          "zh-CN": "问有没有两张普通单人床的房间，并说明不想爬上铺的原因。",
+          "ja": "普通のシングルベッドが2台ある部屋を尋ね、上段に登れない理由を説明しましょう。"
         },
         "model": {
-          "en": "It smells like wet clothes near the bathroom too. Could you check both places?",
-          "zh-CN": "浴室附近也有股湿衣服味。能两边都看看吗？",
-          "ja": "浴室のそばもぬれた服のようなにおいがします。両方見てもらえますか？"
+          "en": "Do you have a room with two single beds instead? My dad has trouble climbing up to a top bunk.",
+          "zh-CN": "有没有两张单人床的房间？我爸爬上铺不方便。",
+          "ja": "代わりにシングルベッドが2台の部屋はありますか？父は上段に登るのが難しいんです。"
         }
       }
     },
     {
       "number": 213,
       "title": {
-        "en": "The air conditioner drips",
-        "zh-CN": "空调往屋里滴水",
-        "ja": "エアコンから室内に水が落ちる"
+        "en": "Breakfast for a visiting relative",
+        "zh-CN": "来访亲人能否一起吃早餐",
+        "ja": "訪ねてきた家族と朝食を取る"
       },
       "words": [
         {
-          "en": "air",
-          "zh-CN": "空气",
-          "ja": "空気"
+          "en": "guest",
+          "zh-CN": "客人",
+          "ja": "客"
         },
         {
-          "en": "cool",
-          "zh-CN": "使凉快",
-          "ja": "冷やす"
+          "en": "breakfast",
+          "zh-CN": "早餐",
+          "ja": "朝食"
         }
       ],
       "phrase": {
-        "en": "turn it on",
-        "zh-CN": "把它打开",
-        "ja": "電源を入れる"
+        "en": "join us for",
+        "zh-CN": "和我们一起参加",
+        "ja": "私たちと一緒に〜する"
       },
       "dialogue": [
         {
-          "en": "What happens when you turn the air conditioner on?",
-          "zh-CN": "打开空调会怎么样？",
-          "ja": "エアコンをつけるとどうなりますか？"
+          "en": "Your room includes breakfast for two.",
+          "zh-CN": "您的房间含双早。",
+          "ja": "お部屋に2名様分の朝食が付いています。"
         },
         {
-          "en": "It blows cold air when I turn it on.",
-          "zh-CN": "刚打开时会吹冷风。",
-          "ja": "つけると冷たい風が出ます。"
+          "en": "Can my aunt join us for breakfast tomorrow?",
+          "zh-CN": "明天我阿姨能跟我们一起吃早餐吗？",
+          "ja": "明日おばも一緒に朝食を取れますか？"
         },
         {
-          "en": "Does it cool the room as usual?",
-          "zh-CN": "房间还能像往常一样凉下来吗？",
-          "ja": "いつもどおり部屋は冷えますか？"
+          "en": "Is she staying at the hotel too?",
+          "zh-CN": "她也住在酒店吗？",
+          "ja": "おば様もご宿泊ですか？"
         },
         {
-          "en": "Yes, but water starts dripping after about ten minutes.",
-          "zh-CN": "能，不过大约十分钟后开始滴水。",
-          "ja": "はい。でも10分くらいすると水が垂れます。"
+          "en": "No, she lives nearby. She'd be our guest.",
+          "zh-CN": "没有，她住附近，来跟我们一起吃。",
+          "ja": "いいえ、近くに住んでいて、私たちを訪ねてきます。"
         },
         {
-          "en": "Is that inside or outside the flat?",
-          "zh-CN": "是往屋里滴还是往外滴？",
-          "ja": "部屋の中ですか、外ですか？"
+          "en": "She can come in for thirty yuan.",
+          "zh-CN": "可以进来用餐，一位三十元。",
+          "ja": "30元でご利用いただけます。"
         },
         {
-          "en": "Inside, right above the desk.",
-          "zh-CN": "往屋里滴，就在书桌正上方。",
-          "ja": "室内です。机の真上です。"
+          "en": "Where do I pay for her meal?",
+          "zh-CN": "她的餐费在哪里付？",
+          "ja": "おばの分はどこで払いますか？"
         },
         {
-          "en": "When was the last time anyone looked at it?",
-          "zh-CN": "上次有人来检查是什么时候？",
-          "ja": "前回点検してもらったのはいつですか？"
+          "en": "At the restaurant entrance, before nine thirty.",
+          "zh-CN": "九点半前，在餐厅入口付。",
+          "ja": "9時半までにレストラン入り口でお支払いください。"
         },
         {
-          "en": "In March. Could you arrange another visit this week?",
-          "zh-CN": "三月份。这周能再安排人来看看吗？",
-          "ja": "3月です。今週もう一度点検をお願いできますか？"
+          "en": "Great. I'll meet her in the lobby at eight.",
+          "zh-CN": "好的，八点我去大堂接她。",
+          "ja": "では8時にロビーで会います。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Does the unit still drip after the repair, or is something else wrong?",
-          "zh-CN": "维修后空调还滴水吗，还是有其他问题？",
-          "ja": "修理の後も水が垂れますか。それとも別の問題ですか？"
+          "en": "Breakfast for one is included. How many people will be eating tomorrow?",
+          "zh-CN": "房费含一份早餐。明天几位用餐？",
+          "ja": "朝食は1名様分です。明日は何名で召し上がりますか？"
         },
         "cue": {
-          "en": "Say the dripping has stopped but the air is no longer cold.",
-          "zh-CN": "说明不再滴水，但吹出来的风不凉了。",
-          "ja": "水は垂れなくなったけれど、冷たい風が出なくなったと伝えましょう。"
+          "en": "Say three people will eat and ask for the total price of the two extra breakfasts.",
+          "zh-CN": "说有三人用餐，问另外两份一共多少钱。",
+          "ja": "3人で食べると伝え、追加2人分の合計を聞きましょう。"
         },
         "model": {
-          "en": "It doesn't drip anymore, but the air isn't cold when I turn it on.",
-          "zh-CN": "现在不滴水了，但开机后吹出来的风不凉。",
-          "ja": "水はもう垂れませんが、つけても冷たい風が出ません。"
+          "en": "There will be three of us. How much will the two extra breakfasts cost altogether?",
+          "zh-CN": "我们三个人吃，另外两份早餐一共多少钱？",
+          "ja": "3人でいただきます。追加の朝食2人分は合計いくらですか？"
         }
       }
     },
     {
       "number": 214,
       "title": {
-        "en": "A slow drain after heavy rain",
-        "zh-CN": "大雨后阳台排水慢",
-        "ja": "大雨の後にベランダの水が引かない"
+        "en": "A self-service laundry upstairs",
+        "zh-CN": "酒店自助洗衣怎么用",
+        "ja": "ホテルのコインランドリーを使う"
       },
       "words": [
         {
-          "en": "away",
-          "zh-CN": "离开、流走",
-          "ja": "離れて"
+          "en": "clothes",
+          "zh-CN": "衣服",
+          "ja": "衣服"
         },
         {
-          "en": "level",
-          "zh-CN": "水位",
-          "ja": "水位"
+          "en": "cycle",
+          "zh-CN": "一次洗涤程序",
+          "ja": "洗濯1回"
         }
       ],
       "phrase": {
-        "en": "go down",
-        "zh-CN": "下降、退去",
-        "ja": "下がる"
+        "en": "how does it work",
+        "zh-CN": "怎么使用",
+        "ja": "どうやって使う"
       },
       "dialogue": [
         {
-          "en": "Is the water still rising on your balcony?",
-          "zh-CN": "阳台的积水还在涨吗？",
-          "ja": "ベランダの水はまだ増えていますか？"
+          "en": "Did you find the laundry room?",
+          "zh-CN": "找到洗衣房了吗？",
+          "ja": "ランドリールームは見つかりましたか？"
         },
         {
-          "en": "No, the level is starting to go down.",
-          "zh-CN": "没有，水位开始往下降了。",
-          "ja": "いいえ、水位が下がり始めました。"
+          "en": "Yes, but the machine has no coin slot. How does it work?",
+          "zh-CN": "找到了，机器没有投币口，怎么用？",
+          "ja": "はい、でも投入口がありません。どうやって使うんですか？"
         },
         {
-          "en": "How long has the water been there?",
-          "zh-CN": "积水有多久了？",
-          "ja": "いつから水がたまっていますか？"
+          "en": "Tap your room card to start a cycle.",
+          "zh-CN": "刷房卡启动一次洗涤程序。",
+          "ja": "ルームキーをかざすと洗濯が始まります。"
         },
         {
-          "en": "Since the storm last night. It usually drains away quickly.",
-          "zh-CN": "从昨晚暴雨后就有。平常很快就排走了。",
-          "ja": "昨夜の大雨からです。普段はすぐ流れます。"
+          "en": "Do I need to add any soap?",
+          "zh-CN": "需要加洗衣液吗？",
+          "ja": "洗剤を入れますか？"
         },
         {
-          "en": "Did any water get into the flat?",
-          "zh-CN": "有水进到屋里吗？",
-          "ja": "室内にも水が入りましたか？"
+          "en": "No, the machine adds it for you.",
+          "zh-CN": "不用，机器会自动添加。",
+          "ja": "いいえ、自動で入ります。"
         },
         {
-          "en": "No, but it came right up to the door.",
-          "zh-CN": "没有，不过快淹到门口了。",
-          "ja": "いいえ、でもドアのすぐ手前まで来ました。"
+          "en": "How soon should I come back for my clothes?",
+          "zh-CN": "我多久后回来取衣服？",
+          "ja": "どのくらいで服を取りに戻ればいいですか？"
         },
         {
-          "en": "We'll have someone look at the drain this afternoon.",
-          "zh-CN": "下午会有人去检查排水口。",
-          "ja": "午後に排水口を点検しに行きます。"
+          "en": "The quick wash takes thirty minutes.",
+          "zh-CN": "快洗三十分钟。",
+          "ja": "お急ぎコースは30分です。"
         },
         {
-          "en": "Could you let me know what time? I need to be there to open the door.",
-          "zh-CN": "能告诉我几点吗？我得在家开门。",
-          "ja": "何時か教えてもらえますか。家にいてドアを開けないといけないので。"
+          "en": "I'll set a timer so I don't keep anyone waiting.",
+          "zh-CN": "我定个计时器，免得别人等。",
+          "ja": "ほかの人を待たせないようタイマーをかけます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "It's stopped raining now. Has the water gone down completely?",
-          "zh-CN": "现在雨停了。水全退了吗？",
-          "ja": "もう雨はやみました。水は完全に引きましたか？"
+          "en": "The only free machine is a dryer. Would you like to use it?",
+          "zh-CN": "现在只有一台烘干机空着，要用吗？",
+          "ja": "空いているのは乾燥機だけです。使いますか？"
         },
         "cue": {
-          "en": "Explain it is lower but still there and keep the afternoon visit.",
-          "zh-CN": "说明水位降了但还有积水，下午仍需上门。",
-          "ja": "水位は下がっても水が残っているので、午後の訪問は必要だと伝えましょう。"
+          "en": "Say you need to wash the clothes first. Ask when a washing machine will be free.",
+          "zh-CN": "说明你得先洗衣服，问洗衣机什么时候有空。",
+          "ja": "まず洗濯したいと伝え、洗濯機がいつ空くか聞きましょう。"
         },
         "model": {
-          "en": "The level is lower, but there's still water on the balcony. Please keep the visit for this afternoon.",
-          "zh-CN": "水位低了，但阳台还有水，下午还是请来一趟。",
-          "ja": "水位は下がりましたがベランダにまだ水があります。午後は予定どおりお願いします。"
+          "en": "I need to wash my clothes first. Do you know when a washing machine will be free?",
+          "zh-CN": "我要先洗衣服。请问洗衣机什么时候能空出来？",
+          "ja": "先に洗濯したいです。洗濯機はいつ空くか分かりますか？"
         }
       }
     },
     {
       "number": 215,
       "title": {
-        "en": "Who covers the repair?",
-        "zh-CN": "维修费用找谁确认",
-        "ja": "修理代の負担を相談する"
+        "en": "Leaving bags before a night train",
+        "zh-CN": "退房后寄存到晚上",
+        "ja": "チェックアウト後に荷物を預ける"
       },
       "words": [
         {
-          "en": "part",
-          "zh-CN": "零件",
-          "ja": "部品"
+          "en": "bags",
+          "zh-CN": "行李包",
+          "ja": "荷物"
         },
         {
-          "en": "cost",
-          "zh-CN": "费用",
-          "ja": "費用"
+          "en": "collect",
+          "zh-CN": "取回",
+          "ja": "受け取る"
         }
       ],
       "phrase": {
-        "en": "broken down into",
-        "zh-CN": "分项列为",
-        "ja": "内訳を〜に分けて"
+        "en": "leave our bags",
+        "zh-CN": "把行李寄放在这里",
+        "ja": "荷物を預ける"
       },
       "dialogue": [
         {
-          "en": "The repair will cost three hundred yuan. Shall I go ahead?",
-          "zh-CN": "维修三百元。现在就修吗？",
-          "ja": "修理は300元です。進めていいですか？"
+          "en": "Are you checking out now?",
+          "zh-CN": "现在退房吗？",
+          "ja": "今チェックアウトされますか？"
         },
         {
-          "en": "Could I see the cost broken down into parts and labor?",
-          "zh-CN": "能把配件费和人工费分开列给我看吗？",
-          "ja": "部品代と作業料に分けて金額を見せてもらえますか？"
+          "en": "Yes. Could we leave our bags here until this evening?",
+          "zh-CN": "是的。能把行李寄存到傍晚吗？",
+          "ja": "はい。夕方まで荷物を預けられますか？"
         },
         {
-          "en": "The new part is two hundred and the work is a hundred.",
-          "zh-CN": "新配件两百，人工一百。",
-          "ja": "新しい部品が200元、作業が100元です。"
+          "en": "Of course. How many bags do you have?",
+          "zh-CN": "可以，几件行李？",
+          "ja": "もちろんです。お荷物はいくつですか？"
         },
         {
-          "en": "Does that include the visit today?",
-          "zh-CN": "这包含今天的上门费吗？",
-          "ja": "今日の出張費も含まれていますか？"
+          "en": "Two cases and this small bag. Our train leaves at nine.",
+          "zh-CN": "两个箱子，还有这个小包。我们九点的火车。",
+          "ja": "スーツケース二つとこの小さなバッグです。列車は9時発です。"
         },
         {
-          "en": "Yes. No other charges.",
-          "zh-CN": "是的，没有别的费用。",
-          "ja": "はい。これ以外の費用はありません。"
+          "en": "Please collect them by seven when the desk closes.",
+          "zh-CN": "请七点前来取，那时前台下班。",
+          "ja": "受付の閉まる7時までにお受け取りください。"
         },
         {
-          "en": "I rent this flat. Let me check with the owner first.",
-          "zh-CN": "我是租户，先让我问问房东。",
-          "ja": "ここは借りているので、先に大家さんに確認させてください。"
+          "en": "Could my brother collect them if I get held up?",
+          "zh-CN": "我要是耽搁了，我弟弟能代取吗？",
+          "ja": "私が遅れたら弟が受け取ってもいいですか？"
         },
         {
-          "en": "Shall I send you the quote in a message?",
-          "zh-CN": "需要我把报价发到您手机上吗？",
-          "ja": "見積もりをメッセージで送りましょうか？"
+          "en": "Yes, if he brings this ticket.",
+          "zh-CN": "可以，他带上这张取件单就行。",
+          "ja": "この引換券をお持ちなら可能です。"
         },
         {
-          "en": "Please do. I'll forward it and call you back.",
-          "zh-CN": "麻烦了。我转发过去，再给你回电话。",
-          "ja": "お願いします。転送してから折り返します。"
+          "en": "Thanks. I'll give him the ticket before we go out.",
+          "zh-CN": "谢谢，出门前我把取件单给他。",
+          "ja": "ありがとう。出かける前に弟に券を渡します。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The owner wants to know why the repair is three hundred. Can you explain it to her?",
-          "zh-CN": "房东想知道为什么要三百元。你能解释一下吗？",
-          "ja": "大家さんが300元の内訳を知りたいそうです。説明できますか？"
+          "en": "The desk closes at five today. Can you get back from the island by then?",
+          "zh-CN": "今天柜台五点关门。那时你能从岛上回来吗？",
+          "ja": "今日は5時で受付が閉まります。島から間に合いますか？"
         },
         "cue": {
-          "en": "Give both charges, confirm the visit is included and ask the owner whether to proceed.",
-          "zh-CN": "说明两项费用及上门费已含，问房东是否同意维修。",
-          "ja": "二つの費用と出張費込みであることを説明し、修理を進めてよいか大家さんに聞きましょう。"
+          "en": "Your ferry arrives at six. Ask if there are lockers for two bags instead.",
+          "zh-CN": "渡轮六点才到，问有没有能放两件行李的寄存柜。",
+          "ja": "船は6時着なので、荷物を二つ入れられるロッカーがあるか聞きましょう。"
         },
         "model": {
-          "en": "It's two hundred for the part and a hundred for labor, including the visit. Shall I ask them to go ahead?",
-          "zh-CN": "配件两百，人工一百，已经含上门费。要我让师傅现在修吗？",
-          "ja": "部品代が200元、作業料が100元で出張費込みです。修理をお願いしていいですか？"
+          "en": "Our ferry doesn't arrive until six. Are there lockers where we could leave two bags instead?",
+          "zh-CN": "我们的渡轮六点才到，有可以存两件行李的柜子吗？",
+          "ja": "船は6時にならないと着きません。代わりに荷物を二つ預けられるロッカーはありますか？"
         }
       }
     },
     {
       "number": 216,
       "title": {
-        "en": "A repair that needs another visit",
-        "zh-CN": "问题复发，约第二次上门",
-        "ja": "不具合が再発して再訪問を頼む"
+        "en": "Something left behind at the hotel",
+        "zh-CN": "退房后发现落了东西",
+        "ja": "忘れ物を宿に問い合わせる"
       },
       "words": [
         {
-          "en": "same",
-          "zh-CN": "同样的",
-          "ja": "同じ"
+          "en": "behind",
+          "zh-CN": "落在原处",
+          "ja": "後に残して"
         },
         {
-          "en": "fixed",
-          "zh-CN": "修好了",
-          "ja": "修理した"
+          "en": "found",
+          "zh-CN": "找到了",
+          "ja": "見つけた"
         }
       ],
       "phrase": {
-        "en": "the same thing",
-        "zh-CN": "同样的事",
-        "ja": "同じこと"
+        "en": "left it behind",
+        "zh-CN": "把它落下了",
+        "ja": "置き忘れた"
       },
       "dialogue": [
         {
-          "en": "Didn't we fix that window last week?",
-          "zh-CN": "那扇窗户上周不是修过了吗？",
-          "ja": "その窓は先週修理しましたよね？"
+          "en": "Could you tell me what you're missing?",
+          "zh-CN": "方便说一下您丢了什么吗？",
+          "ja": "何をお探しですか？"
         },
         {
-          "en": "Yes, but the same thing happened again this morning.",
-          "zh-CN": "是，可今天早上又出现同样的问题。",
-          "ja": "はい。でも今朝また同じことが起きました。"
+          "en": "My watch. I think I left it behind in Room six twelve.",
+          "zh-CN": "我的手表。我想是落在六一二房间了。",
+          "ja": "腕時計です。612号室に置き忘れたと思います。"
         },
         {
-          "en": "Is the water coming in at the same corner?",
-          "zh-CN": "水还是从同一个角渗进来吗？",
-          "ja": "同じ隅から水が入りますか？"
+          "en": "What does it look like?",
+          "zh-CN": "什么样子的？",
+          "ja": "どんな時計ですか？"
         },
         {
-          "en": "No. You fixed the left side. Now it's on the right.",
-          "zh-CN": "不是，左边修好了，现在是右边。",
-          "ja": "いいえ。左は直りました。今度は右です。"
+          "en": "It has a round face and a brown leather band.",
+          "zh-CN": "圆形表盘，棕色皮表带。",
+          "ja": "丸い文字盤に茶色い革のベルトです。"
         },
         {
-          "en": "Can the same person come tomorrow at ten?",
-          "zh-CN": "明天十点还是同一位师傅来可以吗？",
-          "ja": "明日10時に前と同じ担当者が伺っていいですか？"
+          "en": "Where should we look first?",
+          "zh-CN": "我们先去哪里找？",
+          "ja": "まずどこを探しましょうか？"
         },
         {
-          "en": "I'll be at work then. Is there an evening slot?",
-          "zh-CN": "那时我在上班。有晚上的时段吗？",
-          "ja": "その時間は仕事です。夕方の枠はありますか？"
+          "en": "On the little shelf above the sink.",
+          "zh-CN": "洗手池上面的小架子。",
+          "ja": "洗面台の上の小さな棚です。"
         },
         {
-          "en": "We can do six, but it'll be a different person.",
-          "zh-CN": "六点可以，不过要换位师傅。",
-          "ja": "6時なら可能ですが別の担当者になります。"
+          "en": "Someone found a watch there. Are you still in town?",
+          "zh-CN": "有人在那里找到一块表。您还在本地吗？",
+          "ja": "そこで時計が見つかりました。まだこちらにいますか？"
         },
         {
-          "en": "Six is fine. Please share the photos from the last visit with them.",
-          "zh-CN": "六点可以。请把上次上门的照片发给新师傅。",
-          "ja": "6時でお願いします。前回の写真を新しい担当者にも見せてください。"
+          "en": "No. Could you send me a photo so I can check it's mine?",
+          "zh-CN": "已经离开了。能发张照片让我确认是不是我的吗？",
+          "ja": "もう町を出ました。私のものか確認したいので写真を送っていただけますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The new technician thinks it's the left corner again and plans to come at ten. Is that right?",
-          "zh-CN": "新师傅以为还是左下角，打算十点来。对吗？",
-          "ja": "新しい担当者はまた左隅の問題で、10時に伺うと思っています。合っていますか？"
+          "en": "We found two phone chargers after you left. Can you describe yours and tell us how to return it?",
+          "zh-CN": "您走后我们找到两个充电器。能描述您的那个，再说说怎么还给您吗？",
+          "ja": "お帰りの後に充電器が二つ見つかりました。特徴と返却方法を教えてください。"
         },
         "cue": {
-          "en": "Correct both the location and time, then ask for a written confirmation.",
-          "zh-CN": "纠正漏水位置和上门时间，请对方发消息确认。",
-          "ja": "場所と訪問時刻を両方訂正し、メッセージで確認をもらいましょう。"
+          "en": "Identify the white charger with a short red cable and offer to collect it at reception tomorrow.",
+          "zh-CN": "说是接红色短线的白色充电器，明天自己去前台取。",
+          "ja": "短い赤いケーブルの白い充電器だと伝え、明日フロントで受け取ると申し出ましょう。"
         },
         "model": {
-          "en": "It's the right corner this time, and we agreed on six in the evening. Could you confirm that by text?",
-          "zh-CN": "这次是右边，约的是晚上六点。可以短信确认一下吗？",
-          "ja": "今回は右隅で、夕方6時の約束です。メッセージで確認してもらえますか？"
+          "en": "Mine is white with a short red cable. I can pick it up at reception tomorrow.",
+          "zh-CN": "我的是白色的，带一根红色短线。我明天可以到前台取。",
+          "ja": "私のは白くて短い赤いケーブルが付いています。明日フロントで受け取れます。"
         }
       }
     }

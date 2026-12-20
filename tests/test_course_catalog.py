@@ -71,13 +71,13 @@ class CourseCatalogTests(unittest.TestCase):
         self.assertGreaterEqual(len(set(targets)), 350)
         self.assertGreaterEqual(sum(w in core for w in targets) / len(targets), .90)
 
-    def test_sections_order_only_affects_presentation(self):
+    def test_sections_use_consecutive_units_in_learning_order(self):
         sections = self.rows[0]['sections']
         self.assertEqual([len(s['units']) for s in sections], [6] * 7)
-        self.assertEqual(sorted(courses.ordered_units(sections)), list(range(1, 43)))
-        self.assertEqual(sections[0]['units'][0], 13)
-        self.assertEqual(sections[-1]['units'][-1], 12)
-        for invalid in [[], [*sections, sections[0]], sections[1:], [{'title': 'bad'}]]:
+        self.assertEqual(courses.ordered_units(sections), list(range(1, 43)))
+        self.assertEqual(self.rows[0]['titles'][0]['zh-CN'], '再睡五分钟')
+        self.assertEqual(self.rows[0]['titles'][-1]['zh-CN'], '回程前给家人留段语音')
+        for invalid in [[], [*sections, sections[0]], sections[1:], sections[::-1], [{'title': 'bad'}]]:
             with self.assertRaises(ValueError):
                 courses.ordered_units(invalid)
 

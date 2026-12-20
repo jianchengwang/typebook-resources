@@ -20,7 +20,7 @@ def ordered_units(sections):
                 and isinstance(section.get('units'), list) and section['units']
                 and all(type(n) is int for n in section['units']), 'Invalid speaking section')
         result.extend(section['units'])
-    require(sorted(result) == list(range(1, len(result) + 1)), 'Duplicate or missing speaking unit')
+    require(result == list(range(1, len(result) + 1)), 'Speaking units must be consecutive and in order')
     return result
 
 
@@ -57,17 +57,15 @@ def validate_unit(unit, number):
 
 def speaking_course(root):
     about = json.loads(safe_path(root, SPEAKING + 'about.json').read_text())
-    require(about['slug'] == 'everyday-speaking' and localized(about['title_i18n']) and
+    require(about['slug'] == 'everyday-speaking' and type(about.get('revision')) is int and about['revision'] > 0
+            and localized(about['title_i18n']) and
             localized(about['description_i18n']) and set(about['scenes']) <= set(SCENES)
             and about['audiences'] == ['adults'] and about['difficulty'] in BANDS, 'Invalid speaking course')
     path = SPEAKING + 'cover.svg'
     cover = safe_path(root, path).read_bytes()
     require(ElementTree.fromstring(cover).tag == '{http://www.w3.org/2000/svg}svg', 'Missing speaking cover')
     files, units, titles, prompts, conversations = {path}, [], [], set(), set()
-    # Published IDs remain the lookup keys for old links and local progress.
-    # Only sections define the sequence in which the learner encounters them.
-    sequence = ordered_units(about.get('sections'))
-    for i in range(1, len(sequence) + 1):
+    for i in ordered_units(about.get('sections')):
         source = f'{SPEAKING}unit-{i:02}.json'
         data = safe_path(root, source).read_bytes()
         unit = json.loads(data)

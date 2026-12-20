@@ -1,512 +1,512 @@
 {
   "unit": 29,
   "title": {
-    "en": "Washing and drying clothes",
-    "zh-CN": "洗衣、晾晒与收衣",
-    "ja": "洗濯から取り込みまで"
+    "en": "Making calls and appointments",
+    "zh-CN": "打电话预约社区服务",
+    "ja": "電話で問い合わせと予約"
   },
   "lessons": [
     {
       "number": 169,
       "title": {
-        "en": "A white shirt in the dark load",
-        "zh-CN": "深色衣物里混了件白衬衫",
-        "ja": "濃い色の洗濯物に白いシャツ"
+        "en": "Calling the right branch",
+        "zh-CN": "打到同名门店",
+        "ja": "同じ名前の別の店舗"
       },
       "words": [
         {
-          "en": "white",
-          "zh-CN": "白色的",
-          "ja": "白い"
+          "en": "branch",
+          "zh-CN": "分店",
+          "ja": "支店"
         },
         {
-          "en": "dark",
-          "zh-CN": "深色的",
-          "ja": "濃い色の"
+          "en": "wrong",
+          "zh-CN": "错误的",
+          "ja": "間違った"
         }
       ],
       "phrase": {
-        "en": "keep them separate",
-        "zh-CN": "把它们分开",
-        "ja": "別々にしておく"
+        "en": "have I reached",
+        "zh-CN": "我打到的是……吗",
+        "ja": "こちらは〜ですか"
       },
       "dialogue": [
         {
-          "en": "I'm about to start the wash. Anything else?",
-          "zh-CN": "我要开洗衣机了，还有要洗的吗？",
-          "ja": "洗濯を始めるよ。他に何かある？"
+          "en": "Good morning, Green Garden. How can I help?",
+          "zh-CN": "早上好，这里是绿园。有什么需要？",
+          "ja": "おはようございます。グリーンガーデンです。"
         },
         {
-          "en": "Wait, is my white shirt in there?",
-          "zh-CN": "等等，里面有我的白衬衫吗？",
-          "ja": "待って、白いシャツが入ってる？"
+          "en": "Hello. Have I reached the branch on Lake Road?",
+          "zh-CN": "你好，我打到的是湖滨路店吗？",
+          "ja": "もしもし。湖浜路店ですか？"
         },
         {
-          "en": "Yes, under the new black jeans.",
-          "zh-CN": "有，在新买的黑牛仔裤下面。",
-          "ja": "うん、新しい黒のジーンズの下だよ。"
+          "en": "This is the branch by the station.",
+          "zh-CN": "这里是车站店。",
+          "ja": "こちらは駅前店です。"
         },
         {
-          "en": "I'd rather keep them separate.",
-          "zh-CN": "我想把它们分开洗。",
-          "ja": "別々に洗いたいな。"
+          "en": "Sorry, I must have the wrong number.",
+          "zh-CN": "不好意思，我可能打错了。",
+          "ja": "すみません、番号を間違えたようです。"
         },
         {
-          "en": "Do you think the color will run?",
-          "zh-CN": "你觉得会掉色吗？",
-          "ja": "色落ちしそう？"
+          "en": "Do you need the number for Lake Road?",
+          "zh-CN": "您要湖滨路店的电话吗？",
+          "ja": "湖浜路店の電話番号が必要ですか？"
         },
         {
-          "en": "It might. I'll wash the dark clothes first.",
-          "zh-CN": "可能会，我先洗深色衣服。",
-          "ja": "かもね。濃い色の服を先に洗うよ。"
+          "en": "Yes, please. Let me get a pen.",
+          "zh-CN": "好的，稍等，我拿支笔。",
+          "ja": "お願いします。ペンを取りますね。"
         },
         {
-          "en": "What should I do with the shirt?",
-          "zh-CN": "衬衫放哪儿？",
-          "ja": "シャツはどうしておく？"
+          "en": "Are you ready for the number now?",
+          "zh-CN": "现在可以记了吗？",
+          "ja": "もうよろしいですか？"
         },
         {
-          "en": "Leave it in the basket with the white towels.",
-          "zh-CN": "跟白毛巾一起放篮子里吧。",
-          "ja": "白いタオルと一緒にかごに入れておいて。"
+          "en": "Yes. Could you read it out slowly?",
+          "zh-CN": "可以了，能慢一点念吗？",
+          "ja": "はい。ゆっくり読んでいただけますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Can my new red dress go in with your white shirts?",
-          "zh-CN": "我新买的红裙子能跟你的白衬衫一起洗吗？",
-          "ja": "新しい赤いワンピースを白いシャツと一緒に洗ってもいい？"
+          "en": "This is the west gate office. Are you calling about a delivery?",
+          "zh-CN": "这里是西门值班室。是问送货的事吗？",
+          "ja": "こちらは西門の事務所です。配達の件ですか？"
         },
         "cue": {
-          "en": "Ask to wash it separately this time and explain the concern.",
-          "zh-CN": "请对方这次单独洗，解释为什么。",
-          "ja": "今回は別に洗うよう頼み、心配な理由も伝えましょう。"
+          "en": "Say you need the east gate office and ask if they can put you through.",
+          "zh-CN": "说明要找东门值班室，询问能否转接。",
+          "ja": "東門の事務所に用があるので、電話を転送できるか聞きましょう。"
         },
         "model": {
-          "en": "Let's keep them separate this time. The red might run.",
-          "zh-CN": "这次分开洗吧，红裙子可能会掉色。",
-          "ja": "今回は別々にしよう。赤い色が落ちるかもしれないから。"
+          "en": "I need the east gate office. Could you put me through to them?",
+          "zh-CN": "我找东门值班室，能帮我转过去吗？",
+          "ja": "東門の事務所に用があります。つないでいただけますか？"
         }
       }
     },
     {
       "number": 170,
       "title": {
-        "en": "Checking the pockets",
-        "zh-CN": "洗前掏口袋",
-        "ja": "洗う前にポケットを確認する"
+        "en": "Checking weekend hours",
+        "zh-CN": "周末几点停止入场",
+        "ja": "週末の最終入場時刻"
       },
       "words": [
         {
-          "en": "pocket",
-          "zh-CN": "口袋",
-          "ja": "ポケット"
+          "en": "pool",
+          "zh-CN": "游泳池",
+          "ja": "プール"
         },
         {
-          "en": "empty",
-          "zh-CN": "空的",
-          "ja": "空の"
+          "en": "close",
+          "zh-CN": "关门",
+          "ja": "閉まる"
         }
       ],
       "phrase": {
-        "en": "take it out",
-        "zh-CN": "把它拿出来",
-        "ja": "取り出す"
+        "en": "last entry",
+        "zh-CN": "最后入场时间",
+        "ja": "最終入場"
       },
       "dialogue": [
         {
-          "en": "Did you check the pockets of these trousers?",
-          "zh-CN": "这条裤子的口袋检查过吗？",
-          "ja": "このズボンのポケットを確認した？"
+          "en": "Hello, this is the community sports center.",
+          "zh-CN": "您好，这里是社区体育中心。",
+          "ja": "こんにちは。地域スポーツセンターです。"
         },
         {
-          "en": "I thought they were empty.",
-          "zh-CN": "我以为都是空的。",
-          "ja": "空だと思ってたよ。"
+          "en": "What time does the pool close on Saturdays?",
+          "zh-CN": "游泳池周六几点关门？",
+          "ja": "プールは土曜の何時に閉まりますか？"
         },
         {
-          "en": "There's something in the back pocket.",
-          "zh-CN": "后口袋里有东西。",
-          "ja": "後ろのポケットに何か入ってる。"
+          "en": "We close at nine in the evening.",
+          "zh-CN": "晚上九点关门。",
+          "ja": "夜9時に閉まります。"
         },
         {
-          "en": "Can you take it out for me?",
-          "zh-CN": "能帮我拿出来吗？",
-          "ja": "取り出してくれる？"
+          "en": "When is the last entry?",
+          "zh-CN": "最晚几点可以进场？",
+          "ja": "最終入場は何時ですか？"
         },
         {
-          "en": "It's a folded receipt and a coin.",
-          "zh-CN": "一张折起来的小票和一枚硬币。",
-          "ja": "折りたたんだレシートと硬貨が1枚だよ。"
+          "en": "At eight. You need to be out of the water by eight thirty.",
+          "zh-CN": "八点。八点半之前要上岸。",
+          "ja": "8時です。8時半までにプールから上がってください。"
         },
         {
-          "en": "Keep the receipt. I need it for a return.",
-          "zh-CN": "小票留着，我退货要用。",
-          "ja": "レシートは取っておいて。返品に必要なんだ。"
+          "en": "So if I arrive at seven thirty, I can swim for an hour?",
+          "zh-CN": "那我七点半到的话能游一个小时吗？",
+          "ja": "では7時半に着けば1時間泳げますか？"
         },
         {
-          "en": "What about the coin?",
-          "zh-CN": "硬币呢？",
-          "ja": "硬貨は？"
+          "en": "Yes, but leave some time to change.",
+          "zh-CN": "可以，不过要留出换衣服的时间。",
+          "ja": "はい、着替える時間も考えてくださいね。"
         },
         {
-          "en": "Put it in the jar by the door.",
-          "zh-CN": "放门口的罐子里吧。",
-          "ja": "玄関のびんに入れておいて。"
+          "en": "Good point. I'll come at seven instead.",
+          "zh-CN": "说得对，那我七点来吧。",
+          "ja": "そうですね。では7時に行きます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "There's a card in the front pocket. Can I throw it away?",
-          "zh-CN": "前口袋有张卡，可以扔了吗？",
-          "ja": "前ポケットにカードがあるよ。捨てていい？"
+          "en": "The reading room stays open until six on Sunday.",
+          "zh-CN": "阅览室周日开到六点。",
+          "ja": "日曜の閲覧室は6時までです。"
         },
         "cue": {
-          "en": "Identify it as your travel card and ask for it to be put in your bag.",
-          "zh-CN": "说明是你的交通卡，请放到你的包里。",
-          "ja": "交通カードだと伝え、かばんに入れてもらいましょう。"
+          "en": "Ask if you can still get in at five thirty and when you must return the books.",
+          "zh-CN": "问五点半能否入场，书最晚几点交还。",
+          "ja": "5時半に入れるか、本は何時までに返すか聞きましょう。"
         },
         "model": {
-          "en": "Please don't. That's my travel card. Could you put it in my bag?",
-          "zh-CN": "别扔，那是我的交通卡。能放我包里吗？",
-          "ja": "捨てないで。交通カードなんだ。かばんに入れてくれる？"
+          "en": "Can I still get in at five thirty? What time do I need to return the books?",
+          "zh-CN": "五点半还能进吗？书最晚几点要还？",
+          "ja": "5時半でも入れますか？本は何時までに返せばいいですか？"
         }
       }
     },
     {
       "number": 171,
       "title": {
-        "en": "Sharing a washing machine",
-        "zh-CN": "合用洗衣机约时间",
-        "ja": "共用の洗濯機を使う順番"
+        "en": "Booking a court over the phone",
+        "zh-CN": "电话订羽毛球场",
+        "ja": "電話でコートを予約する"
       },
       "words": [
         {
-          "en": "machine",
-          "zh-CN": "机器",
-          "ja": "機械"
+          "en": "court",
+          "zh-CN": "球场",
+          "ja": "コート"
         },
         {
-          "en": "use",
-          "zh-CN": "使用",
-          "ja": "使う"
+          "en": "evening",
+          "zh-CN": "晚上",
+          "ja": "夜"
         }
       ],
       "phrase": {
-        "en": "as soon as",
-        "zh-CN": "一……就……",
-        "ja": "〜したらすぐ"
+        "en": "for an hour",
+        "zh-CN": "一小时",
+        "ja": "1時間"
       },
       "dialogue": [
         {
-          "en": "Do you need the washing machine tonight?",
-          "zh-CN": "今晚你要用洗衣机吗？",
-          "ja": "今夜は洗濯機を使う？"
+          "en": "Which sport are you calling about?",
+          "zh-CN": "您想咨询什么运动？",
+          "ja": "どの競技についてですか？"
         },
         {
-          "en": "Yes, can I use it after you?",
-          "zh-CN": "嗯，等你用完我能用吗？",
-          "ja": "うん。次に使ってもいい？"
+          "en": "I'd like to book a badminton court for an hour.",
+          "zh-CN": "我想订一小时羽毛球场。",
+          "ja": "バドミントンコートを1時間予約したいです。"
         },
         {
-          "en": "I've just put my sheets in.",
-          "zh-CN": "我刚放了床单进去。",
-          "ja": "今シーツを入れたところだよ。"
+          "en": "What day do you have in mind?",
+          "zh-CN": "您打算哪天来？",
+          "ja": "何日をご希望ですか？"
         },
         {
-          "en": "How long will the machine be running?",
-          "zh-CN": "机器还要转多久？",
-          "ja": "あとどれくらいで終わる？"
+          "en": "This Thursday evening, around seven.",
+          "zh-CN": "这周四晚上七点左右。",
+          "ja": "今週の木曜、夜7時ごろです。"
         },
         {
-          "en": "It says forty minutes, but I have to go out.",
-          "zh-CN": "显示四十分钟，可我得出门了。",
-          "ja": "40分って出てるけど、出かけないといけないんだ。"
+          "en": "Seven is full. How about half past eight?",
+          "zh-CN": "七点满了，八点半怎么样？",
+          "ja": "7時は満員です。8時半はいかがですか？"
         },
         {
-          "en": "Can I take your sheets out as soon as it's done?",
-          "zh-CN": "洗完我能马上帮你把床单拿出来吗？",
-          "ja": "終わったらすぐシーツを出してもいい？"
+          "en": "That works. Is it indoors?",
+          "zh-CN": "可以，是室内场吗？",
+          "ja": "大丈夫です。屋内ですか？"
         },
         {
-          "en": "Yes, please. My basket is on top.",
-          "zh-CN": "好啊，谢谢。我的篮子在上面。",
-          "ja": "お願い。かごは上に置いてあるよ。"
+          "en": "Yes. Court Three, from eight thirty to nine thirty.",
+          "zh-CN": "对，三号场，八点半到九点半。",
+          "ja": "はい。3番コートで8時半から9時半です。"
         },
         {
-          "en": "I'll put them in your basket and start mine.",
-          "zh-CN": "我把床单放进你篮子里，再洗我的。",
-          "ja": "かごに入れてから自分のを洗うね。"
+          "en": "Great. Please put it under the name Li.",
+          "zh-CN": "好，麻烦登记在李这个姓下。",
+          "ja": "では、リーの名前でお願いします。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Your clothes are done. I need the machine now. Where should I put them?",
-          "zh-CN": "你衣服洗好了。我现在想用洗衣机，把衣服放哪儿？",
-          "ja": "洗濯が終わってるよ。今使いたいんだけど、服はどこに置けばいい？"
+          "en": "The dance room is free from six to nine on Friday. How long do you need it?",
+          "zh-CN": "舞蹈室周五六点到九点有空，你们要用多久？",
+          "ja": "金曜の6時から9時までダンス室が空いています。何時間必要ですか？"
         },
         "cue": {
-          "en": "Give permission to move the clothes and describe the right basket.",
-          "zh-CN": "同意对方拿出衣服，并说清该用哪个篮子。",
-          "ja": "服を出していいと伝え、どのかごに入れるか説明しましょう。"
+          "en": "Reserve ninety minutes from seven and confirm the finishing time.",
+          "zh-CN": "从七点开始订一个半小时，确认结束时间。",
+          "ja": "7時から90分予約し、終了時刻を確認しましょう。"
         },
         "model": {
-          "en": "Go ahead and take them out. Please use the blue basket by the window.",
-          "zh-CN": "你拿出来吧，请放在窗边的蓝篮子里。",
-          "ja": "出していいよ。窓辺の青いかごを使ってね。"
+          "en": "Could we book it for an hour and a half from seven? That takes us to eight thirty, right?",
+          "zh-CN": "能从七点订一个半小时吗？也就是到八点半，对吧？",
+          "ja": "7時から1時間半予約できますか？8時半までですね？"
         }
       }
     },
     {
       "number": 172,
       "title": {
-        "en": "Hanging sheets on a small balcony",
-        "zh-CN": "小阳台上晾床单",
-        "ja": "狭いベランダにシーツを干す"
+        "en": "Spelling a family name",
+        "zh-CN": "在电话里拼出姓氏",
+        "ja": "電話で名字のつづりを伝える"
       },
       "words": [
         {
-          "en": "hang",
-          "zh-CN": "挂、晾",
-          "ja": "干す"
+          "en": "spell",
+          "zh-CN": "拼写",
+          "ja": "つづりを言う"
         },
         {
-          "en": "space",
-          "zh-CN": "空间",
-          "ja": "スペース"
+          "en": "letter",
+          "zh-CN": "字母",
+          "ja": "文字"
         }
       ],
       "phrase": {
-        "en": "make room for",
-        "zh-CN": "给……腾地方",
-        "ja": "〜の場所を空ける"
+        "en": "as in",
+        "zh-CN": "就像某个词里的字母",
+        "ja": "〜の文字のように"
       },
       "dialogue": [
         {
-          "en": "There's no space left on the balcony.",
-          "zh-CN": "阳台上没地方了。",
-          "ja": "ベランダにもう空きがないよ。"
+          "en": "Could you spell the name on the booking?",
+          "zh-CN": "能拼一下预订人的名字吗？",
+          "ja": "予約名のつづりを教えていただけますか？"
         },
         {
-          "en": "Can we make room for this sheet?",
-          "zh-CN": "能腾点地方晾这条床单吗？",
-          "ja": "このシーツを干す場所を空けられる？"
+          "en": "It's Tang. T, A, N, G.",
+          "zh-CN": "姓唐，拼作 T、A、N、G。",
+          "ja": "タンです。T、A、N、G です。"
         },
         {
-          "en": "The towels are almost dry.",
-          "zh-CN": "毛巾快干了。",
-          "ja": "タオルはもうすぐ乾くよ。"
+          "en": "Was that a D at the start?",
+          "zh-CN": "开头是 D 吗？",
+          "ja": "最初は D ですか？"
         },
         {
-          "en": "I'll hang them inside by the window.",
-          "zh-CN": "我把毛巾挂到屋里窗边。",
-          "ja": "タオルは室内の窓際に干すね。"
+          "en": "No, T as in tea.",
+          "zh-CN": "不是，是 tea 的 T。",
+          "ja": "いいえ、tea の T です。"
         },
         {
-          "en": "Can you reach the line from there?",
-          "zh-CN": "从那儿够得到晾衣绳吗？",
-          "ja": "そこから物干しロープに届く？"
+          "en": "And what's the last letter?",
+          "zh-CN": "最后一个字母是什么？",
+          "ja": "最後の文字は何ですか？"
         },
         {
-          "en": "Yes. Can you hold the other end of the sheet?",
-          "zh-CN": "够得到。你能帮忙拿住床单另一头吗？",
-          "ja": "うん。シーツの反対側を持ってくれる？"
+          "en": "G as in garden.",
+          "zh-CN": "是 garden 的 G。",
+          "ja": "garden の G です。"
         },
         {
-          "en": "Like this?",
-          "zh-CN": "这样吗？",
-          "ja": "こう？"
+          "en": "Found it. Two places for the Saturday class.",
+          "zh-CN": "找到了，周六的课，两个人。",
+          "ja": "見つかりました。土曜の教室に2名ですね。"
         },
         {
-          "en": "Exactly. Now it won't touch the floor.",
-          "zh-CN": "对，这样就不会拖地了。",
-          "ja": "そう。これで床につかないね。"
+          "en": "That's us. Could you confirm the room number?",
+          "zh-CN": "就是我们，能确认一下房间号吗？",
+          "ja": "私たちです。部屋番号を確認できますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I need room for two work shirts, but the line is full. Any ideas?",
-          "zh-CN": "我还有两件工作衬衫要晾，可绳子上挂满了。有办法吗？",
-          "ja": "仕事用のシャツを2枚干したいけど、もういっぱいだよ。どうしよう？"
+          "en": "I wrote down Lin. Did I get your family name right?",
+          "zh-CN": "我记的是 Lin。您的姓记对了吗？",
+          "ja": "Lin と書きました。名字は合っていますか？"
         },
         "cue": {
-          "en": "Offer to move the dry towels to make room.",
-          "zh-CN": "主动收走干了的毛巾，腾出位置。",
-          "ja": "乾いたタオルを取り込んで場所を空けると申し出ましょう。"
+          "en": "Correct the name to Ling. Spell it and give an example for the final G.",
+          "zh-CN": "更正为 Ling，拼出这个姓，举例说明末尾的 G。",
+          "ja": "Ling に訂正し、つづりを言って最後の G の例を挙げましょう。"
         },
         "model": {
-          "en": "I'll take the dry towels down to make room for your shirts.",
-          "zh-CN": "我把干毛巾收下来，给你的衬衫腾地方。",
-          "ja": "乾いたタオルを取り込んで、シャツを干す場所を空けるね。"
+          "en": "It's Ling. L, I, N, G. There's a G at the end, as in green.",
+          "zh-CN": "是 Ling，L、I、N、G。末尾是 green 的 G。",
+          "ja": "Ling です。L、I、N、G。最後は green の G です。"
         }
       }
     },
     {
       "number": 173,
       "title": {
-        "en": "A sudden shower in Johor Bahru",
-        "zh-CN": "新山午后阵雨赶紧收衣服",
-        "ja": "ジョホールバルのにわか雨で洗濯物を取り込む"
+        "en": "Leaving a message with a colleague",
+        "zh-CN": "请接电话的人转告",
+        "ja": "電話で伝言を頼む"
       },
       "words": [
         {
-          "en": "rain",
-          "zh-CN": "雨",
-          "ja": "雨"
+          "en": "call",
+          "zh-CN": "打电话",
+          "ja": "電話する"
         },
         {
-          "en": "outside",
-          "zh-CN": "在外面",
-          "ja": "外に"
+          "en": "message",
+          "zh-CN": "口信",
+          "ja": "伝言"
         }
       ],
       "phrase": {
-        "en": "bring in",
-        "zh-CN": "收进来",
-        "ja": "取り込む"
+        "en": "leave a message",
+        "zh-CN": "留个口信",
+        "ja": "伝言を残す"
       },
       "dialogue": [
         {
-          "en": "I'm still on the bus. Is it raining at home?",
-          "zh-CN": "我还在公交车上，家里那边下雨了吗？",
-          "ja": "まだバスの中なんだけど、家のほうは雨？"
+          "en": "The swimming teacher is in a class right now.",
+          "zh-CN": "游泳老师现在在上课。",
+          "ja": "水泳の先生は今授業中です。"
         },
         {
-          "en": "Not yet, but I can see rain across the street.",
-          "zh-CN": "还没有，不过马路对面已经在下了。",
-          "ja": "まだだけど、通りの向こうでは降ってるよ。"
+          "en": "Could I leave a message for her?",
+          "zh-CN": "我能给她留个口信吗？",
+          "ja": "先生に伝言をお願いできますか？"
         },
         {
-          "en": "I left the washing outside this morning.",
-          "zh-CN": "我早上把衣服晾在外面了。",
-          "ja": "今朝、外に洗濯物を干したままだよ。"
+          "en": "Sure. Who's calling, please?",
+          "zh-CN": "好的，您是哪位？",
+          "ja": "はい。どちら様ですか？"
         },
         {
-          "en": "I'll bring in the washing now.",
-          "zh-CN": "我这就去收衣服。",
-          "ja": "今すぐ取り込むね。"
+          "en": "This is Bo's dad. He can't come this afternoon.",
+          "zh-CN": "我是小博的爸爸，他今天下午来不了。",
+          "ja": "ボーの父です。今日は午後の授業に出られません。"
         },
         {
-          "en": "Are the school uniforms dry?",
-          "zh-CN": "校服干了吗？",
-          "ja": "制服は乾いてる？"
+          "en": "Would you like to move him to another class?",
+          "zh-CN": "想给他换一节课吗？",
+          "ja": "別のクラスに振り替えますか？"
         },
         {
-          "en": "The shirts are dry. The shorts are still damp.",
-          "zh-CN": "上衣干了，短裤还有点潮。",
-          "ja": "シャツは乾いたけど、半ズボンはまだ湿ってる。"
+          "en": "Yes. Could she call me back after five?",
+          "zh-CN": "想。能请她五点以后回电话吗？",
+          "ja": "はい。5時以降に折り返していただけますか？"
         },
         {
-          "en": "Can you hang the shorts inside?",
-          "zh-CN": "能把短裤晾在屋里吗？",
-          "ja": "半ズボンは室内に干してくれる？"
+          "en": "On the number you're calling from?",
+          "zh-CN": "回拨现在这个号码吗？",
+          "ja": "今おかけの番号でいいですか？"
         },
         {
-          "en": "Already done. Just in time for the rain!",
-          "zh-CN": "已经晾好了，刚好赶在下雨前！",
-          "ja": "もう干したよ。ぎりぎり雨に間に合った！"
+          "en": "Yes, please. I'll have my phone with me.",
+          "zh-CN": "对，我会把手机带在身边。",
+          "ja": "はい。携帯を手元に置いておきます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I'm at work and the rain has started. Can you check the balcony?",
-          "zh-CN": "我在上班，已经下雨了。你能看看阳台吗？",
-          "ja": "仕事中なんだけど雨が降り出したね。ベランダを見てくれる？"
+          "en": "The manager has stepped out. Do you want to leave a message?",
+          "zh-CN": "经理出去了，您要留言吗？",
+          "ja": "責任者は外出中です。伝言をお預かりしましょうか？"
         },
         "cue": {
-          "en": "Say you have brought the shirts inside but one sheet got wet.",
-          "zh-CN": "说明衬衫已经收进来了，但有一条床单淋湿了。",
-          "ja": "シャツは取り込んだけれどシーツが1枚ぬれたと伝えましょう。"
+          "en": "Identify yourself as a tenant in Room 302. Ask for a call about the lift before noon.",
+          "zh-CN": "说你是三〇二的租客，希望中午前回电话谈电梯的事。",
+          "ja": "302号室の入居者だと伝え、エレベーターの件で正午前に電話を頼みましょう。"
         },
         "model": {
-          "en": "I brought the shirts in, but one of the sheets got wet.",
-          "zh-CN": "衬衫收进来了，不过有一条床单淋湿了。",
-          "ja": "シャツは取り込んだけど、シーツが1枚ぬれちゃったよ。"
+          "en": "I'm the tenant in Room three oh two. Could the manager call me about the lift before noon?",
+          "zh-CN": "我是三〇二的租客。能请经理中午前就电梯的事给我回个电话吗？",
+          "ja": "302号室の入居者です。正午前にエレベーターの件でお電話いただけますか？"
         }
       }
     },
     {
       "number": 174,
       "title": {
-        "en": "A stain before tomorrow's interview",
-        "zh-CN": "面试前发现衣服有污渍",
-        "ja": "面接前にシャツの染みに気づく"
+        "en": "Moving an appointment to a different day",
+        "zh-CN": "改约后核对新日期",
+        "ja": "予約変更後の日付を確認"
       },
       "words": [
         {
-          "en": "clean",
-          "zh-CN": "洗净",
-          "ja": "きれいにする"
+          "en": "date",
+          "zh-CN": "日期",
+          "ja": "日付"
         },
         {
-          "en": "possible",
-          "zh-CN": "可能的",
-          "ja": "可能な"
+          "en": "confirm",
+          "zh-CN": "确认",
+          "ja": "確認する"
         }
       ],
       "phrase": {
-        "en": "by tomorrow morning",
-        "zh-CN": "明天早上之前",
-        "ja": "明日の朝までに"
+        "en": "move it to",
+        "zh-CN": "改到",
+        "ja": "〜に変更する"
       },
       "dialogue": [
         {
-          "en": "What can we clean for you today?",
-          "zh-CN": "今天想洗什么？",
-          "ja": "今日は何をお預かりしましょうか？"
+          "en": "I'm calling to confirm your appointment on Tuesday the twelfth.",
+          "zh-CN": "打电话跟您确认一下十二号周二的预约。",
+          "ja": "12日火曜のご予約の確認です。"
         },
         {
-          "en": "Can you get this tea stain out of my shirt?",
-          "zh-CN": "能洗掉我衬衫上的茶渍吗？",
-          "ja": "シャツのこのお茶の染みを落とせますか？"
+          "en": "Thanks for calling. Could we move it to Friday?",
+          "zh-CN": "谢谢你打来。可以改到周五吗？",
+          "ja": "ご連絡ありがとう。金曜に変更できますか？"
         },
         {
-          "en": "We'll do our best. When do you need it?",
-          "zh-CN": "我们会尽力。您什么时候要？",
-          "ja": "できるだけやってみます。いつ必要ですか？"
+          "en": "Do you mean Friday the fifteenth?",
+          "zh-CN": "是指十五号周五吗？",
+          "ja": "15日の金曜ですか？"
         },
         {
-          "en": "Is it possible to have it back by tomorrow morning?",
-          "zh-CN": "明天早上之前能拿回来吗？",
-          "ja": "明日の朝までに受け取ることは可能ですか？"
+          "en": "Yes, the same week. Do you have a morning slot?",
+          "zh-CN": "对，同一周的。上午有空位吗？",
+          "ja": "はい、同じ週です。午前中は空いていますか？"
         },
         {
-          "en": "Our first pickup time is eleven.",
-          "zh-CN": "最早十一点能取。",
-          "ja": "一番早いお渡しは11時です。"
+          "en": "I have ten thirty or eleven forty.",
+          "zh-CN": "有十点半和十一点四十。",
+          "ja": "10時半か11時40分なら空いています。"
         },
         {
-          "en": "My interview is at ten. Can you clean it today for an extra fee?",
-          "zh-CN": "我十点面试。加钱能今天洗好吗？",
-          "ja": "面接は10時なんです。追加料金を払えば今日中に仕上がりますか？"
+          "en": "Ten thirty, please. Can you text me the new date?",
+          "zh-CN": "十点半吧，可以把新日期短信发给我吗？",
+          "ja": "10時半で。変更後の日付をメールで送ってもらえますか？"
         },
         {
-          "en": "Yes, for an extra fifteen yuan. Come back at eight tonight.",
-          "zh-CN": "可以，加十五元。今晚八点来取。",
-          "ja": "はい、追加で15元です。今夜8時にお越しください。"
+          "en": "Of course. I've canceled the Tuesday booking.",
+          "zh-CN": "可以，周二的预约已经取消了。",
+          "ja": "はい。火曜のご予約は取り消しました。"
         },
         {
-          "en": "That works. Could you put the pickup time on my ticket?",
-          "zh-CN": "可以。能把取衣时间写在单子上吗？",
-          "ja": "それでお願いします。引換券に受取時刻を書いていただけますか？"
+          "en": "So I'll see you on Friday the fifteenth at ten thirty.",
+          "zh-CN": "那就十五号周五十点半见。",
+          "ja": "では、15日金曜の10時半に伺います。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "We can have it ready at nine tonight for an extra twenty yuan. Is that okay?",
-          "zh-CN": "加二十元，今晚九点能洗好。可以吗？",
-          "ja": "追加20元で今夜9時に仕上がります。よろしいですか？"
+          "en": "We can see you on Monday the eighth at two or Wednesday the tenth at four.",
+          "zh-CN": "能约八号周一两点，或者十号周三四点。",
+          "ja": "8日月曜の2時か10日水曜の4時ならご案内できます。"
         },
         "cue": {
-          "en": "Decline the rush fee, choose regular service and ask for the earliest pickup tomorrow.",
-          "zh-CN": "不要加急，选普通服务，问明天最早几点取。",
-          "ja": "特急料金を断って通常仕上げにし、明日の一番早い受取時刻を聞きましょう。"
+          "en": "Choose Wednesday, repeat both the date and time and ask them to cancel your earlier appointment.",
+          "zh-CN": "选周三，复述日期和时间，并请取消之前的预约。",
+          "ja": "水曜を選び、日付と時刻を復唱して前の予約の取り消しを頼みましょう。"
         },
         "model": {
-          "en": "I'll take the regular service, thanks. What's the earliest I can pick it up tomorrow?",
-          "zh-CN": "普通洗就好，谢谢。明天最早几点能取？",
-          "ja": "通常でお願いします。明日は一番早くて何時に受け取れますか？"
+          "en": "Wednesday the tenth at four works for me. Could you cancel my earlier appointment, please?",
+          "zh-CN": "十号周三四点我可以。麻烦把之前的预约取消。",
+          "ja": "10日水曜の4時でお願いします。前の予約を取り消していただけますか？"
         }
       }
     }

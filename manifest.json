@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-20-daily-life",
+  "revision": "2026-12-20-everyday-english",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -42,15 +42,15 @@
     },
     "courses": {
       "path": "catalogs/courses.json",
-      "bytes": 144563,
-      "sha256": "7901cdf03d3aefd4558d59073eb5984cadeffa478a9345f3e15e2cdd2681b010"
+      "bytes": 146707,
+      "sha256": "f1ca72a0793cc3b9aa4a3cd4d7ac05cbaf4330380406128b24219389ff383ccf"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
       "bytes": 203375,
-      "sha256": "0931f87d285511e6739b0448688d2980570e3430467227eced82ec4ce6b4eb62"
+      "sha256": "febf7554e35e1dd62baa59c202ce893dfa1b1fdf7b07c88aea6f0c75b8c3ea51"
     }
   },
   "counts": {
@@ -71,7 +71,7 @@
     "courses": 22,
     "speaking_lessons": 252
   },
-  "total_bytes": 362867861,
+  "total_bytes": 362890754,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -87,11 +87,11 @@
   "file_sources": {
     "path": "catalogs/file-sources.json",
     "bytes": 281624,
-    "sha256": "1ee1f1c1d0d8d78b3bec32a79307b39cd34509ba7162ca28d97537d10ff90922"
+    "sha256": "33eae1c9f4973dd0a6751d4daa5353f2b573fadad559fe0c01a3cbaa98b133e5"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
     "bytes": 784578,
-    "sha256": "76bc27d4e1859ce6fd4b74ba43433de894008b499886206640d8c3447ad718c9"
+    "sha256": "5241ea1e122316b83f232a146f452842fa2b7940e1eed52f9966406cd9f64747"
   }
 }

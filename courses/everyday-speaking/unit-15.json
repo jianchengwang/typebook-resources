@@ -1,443 +1,23 @@
 {
   "unit": 15,
   "title": {
-    "en": "Getting out the door",
-    "zh-CN": "出门前再检查一遍",
-    "ja": "家を出る前の確認"
+    "en": "Ordering at a local restaurant",
+    "zh-CN": "街坊小店点餐",
+    "ja": "近所の店で注文する"
   },
   "lessons": [
     {
       "number": 85,
       "title": {
-        "en": "Where are the keys?",
-        "zh-CN": "门钥匙去哪儿了",
-        "ja": "鍵を探す"
+        "en": "A table for three",
+        "zh-CN": "三个人等位",
+        "ja": "3人分の席を待つ"
       },
       "words": [
         {
-          "en": "key",
-          "zh-CN": "钥匙",
-          "ja": "鍵"
-        },
-        {
-          "en": "bag",
-          "zh-CN": "包",
-          "ja": "かばん"
-        }
-      ],
-      "phrase": {
-        "en": "have a look",
-        "zh-CN": "看一眼",
-        "ja": "ちょっと見る"
-      },
-      "dialogue": [
-        {
-          "en": "What's wrong?",
-          "zh-CN": "怎么了？",
-          "ja": "どうしたの？"
-        },
-        {
-          "en": "I can't find my key.",
-          "zh-CN": "找不到钥匙了。",
-          "ja": "鍵が見つからないの。"
-        },
-        {
-          "en": "Did you check your bag?",
-          "zh-CN": "看过包里了吗？",
-          "ja": "かばんは見た？"
-        },
-        {
-          "en": "Yes. It's not in my bag.",
-          "zh-CN": "看了，不在包里。",
-          "ja": "うん。かばんにはないよ。"
-        },
-        {
-          "en": "Have a look under the mail.",
-          "zh-CN": "看看信件下面。",
-          "ja": "郵便物の下を見てみて。"
-        },
-        {
-          "en": "I'll have a look. There it is!",
-          "zh-CN": "我看看。找到了！",
-          "ja": "見てみるね。あっ、あった！"
-        },
-        {
-          "en": "Where was it?",
-          "zh-CN": "在哪儿呢？",
-          "ja": "どこだった？"
-        },
-        {
-          "en": "Right under this letter.",
-          "zh-CN": "就在这封信下面。",
-          "ja": "この手紙の真下だよ。"
-        }
-      ],
-      "task": {
-        "prompt": {
-          "en": "What are you looking for by the door?",
-          "zh-CN": "你在门边找什么呢？",
-          "ja": "玄関で何を探してるの？"
-        },
-        "cue": {
-          "en": "Say you lost your bus card. Ask someone to check the table.",
-          "zh-CN": "说你的公交卡找不到了，请对方看看桌上。",
-          "ja": "バスカードが見つからないと伝えて、テーブルの上を見てもらいましょう。"
-        },
-        "model": {
-          "en": "I can't find my bus card. Could you have a look on the table?",
-          "zh-CN": "我找不到公交卡了，能帮我看看桌上吗？",
-          "ja": "バスカードが見当たらないの。テーブルの上を見てくれる？"
-        }
-      }
-    },
-    {
-      "number": 86,
-      "title": {
-        "en": "A phone at ten percent",
-        "zh-CN": "手机只剩一成电",
-        "ja": "スマホの充電が残り一割"
-      },
-      "words": [
-        {
-          "en": "phone",
-          "zh-CN": "手机",
-          "ja": "携帯電話"
-        },
-        {
-          "en": "charge",
-          "zh-CN": "充电",
-          "ja": "充電する"
-        }
-      ],
-      "phrase": {
-        "en": "plug it in",
-        "zh-CN": "插上电源",
-        "ja": "コンセントにつなぐ"
-      },
-      "dialogue": [
-        {
-          "en": "Why is your screen so dark?",
-          "zh-CN": "你的屏幕怎么这么暗？",
-          "ja": "画面がずいぶん暗いね。"
-        },
-        {
-          "en": "My phone is at ten percent.",
-          "zh-CN": "我的手机只剩百分之十的电了。",
-          "ja": "スマホの充電があと10パーセントなの。"
-        },
-        {
-          "en": "Can you charge it here?",
-          "zh-CN": "在这儿能充吗？",
-          "ja": "ここで充電できる？"
-        },
-        {
-          "en": "Yes. I'll plug it in now.",
-          "zh-CN": "能，我现在就插上。",
-          "ja": "うん。今つなぐね。"
-        },
-        {
-          "en": "We have to go soon.",
-          "zh-CN": "咱们很快就得走了。",
-          "ja": "もうすぐ出るよ。"
-        },
-        {
-          "en": "Can I charge it in the car?",
-          "zh-CN": "车里能充电吗？",
-          "ja": "車の中でも充電できる？"
-        },
-        {
-          "en": "Sure. There's a cable by your seat.",
-          "zh-CN": "能，你座位旁有根线。",
-          "ja": "うん。座席の横にケーブルがあるよ。"
-        },
-        {
-          "en": "Good. I need it for the map.",
-          "zh-CN": "太好了，我得用手机看地图。",
-          "ja": "よかった。地図を見るのに必要だから。"
-        }
-      ],
-      "task": {
-        "prompt": {
-          "en": "Do you need this cable before I pack it?",
-          "zh-CN": "我把线收起来之前你还要用吗？",
-          "ja": "このケーブル、しまう前に使う？"
-        },
-        "cue": {
-          "en": "Ask to borrow it for five minutes to charge your phone.",
-          "zh-CN": "借用五分钟，给手机充会儿电。",
-          "ja": "スマホを充電するため、5分だけ貸してもらいましょう。"
-        },
-        "model": {
-          "en": "Can I borrow it for five minutes? I need to charge my phone.",
-          "zh-CN": "能借我用五分钟吗？我得给手机充一下电。",
-          "ja": "5分だけ借りてもいい？スマホを充電したいの。"
-        }
-      }
-    },
-    {
-      "number": 87,
-      "title": {
-        "en": "Pack the school bag",
-        "zh-CN": "帮孩子整理书包",
-        "ja": "通学かばんの中身を確認する"
-      },
-      "words": [
-        {
-          "en": "book",
-          "zh-CN": "书",
-          "ja": "本"
-        },
-        {
-          "en": "bottle",
-          "zh-CN": "瓶子",
-          "ja": "ボトル"
-        }
-      ],
-      "phrase": {
-        "en": "don't forget",
-        "zh-CN": "别忘了",
-        "ja": "忘れないで"
-      },
-      "dialogue": [
-        {
-          "en": "Mum, do I have art today?",
-          "zh-CN": "妈妈，我今天有美术课吗？",
-          "ja": "お母さん、今日は図工がある？"
-        },
-        {
-          "en": "Yes. Do you have your art book?",
-          "zh-CN": "有的。美术书带了吗？",
-          "ja": "あるよ。図工の教科書は持った？"
-        },
-        {
-          "en": "It's in my bag. What else do I need?",
-          "zh-CN": "在书包里。还要带什么？",
-          "ja": "かばんに入れたよ。他に何が要る？"
-        },
-        {
-          "en": "Don't forget your water bottle.",
-          "zh-CN": "别忘了水杯。",
-          "ja": "水筒を忘れないでね。"
-        },
-        {
-          "en": "Can you fill it for me?",
-          "zh-CN": "能帮我装满水吗？",
-          "ja": "水を入れてくれる？"
-        },
-        {
-          "en": "Of course. Where's the lid?",
-          "zh-CN": "当然可以，盖子呢？",
-          "ja": "もちろん。ふたはどこ？"
-        },
-        {
-          "en": "It's here by the lunch box.",
-          "zh-CN": "在这儿，饭盒旁边。",
-          "ja": "ここ、お弁当箱の横だよ。"
-        },
-        {
-          "en": "Thanks. Now put the bottle in the side pocket.",
-          "zh-CN": "好，现在把水杯放到侧袋里吧。",
-          "ja": "ありがとう。じゃあ水筒を横のポケットに入れてね。"
-        }
-      ],
-      "task": {
-        "prompt": {
-          "en": "I've got my books. Can I go now?",
-          "zh-CN": "书都带齐了，现在能走了吗？",
-          "ja": "教科書は全部持ったよ。もう行っていい？"
-        },
-        "cue": {
-          "en": "Remind your child to take lunch and a bottle of water.",
-          "zh-CN": "提醒孩子带上午饭和一瓶水。",
-          "ja": "お昼ご飯と水を一本持っていくように伝えましょう。"
-        },
-        "model": {
-          "en": "Don't forget your lunch and a bottle of water.",
-          "zh-CN": "别忘了带午饭和一瓶水。",
-          "ja": "お昼ご飯と水を一本忘れないでね。"
-        }
-      }
-    },
-    {
-      "number": 88,
-      "title": {
-        "en": "One umbrella between us",
-        "zh-CN": "两个人一把伞",
-        "ja": "二人で傘を一本"
-      },
-      "words": [
-        {
-          "en": "rain",
-          "zh-CN": "下雨",
-          "ja": "雨が降る"
-        },
-        {
-          "en": "share",
-          "zh-CN": "共用",
-          "ja": "一緒に使う"
-        }
-      ],
-      "phrase": {
-        "en": "just in case",
-        "zh-CN": "以防万一",
-        "ja": "念のため"
-      },
-      "dialogue": [
-        {
-          "en": "It looks sunny. Do we need an umbrella?",
-          "zh-CN": "看着是晴天。用带伞吗？",
-          "ja": "晴れてるけど、傘は要る？"
-        },
-        {
-          "en": "It might rain this afternoon.",
-          "zh-CN": "下午可能会下雨。",
-          "ja": "午後は雨かもしれないよ。"
-        },
-        {
-          "en": "I left mine at the office.",
-          "zh-CN": "我的伞落在公司了。",
-          "ja": "私のは会社に置いてきちゃった。"
-        },
-        {
-          "en": "Let's take mine just in case.",
-          "zh-CN": "带上我的吧，以防万一。",
-          "ja": "念のため私のを持っていこう。"
-        },
-        {
-          "en": "Is it big enough for two?",
-          "zh-CN": "够两个人打吗？",
-          "ja": "二人で入れる大きさ？"
-        },
-        {
-          "en": "Yes, we can share it.",
-          "zh-CN": "够，咱俩可以共用。",
-          "ja": "うん、二人で入れるよ。"
-        },
-        {
-          "en": "What if I leave work first?",
-          "zh-CN": "我要是先下班呢？",
-          "ja": "私が先に仕事を終えたら？"
-        },
-        {
-          "en": "Then take the one at your office.",
-          "zh-CN": "那你就拿公司那把。",
-          "ja": "それなら会社にあるのを使ってね。"
-        }
-      ],
-      "task": {
-        "prompt": {
-          "en": "There's only one umbrella here. What if it rains on the way to the station?",
-          "zh-CN": "这里只有一把伞，去车站路上下雨怎么办？",
-          "ja": "傘が一本しかないよ。駅までに雨が降ったらどうする？"
-        },
-        "cue": {
-          "en": "Offer to share and suggest taking a spare bag for wet things.",
-          "zh-CN": "提议合打一把伞，再带个袋子装湿东西。",
-          "ja": "傘を一緒に使い、ぬれたもの用に袋も持っていこうと提案しましょう。"
-        },
-        "model": {
-          "en": "We can share the umbrella. Let's take a bag for wet things, too.",
-          "zh-CN": "咱俩可以共用这把伞。再带个袋子装湿东西吧。",
-          "ja": "一緒に傘に入れるよ。ぬれたものを入れる袋も持っていこう。"
-        }
-      }
-    },
-    {
-      "number": 89,
-      "title": {
-        "en": "Turn off the fan",
-        "zh-CN": "关风扇、锁好门",
-        "ja": "扇風機を止めて戸締まり"
-      },
-      "words": [
-        {
-          "en": "fan",
-          "zh-CN": "风扇",
-          "ja": "扇風機"
-        },
-        {
-          "en": "door",
-          "zh-CN": "门",
-          "ja": "ドア"
-        }
-      ],
-      "phrase": {
-        "en": "turn off",
-        "zh-CN": "关掉",
-        "ja": "電源を切る"
-      },
-      "dialogue": [
-        {
-          "en": "Are we the last ones out?",
-          "zh-CN": "咱们是最后出门的吗？",
-          "ja": "家を出るのは私たちが最後？"
-        },
-        {
-          "en": "Yes. Mum's already gone.",
-          "zh-CN": "对，妈已经走了。",
-          "ja": "うん。お母さんはもう出かけたよ。"
-        },
-        {
-          "en": "Can you hear that sound?",
-          "zh-CN": "你听见那个声音了吗？",
-          "ja": "あの音、聞こえる？"
-        },
-        {
-          "en": "Oh, I forgot to turn off the fan.",
-          "zh-CN": "哎呀，我忘关风扇了。",
-          "ja": "あ、扇風機を消し忘れた。"
-        },
-        {
-          "en": "I'll get it. Can you check the balcony?",
-          "zh-CN": "我去关。你看看阳台好吗？",
-          "ja": "私が消すよ。ベランダを見てくれる？"
-        },
-        {
-          "en": "The balcony door is closed.",
-          "zh-CN": "阳台门关好了。",
-          "ja": "ベランダの戸は閉まってるよ。"
-        },
-        {
-          "en": "All set?",
-          "zh-CN": "都好了？",
-          "ja": "準備できた？"
-        },
-        {
-          "en": "Yes. I'll lock the front door.",
-          "zh-CN": "好了，我来锁大门。",
-          "ja": "うん。玄関の鍵は私がかけるね。"
-        }
-      ],
-      "task": {
-        "prompt": {
-          "en": "I'm taking the bags down. Can you check the flat?",
-          "zh-CN": "我先把包拿下去，你能检查一下家里吗？",
-          "ja": "荷物を下に運ぶね。部屋を確認してくれる？"
-        },
-        "cue": {
-          "en": "Agree to turn off the lights and lock up.",
-          "zh-CN": "答应关灯并锁门。",
-          "ja": "電気を消して鍵をかけると答えましょう。"
-        },
-        "model": {
-          "en": "Sure. I'll turn off the lights and lock the door.",
-          "zh-CN": "行，我会关灯锁门。",
-          "ja": "うん。電気を消して鍵をかけるね。"
-        }
-      }
-    },
-    {
-      "number": 90,
-      "title": {
-        "en": "Meet at the other gate",
-        "zh-CN": "换个小区门口碰头",
-        "ja": "団地の別の門で待ち合わせ"
-      },
-      "words": [
-        {
-          "en": "gate",
-          "zh-CN": "大门",
-          "ja": "門"
+          "en": "people",
+          "zh-CN": "人",
+          "ja": "人"
         },
         {
           "en": "wait",
@@ -446,67 +26,487 @@
         }
       ],
       "phrase": {
-        "en": "wait for me",
-        "zh-CN": "等我一下",
-        "ja": "私を待って"
+        "en": "a table for",
+        "zh-CN": "要一张几人桌",
+        "ja": "〜人用の席"
       },
       "dialogue": [
         {
-          "en": "I'm downstairs. Are you coming?",
-          "zh-CN": "我到楼下了，你下来了吗？",
-          "ja": "下に着いたよ。もう来る？"
+          "en": "How many people are there in your party?",
+          "zh-CN": "请问几位？",
+          "ja": "何名様ですか？"
         },
         {
-          "en": "I left my work pass upstairs.",
-          "zh-CN": "工牌忘在楼上了。",
-          "ja": "社員証を上に忘れちゃった。"
+          "en": "Could we get a table for three?",
+          "zh-CN": "能给我们一张三人桌吗？",
+          "ja": "3人分の席をお願いできますか？"
         },
         {
-          "en": "Do you want me to come back up?",
-          "zh-CN": "要我再上来吗？",
-          "ja": "上に戻ろうか？"
+          "en": "We have two seats at the counter now.",
+          "zh-CN": "现在吧台有两个位子。",
+          "ja": "カウンターなら今2席あります。"
         },
         {
-          "en": "No, just wait for me at the gate.",
-          "zh-CN": "不用，在门口等我就好。",
-          "ja": "ううん、門で待ってて。"
+          "en": "We'd like to sit together.",
+          "zh-CN": "我们想坐一起。",
+          "ja": "一緒に座りたいです。"
         },
         {
-          "en": "The south gate by the fruit shop?",
-          "zh-CN": "水果店旁的南门？",
-          "ja": "果物屋のそばの南門？"
+          "en": "You'll need to wait about ten minutes.",
+          "zh-CN": "那要等十分钟左右。",
+          "ja": "それなら10分ほどお待ちください。"
         },
         {
-          "en": "Use the east gate today. It's closer to the bus.",
-          "zh-CN": "今天走东门吧，离公交站更近。",
-          "ja": "今日は東門にしよう。バス停に近いから。"
+          "en": "That's fine. Do we take a number?",
+          "zh-CN": "没问题。需要取号吗？",
+          "ja": "大丈夫です。番号札を取りますか？"
         },
         {
-          "en": "How soon can you get there?",
-          "zh-CN": "你多久能到？",
-          "ja": "どれくらいで来られる？"
+          "en": "Yes, you're number fifteen.",
+          "zh-CN": "是的，您是十五号。",
+          "ja": "はい、15番です。"
         },
         {
-          "en": "I'll be there in three minutes.",
-          "zh-CN": "我三分钟就到。",
-          "ja": "3分で着くよ。"
+          "en": "Thanks. We'll wait by the door.",
+          "zh-CN": "谢谢，我们在门边等。",
+          "ja": "ありがとう。ドアのそばで待ちます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I'm at the east gate. Shall I call a car now?",
-          "zh-CN": "我到东门了，现在叫车吗？",
-          "ja": "東門に着いたよ。今、車を呼ぼうか？"
+          "en": "Four seats just opened up outside. Would you like them?",
+          "zh-CN": "外面刚好空了四个座位，要坐吗？",
+          "ja": "外に4席空きました。いかがですか？"
         },
         "cue": {
-          "en": "Ask your friend to wait five minutes and meet you by the fruit shop instead.",
-          "zh-CN": "请朋友等五分钟，改在水果店旁边碰面。",
-          "ja": "5分待ってもらい、待ち合わせを果物屋のそばに変えましょう。"
+          "en": "Ask for four seats inside and say you can wait for fifteen minutes.",
+          "zh-CN": "想要室内四人位，说明可以等十五分钟。",
+          "ja": "店内の4人席を希望し、15分待てると伝えましょう。"
         },
         "model": {
-          "en": "Please wait five minutes. Can we meet by the fruit shop instead?",
-          "zh-CN": "请等五分钟。我们改在水果店旁边见好吗？",
-          "ja": "5分待ってくれる？代わりに果物屋のそばで会えるかな？"
+          "en": "We'd prefer a table for four inside. We can wait fifteen minutes.",
+          "zh-CN": "我们更想在里面坐四人桌，可以等十五分钟。",
+          "ja": "店内で4人分の席がいいです。15分なら待てます。"
+        }
+      }
+    },
+    {
+      "number": 86,
+      "title": {
+        "en": "Noodles with soup or without",
+        "zh-CN": "汤面还是干拌面",
+        "ja": "汁ありか汁なしか"
+      },
+      "words": [
+        {
+          "en": "soup",
+          "zh-CN": "汤",
+          "ja": "スープ"
+        },
+        {
+          "en": "dry",
+          "zh-CN": "干拌的",
+          "ja": "汁なしの"
+        }
+      ],
+      "phrase": {
+        "en": "on the side",
+        "zh-CN": "另放一旁",
+        "ja": "別添えで"
+      },
+      "dialogue": [
+        {
+          "en": "What would you like today?",
+          "zh-CN": "今天吃点什么？",
+          "ja": "今日は何にしますか？"
+        },
+        {
+          "en": "One bowl of beef noodles, please.",
+          "zh-CN": "来一碗牛肉面。",
+          "ja": "牛肉麺を1杯ください。"
+        },
+        {
+          "en": "In soup or dry?",
+          "zh-CN": "汤的还是干拌的？",
+          "ja": "汁ありですか、なしですか？"
+        },
+        {
+          "en": "Dry, with a little soup on the side.",
+          "zh-CN": "干拌的，另外给一点汤。",
+          "ja": "汁なしで、スープを少し別にください。"
+        },
+        {
+          "en": "Would you like some chili oil?",
+          "zh-CN": "要辣椒油吗？",
+          "ja": "ラー油はいかがですか？"
+        },
+        {
+          "en": "Yes, but just a few drops.",
+          "zh-CN": "要，滴几滴就好。",
+          "ja": "はい、数滴だけ。"
+        },
+        {
+          "en": "Anything else on top?",
+          "zh-CN": "还要加点什么吗？",
+          "ja": "ほかにのせますか？"
+        },
+        {
+          "en": "Some green onions would be great.",
+          "zh-CN": "加点葱花就好。",
+          "ja": "刻みねぎをお願いします。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Would you like me to pour the sauce over your chicken rice?",
+          "zh-CN": "要我把酱汁浇在鸡饭上吗？",
+          "ja": "チキンライスにソースをかけましょうか？"
+        },
+        "cue": {
+          "en": "Ask for the sauce separately because you are sharing with a child.",
+          "zh-CN": "因为要和孩子分着吃，请把酱汁单独放。",
+          "ja": "子どもと分けるのでソースを別にしてもらいましょう。"
+        },
+        "model": {
+          "en": "Could I have the sauce on the side? I'm sharing this with my child.",
+          "zh-CN": "酱汁能另放吗？我要和孩子一起吃。",
+          "ja": "ソースは別にお願いします。子どもと分けるので。"
+        }
+      }
+    },
+    {
+      "number": 87,
+      "title": {
+        "en": "A different set lunch",
+        "zh-CN": "午餐套餐能不能换菜",
+        "ja": "ランチの付け合わせを替える"
+      },
+      "words": [
+        {
+          "en": "menu",
+          "zh-CN": "菜单",
+          "ja": "メニュー"
+        },
+        {
+          "en": "chicken",
+          "zh-CN": "鸡肉",
+          "ja": "鶏肉"
+        }
+      ],
+      "phrase": {
+        "en": "instead of",
+        "zh-CN": "用来代替",
+        "ja": "〜の代わりに"
+      },
+      "dialogue": [
+        {
+          "en": "Have you seen our lunch menu?",
+          "zh-CN": "看过午餐菜单了吗？",
+          "ja": "ランチメニューはご覧になりましたか？"
+        },
+        {
+          "en": "Yes. What's in the chicken set?",
+          "zh-CN": "看过了。鸡肉套餐里有什么？",
+          "ja": "はい。チキンセットには何が付きますか？"
+        },
+        {
+          "en": "Rice, an egg and cabbage.",
+          "zh-CN": "米饭、一个鸡蛋和包菜。",
+          "ja": "ご飯と卵とキャベツです。"
+        },
+        {
+          "en": "Could I have beans instead of cabbage?",
+          "zh-CN": "能把包菜换成豆角吗？",
+          "ja": "キャベツの代わりにインゲンにできますか？"
+        },
+        {
+          "en": "That's two yuan extra.",
+          "zh-CN": "换的话加两块。",
+          "ja": "2元追加です。"
+        },
+        {
+          "en": "That's fine. Does it come with a drink?",
+          "zh-CN": "可以。套餐含饮料吗？",
+          "ja": "いいです。飲み物も付きますか？"
+        },
+        {
+          "en": "Yes, tea or soy milk.",
+          "zh-CN": "有，茶或者豆浆。",
+          "ja": "はい、お茶か豆乳です。"
+        },
+        {
+          "en": "Tea for me, please. No ice.",
+          "zh-CN": "我要茶，不加冰。",
+          "ja": "お茶を氷なしでお願いします。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We're out of rice today. Would you like noodles or bread with your fish?",
+          "zh-CN": "今天米饭卖完了。鱼配面还是面包？",
+          "ja": "今日はご飯が売り切れです。魚には麺とパンのどちらを付けますか？"
+        },
+        "cue": {
+          "en": "Choose noodles and check whether the price stays the same.",
+          "zh-CN": "选面条，确认价格是否不变。",
+          "ja": "麺を選び、値段が変わらないか確認しましょう。"
+        },
+        "model": {
+          "en": "I'll have noodles instead of rice. Is the price the same?",
+          "zh-CN": "那我把米饭换成面条，价格一样吗？",
+          "ja": "ご飯の代わりに麺をお願いします。値段は同じですか？"
+        }
+      }
+    },
+    {
+      "number": 88,
+      "title": {
+        "en": "Reading a dim sum slip",
+        "zh-CN": "看懂早茶点心单",
+        "ja": "飲茶の注文用紙を読む"
+      },
+      "words": [
+        {
+          "en": "mark",
+          "zh-CN": "做记号",
+          "ja": "印を付ける"
+        },
+        {
+          "en": "small",
+          "zh-CN": "小的",
+          "ja": "小さい"
+        }
+      ],
+      "phrase": {
+        "en": "how many come in",
+        "zh-CN": "一份有几个",
+        "ja": "一つにいくつ入る"
+      },
+      "dialogue": [
+        {
+          "en": "Have you ordered dim sum here before?",
+          "zh-CN": "你以前来这儿点过早茶吗？",
+          "ja": "ここで飲茶を注文したことはありますか？"
+        },
+        {
+          "en": "No. What do I do with this slip?",
+          "zh-CN": "没有。这张单怎么用？",
+          "ja": "初めてです。この紙はどう使いますか？"
+        },
+        {
+          "en": "Mark the boxes next to the dishes you want.",
+          "zh-CN": "想吃什么，就在旁边的方框里做记号。",
+          "ja": "食べたい品の横の欄に印を付けてください。"
+        },
+        {
+          "en": "How many come in a small basket of shrimp dumplings?",
+          "zh-CN": "虾饺一小笼有几个？",
+          "ja": "エビ餃子は小さいせいろにいくつ入っていますか？"
+        },
+        {
+          "en": "Three in each basket.",
+          "zh-CN": "每笼三个。",
+          "ja": "1つに3個です。"
+        },
+        {
+          "en": "There are six of us. Let's get two baskets.",
+          "zh-CN": "我们六个人，点两笼吧。",
+          "ja": "6人いるから、2せいろ頼もう。"
+        },
+        {
+          "en": "Anything sweet for later?",
+          "zh-CN": "再来点甜的吗？",
+          "ja": "後で甘いものもいかがですか？"
+        },
+        {
+          "en": "Let's share a plate of egg tarts.",
+          "zh-CN": "咱们再分一盘蛋挞吧。",
+          "ja": "エッグタルトを一皿、分けよう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The buns come in baskets of two. How many baskets do you need?",
+          "zh-CN": "包子一笼两个。要几笼？",
+          "ja": "肉まんは1せいろに2個です。いくつ注文しますか？"
+        },
+        "cue": {
+          "en": "Order enough for five people to have one each, and say how many will be left.",
+          "zh-CN": "五个人每人至少一个，点够笼数并说还剩几个。",
+          "ja": "5人が一つずつ食べられる数を注文し、いくつ余るか伝えましょう。"
+        },
+        "model": {
+          "en": "Three baskets, please. That's one each for five people, with one left over.",
+          "zh-CN": "来三笼吧，五人一人一个，还剩一个。",
+          "ja": "3せいろください。5人で一つずつ食べると一つ余ります。"
+        }
+      }
+    },
+    {
+      "number": 89,
+      "title": {
+        "en": "The dish we are waiting for",
+        "zh-CN": "催一下还没上的菜",
+        "ja": "まだ来ない料理を確認する"
+      },
+      "words": [
+        {
+          "en": "ordered",
+          "zh-CN": "点过",
+          "ja": "注文した"
+        },
+        {
+          "en": "long",
+          "zh-CN": "长时间",
+          "ja": "長い"
+        }
+      ],
+      "phrase": {
+        "en": "still waiting for",
+        "zh-CN": "还在等",
+        "ja": "まだ〜を待っている"
+      },
+      "dialogue": [
+        {
+          "en": "Is everything all right with your meal?",
+          "zh-CN": "这顿饭吃得还好吗？",
+          "ja": "お食事はいかがですか？"
+        },
+        {
+          "en": "The fish is great. We're still waiting for our vegetables.",
+          "zh-CN": "鱼很好吃。我们点的青菜还没上。",
+          "ja": "魚はおいしいです。野菜がまだ来ていません。"
+        },
+        {
+          "en": "Did you order the greens with garlic?",
+          "zh-CN": "您点的是蒜蓉青菜吗？",
+          "ja": "ニンニク炒めですか？"
+        },
+        {
+          "en": "Yes, we ordered them with the fish.",
+          "zh-CN": "对，跟鱼一起点的。",
+          "ja": "はい、魚と一緒に頼みました。"
+        },
+        {
+          "en": "I'll check with the kitchen.",
+          "zh-CN": "我去问问厨房。",
+          "ja": "厨房に聞いてきます。"
+        },
+        {
+          "en": "Thank you. How long will they take?",
+          "zh-CN": "谢谢。还要多久？",
+          "ja": "ありがとう。あとどれくらいかかりますか？"
+        },
+        {
+          "en": "About five minutes. Sorry for the wait.",
+          "zh-CN": "大概五分钟，久等了。",
+          "ja": "5分ほどです。お待たせしてすみません。"
+        },
+        {
+          "en": "No problem. Could we get some more tea while we wait?",
+          "zh-CN": "没关系。等菜的时候能再添点茶吗？",
+          "ja": "大丈夫です。待つ間にお茶をもう少しいただけますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The kitchen is closing. Can I bring you the bill?",
+          "zh-CN": "厨房快收工了，帮您结账好吗？",
+          "ja": "厨房がもうすぐ閉まります。お会計をお持ちしますか？"
+        },
+        "cue": {
+          "en": "Mention two bowls of soup you have not received and ask to check the order first.",
+          "zh-CN": "说两碗汤还没上，请先核对订单。",
+          "ja": "スープが2杯来ていないので、先に注文を確認してもらいましょう。"
+        },
+        "model": {
+          "en": "We're still waiting for two bowls of soup. Could you check our order first?",
+          "zh-CN": "我们还有两碗汤没上，能先核对订单吗？",
+          "ja": "スープがまだ2杯来ていません。先に注文の確認をお願いできますか？"
+        }
+      }
+    },
+    {
+      "number": 90,
+      "title": {
+        "en": "Packing up the rest",
+        "zh-CN": "剩菜怎么打包",
+        "ja": "残った料理を持ち帰る"
+      },
+      "words": [
+        {
+          "en": "pack",
+          "zh-CN": "打包",
+          "ja": "包む"
+        },
+        {
+          "en": "rest",
+          "zh-CN": "剩下的部分",
+          "ja": "残り"
+        }
+      ],
+      "phrase": {
+        "en": "pack this up",
+        "zh-CN": "把这个打包",
+        "ja": "これを包む"
+      },
+      "dialogue": [
+        {
+          "en": "Have you finished with these plates?",
+          "zh-CN": "这些盘子可以收了吗？",
+          "ja": "こちらのお皿はお下げしてもいいですか？"
+        },
+        {
+          "en": "Almost. Could you pack this up for us?",
+          "zh-CN": "差不多了。能把这份打包吗？",
+          "ja": "ほぼ終わりました。これを包んでもらえますか？"
+        },
+        {
+          "en": "The duck and the rest of the rice?",
+          "zh-CN": "鸭肉和剩下的米饭吗？",
+          "ja": "鴨肉と残りのご飯ですか？"
+        },
+        {
+          "en": "Just the duck. We'll finish the rice here.",
+          "zh-CN": "只打包鸭肉，米饭我们在这儿吃完。",
+          "ja": "鴨肉だけで。ご飯はここで食べ切ります。"
+        },
+        {
+          "en": "Would you like a box for the sauce too?",
+          "zh-CN": "酱汁也要个盒子装吗？",
+          "ja": "たれ用の容器も要りますか？"
+        },
+        {
+          "en": "Yes, a small one with a lid, please.",
+          "zh-CN": "要，麻烦给个有盖的小盒。",
+          "ja": "はい、ふた付きの小さいものをお願いします。"
+        },
+        {
+          "en": "There's a one-yuan charge for the boxes.",
+          "zh-CN": "餐盒一共收一块钱。",
+          "ja": "容器代は合計1元です。"
+        },
+        {
+          "en": "That's fine. Please add it to the bill.",
+          "zh-CN": "可以，算到账单里吧。",
+          "ja": "大丈夫です。お会計に入れてください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Shall I put the noodles and the soup in the same box?",
+          "zh-CN": "面和汤放同一个盒子里吗？",
+          "ja": "麺とスープは一緒に入れましょうか？"
+        },
+        "cue": {
+          "en": "Ask for separate containers and check how much they cost altogether.",
+          "zh-CN": "请分开打包，确认餐盒总共多少钱。",
+          "ja": "別々の容器にしてもらい、容器代の合計を確認しましょう。"
+        },
+        "model": {
+          "en": "Could you pack them separately? How much are the two containers together?",
+          "zh-CN": "能分开打包吗？两个餐盒一共多少钱？",
+          "ja": "別々に包んでいただけますか？容器は二つでいくらですか？"
         }
       }
     }

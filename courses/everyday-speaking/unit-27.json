@@ -1,512 +1,512 @@
 {
   "unit": 27,
   "title": {
-    "en": "Eating together with different needs",
-    "zh-CN": "一起吃饭，照顾不同需求",
-    "ja": "好みや食事の条件に合わせて食卓を囲む"
+    "en": "Living in an apartment complex",
+    "zh-CN": "小区物业、水电和网络",
+    "ja": "集合住宅の管理と生活インフラ"
   },
   "lessons": [
     {
       "number": 157,
       "title": {
-        "en": "Extra bowls to share a dish",
-        "zh-CN": "合菜多要几个小碗",
-        "ja": "取り分け用のおわんを頼む"
+        "en": "Getting a gate card",
+        "zh-CN": "办理门禁卡",
+        "ja": "入館カードを作る"
       },
       "words": [
         {
-          "en": "another",
-          "zh-CN": "再一个",
-          "ja": "もう一つ"
+          "en": "card",
+          "zh-CN": "卡片",
+          "ja": "カード"
         },
         {
-          "en": "spoon",
-          "zh-CN": "勺子",
-          "ja": "スプーン"
+          "en": "enter",
+          "zh-CN": "进入",
+          "ja": "入る"
         }
       ],
       "phrase": {
-        "en": "could we have",
-        "zh-CN": "可以给我们……吗",
-        "ja": "〜をいただけますか"
+        "en": "apply for",
+        "zh-CN": "申请",
+        "ja": "申し込む"
       },
       "dialogue": [
         {
-          "en": "Is everyone ready to eat?",
-          "zh-CN": "大家可以开吃了吗？",
-          "ja": "皆さん、もう召し上がれますか？"
+          "en": "Welcome to the management office. Have you just moved in?",
+          "zh-CN": "欢迎来物业服务中心，您刚搬来吗？",
+          "ja": "管理事務所へようこそ。引っ越してきたばかりですか？"
         },
         {
-          "en": "Almost. Could we have three small bowls?",
-          "zh-CN": "快好了。能给我们三个小碗吗？",
-          "ja": "もう少しです。小さいおわんを三ついただけますか？"
+          "en": "Yes, I'd like to apply for a gate card.",
+          "zh-CN": "对，我想办张门禁卡。",
+          "ja": "はい。入館カードを申し込みたいです。"
         },
         {
-          "en": "For the soup or the noodles?",
-          "zh-CN": "装汤还是装面？",
-          "ja": "スープ用ですか、麺用ですか？"
+          "en": "Do you own the flat or rent it?",
+          "zh-CN": "您是业主还是租户？",
+          "ja": "持ち家ですか、賃貸ですか？"
         },
         {
-          "en": "For the noodles. We're sharing a large bowl.",
-          "zh-CN": "装面，我们分着吃一大碗。",
-          "ja": "麺です。大きいのを分けて食べます。"
+          "en": "I rent it. What do I need to bring?",
+          "zh-CN": "我是租户，需要带什么？",
+          "ja": "賃貸です。何を持ってくればいいですか？"
         },
         {
-          "en": "I'll bring some chopsticks too.",
-          "zh-CN": "我再拿几双筷子。",
-          "ja": "箸も持ってきますね。"
+          "en": "For this building, we need to see your rental agreement.",
+          "zh-CN": "我们这栋楼需要看租房合同。",
+          "ja": "この建物では賃貸契約書を確認しています。"
         },
         {
-          "en": "Thanks. Could you bring another spoon as well?",
-          "zh-CN": "谢谢，能再给把勺子吗？",
-          "ja": "ありがとう。スプーンももう一本いただけますか？"
+          "en": "I have a copy here. Can I enter through either gate with the card?",
+          "zh-CN": "这儿有份合同。办好卡两个门都能进吗？",
+          "ja": "写しがあります。このカードでどちらの門からも入れますか？"
         },
         {
-          "en": "A small one for the child?",
-          "zh-CN": "给孩子的小勺吗？",
-          "ja": "お子さん用の小さいものですか？"
+          "en": "Yes, but the side gate closes at ten.",
+          "zh-CN": "能，不过侧门十点关。",
+          "ja": "はい。ただし通用門は10時に閉まります。"
         },
         {
-          "en": "A big one, please, for serving the soup.",
-          "zh-CN": "麻烦拿大的，舀汤用。",
-          "ja": "スープを取り分けるので大きいものをお願いします。"
+          "en": "So after ten I use the main gate, right?",
+          "zh-CN": "那十点后走正门对吗？",
+          "ja": "では10時以降は正門ですね？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I've brought two bowls. Is that all you need for the children?",
-          "zh-CN": "我拿了两个碗，孩子们还需要什么吗？",
-          "ja": "おわんを二つお持ちしました。お子さんにはこれで十分ですか？"
+          "en": "My housemate works late. Can we share a card or get two?",
+          "zh-CN": "室友下班晚。我们共用一张卡还是能办两张？",
+          "ja": "同居人の帰りが遅いんです。カードは共用ですか、2枚作れますか？"
         },
         "cue": {
-          "en": "Thank the server and ask for two small spoons instead of chopsticks.",
-          "zh-CN": "谢谢服务员，提出用两把小勺替代筷子。",
-          "ja": "お礼を言い、箸の代わりに小さいスプーンを2本頼みましょう。"
+          "en": "Ask the office about a second card and entry after ten.",
+          "zh-CN": "替室友询问第二张卡和十点后的入口。",
+          "ja": "同居人用の2枚目のカードと10時以降の入口を事務所に確認しましょう。"
         },
         "model": {
-          "en": "Thank you. Could we have two small spoons instead of chopsticks?",
-          "zh-CN": "谢谢。可以把筷子换成两把小勺吗？",
-          "ja": "ありがとう。箸の代わりに小さいスプーンを2本いただけますか？"
+          "en": "Can my housemate apply for a second card? Which gate should she use after ten?",
+          "zh-CN": "室友能再办一张卡吗？她十点以后应该走哪个门？",
+          "ja": "同居人はもう1枚申請できますか。10時以降はどの門を使えばいいですか？"
         }
       }
     },
     {
       "number": 158,
       "title": {
-        "en": "Two levels of spice",
-        "zh-CN": "一桌人吃辣程度不同",
-        "ja": "辛さの好みが違うとき"
+        "en": "A visitor at the security desk",
+        "zh-CN": "跟门岗确认访客到访",
+        "ja": "入口で来客の到着を確認する"
       },
       "words": [
         {
-          "en": "mild",
-          "zh-CN": "不太辣的",
-          "ja": "辛さ控えめの"
+          "en": "visit",
+          "zh-CN": "拜访",
+          "ja": "訪問する"
         },
         {
-          "en": "separate",
-          "zh-CN": "单独的",
-          "ja": "別の"
+          "en": "downstairs",
+          "zh-CN": "楼下",
+          "ja": "階下"
         }
       ],
       "phrase": {
-        "en": "keep it mild",
-        "zh-CN": "做得清淡少辣",
-        "ja": "辛さを抑える"
+        "en": "on my way down",
+        "zh-CN": "我正下楼",
+        "ja": "今下りるところ"
       },
       "dialogue": [
         {
-          "en": "Would you like the hot pot spicy?",
-          "zh-CN": "火锅要辣的吗？",
-          "ja": "火鍋は辛くしますか？"
+          "en": "This is the front gate. Are you expecting a visitor?",
+          "zh-CN": "这里是小区门岗。您有访客要来吗？",
+          "ja": "正門の受付です。お客様の予定はありますか？"
         },
         {
-          "en": "Two of us like it hot, but the others don't.",
-          "zh-CN": "有两位爱吃辣，其他人不吃。",
-          "ja": "二人は辛いのが好きですが、他の人は苦手です。"
+          "en": "Yes, my aunt is coming to visit.",
+          "zh-CN": "有，我阿姨要来。",
+          "ja": "はい、おばが訪ねてきます。"
         },
         {
-          "en": "We can do a split pot with two broths.",
-          "zh-CN": "可以做两种锅底的鸳鸯锅。",
-          "ja": "仕切り鍋でスープを2種類にできますよ。"
+          "en": "She's here now. Does she know the way?",
+          "zh-CN": "她已经到了，认识路吗？",
+          "ja": "今いらっしゃいます。道はご存じですか？"
         },
         {
-          "en": "Great. Can we have a separate side with no chili at all?",
-          "zh-CN": "好啊，其中一边能完全不放辣椒吗？",
-          "ja": "いいですね。片方は唐辛子を一切入れずにできますか？"
+          "en": "It's her first time here. I'll meet her downstairs.",
+          "zh-CN": "她第一次来，我下楼去接她。",
+          "ja": "初めてなので下まで迎えに行きます。"
         },
         {
-          "en": "Yes. Mushroom or tomato?",
-          "zh-CN": "可以，菌汤还是番茄？",
-          "ja": "はい。きのことトマト、どちらにしますか？"
+          "en": "She has a suitcase. Shall she wait inside the gate?",
+          "zh-CN": "她带着行李箱，要在门内等吗？",
+          "ja": "スーツケースをお持ちです。門の中でお待ちいただきますか？"
         },
         {
-          "en": "Tomato, please. How hot is the spicy side?",
-          "zh-CN": "番茄吧。辣的那边有多辣？",
-          "ja": "トマトで。辛いほうはどれくらい辛いですか？"
+          "en": "Could she sit by the front desk?",
+          "zh-CN": "能请她坐在前台旁边吗？",
+          "ja": "受付のそばに座ってもらえますか？"
         },
         {
-          "en": "We usually put in quite a lot of chili.",
-          "zh-CN": "通常会放不少辣椒。",
-          "ja": "普段はかなり唐辛子を入れます。"
+          "en": "Certainly. How long will you be?",
+          "zh-CN": "可以，您多久到？",
+          "ja": "もちろんです。どのくらいで来られますか？"
         },
         {
-          "en": "Could you keep it mild? We can add more at the table.",
-          "zh-CN": "能做成微辣吗？我们可以自己再加。",
-          "ja": "辛さは控えめにできますか。後で自分たちで足せますから。"
+          "en": "I'm on my way down. Give me three minutes.",
+          "zh-CN": "我正在下楼，三分钟就到。",
+          "ja": "今下りるところです。3分ほどで着きます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "We only have one kind of soup left, but we can adjust the heat. What would you like?",
-          "zh-CN": "只剩一种汤底，不过辣度能调。您想怎么做？",
-          "ja": "スープは1種類だけですが辛さは変えられます。どうしますか？"
+          "en": "Your aunt is waiting by the side gate now. Shall I send her to your building?",
+          "zh-CN": "您阿姨现在在侧门等。要让她自己去您那栋楼吗？",
+          "ja": "おばさまは通用門でお待ちです。お住まいの棟までご案内しましょうか？"
         },
         "cue": {
-          "en": "Ask for a plain broth for everyone and a separate bowl of chili.",
-          "zh-CN": "全桌要不辣的汤底，辣椒另装一碗。",
-          "ja": "全員分のスープは辛くせず、唐辛子を別のおわんで頼みましょう。"
+          "en": "Ask her to stay where she is and give a new meeting time.",
+          "zh-CN": "请她在原地等，给出新的碰面时间。",
+          "ja": "その場で待ってもらい、何分で着くか伝えましょう。"
         },
         "model": {
-          "en": "Please make the soup without chili and bring us a separate bowl of chili.",
-          "zh-CN": "汤底请别放辣椒，再给我们单独上一碗辣椒。",
-          "ja": "スープには唐辛子を入れず、別のおわんで唐辛子をください。"
+          "en": "Please ask her to wait at the side gate. I'll meet her there in five minutes.",
+          "zh-CN": "请她在侧门等，我五分钟后到那儿接她。",
+          "ja": "通用門で待つよう伝えてください。5分で迎えに行きます。"
         }
       }
     },
     {
       "number": 159,
       "title": {
-        "en": "Does the soup contain meat?",
-        "zh-CN": "素食者问清汤底",
-        "ja": "菜食の人がスープの材料を確かめる"
+        "en": "A notice about the water supply",
+        "zh-CN": "看懂小区停水通知",
+        "ja": "断水のお知らせを読む"
       },
       "words": [
         {
-          "en": "made",
-          "zh-CN": "制成的",
-          "ja": "作られた"
+          "en": "supply",
+          "zh-CN": "供应",
+          "ja": "供給"
         },
         {
-          "en": "vegetables",
-          "zh-CN": "蔬菜",
-          "ja": "野菜"
+          "en": "until",
+          "zh-CN": "直到",
+          "ja": "〜まで"
         }
       ],
       "phrase": {
-        "en": "is it made with",
-        "zh-CN": "它是用……做的吗",
-        "ja": "〜を使って作っていますか"
+        "en": "back on",
+        "zh-CN": "恢复供应",
+        "ja": "再開して"
       },
       "dialogue": [
         {
-          "en": "What would you like to know about the soup?",
-          "zh-CN": "您想问这道汤什么问题？",
-          "ja": "スープについて何をお知りになりたいですか？"
+          "en": "Have you read the notice in the lift?",
+          "zh-CN": "你看了电梯里的通知吗？",
+          "ja": "エレベーターの掲示を読んだ？"
         },
         {
-          "en": "Is it made with just vegetables?",
-          "zh-CN": "它是只用蔬菜煮的吗？",
-          "ja": "野菜だけで作っていますか？"
+          "en": "Is it about the water supply?",
+          "zh-CN": "是说供水的吗？",
+          "ja": "水道のこと？"
         },
         {
-          "en": "There are no pieces of meat in it.",
-          "zh-CN": "里面没有肉块。",
-          "ja": "肉のかたまりは入っていません。"
+          "en": "Yes, they're working on the pipes tomorrow.",
+          "zh-CN": "对，明天要修水管。",
+          "ja": "うん。明日、配管の工事をするんだって。"
         },
         {
-          "en": "What about the stock? Is it made with chicken?",
-          "zh-CN": "那汤底呢？用鸡肉熬的吗？",
-          "ja": "だしはどうですか。鶏肉を使っていますか？"
+          "en": "Will the water be off all day?",
+          "zh-CN": "要停一整天水吗？",
+          "ja": "一日中断水なの？"
         },
         {
-          "en": "Let me ask. Yes, it's chicken stock.",
-          "zh-CN": "我问一下。对，是鸡汤底。",
-          "ja": "確認します。はい、鶏がらスープです。"
+          "en": "Only from nine in the morning until two.",
+          "zh-CN": "只停早上九点到下午两点。",
+          "ja": "朝9時から午後2時までだよ。"
         },
         {
-          "en": "I don't eat meat or fish. Is there another option?",
-          "zh-CN": "我不吃肉和鱼，有别的选择吗？",
-          "ja": "肉と魚を食べないんです。他に選べるものはありますか？"
+          "en": "So it won't be back on until two?",
+          "zh-CN": "也就是说两点才恢复供水？",
+          "ja": "つまり2時まで水は出ないの？"
         },
         {
-          "en": "We can make plain noodles with vegetables and sesame oil.",
-          "zh-CN": "可以做蔬菜麻油拌面。",
-          "ja": "野菜とごま油の和え麺ならできます。"
+          "en": "That's what it says for our building.",
+          "zh-CN": "咱们这栋楼的通知是这么写的。",
+          "ja": "うちの棟はそう書いてあるよ。"
         },
         {
-          "en": "That sounds good. Please leave out the stock.",
-          "zh-CN": "听起来不错，请别加汤底。",
-          "ja": "それがいいです。だしは入れないでください。"
+          "en": "I'd better do the washing tonight, then.",
+          "zh-CN": "那我最好今晚就把衣服洗了。",
+          "ja": "それなら今夜のうちに洗濯しておくよ。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Our tofu comes with a sauce. Is that all right?",
-          "zh-CN": "豆腐会淋酱汁，可以吗？",
-          "ja": "豆腐にはたれがかかりますが、よろしいですか？"
+          "en": "The notice has changed. Water will be off from one to five instead. Can I wash clothes at noon?",
+          "zh-CN": "通知改了，停水时间变成一点到五点。我中午能洗衣服吗？",
+          "ja": "掲示が変わって断水は1時から5時になったよ。正午に洗濯できるかな？"
         },
         "cue": {
-          "en": "Ask whether the sauce contains fish and request plain tofu if it does.",
-          "zh-CN": "问酱汁有没有鱼，如果有就要不加酱的豆腐。",
-          "ja": "たれに魚が使われているか聞き、入っていたら豆腐だけで頼みましょう。"
+          "en": "Give the new hours and suggest waiting until the supply returns.",
+          "zh-CN": "说清新时段，建议等恢复供水后再洗。",
+          "ja": "新しい断水時間を伝えて、水が出るまで待とうと提案しましょう。"
         },
         "model": {
-          "en": "Is the sauce made with fish? If it is, I'd like the tofu without it.",
-          "zh-CN": "酱汁是用鱼做的吗？如果是的话，豆腐请别放酱汁。",
-          "ja": "たれに魚は使っていますか。使っていたら、たれなしでお願いします。"
+          "en": "The water will be off from one to five. Let's wait until it's back on.",
+          "zh-CN": "一点到五点停水，等来水了再洗吧。",
+          "ja": "1時から5時まで断水だよ。水が出るようになってからにしよう。"
         }
       }
     },
     {
       "number": 160,
       "title": {
-        "en": "Choosing a halal restaurant together",
-        "zh-CN": "和朋友一起找清真餐厅",
-        "ja": "友人とハラールの店を選ぶ"
+        "en": "A higher electricity bill",
+        "zh-CN": "电费怎么比上月高",
+        "ja": "電気代が上がった理由を確かめる"
       },
       "words": [
         {
-          "en": "place",
-          "zh-CN": "地方、店",
-          "ja": "場所、店"
+          "en": "bill",
+          "zh-CN": "账单",
+          "ja": "請求書"
         },
         {
-          "en": "choose",
-          "zh-CN": "选择",
-          "ja": "選ぶ"
+          "en": "higher",
+          "zh-CN": "更高的",
+          "ja": "高くなった"
         }
       ],
       "phrase": {
-        "en": "what works for you",
-        "zh-CN": "怎样才适合你",
-        "ja": "あなたの都合や希望に合うのは何か"
+        "en": "compared with",
+        "zh-CN": "与……相比",
+        "ja": "〜と比べて"
       },
       "dialogue": [
         {
-          "en": "Where shall we have lunch in Kuala Lumpur?",
-          "zh-CN": "咱们在吉隆坡去哪儿吃午饭？",
-          "ja": "クアラルンプールでお昼はどこにしようか？"
+          "en": "You called about your electricity bill. What seems unusual?",
+          "zh-CN": "您来电咨询电费账单。哪里不太对？",
+          "ja": "電気料金のお問い合わせですね。何か気になる点がありますか？"
         },
         {
-          "en": "I'd like to choose a place we can all enjoy. What works for you?",
-          "zh-CN": "我想选一家大家都能吃的店。你有什么要求？",
-          "ja": "みんなで楽しめるお店にしたいな。どんなお店なら大丈夫？"
+          "en": "The bill is much higher compared with last month.",
+          "zh-CN": "和上个月比，账单金额高多了。",
+          "ja": "先月と比べて電気代がずっと高いんです。"
         },
         {
-          "en": "I'd prefer a place with halal certification.",
-          "zh-CN": "我希望去有清真认证的餐厅。",
-          "ja": "ハラール認証のあるお店がいいな。"
+          "en": "Can you see the dates at the top?",
+          "zh-CN": "您看到上面的日期了吗？",
+          "ja": "上のほうの日付が見えますか？"
         },
         {
-          "en": "Do you have a favorite near here?",
-          "zh-CN": "你在附近有喜欢的店吗？",
-          "ja": "この近くにお気に入りのお店はある？"
+          "en": "Yes. Does this cover more than one month?",
+          "zh-CN": "看到了，这张账单不止一个月吗？",
+          "ja": "はい。これは1か月分以上ですか？"
         },
         {
-          "en": "Yes, there's a noodle place near the mosque.",
-          "zh-CN": "有，清真寺附近有家面馆。",
-          "ja": "うん、モスクの近くに麺のお店があるよ。"
+          "en": "It covers six weeks. The last bill was for four.",
+          "zh-CN": "这次算了六周，上次是四周。",
+          "ja": "今回は6週間分です。前回は4週間でした。"
         },
         {
-          "en": "Let's go there. Can you show me the way?",
-          "zh-CN": "就去那儿吧，能带我去吗？",
-          "ja": "そこにしよう。道を教えてくれる？"
+          "en": "That explains part of it. Has the price per unit changed?",
+          "zh-CN": "这样就说得通一些了。电费单价有变化吗？",
+          "ja": "一部はそれで分かりました。電気の単価は変わりましたか？"
         },
         {
-          "en": "Sure. Do you mind a ten-minute walk?",
-          "zh-CN": "行，要走十分钟，介意吗？",
-          "ja": "うん。10分歩くけど大丈夫？"
+          "en": "No, you can compare the rates on the second page.",
+          "zh-CN": "没有，可以对照第二页的单价。",
+          "ja": "いいえ。2ページ目で料金を比べられます。"
         },
         {
-          "en": "Not at all. We have plenty of time.",
-          "zh-CN": "没事，时间很充裕。",
-          "ja": "もちろん。時間はたっぷりあるよ。"
+          "en": "I see them now. I'll check our weekly use instead.",
+          "zh-CN": "看到了。那我按每周用量来对比吧。",
+          "ja": "分かりました。週ごとの使用量を比べてみます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "That noodle place is closed today. Shall we just go to the nearest cafe?",
-          "zh-CN": "那家面馆今天没开。咱们直接去最近的咖啡馆吗？",
-          "ja": "麺のお店は今日休みだね。一番近いカフェにしようか？"
+          "en": "Both bills cover four weeks this time. What else do you want to check?",
+          "zh-CN": "这次两张账单都是四周。还想查什么？",
+          "ja": "今回はどちらも4週間分です。他に何を確認しますか？"
         },
         "cue": {
-          "en": "Suggest checking for halal certification first and let your friend choose.",
-          "zh-CN": "建议先确认清真认证，再让朋友选合适的店。",
-          "ja": "まずハラール認証を確認し、友人に合う店を選んでもらいましょう。"
+          "en": "Ask whether the rate changed and where to compare electricity use.",
+          "zh-CN": "询问单价有无变化，以及在哪里对比用电量。",
+          "ja": "単価の変更と、使用量を比較できる場所を聞きましょう。"
         },
         "model": {
-          "en": "Let's check whether the cafe is halal-certified first. You can choose a place you're comfortable with.",
-          "zh-CN": "先问问咖啡馆有没有清真认证吧。挑一家你放心的店就好。",
-          "ja": "まずカフェにハラール認証があるか確認しよう。安心できるお店を選んでね。"
+          "en": "Has the rate changed? Where can I compare our electricity use for the two months?",
+          "zh-CN": "单价变了吗？在哪儿能比较这两个月的用电量？",
+          "ja": "単価は変わりましたか。2か月分の使用量はどこで比べられますか？"
         }
       }
     },
     {
       "number": 161,
       "title": {
-        "en": "Checking ingredients before ordering",
-        "zh-CN": "点餐前说明过敏情况",
-        "ja": "注文前にアレルギーを伝える"
+        "en": "An internet installation window",
+        "zh-CN": "约宽带上门安装",
+        "ja": "ネット回線の工事を予約する"
       },
       "words": [
         {
-          "en": "contain",
-          "zh-CN": "含有",
-          "ja": "含む"
+          "en": "install",
+          "zh-CN": "安装",
+          "ja": "設置する"
         },
         {
-          "en": "sure",
-          "zh-CN": "确定的",
-          "ja": "確かな"
+          "en": "service",
+          "zh-CN": "服务",
+          "ja": "サービス"
         }
       ],
       "phrase": {
-        "en": "could you check with",
-        "zh-CN": "能否向……确认",
-        "ja": "〜に確認していただけますか"
+        "en": "set up",
+        "zh-CN": "安装配置好",
+        "ja": "使えるように設定する"
       },
       "dialogue": [
         {
-          "en": "Would you like to try the cold noodles?",
-          "zh-CN": "想试试凉面吗？",
-          "ja": "冷たい麺はいかがですか？"
+          "en": "When would you like us to install your internet service?",
+          "zh-CN": "您希望我们什么时候上门装宽带？",
+          "ja": "インターネットの開通工事はいつがよろしいですか？"
         },
         {
-          "en": "I have a peanut allergy. Does the sauce contain peanuts?",
-          "zh-CN": "我对花生过敏。这个酱汁含花生吗？",
-          "ja": "ピーナッツアレルギーがあります。たれにピーナッツは入っていますか？"
+          "en": "Can you set up the connection before Friday?",
+          "zh-CN": "周五前能装好吗？",
+          "ja": "金曜までに接続できるようにしてもらえますか？"
         },
         {
-          "en": "I don't think so, but I'm not sure.",
-          "zh-CN": "我觉得没有，但不确定。",
-          "ja": "入っていないと思いますが、確かではありません。"
+          "en": "We have a slot on Thursday from two to four.",
+          "zh-CN": "周四两点到四点有空。",
+          "ja": "木曜の2時から4時に空きがあります。"
         },
         {
-          "en": "Could you check with the cook, please?",
-          "zh-CN": "可以帮我问问厨师吗？",
-          "ja": "調理担当の方に確認していただけますか？"
+          "en": "Will someone need to be home while you install it?",
+          "zh-CN": "安装时家里需要留人吗？",
+          "ja": "設置中は誰か家にいる必要がありますか？"
         },
         {
-          "en": "The cook says the sauce contains peanut oil.",
-          "zh-CN": "厨师说酱汁里有花生油。",
-          "ja": "たれにピーナッツ油を使っているそうです。"
+          "en": "Yes, someone needs to show us where to put the equipment.",
+          "zh-CN": "要，需要有人告诉我们设备放哪儿。",
+          "ja": "はい、機器を置く場所を教えていただくためです。"
         },
         {
-          "en": "Thanks for checking. I won't have the noodles.",
-          "zh-CN": "谢谢你帮忙确认。那我不要这份面了。",
-          "ja": "確認してくださってありがとう。その麺はやめておきます。"
+          "en": "My brother can be there. Is the first visit part of the service?",
+          "zh-CN": "我弟弟能在家。第一次上门包含在服务里吗？",
+          "ja": "弟が立ち会えます。初回の訪問はサービスに含まれていますか？"
         },
         {
-          "en": "Would you like to look at the other dishes?",
-          "zh-CN": "想看看其他菜吗？",
-          "ja": "他の料理もご覧になりますか？"
+          "en": "Yes. We'll call half an hour before we arrive.",
+          "zh-CN": "包含，我们会提前半小时打电话。",
+          "ja": "はい。到着の30分前に電話します。"
         },
         {
-          "en": "Yes. I'd like to be sure about the ingredients first.",
-          "zh-CN": "好的，我想先确认清楚配料。",
-          "ja": "はい。まず材料をきちんと確認したいです。"
+          "en": "Please call my brother directly. I'll be in a meeting.",
+          "zh-CN": "请直接打给我弟弟，那会儿我在开会。",
+          "ja": "弟に直接電話してください。私は会議中なので。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "We don't have the ingredient list for this dressing. Shall I bring it anyway?",
-          "zh-CN": "我们没有这种调味汁的配料表。要照常上吗？",
-          "ja": "このドレッシングの原材料表がありません。それでもお持ちしますか？"
+          "en": "We can come Thursday at noon instead. Will your brother still be there?",
+          "zh-CN": "可以改到周四中午。你弟弟那时在吗？",
+          "ja": "木曜の正午にも伺えます。その時間も弟さんはいらっしゃいますか？"
         },
         "cue": {
-          "en": "Decline the dressing and explain that you need to check for peanuts.",
-          "zh-CN": "谢绝调味汁，说明你需要确认有没有花生。",
-          "ja": "ドレッシングを断り、ピーナッツの有無を確認したいと伝えましょう。"
+          "en": "Decline noon, keep the afternoon slot and repeat the request for a call.",
+          "zh-CN": "说明中午不行，保留下午的时段，重申提前来电的要求。",
+          "ja": "正午は断り、午後の枠をそのままにして、事前の電話を再度頼みましょう。"
         },
         "model": {
-          "en": "No, thank you. I need to know whether it contains peanuts before I order it.",
-          "zh-CN": "不用了，谢谢。点之前我得知道它是不是含花生。",
-          "ja": "いいえ、結構です。注文の前にピーナッツが入っているか確認したいです。"
+          "en": "No one will be home at noon. Let's keep two to four and please call my brother thirty minutes ahead.",
+          "zh-CN": "中午没人。还是两点到四点，请提前三十分钟打给我弟弟。",
+          "ja": "正午は留守です。2時から4時のままで、30分前に弟に電話してください。"
         }
       }
     },
     {
       "number": 162,
       "title": {
-        "en": "Ordering for a mixed group",
-        "zh-CN": "给不同口味的一桌人点菜",
-        "ja": "好みの違うグループの注文をまとめる"
+        "en": "When the whole building loses internet",
+        "zh-CN": "网络中断先核对影响范围",
+        "ja": "ネット障害の範囲を確かめる"
       },
       "words": [
         {
-          "en": "agree",
-          "zh-CN": "同意",
-          "ja": "賛成する"
+          "en": "connect",
+          "zh-CN": "连接",
+          "ja": "接続する"
         },
         {
-          "en": "check",
-          "zh-CN": "确认",
-          "ja": "確認する"
+          "en": "problem",
+          "zh-CN": "问题",
+          "ja": "問題"
         }
       ],
       "phrase": {
-        "en": "just to check",
-        "zh-CN": "再确认一下",
-        "ja": "念のため確認すると"
+        "en": "get back to me",
+        "zh-CN": "再联系我",
+        "ja": "折り返し連絡する"
       },
       "dialogue": [
         {
-          "en": "There are six of us. Does everyone want the set menu?",
-          "zh-CN": "我们六个人，都想点套餐吗？",
-          "ja": "6人だけど、みんなセットにする？"
+          "en": "Is the problem only on your laptop?",
+          "zh-CN": "只有笔记本电脑有问题吗？",
+          "ja": "問題があるのはノートパソコンだけですか？"
         },
         {
-          "en": "Let's check what's in it first.",
-          "zh-CN": "先看看套餐里有什么。",
-          "ja": "まず内容を確認しよう。"
+          "en": "No, none of our phones can connect either.",
+          "zh-CN": "不是，家里的手机也都连不上。",
+          "ja": "いいえ、家のスマホも全部つながりません。"
         },
         {
-          "en": "It has fish, chicken, spicy beans and soup.",
-          "zh-CN": "有鱼、鸡肉、辣豆角和汤。",
-          "ja": "魚、鶏肉、辛い豆料理、それにスープだよ。"
+          "en": "When did you first notice the problem?",
+          "zh-CN": "您最早什么时候发现问题的？",
+          "ja": "最初に気づいたのはいつですか？"
         },
         {
-          "en": "Two people don't eat meat or fish. Can we change a dish?",
-          "zh-CN": "有两位不吃肉和鱼，能换道菜吗？",
-          "ja": "二人は肉も魚も食べないよ。一品替えられるかな？"
+          "en": "At nine this morning. Our neighbors lost service too.",
+          "zh-CN": "今天早上九点。邻居家也断网了。",
+          "ja": "今朝9時です。隣の家も使えなくなりました。"
         },
         {
-          "en": "We can replace the fish with tofu and leave the chili out of the beans.",
-          "zh-CN": "可以把鱼换成豆腐，豆角不放辣。",
-          "ja": "魚を豆腐に替えて、豆は唐辛子抜きにできます。"
+          "en": "We're working on a fault in your building.",
+          "zh-CN": "我们正在处理您这栋楼的故障。",
+          "ja": "お住まいの建物で不具合を修理中です。"
         },
         {
-          "en": "I agree. Could we also get some plain rice for everyone?",
-          "zh-CN": "我赞成。能再给每人加一份白饭吗？",
-          "ja": "賛成です。全員分の白いご飯も頼めますか？"
+          "en": "Could you get back to me when you know how long it'll take?",
+          "zh-CN": "确定需要多久后，能联系我一下吗？",
+          "ja": "どのくらいかかるか分かったら連絡してもらえますか？"
         },
         {
-          "en": "Of course. Shall I put the order through?",
-          "zh-CN": "当然。可以下单了吗？",
-          "ja": "はい。注文を通してよろしいですか？"
+          "en": "Yes. Would you prefer a call or a text?",
+          "zh-CN": "可以，您希望接电话还是收短信？",
+          "ja": "はい。電話とメッセージのどちらがよろしいですか？"
         },
         {
-          "en": "Just to check, that's tofu instead of fish, mild beans and six bowls of rice, right?",
-          "zh-CN": "再确认一下，鱼换豆腐，豆角不辣，米饭六碗，对吗？",
-          "ja": "念のため、魚の代わりに豆腐、辛くない豆料理、ご飯六つですね？"
+          "en": "A text, please. I need to decide where to work this afternoon.",
+          "zh-CN": "请发短信。我得决定下午在哪儿工作。",
+          "ja": "メッセージでお願いします。午後の仕事場所を決めたいので。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The kitchen has run out of tofu. We can offer eggs or mushrooms. One guest doesn't eat eggs. What should I put down?",
-          "zh-CN": "豆腐没了，可以换鸡蛋或蘑菇。一位客人不吃鸡蛋，怎么下单？",
-          "ja": "豆腐が売り切れで、卵かきのこに替えられます。お一人は卵を食べません。どうしますか？"
+          "en": "Your neighbors are back online. Is everything working for you now?",
+          "zh-CN": "邻居的网络已经恢复，您这边都正常了吗？",
+          "ja": "ご近所の回線は復旧しました。そちらもすべて使えますか？"
         },
         "cue": {
-          "en": "Choose a replacement and reconfirm the chili and rice requests.",
-          "zh-CN": "选替代菜，再确认豆角不放辣和米饭数量。",
-          "ja": "代わりの料理を選び、唐辛子とご飯の数も再確認しましょう。"
+          "en": "Explain that the phone works but the laptop still cannot connect, and ask for the next step.",
+          "zh-CN": "说明手机已能上网，电脑仍连不上，问接下来怎么办。",
+          "ja": "スマホはつながったがパソコンはまだだと伝え、次に何をすればいいか聞きましょう。"
         },
         "model": {
-          "en": "We'll have the mushrooms. Please keep the beans free of chili and bring six bowls of rice.",
-          "zh-CN": "换蘑菇吧。豆角还是不放辣，再来六碗米饭。",
-          "ja": "きのこにします。豆料理は唐辛子抜きで、ご飯は六つお願いします。"
+          "en": "My phone works now, but my laptop still can't connect. What should I try next?",
+          "zh-CN": "手机能用了，但笔记本还是连不上。接下来我该试什么？",
+          "ja": "スマホは使えますが、パソコンはまだつながりません。次は何を試せばいいですか？"
         }
       }
     }

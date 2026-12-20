@@ -1,514 +1,514 @@
 {
   "unit": 8,
   "title": {
-    "en": "Home and neighbors",
-    "zh-CN": "居家与邻里",
-    "ja": "暮らしと近所付き合い"
+    "en": "Family and relatives",
+    "zh-CN": "家人与亲戚",
+    "ja": "家族と親戚"
   },
   "lessons": [
     {
       "number": 43,
       "title": {
-        "en": "A package next door",
-        "zh-CN": "代收包裹",
-        "ja": "荷物を預かる"
+        "en": "Who is in the photo?",
+        "zh-CN": "指着照片介绍家人",
+        "ja": "写真を見ながら家族を紹介する"
       },
+      "words": [
+        {
+          "en": "family",
+          "zh-CN": "家人",
+          "ja": "家族"
+        },
+        {
+          "en": "brother",
+          "zh-CN": "兄弟",
+          "ja": "兄、弟"
+        }
+      ],
       "phrase": {
-        "en": "a package for you",
-        "zh-CN": "有你的一个包裹",
-        "ja": "あなた宛ての荷物"
+        "en": "next to me",
+        "zh-CN": "在我旁边",
+        "ja": "私の隣に"
       },
       "dialogue": [
         {
-          "en": "Hi, did someone ring my bell earlier?",
-          "zh-CN": "嗨，刚才有人按我家门铃吗？",
-          "ja": "こんにちは。さっきうちのベルが鳴りましたか？"
+          "en": "Is that your family on the beach?",
+          "zh-CN": "海边那张是你的全家照吗？",
+          "ja": "浜辺の写真に写っているのはご家族ですか？"
         },
         {
-          "en": "Yes, I have a package for you.",
-          "zh-CN": "是的，我这儿有你的包裹。",
-          "ja": "ええ、荷物を預かっています。"
+          "en": "Yes, that's my family in Sanya.",
+          "zh-CN": "对，那是我们一家在三亚拍的。",
+          "ja": "はい。家族で三亜に行ったときの写真です。"
         },
         {
-          "en": "That's kind of you. When did it arrive?",
-          "zh-CN": "谢谢你。什么时候送到的？",
-          "ja": "助かります。いつ届きましたか？"
+          "en": "Who's the man in the yellow shirt?",
+          "zh-CN": "黄衬衫那位是谁？",
+          "ja": "黄色いシャツを着た男性は誰ですか？"
         },
         {
-          "en": "About an hour ago. Let me get it.",
-          "zh-CN": "大约一小时前。我去拿。",
-          "ja": "一時間くらい前です。取ってきますね。"
+          "en": "The one next to me? That's my brother.",
+          "zh-CN": "我旁边那位吗？那是我弟弟。",
+          "ja": "私の隣の人ですか。弟です。"
         },
         {
-          "en": "Is it the long box?",
-          "zh-CN": "是那个长盒子吗？",
-          "ja": "長い箱ですか？"
+          "en": "You look alike. Is he younger?",
+          "zh-CN": "你们真像。他比你小吗？",
+          "ja": "よく似ていますね。年下ですか？"
         },
         {
-          "en": "Yes. Could you check the name on it?",
-          "zh-CN": "是的。你能看一下上面的名字吗？",
-          "ja": "はい。宛名を確認してもらえますか？"
+          "en": "Yes, by three years.",
+          "zh-CN": "对，小三岁。",
+          "ja": "はい、3歳下です。"
         },
         {
-          "en": "That's mine. Thanks for taking it in.",
-          "zh-CN": "是我的。谢谢你帮我收。",
-          "ja": "私のです。預かってくれてありがとう。"
+          "en": "And who's taking the photo?",
+          "zh-CN": "那谁拍的照片？",
+          "ja": "撮影したのは誰ですか？"
         },
         {
-          "en": "No problem. Have a good evening!",
-          "zh-CN": "不客气，晚上愉快！",
-          "ja": "どういたしまして。よい夜を！"
+          "en": "My mother. She's never in the pictures!",
+          "zh-CN": "我妈妈。每次拍照都没有她！",
+          "ja": "母です。いつも撮るばかりで写真に写らないんですよ。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Did a delivery come for me today?",
-          "zh-CN": "今天有东西送给我吗？",
-          "ja": "今日、私宛ての配達はありましたか？"
+          "en": "Is the woman next to you your mother?",
+          "zh-CN": "你旁边的女士是你妈妈吗？",
+          "ja": "隣の女性はお母さんですか？"
         },
         "cue": {
-          "en": "Say a parcel arrived at noon and ask if they can collect it now.",
-          "zh-CN": "说包裹中午到了，问对方现在能不能来取。",
-          "ja": "正午に荷物が届いたと伝え、今取りに来られるか聞きましょう。"
+          "en": "Explain she is your older sister and your mother took the photo.",
+          "zh-CN": "解释那是你姐姐，照片是妈妈拍的。",
+          "ja": "姉だと説明し、撮影したのは母だと伝えましょう。"
         },
         "model": {
-          "en": "A package came for you at noon. Can you pick it up now?",
-          "zh-CN": "你的包裹中午到了。你现在能来取吗？",
-          "ja": "正午に荷物が届きました。今取りに来られますか？"
+          "en": "That's my older sister next to me. My mother took the picture.",
+          "zh-CN": "我旁边的是姐姐，照片是我妈拍的。",
+          "ja": "私の隣は姉です。写真は母が撮りました。"
         }
-      },
-      "words": [
-        {
-          "en": "check",
-          "zh-CN": "核对",
-          "ja": "確認する"
-        },
-        {
-          "en": "hour",
-          "zh-CN": "小时",
-          "ja": "時間"
-        }
-      ]
+      }
     },
     {
       "number": 44,
       "title": {
-        "en": "Divide the chores",
-        "zh-CN": "商量家务分工",
-        "ja": "家事を分担する"
+        "en": "Which aunt is coming?",
+        "zh-CN": "今天来的是哪位阿姨",
+        "ja": "どちらのおばさんが来る？"
       },
+      "words": [
+        {
+          "en": "sister",
+          "zh-CN": "姐妹",
+          "ja": "姉、妹"
+        },
+        {
+          "en": "mother",
+          "zh-CN": "母亲",
+          "ja": "母"
+        }
+      ],
       "phrase": {
-        "en": "I'll take care of",
-        "zh-CN": "我来负责",
-        "ja": "私が引き受けます"
+        "en": "on my mother's side",
+        "zh-CN": "我妈妈那边的",
+        "ja": "母方の"
       },
       "dialogue": [
         {
-          "en": "The kitchen is a mess. Where should we start?",
-          "zh-CN": "厨房好乱，先从哪里收拾？",
-          "ja": "台所が散らかってるね。どこから始めようか？"
+          "en": "You said your aunt was coming. Have I met her?",
+          "zh-CN": "你说有位阿姨要来，我见过她吗？",
+          "ja": "おばさんが来るんだって。会ったことあるかな？"
         },
         {
-          "en": "I'll take care of the dishes.",
-          "zh-CN": "我来洗碗。",
-          "ja": "食器は私が洗うよ。"
+          "en": "Yes, she's on my mother's side.",
+          "zh-CN": "见过，是我妈妈那边的亲戚。",
+          "ja": "うん。母方のおばさんだよ。"
         },
         {
-          "en": "I can wipe the counters.",
-          "zh-CN": "我可以擦台面。",
-          "ja": "調理台は私が拭くね。"
+          "en": "The one who lives in Kunming?",
+          "zh-CN": "住昆明的那位？",
+          "ja": "昆明に住んでる人？"
         },
         {
-          "en": "Could you take out the trash too?",
-          "zh-CN": "你能顺便倒个垃圾吗？",
-          "ja": "ごみも出してくれる？"
+          "en": "Right. She's my mum's younger sister.",
+          "zh-CN": "对，她是我小姨。",
+          "ja": "そう。母の妹だよ。"
         },
         {
-          "en": "Sure. Do we need new trash bags?",
-          "zh-CN": "可以。需要买垃圾袋吗？",
-          "ja": "いいよ。ごみ袋を買い足す必要はある？"
+          "en": "Is your mother coming too?",
+          "zh-CN": "你妈妈也来吗？",
+          "ja": "お母さんも来るの？"
         },
         {
-          "en": "There's one roll under the sink.",
-          "zh-CN": "水槽下面还有一卷。",
-          "ja": "流しの下に一巻きあるよ。"
+          "en": "Yes, my mother is meeting her at the station.",
+          "zh-CN": "嗯，我妈去车站接她。",
+          "ja": "うん。母が駅まで迎えに行くよ。"
         },
         {
-          "en": "What about the floor?",
-          "zh-CN": "地板呢？",
-          "ja": "床はどうする？"
+          "en": "What should I call your aunt?",
+          "zh-CN": "我该怎么称呼你小姨？",
+          "ja": "おばさんのことは何と呼べばいい？"
         },
         {
-          "en": "Let's sweep it together after dinner.",
-          "zh-CN": "吃完晚饭我们一起扫吧。",
-          "ja": "夕食の後で一緒に掃こう。"
+          "en": "She likes to be called Auntie Lan.",
+          "zh-CN": "她喜欢别人叫她兰姨。",
+          "ja": "ランおばさんって呼ばれるのが好きだよ。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Who's going to do the laundry?",
-          "zh-CN": "谁来洗衣服？",
-          "ja": "洗濯は誰がする？"
+          "en": "How is Uncle Ming related to you?",
+          "zh-CN": "明叔是你什么人？",
+          "ja": "ミンおじさんとはどんな親戚なの？"
         },
         "cue": {
-          "en": "Offer to wash the clothes and ask the other person to hang them up.",
-          "zh-CN": "主动洗衣服，请对方负责晾。",
-          "ja": "洗濯を引き受け、相手に干してもらいましょう。"
+          "en": "Say he is your father's older brother and lives nearby.",
+          "zh-CN": "解释他是你伯父，住在附近。",
+          "ja": "父の兄で、近くに住んでいると説明しましょう。"
         },
         "model": {
-          "en": "I'll take care of the laundry. Could you hang it up later?",
-          "zh-CN": "我来洗衣服。你等会儿能帮忙晾一下吗？",
-          "ja": "洗濯は私がするよ。後で干してくれる？"
+          "en": "He's my father's older brother. He lives near us.",
+          "zh-CN": "他是我爸的哥哥，住在我家附近。",
+          "ja": "父の兄だよ。うちの近くに住んでるんだ。"
         }
-      },
-      "words": [
-        {
-          "en": "under",
-          "zh-CN": "在……下面",
-          "ja": "〜の下に"
-        },
-        {
-          "en": "together",
-          "zh-CN": "一起",
-          "ja": "一緒に"
-        }
-      ]
+      }
     },
     {
       "number": 45,
       "title": {
-        "en": "Talk about noise",
-        "zh-CN": "礼貌地说声音太大",
-        "ja": "騒音について相談する"
+        "en": "Two homes in one building",
+        "zh-CN": "两代人住同一栋楼",
+        "ja": "親子二世帯が同じ建物で暮らす"
       },
+      "words": [
+        {
+          "en": "parents",
+          "zh-CN": "父母",
+          "ja": "両親"
+        },
+        {
+          "en": "live",
+          "zh-CN": "居住",
+          "ja": "住む"
+        }
+      ],
       "phrase": {
-        "en": "turn it down",
-        "zh-CN": "把音量调低",
-        "ja": "音量を下げる"
+        "en": "in the same building",
+        "zh-CN": "在同一栋楼里",
+        "ja": "同じ建物に"
       },
       "dialogue": [
         {
-          "en": "Hi, is everything all right?",
-          "zh-CN": "你好，没什么事吧？",
-          "ja": "こんばんは。どうしましたか？"
+          "en": "Do you live with your parents?",
+          "zh-CN": "你和父母住一起吗？",
+          "ja": "ご両親と一緒に住んでいますか？"
         },
         {
-          "en": "Sorry to bother you. The music is quite loud.",
-          "zh-CN": "不好意思打扰了，音乐声有点大。",
-          "ja": "お邪魔してすみません。音楽がかなり大きく聞こえます。"
+          "en": "We live in the same building, but in different flats.",
+          "zh-CN": "我们住同一栋楼，不过是不同的两套房。",
+          "ja": "同じ建物ですが、部屋は別々です。"
         },
         {
-          "en": "I didn't realize you could hear it.",
-          "zh-CN": "我没想到你那边能听见。",
-          "ja": "そちらまで聞こえるとは思いませんでした。"
+          "en": "How far apart are you?",
+          "zh-CN": "你们隔多远？",
+          "ja": "どれくらい離れていますか？"
         },
         {
-          "en": "Could you turn it down a little?",
-          "zh-CN": "能稍微调小点吗？",
-          "ja": "少し音量を下げてもらえますか？"
+          "en": "I'm on the fifth floor. My parents are on the third.",
+          "zh-CN": "我住五楼，爸妈住三楼。",
+          "ja": "私は5階、両親は3階です。"
         },
         {
-          "en": "Is that better?",
-          "zh-CN": "现在好点了吗？",
-          "ja": "これでどうですか？"
+          "en": "Do you see them every day?",
+          "zh-CN": "你每天都见得到他们吗？",
+          "ja": "毎日会いますか？"
         },
         {
-          "en": "Yes, much better. I have an early start tomorrow.",
-          "zh-CN": "好多了。我明天一早要出门。",
-          "ja": "はい、ずっといいです。明日は朝早いんです。"
+          "en": "Most days. Dad often brings us fruit.",
+          "zh-CN": "大多数时候都见。我爸常给我们送水果。",
+          "ja": "たいてい会います。父がよく果物を届けてくれます。"
         },
         {
-          "en": "I'll use headphones after this song.",
-          "zh-CN": "这首歌放完我就戴耳机。",
-          "ja": "この曲が終わったらヘッドホンを使います。"
+          "en": "That sounds nice. Do you cook together?",
+          "zh-CN": "真好。你们一起做饭吗？",
+          "ja": "いいですね。料理も一緒にしますか？"
         },
         {
-          "en": "I appreciate it. Good night.",
-          "zh-CN": "谢谢体谅。晚安。",
-          "ja": "助かります。おやすみなさい。"
+          "en": "On Sundays we all eat at my place.",
+          "zh-CN": "周日都到我家吃饭。",
+          "ja": "日曜日はみんなでうちで食事をします。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Is the TV too loud for you?",
-          "zh-CN": "电视声音对你来说太大了吗？",
-          "ja": "テレビの音が大きすぎますか？"
+          "en": "Is your sister in the flat across the hall?",
+          "zh-CN": "你姐姐就住在门对面吗？",
+          "ja": "お姉さんは廊下の向かいの部屋ですか？"
         },
         "cue": {
-          "en": "Ask them to lower it because you are about to make a call.",
-          "zh-CN": "你正要打电话，请对方把音量调小。",
-          "ja": "これから電話するので音量を下げてもらいましょう。"
+          "en": "Explain she is in the same building but two floors up.",
+          "zh-CN": "说明她住同一栋楼，在你楼上两层。",
+          "ja": "同じ建物の2階上に住んでいると説明しましょう。"
         },
         "model": {
-          "en": "A little. Could you turn it down? I need to make a call.",
-          "zh-CN": "有一点。能调小点吗？我得打个电话。",
-          "ja": "少しね。音を下げてくれる？電話をかけたいんだ。"
+          "en": "We're in the same building, but she lives two floors above me.",
+          "zh-CN": "我们住同一栋楼，不过她比我高两层。",
+          "ja": "同じ建物ですが、姉は私の2階上に住んでいます。"
         }
-      },
-      "words": [
-        {
-          "en": "loud",
-          "zh-CN": "响的",
-          "ja": "うるさい"
-        },
-        {
-          "en": "music",
-          "zh-CN": "音乐",
-          "ja": "音楽"
-        }
-      ]
+      }
     },
     {
       "number": 46,
       "title": {
-        "en": "Report a leak",
-        "zh-CN": "报修漏水",
-        "ja": "水漏れを知らせる"
+        "en": "A cousin back from Singapore",
+        "zh-CN": "表姐从新加坡回来",
+        "ja": "シンガポールから帰省したいとこ"
       },
+      "words": [
+        {
+          "en": "stay",
+          "zh-CN": "停留",
+          "ja": "滞在する"
+        },
+        {
+          "en": "month",
+          "zh-CN": "月",
+          "ja": "月"
+        }
+      ],
       "phrase": {
-        "en": "there's a leak",
-        "zh-CN": "有地方漏水",
-        "ja": "水漏れしている"
+        "en": "back for a visit",
+        "zh-CN": "回来探亲",
+        "ja": "帰省している"
       },
       "dialogue": [
         {
-          "en": "Building office. What seems to be the problem?",
-          "zh-CN": "这里是物业办公室。遇到什么问题了？",
-          "ja": "管理事務所です。どうされましたか？"
+          "en": "Who's that with your grandma?",
+          "zh-CN": "你外婆旁边是谁？",
+          "ja": "おばあちゃんと一緒にいるのは誰？"
         },
         {
-          "en": "There's a leak under my kitchen sink.",
-          "zh-CN": "我家厨房水槽下面漏水。",
-          "ja": "台所の流しの下で水漏れしています。"
+          "en": "My cousin Jing. She's back for a visit.",
+          "zh-CN": "我表姐静。她回来探亲。",
+          "ja": "いとこのジンだよ。帰省してるんだ。"
         },
         {
-          "en": "When did you first notice it?",
-          "zh-CN": "您最早什么时候发现的？",
-          "ja": "いつ気づきましたか？"
+          "en": "Does she still work in Singapore?",
+          "zh-CN": "她还在新加坡工作吗？",
+          "ja": "まだシンガポールで働いてるの？"
         },
         {
-          "en": "This morning. The floor was wet.",
-          "zh-CN": "今天早上，地板都湿了。",
-          "ja": "今朝です。床がぬれていました。"
+          "en": "Yes. She flew in last night.",
+          "zh-CN": "对，昨晚飞回来的。",
+          "ja": "うん。昨夜の便で帰ってきたよ。"
         },
         {
-          "en": "Which apartment are you in?",
-          "zh-CN": "您住哪一户？",
-          "ja": "何号室ですか？"
+          "en": "How long can she stay?",
+          "zh-CN": "她能待多久？",
+          "ja": "どれくらいいられるの？"
         },
         {
-          "en": "Apartment seven on the second floor.",
-          "zh-CN": "二楼七号。",
-          "ja": "二階の七号室です。"
+          "en": "She can stay until the end of the month.",
+          "zh-CN": "能待到月底。",
+          "ja": "今月末までいられるよ。"
         },
         {
-          "en": "I can send someone over this afternoon.",
-          "zh-CN": "我可以今天下午派人过去。",
-          "ja": "今日の午後に担当者を向かわせます。"
+          "en": "Can we all have dinner before she goes?",
+          "zh-CN": "她走之前咱们一起吃顿饭吧？",
+          "ja": "帰る前にみんなで夕飯を食べない？"
         },
         {
-          "en": "Could they call me before they arrive?",
-          "zh-CN": "来之前能先给我打个电话吗？",
-          "ja": "到着前に電話してもらえますか？"
+          "en": "I'll ask her which evening works best.",
+          "zh-CN": "我问问她哪天晚上方便。",
+          "ja": "いつの夜がいいか聞いてみるね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "What needs fixing in your apartment?",
-          "zh-CN": "您家里什么需要修理？",
-          "ja": "お部屋のどこを修理する必要がありますか？"
+          "en": "Is Jing moving back here for good?",
+          "zh-CN": "静这次是要搬回来定居吗？",
+          "ja": "ジンはここに戻って暮らすの？"
         },
         "cue": {
-          "en": "Report a bathroom leak that started last night and ask for a visit today.",
-          "zh-CN": "报告浴室从昨晚开始漏水，问今天能否上门。",
-          "ja": "昨夜から浴室で水漏れしていると伝え、今日来てもらえるか聞きましょう。"
+          "en": "Say it is a visit and she flies back next Friday.",
+          "zh-CN": "说明她只是探亲，下周五飞回去。",
+          "ja": "帰省中で、来週金曜の便で戻ると伝えましょう。"
         },
         "model": {
-          "en": "There's a leak in the bathroom. It started last night. Can someone come today?",
-          "zh-CN": "浴室漏水，昨晚开始的。今天能派人来吗？",
-          "ja": "浴室で水漏れしています。昨夜からです。今日どなたか来られますか？"
+          "en": "No, she's back for a visit. She flies back next Friday.",
+          "zh-CN": "不是，她回来探亲，下周五飞回去。",
+          "ja": "ううん、帰省してるだけだよ。来週の金曜に飛行機で戻るよ。"
         }
-      },
-      "words": [
-        {
-          "en": "floor",
-          "zh-CN": "地板",
-          "ja": "床"
-        },
-        {
-          "en": "kitchen",
-          "zh-CN": "厨房",
-          "ja": "台所"
-        }
-      ]
+      }
     },
     {
       "number": 47,
       "title": {
-        "en": "Borrow a tool",
-        "zh-CN": "借用工具",
-        "ja": "道具を借りる"
+        "en": "A gift for the new baby",
+        "zh-CN": "给新生儿挑礼物",
+        "ja": "赤ちゃんへの贈り物を選ぶ"
       },
+      "words": [
+        {
+          "en": "baby",
+          "zh-CN": "婴儿",
+          "ja": "赤ちゃん"
+        },
+        {
+          "en": "gift",
+          "zh-CN": "礼物",
+          "ja": "贈り物"
+        }
+      ],
       "phrase": {
-        "en": "bring it back",
-        "zh-CN": "把它送回来",
-        "ja": "それを返しに来る"
+        "en": "what about",
+        "zh-CN": "……怎么样",
+        "ja": "〜はどう"
       },
       "dialogue": [
         {
-          "en": "How's the new bookshelf coming along?",
-          "zh-CN": "新书架装得怎么样了？",
-          "ja": "新しい本棚の組み立ては進んでる？"
+          "en": "Did you hear? My sister had a baby!",
+          "zh-CN": "听说了吗？我姐姐生宝宝了！",
+          "ja": "聞いた？姉に赤ちゃんが生まれたよ！"
         },
         {
-          "en": "Almost done. Do you have a screwdriver?",
-          "zh-CN": "快装好了。你有螺丝刀吗？",
-          "ja": "もう少しだよ。ドライバーはある？"
+          "en": "Congratulations! How's the baby?",
+          "zh-CN": "恭喜！宝宝好吗？",
+          "ja": "おめでとう！赤ちゃんは元気？"
         },
         {
-          "en": "Yes. What kind do you need?",
-          "zh-CN": "有，你要哪种？",
-          "ja": "うん。どんなのが必要？"
+          "en": "She's doing well. They're home now.",
+          "zh-CN": "她挺好的，已经到家了。",
+          "ja": "元気だよ。もう家に帰ってる。"
         },
         {
-          "en": "One with a flat tip, if possible.",
-          "zh-CN": "可以的话，想要一字的。",
-          "ja": "できれば先が平らなものがいいな。"
+          "en": "I'd like to send a gift. What do they need?",
+          "zh-CN": "我想送份礼物，他们需要什么？",
+          "ja": "贈り物をしたいな。何が必要かな？"
         },
         {
-          "en": "You can borrow this one.",
-          "zh-CN": "这把可以借你。",
-          "ja": "これを貸すよ。"
+          "en": "They already have plenty of clothes.",
+          "zh-CN": "衣服已经很多了。",
+          "ja": "服はもうたくさんあるよ。"
         },
         {
-          "en": "Thanks. I'll bring it back tonight.",
-          "zh-CN": "谢谢，今晚我就还回来。",
-          "ja": "ありがとう。今夜返しに来るね。"
+          "en": "What about a few picture books?",
+          "zh-CN": "那几本绘本怎么样？",
+          "ja": "絵本を何冊か贈るのはどう？"
         },
         {
-          "en": "Tomorrow is fine too.",
-          "zh-CN": "明天也行。",
-          "ja": "明日でも大丈夫だよ。"
+          "en": "Great idea. Her big brother can read to her.",
+          "zh-CN": "好主意，哥哥能念给她听。",
+          "ja": "いいね。お兄ちゃんが読んであげられる。"
         },
         {
-          "en": "I'll leave it by your door if you're out.",
-          "zh-CN": "如果你不在家，我就放你家门边。",
-          "ja": "留守だったらドアのそばに置くね。"
+          "en": "I'll write both their names on the card.",
+          "zh-CN": "我把两个孩子的名字都写在卡片上。",
+          "ja": "カードには二人の名前を書くね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Did you need something for your garden?",
-          "zh-CN": "你在花园干活需要什么吗？",
-          "ja": "庭仕事に何か必要？"
+          "en": "We already have lots of picture books. Any other ideas?",
+          "zh-CN": "我们已经有很多绘本了，还有别的建议吗？",
+          "ja": "絵本はもうたくさんあるんだ。他に何かある？"
         },
         "cue": {
-          "en": "Ask to borrow a shovel and promise to return it before lunch.",
-          "zh-CN": "借一把铲子，答应午饭前归还。",
-          "ja": "シャベルを借りて、昼食前に返すと約束しましょう。"
+          "en": "Suggest a small blanket and ask what color they like.",
+          "zh-CN": "提议送条小毯子，问喜欢什么颜色。",
+          "ja": "小さな毛布を提案し、好きな色を聞きましょう。"
         },
         "model": {
-          "en": "Could I borrow your shovel? I'll bring it back before lunch.",
-          "zh-CN": "能借用一下你的铲子吗？我午饭前还你。",
-          "ja": "シャベルを借りてもいい？お昼までに返すね。"
+          "en": "What about a little blanket? What color would you like?",
+          "zh-CN": "送条小毯子怎么样？你喜欢什么颜色？",
+          "ja": "小さい毛布はどう？何色がいいかな？"
         }
-      },
-      "words": [
-        {
-          "en": "bring",
-          "zh-CN": "带来",
-          "ja": "持ってくる"
-        },
-        {
-          "en": "flat",
-          "zh-CN": "平的",
-          "ja": "平らな"
-        }
-      ]
+      }
     },
     {
       "number": 48,
       "title": {
-        "en": "Arrange a favor",
-        "zh-CN": "请邻居帮忙",
-        "ja": "留守中のお願いをする"
+        "en": "A family photo with everyone",
+        "zh-CN": "把全家人都拍进去",
+        "ja": "家族全員で記念撮影"
       },
+      "words": [
+        {
+          "en": "photo",
+          "zh-CN": "照片",
+          "ja": "写真"
+        },
+        {
+          "en": "everyone",
+          "zh-CN": "每个人",
+          "ja": "みんな"
+        }
+      ],
       "phrase": {
-        "en": "while I'm away",
-        "zh-CN": "我不在时",
-        "ja": "私が留守の間に"
+        "en": "fit everyone in",
+        "zh-CN": "让所有人都入镜",
+        "ja": "全員が入るようにする"
       },
       "dialogue": [
         {
-          "en": "I hear you're going away this weekend.",
-          "zh-CN": "听说你这周末要出门。",
-          "ja": "今週末は出かけるそうですね。"
+          "en": "Are we ready for the family photo?",
+          "zh-CN": "可以拍全家福了吗？",
+          "ja": "家族写真を撮ってもいい？"
         },
         {
-          "en": "Yes. Could you do me a favor while I'm away?",
-          "zh-CN": "对。我不在的时候能帮个忙吗？",
-          "ja": "はい。留守の間にお願いがあるんですが。"
+          "en": "Wait, Grandpa's still on his way up.",
+          "zh-CN": "等一下，爷爷还在上楼。",
+          "ja": "待って、おじいちゃんがまだ上がってきてるところ。"
         },
         {
-          "en": "Of course. What do you need?",
-          "zh-CN": "当然，需要我做什么？",
-          "ja": "もちろん。何をすればいいですか？"
+          "en": "Where should the children stand?",
+          "zh-CN": "孩子们站哪儿？",
+          "ja": "子どもたちはどこに立てばいい？"
         },
         {
-          "en": "Could you water the pots on my front steps?",
-          "zh-CN": "能帮我浇一下门前台阶上的盆栽吗？",
-          "ja": "玄関の階段にある鉢植えに水をやってもらえますか？"
+          "en": "In front, so we can fit everyone in.",
+          "zh-CN": "站前排，这样大家都能拍到。",
+          "ja": "全員入るように前に立ってね。"
         },
         {
-          "en": "How often should I water them?",
-          "zh-CN": "需要多久浇一次？",
-          "ja": "どのくらいの頻度で水をやればいいですか？"
+          "en": "Grandpa's here. Does he need a chair?",
+          "zh-CN": "爷爷来了，要给他拿把椅子吗？",
+          "ja": "おじいちゃんが来たよ。椅子は要る？"
         },
         {
-          "en": "Just once on Sunday, unless it rains.",
-          "zh-CN": "周日浇一次就好，下雨就不用。",
-          "ja": "日曜に一度だけ、雨なら不要です。"
+          "en": "Yes, put one in the middle, please.",
+          "zh-CN": "要，麻烦在中间放一把。",
+          "ja": "うん。真ん中に一つ置いて。"
         },
         {
-          "en": "When will you be back?",
-          "zh-CN": "你什么时候回来？",
-          "ja": "いつ戻りますか？"
+          "en": "Who's going to take the photo this time?",
+          "zh-CN": "这次谁拍照？",
+          "ja": "今度は誰が撮るの？"
         },
         {
-          "en": "Monday night. Thanks, I owe you one.",
-          "zh-CN": "周一晚上。谢谢，欠你个人情。",
-          "ja": "月曜の夜です。ありがとう、今度お返ししますね。"
+          "en": "I'll set the timer so Mum can be in it too.",
+          "zh-CN": "我来定时拍照，这样妈妈也能入镜。",
+          "ja": "タイマーを使うよ。お母さんも一緒に写れるようにね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "What can I do while you're away?",
-          "zh-CN": "你不在的时候我能帮什么忙？",
-          "ja": "留守中に何をすればいいですか？"
+          "en": "I can only see half of Grandma. Could people move a little?",
+          "zh-CN": "奶奶只露出一半。大家能挪一下吗？",
+          "ja": "おばあちゃんが半分しか見えないよ。少し動いてくれる？"
         },
         "cue": {
-          "en": "Ask your neighbor to collect your mail on Friday and say when you return.",
-          "zh-CN": "请邻居周五帮忙收信，并说明何时回来。",
-          "ja": "金曜に郵便物を取っておいてほしいと頼み、戻る日も伝えましょう。"
+          "en": "Ask the adults to move closer and give Grandma a seat in front.",
+          "zh-CN": "请大人靠拢一些，让奶奶在前面坐下。",
+          "ja": "大人は少し詰めて、祖母には手前に座ってもらいましょう。"
         },
         "model": {
-          "en": "Could you pick up my mail on Friday? I'll be back on Saturday.",
-          "zh-CN": "周五能帮我收一下信吗？我周六就回来。",
-          "ja": "金曜に郵便物を取ってもらえますか？土曜に戻ります。"
+          "en": "Could the adults move closer together? Grandma, please take this seat in front.",
+          "zh-CN": "大人们能再靠拢一点吗？奶奶，您坐前面这个位子吧。",
+          "ja": "大人はもう少し詰めてくれる？おばあちゃんは前のこの席に座ってね。"
         }
-      },
-      "words": [
-        {
-          "en": "favor",
-          "zh-CN": "帮忙",
-          "ja": "頼みごと"
-        },
-        {
-          "en": "water",
-          "zh-CN": "浇水",
-          "ja": "水をやる"
-        }
-      ]
+      }
     }
   ]
 }

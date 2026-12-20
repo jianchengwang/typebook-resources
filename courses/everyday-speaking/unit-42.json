@@ -1,191 +1,275 @@
 {
   "unit": 42,
   "title": {
-    "en": "A weekend with friends in Singapore",
-    "zh-CN": "和朋友安排新加坡周末聚会",
-    "ja": "シンガポールで友人と週末の予定を立てる"
+    "en": "A family reunion in Guangzhou",
+    "zh-CN": "综合挑战：回广州看外婆",
+    "ja": "総合練習：広州で祖母を訪ねる"
   },
   "lessons": [
     {
       "number": 247,
       "title": {
-        "en": "A call across three cities",
-        "zh-CN": "三座城市约时间",
-        "ja": "三つの都市で通話時刻を合わせる"
+        "en": "Who is coming home for the weekend?",
+        "zh-CN": "先问清周末回家的人数",
+        "ja": "週末に集まる人数を確認"
       },
       "words": [
         {
-          "en": "ahead",
-          "zh-CN": "时间领先",
-          "ja": "時間が進んで"
+          "en": "together",
+          "zh-CN": "一起",
+          "ja": "一緒に"
         },
         {
-          "en": "local",
-          "zh-CN": "当地的",
-          "ja": "現地の"
+          "en": "including",
+          "zh-CN": "包括",
+          "ja": "〜を含めて"
         }
       ],
       "phrase": {
-        "en": "an hour ahead of",
-        "zh-CN": "比……早一小时",
-        "ja": "〜より1時間進んで"
+        "en": "that makes",
+        "zh-CN": "这样一共是",
+        "ja": "これで合計"
       },
       "dialogue": [
         {
-          "en": "Before we fly in, can we all talk about Saturday's plans?",
-          "zh-CN": "出发前，能一起聊聊周六怎么安排吗？",
-          "ja": "出発前に、みんなで土曜の予定を話せる？"
+          "en": "Grandma would love to see everyone in Guangzhou this Saturday. Can you come from Shenzhen?",
+          "zh-CN": "外婆想这周六在广州见见大家。你能从深圳回来吗？",
+          "ja": "今週土曜に広州でみんなに会いたいっておばあちゃんが。深圳から来られる？"
         },
         {
-          "en": "Sure. Are you calling from Bangkok or Shanghai tonight?",
-          "zh-CN": "好啊，你今晚从曼谷还是上海打来？",
-          "ja": "いいね。今夜はバンコクと上海、どちらからかける？"
+          "en": "Yes. Mei and I can take the train together after work on Friday.",
+          "zh-CN": "可以。我和小梅周五下班后可以一起坐火车。",
+          "ja": "うん。金曜の仕事帰りにメイと一緒に列車で行けるよ。"
         },
         {
-          "en": "Bangkok. Mei will call from Shanghai, and you're in Singapore.",
-          "zh-CN": "曼谷。小梅在上海，你在新加坡。",
-          "ja": "バンコクだよ。メイは上海で、あなたはシンガポールだね。"
+          "en": "Great. Mum and Dad will be here already, and I'll bring my son.",
+          "zh-CN": "太好了。爸妈那时已经到了，我会带儿子来。",
+          "ja": "よかった。両親はもうこちらにいるし、私は息子を連れていくよ。"
         },
         {
-          "en": "Singapore is an hour ahead of Bangkok. How about eight here?",
-          "zh-CN": "新加坡比曼谷快一小时。我这里晚上八点怎么样？",
-          "ja": "シンガポールはバンコクより1時間進んでるよ。こちらの夜8時はどう？"
+          "en": "That makes seven of us, including Grandma. Is anyone else coming?",
+          "zh-CN": "加上外婆一共七个人，还有谁来吗？",
+          "ja": "おばあちゃんも含めて7人だね。ほかにも来る？"
         },
         {
-          "en": "That's seven in Bangkok. I'll still be at work.",
-          "zh-CN": "那曼谷是七点。我还没下班。",
-          "ja": "バンコクだと7時だね。まだ仕事中だよ。"
+          "en": "No, just us. Grandma gets tired in the evening.",
+          "zh-CN": "没了，就我们几个。外婆晚上容易累。",
+          "ja": "ううん、これで全員。おばあちゃんは夜になると疲れるの。"
         },
         {
-          "en": "Would eight your local time be better?",
-          "zh-CN": "你当地时间八点会不会好些？",
-          "ja": "そっちの時間で8時ならどう？"
+          "en": "Then let's have lunch instead of dinner. Is noon too early?",
+          "zh-CN": "那就把晚饭换成午饭吧。中午十二点会不会太早？",
+          "ja": "それなら夕食より昼食にしよう。正午は早すぎる？"
         },
         {
-          "en": "Yes. What time should I tell Mei?",
-          "zh-CN": "可以。那我告诉小梅几点？",
-          "ja": "いいよ。メイには何時と伝えればいい？"
+          "en": "Noon is perfect. Can you take care of the booking?",
+          "zh-CN": "十二点正好，你来订位行吗？",
+          "ja": "ちょうどいいよ。予約をお願いしてもいい？"
         },
         {
-          "en": "Nine in Shanghai and Singapore. I'll send everyone both times.",
-          "zh-CN": "上海和新加坡都是九点。我把两个时间都发给大家。",
-          "ja": "上海とシンガポールは9時。両方の時刻をみんなに送るね。"
+          "en": "Of course. I'll find a table for seven at noon on Saturday.",
+          "zh-CN": "当然，我来订周六中午十二点的七人桌。",
+          "ja": "もちろん。土曜の正午に7人の席を探すね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Let's move the call half an hour later than eight in Bangkok. What time does everyone need to join?",
-          "zh-CN": "曼谷晚上八点的电话再推迟半小时吧。大家各自几点加入？",
-          "ja": "バンコクの夜8時からさらに30分遅らせよう。各地では何時に参加すればいい？"
+          "en": "My uncle and his daughter would like to join our group of seven, but they can't get here before twelve thirty.",
+          "zh-CN": "舅舅和他女儿也想加入我们七个人，但十二点半前赶不到。",
+          "ja": "おじと娘さんも7人の集まりに参加したいけど、12時半までは来られないって。"
         },
         "cue": {
-          "en": "Give the new time in Bangkok and the shared time in Shanghai and Singapore.",
-          "zh-CN": "报出曼谷的新时间和上海、新加坡对应的时间。",
-          "ja": "バンコクの新しい時刻と、上海とシンガポールの共通の時刻を伝えましょう。"
+          "en": "Recalculate the number of seats and propose a lunch time that works for the two extra guests.",
+          "zh-CN": "重新算座位数，提议一个新来的两人也能赶上的午餐时间。",
+          "ja": "必要な席数を計算し、増えた二人も間に合う昼食の時間を提案しましょう。"
         },
         "model": {
-          "en": "Let's call at eight thirty in Bangkok. That's nine thirty in both Shanghai and Singapore.",
-          "zh-CN": "曼谷晚上八点半通话，上海和新加坡都是晚上九点半。",
-          "ja": "バンコクの夜8時半に電話しよう。上海とシンガポールではどちらも9時半だよ。"
+          "en": "That makes nine of us. How about booking a table for nine at one so they have time to get here?",
+          "zh-CN": "那一共九个人。订一点的九人桌怎么样？这样他们来得及。",
+          "ja": "これで9人だね。間に合うように1時に9人分の席を予約しようか？"
         }
       }
     },
     {
       "number": 248,
       "title": {
-        "en": "An easy route for Dad",
-        "zh-CN": "给爸爸安排少走路的路线",
-        "ja": "父のために歩く距離を減らす"
+        "en": "An earlier train sells out",
+        "zh-CN": "原定车次售罄，改约接站",
+        "ja": "予定の列車が満席で迎えの時間を変更"
       },
       "words": [
         {
-          "en": "far",
-          "zh-CN": "远",
-          "ja": "遠く"
+          "en": "earlier",
+          "zh-CN": "更早的",
+          "ja": "もっと早い"
         },
         {
-          "en": "walk",
-          "zh-CN": "步行",
-          "ja": "歩く"
+          "en": "reach",
+          "zh-CN": "到达",
+          "ja": "着く"
         }
       ],
       "phrase": {
-        "en": "the rest of the way",
-        "zh-CN": "剩下这段路",
-        "ja": "残りの道のり"
+        "en": "sold out",
+        "zh-CN": "已售完",
+        "ja": "売り切れた"
       },
       "dialogue": [
         {
-          "en": "Dad wants to visit the gardens before lunch. How far can he walk?",
-          "zh-CN": "爸爸想午饭前逛花园。他能走多远？",
-          "ja": "父がお昼の前に庭園に行きたいって。どのくらい歩ける？"
+          "en": "Did you get the two tickets for Friday's six o'clock train?",
+          "zh-CN": "周五六点那班车的两张票买到了吗？",
+          "ja": "金曜6時の列車、2枚買えた？"
         },
         {
-          "en": "About ten minutes at a time, then he likes to sit down.",
-          "zh-CN": "一次十分钟左右，然后他喜欢坐坐。",
-          "ja": "一度に10分くらいで、その後は座りたいみたい。"
+          "en": "No, that train is sold out. There's an earlier one at five twenty.",
+          "zh-CN": "没有，那班卖完了。早一点的有五点二十的。",
+          "ja": "ううん、売り切れだよ。早い便は5時20分にあるよ。"
         },
         {
-          "en": "The nearest station is a twenty-minute walk from our meeting place.",
-          "zh-CN": "最近的车站离集合点也要走二十分钟。",
-          "ja": "一番近い駅から集合場所まで歩いて20分かかるよ。"
+          "en": "Mei works until five. Can she reach the station in time?",
+          "zh-CN": "小梅五点才下班。她赶得及到车站吗？",
+          "ja": "メイは5時まで仕事だよ。駅まで間に合う？"
         },
         {
-          "en": "Is there a bus for the rest of the way?",
-          "zh-CN": "剩下这段路能搭公交吗？",
-          "ja": "そこから先はバスに乗れるかな？"
+          "en": "No, she needs forty minutes to get there. Let's take the seven o'clock train.",
+          "zh-CN": "不行，她去车站要四十分钟。我们坐七点那班吧。",
+          "ja": "無理だね。駅まで40分かかるから7時の便にしよう。"
         },
         {
-          "en": "There's one to the west gate, but it only runs twice an hour.",
-          "zh-CN": "有车到西门，但一小时只有两班。",
-          "ja": "西門行きがあるけど、1時間に2本だけだよ。"
+          "en": "What time does that get to Guangzhou South?",
+          "zh-CN": "那班几点到广州南站？",
+          "ja": "その便は広州南駅に何時に着く？"
         },
         {
-          "en": "If we miss it, let's share a car. How far is the cafe from that gate?",
-          "zh-CN": "要是没赶上就一起打车。咖啡馆离西门多远？",
-          "ja": "逃したら一緒に車に乗ろう。西門からカフェはどれくらい？"
+          "en": "At seven forty. Could Dad meet us at eight by the north exit?",
+          "zh-CN": "七点四十到。爸爸能八点在北出口接我们吗？",
+          "ja": "7時40分着だよ。8時に北口までお父さんに迎えに来てもらえる？"
         },
         {
-          "en": "Five minutes on foot, with benches along the path.",
-          "zh-CN": "步行五分钟，沿路有长椅。",
-          "ja": "歩いて5分で、途中にベンチもあるよ。"
+          "en": "I'll ask him. Does he need to bring the car?",
+          "zh-CN": "我问问他，需要开车去吗？",
+          "ja": "聞いてみるね。車が必要？"
         },
         {
-          "en": "Let's meet there so Dad can rest before we go in.",
-          "zh-CN": "那就在咖啡馆会合，让爸爸进去前歇会儿。",
-          "ja": "じゃあカフェで会おう。入る前に父が休めるようにね。"
+          "en": "No, we've only got one small bag each. We can take the metro with him.",
+          "zh-CN": "不用，我们一人只有一个小包，可以和他一起坐地铁。",
+          "ja": "ううん、一人小さなかばん一つだから一緒に地下鉄で帰れるよ。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The west gate is closed. The east gate has no seats, and the cafe is fifteen minutes away. Where should we meet now?",
-          "zh-CN": "西门关了。东门没座位，到咖啡馆要走十五分钟。改在哪儿集合？",
-          "ja": "西門は閉まっていて、東門には椅子がなくカフェまで徒歩15分だよ。集合はどこにする？"
+          "en": "Dad can meet us at eight, but the train is now due at eight fifteen. It takes ten minutes to reach the exit.",
+          "zh-CN": "爸爸八点能到，但列车现在预计八点十五才到，走到出口还要十分钟。",
+          "ja": "父は8時に来られるけど列車は8時15分着で、出口まで10分かかるよ。"
         },
         "cue": {
-          "en": "Avoid a fifteen-minute walk for Dad. Suggest a seated meeting place and another way to get there.",
-          "zh-CN": "避免爸爸连续走十五分钟，提议在有座位的地点见，并换个办法过去。",
-          "ja": "父が15分続けて歩かずに済むよう、座れる集合場所と別の移動手段を提案しましょう。"
+          "en": "Message Dad with the new arrival time. Arrange to meet at the north exit with five minutes to spare.",
+          "zh-CN": "告诉爸爸新的到站时间，在步行时间之外再留五分钟，约在北出口见。",
+          "ja": "父に新しい到着時刻を伝え、歩く時間に5分の余裕を加えて北口で会う約束をしましょう。"
         },
         "model": {
-          "en": "Let's meet inside the cafe. I'll take Dad there by taxi so he doesn't have to walk from the gate.",
-          "zh-CN": "在咖啡馆里面见吧。我带爸爸打车过去，他就不用从大门走了。",
-          "ja": "カフェの中で会おう。父とはタクシーで直接行くから、門から歩かずに済むよ。"
+          "en": "Dad, the train's due at eight fifteen now. We'll need ten minutes to walk out. Let's meet at the north exit at eight thirty.",
+          "zh-CN": "爸，车改成八点十五到了。走出来要十分钟，我们八点半北出口见吧。",
+          "ja": "お父さん、到着は8時15分になったよ。出口まで10分かかるから8時半に北口で会おう。"
         }
       }
     },
     {
       "number": 249,
       "title": {
-        "en": "A lunch everyone can enjoy",
-        "zh-CN": "选一家大家都能吃的餐厅",
-        "ja": "みんなで楽しめる昼食を選ぶ"
+        "en": "A table Grandma can get to",
+        "zh-CN": "给外婆订一桌方便进出的午饭",
+        "ja": "祖母が利用しやすい席を予約"
       },
       "words": [
         {
-          "en": "choice",
-          "zh-CN": "选择",
-          "ja": "選択肢"
+          "en": "ground",
+          "zh-CN": "地面（ground floor 指一楼）",
+          "ja": "地面（ground floor は1階）"
+        },
+        {
+          "en": "steps",
+          "zh-CN": "台阶",
+          "ja": "段差"
+        }
+      ],
+      "phrase": {
+        "en": "on the ground floor",
+        "zh-CN": "在一楼",
+        "ja": "1階に"
+      },
+      "dialogue": [
+        {
+          "en": "We have a private room upstairs for seven at noon on Saturday.",
+          "zh-CN": "周六中午十二点，楼上有间能坐七人的包间。",
+          "ja": "土曜の正午に7名様でしたら上の階に個室があります。"
+        },
+        {
+          "en": "Is there a table on the ground floor instead? My grandmother finds stairs difficult.",
+          "zh-CN": "一楼还有桌吗？我的外婆上下楼梯不方便。",
+          "ja": "1階に席はありますか？祖母が階段を上るのが難しくて。"
+        },
+        {
+          "en": "We can put two tables together near the main entrance.",
+          "zh-CN": "我们可以在正门旁拼两张桌。",
+          "ja": "正面入り口の近くでテーブルを二つつなげられます。"
+        },
+        {
+          "en": "Are there any steps between the street and those tables?",
+          "zh-CN": "从街上走到那两张桌子要上台阶吗？",
+          "ja": "通りからその席までに段差はありますか？"
+        },
+        {
+          "en": "There are two at the front, but the side entrance is flat.",
+          "zh-CN": "正门有两级，侧门是平的。",
+          "ja": "正面に2段ありますが、横の入り口は平らです。"
+        },
+        {
+          "en": "Can we use that entrance and have a chair with arms for her?",
+          "zh-CN": "我们能走侧门，再给她一把带扶手的椅子吗？",
+          "ja": "横の入り口を使って、祖母に肘掛け付きの椅子をお願いできますか？"
+        },
+        {
+          "en": "Certainly. May I take a name for the reservation?",
+          "zh-CN": "当然。请问以谁的名字预订？",
+          "ja": "もちろんです。ご予約のお名前をお願いします。"
+        },
+        {
+          "en": "Please put it under Chen. That's seven people at twelve, downstairs near the main entrance.",
+          "zh-CN": "请登记陈姓。十二点七个人，一楼正门旁。",
+          "ja": "チェンでお願いします。12時に7人、1階の正面入り口の近くですね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The downstairs tables are only free at twelve thirty. We have an upstairs room at noon, but there's no lift.",
+          "zh-CN": "一楼十二点半才有位。楼上十二点有包间，但没有电梯。",
+          "ja": "1階は12時半からです。上の階は正午に空きますが、エレベーターがありません。"
+        },
+        "cue": {
+          "en": "Choose the accessible option, confirm the party size and ask to keep the chair with arms.",
+          "zh-CN": "选择外婆方便到达的安排，确认人数，并请保留带扶手的椅子。",
+          "ja": "祖母が利用できる席を選び、人数を確認して肘掛け付きの椅子も頼みましょう。"
+        },
+        "model": {
+          "en": "We'll take the downstairs tables at twelve thirty for seven. Could you still keep a chair with arms for my grandmother?",
+          "zh-CN": "我们选十二点半楼下的七人位。能继续帮外婆留一把带扶手的椅子吗？",
+          "ja": "12時半に1階で7人分お願いします。祖母に肘掛け付きの椅子も確保していただけますか？"
+        }
+      }
+    },
+    {
+      "number": 250,
+      "title": {
+        "en": "A family meal within budget",
+        "zh-CN": "四百元内点齐一桌家常菜",
+        "ja": "家族の食事を400元以内に収める"
+      },
+      "words": [
+        {
+          "en": "budget",
+          "zh-CN": "预算",
+          "ja": "予算"
         },
         {
           "en": "enough",
@@ -194,319 +278,235 @@
         }
       ],
       "phrase": {
-        "en": "as long as",
-        "zh-CN": "只要",
-        "ja": "〜である限り"
+        "en": "within our budget",
+        "zh-CN": "在预算以内",
+        "ja": "予算内で"
       },
       "dialogue": [
         {
-          "en": "I found a lunch place near the gardens. Is everyone happy with seafood?",
-          "zh-CN": "花园附近有家餐厅。大家都能吃海鲜吗？",
-          "ja": "庭園の近くにお昼のお店を見つけたよ。みんな海鮮でいい？"
+          "en": "The set meal for seven is three hundred and sixty yuan, including tea.",
+          "zh-CN": "七人套餐三百六十元，含茶水。",
+          "ja": "7人用のセットはお茶付きで360元です。"
         },
         {
-          "en": "Mei doesn't eat fish, and Arun would like a halal-certified place.",
-          "zh-CN": "小梅不吃鱼，阿伦希望去有清真认证的店。",
-          "ja": "メイは魚を食べないし、アルンはハラール認証のある店を希望してるよ。"
+          "en": "That's within our budget of four hundred. Is there enough soft food for Grandma?",
+          "zh-CN": "没超过我们四百元的预算。软一点的菜够外婆吃吗？",
+          "ja": "予算の400元以内だね。おばあちゃんが食べられる柔らかい料理は十分ある？"
         },
         {
-          "en": "This one has the certification. Would there be enough choice for Mei?",
-          "zh-CN": "这家有认证。小梅能选的菜够吗？",
-          "ja": "ここは認証があるよ。メイが選べるものは十分あるかな？"
+          "en": "There's steamed fish and egg, but Mum also wants some soup.",
+          "zh-CN": "有清蒸鱼和蒸蛋，不过妈妈还想喝汤。",
+          "ja": "蒸し魚と茶碗蒸しがあるけど、お母さんはスープも欲しいって。"
         },
         {
-          "en": "It could work as long as there are dishes without fish in the sauce.",
-          "zh-CN": "只要有酱汁里也不含鱼的菜，应该就行。",
-          "ja": "たれにも魚を使っていない料理があれば大丈夫そうだね。"
+          "en": "How much is a pot of soup for the table?",
+          "zh-CN": "一桌人喝的一锅汤多少钱？",
+          "ja": "みんなで分けるスープは一鍋いくら？"
         },
         {
-          "en": "I'll call. How many dishes should I ask about?",
-          "zh-CN": "我打电话问问，要问几道菜？",
-          "ja": "電話してみる。何品くらい聞けばいい？"
+          "en": "The chicken soup is forty-eight. The winter melon soup is thirty-two.",
+          "zh-CN": "鸡汤四十八元，冬瓜汤三十二元。",
+          "ja": "鶏スープは48元、冬瓜スープは32元だよ。"
         },
         {
-          "en": "Ask about the tofu and the vegetable noodles. That should give her a choice.",
-          "zh-CN": "问问豆腐和蔬菜面吧，这样她有得选。",
-          "ja": "豆腐と野菜麺を聞いてみて。それなら選べると思うよ。"
+          "en": "Let's get the winter melon soup. That brings us to three hundred and ninety-two.",
+          "zh-CN": "点冬瓜汤吧，这样一共三百九十二。",
+          "ja": "冬瓜スープにしよう。合計392元だね。"
         },
         {
-          "en": "Both are available, and neither uses fish sauce.",
-          "zh-CN": "都有，而且两道都不用鱼露。",
-          "ja": "どちらもあって、両方とも魚醤は使わないって。"
+          "en": "Should we add a plate of fruit for twenty?",
+          "zh-CN": "再加一盘二十块的水果吗？",
+          "ja": "20元のフルーツも付ける？"
         },
         {
-          "en": "Great. I'll send Mei the menu so she can decide for herself.",
-          "zh-CN": "好，我把菜单发给小梅，让她自己决定。",
-          "ja": "よかった。メイにメニューを送って自分で決めてもらうね。"
+          "en": "We'd go over budget. Let's have the fruit we bought at home instead.",
+          "zh-CN": "会超预算。回家吃我们买好的水果吧。",
+          "ja": "予算を超えちゃうね。家で買っておいた果物を食べよう。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Only the tofu is available today, and the kitchen isn't sure about the sauce. Shall I book the table anyway?",
-          "zh-CN": "今天只有豆腐，厨房也不确定酱汁成分。还要订位吗？",
-          "ja": "今日は豆腐しかなくて、たれの材料もはっきりしないって。それでも予約する？"
+          "en": "The set now costs three hundred and seventy yuan. There's soup for thirty-two or extra greens for twenty-four. We still have four hundred.",
+          "zh-CN": "套餐现在三百七十元。汤三十二，加青菜二十四。预算还是四百。",
+          "ja": "セットは370元になったよ。スープは32元、追加の野菜は24元。予算は400元のままだよ。"
         },
         "cue": {
-          "en": "Hold the booking, explain whose needs are still unclear and propose a next step.",
-          "zh-CN": "先不订，说明谁的需求还没确认，再提出下一步。",
-          "ja": "予約を保留し、誰の希望を確認できていないかと次の行動を伝えましょう。"
+          "en": "Choose the extra dish that fits. Give the total and explain why you cannot choose the other dish.",
+          "zh-CN": "选预算内的加菜，报出总价，并解释为何不能选另一道。",
+          "ja": "予算内の追加料理を選び、合計ともう一方を選べない理由を伝えましょう。"
         },
         "model": {
-          "en": "Let's wait. We still don't know if Mei can eat the tofu. I'll ask her and look for another certified place too.",
-          "zh-CN": "先等等，还不知道小梅能不能吃豆腐。我问问她，也再找一家有认证的餐厅。",
-          "ja": "待とう。メイがその豆腐を食べられるか分からないよ。本人に聞いて、別の認証店も探してみるね。"
-        }
-      }
-    },
-    {
-      "number": 250,
-      "title": {
-        "en": "Keeping the day within budget",
-        "zh-CN": "把午饭和交通控制在预算里",
-        "ja": "昼食と交通費を予算に収める"
-      },
-      "words": [
-        {
-          "en": "per",
-          "zh-CN": "每",
-          "ja": "〜につき"
-        },
-        {
-          "en": "spend",
-          "zh-CN": "花费",
-          "ja": "使う"
-        }
-      ],
-      "phrase": {
-        "en": "no more than",
-        "zh-CN": "不超过",
-        "ja": "〜以内"
-      },
-      "dialogue": [
-        {
-          "en": "What's our budget for lunch and transport?",
-          "zh-CN": "咱们午饭和交通预算是多少？",
-          "ja": "昼食と交通費の予算はいくら？"
-        },
-        {
-          "en": "Let's spend no more than thirty dollars per person.",
-          "zh-CN": "每人不超过三十新元吧。",
-          "ja": "一人30ドル以内にしよう。"
-        },
-        {
-          "en": "Lunch is eighteen each. Is there room for a taxi?",
-          "zh-CN": "午饭每人十八，还够打车吗？",
-          "ja": "お昼は一人18だよ。タクシー代は残る？"
-        },
-        {
-          "en": "There are four of us, so we have forty-eight dollars left in total.",
-          "zh-CN": "咱们四个人，总共还剩四十八新元。",
-          "ja": "4人だから合計48ドル残るね。"
-        },
-        {
-          "en": "A car to the gardens is twenty-four, and the ride back costs the same.",
-          "zh-CN": "去花园车费二十四，回来也一样。",
-          "ja": "庭園まで車で24、帰りも同じだよ。"
-        },
-        {
-          "en": "That leaves nothing for drinks. Are they included in lunch?",
-          "zh-CN": "那就没钱买饮料了。午饭含饮料吗？",
-          "ja": "飲み物代が残らないね。ランチについてる？"
-        },
-        {
-          "en": "No. We could take the bus back for two dollars each.",
-          "zh-CN": "不含。回程可以坐公交，每人两元。",
-          "ja": "ついてないよ。帰りは一人2ドルでバスに乗れるね。"
-        },
-        {
-          "en": "Then it's six each going out and two coming back. That leaves four each for drinks.",
-          "zh-CN": "那去程每人六元，回来两元，每人还剩四元买饮料。",
-          "ja": "行きは一人6ドルで帰りは2ドル。飲み物に一人4ドル残るね。"
-        }
-      ],
-      "task": {
-        "prompt": {
-          "en": "The taxi now costs thirty-two dollars for four people. Lunch is eighteen each and the bus back is two. Can everyone buy a four-dollar drink?",
-          "zh-CN": "四人打车现在要三十二新元。午饭每人十八，回程公交两元。每人还能买四元的饮料吗？",
-          "ja": "4人でタクシーが32ドルになったよ。昼食は一人18で帰りのバスは2。全員4ドルの飲み物を買える？"
-        },
-        "cue": {
-          "en": "Keep the thirty-dollar limit per person. Explain the new total and give a cheaper option.",
-          "zh-CN": "每人上限三十新元，算出新总价，再给出更便宜的选择。",
-          "ja": "一人30ドル以内に収めます。新しい合計と、安く済む案を伝えましょう。"
-        },
-        "model": {
-          "en": "That would cost thirty-two dollars each. We can spend only two dollars on a drink or bring our own water.",
-          "zh-CN": "那样每人要三十二新元。饮料只能花两元，也可以自带水。",
-          "ja": "それだと一人32ドルだよ。飲み物は2ドルまでにするか、水を持っていこう。"
+          "en": "Let's get the greens. That's three hundred and ninety-four yuan. The soup would put us two yuan over budget.",
+          "zh-CN": "加青菜吧，总共三百九十四元。加汤的话就超两元了。",
+          "ja": "野菜にしよう。合計394元だよ。スープだと2元超えてしまうね。"
         }
       }
     },
     {
       "number": 251,
       "title": {
-        "en": "Moving the plan indoors",
-        "zh-CN": "下雨了，改成室内活动",
-        "ja": "雨なら屋内の予定に変える"
+        "en": "A change after the weather turns",
+        "zh-CN": "午饭后下大雨，临时换活动",
+        "ja": "昼食後の大雨で予定を変更"
       },
       "words": [
-        {
-          "en": "plan",
-          "zh-CN": "计划",
-          "ja": "予定"
-        },
         {
           "en": "weather",
           "zh-CN": "天气",
           "ja": "天気"
+        },
+        {
+          "en": "short",
+          "zh-CN": "短的",
+          "ja": "短い"
         }
       ],
       "phrase": {
-        "en": "in case it rains",
-        "zh-CN": "以防下雨",
-        "ja": "雨が降った場合に備えて"
+        "en": "how about we",
+        "zh-CN": "不如我们",
+        "ja": "〜するのはどう"
       },
       "dialogue": [
         {
-          "en": "The forecast has changed again. What should we do in case it rains?",
-          "zh-CN": "预报又变了。万一下雨怎么办？",
-          "ja": "また予報が変わったよ。雨が降ったらどうする？"
+          "en": "It's raining hard now. The garden walk after lunch won't work.",
+          "zh-CN": "现在雨很大，午饭后逛花园不行了。",
+          "ja": "すごい雨だね。昼食後の庭園散歩は無理だよ。"
         },
         {
-          "en": "Let's have a second plan in case it rains all morning.",
-          "zh-CN": "备个方案吧，免得整个上午都下雨。",
-          "ja": "午前中ずっと雨のときのために別の案を考えよう。"
+          "en": "How about we go back to Grandma's place and look at old photos?",
+          "zh-CN": "不如回外婆家一起看老照片？",
+          "ja": "おばあちゃんの家に戻って昔の写真でも見ない？"
         },
         {
-          "en": "How about the museum next to the station?",
-          "zh-CN": "车站旁的博物馆怎么样？",
-          "ja": "駅の隣の博物館はどう？"
+          "en": "She'd love that. It's only a short ride, but there are seven of us.",
+          "zh-CN": "她一定喜欢。路不远，可是我们有七个人。",
+          "ja": "喜ぶよ。乗ればすぐだけど7人いるね。"
         },
         {
-          "en": "That would keep us dry. Is there somewhere for Dad to sit?",
-          "zh-CN": "能避雨，里面有地方让爸爸坐吗？",
-          "ja": "雨を避けられるね。父が座れる所はある？"
+          "en": "I'll ask the restaurant if we can wait inside while we get two cars.",
+          "zh-CN": "我去问餐厅，叫两辆车的时候能否在里面等。",
+          "ja": "車を2台呼ぶ間、中で待てるか店に聞くね。"
         },
         {
-          "en": "There are seats in the main hall. It's free to go in today.",
-          "zh-CN": "大厅有座位，今天还免门票。",
-          "ja": "正面ホールに椅子があるよ。今日は入場無料だって。"
+          "en": "One car is here already. Who should go first?",
+          "zh-CN": "一辆车已经到了，谁先走？",
+          "ja": "もう1台来たよ。誰が先に行く？"
         },
         {
-          "en": "Great. Let's check the weather at eight and decide then.",
-          "zh-CN": "好，八点再看天气，到时再定。",
-          "ja": "いいね。8時に天気を確認して決めよう。"
+          "en": "Grandma, Mum and Dad can go first. Dad has the key.",
+          "zh-CN": "外婆和爸妈先走。爸爸有钥匙。",
+          "ja": "おばあちゃんと両親が先でいいよ。お父さんが鍵を持っているから。"
         },
         {
-          "en": "What about our lunch booking near the gardens?",
-          "zh-CN": "花园旁订好的午饭怎么办？",
-          "ja": "庭園の近くのランチの予約は？"
+          "en": "What if the weather gets worse while we're waiting for the other car?",
+          "zh-CN": "等另一辆车时雨更大了怎么办？",
+          "ja": "もう1台を待つ間に天気がもっと悪くなったら？"
         },
         {
-          "en": "I'll call and ask whether we can move it back half an hour.",
-          "zh-CN": "我打电话问问能否延后半小时。",
-          "ja": "電話して30分遅らせられるか聞いてみるよ。"
+          "en": "The four of us can wait by the side door. I'll call the driver and tell him exactly where we are.",
+          "zh-CN": "我们四个可以在侧门那儿等。我给司机打电话说清楚位置。",
+          "ja": "私たち4人は横の入り口で待てるよ。運転手に電話して場所を詳しく伝えるね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "It's eight. It's still raining, but the museum won't open until eleven. Lunch is booked for noon. What now?",
-          "zh-CN": "八点了，雨还在下，博物馆十一点才开门，午饭订了十二点。怎么安排？",
-          "ja": "8時でまだ雨だよ。博物館は11時開館で昼食の予約は正午。どうしよう？"
+          "en": "The rain has stopped, but Grandma wants to rest. Two people still want to visit the garden. What should we do?",
+          "zh-CN": "雨停了，可外婆想休息。还有两个人想去花园，怎么办？",
+          "ja": "雨はやんだけど祖母は休みたいそうだよ。二人は庭園に行きたいって。どうしよう？"
         },
         "cue": {
-          "en": "Choose a dry place to wait, keep the lunch booking and explain when to see the museum.",
-          "zh-CN": "选个能避雨的地方等，保留午餐预订，说明何时参观博物馆。",
-          "ja": "雨を避けられる待ち場所を決め、昼食の予約を変えずに博物館へ行く時間を提案しましょう。"
+          "en": "Offer to take Grandma home. Let the two visit the garden and agree to meet at her place at four.",
+          "zh-CN": "主动送外婆回家，让两个人去花园，约好四点在外婆家碰面。",
+          "ja": "祖母を送ると申し出て、二人には庭園を勧め、4時に祖母の家で会いましょう。"
         },
         "model": {
-          "en": "Let's meet at the station cafe, keep our noon lunch booking and visit the museum after lunch.",
-          "zh-CN": "去车站咖啡馆碰头，保留中午的订位，吃完午饭再逛博物馆吧。",
-          "ja": "駅のカフェで会って、正午の予約はそのままにして、昼食後に博物館へ行こう。"
+          "en": "I'll take Grandma home so she can rest. You two can visit the garden. Let's meet at her place at four.",
+          "zh-CN": "我送外婆回家休息。你们俩去花园吧，四点在她家见。",
+          "ja": "祖母を家に送って休んでもらうよ。二人は庭園に行ってね。4時に祖母の家で会おう。"
         }
       }
     },
     {
       "number": 252,
       "title": {
-        "en": "One clear update for the group",
-        "zh-CN": "把最终安排发到群里",
-        "ja": "決まった予定をグループに知らせる"
+        "en": "A voice message before the trip home",
+        "zh-CN": "回程前给家人留段语音",
+        "ja": "帰りの列車に乗る前の伝言"
       },
       "words": [
         {
-          "en": "everyone",
-          "zh-CN": "大家",
-          "ja": "みんな"
+          "en": "thanks",
+          "zh-CN": "感谢",
+          "ja": "感謝"
         },
         {
-          "en": "change",
-          "zh-CN": "变动",
-          "ja": "変更"
+          "en": "safe",
+          "zh-CN": "平安的",
+          "ja": "無事な"
         }
       ],
       "phrase": {
-        "en": "here's the plan",
-        "zh-CN": "安排是这样的",
-        "ja": "予定はこうです"
+        "en": "let you know when",
+        "zh-CN": "……时告诉你",
+        "ja": "〜したら知らせる"
       },
       "dialogue": [
         {
-          "en": "We've changed things three times. Can you tell everyone what we finally agreed on?",
-          "zh-CN": "改了三次了。你能告诉大家最后怎么定的吗？",
-          "ja": "3回も予定を変えたね。みんなに最終案を伝えてくれる？"
+          "en": "Did you and Mei make it to the station in time?",
+          "zh-CN": "你和小梅及时到车站了吗？",
+          "ja": "メイと二人で時間どおり駅に着いた？"
         },
         {
-          "en": "Sure. Here's the plan. We're meeting at the station cafe at ten.",
-          "zh-CN": "行。安排是这样的，十点在车站咖啡馆集合。",
-          "ja": "うん。予定はこうだよ。10時に駅のカフェで集合。"
+          "en": "Yes, we're at the gate now. Thanks for seeing us off.",
+          "zh-CN": "到了，现在在检票口。谢谢你们送我们。",
+          "ja": "うん、今改札にいるよ。見送りありがとう。"
         },
         {
-          "en": "Which station exit is closest to the cafe?",
-          "zh-CN": "哪个出口离咖啡馆最近？",
-          "ja": "カフェに一番近い出口はどこ？"
+          "en": "Grandma wants to know if you took the food she packed.",
+          "zh-CN": "外婆问她打包的吃的你们带了吗？",
+          "ja": "おばあちゃんが持たせた食べ物を持ったか聞いてるよ。"
         },
         {
-          "en": "Exit B. There's a lift next to the cafe for Dad.",
-          "zh-CN": "B 口。咖啡馆旁边有电梯，爸爸能用。",
-          "ja": "B出口。カフェの隣に父が使えるエレベーターがあるよ。"
+          "en": "We did. Please tell her we loved the lunch and the old photos.",
+          "zh-CN": "带了。告诉外婆，我们很喜欢那顿午饭，也喜欢那些老照片。",
+          "ja": "持ったよ。お昼も昔の写真もよかったって伝えてね。"
         },
         {
-          "en": "Did we change the lunch time in the end?",
-          "zh-CN": "最后午饭时间改了吗？",
-          "ja": "結局、昼食の時間は変えた？"
+          "en": "She'd like a copy of the photo with all seven of us.",
+          "zh-CN": "七个人的大合照，她想要一张。",
+          "ja": "7人全員の写真が欲しいって。"
         },
         {
-          "en": "No change there. Lunch is at noon, then we'll visit the museum.",
-          "zh-CN": "那个没改。中午十二点吃饭，之后去博物馆。",
-          "ja": "そこは変更なし。正午に昼食で、その後に博物館だよ。"
+          "en": "I'll have one printed in Shenzhen and send it to her this week.",
+          "zh-CN": "我这周在深圳洗一张寄给她。",
+          "ja": "今週深圳で1枚プリントして送るよ。"
         },
         {
-          "en": "What if someone's train runs late?",
-          "zh-CN": "要是有人坐的车晚点了呢？",
-          "ja": "誰かの電車が遅れたらどうする？"
+          "en": "Have a safe trip. Can you call us once you're home?",
+          "zh-CN": "一路平安。到家给我们打个电话好吗？",
+          "ja": "気をつけてね。家に着いたら電話してくれる？"
         },
         {
-          "en": "I'll ask everyone to message the group and meet us at lunch if they miss the morning.",
-          "zh-CN": "我会请大家在群里说一声，赶不上上午的活动就午饭时见。",
-          "ja": "グループに連絡して、午前中に間に合わなければ昼食から合流するよう伝えるよ。"
+          "en": "Of course. I'll let you know when we get home, even if it's late.",
+          "zh-CN": "当然，我们到家就报平安，再晚也会跟你们说一声。",
+          "ja": "もちろん。遅くなっても家に着いたら連絡するよ。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The cafe has no seats left. Meet at the museum entrance by Exit A at eleven, keep lunch at noon, and tell the group.",
-          "zh-CN": "咖啡馆没位了。改为十一点在 A 口旁的博物馆门口见，午餐仍是十二点。通知大家吧。",
-          "ja": "カフェは満席だよ。11時にA出口そばの博物館入口で集合、昼食は正午のまま。みんなに知らせて。"
+          "en": "Grandma is asleep. Can you leave her a message about the weekend, the family photo and your next visit?",
+          "zh-CN": "外婆睡了。能给她留段语音，说说周末、全家福和下次回来的安排吗？",
+          "ja": "祖母は寝たよ。週末のこと、家族写真、次の訪問について伝言を残してくれる？"
         },
         "cue": {
-          "en": "Write a short group message with the new time and place, the unchanged lunch time and what to do if late.",
-          "zh-CN": "发一条简短群消息，说清新的时间地点、不变的午饭时间，以及迟到怎么办。",
-          "ja": "新しい集合時刻と場所、変わらない昼食時間、遅れる場合の対応を短く伝えましょう。"
+          "en": "Thank Grandma for the meal, promise to send the photo this week and suggest visiting again next month.",
+          "zh-CN": "感谢外婆招待，答应本周寄照片，并提议下个月再去看她。",
+          "ja": "食事のお礼を言い、今週写真を送ると約束し、来月また訪ねたいと伝えましょう。"
         },
         "model": {
-          "en": "Meet at the museum entrance by Exit A at eleven. Lunch is still at noon. Message us if you're late.",
-          "zh-CN": "十一点在 A 口旁的博物馆门口见。午饭还是十二点。迟到的话在群里说一声。",
-          "ja": "11時にA出口そばの博物館入口で集合です。昼食は正午のまま。遅れる人は連絡してください。"
+          "en": "Grandma, thanks for a lovely lunch. I'll send you our family photo this week. Can we come and see you again next month?",
+          "zh-CN": "外婆，谢谢你招待我们吃了顿好饭。这周我把全家福寄给你，下个月我们再来看你好吗？",
+          "ja": "おばあちゃん、お昼ごちそうさま。今週家族写真を送るね。来月また会いに行ってもいい？"
         }
       }
     }

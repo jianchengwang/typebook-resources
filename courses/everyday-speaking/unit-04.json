@@ -1,514 +1,514 @@
 {
   "unit": 4,
   "title": {
-    "en": "Shopping and returns",
-    "zh-CN": "购物与退换",
-    "ja": "買い物と返品"
+    "en": "From clocking in to lunch",
+    "zh-CN": "从上班打卡到午休",
+    "ja": "出勤から昼休みまで"
   },
   "lessons": [
     {
       "number": 19,
       "title": {
-        "en": "Find an item",
-        "zh-CN": "在超市找商品",
-        "ja": "売り場を尋ねる"
+        "en": "The first day at a new office",
+        "zh-CN": "第一天去哪儿打卡",
+        "ja": "初日の出勤打刻"
       },
+      "words": [
+        {
+          "en": "start",
+          "zh-CN": "开始",
+          "ja": "始まる"
+        },
+        {
+          "en": "work",
+          "zh-CN": "工作",
+          "ja": "仕事"
+        }
+      ],
       "phrase": {
-        "en": "looking for",
-        "zh-CN": "在找",
-        "ja": "〜を探している"
+        "en": "clock in",
+        "zh-CN": "上班打卡",
+        "ja": "出勤の打刻をする"
       },
       "dialogue": [
         {
-          "en": "Can I help you find anything?",
-          "zh-CN": "有什么需要帮忙找的吗？",
-          "ja": "何かお探しですか？"
+          "en": "Is today your first day?",
+          "zh-CN": "今天第一天上班吗？",
+          "ja": "今日が初出勤ですか？"
         },
         {
-          "en": "I'm looking for rice noodles.",
-          "zh-CN": "我在找米粉。",
-          "ja": "米の麺を探しています。"
+          "en": "Yes. Where do I clock in?",
+          "zh-CN": "对，在哪儿打卡？",
+          "ja": "はい。出勤の打刻はどこですか？"
         },
         {
-          "en": "Try aisle six, next to the sauces.",
-          "zh-CN": "去六号通道看看，就在酱料旁边。",
-          "ja": "六番通路のソースの隣を見てください。"
+          "en": "See that small screen by the lift?",
+          "zh-CN": "看到电梯旁的小屏幕了吗？",
+          "ja": "エレベーター横の小さい画面が見えますか？"
         },
         {
-          "en": "Sorry, did you say six?",
-          "zh-CN": "不好意思，您说的是六号吗？",
-          "ja": "すみません、六番ですか？"
+          "en": "Yes. Do I use my card?",
+          "zh-CN": "看到了，刷卡吗？",
+          "ja": "はい。カードを使いますか？"
         },
         {
-          "en": "Yes, at the far end.",
-          "zh-CN": "对，在最里面。",
-          "ja": "はい、一番奥です。"
+          "en": "Just hold it near the screen.",
+          "zh-CN": "把卡靠近屏幕就行。",
+          "ja": "画面にかざすだけです。"
         },
         {
-          "en": "Do you also sell fresh ginger?",
-          "zh-CN": "你们也卖鲜姜吗？",
-          "ja": "生のショウガもありますか？"
+          "en": "What time does work start?",
+          "zh-CN": "几点开始上班？",
+          "ja": "仕事は何時からですか？"
         },
         {
-          "en": "We do. It's near the garlic.",
-          "zh-CN": "有，就在大蒜附近。",
-          "ja": "はい、ニンニクの近くです。"
+          "en": "Nine. You're a little early.",
+          "zh-CN": "九点，你来得有点早。",
+          "ja": "9時です。少し早いですね。"
         },
         {
-          "en": "Great, I know where that is. Thanks!",
-          "zh-CN": "太好了，我知道在哪儿。谢谢！",
-          "ja": "よかった、そこなら分かります。ありがとう！"
+          "en": "Good. I have time for a cup of tea.",
+          "zh-CN": "那好，还来得及喝杯茶。",
+          "ja": "よかった。お茶を一杯飲めますね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Did you find everything you needed?",
-          "zh-CN": "您要的东西都找到了吗？",
-          "ja": "お探しの物は全部見つかりましたか？"
+          "en": "The screen by the lift is off today. Do you have the app?",
+          "zh-CN": "电梯边的屏幕今天没开。你有那个应用吗？",
+          "ja": "今日はエレベーター横の画面が消えています。アプリはありますか？"
         },
         "cue": {
-          "en": "Say you still need batteries and ask which aisle to try.",
-          "zh-CN": "说还需要电池，并问在哪条通道。",
-          "ja": "電池がまだ見つからないと伝え、何番通路か聞きましょう。"
+          "en": "Say you have it and ask how to clock in on your phone.",
+          "zh-CN": "说已经装了，再问怎么用手机打卡。",
+          "ja": "アプリはあると伝えて、スマホで打刻する方法を聞きましょう。"
         },
         "model": {
-          "en": "I'm still looking for batteries. Which aisle are they in?",
-          "zh-CN": "我还在找电池。它们在哪个通道？",
-          "ja": "まだ電池を探しています。何番通路ですか？"
+          "en": "Yes, I have it. How do I clock in on my phone?",
+          "zh-CN": "有的，用手机怎么打卡？",
+          "ja": "はい、入っています。スマホではどうやって打刻しますか？"
         }
-      },
-      "words": [
-        {
-          "en": "sell",
-          "zh-CN": "卖",
-          "ja": "売る"
-        },
-        {
-          "en": "fresh",
-          "zh-CN": "新鲜的",
-          "ja": "新鮮な"
-        }
-      ]
+      }
     },
     {
       "number": 20,
       "title": {
-        "en": "Choose a size",
-        "zh-CN": "试穿与挑尺码",
-        "ja": "試着とサイズ選び"
+        "en": "A seat near the window",
+        "zh-CN": "找个靠窗的工位",
+        "ja": "窓際の席を探す"
       },
+      "words": [
+        {
+          "en": "free",
+          "zh-CN": "空着的",
+          "ja": "空いている"
+        },
+        {
+          "en": "desk",
+          "zh-CN": "办公桌",
+          "ja": "机"
+        }
+      ],
       "phrase": {
-        "en": "try this on",
-        "zh-CN": "试穿这件",
-        "ja": "これを試着する"
+        "en": "is this seat free",
+        "zh-CN": "这个座位有人吗",
+        "ja": "この席は空いていますか"
       },
       "dialogue": [
         {
-          "en": "That's our new raincoat.",
-          "zh-CN": "这是我们新到的雨衣。",
-          "ja": "新作のレインコートです。"
+          "en": "Are you looking for a desk?",
+          "zh-CN": "你在找工位吗？",
+          "ja": "席をお探しですか？"
         },
         {
-          "en": "Could I try this on?",
-          "zh-CN": "我可以试穿一下吗？",
-          "ja": "これを試着してもいいですか？"
+          "en": "Yes. Is this seat free?",
+          "zh-CN": "对，这个座位有人吗？",
+          "ja": "はい。ここは空いていますか？"
         },
         {
-          "en": "Sure. The fitting rooms are on your left.",
-          "zh-CN": "当然，试衣间在左边。",
-          "ja": "はい、試着室は左手です。"
+          "en": "Mei sits there on Mondays.",
+          "zh-CN": "小梅周一坐这儿。",
+          "ja": "月曜日はメイさんがそこに座ります。"
         },
         {
-          "en": "Thanks. Do you have this in a medium?",
-          "zh-CN": "谢谢。这款有中号吗？",
-          "ja": "ありがとう。これのMサイズはありますか？"
+          "en": "What about that desk by the window?",
+          "zh-CN": "窗边那张桌子呢？",
+          "ja": "窓際のあの机はどうですか？"
         },
         {
-          "en": "Here you go. How does it fit?",
-          "zh-CN": "给您。穿着合身吗？",
-          "ja": "どうぞ。サイズはいかがですか？"
+          "en": "That one's free until lunch.",
+          "zh-CN": "那张午饭前都没人。",
+          "ja": "そこはお昼まで空いていますよ。"
         },
         {
-          "en": "The sleeves are a little short.",
-          "zh-CN": "袖子有点短。",
-          "ja": "袖が少し短いです。"
+          "en": "Perfect. I only need it this morning.",
+          "zh-CN": "正好，我只用一上午。",
+          "ja": "ちょうどいいです。午前中だけ使います。"
         },
         {
-          "en": "Would you like to try a large?",
-          "zh-CN": "想试试大号吗？",
-          "ja": "Lサイズを試しますか？"
+          "en": "Do you need a chair?",
+          "zh-CN": "你还缺椅子吗？",
+          "ja": "椅子は要りますか？"
         },
         {
-          "en": "Yes, in blue if you have it.",
-          "zh-CN": "好的，有蓝色的话请拿蓝色。",
-          "ja": "はい、青があればお願いします。"
+          "en": "I've got one, thanks.",
+          "zh-CN": "有了，谢谢。",
+          "ja": "もうあります。ありがとう。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "How do those shoes feel?",
-          "zh-CN": "这双鞋穿着感觉怎么样？",
-          "ja": "その靴の履き心地はいかがですか？"
+          "en": "There's a free desk near the door. Would you like it?",
+          "zh-CN": "门边有个空位，你要坐吗？",
+          "ja": "ドアのそばの机が空いています。使いますか？"
         },
         "cue": {
-          "en": "Say they feel tight and ask for the next size up.",
-          "zh-CN": "说有点紧，想试大一号。",
-          "ja": "少しきついので一つ大きいサイズを頼みましょう。"
+          "en": "Choose the desk by the door and ask if it is free all day.",
+          "zh-CN": "选门边的位置，问能不能用一整天。",
+          "ja": "ドアのそばの席を選び、一日使えるか聞きましょう。"
         },
         "model": {
-          "en": "They're a bit tight. Could I try the next size up?",
-          "zh-CN": "有点紧。我能试试大一号吗？",
-          "ja": "少しきついです。一つ大きいサイズを試せますか？"
+          "en": "Yes, please. Is that desk free all day?",
+          "zh-CN": "好啊，那张桌子一整天都空着吗？",
+          "ja": "はい、お願いします。そこは一日中空いていますか？"
         }
-      },
-      "words": [
-        {
-          "en": "try",
-          "zh-CN": "尝试",
-          "ja": "試す"
-        },
-        {
-          "en": "short",
-          "zh-CN": "短的",
-          "ja": "短い"
-        }
-      ]
+      }
     },
     {
       "number": 21,
       "title": {
-        "en": "Compare two options",
-        "zh-CN": "比较商品",
-        "ja": "二つの商品を比べる"
+        "en": "Hot water in the pantry",
+        "zh-CN": "茶水间接热水",
+        "ja": "給湯室でお湯をくむ"
       },
+      "words": [
+        {
+          "en": "water",
+          "zh-CN": "水",
+          "ja": "水"
+        },
+        {
+          "en": "button",
+          "zh-CN": "按钮",
+          "ja": "ボタン"
+        }
+      ],
       "phrase": {
-        "en": "the difference between",
-        "zh-CN": "……之间的区别",
-        "ja": "〜の違い"
+        "en": "press and hold",
+        "zh-CN": "按住不放",
+        "ja": "長押しする"
       },
       "dialogue": [
         {
-          "en": "Both of these bags are on sale.",
-          "zh-CN": "这两款包都在打折。",
-          "ja": "どちらのバッグもセール中です。"
+          "en": "Are you making tea?",
+          "zh-CN": "在泡茶吗？",
+          "ja": "お茶を入れてるの？"
         },
         {
-          "en": "What's the difference between them?",
-          "zh-CN": "它们有什么区别？",
-          "ja": "どこが違いますか？"
+          "en": "I'm trying to get some hot water.",
+          "zh-CN": "我想接点热水。",
+          "ja": "お湯を出そうとしてるんです。"
         },
         {
-          "en": "This one is lighter. That one holds more.",
-          "zh-CN": "这个更轻，那个能装更多东西。",
-          "ja": "こちらは軽く、あちらはたくさん入ります。"
+          "en": "The red button is for hot water.",
+          "zh-CN": "红色按钮出热水。",
+          "ja": "赤いボタンがお湯だよ。"
         },
         {
-          "en": "Will my laptop fit in the smaller one?",
-          "zh-CN": "小的能放下我的笔记本电脑吗？",
-          "ja": "小さいほうにノートパソコンは入りますか？"
+          "en": "Do I press and hold it?",
+          "zh-CN": "要一直按住吗？",
+          "ja": "長押しするんですか？"
         },
         {
-          "en": "It should. You're welcome to try.",
-          "zh-CN": "应该可以，您可以试试。",
-          "ja": "入ると思います。試してみてください。"
+          "en": "Yes. Let go when the cup is full.",
+          "zh-CN": "对，杯子满了就松手。",
+          "ja": "うん。いっぱいになったら離してね。"
         },
         {
-          "en": "It fits. How much is it after the discount?",
-          "zh-CN": "放得下。打完折多少钱？",
-          "ja": "入りました。割引後はいくらですか？"
+          "en": "There we go. Would you like some tea?",
+          "zh-CN": "接好了。你也来点茶吗？",
+          "ja": "出ました。お茶はいかがですか？"
         },
         {
-          "en": "Forty dollars, down from sixty.",
-          "zh-CN": "原价六十美元，现在四十。",
-          "ja": "六十ドルが四十ドルです。"
+          "en": "I'd love some. What kind is it?",
+          "zh-CN": "好啊，什么茶？",
+          "ja": "うれしいな。何のお茶？"
         },
         {
-          "en": "I'll take the lighter one, then.",
-          "zh-CN": "那我要轻的那个。",
-          "ja": "では軽いほうをいただきます。"
+          "en": "It's green tea from Hangzhou.",
+          "zh-CN": "杭州的绿茶。",
+          "ja": "杭州の緑茶です。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "We have a basic model and a travel model.",
-          "zh-CN": "我们有基础款和旅行款。",
-          "ja": "標準モデルと旅行用モデルがあります。"
+          "en": "I want cold water. Which button should I use?",
+          "zh-CN": "我想接凉水，按哪个键？",
+          "ja": "冷たい水が欲しいんですが、どのボタンですか？"
         },
         "cue": {
-          "en": "Ask about the difference and which one costs less.",
-          "zh-CN": "问两款的区别和哪一款更便宜。",
-          "ja": "違いと、どちらが安いかを聞きましょう。"
+          "en": "Tell your coworker to hold the blue button and then let go.",
+          "zh-CN": "请同事按住蓝色按钮，接好后松手。",
+          "ja": "青いボタンを押し続けて、入ったら離すように説明しましょう。"
         },
         "model": {
-          "en": "What's the difference between the two? Which one is cheaper?",
-          "zh-CN": "这两款有什么区别？哪个更便宜？",
-          "ja": "二つの違いは何ですか？どちらが安いですか？"
+          "en": "Press and hold the blue button. Let go when you have enough.",
+          "zh-CN": "按住蓝色按钮，接够了就松手。",
+          "ja": "青いボタンを長押しして、必要な分が入ったら離してください。"
         }
-      },
-      "words": [
-        {
-          "en": "difference",
-          "zh-CN": "区别",
-          "ja": "違い"
-        },
-        {
-          "en": "fit",
-          "zh-CN": "装得下",
-          "ja": "収まる"
-        }
-      ]
+      }
     },
     {
       "number": 22,
       "title": {
-        "en": "At the checkout",
-        "zh-CN": "收银台结账",
-        "ja": "レジで支払う"
+        "en": "A canteen lunch",
+        "zh-CN": "食堂打饭",
+        "ja": "社員食堂で昼食を選ぶ"
       },
+      "words": [
+        {
+          "en": "rice",
+          "zh-CN": "米饭",
+          "ja": "ご飯"
+        },
+        {
+          "en": "fish",
+          "zh-CN": "鱼",
+          "ja": "魚"
+        }
+      ],
       "phrase": {
-        "en": "was marked",
-        "zh-CN": "标价是",
-        "ja": "〜と値札に書いてあった"
+        "en": "half a bowl",
+        "zh-CN": "半碗",
+        "ja": "おわん半分"
       },
       "dialogue": [
         {
-          "en": "Your total is thirty-two dollars.",
-          "zh-CN": "一共三十二美元。",
-          "ja": "合計三十二ドルです。"
+          "en": "Rice or noodles today?",
+          "zh-CN": "今天吃饭还是吃面？",
+          "ja": "今日はご飯と麺、どちらにしますか？"
         },
         {
-          "en": "I think the tea was marked five dollars.",
-          "zh-CN": "我记得茶叶标的是五美元。",
-          "ja": "お茶は五ドルと表示されていたと思います。"
+          "en": "Rice, please. Just half a bowl.",
+          "zh-CN": "米饭，半碗就好。",
+          "ja": "ご飯をおわん半分だけください。"
         },
         {
-          "en": "It came up as eight. Was there a sign?",
-          "zh-CN": "机器显示八美元。货架上有标牌吗？",
-          "ja": "レジでは八ドルです。表示がありましたか？"
+          "en": "Which two dishes would you like?",
+          "zh-CN": "要哪两个菜？",
+          "ja": "おかずを二つ選んでください。"
         },
         {
-          "en": "Yes, right below the green boxes.",
-          "zh-CN": "有，就在绿色盒子的正下方。",
-          "ja": "はい、緑の箱のすぐ下です。"
+          "en": "The fish and the greens, please.",
+          "zh-CN": "鱼和青菜，谢谢。",
+          "ja": "魚と青菜をお願いします。"
         },
         {
-          "en": "You're right. That brings it down to twenty-nine.",
-          "zh-CN": "您说得对。这样就是二十九美元。",
-          "ja": "おっしゃるとおりです。二十九ドルになります。"
+          "en": "Do you want some sauce on the rice?",
+          "zh-CN": "米饭上要浇点汁吗？",
+          "ja": "ご飯にたれをかけますか？"
         },
         {
-          "en": "Thanks for checking. Can I tap my card?",
-          "zh-CN": "谢谢您核对。我可以感应刷卡吗？",
-          "ja": "確認ありがとうございます。タッチ決済はできますか？"
+          "en": "A little, please. Is the soup extra?",
+          "zh-CN": "浇一点吧。汤要另外付钱吗？",
+          "ja": "少しお願いします。スープは別料金ですか？"
         },
         {
-          "en": "Yes, right here. Do you need a bag?",
-          "zh-CN": "可以，就在这里。需要袋子吗？",
-          "ja": "はい、こちらです。袋は要りますか？"
+          "en": "No, it comes with the meal.",
+          "zh-CN": "不用，套餐里含汤。",
+          "ja": "いいえ、セットについています。"
         },
         {
-          "en": "No thanks, I brought my own.",
-          "zh-CN": "不用了，谢谢。我自己带了。",
-          "ja": "結構です。持ってきました。"
+          "en": "Then I'll have some soup too.",
+          "zh-CN": "那我也来点汤。",
+          "ja": "それならスープもいただきます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "That's twelve dollars for the bread.",
-          "zh-CN": "面包十二美元。",
-          "ja": "パンは十二ドルです。"
+          "en": "We're out of fish. Would chicken be all right?",
+          "zh-CN": "鱼卖完了，换成鸡肉行吗？",
+          "ja": "魚は売り切れました。鶏肉でいいですか？"
         },
         "cue": {
-          "en": "You saw a price of nine dollars. Ask for a price check.",
-          "zh-CN": "你看到标价为九美元，请收银员核对。",
-          "ja": "九ドルという表示を見ました。値段を確認してもらいましょう。"
+          "en": "Accept the chicken and ask for half a bowl of rice with no sauce.",
+          "zh-CN": "同意换鸡肉，米饭要半碗，不浇汁。",
+          "ja": "鶏肉にして、ご飯は半分、たれなしで頼みましょう。"
         },
         "model": {
-          "en": "It was marked nine dollars. Could you check the price?",
-          "zh-CN": "标价是九美元。可以帮我核对一下吗？",
-          "ja": "九ドルと表示されていました。価格を確認してもらえますか？"
+          "en": "Chicken is fine. Half a bowl of rice with no sauce, please.",
+          "zh-CN": "鸡肉可以。米饭半碗，不浇汁，谢谢。",
+          "ja": "鶏肉で大丈夫です。ご飯は半分で、たれはなしでお願いします。"
         }
-      },
-      "words": [
-        {
-          "en": "below",
-          "zh-CN": "在……下面",
-          "ja": "〜の下に"
-        },
-        {
-          "en": "own",
-          "zh-CN": "自己的东西",
-          "ja": "自分のもの"
-        }
-      ]
+      }
     },
     {
       "number": 23,
       "title": {
-        "en": "An exchange",
-        "zh-CN": "换一件商品",
-        "ja": "商品を交換する"
+        "en": "Heating up lunch from home",
+        "zh-CN": "热一下自带的午饭",
+        "ja": "持参したお弁当を温める"
       },
+      "words": [
+        {
+          "en": "heat",
+          "zh-CN": "加热",
+          "ja": "温める"
+        },
+        {
+          "en": "minute",
+          "zh-CN": "分钟",
+          "ja": "分"
+        }
+      ],
       "phrase": {
-        "en": "exchange this",
-        "zh-CN": "换这件商品",
-        "ja": "これを交換する"
+        "en": "heat it up",
+        "zh-CN": "把它热一下",
+        "ja": "温め直す"
       },
       "dialogue": [
         {
-          "en": "What can I do for you?",
-          "zh-CN": "有什么可以帮您的？",
-          "ja": "どうされましたか？"
+          "en": "Did you bring lunch today?",
+          "zh-CN": "你今天带饭了？",
+          "ja": "今日はお弁当を持ってきたの？"
         },
         {
-          "en": "I'd like to exchange this sweater.",
-          "zh-CN": "我想换一下这件毛衣。",
-          "ja": "このセーターを交換したいです。"
+          "en": "Yes. Where can I heat it up?",
+          "zh-CN": "对，在哪儿能热一下？",
+          "ja": "うん。どこで温められる？"
         },
         {
-          "en": "Is there something wrong with it?",
-          "zh-CN": "毛衣有什么问题吗？",
-          "ja": "何か問題がありましたか？"
+          "en": "There's a microwave next to the fridge.",
+          "zh-CN": "冰箱旁边有微波炉。",
+          "ja": "冷蔵庫の隣に電子レンジがあるよ。"
         },
         {
-          "en": "It's fine, but it's too big for me.",
-          "zh-CN": "质量没问题，就是我穿着太大。",
-          "ja": "問題はないのですが、私には大きすぎます。"
+          "en": "Is anyone using it now?",
+          "zh-CN": "现在有人用吗？",
+          "ja": "今、誰か使ってる？"
         },
         {
-          "en": "Did you keep the receipt?",
-          "zh-CN": "收据还在吗？",
-          "ja": "レシートはお持ちですか？"
+          "en": "My lunch is in there. One more minute.",
+          "zh-CN": "我的饭在里面，还要一分钟。",
+          "ja": "私のが入ってるよ。あと1分。"
         },
         {
-          "en": "Yes, here it is. I bought it yesterday.",
-          "zh-CN": "在，给您。我昨天买的。",
-          "ja": "はい、こちらです。昨日買いました。"
+          "en": "No problem. I'll get a spoon.",
+          "zh-CN": "没事，我先拿个勺子。",
+          "ja": "大丈夫。スプーンを取ってくるね。"
         },
         {
-          "en": "We have a smaller one in gray.",
-          "zh-CN": "我们有一件小一码的灰色款。",
-          "ja": "一つ小さいサイズならグレーがあります。"
+          "en": "There you go. It's your turn.",
+          "zh-CN": "好了，轮到你了。",
+          "ja": "終わったよ。どうぞ。"
         },
         {
-          "en": "Could I try it on before I decide?",
-          "zh-CN": "我能试穿后再决定吗？",
-          "ja": "決める前に試着してもいいですか？"
+          "en": "Thanks. Save me a seat, will you?",
+          "zh-CN": "谢谢，帮我留个座好吗？",
+          "ja": "ありがとう。席を取っておいてくれる？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Would you like a refund or an exchange?",
-          "zh-CN": "您想退款还是换货？",
-          "ja": "返金と交換のどちらをご希望ですか？"
+          "en": "Shall we go down for lunch together?",
+          "zh-CN": "咱们一起下楼吃饭吧？",
+          "ja": "一緒に下にお昼を食べに行かない？"
         },
         "cue": {
-          "en": "Ask to exchange a shirt for the same size in white.",
-          "zh-CN": "要求把衬衫换成同尺码的白色款。",
-          "ja": "シャツを同じサイズの白に交換してもらいましょう。"
+          "en": "Explain that you brought lunch and need to warm it first.",
+          "zh-CN": "说你带了午饭，需要先热一下。",
+          "ja": "お弁当を持ってきたので、先に温めたいと説明しましょう。"
         },
         "model": {
-          "en": "Could I exchange this shirt for a white one in the same size?",
-          "zh-CN": "能把这件衬衫换成同码白色的吗？",
-          "ja": "このシャツを同じサイズの白と交換できますか？"
+          "en": "I brought my lunch. Can I heat it up first?",
+          "zh-CN": "我带了饭，能让我先热一下吗？",
+          "ja": "お弁当を持ってきたんだ。先に温めてもいい？"
         }
-      },
-      "words": [
-        {
-          "en": "exchange",
-          "zh-CN": "更换",
-          "ja": "交換する"
-        },
-        {
-          "en": "decide",
-          "zh-CN": "决定",
-          "ja": "決める"
-        }
-      ]
+      }
     },
     {
       "number": 24,
       "title": {
-        "en": "Return a faulty item",
-        "zh-CN": "退掉有问题的商品",
-        "ja": "不具合のある商品を返品する"
+        "en": "A short rest before work",
+        "zh-CN": "午休后别错过会议",
+        "ja": "昼休みの後の会議に備える"
       },
+      "words": [
+        {
+          "en": "break",
+          "zh-CN": "休息时间",
+          "ja": "休憩"
+        },
+        {
+          "en": "back",
+          "zh-CN": "回来",
+          "ja": "戻って"
+        }
+      ],
       "phrase": {
-        "en": "a refund",
-        "zh-CN": "一笔退款",
-        "ja": "返金"
+        "en": "a short break",
+        "zh-CN": "短暂休息",
+        "ja": "短い休憩"
       },
       "dialogue": [
         {
-          "en": "Hello. How can I help today?",
-          "zh-CN": "您好，今天需要什么帮助？",
-          "ja": "こんにちは。どうされましたか？"
+          "en": "Want to get coffee downstairs?",
+          "zh-CN": "要下楼喝咖啡吗？",
+          "ja": "下にコーヒーを飲みに行かない？"
         },
         {
-          "en": "I'd like a refund for this lamp.",
-          "zh-CN": "我想退掉这盏灯并退款。",
-          "ja": "このランプを返品して返金してほしいです。"
+          "en": "I'll pass. I need a short break.",
+          "zh-CN": "我就不去了，想歇一会儿。",
+          "ja": "今日はやめておく。少し休みたいんだ。"
         },
         {
-          "en": "Can you tell me what happened?",
-          "zh-CN": "能告诉我出了什么问题吗？",
-          "ja": "どういう状態か教えていただけますか？"
+          "en": "Did you sleep badly last night?",
+          "zh-CN": "昨晚没睡好？",
+          "ja": "昨夜、よく眠れなかったの？"
         },
         {
-          "en": "It worked yesterday, but it won't turn on now.",
-          "zh-CN": "昨天还好好的，现在打不开了。",
-          "ja": "昨日は使えましたが、今は点きません。"
+          "en": "The baby woke up three times.",
+          "zh-CN": "宝宝醒了三次。",
+          "ja": "赤ちゃんが3回起きたんだ。"
         },
         {
-          "en": "Do you have the order number?",
-          "zh-CN": "有订单号吗？",
-          "ja": "注文番号は分かりますか？"
+          "en": "When do you have to be back?",
+          "zh-CN": "几点得回来？",
+          "ja": "何時に戻るの？"
         },
         {
-          "en": "Yes. Can I show you the email on my phone?",
-          "zh-CN": "有。我可以给您看手机上的邮件吗？",
-          "ja": "はい。スマホのメールをお見せしてもいいですか？"
+          "en": "Our meeting starts at one thirty.",
+          "zh-CN": "我们一点半开会。",
+          "ja": "1時半から会議があるよ。"
         },
         {
-          "en": "That's fine. The refund will go back on your card.",
-          "zh-CN": "可以。退款会原路退到您的卡上。",
-          "ja": "大丈夫です。カードに返金します。"
+          "en": "Should I give you a call at one?",
+          "zh-CN": "一点钟要我打电话叫你吗？",
+          "ja": "1時に電話しようか？"
         },
         {
-          "en": "Thanks. How long will that take?",
-          "zh-CN": "谢谢。需要多长时间？",
-          "ja": "ありがとう。どのくらいかかりますか？"
+          "en": "Thanks. I'll set an alarm and be back by one fifteen.",
+          "zh-CN": "谢谢，我会定闹钟，一点一刻前回来。",
+          "ja": "ありがとう。アラームをかけて1時15分までに戻るよ。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Would you like us to replace the kettle?",
-          "zh-CN": "您想让我们换一个水壶吗？",
-          "ja": "ケトルを交換しましょうか？"
+          "en": "The meeting is now at one. Can you still take a break?",
+          "zh-CN": "会议改到一点了，你还有时间休息吗？",
+          "ja": "会議が1時になったよ。まだ休めそう？"
         },
         "cue": {
-          "en": "Decline, explain that it leaks and ask for your money back.",
-          "zh-CN": "谢绝换货，说明水壶漏水，要求退款。",
-          "ja": "交換を断り、水漏れすると説明して返金を頼みましょう。"
+          "en": "Say you can rest for ten minutes and be back by twelve fifty.",
+          "zh-CN": "说还能休息十分钟，十二点五十前回来。",
+          "ja": "10分休んで12時50分までに戻れると伝えましょう。"
         },
         "model": {
-          "en": "No thanks. It leaks, so I'd prefer a refund.",
-          "zh-CN": "不用了，谢谢。它漏水，我更想退款。",
-          "ja": "いいえ、水が漏れるので返金をお願いします。"
+          "en": "Yes, I can take a ten-minute break. I'll be back by twelve fifty.",
+          "zh-CN": "可以，我还能休息十分钟，十二点五十前回来。",
+          "ja": "うん、10分休めるよ。12時50分までに戻るね。"
         }
-      },
-      "words": [
-        {
-          "en": "yesterday",
-          "zh-CN": "昨天",
-          "ja": "昨日"
-        },
-        {
-          "en": "show",
-          "zh-CN": "给……看",
-          "ja": "見せる"
-        }
-      ]
+      }
     }
   ]
 }

@@ -1,512 +1,512 @@
 {
   "unit": 35,
   "title": {
-    "en": "Living in an apartment complex",
-    "zh-CN": "小区物业、水电和网络",
-    "ja": "集合住宅の管理と生活インフラ"
+    "en": "Intercity trains and ferries",
+    "zh-CN": "高铁与渡轮出行",
+    "ja": "高速鉄道とフェリーの旅"
   },
   "lessons": [
     {
       "number": 205,
       "title": {
-        "en": "Getting a gate card",
-        "zh-CN": "办理门禁卡",
-        "ja": "入館カードを作る"
+        "en": "Two stations in one city",
+        "zh-CN": "别把高铁站名听错",
+        "ja": "同じ町の駅名を聞き分ける"
       },
       "words": [
         {
-          "en": "card",
-          "zh-CN": "卡片",
-          "ja": "カード"
+          "en": "south",
+          "zh-CN": "南、南边",
+          "ja": "南"
         },
         {
-          "en": "enter",
-          "zh-CN": "进入",
-          "ja": "入る"
+          "en": "name",
+          "zh-CN": "名称",
+          "ja": "名前"
         }
       ],
       "phrase": {
-        "en": "apply for",
-        "zh-CN": "申请",
-        "ja": "申し込む"
+        "en": "make sure we're",
+        "zh-CN": "确认我们……",
+        "ja": "私たちが〜か確かめる"
       },
       "dialogue": [
         {
-          "en": "Welcome to the management office. Have you just moved in?",
-          "zh-CN": "欢迎来物业服务中心，您刚搬来吗？",
-          "ja": "管理事務所へようこそ。引っ越してきたばかりですか？"
+          "en": "The driver wants to know which station we're going to.",
+          "zh-CN": "司机问咱们去哪个站。",
+          "ja": "運転手さんがどの駅に行くか聞いてるよ。"
         },
         {
-          "en": "Yes, I'd like to apply for a gate card.",
-          "zh-CN": "对，我想办张门禁卡。",
-          "ja": "はい。入館カードを申し込みたいです。"
+          "en": "Can you check the full name on the ticket?",
+          "zh-CN": "你能核对一下票上的完整站名吗？",
+          "ja": "切符に書いてある正式な駅名を確認してくれる？"
         },
         {
-          "en": "Do you own the flat or rent it?",
-          "zh-CN": "您是业主还是租户？",
-          "ja": "持ち家ですか、賃貸ですか？"
+          "en": "It says Guangzhou South, not Guangzhou East.",
+          "zh-CN": "写的是广州南，不是广州东。",
+          "ja": "広州南だよ。広州東じゃない。"
         },
         {
-          "en": "I rent it. What do I need to bring?",
-          "zh-CN": "我是租户，需要带什么？",
-          "ja": "賃貸です。何を持ってくればいいですか？"
+          "en": "Let's make sure we're going to the south station.",
+          "zh-CN": "确认一下咱们去的是南站吧。",
+          "ja": "南駅に向かっているか確認しよう。"
         },
         {
-          "en": "For this building, we need to see your rental agreement.",
-          "zh-CN": "我们这栋楼需要看租房合同。",
-          "ja": "この建物では賃貸契約書を確認しています。"
+          "en": "The map is set to Guangzhou Railway Station.",
+          "zh-CN": "地图设的是广州站。",
+          "ja": "地図の目的地は広州駅になってるよ。"
         },
         {
-          "en": "I have a copy here. Can I enter through either gate with the card?",
-          "zh-CN": "这儿有份合同。办好卡两个门都能进吗？",
-          "ja": "写しがあります。このカードでどちらの門からも入れますか？"
+          "en": "That's a different place. I'll change the destination.",
+          "zh-CN": "那是另一个地方，我来改目的地。",
+          "ja": "そこは別の駅だよ。行き先を変えるね。"
         },
         {
-          "en": "Yes, but the side gate closes at ten.",
-          "zh-CN": "能，不过侧门十点关。",
-          "ja": "はい。ただし通用門は10時に閉まります。"
+          "en": "Does the new route look right?",
+          "zh-CN": "新路线对了吗？",
+          "ja": "新しいルートは合ってる？"
         },
         {
-          "en": "So after ten I use the main gate, right?",
-          "zh-CN": "那十点后走正门对吗？",
-          "ja": "では10時以降は正門ですね？"
+          "en": "Yes, it says Guangzhou South now. I'll show the driver.",
+          "zh-CN": "对，现在显示广州南了。我给司机看一下。",
+          "ja": "うん、今は広州南と出てる。運転手さんに見せるね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "My housemate works late. Can we share a card or get two?",
-          "zh-CN": "室友下班晚。我们共用一张卡还是能办两张？",
-          "ja": "同居人の帰りが遅いんです。カードは共用ですか、2枚作れますか？"
+          "en": "Your ticket says Hangzhou East, but the driver heard Hangzhou. How will you correct that?",
+          "zh-CN": "车票写着杭州东，但司机听成了杭州站。你怎么纠正？",
+          "ja": "切符は杭州東ですが、運転手さんは杭州駅と聞き取りました。どう訂正しますか？"
         },
         "cue": {
-          "en": "Ask the office about a second card and entry after ten.",
-          "zh-CN": "替室友询问第二张卡和十点后的入口。",
-          "ja": "同居人用の2枚目のカードと10時以降の入口を事務所に確認しましょう。"
+          "en": "Emphasize the full station name and offer to show the ticket.",
+          "zh-CN": "强调完整站名，并提出给司机看车票。",
+          "ja": "正式な駅名をはっきり伝え、切符を見せると申し出ましょう。"
         },
         "model": {
-          "en": "Can my housemate apply for a second card? Which gate should she use after ten?",
-          "zh-CN": "室友能再办一张卡吗？她十点以后应该走哪个门？",
-          "ja": "同居人はもう1枚申請できますか。10時以降はどの門を使えばいいですか？"
+          "en": "We're going to Hangzhou East Station. Here's the full name on my ticket.",
+          "zh-CN": "我们要去杭州东站。您看，这是车票上的完整站名。",
+          "ja": "杭州東駅までお願いします。切符にある正式な駅名はこちらです。"
         }
       }
     },
     {
       "number": 206,
       "title": {
-        "en": "A visitor at the security desk",
-        "zh-CN": "跟门岗确认访客到访",
-        "ja": "入口で来客の到着を確認する"
+        "en": "When does boarding close?",
+        "zh-CN": "看清检票截止时间",
+        "ja": "改札締切の時刻を確かめる"
       },
       "words": [
         {
-          "en": "visit",
-          "zh-CN": "拜访",
-          "ja": "訪問する"
+          "en": "leave",
+          "zh-CN": "出发",
+          "ja": "出発する"
         },
         {
-          "en": "downstairs",
-          "zh-CN": "楼下",
-          "ja": "階下"
+          "en": "close",
+          "zh-CN": "关闭",
+          "ja": "閉まる"
         }
       ],
       "phrase": {
-        "en": "on my way down",
-        "zh-CN": "我正下楼",
-        "ja": "今下りるところ"
+        "en": "how early",
+        "zh-CN": "要提前多久",
+        "ja": "どのくらい早く"
       },
       "dialogue": [
         {
-          "en": "This is the front gate. Are you expecting a visitor?",
-          "zh-CN": "这里是小区门岗。您有访客要来吗？",
-          "ja": "正門の受付です。お客様の予定はありますか？"
+          "en": "What time does your train leave?",
+          "zh-CN": "您的车几点出发？",
+          "ja": "列車の出発は何時ですか？"
         },
         {
-          "en": "Yes, my aunt is coming to visit.",
-          "zh-CN": "有，我阿姨要来。",
-          "ja": "はい、おばが訪ねてきます。"
+          "en": "At ten twenty. How early should I be at the gate?",
+          "zh-CN": "十点二十。应该提前多久到检票口？",
+          "ja": "10時20分です。何分前に改札にいればいいですか？"
         },
         {
-          "en": "She's here now. Does she know the way?",
-          "zh-CN": "她已经到了，认识路吗？",
-          "ja": "今いらっしゃいます。道はご存じですか？"
+          "en": "Boarding starts at ten for this train.",
+          "zh-CN": "这趟车十点开始检票。",
+          "ja": "この列車は10時に改札が始まります。"
         },
         {
-          "en": "It's her first time here. I'll meet her downstairs.",
-          "zh-CN": "她第一次来，我下楼去接她。",
-          "ja": "初めてなので下まで迎えに行きます。"
+          "en": "What time does the gate close?",
+          "zh-CN": "检票到几点截止？",
+          "ja": "改札は何時に締め切りますか？"
         },
         {
-          "en": "She has a suitcase. Shall she wait inside the gate?",
-          "zh-CN": "她带着行李箱，要在门内等吗？",
-          "ja": "スーツケースをお持ちです。門の中でお待ちいただきますか？"
+          "en": "The screen says ten fifteen. You're at Gate B Six.",
+          "zh-CN": "屏幕显示十点十五。您在 B6 检票。",
+          "ja": "表示は10時15分です。B6乗り場です。"
         },
         {
-          "en": "Could she sit by the front desk?",
-          "zh-CN": "能请她坐在前台旁边吗？",
-          "ja": "受付のそばに座ってもらえますか？"
+          "en": "Is that on the other side of this hall?",
+          "zh-CN": "在大厅另一侧吗？",
+          "ja": "このホールの反対側ですか？"
         },
         {
-          "en": "Certainly. How long will you be?",
-          "zh-CN": "可以，您多久到？",
-          "ja": "もちろんです。どのくらいで来られますか？"
+          "en": "Yes. Go past the shops and turn left.",
+          "zh-CN": "对，经过商店后左转。",
+          "ja": "はい。売店を過ぎて左に曲がってください。"
         },
         {
-          "en": "I'm on my way down. Give me three minutes.",
-          "zh-CN": "我正在下楼，三分钟就到。",
-          "ja": "今下りるところです。3分ほどで着きます。"
+          "en": "I'll go now. I want to get there before the gate closes.",
+          "zh-CN": "我现在就过去，免得赶不上检票。",
+          "ja": "今行きます。締め切りに遅れたくないので。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Your aunt is waiting by the side gate now. Shall I send her to your building?",
-          "zh-CN": "您阿姨现在在侧门等。要让她自己去您那栋楼吗？",
-          "ja": "おばさまは通用門でお待ちです。お住まいの棟までご案内しましょうか？"
+          "en": "It's ten twelve. Your gate closes at ten fifteen and the shop has a five-minute queue. Should we stop for water?",
+          "zh-CN": "现在十点十二，十点十五停止检票。商店排队要五分钟。要停下来买水吗？",
+          "ja": "今10時12分、改札締切は10時15分。売店は5分待ちだよ。水を買っていく？"
         },
         "cue": {
-          "en": "Ask her to stay where she is and give a new meeting time.",
-          "zh-CN": "请她在原地等，给出新的碰面时间。",
-          "ja": "その場で待ってもらい、何分で着くか伝えましょう。"
+          "en": "Decline, state how much time remains and suggest heading to the gate.",
+          "zh-CN": "拒绝，算出剩下几分钟，建议直接去检票。",
+          "ja": "断って、残り時間を伝え、直接改札へ行こうと提案しましょう。"
         },
         "model": {
-          "en": "Please ask her to wait at the side gate. I'll meet her there in five minutes.",
-          "zh-CN": "请她在侧门等，我五分钟后到那儿接她。",
-          "ja": "通用門で待つよう伝えてください。5分で迎えに行きます。"
+          "en": "We only have three minutes before the gate closes. Let's go straight there and get water later.",
+          "zh-CN": "离停止检票只剩三分钟。直接过去吧，水晚点买。",
+          "ja": "締め切りまであと3分しかないよ。直接改札に行って、水は後で買おう。"
         }
       }
     },
     {
       "number": 207,
       "title": {
-        "en": "A notice about the water supply",
-        "zh-CN": "看懂小区停水通知",
-        "ja": "断水のお知らせを読む"
+        "en": "Finding the correct coach",
+        "zh-CN": "上车找车厢和座位",
+        "ja": "乗る車両と座席を探す"
       },
       "words": [
         {
-          "en": "supply",
-          "zh-CN": "供应",
-          "ja": "供給"
+          "en": "seat",
+          "zh-CN": "座位",
+          "ja": "座席"
         },
         {
-          "en": "until",
-          "zh-CN": "直到",
-          "ja": "〜まで"
+          "en": "behind",
+          "zh-CN": "在……后面",
+          "ja": "〜の後ろに"
         }
       ],
       "phrase": {
-        "en": "back on",
-        "zh-CN": "恢复供应",
-        "ja": "再開して"
+        "en": "am I in",
+        "zh-CN": "我在……吗",
+        "ja": "ここは〜ですか"
       },
       "dialogue": [
         {
-          "en": "Have you read the notice in the lift?",
-          "zh-CN": "你看了电梯里的通知吗？",
-          "ja": "エレベーターの掲示を読んだ？"
+          "en": "You look a little lost. Which seat are you looking for?",
+          "zh-CN": "您是不是没找到座？您几号？",
+          "ja": "お困りですか。どのお席をお探しですか？"
         },
         {
-          "en": "Is it about the water supply?",
-          "zh-CN": "是说供水的吗？",
-          "ja": "水道のこと？"
+          "en": "Seat twelve A. Am I in coach seven?",
+          "zh-CN": "十二排 A 座。这里是七号车厢吗？",
+          "ja": "12Aです。ここは7号車ですか？"
         },
         {
-          "en": "Yes, they're working on the pipes tomorrow.",
-          "zh-CN": "对，明天要修水管。",
-          "ja": "うん。明日、配管の工事をするんだって。"
+          "en": "This is coach six. Seven is just behind us.",
+          "zh-CN": "这是六号，七号在咱们后面。",
+          "ja": "ここは6号車です。7号車はすぐ後ろです。"
         },
         {
-          "en": "Will the water be off all day?",
-          "zh-CN": "要停一整天水吗？",
-          "ja": "一日中断水なの？"
+          "en": "Can I walk through with this case?",
+          "zh-CN": "我能拖着箱子从这儿过去吗？",
+          "ja": "スーツケースを引いて通り抜けられますか？"
         },
         {
-          "en": "Only from nine in the morning until two.",
-          "zh-CN": "只停早上九点到下午两点。",
-          "ja": "朝9時から午後2時までだよ。"
+          "en": "Yes, there's a luggage rack by the next door.",
+          "zh-CN": "可以，下一道门旁有行李架。",
+          "ja": "はい。次のドアの横に荷物置き場があります。"
         },
         {
-          "en": "So it won't be back on until two?",
-          "zh-CN": "也就是说两点才恢复供水？",
-          "ja": "つまり2時まで水は出ないの？"
+          "en": "Is my seat near the window?",
+          "zh-CN": "我的座位靠窗吗？",
+          "ja": "私の席は窓側ですか？"
         },
         {
-          "en": "That's what it says for our building.",
-          "zh-CN": "咱们这栋楼的通知是这么写的。",
-          "ja": "うちの棟はそう書いてあるよ。"
+          "en": "Yes. Your row is one behind mine.",
+          "zh-CN": "对，你那排在我后面一排。",
+          "ja": "はい。私の席の1列後ろですよ。"
         },
         {
-          "en": "I'd better do the washing tonight, then.",
-          "zh-CN": "那我最好今晚就把衣服洗了。",
-          "ja": "それなら今夜のうちに洗濯しておくよ。"
+          "en": "Thanks. I'll put my bag away before I sit down.",
+          "zh-CN": "谢谢，我先把行李放好再坐。",
+          "ja": "ありがとう。荷物を置いてから席に着きます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The notice has changed. Water will be off from one to five instead. Can I wash clothes at noon?",
-          "zh-CN": "通知改了，停水时间变成一点到五点。我中午能洗衣服吗？",
-          "ja": "掲示が変わって断水は1時から5時になったよ。正午に洗濯できるかな？"
+          "en": "I'm in seat twelve A too. Could I see the number on your ticket?",
+          "zh-CN": "我也是十二排 A。能看一下您的票号吗？",
+          "ja": "私も12Aです。切符の番号を見せてもらえますか？"
         },
         "cue": {
-          "en": "Give the new hours and suggest waiting until the supply returns.",
-          "zh-CN": "说清新时段，建议等恢复供水后再洗。",
-          "ja": "新しい断水時間を伝えて、水が出るまで待とうと提案しましょう。"
+          "en": "Give the seat and coach, then suggest checking whether you are in different coaches.",
+          "zh-CN": "报出座位和车厢，提议确认是不是不同车厢。",
+          "ja": "座席と車両番号を伝え、号車が違わないか確認しましょう。"
         },
         "model": {
-          "en": "The water will be off from one to five. Let's wait until it's back on.",
-          "zh-CN": "一点到五点停水，等来水了再洗吧。",
-          "ja": "1時から5時まで断水だよ。水が出るようになってからにしよう。"
+          "en": "I'm in twelve A in coach seven. Let's check if our tickets are for different coaches.",
+          "zh-CN": "我是七号车厢十二排 A。看看咱俩的票是不是不同车厢吧。",
+          "ja": "私は7号車の12Aです。切符の号車が違っていないか確認しましょう。"
         }
       }
     },
     {
       "number": 208,
       "title": {
-        "en": "A higher electricity bill",
-        "zh-CN": "电费怎么比上月高",
-        "ja": "電気代が上がった理由を確かめる"
+        "en": "A quick transfer with luggage",
+        "zh-CN": "拖着行李站内换乘",
+        "ja": "荷物を持って駅構内で乗り換える"
       },
       "words": [
         {
-          "en": "bill",
-          "zh-CN": "账单",
-          "ja": "請求書"
+          "en": "follow",
+          "zh-CN": "跟着走",
+          "ja": "〜に従う"
         },
         {
-          "en": "higher",
-          "zh-CN": "更高的",
-          "ja": "高くなった"
+          "en": "signs",
+          "zh-CN": "指示牌",
+          "ja": "案内表示"
         }
       ],
       "phrase": {
-        "en": "compared with",
-        "zh-CN": "与……相比",
-        "ja": "〜と比べて"
+        "en": "do I have to",
+        "zh-CN": "我必须……吗",
+        "ja": "〜しなければいけませんか"
       },
       "dialogue": [
         {
-          "en": "You called about your electricity bill. What seems unusual?",
-          "zh-CN": "您来电咨询电费账单。哪里不太对？",
-          "ja": "電気料金のお問い合わせですね。何か気になる点がありますか？"
+          "en": "Are you leaving the station or changing trains?",
+          "zh-CN": "您是出站还是换乘？",
+          "ja": "駅を出ますか、それとも乗り換えですか？"
         },
         {
-          "en": "The bill is much higher compared with last month.",
-          "zh-CN": "和上个月比，账单金额高多了。",
-          "ja": "先月と比べて電気代がずっと高いんです。"
+          "en": "I'm changing trains. Do I have to go outside?",
+          "zh-CN": "我换乘。要先出站吗？",
+          "ja": "乗り換えです。いったん外に出る必要がありますか？"
         },
         {
-          "en": "Can you see the dates at the top?",
-          "zh-CN": "您看到上面的日期了吗？",
-          "ja": "上のほうの日付が見えますか？"
+          "en": "No, follow the signs for transfers on this platform.",
+          "zh-CN": "不用，在这个站台跟着换乘指示牌走。",
+          "ja": "いいえ、このホームの乗り換え案内に沿って進んでください。"
         },
         {
-          "en": "Yes. Does this cover more than one month?",
-          "zh-CN": "看到了，这张账单不止一个月吗？",
-          "ja": "はい。これは1か月分以上ですか？"
+          "en": "Should I follow the yellow signs or the green ones?",
+          "zh-CN": "跟黄色牌子走还是绿色的？",
+          "ja": "黄色と緑のどちらの案内ですか？"
         },
         {
-          "en": "It covers six weeks. The last bill was for four.",
-          "zh-CN": "这次算了六周，上次是四周。",
-          "ja": "今回は6週間分です。前回は4週間でした。"
+          "en": "The yellow ones here. The green ones lead to the street.",
+          "zh-CN": "这里看黄色的。绿色的通到外面。",
+          "ja": "ここは黄色です。緑は外へ出る案内です。"
         },
         {
-          "en": "That explains part of it. Has the price per unit changed?",
-          "zh-CN": "这样就说得通一些了。电费单价有变化吗？",
-          "ja": "一部はそれで分かりました。電気の単価は変わりましたか？"
+          "en": "I have a heavy case. Is there a lift on the way?",
+          "zh-CN": "我箱子很重，这条路上有电梯吗？",
+          "ja": "重いスーツケースがあるのですが、途中にエレベーターはありますか？"
         },
         {
-          "en": "No, you can compare the rates on the second page.",
-          "zh-CN": "没有，可以对照第二页的单价。",
-          "ja": "いいえ。2ページ目で料金を比べられます。"
+          "en": "Yes, just past the stairs. When is your next train?",
+          "zh-CN": "有，刚过楼梯就是。您下一班车几点？",
+          "ja": "はい、階段のすぐ先です。次の列車は何時ですか？"
         },
         {
-          "en": "I see them now. I'll check our weekly use instead.",
-          "zh-CN": "看到了。那我按每周用量来对比吧。",
-          "ja": "分かりました。週ごとの使用量を比べてみます。"
+          "en": "In twenty minutes. I'll head straight to the lift.",
+          "zh-CN": "二十分钟后。我直接去电梯那边。",
+          "ja": "20分後です。まっすぐエレベーターに向かいます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Both bills cover four weeks this time. What else do you want to check?",
-          "zh-CN": "这次两张账单都是四周。还想查什么？",
-          "ja": "今回はどちらも4週間分です。他に何を確認しますか？"
+          "en": "I'm following the green signs to the street with our bags. Is that where we change trains?",
+          "zh-CN": "我带着行李跟着绿色指示往外走了。咱们在外面换乘吗？",
+          "ja": "荷物を持って緑の案内どおり外へ向かってるよ。外で乗り換えるの？"
         },
         "cue": {
-          "en": "Ask whether the rate changed and where to compare electricity use.",
-          "zh-CN": "询问单价有无变化，以及在哪里对比用电量。",
-          "ja": "単価の変更と、使用量を比較できる場所を聞きましょう。"
+          "en": "Redirect your friend to the yellow signs and suggest meeting by the lift.",
+          "zh-CN": "提醒朋友改跟黄色指示牌走，约在电梯旁见。",
+          "ja": "黄色の表示に沿うよう伝えて、エレベーターのそばで会おうと提案しましょう。"
         },
         "model": {
-          "en": "Has the rate changed? Where can I compare our electricity use for the two months?",
-          "zh-CN": "单价变了吗？在哪儿能比较这两个月的用电量？",
-          "ja": "単価は変わりましたか。2か月分の使用量はどこで比べられますか？"
+          "en": "Stay inside and follow the yellow transfer signs. I'll meet you by the lift just past the stairs.",
+          "zh-CN": "别出站，跟着黄色换乘牌走。过了楼梯，我在电梯旁等你。",
+          "ja": "外に出ずに黄色い乗り換え案内に沿って来て。階段の先のエレベーターで会おう。"
         }
       }
     },
     {
       "number": 209,
       "title": {
-        "en": "An internet installation window",
-        "zh-CN": "约宽带上门安装",
-        "ja": "ネット回線の工事を予約する"
+        "en": "A ferry ticket in Penang",
+        "zh-CN": "在槟城买渡轮票",
+        "ja": "ペナンでフェリーの切符を買う"
       },
       "words": [
         {
-          "en": "install",
-          "zh-CN": "安装",
-          "ja": "設置する"
+          "en": "trip",
+          "zh-CN": "行程",
+          "ja": "移動"
         },
         {
-          "en": "service",
-          "zh-CN": "服务",
-          "ja": "サービス"
+          "en": "way",
+          "zh-CN": "方向、路程",
+          "ja": "方向"
         }
       ],
       "phrase": {
-        "en": "set up",
-        "zh-CN": "安装配置好",
-        "ja": "使えるように設定する"
+        "en": "one way or both",
+        "zh-CN": "单程还是往返",
+        "ja": "片道か往復か"
       },
       "dialogue": [
         {
-          "en": "When would you like us to install your internet service?",
-          "zh-CN": "您希望我们什么时候上门装宽带？",
-          "ja": "インターネットの開通工事はいつがよろしいですか？"
+          "en": "Is this your first time taking the ferry here?",
+          "zh-CN": "你第一次在这里搭渡轮吗？",
+          "ja": "ここでフェリーに乗るのは初めて？"
         },
         {
-          "en": "Can you set up the connection before Friday?",
-          "zh-CN": "周五前能装好吗？",
-          "ja": "金曜までに接続できるようにしてもらえますか？"
+          "en": "Yes. Is this the way to the ticket counter for the island?",
+          "zh-CN": "对。去岛上的渡轮是在这边买票吗？",
+          "ja": "うん。島へ行く切符売り場はこっち？"
         },
         {
-          "en": "We have a slot on Thursday from two to four.",
-          "zh-CN": "周四两点到四点有空。",
-          "ja": "木曜の2時から4時に空きがあります。"
+          "en": "Right over there. Are you coming back today?",
+          "zh-CN": "就在那边。今天回来吗？",
+          "ja": "すぐそこだよ。今日中に戻る？"
         },
         {
-          "en": "Will someone need to be home while you install it?",
-          "zh-CN": "安装时家里需要留人吗？",
-          "ja": "設置中は誰か家にいる必要がありますか？"
+          "en": "Maybe. Do we pay for one way or both at the counter?",
+          "zh-CN": "可能吧。窗口是买单程还是往返？",
+          "ja": "たぶん。窓口では片道と往復のどっちを買うの？"
         },
         {
-          "en": "Yes, someone needs to show us where to put the equipment.",
-          "zh-CN": "要，需要有人告诉我们设备放哪儿。",
-          "ja": "はい、機器を置く場所を教えていただくためです。"
+          "en": "Let's ask, since we might stay overnight.",
+          "zh-CN": "问问吧，咱们说不定会住一晚。",
+          "ja": "泊まるかもしれないから聞いてみよう。"
         },
         {
-          "en": "My brother can be there. Is the first visit part of the service?",
-          "zh-CN": "我弟弟能在家。第一次上门包含在服务里吗？",
-          "ja": "弟が立ち会えます。初回の訪問はサービスに含まれていますか？"
+          "en": "Excuse me, can we buy tickets just for the trip to the island?",
+          "zh-CN": "打扰一下，能只买去岛上的票吗？",
+          "ja": "すみません、島までの片道だけ買えますか？"
         },
         {
-          "en": "Yes. We'll call half an hour before we arrive.",
-          "zh-CN": "包含，我们会提前半小时打电话。",
-          "ja": "はい。到着の30分前に電話します。"
+          "en": "Certainly. How many adults and children?",
+          "zh-CN": "可以，几位大人和孩子？",
+          "ja": "はい。大人と子どもは何人ですか？"
         },
         {
-          "en": "Please call my brother directly. I'll be in a meeting.",
-          "zh-CN": "请直接打给我弟弟，那会儿我在开会。",
-          "ja": "弟に直接電話してください。私は会議中なので。"
+          "en": "Two adults and one child. When does the next ferry leave?",
+          "zh-CN": "两个大人，一个孩子。下一班船什么时候开？",
+          "ja": "大人2人と子ども1人です。次の船は何時に出ますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "We can come Thursday at noon instead. Will your brother still be there?",
-          "zh-CN": "可以改到周四中午。你弟弟那时在吗？",
-          "ja": "木曜の正午にも伺えます。その時間も弟さんはいらっしゃいますか？"
+          "en": "One of the adults will travel later. How many tickets would you like for this trip?",
+          "zh-CN": "有一位大人会晚些出发。这班船您要几张票？",
+          "ja": "大人がお一人後で出発されますね。この便の切符は何枚にしますか？"
         },
         "cue": {
-          "en": "Decline noon, keep the afternoon slot and repeat the request for a call.",
-          "zh-CN": "说明中午不行，保留下午的时段，重申提前来电的要求。",
-          "ja": "正午は断り、午後の枠をそのままにして、事前の電話を再度頼みましょう。"
+          "en": "Adjust the passenger count and ask when the other adult can catch the following ferry.",
+          "zh-CN": "调整乘客人数，问另一位大人能几点坐下一班。",
+          "ja": "人数を変更し、もう一人の大人が乗れる次の便の時刻を聞きましょう。"
         },
         "model": {
-          "en": "No one will be home at noon. Let's keep two to four and please call my brother thirty minutes ahead.",
-          "zh-CN": "中午没人。还是两点到四点，请提前三十分钟打给我弟弟。",
-          "ja": "正午は留守です。2時から4時のままで、30分前に弟に電話してください。"
+          "en": "One adult and one child for this trip, please. What time is the following ferry for the other adult?",
+          "zh-CN": "这班一个大人、一个孩子。另一位大人坐下一班是几点？",
+          "ja": "この便は大人1人と子ども1人です。もう一人が乗る次の船は何時ですか？"
         }
       }
     },
     {
       "number": 210,
       "title": {
-        "en": "When the whole building loses internet",
-        "zh-CN": "网络中断先核对影响范围",
-        "ja": "ネット障害の範囲を確かめる"
+        "en": "Weather delays at the pier",
+        "zh-CN": "码头因天气延误",
+        "ja": "天候でフェリーが遅れたら"
       },
       "words": [
         {
-          "en": "connect",
-          "zh-CN": "连接",
-          "ja": "接続する"
+          "en": "wait",
+          "zh-CN": "等候",
+          "ja": "待つ"
         },
         {
-          "en": "problem",
-          "zh-CN": "问题",
-          "ja": "問題"
+          "en": "next",
+          "zh-CN": "下一次的",
+          "ja": "次の"
         }
       ],
       "phrase": {
-        "en": "get back to me",
-        "zh-CN": "再联系我",
-        "ja": "折り返し連絡する"
+        "en": "keep me updated",
+        "zh-CN": "有新消息就通知我",
+        "ja": "随時知らせて"
       },
       "dialogue": [
         {
-          "en": "Is the problem only on your laptop?",
-          "zh-CN": "只有笔记本电脑有问题吗？",
-          "ja": "問題があるのはノートパソコンだけですか？"
+          "en": "The ferry has been delayed because of the weather.",
+          "zh-CN": "渡轮因天气原因延误了。",
+          "ja": "天候の影響でフェリーが遅れています。"
         },
         {
-          "en": "No, none of our phones can connect either.",
-          "zh-CN": "不是，家里的手机也都连不上。",
-          "ja": "いいえ、家のスマホも全部つながりません。"
+          "en": "How long do you expect us to wait?",
+          "zh-CN": "预计需要等多久？",
+          "ja": "どのくらい待つ見込みですか？"
         },
         {
-          "en": "When did you first notice the problem?",
-          "zh-CN": "您最早什么时候发现问题的？",
-          "ja": "最初に気づいたのはいつですか？"
+          "en": "We don't know yet. There'll be another update at four.",
+          "zh-CN": "还不清楚，四点会再通知。",
+          "ja": "まだ分かりません。4時に次のお知らせがあります。"
         },
         {
-          "en": "At nine this morning. Our neighbors lost service too.",
-          "zh-CN": "今天早上九点。邻居家也断网了。",
-          "ja": "今朝9時です。隣の家も使えなくなりました。"
+          "en": "Can I use this ticket on the next boat if ours is canceled?",
+          "zh-CN": "如果这班取消，能用这张票坐下一班吗？",
+          "ja": "この便が欠航したら、この切符で次の船に乗れますか？"
         },
         {
-          "en": "We're working on a fault in your building.",
-          "zh-CN": "我们正在处理您这栋楼的故障。",
-          "ja": "お住まいの建物で不具合を修理中です。"
+          "en": "Come back to the counter and we'll check the options for your ticket.",
+          "zh-CN": "到窗口来，我们会看看您的票能怎么处理。",
+          "ja": "窓口に戻ってください。切符の変更方法を確認します。"
         },
         {
-          "en": "Could you get back to me when you know how long it'll take?",
-          "zh-CN": "确定需要多久后，能联系我一下吗？",
-          "ja": "どのくらいかかるか分かったら連絡してもらえますか？"
+          "en": "Could you keep me updated by text? My family is waiting outside.",
+          "zh-CN": "能短信通知我进展吗？家人在外面等我。",
+          "ja": "メッセージで状況を知らせてもらえますか。家族が外で待っています。"
         },
         {
-          "en": "Yes. Would you prefer a call or a text?",
-          "zh-CN": "可以，您希望接电话还是收短信？",
-          "ja": "はい。電話とメッセージのどちらがよろしいですか？"
+          "en": "We'll post the news on this board. There's seating nearby.",
+          "zh-CN": "我们会在这块屏幕上发布通知。旁边有座位。",
+          "ja": "こちらの掲示板にお知らせを出します。近くに席がありますよ。"
         },
         {
-          "en": "A text, please. I need to decide where to work this afternoon.",
-          "zh-CN": "请发短信。我得决定下午在哪儿工作。",
-          "ja": "メッセージでお願いします。午後の仕事場所を決めたいので。"
+          "en": "I'll bring them inside and check the board at four.",
+          "zh-CN": "那我把他们叫进来，四点再看公告。",
+          "ja": "家族を中に呼んで、4時に掲示板を見ます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Your neighbors are back online. Is everything working for you now?",
-          "zh-CN": "邻居的网络已经恢复，您这边都正常了吗？",
-          "ja": "ご近所の回線は復旧しました。そちらもすべて使えますか？"
+          "en": "It's four now. The ferry is canceled, and the next one leaves at six. Our hotel expects us at five. What should we do?",
+          "zh-CN": "四点了，船取消了，下一班船六点才开。酒店在等我们五点到。怎么办？",
+          "ja": "今4時で欠航になったよ。次は6時発。ホテルには5時着と伝えてあるね。どうしよう？"
         },
         "cue": {
-          "en": "Explain that the phone works but the laptop still cannot connect, and ask for the next step.",
-          "zh-CN": "说明手机已能上网，电脑仍连不上，问接下来怎么办。",
-          "ja": "スマホはつながったがパソコンはまだだと伝え、次に何をすればいいか聞きましょう。"
+          "en": "Split two tasks between you, one at the ticket counter and one with the hotel.",
+          "zh-CN": "分工处理两件事，一人去窗口，一人联系酒店。",
+          "ja": "切符売り場での手続きとホテルへの連絡を分担しましょう。"
         },
         "model": {
-          "en": "My phone works now, but my laptop still can't connect. What should I try next?",
-          "zh-CN": "手机能用了，但笔记本还是连不上。接下来我该试什么？",
-          "ja": "スマホは使えますが、パソコンはまだつながりません。次は何を試せばいいですか？"
+          "en": "I'll ask about moving our tickets to the six o'clock ferry. Could you call the hotel and tell them we'll be late?",
+          "zh-CN": "我去问能否改到六点的船。你能打给酒店说我们会晚到吗？",
+          "ja": "私は6時の船に変更できるか聞いてくるね。ホテルに遅れると電話してくれる？"
         }
       }
     }

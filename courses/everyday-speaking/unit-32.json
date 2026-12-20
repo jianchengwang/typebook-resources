@@ -1,512 +1,512 @@
 {
   "unit": 32,
   "title": {
-    "en": "Online orders and returns",
-    "zh-CN": "网购、取件与退换",
-    "ja": "ネット通販と商品の受け取り・返品"
+    "en": "Using landmarks to find your way",
+    "zh-CN": "在街巷里看地标问路",
+    "ja": "目印を頼りに道を聞く"
   },
   "lessons": [
     {
       "number": 187,
       "title": {
-        "en": "Reading the size chart",
-        "zh-CN": "看网购尺码表",
-        "ja": "サイズ表を読み解く"
+        "en": "Turning at the bank",
+        "zh-CN": "到银行再拐弯",
+        "ja": "銀行の角で曲がる"
       },
       "words": [
         {
-          "en": "size",
-          "zh-CN": "尺码",
-          "ja": "サイズ"
+          "en": "bank",
+          "zh-CN": "银行",
+          "ja": "銀行"
         },
         {
-          "en": "measure",
-          "zh-CN": "测量",
-          "ja": "測る"
+          "en": "turn",
+          "zh-CN": "转弯",
+          "ja": "曲がる"
         }
       ],
       "phrase": {
-        "en": "how do I measure",
-        "zh-CN": "我该怎样量",
-        "ja": "どう測ればいいですか"
+        "en": "turn left at",
+        "zh-CN": "在……处左转",
+        "ja": "〜で左に曲がる"
       },
       "dialogue": [
         {
-          "en": "Are you looking at the size chart for the jacket?",
-          "zh-CN": "您在看外套的尺码表吗？",
-          "ja": "ジャケットのサイズ表をご覧ですか？"
+          "en": "Are you looking for the post office?",
+          "zh-CN": "你在找邮局吗？",
+          "ja": "郵便局をお探しですか？"
         },
         {
-          "en": "Yes. Is this the size of the jacket or my body?",
-          "zh-CN": "对，表里写的是衣服尺寸还是身体尺寸？",
-          "ja": "はい。これは服の寸法ですか、それとも体の寸法ですか？"
+          "en": "Yes. Do I turn left at the bank?",
+          "zh-CN": "对，我在银行那儿左拐吗？",
+          "ja": "はい。銀行で左に曲がりますか？"
         },
         {
-          "en": "It's the jacket itself. Compare it with one you own.",
-          "zh-CN": "是衣服的。您可以跟自己的外套比一比。",
-          "ja": "服の寸法です。お手持ちのものと比べてください。"
+          "en": "Go straight until you see the bank on your right.",
+          "zh-CN": "一直走到右手边看见银行。",
+          "ja": "右側に銀行が見えるまで直進してください。"
         },
         {
-          "en": "How do I measure the width?",
-          "zh-CN": "宽度应该怎么量？",
-          "ja": "幅はどう測ればいいですか？"
+          "en": "Then I turn left, just opposite the bank?",
+          "zh-CN": "然后就在银行对面左转吗？",
+          "ja": "それから銀行の向かいで左折ですか？"
         },
         {
-          "en": "Lay it flat and measure across the chest.",
-          "zh-CN": "把衣服平铺，横着量胸前的宽度。",
-          "ja": "平らに置いて胸の部分を横に測ります。"
+          "en": "Yes. There's a fruit shop on that corner.",
+          "zh-CN": "对，那个拐角有家水果店。",
+          "ja": "はい。その角に果物屋があります。"
         },
         {
-          "en": "Mine is fifty centimeters across. Which size is closest?",
-          "zh-CN": "我的平铺量出来是五十厘米。哪个码最接近？",
-          "ja": "手持ちのものは身幅50センチです。どのサイズが近いですか？"
+          "en": "How far is it from the fruit shop?",
+          "zh-CN": "从水果店过去还有多远？",
+          "ja": "果物屋からどれくらいですか？"
         },
         {
-          "en": "The medium is fifty-one. The large is fifty-four.",
-          "zh-CN": "中码五十一，大码五十四。",
-          "ja": "Mは51、Lは54センチです。"
+          "en": "Two doors down. Look for a green sign.",
+          "zh-CN": "再过两个门面，找绿色招牌。",
+          "ja": "2軒先です。緑の看板が目印です。"
         },
         {
-          "en": "I'll choose the medium. A little extra room is fine.",
-          "zh-CN": "我选中码，宽一点没关系。",
-          "ja": "Mにします。少しゆとりがあっても大丈夫です。"
+          "en": "Got it. Straight to the bank, then left by the fruit shop.",
+          "zh-CN": "明白。直走到银行，在水果店旁左转。",
+          "ja": "分かりました。銀行までまっすぐ、果物屋で左ですね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Our medium shirt is fifty centimeters across and the large is fifty-three. What do you normally wear?",
-          "zh-CN": "我们衬衫中码宽五十厘米，大码五十三。您平常穿多大的？",
-          "ja": "シャツの身幅はMが50センチ、Lが53センチです。普段はどれくらいですか？"
+          "en": "The pharmacy is on the right, just past the second set of traffic lights.",
+          "zh-CN": "过第二个红绿灯，药店就在右边。",
+          "ja": "二つ目の信号を過ぎた右側が薬局です。"
         },
         "cue": {
-          "en": "Explain yours measures fifty-two and choose the slightly larger option.",
-          "zh-CN": "说明平常穿的宽五十二厘米，选略宽一点的尺码。",
-          "ja": "手持ちの服は52センチだと伝え、少し広めのほうを選びましょう。"
+          "en": "Check if you should go straight through both lights and look on your right.",
+          "zh-CN": "确认是否要直行过两个红绿灯，再看右边。",
+          "ja": "信号を二つ直進してから右を見るのか確認しましょう。"
         },
         "model": {
-          "en": "My shirt measures fifty-two centimeters across. I'll take the large for a little extra room.",
-          "zh-CN": "我的衬衫宽五十二厘米。要大码吧，稍微宽松点。",
-          "ja": "手持ちは身幅52センチです。少しゆとりのあるLにします。"
+          "en": "Do I go straight through both sets of lights and then look on my right?",
+          "zh-CN": "我直走过两个红绿灯，再往右看，对吗？",
+          "ja": "信号を二つまっすぐ進んでから右を見ればいいですか？"
         }
       }
     },
     {
       "number": 188,
       "title": {
-        "en": "Changing a delivery address",
-        "zh-CN": "发货前改收货地址",
-        "ja": "発送前に届け先を変更する"
+        "en": "Which lane leads to the market?",
+        "zh-CN": "哪条巷子通菜场",
+        "ja": "市場に通じる路地"
       },
       "words": [
         {
-          "en": "address",
-          "zh-CN": "地址",
-          "ja": "住所"
+          "en": "narrow",
+          "zh-CN": "狭窄的",
+          "ja": "狭い"
         },
         {
-          "en": "old",
-          "zh-CN": "旧的",
-          "ja": "以前の"
+          "en": "street",
+          "zh-CN": "街道",
+          "ja": "通り"
         }
       ],
       "phrase": {
-        "en": "sent it out",
-        "zh-CN": "把它寄出了",
-        "ja": "発送した"
+        "en": "the second one",
+        "zh-CN": "第二个",
+        "ja": "二つ目"
       },
       "dialogue": [
         {
-          "en": "Thanks for contacting us. What's wrong with the order?",
-          "zh-CN": "您好，订单有什么问题？",
-          "ja": "お問い合わせありがとうございます。ご注文はどうされましたか？"
+          "en": "The market is down one of these lanes.",
+          "zh-CN": "菜场在这些巷子中的一条里。",
+          "ja": "この辺りの路地の奥に市場があります。"
         },
         {
-          "en": "I used my old address. Have you sent it out yet?",
-          "zh-CN": "我填了旧地址，已经发货了吗？",
-          "ja": "以前の住所を入力しました。もう発送しましたか？"
+          "en": "Is it the narrow one next to the tea shop?",
+          "zh-CN": "是茶叶店旁边那条窄巷子吗？",
+          "ja": "お茶屋の隣の細い路地ですか？"
         },
         {
-          "en": "It's packed but hasn't left the shop.",
-          "zh-CN": "已打包，还没出店。",
-          "ja": "梱包済みですが、まだ発送していません。"
+          "en": "No, take the second lane on this street.",
+          "zh-CN": "不是，走这条街上的第二条巷子。",
+          "ja": "いいえ、この通りの二つ目の路地です。"
         },
         {
-          "en": "Can I change the address in the app?",
-          "zh-CN": "我能在应用里改地址吗？",
-          "ja": "アプリで住所を変更できますか？"
+          "en": "The second one on the left or on the right?",
+          "zh-CN": "左边第二条还是右边第二条？",
+          "ja": "左の二つ目ですか、右ですか？"
         },
         {
-          "en": "Yes, open the order and select a different address.",
-          "zh-CN": "可以，打开这笔订单，选另一个地址。",
-          "ja": "はい、注文を開いて別の住所を選んでください。"
+          "en": "On the left, just after the red gate.",
+          "zh-CN": "左边，过了红门就是。",
+          "ja": "左です。赤い門のすぐ先です。"
         },
         {
-          "en": "I've selected my new flat. Do I need to do anything else?",
-          "zh-CN": "我选了新家地址，还要做别的吗？",
-          "ja": "新しい家を選びました。他に何か必要ですか？"
+          "en": "Can I get there on my bike?",
+          "zh-CN": "能骑车过去吗？",
+          "ja": "自転車で行けますか？"
         },
         {
-          "en": "Please check the phone number before you confirm.",
-          "zh-CN": "确认前请核对电话号码。",
-          "ja": "確定する前に電話番号をご確認ください。"
+          "en": "It's quite crowded. You might want to walk it in.",
+          "zh-CN": "人挺多的，最好推着进去。",
+          "ja": "混んでいるので、押して入るといいですよ。"
         },
         {
-          "en": "The number is right. I've saved the change.",
-          "zh-CN": "号码正确，修改已保存。",
-          "ja": "番号は合っています。変更を保存しました。"
+          "en": "I'll park here and walk down the lane, then.",
+          "zh-CN": "那我停在这儿，走进去吧。",
+          "ja": "ではここに止めて路地を歩きます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Your parcel left this morning. We can't edit the address now. Would you like the delivery company's number?",
-          "zh-CN": "包裹早上发了，现在改不了地址。需要快递公司的电话吗？",
-          "ja": "荷物は今朝発送したので、住所を変更できません。配送会社の電話番号は必要ですか？"
+          "en": "My house is in the third lane on your right after the school.",
+          "zh-CN": "过了学校，右手边第三条巷子里就是我家。",
+          "ja": "学校を過ぎて右側の三つ目の路地に家があります。"
         },
         "cue": {
-          "en": "Accept the number and ask where to find the tracking number.",
-          "zh-CN": "接受电话号码，再问在哪儿看运单号。",
-          "ja": "電話番号を教えてもらい、追跡番号の確認場所を聞きましょう。"
+          "en": "Explain that you are at the second lane and check that you should take the next one.",
+          "zh-CN": "说明你在第二条巷口，确认是不是要进下一条。",
+          "ja": "二つ目の路地にいると伝え、次に入ればよいか確認しましょう。"
         },
         "model": {
-          "en": "Yes, please. Where can I find the tracking number for this parcel?",
-          "zh-CN": "麻烦给我一下。这个包裹的运单号在哪儿看？",
-          "ja": "お願いします。この荷物の追跡番号はどこで分かりますか？"
+          "en": "I'm at the second lane on the right now. Should I take the next one?",
+          "zh-CN": "我现在在右边第二条巷口，应该进下一条吧？",
+          "ja": "今右の二つ目の路地です。次に入ればいいですか？"
         }
       }
     },
     {
       "number": 189,
       "title": {
-        "en": "A locker door that won't open",
-        "zh-CN": "快递柜打不开",
-        "ja": "宅配ロッカーが開かない"
+        "en": "A covered walk in the rain",
+        "zh-CN": "沿着骑楼避雨走",
+        "ja": "雨をよけて屋根の下を歩く"
       },
       "words": [
         {
-          "en": "open",
-          "zh-CN": "打开",
-          "ja": "開く"
+          "en": "along",
+          "zh-CN": "沿着",
+          "ja": "〜に沿って"
         },
         {
-          "en": "correct",
-          "zh-CN": "正确的",
-          "ja": "正しい"
+          "en": "row",
+          "zh-CN": "一排",
+          "ja": "一列"
         }
       ],
       "phrase": {
-        "en": "nothing happens",
-        "zh-CN": "没有反应",
-        "ja": "何も起きない"
+        "en": "all the way to",
+        "zh-CN": "一直到",
+        "ja": "〜までずっと"
       },
       "dialogue": [
         {
-          "en": "Are you standing at the parcel locker now?",
-          "zh-CN": "您现在就在快递柜旁吗？",
-          "ja": "今、宅配ロッカーの前にいますか？"
+          "en": "It's pouring. Did you bring an umbrella?",
+          "zh-CN": "雨好大，你带伞了吗？",
+          "ja": "土砂降りですね。傘はありますか？"
         },
         {
-          "en": "Yes. I enter the code, but nothing happens.",
-          "zh-CN": "是的，输入取件码后没反应。",
-          "ja": "はい。番号を入れても何も起きません。"
+          "en": "No. Can we stay under cover all the way to the bus stop?",
+          "zh-CN": "没带。去车站能全程走有遮挡的地方吗？",
+          "ja": "いいえ。バス停までずっと屋根の下を歩けますか？"
         },
         {
-          "en": "Does the screen show a door number?",
-          "zh-CN": "屏幕上有柜门号吗？",
-          "ja": "画面に扉の番号が出ますか？"
+          "en": "Almost. See that row of old shops?",
+          "zh-CN": "差不多。看见那排老店了吗？",
+          "ja": "ほぼ大丈夫です。あの古い店の並びが見えますか？"
         },
         {
-          "en": "It says twelve, but that door won't open.",
-          "zh-CN": "显示十二号，可那个门打不开。",
-          "ja": "12と表示されますが、扉が開きません。"
+          "en": "The ones with a walkway in front?",
+          "zh-CN": "前面带廊道的那些吗？",
+          "ja": "前に通路のある店ですか？"
         },
         {
-          "en": "Are you at the locker by the gym or the one by the gate?",
-          "zh-CN": "您在健身房旁边还是大门旁边的柜子？",
-          "ja": "ジムの横と門の横、どちらのロッカーですか？"
+          "en": "Yes. Walk along there until you reach the corner.",
+          "zh-CN": "对，沿那里走到拐角。",
+          "ja": "はい。そこを角まで歩きます。"
         },
         {
-          "en": "By the gate. Is that the correct one?",
-          "zh-CN": "大门旁。是这个吗？",
-          "ja": "門の横です。ここで合っていますか？"
+          "en": "Where do we have to step out into the rain?",
+          "zh-CN": "我们在哪儿需要走到雨里？",
+          "ja": "どこで雨に当たりますか？"
         },
         {
-          "en": "Yes. I'll try opening the door from here.",
-          "zh-CN": "对，我试试从这边开门。",
-          "ja": "はい。こちらから扉を開けてみます。"
+          "en": "Only between the last shop and the shelter.",
+          "zh-CN": "只有最后一家店到候车亭那一小段。",
+          "ja": "最後の店とバス停の屋根の間だけです。"
         },
         {
-          "en": "It's open now. I've got my parcel, thanks.",
-          "zh-CN": "开了。我拿到包裹了，谢谢。",
-          "ja": "開きました。受け取れました。ありがとう。"
+          "en": "That's fine. Let's take the covered walkway.",
+          "zh-CN": "没问题，咱们走那条廊道吧。",
+          "ja": "大丈夫。屋根付きの通路を行こう。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The system says the door is open. Did you get your parcel?",
-          "zh-CN": "系统显示柜门开了，您拿到包裹了吗？",
-          "ja": "システムでは扉が開いています。荷物は受け取れましたか？"
+          "en": "Should we cross the open square or follow the shops to the hotel?",
+          "zh-CN": "去酒店是穿过露天广场，还是沿商店走？",
+          "ja": "ホテルまで広場を横切りますか、店沿いに歩きますか？"
         },
         "cue": {
-          "en": "Say door twelve opened but the locker was empty. Ask for a check.",
-          "zh-CN": "说明十二号门开了但里面是空的，请帮忙核查。",
-          "ja": "12番の扉は開いたものの中が空だったと伝え、確認を頼みましょう。"
+          "en": "Choose the shops because of the rain and ask if the walkway reaches the hotel entrance.",
+          "zh-CN": "因为下雨选沿商店走，问廊道是否通到酒店门口。",
+          "ja": "雨なので店沿いを選び、通路がホテルの入り口まで続くか聞きましょう。"
         },
         "model": {
-          "en": "Door twelve opened, but the locker was empty. Could you check where my parcel is?",
-          "zh-CN": "十二号门开了，可里面是空的。能帮我查一下包裹在哪儿吗？",
-          "ja": "12番は開きましたが、中は空でした。荷物がどこにあるか確認してもらえますか？"
+          "en": "Let's follow the shops because it's raining. Does the covered walkway go all the way to the hotel entrance?",
+          "zh-CN": "下雨了，沿商店走吧。廊道一直通到酒店门口吗？",
+          "ja": "雨だから店沿いに行こう。屋根付きの通路はホテルの入り口まで続いていますか？"
         }
       }
     },
     {
       "number": 190,
       "title": {
-        "en": "A different color from the order",
-        "zh-CN": "实物颜色和订单不符",
-        "ja": "注文と違う色が届いた"
+        "en": "Crossing a wide road",
+        "zh-CN": "走地下通道过大马路",
+        "ja": "地下道で大通りを渡る"
       },
       "words": [
         {
-          "en": "wrong",
-          "zh-CN": "不对的",
-          "ja": "間違った"
+          "en": "cross",
+          "zh-CN": "横过",
+          "ja": "横断する"
         },
         {
-          "en": "send",
-          "zh-CN": "寄送",
-          "ja": "送る"
+          "en": "under",
+          "zh-CN": "在……下面",
+          "ja": "〜の下"
         }
       ],
       "phrase": {
-        "en": "the wrong color",
-        "zh-CN": "不对的颜色",
-        "ja": "違う色"
+        "en": "how do I get across",
+        "zh-CN": "怎么过去",
+        "ja": "どうやって渡る"
       },
       "dialogue": [
         {
-          "en": "Is there anything wrong with the shoes themselves?",
-          "zh-CN": "鞋子本身有问题吗？",
-          "ja": "靴そのものに問題がありますか？"
+          "en": "The food court is on the far side of this road.",
+          "zh-CN": "美食广场在马路那一边。",
+          "ja": "フードコートはこの道路の向こう側です。"
         },
         {
-          "en": "They fit, but I received the wrong color.",
-          "zh-CN": "大小合适，不过发错颜色了。",
-          "ja": "サイズは合いますが、違う色が届きました。"
+          "en": "How do I get across? I can't see a crossing.",
+          "zh-CN": "我怎么过去？没看到人行横道。",
+          "ja": "どうやって渡りますか？横断歩道が見えません。"
         },
         {
-          "en": "Which color did you select?",
-          "zh-CN": "您选了什么颜色？",
-          "ja": "どの色を選びましたか？"
+          "en": "There's a path under the road.",
+          "zh-CN": "有条地下通道。",
+          "ja": "道路の下に通路がありますよ。"
         },
         {
-          "en": "I chose dark brown. These are black.",
-          "zh-CN": "我选的深棕色，收到的是黑色。",
-          "ja": "濃い茶色を選びました。届いたのは黒です。"
+          "en": "Where can I get down to it?",
+          "zh-CN": "从哪里下去？",
+          "ja": "どこから下りますか？"
         },
         {
-          "en": "Could you send a picture of the label on the box?",
-          "zh-CN": "可以发一张鞋盒标签的照片吗？",
-          "ja": "箱のラベルの写真を送っていただけますか？"
+          "en": "Use the entrance beside the flower shop.",
+          "zh-CN": "从花店旁边的入口下去。",
+          "ja": "花屋の横の入り口を使ってください。"
         },
         {
-          "en": "Sure. Can you send the brown pair in the same size?",
-          "zh-CN": "好。可以换寄一双同码的棕色吗？",
-          "ja": "はい。同じサイズの茶色を送ってもらえますか？"
+          "en": "Does it also go to the station?",
+          "zh-CN": "它也通往车站吗？",
+          "ja": "駅にも通じていますか？"
         },
         {
-          "en": "We have one pair left. I'll hold it for you.",
-          "zh-CN": "还剩一双，我给您留着。",
-          "ja": "あと一足あるので取り置きします。"
+          "en": "Yes, but follow the signs for the mall to cross the road.",
+          "zh-CN": "对，不过要过马路就跟着商场的指示牌走。",
+          "ja": "はい。道路を渡るならモールの表示に従ってください。"
         },
         {
-          "en": "Thanks. How do I send the black pair back?",
-          "zh-CN": "谢谢，黑色的怎么寄回去？",
-          "ja": "ありがとう。黒いほうはどう返送すればいいですか？"
+          "en": "So I follow the mall signs, even though I'm going to the food court.",
+          "zh-CN": "明白。虽然去美食广场，但要跟着商场的指示走。",
+          "ja": "フードコートに行くにもモールの表示をたどるんですね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "We don't have brown in your size anymore. Would you like to keep the black ones at a discount?",
-          "zh-CN": "您穿的棕色没货了，打折留下黑色这双可以吗？",
-          "ja": "お客様のサイズの茶色は品切れです。黒を割引価格でお手元に残しますか？"
+          "en": "There's a footbridge ahead and an underpass behind you. Which do you want?",
+          "zh-CN": "前面有天桥，身后有地下通道。你想走哪个？",
+          "ja": "先に歩道橋、後ろに地下道があります。どちらがいいですか？"
         },
         "cue": {
-          "en": "Politely decline the discount and ask how to get a full refund.",
-          "zh-CN": "婉拒折扣，问如何办理全额退款。",
-          "ja": "割引の提案を丁寧に断り、全額返金の手続きを聞きましょう。"
+          "en": "You have a suitcase. Ask which route has a lift and where it is.",
+          "zh-CN": "你带着行李箱，问哪条路有电梯、电梯在哪儿。",
+          "ja": "スーツケースがあるので、どちらにエレベーターがあるか、場所も聞きましょう。"
         },
         "model": {
-          "en": "Thanks, but I'd rather return them. How do I get a full refund?",
-          "zh-CN": "谢谢，但我还是想退货。怎么申请全额退款？",
-          "ja": "ありがとう。でも返品したいです。全額返金の手続きはどうしますか？"
+          "en": "I've got a suitcase. Which way has a lift, and where can I find it?",
+          "zh-CN": "我带着行李箱，走哪边有电梯？电梯在哪儿？",
+          "ja": "スーツケースがあります。どちらにエレベーターがありますか？場所も教えてください。"
         }
       }
     },
     {
       "number": 191,
       "title": {
-        "en": "A courier pickup from home",
-        "zh-CN": "预约上门取退件",
-        "ja": "返品の集荷を依頼する"
+        "en": "Meeting at the back gate",
+        "zh-CN": "约在公园后门却走错了",
+        "ja": "公園の裏門で待ち合わせ"
       },
       "words": [
         {
-          "en": "collect",
-          "zh-CN": "上门取件",
-          "ja": "集荷する"
+          "en": "main",
+          "zh-CN": "主要的",
+          "ja": "正面の"
         },
         {
-          "en": "between",
-          "zh-CN": "在……之间",
-          "ja": "〜の間に"
+          "en": "around",
+          "zh-CN": "绕着",
+          "ja": "〜を回って"
         }
       ],
       "phrase": {
-        "en": "pick it up",
-        "zh-CN": "上门取走",
-        "ja": "引き取りに来る"
+        "en": "go around",
+        "zh-CN": "绕过去",
+        "ja": "回り込む"
       },
       "dialogue": [
         {
-          "en": "I can collect your return this afternoon. Will you be home?",
-          "zh-CN": "今天下午可以上门取退件，您在家吗？",
-          "ja": "今日の午後に返品の集荷ができます。ご在宅ですか？"
+          "en": "I'm outside the park. Where are you?",
+          "zh-CN": "我在公园外面了，你呢？",
+          "ja": "公園の外に着いたよ。どこにいる？"
         },
         {
-          "en": "Only after three. Can you pick it up between three and five?",
-          "zh-CN": "三点后才在。能在三点到五点之间来取吗？",
-          "ja": "3時以降なら。3時から5時の間に来てもらえますか？"
+          "en": "I'm by the main gate, next to the ticket office.",
+          "zh-CN": "我在正门售票处旁。",
+          "ja": "正門の切符売り場の隣だよ。"
         },
         {
-          "en": "I can come at four. Is it packed?",
-          "zh-CN": "四点可以，打包好了吗？",
-          "ja": "4時に行けます。梱包はお済みですか？"
+          "en": "I meant the back gate near the river.",
+          "zh-CN": "我说的是河边的后门。",
+          "ja": "川のそばの裏門のつもりだったよ。"
         },
         {
-          "en": "Yes. Do I need to print a label?",
-          "zh-CN": "好了，要自己打印面单吗？",
-          "ja": "はい。伝票を印刷する必要はありますか？"
+          "en": "Can I cut through the park to get there?",
+          "zh-CN": "我能从公园里面穿过去吗？",
+          "ja": "公園を横切って行ける？"
         },
         {
-          "en": "No, I'll bring one. How many boxes should I collect?",
-          "zh-CN": "不用，我带过来。要取几个箱子？",
-          "ja": "いいえ、持参します。箱はいくつですか？"
+          "en": "It's closed for an event today.",
+          "zh-CN": "今天有活动，公园不开放。",
+          "ja": "今日はイベントで閉まっているよ。"
         },
         {
-          "en": "One small box. Please call me when you arrive.",
-          "zh-CN": "一个小箱子。到了请打电话给我。",
-          "ja": "小さな箱が一つです。着いたら電話してください。"
+          "en": "Then I'll go around the park. Which way is shorter?",
+          "zh-CN": "那我绕着公园走，哪边近？",
+          "ja": "じゃあ公園を回って行くね。どちらが近い？"
         },
         {
-          "en": "Is the address still Building Five, flat six oh two?",
-          "zh-CN": "地址还是五号楼六零二吗？",
-          "ja": "住所は5号棟602号室でよろしいですか？"
+          "en": "Keep the wall on your left. It's a ten-minute walk.",
+          "zh-CN": "沿着左手边的围墙走，十分钟就到。",
+          "ja": "壁を左に見て歩いて。10分だよ。"
         },
         {
-          "en": "That's right. Use the lift on the left.",
-          "zh-CN": "对，请坐左边的电梯。",
-          "ja": "はい。左側のエレベーターを使ってください。"
+          "en": "I'll call you when I see the river.",
+          "zh-CN": "等我看见河就给你打电话。",
+          "ja": "川が見えたら電話するね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I won't reach you until six. Is there another time I can collect the return?",
-          "zh-CN": "我六点才能到您那儿。可以换个时间取件吗？",
-          "ja": "着くのは6時になりそうです。別の時間に集荷できますか？"
+          "en": "I'm at the north entrance to the stadium. Are you here yet?",
+          "zh-CN": "我在体育场北门，你到了吗？",
+          "ja": "競技場の北口にいるよ。もう着いた？"
         },
         "cue": {
-          "en": "Say you leave at five and offer a two-hour window tomorrow morning.",
-          "zh-CN": "说明五点就出门，给出明早两小时的取件时段。",
-          "ja": "5時に出かけると伝え、明朝の2時間の枠を提案しましょう。"
+          "en": "You are at the south entrance. Ask your friend to wait while you walk around to the north.",
+          "zh-CN": "你在南门，请朋友原地等，你绕到北门去。",
+          "ja": "南口にいると伝え、北口に回るまで待ってもらいましょう。"
         },
         "model": {
-          "en": "I leave at five. Could you pick it up tomorrow between nine and eleven instead?",
-          "zh-CN": "我五点出门。能改成明天早上九点到十一点来取吗？",
-          "ja": "5時に出ます。代わりに明日の朝9時から11時の間に来てもらえますか？"
+          "en": "I'm at the south entrance. Could you wait there while I walk around to the north side?",
+          "zh-CN": "我在南门。我绕到北边去，你能在原地等一下吗？",
+          "ja": "南口にいるよ。北側に回るから、そこで待ってくれる？"
         }
       }
     },
     {
       "number": 192,
       "title": {
-        "en": "Following up on a return",
-        "zh-CN": "退件签收后跟进退款",
-        "ja": "返送後の返金状況を確認する"
+        "en": "Guiding a friend by phone",
+        "zh-CN": "在电话里给朋友指路",
+        "ja": "電話で友達に道案内"
       },
       "words": [
         {
-          "en": "received",
-          "zh-CN": "已收到",
-          "ja": "受け取った"
+          "en": "see",
+          "zh-CN": "看见",
+          "ja": "見える"
         },
         {
-          "en": "account",
-          "zh-CN": "账户",
-          "ja": "口座"
+          "en": "head",
+          "zh-CN": "朝某处走",
+          "ja": "向かう"
         }
       ],
       "phrase": {
-        "en": "according to",
-        "zh-CN": "根据",
-        "ja": "〜によると"
+        "en": "keep going until",
+        "zh-CN": "一直走到",
+        "ja": "〜まで進み続ける"
       },
       "dialogue": [
         {
-          "en": "What would you like to check about your return?",
-          "zh-CN": "退货方面您想查什么？",
-          "ja": "返品について何を確認しますか？"
+          "en": "I'm outside the bakery, but I can't see your building.",
+          "zh-CN": "我在面包店外面，看不见你那栋楼。",
+          "ja": "パン屋の前にいるけど、建物が見えないよ。"
         },
         {
-          "en": "According to the tracking page, you received my parcel on Monday.",
-          "zh-CN": "物流页显示，你们周一就签收了。",
-          "ja": "追跡ページによると、月曜日にそちらに届いています。"
+          "en": "Can you see a small red bridge from there?",
+          "zh-CN": "你从那儿能看到一座小红桥吗？",
+          "ja": "そこから小さな赤い橋が見える？"
         },
         {
-          "en": "Yes, it passed our check yesterday.",
-          "zh-CN": "对，昨天验货通过了。",
-          "ja": "はい、昨日確認が完了しました。"
+          "en": "Yes, across the canal. Do I go over it?",
+          "zh-CN": "能，就在河道上。要过桥吗？",
+          "ja": "うん、水路に架かってる。渡るの？"
         },
         {
-          "en": "When will the money reach my account?",
-          "zh-CN": "款项什么时候能退到我的账户？",
-          "ja": "返金が口座に反映されるのはいつですか？"
+          "en": "No. Head towards it and turn right just before the bridge.",
+          "zh-CN": "不用。朝桥走，快到桥时右拐。",
+          "ja": "渡らないで。橋に向かって、手前で右に曲がって。"
         },
         {
-          "en": "The refund was sent this morning. It may take two working days.",
-          "zh-CN": "今天早上已退款，可能要两个工作日。",
-          "ja": "今朝返金処理をしました。2営業日かかる場合があります。"
+          "en": "Now I'm walking past some trees.",
+          "zh-CN": "现在我正经过一排树。",
+          "ja": "今、木の並んだ所を歩いてるよ。"
         },
         {
-          "en": "Does that include the delivery fee?",
-          "zh-CN": "运费也退了吗？",
-          "ja": "送料も含まれていますか？"
+          "en": "Good. Keep going until you reach a white gate.",
+          "zh-CN": "对，一直走到白色大门。",
+          "ja": "そう。白い門までそのまま進んで。"
         },
         {
-          "en": "No, that's a separate refund. I'll check it now.",
-          "zh-CN": "不包括，运费另外退。我现在查一下。",
-          "ja": "いいえ、送料は別の返金です。今確認します。"
+          "en": "There are two white gates here. Which one?",
+          "zh-CN": "这里有两扇白色大门，哪一扇？",
+          "ja": "白い門が二つあるよ。どっち？"
         },
         {
-          "en": "Could you send me the amount and date for each refund?",
-          "zh-CN": "能把两笔退款各自的金额和日期发我吗？",
-          "ja": "それぞれの返金額と日付を送っていただけますか？"
+          "en": "The one with a blue mailbox. I'll come out to meet you.",
+          "zh-CN": "有蓝色信箱的那扇。我出来接你。",
+          "ja": "青い郵便受けのあるほう。迎えに出るね。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "According to our records, the whole refund is complete. What seems to be missing?",
-          "zh-CN": "记录显示已全部退款。您少收到哪一部分？",
-          "ja": "記録では返金はすべて完了しています。どの分が不足していますか？"
+          "en": "I see the bus stop and the bakery. How do I get to your office from here?",
+          "zh-CN": "我看见公交站和面包店了。从这儿怎么去你办公室？",
+          "ja": "バス停とパン屋が見えるよ。ここから事務所までどう行けばいい？"
         },
         "cue": {
-          "en": "Confirm receipt of eighty yuan for the shoes, mention the missing ten-yuan fee and ask for the payment date.",
-          "zh-CN": "确认鞋款八十元已收，说明还差十元运费，询问退款日期。",
-          "ja": "靴代80元は受取済みで、送料10元が未着だと伝え、返金日を聞きましょう。"
+          "en": "Direct your friend past the bakery, left at the bank, then on to a glass door. Offer to meet them there.",
+          "zh-CN": "让朋友经过面包店，在银行左转，直走到玻璃门。告诉对方你去接。",
+          "ja": "パン屋を過ぎ、銀行で左折してガラスのドアまで進むよう伝え、迎えに行くと話しましょう。"
         },
         "model": {
-          "en": "I received eighty yuan for the shoes, but not the ten-yuan delivery fee. When was that sent?",
-          "zh-CN": "鞋款八十元收到了，十元运费还没到。那笔是什么时候退的？",
-          "ja": "靴代80元は受け取りましたが、送料10元はまだです。いつ返金されましたか？"
+          "en": "Walk past the bakery and turn left at the bank. Keep going until you see a glass door. I'll meet you there.",
+          "zh-CN": "走过面包店，在银行左转。一直走到看见玻璃门，我在那儿接你。",
+          "ja": "パン屋を過ぎて銀行で左に曲がって。ガラスのドアが見えるまで進んでね。そこで待ってるよ。"
         }
       }
     }

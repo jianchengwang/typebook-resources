@@ -1,512 +1,512 @@
 {
   "unit": 33,
   "title": {
-    "en": "Looking for a place to live",
-    "zh-CN": "看房、租房与合租",
-    "ja": "部屋探しとシェア生活"
+    "en": "A rush-hour commute",
+    "zh-CN": "早晚高峰坐地铁和公交",
+    "ja": "ラッシュ時の地下鉄とバス"
   },
   "lessons": [
     {
       "number": 193,
       "title": {
-        "en": "Calling about a listing",
-        "zh-CN": "打听房源是否还在",
-        "ja": "空室を問い合わせる"
+        "en": "The right exit for the office",
+        "zh-CN": "哪个出口离公司最近",
+        "ja": "オフィスに近い出口を探す"
       },
       "words": [
         {
-          "en": "available",
-          "zh-CN": "可租的",
-          "ja": "空いている"
+          "en": "exit",
+          "zh-CN": "出口",
+          "ja": "出口"
         },
         {
-          "en": "near",
-          "zh-CN": "在……附近",
-          "ja": "〜の近くに"
+          "en": "lead",
+          "zh-CN": "通向",
+          "ja": "通じる"
         }
       ],
       "phrase": {
-        "en": "still available",
-        "zh-CN": "现在还能租吗",
-        "ja": "まだ空いている"
+        "en": "the other side of",
+        "zh-CN": "……的另一边",
+        "ja": "〜の反対側"
       },
       "dialogue": [
         {
-          "en": "Hello, which flat are you asking about?",
-          "zh-CN": "您好，您问的是哪套房？",
-          "ja": "こんにちは。どの部屋についてですか？"
+          "en": "Do you need help with the station map?",
+          "zh-CN": "看地铁站地图需要帮忙吗？",
+          "ja": "駅の案内図を見ているんですね。何かお困りですか？"
         },
         {
-          "en": "Is the one near the university still available?",
-          "zh-CN": "大学附近那套还在出租吗？",
-          "ja": "大学の近くの部屋はまだ空いていますか？"
+          "en": "Yes. Does this exit lead to the office towers?",
+          "zh-CN": "对。这个出口通往写字楼吗？",
+          "ja": "はい。この出口はオフィスビルのほうに出ますか？"
         },
         {
-          "en": "The one-bedroom flat or the room in a shared flat?",
-          "zh-CN": "是一居室，还是合租房里的单间？",
-          "ja": "一人用のアパートですか、シェア物件の個室ですか？"
+          "en": "Which tower are you looking for?",
+          "zh-CN": "您要找哪栋楼？",
+          "ja": "どのビルをお探しですか？"
         },
         {
-          "en": "The room with the big window. Is it near the metro?",
-          "zh-CN": "大窗户那间。离地铁近吗？",
-          "ja": "大きい窓がある個室です。地下鉄の駅は近いですか？"
+          "en": "Tower B, on the other side of the road from the mall.",
+          "zh-CN": "商场马路对面的 B 座。",
+          "ja": "ショッピングモールの向かいにあるB棟です。"
         },
         {
-          "en": "It's about ten minutes on foot.",
-          "zh-CN": "走路大概十分钟。",
-          "ja": "歩いて10分ほどです。"
+          "en": "Take Exit Four. It connects to a covered walkway.",
+          "zh-CN": "走四号口，那里连着一条有顶棚的步道。",
+          "ja": "4番出口から屋根のある通路につながっています。"
         },
         {
-          "en": "Could I come and see it after work?",
-          "zh-CN": "我下班后能去看看吗？",
-          "ja": "仕事の後に見に行けますか？"
+          "en": "Does that take me across the road?",
+          "zh-CN": "走那儿可以过马路吗？",
+          "ja": "そこを通れば道路を渡れますか？"
         },
         {
-          "en": "I can show it at seven. Does that suit you?",
-          "zh-CN": "七点能带您看，方便吗？",
-          "ja": "7時にご案内できますが、いかがですか？"
+          "en": "Yes. Stay on it until you see the bank.",
+          "zh-CN": "可以，一直走到看到银行。",
+          "ja": "はい。銀行が見えるまでそのまま進んでください。"
         },
         {
-          "en": "Seven is good. Could you send me the location?",
-          "zh-CN": "七点行。可以发个定位给我吗？",
-          "ja": "7時で大丈夫です。場所を送っていただけますか？"
+          "en": "So I don't come down to street level until the bank?",
+          "zh-CN": "那我到了银行再下到地面，对吗？",
+          "ja": "では銀行のところまでは地上に下りなくていいんですね？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The room by the university has gone. Would you like to see one near the park?",
-          "zh-CN": "大学旁的房间租出去了。要不要看看公园附近的？",
-          "ja": "大学のそばの部屋は決まりました。公園近くの部屋も見ますか？"
+          "en": "Exit Four is closed for repairs. Are you trying to reach the mall or the offices?",
+          "zh-CN": "四号口在维修。您要去商场还是写字楼？",
+          "ja": "4番出口は工事中です。モールとオフィスのどちらへ行きますか？"
         },
         "cue": {
-          "en": "Ask about the walk to the metro and suggest a viewing tomorrow evening.",
-          "zh-CN": "问走到地铁站要多久，提议明晚看房。",
-          "ja": "地下鉄の駅までの徒歩時間を聞き、明日の夜の内見を提案しましょう。"
+          "en": "Name the building and ask for another covered route to the far side of the road.",
+          "zh-CN": "说出楼栋，问有没有其他有遮挡的路能到马路对面。",
+          "ja": "ビル名を伝え、道路の反対側へ行ける別の屋根付き通路を聞きましょう。"
         },
         "model": {
-          "en": "How long is the walk to the metro? Could I see the room tomorrow evening?",
-          "zh-CN": "走到地铁站要多久？我能明晚看房吗？",
-          "ja": "地下鉄の駅まで歩いて何分ですか。明日の夜、部屋を見られますか？"
+          "en": "I'm going to Tower B. Is there another covered way to get to the other side of the road?",
+          "zh-CN": "我去 B 座。还有其他带顶棚的路能到对面吗？",
+          "ja": "B棟へ行きます。道路の反対側に出る屋根付きの道は他にありますか？"
         }
       }
     },
     {
       "number": 194,
       "title": {
-        "en": "Light and noise at different hours",
-        "zh-CN": "看采光和噪音",
-        "ja": "日当たりと騒音を確かめる"
+        "en": "A fare gate won't let me out",
+        "zh-CN": "出站闸机打不开",
+        "ja": "改札を出られない"
       },
       "words": [
         {
-          "en": "face",
-          "zh-CN": "朝向",
-          "ja": "面する"
+          "en": "enter",
+          "zh-CN": "进入",
+          "ja": "入る"
         },
         {
-          "en": "quiet",
-          "zh-CN": "安静的",
-          "ja": "静かな"
+          "en": "station",
+          "zh-CN": "车站",
+          "ja": "駅"
         }
       ],
       "phrase": {
-        "en": "at this time of day",
-        "zh-CN": "每天这个时候",
-        "ja": "この時間帯に"
+        "en": "get through",
+        "zh-CN": "通过",
+        "ja": "通り抜ける"
       },
       "dialogue": [
         {
-          "en": "What do you think of the bedroom?",
-          "zh-CN": "您觉得卧室怎么样？",
-          "ja": "寝室はいかがですか？"
+          "en": "What's the message on the gate?",
+          "zh-CN": "闸机上显示什么？",
+          "ja": "改札には何と表示されますか？"
         },
         {
-          "en": "It's bright. Which way does the window face?",
-          "zh-CN": "挺亮的。窗户朝哪儿？",
-          "ja": "明るいですね。窓はどちら向きですか？"
+          "en": "It says to ask for help. I can't get through.",
+          "zh-CN": "显示请联系工作人员。我出不去。",
+          "ja": "係員に連絡するよう出ていて、通れません。"
         },
         {
-          "en": "East, toward the school across the road.",
-          "zh-CN": "朝东，对着马路对面的学校。",
-          "ja": "東向きで、道路の向かいの学校が見えます。"
+          "en": "Did you enter with this card or your phone?",
+          "zh-CN": "您进站刷的是这张卡还是手机？",
+          "ja": "入るときはこのカードですか、スマホですか？"
         },
         {
-          "en": "Is it always this quiet at this time of day?",
-          "zh-CN": "每天这个时候都这么安静吗？",
-          "ja": "この時間帯はいつもこんなに静かですか？"
+          "en": "I think I used my phone at the first station.",
+          "zh-CN": "我记得进站时用的是手机。",
+          "ja": "最初の駅ではスマホを使ったと思います。"
         },
         {
-          "en": "It's Sunday. On weekdays you can hear the school bell.",
-          "zh-CN": "今天是周日，工作日能听到学校铃声。",
-          "ja": "今日は日曜です。平日は学校のチャイムが聞こえます。"
+          "en": "Can you find the entry record on your phone?",
+          "zh-CN": "能在手机上找到进站记录吗？",
+          "ja": "スマホに入場記録はありますか？"
         },
         {
-          "en": "I work nights and sleep in the morning.",
-          "zh-CN": "我上夜班，早上要睡觉。",
-          "ja": "夜勤で朝に寝るんです。"
+          "en": "Yes, here it is. Should I use the same phone to exit?",
+          "zh-CN": "有，在这儿。出站也得用同一部手机吗？",
+          "ja": "はい、これです。出るときも同じスマホを使いますか？"
         },
         {
-          "en": "There's another room facing the garden.",
-          "zh-CN": "还有一间朝花园的房间。",
-          "ja": "庭に面した別の部屋もあります。"
+          "en": "For this journey, yes. Try the gate next to me.",
+          "zh-CN": "这次是的，试试我旁边这台。",
+          "ja": "この乗車ではそうです。私の横の改札を試してください。"
         },
         {
-          "en": "Can I come back on a weekday morning to compare them?",
-          "zh-CN": "我能工作日早上再来比较一下吗？",
-          "ja": "平日の朝にもう一度来て比べてもいいですか？"
+          "en": "That worked. I got the card and the phone mixed up.",
+          "zh-CN": "可以了，是我把卡和手机弄混了。",
+          "ja": "通れました。カードとスマホを取り違えていました。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "This room is cooler but faces the main road. Will that be a problem?",
-          "zh-CN": "这间凉快些，不过临主路，会有问题吗？",
-          "ja": "こちらは涼しいですが大通りに面しています。気になりますか？"
+          "en": "You have two travel cards. Do you know which one you used to enter?",
+          "zh-CN": "您有两张交通卡，还记得进站用的是哪张吗？",
+          "ja": "交通カードが2枚ありますね。入るときに使ったのはどちらですか？"
         },
         "cue": {
-          "en": "Explain when you sleep and ask to hear the traffic with the windows closed.",
-          "zh-CN": "说明你的睡觉时间，提出关窗听听车流声。",
-          "ja": "寝る時間帯を説明し、窓を閉めたときの車の音を確認させてもらいましょう。"
+          "en": "Say you are unsure, name the station where you got on and ask for help checking.",
+          "zh-CN": "说明记不清，报出上车站名，请对方帮忙核对。",
+          "ja": "覚えていないと伝え、乗った駅の名前を挙げて確認を頼みましょう。"
         },
         "model": {
-          "en": "I sleep in the morning. Could we close the windows and listen to the traffic for a moment?",
-          "zh-CN": "我早上睡觉，能关上窗听一会儿车流声吗？",
-          "ja": "朝に寝るので、窓を閉めて少し車の音を聞いてもいいですか？"
+          "en": "I'm not sure. I got on at People's Square. Could you check which card I used?",
+          "zh-CN": "我不确定。我从人民广场站上车，能帮我查是哪张卡吗？",
+          "ja": "よく覚えていません。人民広場駅から乗りました。どちらを使ったか確認できますか？"
         }
       }
     },
     {
       "number": 195,
       "title": {
-        "en": "What the rent covers",
-        "zh-CN": "房租里包了哪些费用",
-        "ja": "家賃に含まれる費用を聞く"
+        "en": "Letting people off first",
+        "zh-CN": "高峰期先下后上",
+        "ja": "混雑時に降りる人を先に通す"
       },
       "words": [
         {
-          "en": "rent",
-          "zh-CN": "房租",
-          "ja": "家賃"
+          "en": "room",
+          "zh-CN": "地方、空间",
+          "ja": "スペース"
         },
         {
-          "en": "include",
-          "zh-CN": "包括",
-          "ja": "含む"
+          "en": "next",
+          "zh-CN": "下一站的",
+          "ja": "次の"
         }
       ],
       "phrase": {
-        "en": "included in the rent",
-        "zh-CN": "包含在租金里",
-        "ja": "家賃に含まれる"
+        "en": "let people off",
+        "zh-CN": "先让人下车",
+        "ja": "降りる人を先に通す"
       },
       "dialogue": [
         {
-          "en": "The rent is two thousand yuan a month.",
-          "zh-CN": "月租两千元。",
-          "ja": "家賃は月2000元です。"
+          "en": "The train's here. Can we get on at this door?",
+          "zh-CN": "车来了，咱们能从这个门上吗？",
+          "ja": "電車が来たよ。このドアから乗れる？"
         },
         {
-          "en": "What's included in the rent?",
-          "zh-CN": "房租包含哪些费用？",
-          "ja": "家賃に何が含まれていますか？"
+          "en": "Let's step aside and let people off first.",
+          "zh-CN": "咱们往旁边站站，让大家先下。",
+          "ja": "横によけて、先に降りる人を通そう。"
         },
         {
-          "en": "Internet and the building management fee.",
-          "zh-CN": "网络和物业费。",
-          "ja": "インターネット代と管理費です。"
+          "en": "It's still very crowded.",
+          "zh-CN": "还是好挤。",
+          "ja": "まだすごく混んでるね。"
         },
         {
-          "en": "Does that include water as well?",
-          "zh-CN": "水费也包括吗？",
-          "ja": "水道代も入っていますか？"
+          "en": "There's a little room near the back.",
+          "zh-CN": "后面还有点地方。",
+          "ja": "後ろのほうに少し空きがあるよ。"
         },
         {
-          "en": "No, you share the water and electricity bills.",
-          "zh-CN": "不包括，水电费合租的人分摊。",
-          "ja": "いいえ、水道代と電気代は同居の方と分けます。"
+          "en": "We're getting off at the next stop, aren't we?",
+          "zh-CN": "咱们下一站就下，对吧？",
+          "ja": "次の駅で降りるよね？"
         },
         {
-          "en": "How much do those usually come to per person?",
-          "zh-CN": "这些费用一般每人多少钱？",
-          "ja": "だいたい一人いくらくらいですか？"
+          "en": "Yes. Let's stay near the door but leave a path.",
+          "zh-CN": "对，靠门站吧，不过得留条路。",
+          "ja": "うん。ドアの近くにいて、通路は空けよう。"
         },
         {
-          "en": "About a hundred in winter and more in summer.",
-          "zh-CN": "冬天一百左右，夏天贵些。",
-          "ja": "冬は100元ぐらいで、夏はもっとかかります。"
+          "en": "Excuse me, are you getting off too?",
+          "zh-CN": "不好意思，你们也下吗？",
+          "ja": "すみません、そちらも降りますか？"
         },
         {
-          "en": "Could I see last summer's bills to get an idea?",
-          "zh-CN": "可以看看去年夏天的账单，让我有个数吗？",
-          "ja": "参考に去年の夏の請求額を見せてもらえますか？"
+          "en": "Yes, we're getting off at the next stop too.",
+          "zh-CN": "对，我们也是下一站下。",
+          "ja": "はい、私たちも次で降ります。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Another flat costs a hundred more per month, but it includes water. How will you compare the two?",
-          "zh-CN": "另一套月租贵一百，但包水费。你会怎么比较？",
-          "ja": "もう一方は月100元高いけど水道代込みだよ。どう比べる？"
+          "en": "Could you move further inside? I need to get off at this stop.",
+          "zh-CN": "您能往里面挪挪吗？我这站要下。",
+          "ja": "もう少し奥に詰めてもらえますか。ここで降りたいんです。"
         },
         "cue": {
-          "en": "Ask about the average water bill and whether both rents include internet.",
-          "zh-CN": "询问平均水费，确认两套房租是否都包网络。",
-          "ja": "平均の水道代を聞き、両方ともネット代込みか確認しましょう。"
+          "en": "Say you are staying on and offer to step out of the way.",
+          "zh-CN": "说你还不下车，主动提出让路。",
+          "ja": "自分はまだ降りないと伝え、通り道を空けましょう。"
         },
         "model": {
-          "en": "What's the average monthly water bill? Is internet included in the rent for both flats?",
-          "zh-CN": "水费平均每月多少？两套的房租都包网络吗？",
-          "ja": "月の水道代は平均いくらですか。どちらも家賃にネット代が含まれていますか？"
+          "en": "I'm staying on. Let me step aside so you can get off.",
+          "zh-CN": "我还不下。我往旁边让一下，你先下。",
+          "ja": "私はまだ乗っています。降りられるように横によけますね。"
         }
       }
     },
     {
       "number": 196,
       "title": {
-        "en": "First month's payment",
-        "zh-CN": "算清入住前要付多少钱",
-        "ja": "入居時の支払額を確かめる"
+        "en": "A bus stop has moved",
+        "zh-CN": "施工后公交站移位",
+        "ja": "工事でバス停が移動した"
       },
       "words": [
         {
-          "en": "deposit",
-          "zh-CN": "押金",
-          "ja": "保証金"
+          "en": "stop",
+          "zh-CN": "车站",
+          "ja": "バス停"
         },
         {
-          "en": "month",
-          "zh-CN": "月",
-          "ja": "月"
+          "en": "past",
+          "zh-CN": "经过、越过",
+          "ja": "通り過ぎて"
         }
       ],
       "phrase": {
-        "en": "up front",
-        "zh-CN": "预先支付",
-        "ja": "前払いで"
+        "en": "just past",
+        "zh-CN": "刚过……的地方",
+        "ja": "〜を過ぎてすぐ"
       },
       "dialogue": [
         {
-          "en": "Would you like to move in on the first of next month?",
-          "zh-CN": "您打算下个月一号入住吗？",
-          "ja": "来月1日から入居したいですか？"
+          "en": "Are you waiting for the number eighteen bus?",
+          "zh-CN": "您在等十八路吗？",
+          "ja": "18番のバスを待っていますか？"
         },
         {
-          "en": "Possibly. How much do I need to pay up front?",
-          "zh-CN": "有这个打算。要预付多少钱？",
-          "ja": "そのつもりです。最初にいくら支払いますか？"
+          "en": "Yes. Has the stop moved?",
+          "zh-CN": "对。车站换地方了吗？",
+          "ja": "はい。バス停は移動したんですか？"
         },
         {
-          "en": "One month's rent as a deposit and three months' rent in advance.",
-          "zh-CN": "一个月押金，预付三个月房租。",
-          "ja": "保証金が家賃1か月分と、家賃の前払いが3か月分です。"
+          "en": "They moved it because of the road work.",
+          "zh-CN": "修路，所以挪了。",
+          "ja": "道路工事で移りましたよ。"
         },
         {
-          "en": "At two thousand a month, that's eight thousand altogether?",
-          "zh-CN": "每月两千，那总共是八千？",
-          "ja": "月2000元なら全部で8000元ですね？"
+          "en": "I saw a sign just past the crossing. Is it there?",
+          "zh-CN": "我看到路口过去一点有块牌子，是那里吗？",
+          "ja": "交差点を過ぎてすぐの所に標識がありました。そこですか？"
         },
         {
-          "en": "Yes. There's no extra fee for the furniture.",
-          "zh-CN": "对，家具不额外收费。",
-          "ja": "はい。家具の追加料金はありません。"
+          "en": "That's for buses going toward the hospital.",
+          "zh-CN": "那是往医院方向的车。",
+          "ja": "そちらは病院方面です。"
         },
         {
-          "en": "When would I get the deposit back?",
-          "zh-CN": "押金什么时候退？",
-          "ja": "保証金はいつ戻りますか？"
+          "en": "I need the bus going the other way, toward the market.",
+          "zh-CN": "我坐反方向，去市场。",
+          "ja": "市場に行く反対方向のバスに乗りたいんです。"
         },
         {
-          "en": "We check the room together when you move out, then arrange the return.",
-          "zh-CN": "退房时一起检查房间，然后安排退还。",
-          "ja": "退去時に一緒に部屋を確認してから返金の手続きをします。"
+          "en": "Then keep going past the crossing to the fruit shop.",
+          "zh-CN": "那就过了路口继续往水果店走。",
+          "ja": "では交差点を過ぎて果物屋まで進んでください。"
         },
         {
-          "en": "Could you put the timing and the amount in writing?",
-          "zh-CN": "可以把退款时间和金额写下来吗？",
-          "ja": "返金の時期と金額を書面にしていただけますか？"
+          "en": "Thanks. I'll look for the stop by the fruit shop.",
+          "zh-CN": "谢谢，我去水果店旁边找车站。",
+          "ja": "ありがとう。果物屋のそばでバス停を探します。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "For this room, it's one month's deposit and just one month's rent in advance. Rent is eighteen hundred. Is that clear?",
-          "zh-CN": "这间押一付一，月租一千八。清楚吗？",
-          "ja": "この部屋は保証金と前払い家賃が各1か月分です。月1800元です。よろしいですか？"
+          "en": "Is this the stop for the hospital? Someone told me it was by the fruit shop.",
+          "zh-CN": "去医院是在这儿坐吗？有人跟我说在水果店边。",
+          "ja": "ここが病院行きのバス停ですか。果物屋のそばだと聞きましたが。"
         },
         "cue": {
-          "en": "Confirm the total due before moving in and ask when the next payment falls.",
-          "zh-CN": "确认入住前应付总额，问下一次交租时间。",
-          "ja": "入居前の合計額を確認し、次の支払日を聞きましょう。"
+          "en": "Explain which direction serves the fruit shop stop and where to find the hospital bus.",
+          "zh-CN": "说明水果店旁车站的行车方向，再指明在哪里坐去医院的车。",
+          "ja": "果物屋のそばのバス停の行き先と、病院行きに乗る場所を説明しましょう。"
         },
         "model": {
-          "en": "So I pay thirty-six hundred yuan up front. When is the next rent payment due?",
-          "zh-CN": "那我先付三千六百元。下一次什么时候交租？",
-          "ja": "最初に3600元ですね。次の家賃はいつ支払いますか？"
+          "en": "The fruit shop stop is for the market. For the hospital, look for the sign just past the crossing.",
+          "zh-CN": "水果店旁那站去市场。要去医院，找刚过路口的那块牌子。",
+          "ja": "果物屋のバス停は市場行きです。病院行きは交差点を過ぎてすぐの標識を探してください。"
         }
       }
     },
     {
       "number": 197,
       "title": {
-        "en": "Sharing a kitchen in a flat",
-        "zh-CN": "合租厨房怎么用",
-        "ja": "共用キッチンの使い方を相談する"
+        "en": "Avoiding stairs with Mum",
+        "zh-CN": "陪妈妈走无台阶的换乘路线",
+        "ja": "母と階段を使わずに乗り換える"
       },
       "words": [
         {
-          "en": "own",
-          "zh-CN": "自己的",
-          "ja": "自分の"
+          "en": "stairs",
+          "zh-CN": "楼梯",
+          "ja": "階段"
         },
         {
-          "en": "room",
-          "zh-CN": "空间",
-          "ja": "空き"
+          "en": "way",
+          "zh-CN": "路线",
+          "ja": "経路"
         }
       ],
       "phrase": {
-        "en": "help yourself to",
-        "zh-CN": "请随意取用",
-        "ja": "自由に使ってください"
+        "en": "without using",
+        "zh-CN": "不使用、不走",
+        "ja": "〜を使わずに"
       },
       "dialogue": [
         {
-          "en": "Do you cook at home most nights?",
-          "zh-CN": "你大部分晚上都在家做饭吗？",
-          "ja": "たいてい夜は自炊する？"
+          "en": "You need to change to the orange line upstairs.",
+          "zh-CN": "你们得上楼换乘橙线。",
+          "ja": "上の階でオレンジラインに乗り換えます。"
         },
         {
-          "en": "Yes, usually around seven. Is there room in the fridge?",
-          "zh-CN": "是的，通常七点左右。冰箱有空位吗？",
-          "ja": "うん、だいたい7時ごろ。冷蔵庫に空きはある？"
+          "en": "Is there a way up without using the stairs?",
+          "zh-CN": "有没有不用走楼梯的上楼路线？",
+          "ja": "階段を使わずに上に行けますか？"
         },
         {
-          "en": "Each of us has a shelf. The top one is yours.",
-          "zh-CN": "一人一层，最上面是你的。",
-          "ja": "一人一段だよ。一番上があなたの分。"
+          "en": "There's an escalator around the corner.",
+          "zh-CN": "转角有自动扶梯。",
+          "ja": "角を曲がるとエスカレーターがあります。"
         },
         {
-          "en": "Thanks. Should I buy my own cooking oil?",
-          "zh-CN": "谢谢。食用油要各买各的吗？",
-          "ja": "ありがとう。油は自分で買うの？"
+          "en": "My mum uses a wheelchair. Where's the nearest lift?",
+          "zh-CN": "我妈妈坐轮椅，最近的电梯在哪儿？",
+          "ja": "母は車いすを使っています。一番近いエレベーターはどこですか？"
         },
         {
-          "en": "We share the oil and salt. Do you have a rice cooker?",
-          "zh-CN": "油和盐共用。你有电饭煲吗？",
-          "ja": "油と塩は共同だよ。炊飯器は持ってる？"
+          "en": "At the far end of this platform, near the toilets.",
+          "zh-CN": "在站台另一头，洗手间旁边。",
+          "ja": "ホームの端のトイレの近くです。"
         },
         {
-          "en": "Yes, help yourself to it whenever I'm not using it.",
-          "zh-CN": "有，我不用的时候你随便用。",
-          "ja": "うん。使ってないときは自由に使ってね。"
+          "en": "Does it go all the way to the orange line?",
+          "zh-CN": "能直接到橙线吗？",
+          "ja": "オレンジラインまで直通ですか？"
         },
         {
-          "en": "Great. I'll wash it as soon as I'm done.",
-          "zh-CN": "太好了，我用完就洗。",
-          "ja": "助かる。使い終わったらすぐ洗うね。"
+          "en": "No, take it up one floor and follow the blue lift signs.",
+          "zh-CN": "不是，先上去一层，再跟着蓝色电梯标志走。",
+          "ja": "いいえ。1階分上がって、青いエレベーターの案内に沿って進んでください。"
         },
         {
-          "en": "That works. I'll do the same with your pans.",
-          "zh-CN": "好，我用完你的锅也会马上洗。",
-          "ja": "うん。私もフライパンを借りたらそうするね。"
+          "en": "So we change lifts once. Is that right?",
+          "zh-CN": "也就是说要换一次电梯，对吗？",
+          "ja": "つまりエレベーターを一度乗り換えるんですね？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Can I use your oil and the eggs on your shelf when I cook tonight?",
-          "zh-CN": "我今晚做饭能用你的油和你那层的鸡蛋吗？",
-          "ja": "今夜料理するとき、油とあなたの棚の卵を使ってもいい？"
+          "en": "The lift by the toilets is out of service. Can you take the escalator instead?",
+          "zh-CN": "洗手间旁的电梯停用了，你们能坐扶梯吗？",
+          "ja": "トイレ横のエレベーターは停止中です。エスカレーターは使えますか？"
         },
         "cue": {
-          "en": "Offer the oil but explain that you need the eggs for breakfast.",
-          "zh-CN": "油可以随便用，但说明早饭要用鸡蛋。",
-          "ja": "油は自由に使っていいが、卵は朝食に必要だと伝えましょう。"
+          "en": "Explain the wheelchair requirement and ask staff to show an alternative route without stairs.",
+          "zh-CN": "说明轮椅通行需求，请工作人员指一条无台阶的替代路线。",
+          "ja": "車いすを使っていることを伝え、段差のない別の経路を案内してもらいましょう。"
         },
         "model": {
-          "en": "Help yourself to the oil, but I need those eggs for breakfast tomorrow.",
-          "zh-CN": "油你随便用，不过那些鸡蛋我明天早饭要用。",
-          "ja": "油は自由に使ってね。でもその卵は明日の朝食に必要なんだ。"
+          "en": "My mum uses a wheelchair. Could you show us another way to the orange line without any stairs?",
+          "zh-CN": "我妈妈坐轮椅。能给我们指一条不用走楼梯去橙线的其他路线吗？",
+          "ja": "母は車いすを使っています。階段を使わずオレンジラインに行く別の道を教えてください。"
         }
       }
     },
     {
       "number": 198,
       "title": {
-        "en": "Choosing between two rooms",
-        "zh-CN": "在两间房之间做决定",
-        "ja": "二つの部屋から選ぶ"
+        "en": "Missing the last connection",
+        "zh-CN": "末班车换乘来不及",
+        "ja": "最終の乗り継ぎに間に合わない"
       },
       "words": [
         {
-          "en": "closer",
-          "zh-CN": "更近的",
-          "ja": "より近い"
+          "en": "last",
+          "zh-CN": "最后一班的",
+          "ja": "最終の"
         },
         {
-          "en": "worth",
-          "zh-CN": "值得的",
-          "ja": "価値がある"
+          "en": "miss",
+          "zh-CN": "错过",
+          "ja": "乗り遅れる"
         }
       ],
       "phrase": {
-        "en": "worth the extra",
-        "zh-CN": "值得多花这笔钱",
-        "ja": "追加で払う価値がある"
+        "en": "in case we miss",
+        "zh-CN": "万一我们错过",
+        "ja": "乗り遅れた場合に備えて"
       },
       "dialogue": [
         {
-          "en": "Which room do you like better?",
-          "zh-CN": "你更喜欢哪间房？",
-          "ja": "どっちの部屋が気に入った？"
+          "en": "The last metro leaves at eleven ten. What's the time now?",
+          "zh-CN": "末班地铁十一点十分开。现在几点？",
+          "ja": "終電は11時10分だよ。今何時？"
         },
         {
-          "en": "The smaller one is closer to work, but it costs more.",
-          "zh-CN": "小的那间离单位近，但更贵。",
-          "ja": "小さいほうは職場に近いけど、家賃が高いね。"
+          "en": "It's ten fifty-five. The bus is still two stops away.",
+          "zh-CN": "十点五十五，公交还有两站才到。",
+          "ja": "10時55分。バスはまだ二つ手前だよ。"
         },
         {
-          "en": "How much more a month?",
-          "zh-CN": "一个月多多少？",
-          "ja": "毎月いくら高いの？"
+          "en": "How long is the walk from the bus stop to the platform?",
+          "zh-CN": "从公交站走到地铁站台要多久？",
+          "ja": "バス停からホームまでは徒歩何分？"
         },
         {
-          "en": "Two hundred yuan. I'm not sure it's worth the extra money.",
-          "zh-CN": "两百元，我不确定值不值得多花这笔钱。",
-          "ja": "200元だよ。それだけ余分に払う価値があるかな。"
+          "en": "About eight minutes if we use the north entrance.",
+          "zh-CN": "走北入口大约八分钟。",
+          "ja": "北口からなら8分くらい。"
         },
         {
-          "en": "How much would you save on the bus?",
-          "zh-CN": "坐公交能省多少钱？",
-          "ja": "バス代はいくら浮くの？"
+          "en": "What if the bus gets here after eleven?",
+          "zh-CN": "如果公交十一点后才到呢？",
+          "ja": "バスが11時を過ぎて着いたら？"
         },
         {
-          "en": "About a hundred a month, plus half an hour a day.",
-          "zh-CN": "每月一百左右，每天还省半小时。",
-          "ja": "月100元くらい。それに毎日30分節約できるよ。"
+          "en": "Let's check the night bus in case we miss the last train.",
+          "zh-CN": "查查夜班公交吧，万一赶不上末班车呢。",
+          "ja": "終電を逃したときのために深夜バスを調べよう。"
         },
         {
-          "en": "Can you live with the smaller space?",
-          "zh-CN": "房间小一点你能接受吗？",
-          "ja": "狭くても暮らせそう？"
+          "en": "There's one at eleven thirty, but it stops across the river.",
+          "zh-CN": "十一点半有一班，不过停在河对岸。",
+          "ja": "11時半にあるけど、川の向こうまでだよ。"
         },
         {
-          "en": "If my desk fits, I'll take the one near work.",
-          "zh-CN": "要是放得下书桌，我就选近的。",
-          "ja": "机が入るなら、職場に近いほうにするよ。"
+          "en": "Then we could share a taxi for the last part of the trip.",
+          "zh-CN": "那最后一段咱俩可以拼车回去。",
+          "ja": "じゃあ最後だけ二人でタクシーに乗ろうよ。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The smaller room won't fit your desk. The other room is cheaper but farther away. What matters most to you?",
-          "zh-CN": "小房间放不下书桌。另一间更便宜但更远。你最看重什么？",
-          "ja": "小さい部屋に机は入らないよ。もう一つは安いけど遠いね。何が一番大切？"
+          "en": "It's eleven oh five. The last train leaves at eleven ten, and the platform is eight minutes away. What now?",
+          "zh-CN": "现在十一点零五。末班车十一点十分开，走到站台要八分钟。怎么办？",
+          "ja": "今11時5分。終電は11時10分で、ホームまで8分かかるよ。どうする？"
         },
         "cue": {
-          "en": "Choose a room, explain one trade-off and say what you want to check next.",
-          "zh-CN": "选一间房，说明取舍，再说还想确认什么。",
-          "ja": "一つ選び、何を優先したかと、次に確認したいことを伝えましょう。"
+          "en": "Explain why the metro will not work and suggest a two-part route home.",
+          "zh-CN": "说明地铁为何赶不上，再提一个分两段回家的方案。",
+          "ja": "終電に間に合わない理由と、二つの交通手段を使う帰宅案を伝えましょう。"
         },
         "model": {
-          "en": "I'll take the larger room. I need my desk, even if the trip takes longer. Can we check the bus route?",
-          "zh-CN": "我选大房间。即使路上久些，也得放下书桌。咱们查查公交路线吧？",
-          "ja": "広いほうにするよ。通勤が長くても机は必要だから。バスの経路を調べてみようか？"
+          "en": "We only have five minutes, so we'll miss the train. Let's take the night bus and share a taxi from there.",
+          "zh-CN": "只剩五分钟，赶不上地铁了。坐夜班车，再从那边拼辆出租车吧。",
+          "ja": "あと5分じゃ終電に間に合わないね。深夜バスに乗って、そこから一緒にタクシーで帰ろう。"
         }
       }
     }

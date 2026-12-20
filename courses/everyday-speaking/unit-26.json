@@ -1,512 +1,512 @@
 {
   "unit": 26,
   "title": {
-    "en": "Hawker centres and night markets",
-    "zh-CN": "熟食中心与夜市",
-    "ja": "ホーカーセンターと夜市"
+    "en": "Moving day and furniture",
+    "zh-CN": "搬家与添置家具",
+    "ja": "引っ越しと家具の準備"
   },
   "lessons": [
     {
       "number": 151,
       "title": {
-        "en": "A table at a Singapore hawker centre",
-        "zh-CN": "在新加坡熟食中心找座位",
-        "ja": "シンガポールの屋台街で席を探す"
+        "en": "Booking a moving van",
+        "zh-CN": "预约搬家车",
+        "ja": "引っ越しの車を手配する"
       },
       "words": [
         {
-          "en": "seat",
-          "zh-CN": "座位",
-          "ja": "席"
+          "en": "move",
+          "zh-CN": "搬家",
+          "ja": "引っ越す"
         },
         {
-          "en": "taken",
-          "zh-CN": "有人占用的",
-          "ja": "使用中の"
+          "en": "floor",
+          "zh-CN": "楼层",
+          "ja": "階"
         }
       ],
       "phrase": {
-        "en": "are these seats taken",
-        "zh-CN": "这些座位有人吗",
-        "ja": "この席は空いていますか"
+        "en": "moving from",
+        "zh-CN": "从……搬出",
+        "ja": "〜から引っ越す"
       },
       "dialogue": [
         {
-          "en": "Are you looking for a place to sit?",
-          "zh-CN": "你们在找座位吗？",
-          "ja": "座るところをお探しですか？"
+          "en": "Where are you moving from and to?",
+          "zh-CN": "您要从哪里搬到哪里？",
+          "ja": "どちらからどちらへのお引っ越しですか？"
         },
         {
-          "en": "Yes. Are these seats taken?",
-          "zh-CN": "是的，这几个座位有人吗？",
-          "ja": "はい。こちらの席はもうどなたかお使いですか？"
+          "en": "I'm moving from Haizhu to Tianhe this Saturday.",
+          "zh-CN": "周六从海珠搬到天河。",
+          "ja": "今週土曜日に海珠から天河へ引っ越します。"
         },
         {
-          "en": "Just this one with the bag on it.",
-          "zh-CN": "只有放着包的这个有人。",
-          "ja": "かばんを置いたこの席だけ使っています。"
+          "en": "Do you need a large truck?",
+          "zh-CN": "您需要大货车吗？",
+          "ja": "大きなトラックが必要ですか？"
         },
         {
-          "en": "What about the seat with the tissues?",
-          "zh-CN": "放着纸巾的那个座位呢？",
-          "ja": "ティッシュが置いてある席はどうですか？"
+          "en": "A small van should do. I only need to move a desk and ten boxes.",
+          "zh-CN": "小面包车应该就行。只有一张桌子和十箱东西。",
+          "ja": "小さなバンで十分です。机一つと箱十個だけです。"
         },
         {
-          "en": "Those are mine. I can move them.",
-          "zh-CN": "纸巾是我的，我可以拿开。",
-          "ja": "それは私のです。どかしますね。"
+          "en": "Which floor are you on? Is there a lift?",
+          "zh-CN": "您住几楼？有电梯吗？",
+          "ja": "何階ですか。エレベーターはありますか？"
         },
         {
-          "en": "Thank you. Is it okay if we share the table?",
-          "zh-CN": "谢谢。我们能跟您拼个桌吗？",
-          "ja": "ありがとう。相席してもいいですか？"
+          "en": "The fourth floor, with no lift. The new place has one.",
+          "zh-CN": "四楼，没电梯。新家有电梯。",
+          "ja": "4階でエレベーターはありません。新居にはあります。"
         },
         {
-          "en": "Of course. There are three seats free.",
-          "zh-CN": "当然，有三个空位。",
-          "ja": "もちろん。三つ空いていますよ。"
+          "en": "There will be a charge for carrying things downstairs.",
+          "zh-CN": "搬下楼会收搬运费。",
+          "ja": "階段での荷下ろしに料金がかかります。"
         },
         {
-          "en": "Perfect, there are three of us.",
-          "zh-CN": "正好，我们三个人。",
-          "ja": "よかった、私たちは3人です。"
+          "en": "Please include that in the price you send me.",
+          "zh-CN": "麻烦把这笔费用也算进报价。",
+          "ja": "見積もりにはその料金も入れてください。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I've saved two seats for my friends. How many do you need?",
-          "zh-CN": "我给朋友留了两个位子，你们需要几个？",
-          "ja": "友達に二席取ってあります。何席必要ですか？"
+          "en": "Your new building has a lift, but the desk won't fit. How many floors must we carry it up?",
+          "zh-CN": "新楼有电梯，可桌子进不去。要搬到几楼？",
+          "ja": "新居にはエレベーターがありますが、机が入りません。何階まで運びますか？"
         },
         "cue": {
-          "en": "Say you need only one and ask about the seat at the end.",
-          "zh-CN": "说只需一个，问最边上的座位是否能坐。",
-          "ja": "一席だけ欲しいと伝え、端の席を使えるか聞きましょう。"
+          "en": "Say the new flat is on the fifth floor and ask for an updated price.",
+          "zh-CN": "说明新家在五楼，请对方重新报价。",
+          "ja": "新居は5階だと伝え、料金を計算し直してもらいましょう。"
         },
         "model": {
-          "en": "I only need one. Is the seat at the end taken?",
-          "zh-CN": "我只要一个。最边上那个有人吗？",
-          "ja": "一席で大丈夫です。端の席はどなたかお使いですか？"
+          "en": "It's on the fifth floor. Could you send a new price for carrying the desk upstairs?",
+          "zh-CN": "在五楼。能把搬桌子上楼的费用算上，重新报个价吗？",
+          "ja": "5階です。机を階段で運ぶ料金を含めて、もう一度見積もりをいただけますか？"
         }
       }
     },
     {
       "number": 152,
       "title": {
-        "en": "Which queue for chicken rice?",
-        "zh-CN": "鸡饭档前排哪条队",
-        "ja": "チキンライスの列を見分ける"
+        "en": "Labels for the movers",
+        "zh-CN": "给搬家纸箱贴标签",
+        "ja": "引っ越しの箱に行き先を書く"
       },
       "words": [
         {
-          "en": "line",
-          "zh-CN": "队伍",
-          "ja": "列"
+          "en": "box",
+          "zh-CN": "箱子",
+          "ja": "箱"
         },
         {
-          "en": "collect",
-          "zh-CN": "领取",
-          "ja": "受け取る"
+          "en": "write",
+          "zh-CN": "写",
+          "ja": "書く"
         }
       ],
       "phrase": {
-        "en": "line up here",
-        "zh-CN": "在这里排队",
-        "ja": "ここに並ぶ"
+        "en": "this way up",
+        "zh-CN": "此面向上",
+        "ja": "天地無用、こちらを上に"
       },
       "dialogue": [
         {
-          "en": "Are you waiting for your food?",
-          "zh-CN": "你是在等取餐吗？",
-          "ja": "料理ができるのを待っていますか？"
+          "en": "What should I write on this box?",
+          "zh-CN": "这个箱子上写什么？",
+          "ja": "この箱には何と書けばいい？"
         },
         {
-          "en": "I haven't ordered yet. Do I line up here?",
-          "zh-CN": "我还没点单。在这儿排队吗？",
-          "ja": "まだ注文していません。ここに並びますか？"
+          "en": "Write kitchen on two sides so we can see it.",
+          "zh-CN": "两面都写上「厨房」，方便看。",
+          "ja": "見えるように二つの面に「台所」と書いてね。"
         },
         {
-          "en": "This line is for people who have paid.",
-          "zh-CN": "这队是付过钱的顾客排的。",
-          "ja": "こちらは支払い済みの人の列です。"
+          "en": "Is this the box with the bowls in it?",
+          "zh-CN": "这是装碗的那箱吗？",
+          "ja": "おわんを入れた箱はこれ？"
         },
         {
-          "en": "So I order at the other window?",
-          "zh-CN": "那我要在另一个窗口点？",
-          "ja": "では、もう一方の窓口で注文するんですね？"
+          "en": "Yes. Please mark it this way up, too.",
+          "zh-CN": "对，再标上「此面向上」。",
+          "ja": "うん。「こちらを上に」とも書いて。"
         },
         {
-          "en": "Yes. They'll give you a number.",
-          "zh-CN": "对，他们会给你一个号。",
-          "ja": "はい。番号をもらえますよ。"
+          "en": "Should I seal it now?",
+          "zh-CN": "现在封箱吗？",
+          "ja": "もう封をしていい？"
         },
         {
-          "en": "Do I come back here to collect the food?",
-          "zh-CN": "然后回这里取餐吗？",
-          "ja": "ここに戻って料理を受け取りますか？"
+          "en": "Wait. I need a couple of cups for tonight.",
+          "zh-CN": "等等，今晚还要用两个杯子。",
+          "ja": "待って。今夜はカップが二つ要るよ。"
         },
         {
-          "en": "Only when your number comes up.",
-          "zh-CN": "等叫到你的号再来。",
-          "ja": "番号が表示されたら来てください。"
+          "en": "I've put those in your travel bag.",
+          "zh-CN": "那两个我放在你随身包里了。",
+          "ja": "それは手荷物に入れておいたよ。"
         },
         {
-          "en": "Thanks. I'll keep an eye on the screen.",
-          "zh-CN": "谢谢，我会留意屏幕。",
-          "ja": "ありがとう。画面を見ておきます。"
+          "en": "Good thinking. Go ahead and close the box.",
+          "zh-CN": "想得周到，封起来吧。",
+          "ja": "気が利くね。じゃあ箱を閉じて。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "I paid already. Do I have to join the long line again?",
-          "zh-CN": "已经付过钱了。还要再排那条长队吗？",
-          "ja": "支払いは済ませました。また長い列に並ぶんですか？"
+          "en": "The movers can't tell which box has the plates. What should they look for?",
+          "zh-CN": "搬家师傅找不到装盘子的箱子，要看什么标记？",
+          "ja": "業者の人がお皿の箱を探してるよ。何が目印？"
         },
         "cue": {
-          "en": "Explain which window is for collection and when to go there.",
-          "zh-CN": "解释在哪个窗口取餐，什么时候过去。",
-          "ja": "受取窓口と、そこに行くタイミングを説明しましょう。"
+          "en": "Describe the kitchen label and ask them to keep that side up.",
+          "zh-CN": "描述厨房标签，并提醒标记的一面朝上。",
+          "ja": "台所の表示を説明し、印のある面を上にしてもらいましょう。"
         },
         "model": {
-          "en": "No, wait for your number and collect your food at this window.",
-          "zh-CN": "不用，等叫到你的号，再到这个窗口取餐。",
-          "ja": "いいえ、番号が出たらこの窓口で受け取ってください。"
+          "en": "Look for the box marked kitchen. Please keep the side with the arrow facing up.",
+          "zh-CN": "找标着「厨房」的箱子。请让有箭头的那面朝上。",
+          "ja": "「台所」と書いた箱です。矢印のある面を上にしてください。"
         }
       }
     },
     {
       "number": 153,
       "title": {
-        "en": "Ordering kopi in a local coffee shop",
-        "zh-CN": "在南洋咖啡店点咖啡",
-        "ja": "地元の店でコピを注文する"
+        "en": "Reserving the service lift",
+        "zh-CN": "预约搬家电梯",
+        "ja": "荷物用エレベーターの予約"
       },
       "words": [
         {
-          "en": "black",
-          "zh-CN": "黑的、不加奶的",
-          "ja": "ブラックの"
+          "en": "book",
+          "zh-CN": "预约",
+          "ja": "予約する"
         },
         {
-          "en": "sweet",
-          "zh-CN": "甜的",
-          "ja": "甘い"
+          "en": "lift",
+          "zh-CN": "电梯",
+          "ja": "エレベーター"
         }
       ],
       "phrase": {
-        "en": "less sweet",
-        "zh-CN": "少甜、少糖",
-        "ja": "甘さ控えめ"
+        "en": "book a time",
+        "zh-CN": "预约时段",
+        "ja": "時間を予約する"
       },
       "dialogue": [
         {
-          "en": "One kopi? How do you like your coffee?",
-          "zh-CN": "来杯咖啡？你喜欢怎么喝？",
-          "ja": "コピを一杯ですか。どんなコーヒーがお好みですか？"
+          "en": "Are you bringing in furniture this weekend?",
+          "zh-CN": "您周末要搬家具进来吗？",
+          "ja": "今週末に家具を搬入されますか？"
         },
         {
-          "en": "I usually drink it black. What goes into yours?",
-          "zh-CN": "我平时喝黑咖啡。你们家的加什么？",
-          "ja": "いつもはブラックです。こちらのは何が入りますか？"
+          "en": "Yes. Do I need to book a time for the lift?",
+          "zh-CN": "对，需要提前约电梯吗？",
+          "ja": "はい。エレベーターの利用時間を予約しますか？"
         },
         {
-          "en": "Our regular kopi has sweetened condensed milk.",
-          "zh-CN": "我们普通的咖啡会放甜炼乳。",
-          "ja": "うちの普通のコピには加糖練乳が入ります。"
+          "en": "Please reserve the service lift for large items.",
+          "zh-CN": "搬大件请预约货梯。",
+          "ja": "大きい荷物には荷物用エレベーターを予約してください。"
         },
         {
-          "en": "I'll try that. Can you make it less sweet?",
-          "zh-CN": "我试试。能做得没那么甜吗？",
-          "ja": "それを試します。甘さ控えめにできますか？"
+          "en": "Can I book it for Saturday morning?",
+          "zh-CN": "我能订周六上午吗？",
+          "ja": "土曜の午前で予約できますか？"
         },
         {
-          "en": "I can use less milk. Is that okay?",
-          "zh-CN": "可以少放点炼乳，行吗？",
-          "ja": "練乳を減らせますが、いいですか？"
+          "en": "The first opening is from ten to eleven.",
+          "zh-CN": "最早的空档是十点到十一点。",
+          "ja": "一番早い空きは10時から11時です。"
         },
         {
-          "en": "Yes, please. Could I have it over ice?",
-          "zh-CN": "行，能加冰吗？",
-          "ja": "はい。アイスでお願いできますか？"
+          "en": "That's enough time. Where should the van stop?",
+          "zh-CN": "时间够了。车停哪儿？",
+          "ja": "それで十分です。車はどこに止めますか？"
         },
         {
-          "en": "Sure. For here or to go?",
-          "zh-CN": "可以，这里喝还是带走？",
-          "ja": "はい。こちらで飲みますか、お持ち帰りですか？"
+          "en": "Use the loading area by the back gate.",
+          "zh-CN": "请用后门旁的装卸区。",
+          "ja": "裏門横の荷下ろし場所をご利用ください。"
         },
         {
-          "en": "For here. I'll be at the table outside.",
-          "zh-CN": "这里喝，我坐外面那桌。",
-          "ja": "ここで。外のテーブルにいます。"
+          "en": "I'll let the driver know to come to the back at ten.",
+          "zh-CN": "我会告诉司机十点到后门来。",
+          "ja": "運転手に10時に裏へ来るよう伝えます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The usual iced kopi with milk today?",
-          "zh-CN": "今天还是老样子，冰咖啡加奶吗？",
-          "ja": "今日もいつものミルク入りアイスコピですか？"
+          "en": "Saturday morning is now fully booked. Can you take a slot at two in the afternoon?",
+          "zh-CN": "周六上午约满了，下午两点的时段可以吗？",
+          "ja": "土曜の午前は埋まりました。午後2時の枠はいかがですか？"
         },
         "cue": {
-          "en": "Switch to hot black coffee with no sugar.",
-          "zh-CN": "改点热黑咖啡，不加糖。",
-          "ja": "今日は温かいブラックコーヒーを砂糖なしで頼みましょう。"
+          "en": "Accept and confirm that the lift and unloading area will both be available.",
+          "zh-CN": "接受新时间，确认货梯和卸货区都能用。",
+          "ja": "新しい時刻を了承し、エレベーターと荷下ろし場所の両方が使えるか確認しましょう。"
         },
         "model": {
-          "en": "I'd like a hot black coffee with no sugar today, please.",
-          "zh-CN": "今天请给我一杯热黑咖啡，不加糖。",
-          "ja": "今日は温かいブラックコーヒーを砂糖なしでお願いします。"
+          "en": "Two works for me. Will both the service lift and the loading area be free then?",
+          "zh-CN": "两点可以。那时货梯和装卸区都能用吗？",
+          "ja": "2時で大丈夫です。その時間は荷物用エレベーターも荷下ろし場所も空いていますか？"
         }
       }
     },
     {
       "number": 154,
       "title": {
-        "en": "Choosing dishes at a mixed rice stall",
-        "zh-CN": "在经济饭档选菜",
-        "ja": "おかずを選んでご飯にのせてもらう"
+        "en": "Will the sofa fit?",
+        "zh-CN": "沙发能搬进门吗",
+        "ja": "ソファが玄関を通るか測る"
       },
       "words": [
         {
-          "en": "point",
-          "zh-CN": "指向",
-          "ja": "指さす"
+          "en": "wide",
+          "zh-CN": "宽的",
+          "ja": "幅が広い"
         },
         {
-          "en": "front",
-          "zh-CN": "前面",
-          "ja": "手前"
+          "en": "fit",
+          "zh-CN": "放得下、通过",
+          "ja": "収まる、通る"
         }
       ],
       "phrase": {
-        "en": "the one in front",
-        "zh-CN": "前面那份",
-        "ja": "手前のもの"
+        "en": "get it through",
+        "zh-CN": "让它通过",
+        "ja": "通す"
       },
       "dialogue": [
         {
-          "en": "Which dishes would you like with your rice?",
-          "zh-CN": "米饭配点什么菜？",
-          "ja": "ご飯にどのおかずをつけますか？"
+          "en": "This sofa would look good in your living room.",
+          "zh-CN": "这沙发放您客厅里会很好看。",
+          "ja": "このソファはリビングに合いそうですね。"
         },
         {
-          "en": "Can I point? I don't know all the names.",
-          "zh-CN": "我能用手指吗？有些菜名我不知道。",
-          "ja": "指さしてもいいですか。料理の名前が全部は分からなくて。"
+          "en": "It would, but how wide is it at the side?",
+          "zh-CN": "挺好看，不过侧面有多宽？",
+          "ja": "そうですね。でも横から見た幅はどれくらいですか？"
         },
         {
-          "en": "Go ahead. This one with the eggs?",
-          "zh-CN": "可以，这个有鸡蛋的？",
-          "ja": "どうぞ。こちらの卵の料理ですか？"
+          "en": "It's eighty-five centimeters from front to back.",
+          "zh-CN": "从前到后八十五厘米。",
+          "ja": "手前から奥まで85センチです。"
         },
         {
-          "en": "No, the one in front of it, with tofu.",
-          "zh-CN": "不是，它前面有豆腐的那份。",
-          "ja": "いいえ、その手前の豆腐のほうです。"
+          "en": "My door is only eighty. Can we get it through?",
+          "zh-CN": "我家门只有八十厘米，能搬进去吗？",
+          "ja": "うちのドアは80センチしかありません。通せますか？"
         },
         {
-          "en": "Would you like a vegetable too?",
-          "zh-CN": "还要一份蔬菜吗？",
-          "ja": "野菜もつけますか？"
+          "en": "We can take the back off before delivery.",
+          "zh-CN": "送货前可以把靠背拆下来。",
+          "ja": "お届け前に背もたれを外せます。"
         },
         {
-          "en": "Yes, those beans. How much is that so far?",
-          "zh-CN": "要，那些豆角。现在一共多少钱？",
-          "ja": "はい、その豆を。ここまででいくらですか？"
+          "en": "Will it fit through an eighty-centimeter door then?",
+          "zh-CN": "拆了就能过八十厘米的门吗？",
+          "ja": "それで80センチのドアを通りますか？"
         },
         {
-          "en": "Four dollars. Fish would be two more.",
-          "zh-CN": "四新元。加鱼再多两元。",
-          "ja": "4ドルです。魚をつけるとあと2ドルです。"
+          "en": "It should. The pieces are less than seventy each.",
+          "zh-CN": "应该行，拆开每件都不到七十厘米。",
+          "ja": "分ければそれぞれ70センチ未満なので大丈夫だと思います。"
         },
         {
-          "en": "I'll stick with the two dishes, thanks.",
-          "zh-CN": "就这两个菜吧，谢谢。",
-          "ja": "この二品だけでお願いします。"
+          "en": "Could you write down the sizes so I can check at home?",
+          "zh-CN": "可以把尺寸写下来让我回家核对吗？",
+          "ja": "家で確認したいので寸法を書いていただけますか？"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Did you mean the dish behind the fish or the one in front?",
-          "zh-CN": "您指的是鱼后面那道菜，还是前面那道？",
-          "ja": "魚の奥の料理ですか、手前の料理ですか？"
+          "en": "The front door is wide enough, but the hall turns sharply. What else should we measure?",
+          "zh-CN": "入户门够宽，但走廊有个急转弯。还得量什么？",
+          "ja": "玄関は十分広いけど廊下にきつい曲がり角があるよ。他にどこを測る？"
         },
         "cue": {
-          "en": "Choose the dish behind the fish and check the price before adding it.",
-          "zh-CN": "选鱼后面那道，先问价格再决定加不加。",
-          "ja": "魚の奥のおかずを示し、追加する前に値段を聞きましょう。"
+          "en": "Suggest measuring the narrowest part of the hall and asking about smaller pieces.",
+          "zh-CN": "建议量走廊最窄的地方，询问能否再拆小些。",
+          "ja": "廊下の一番狭い所を測り、もっと小さく分けられるか聞こうと提案しましょう。"
         },
         "model": {
-          "en": "I meant the one behind the fish. How much extra would that be?",
-          "zh-CN": "我指鱼后面那道。加它要多付多少？",
-          "ja": "魚の奥のほうです。追加するといくらですか？"
+          "en": "Let's measure the narrowest part of the hall and ask if the sofa comes apart into smaller pieces.",
+          "zh-CN": "量量走廊最窄的地方，再问问沙发能否拆得更小。",
+          "ja": "廊下の一番狭い所を測って、ソファをもっと小さく分けられるか聞こう。"
         }
       }
     },
     {
       "number": 155,
       "title": {
-        "en": "Where do the trays go?",
-        "zh-CN": "饭后找托盘回收处",
-        "ja": "トレーの返却場所を探す"
+        "en": "Buying a secondhand desk",
+        "zh-CN": "买二手书桌约自提",
+        "ja": "中古の机を自分で引き取る"
       },
       "words": [
         {
-          "en": "return",
-          "zh-CN": "归还",
-          "ja": "返す"
+          "en": "sell",
+          "zh-CN": "出售",
+          "ja": "売る"
         },
         {
-          "en": "sign",
-          "zh-CN": "标牌",
-          "ja": "案内表示"
+          "en": "condition",
+          "zh-CN": "状况",
+          "ja": "状態"
         }
       ],
       "phrase": {
-        "en": "where do I put",
-        "zh-CN": "我把……放哪儿",
-        "ja": "どこに置けばいいですか"
+        "en": "in good condition",
+        "zh-CN": "状况良好",
+        "ja": "状態が良い"
       },
       "dialogue": [
         {
-          "en": "Are you finished with your tray?",
-          "zh-CN": "这个托盘用完了吗？",
-          "ja": "トレーはもうお済みですか？"
+          "en": "Are you still interested in the desk I posted?",
+          "zh-CN": "我挂出来卖的书桌你还有兴趣吗？",
+          "ja": "出品した机にまだ興味はありますか？"
         },
         {
-          "en": "Yes. Where do I put it?",
-          "zh-CN": "用完了，放在哪儿呢？",
-          "ja": "はい。どこに置けばいいですか？"
+          "en": "Yes. Is it in good condition?",
+          "zh-CN": "有，成色还好吗？",
+          "ja": "はい。状態はいいですか？"
         },
         {
-          "en": "See the return station near the exit?",
-          "zh-CN": "看到出口附近的回收处了吗？",
-          "ja": "出口の近くの返却場所が見えますか？"
+          "en": "There's a mark on top, but both drawers work.",
+          "zh-CN": "桌面有个印子，不过两个抽屉都好用。",
+          "ja": "天板に跡がありますが、引き出しは二つとも使えます。"
         },
         {
-          "en": "I see the sign, but there are two shelves.",
-          "zh-CN": "看到牌子了，不过有两个架子。",
-          "ja": "表示は見えますが、棚が二つありますね。"
+          "en": "Can you send a close-up of the mark?",
+          "zh-CN": "能发张那个印子的近照吗？",
+          "ja": "その跡を近くで撮った写真を送ってもらえますか？"
         },
         {
-          "en": "What color is your tray?",
-          "zh-CN": "你的托盘是什么颜色的？",
-          "ja": "トレーは何色ですか？"
+          "en": "Here you go. It's about the size of a coin.",
+          "zh-CN": "发给你了，大概硬币那么大。",
+          "ja": "送りました。硬貨くらいの大きさです。"
         },
         {
-          "en": "Green. Do I return it to the green shelf?",
-          "zh-CN": "绿色。是还到绿色的架子上吗？",
-          "ja": "緑です。緑の棚に返すんですか？"
+          "en": "I can live with that. Would you sell it for a hundred if I collect it myself?",
+          "zh-CN": "这我能接受。我自提的话，一百元卖吗？",
+          "ja": "それなら大丈夫です。自分で取りに行けば100元で譲ってもらえますか？"
         },
         {
-          "en": "Yes, just follow the signs here.",
-          "zh-CN": "是的，这里照着标牌放就好。",
-          "ja": "はい、ここの表示に従えば大丈夫です。"
+          "en": "I could do a hundred and twenty, including the chair.",
+          "zh-CN": "一百二十可以，连椅子一起。",
+          "ja": "椅子もつけて120元ならいいですよ。"
         },
         {
-          "en": "Thanks. I'll take my friend's tray too.",
-          "zh-CN": "谢谢，我把朋友的托盘也一起拿去。",
-          "ja": "ありがとう。友達の分も一緒に持っていきます。"
+          "en": "Deal. I'll bring someone to help carry it.",
+          "zh-CN": "成交。我找个人一起来搬。",
+          "ja": "お願いします。運ぶのを手伝ってくれる人と行きます。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "Both shelves are full. Should I leave my tray on the table?",
-          "zh-CN": "两个架子都满了。我把托盘留桌上吗？",
-          "ja": "どちらの棚もいっぱいです。トレーはテーブルに置いておきますか？"
+          "en": "Someone else wants the chair. Would you still buy just the desk for a hundred and twenty?",
+          "zh-CN": "别人想要椅子。只有桌子，一百二十你还买吗？",
+          "ja": "別の人が椅子を欲しがっています。机だけで120元でも買いますか？"
         },
         "cue": {
-          "en": "Suggest checking for another return point and asking a staff member.",
-          "zh-CN": "提议找另一个回收点，或问工作人员。",
-          "ja": "別の返却場所を探すか、係の人に聞こうと提案しましょう。"
+          "en": "Counter with a price for the desk alone and offer a pickup time.",
+          "zh-CN": "只为桌子还个价，提出自提时间。",
+          "ja": "机だけの金額を交渉し、引き取り時間を提案しましょう。"
         },
         "model": {
-          "en": "Let's look for another return station or ask someone who works here.",
-          "zh-CN": "我们再找个回收处，或者问一下这里的工作人员吧。",
-          "ja": "別の返却場所を探すか、ここの係の人に聞いてみましょう。"
+          "en": "Could you do a hundred for the desk alone? I can pick it up at six tonight.",
+          "zh-CN": "单要桌子可以一百吗？今晚六点我能去取。",
+          "ja": "机だけで100元になりませんか。今夜6時に取りに行けます。"
         }
       }
     },
     {
       "number": 156,
       "title": {
-        "en": "One last stop at a Bangkok night market",
-        "zh-CN": "曼谷夜市最后一摊",
-        "ja": "バンコクの夜市で最後の一品"
+        "en": "One box short on moving day",
+        "zh-CN": "搬完家少了一箱",
+        "ja": "引っ越しの荷物が一箱足りない"
       },
       "words": [
         {
-          "en": "each",
-          "zh-CN": "每个",
-          "ja": "それぞれ"
+          "en": "count",
+          "zh-CN": "清点",
+          "ja": "数える"
         },
         {
-          "en": "cash",
-          "zh-CN": "现金",
-          "ja": "現金"
+          "en": "find",
+          "zh-CN": "找到",
+          "ja": "見つける"
         }
       ],
       "phrase": {
-        "en": "between us",
-        "zh-CN": "我们合起来",
-        "ja": "二人合わせて"
+        "en": "one short",
+        "zh-CN": "少了一个",
+        "ja": "一つ足りない"
       },
       "dialogue": [
         {
-          "en": "How much cash do we have left?",
-          "zh-CN": "我们还剩多少现金？",
-          "ja": "現金はあといくら？"
+          "en": "Everything is off the van. Can you sign here?",
+          "zh-CN": "车上的东西都卸完了，能在这里签字吗？",
+          "ja": "荷下ろしが終わりました。こちらに署名していただけますか？"
         },
         {
-          "en": "We have ninety baht between us.",
-          "zh-CN": "咱俩加起来还有九十泰铢。",
-          "ja": "二人合わせて90バーツあるよ。"
+          "en": "Could we count the boxes together first?",
+          "zh-CN": "能先一起数一下箱子吗？",
+          "ja": "先に一緒に箱を数えてもいいですか？"
         },
         {
-          "en": "The mango sticky rice is sixty. Want some?",
-          "zh-CN": "芒果糯米饭六十，想吃吗？",
-          "ja": "マンゴーもち米は60だよ。食べる？"
+          "en": "I make it nine. How many did we load?",
+          "zh-CN": "我数了九个。我们装了多少？",
+          "ja": "九つですね。積んだのはいくつでしたか？"
         },
         {
-          "en": "Let's share one. How much are the drinks?",
-          "zh-CN": "咱们分一份吧。饮料多少钱？",
-          "ja": "一つを分けよう。飲み物はいくら？"
+          "en": "Ten, so we're one short. I can't find the kitchen box.",
+          "zh-CN": "十个，少了一个。我没找到厨房那箱。",
+          "ja": "十個なので一つ足りません。台所の箱が見当たりません。"
         },
         {
-          "en": "Twenty baht each, or ten for water.",
-          "zh-CN": "一杯二十泰铢，水十泰铢。",
-          "ja": "1杯20バーツで、水なら10バーツだよ。"
+          "en": "What does it look like?",
+          "zh-CN": "那箱是什么样的？",
+          "ja": "どんな箱ですか？"
         },
         {
-          "en": "We can get one drink each if one of us has water.",
-          "zh-CN": "有一个人喝水的话，就能一人一杯。",
-          "ja": "どちらかが水にすれば一人一つずつ買えるね。"
+          "en": "It's brown with a red arrow and writing on two sides.",
+          "zh-CN": "棕色的箱子，有个红箭头，两面写了字。",
+          "ja": "茶色で赤い矢印があり、二つの面に文字があります。"
         },
         {
-          "en": "I'll have water. You wanted lime juice, right?",
-          "zh-CN": "我喝水吧，你想喝青柠汁，对吗？",
-          "ja": "私は水でいいよ。ライムジュースが欲しかったよね？"
+          "en": "I'll check the van again. Could you try the lift?",
+          "zh-CN": "我再去看看车里。您能看看电梯里吗？",
+          "ja": "車をもう一度見ます。エレベーターを見てもらえますか？"
         },
         {
-          "en": "Yes. That uses up all our cash.",
-          "zh-CN": "对，这样现金就刚好用完。",
-          "ja": "うん。それで現金をちょうど使い切るね。"
+          "en": "Yes, let's check both places before we sign.",
+          "zh-CN": "好，两边都查过再签字吧。",
+          "ja": "はい。両方を確認してから署名しましょう。"
         }
       ],
       "task": {
         "prompt": {
-          "en": "The small rice portion is fifty baht now. Can we both get juice for twenty each?",
-          "zh-CN": "小份糯米饭现在五十泰铢，我们可以一人一杯二十的果汁吗？",
-          "ja": "小さいもち米は今50バーツだよ。二人とも20バーツのジュースを買える？"
+          "en": "We found the tenth box in the lift, but one corner is wet. Can we finish now?",
+          "zh-CN": "第十个箱子在电梯里找到了，但有一角湿了。现在可以结束了吗？",
+          "ja": "10個目はエレベーターにありましたが、角がぬれています。これで終わりでいいですか？"
         },
         "cue": {
-          "en": "Use the same ninety-baht budget and explain the new total.",
-          "zh-CN": "预算还是九十泰铢，说明新的总价。",
-          "ja": "予算は同じ90バーツ。新しい合計を説明しましょう。"
+          "en": "Confirm the count, ask to inspect the contents together and note any damage.",
+          "zh-CN": "确认数量，要求一起检查箱内物品并记录损坏。",
+          "ja": "数を確認し、一緒に中身を調べて破損があれば記録するよう頼みましょう。"
         },
         "model": {
-          "en": "Yes. Fifty for the rice and forty for two juices comes to ninety baht.",
-          "zh-CN": "可以。饭五十，两杯果汁四十，加起来九十泰铢。",
-          "ja": "うん。もち米が50、ジュース二つが40で、合計90バーツだよ。"
+          "en": "All ten are here now. Let's check inside this one together and make a note of any damage.",
+          "zh-CN": "现在十箱齐了。一起看看这箱里面，有损坏就记下来吧。",
+          "ja": "これで十箱そろいました。一緒に中を確認して、破損があれば記録しましょう。"
         }
       }
     }
