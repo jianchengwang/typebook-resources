@@ -1,0 +1,514 @@
+{
+  "unit": 13,
+  "title": {
+    "en": "Waking up together",
+    "zh-CN": "早起和洗漱",
+    "ja": "起きてから身支度まで"
+  },
+  "lessons": [
+    {
+      "number": 73,
+      "title": {
+        "en": "Five more minutes",
+        "zh-CN": "再睡五分钟",
+        "ja": "あと5分だけ"
+      },
+      "words": [
+        {
+          "en": "time",
+          "zh-CN": "时间",
+          "ja": "時間"
+        },
+        {
+          "en": "early",
+          "zh-CN": "时间早",
+          "ja": "早い"
+        }
+      ],
+      "phrase": {
+        "en": "wake me up",
+        "zh-CN": "叫醒我",
+        "ja": "起こして"
+      },
+      "dialogue": [
+        {
+          "en": "Is that your alarm?",
+          "zh-CN": "是你的闹钟在响吗？",
+          "ja": "鳴ってるの、あなたの目覚まし？"
+        },
+        {
+          "en": "Yes. What time is it?",
+          "zh-CN": "嗯，几点了？",
+          "ja": "うん。今何時？"
+        },
+        {
+          "en": "It's six ten.",
+          "zh-CN": "六点十分。",
+          "ja": "6時10分だよ。"
+        },
+        {
+          "en": "It's still early.",
+          "zh-CN": "还早呢。",
+          "ja": "まだ早いね。"
+        },
+        {
+          "en": "Do you want to sleep a bit longer?",
+          "zh-CN": "还想再睡一会儿吗？",
+          "ja": "もう少し寝る？"
+        },
+        {
+          "en": "Yes. Can you wake me up in five minutes?",
+          "zh-CN": "嗯，过五分钟叫我行吗？",
+          "ja": "うん。5分後に起こしてくれる？"
+        },
+        {
+          "en": "At six fifteen, then?",
+          "zh-CN": "那就六点十五？",
+          "ja": "じゃあ、6時15分？"
+        },
+        {
+          "en": "Right. Thanks, Dad.",
+          "zh-CN": "对，谢谢爸。",
+          "ja": "うん。お父さん、ありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "It's seven now. When should I wake you up?",
+          "zh-CN": "现在七点。你想让我几点叫你？",
+          "ja": "今7時だよ。何時に起こそうか？"
+        },
+        "cue": {
+          "en": "Ask for ten more minutes and say the time.",
+          "zh-CN": "再睡十分钟，说清叫醒的时间。",
+          "ja": "あと10分寝たいと伝え、起こす時刻も言いましょう。"
+        },
+        "model": {
+          "en": "Give me ten more minutes. Wake me up at seven ten, please.",
+          "zh-CN": "让我再睡十分钟，麻烦七点十分叫我。",
+          "ja": "あと10分寝かせて。7時10分に起こしてね。"
+        }
+      }
+    },
+    {
+      "number": 74,
+      "title": {
+        "en": "A turn in the bathroom",
+        "zh-CN": "早上轮流用洗手间",
+        "ja": "朝の洗面所を譲り合う"
+      },
+      "words": [
+        {
+          "en": "first",
+          "zh-CN": "先",
+          "ja": "先に"
+        },
+        {
+          "en": "need",
+          "zh-CN": "需要",
+          "ja": "必要とする"
+        }
+      ],
+      "phrase": {
+        "en": "go ahead",
+        "zh-CN": "你先用吧",
+        "ja": "先にどうぞ"
+      },
+      "dialogue": [
+        {
+          "en": "Are you using the bathroom?",
+          "zh-CN": "你在用洗手间吗？",
+          "ja": "洗面所、使ってる？"
+        },
+        {
+          "en": "No. You can go first.",
+          "zh-CN": "没，你先用吧。",
+          "ja": "ううん。先に使っていいよ。"
+        },
+        {
+          "en": "I need a shower.",
+          "zh-CN": "我得冲个澡。",
+          "ja": "シャワーを浴びたいんだ。"
+        },
+        {
+          "en": "Go ahead. I can wait.",
+          "zh-CN": "你先洗，我能等。",
+          "ja": "先にどうぞ。待てるよ。"
+        },
+        {
+          "en": "How much time do we have?",
+          "zh-CN": "咱们还有多久？",
+          "ja": "あとどれくらい時間ある？"
+        },
+        {
+          "en": "We have twenty minutes.",
+          "zh-CN": "还有二十分钟。",
+          "ja": "20分あるよ。"
+        },
+        {
+          "en": "I'll be out in ten.",
+          "zh-CN": "我十分钟后就出来。",
+          "ja": "10分で出るね。"
+        },
+        {
+          "en": "Great. I only need five.",
+          "zh-CN": "好，我只用五分钟。",
+          "ja": "助かる。私は5分で済むよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Can I use the bathroom for a minute?",
+          "zh-CN": "我能用一下洗手间吗？",
+          "ja": "ちょっと洗面所を借りてもいい？"
+        },
+        "cue": {
+          "en": "Let the other person go first. You need it at eight.",
+          "zh-CN": "让对方先用，说明你八点要用。",
+          "ja": "先に譲って、自分は8時に使いたいと伝えましょう。"
+        },
+        "model": {
+          "en": "Go ahead. I need it at eight.",
+          "zh-CN": "你先用吧，我八点要用。",
+          "ja": "先にどうぞ。私は8時に使いたいな。"
+        }
+      }
+    },
+    {
+      "number": 75,
+      "title": {
+        "en": "Which cup is mine?",
+        "zh-CN": "我的牙刷杯是哪只",
+        "ja": "私の歯磨きコップはどれ？"
+      },
+      "words": [
+        {
+          "en": "blue",
+          "zh-CN": "蓝色的",
+          "ja": "青い"
+        },
+        {
+          "en": "mine",
+          "zh-CN": "我的东西",
+          "ja": "私のもの"
+        }
+      ],
+      "phrase": {
+        "en": "the one on the left",
+        "zh-CN": "左边那个",
+        "ja": "左側のもの"
+      },
+      "dialogue": [
+        {
+          "en": "Did you move the cups?",
+          "zh-CN": "你把杯子挪地方了？",
+          "ja": "コップの場所、変えた？"
+        },
+        {
+          "en": "Yes. I put them by the sink.",
+          "zh-CN": "嗯，我放在洗手池旁了。",
+          "ja": "うん。洗面台の横に置いたよ。"
+        },
+        {
+          "en": "Which one is yours?",
+          "zh-CN": "哪只是你的？",
+          "ja": "あなたのはどれ？"
+        },
+        {
+          "en": "The blue one is mine.",
+          "zh-CN": "蓝色那只是我的。",
+          "ja": "青いのが私のだよ。"
+        },
+        {
+          "en": "So I take the one on the right?",
+          "zh-CN": "那我拿右边的？",
+          "ja": "じゃあ、右のを使うね？"
+        },
+        {
+          "en": "No, the one on the left.",
+          "zh-CN": "不，是左边那个。",
+          "ja": "ううん、左のだよ。"
+        },
+        {
+          "en": "The white cup with a green brush?",
+          "zh-CN": "插着绿色牙刷的白杯子吗？",
+          "ja": "緑の歯ブラシが入ってる白いコップ？"
+        },
+        {
+          "en": "That's right. Here's your toothpaste.",
+          "zh-CN": "对，给你牙膏。",
+          "ja": "そう。はい、歯磨き粉。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Is this white towel yours?",
+          "zh-CN": "这条白毛巾是你的吗？",
+          "ja": "この白いタオル、あなたの？"
+        },
+        "cue": {
+          "en": "Say yours is blue and on the right.",
+          "zh-CN": "说明你的是蓝色的，在右边。",
+          "ja": "自分のは青くて右側にあると伝えましょう。"
+        },
+        "model": {
+          "en": "No, mine is the blue one on the right.",
+          "zh-CN": "不是，我的是右边那条蓝色的。",
+          "ja": "ううん。私のは右の青いほうだよ。"
+        }
+      }
+    },
+    {
+      "number": 76,
+      "title": {
+        "en": "Hot water for a shower",
+        "zh-CN": "洗澡的热水够吗",
+        "ja": "シャワーのお湯は足りる？"
+      },
+      "words": [
+        {
+          "en": "hot",
+          "zh-CN": "热的",
+          "ja": "熱い"
+        },
+        {
+          "en": "hair",
+          "zh-CN": "头发",
+          "ja": "髪"
+        }
+      ],
+      "phrase": {
+        "en": "wash my hair",
+        "zh-CN": "洗头",
+        "ja": "髪を洗う"
+      },
+      "dialogue": [
+        {
+          "en": "Is the water hot yet?",
+          "zh-CN": "水热了吗？",
+          "ja": "もうお湯は出る？"
+        },
+        {
+          "en": "Not yet. It's still cold.",
+          "zh-CN": "还没，还是凉的。",
+          "ja": "まだ。まだ冷たいよ。"
+        },
+        {
+          "en": "Did you turn the heater on?",
+          "zh-CN": "你开热水器了吗？",
+          "ja": "給湯器をつけた？"
+        },
+        {
+          "en": "Yes, just now.",
+          "zh-CN": "嗯，刚开。",
+          "ja": "うん、今つけたよ。"
+        },
+        {
+          "en": "Are you going to take a shower?",
+          "zh-CN": "你要洗澡吗？",
+          "ja": "シャワーを浴びるの？"
+        },
+        {
+          "en": "I just want to wash my hair.",
+          "zh-CN": "我只想洗个头。",
+          "ja": "髪を洗いたいだけ。"
+        },
+        {
+          "en": "Try it now. Is it warm enough?",
+          "zh-CN": "现在试试，够暖了吗？",
+          "ja": "もう一度試して。温かくなった？"
+        },
+        {
+          "en": "Yes. It's nice and hot now.",
+          "zh-CN": "嗯，现在热乎了。",
+          "ja": "うん。ちょうどいいお湯になったよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Why are you waiting by the sink?",
+          "zh-CN": "你怎么在洗手池边等着？",
+          "ja": "どうして洗面台の前で待ってるの？"
+        },
+        "cue": {
+          "en": "Explain what you want to wash and why you are waiting.",
+          "zh-CN": "说说你想洗什么，为什么还在等。",
+          "ja": "何を洗いたいのか、なぜ待っているのか説明しましょう。"
+        },
+        "model": {
+          "en": "I want to wash my hair, but the water is still cold.",
+          "zh-CN": "我想洗头，可水还是凉的。",
+          "ja": "髪を洗いたいんだけど、まだ水が冷たいの。"
+        }
+      }
+    },
+    {
+      "number": 77,
+      "title": {
+        "en": "Open the curtains",
+        "zh-CN": "拉开窗帘看看天气",
+        "ja": "カーテンを開けて天気を見る"
+      },
+      "words": [
+        {
+          "en": "open",
+          "zh-CN": "打开",
+          "ja": "開ける"
+        },
+        {
+          "en": "light",
+          "zh-CN": "光线",
+          "ja": "光"
+        }
+      ],
+      "phrase": {
+        "en": "let some air in",
+        "zh-CN": "透透气",
+        "ja": "風を入れる"
+      },
+      "dialogue": [
+        {
+          "en": "Are you awake?",
+          "zh-CN": "醒了吗？",
+          "ja": "もう起きた？"
+        },
+        {
+          "en": "Yes. Can you open the curtains?",
+          "zh-CN": "醒了，帮我拉开窗帘好吗？",
+          "ja": "うん。カーテンを開けてくれる？"
+        },
+        {
+          "en": "Sure. That's a lot of light!",
+          "zh-CN": "好，阳光真足！",
+          "ja": "うん。すごく明るいね！"
+        },
+        {
+          "en": "I like the morning light.",
+          "zh-CN": "我喜欢早上的阳光。",
+          "ja": "朝の光って好きだな。"
+        },
+        {
+          "en": "Shall I open the window too?",
+          "zh-CN": "窗户也打开吗？",
+          "ja": "窓も開けようか？"
+        },
+        {
+          "en": "Yes, let's let some air in.",
+          "zh-CN": "好，通通风吧。",
+          "ja": "うん、風を入れよう。"
+        },
+        {
+          "en": "It's noisy out there.",
+          "zh-CN": "外面挺吵的。",
+          "ja": "外はにぎやかだね。"
+        },
+        {
+          "en": "The morning market is open.",
+          "zh-CN": "早市开了。",
+          "ja": "朝市が始まったよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "It's raining outside. Shall I open the window?",
+          "zh-CN": "外面在下雨，要开窗吗？",
+          "ja": "外は雨だよ。窓を開けようか？"
+        },
+        "cue": {
+          "en": "Keep the window shut but ask for more light.",
+          "zh-CN": "窗户先别开，请对方拉开窗帘采光。",
+          "ja": "窓は閉めたまま、もっと光が入るように頼みましょう。"
+        },
+        "model": {
+          "en": "Leave it closed, please. Can you open the curtains for some light?",
+          "zh-CN": "先关着吧。能拉开窗帘，让屋里亮一点吗？",
+          "ja": "窓は閉めたままで。明るくしたいからカーテンを開けてくれる？"
+        }
+      }
+    },
+    {
+      "number": 78,
+      "title": {
+        "en": "A late start",
+        "zh-CN": "起晚了怎么分工",
+        "ja": "寝坊した朝の分担"
+      },
+      "words": [
+        {
+          "en": "late",
+          "zh-CN": "晚了",
+          "ja": "遅い"
+        },
+        {
+          "en": "leave",
+          "zh-CN": "出发",
+          "ja": "出発する"
+        }
+      ],
+      "phrase": {
+        "en": "on the way",
+        "zh-CN": "在路上",
+        "ja": "途中で"
+      },
+      "dialogue": [
+        {
+          "en": "Oh no! It's already seven forty.",
+          "zh-CN": "糟了，都七点四十了。",
+          "ja": "大変、もう7時40分だよ。"
+        },
+        {
+          "en": "We're late. When do we need to leave?",
+          "zh-CN": "咱们起晚了。得几点出门？",
+          "ja": "寝坊したね。何時に出るんだっけ？"
+        },
+        {
+          "en": "In ten minutes. Are you ready?",
+          "zh-CN": "十分钟后。你准备好了吗？",
+          "ja": "10分後だよ。準備できた？"
+        },
+        {
+          "en": "Almost. I'll get the bags.",
+          "zh-CN": "快了，我去拿包。",
+          "ja": "もうすぐ。かばんは私が持ってくるね。"
+        },
+        {
+          "en": "What about breakfast?",
+          "zh-CN": "那早饭呢？",
+          "ja": "朝ご飯はどうする？"
+        },
+        {
+          "en": "Let's get something on the way.",
+          "zh-CN": "路上买点吃的吧。",
+          "ja": "途中で何か買おうよ。"
+        },
+        {
+          "en": "I can get us some buns downstairs.",
+          "zh-CN": "我去楼下给咱们买几个包子。",
+          "ja": "下で肉まんを買ってくるよ。"
+        },
+        {
+          "en": "Great. I'll meet you at the gate at seven fifty.",
+          "zh-CN": "好，七点五十门口见。",
+          "ja": "じゃあ7時50分に門のところで会おう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "It's eight already. Our bus leaves at eight twenty. What's the plan?",
+          "zh-CN": "已经八点了，公交八点二十开。咱们怎么安排？",
+          "ja": "もう8時だよ。バスは8時20分発だね。どうする？"
+        },
+        "cue": {
+          "en": "Suggest leaving in five minutes and getting food near the stop.",
+          "zh-CN": "提议五分钟后出门，在车站附近买早饭。",
+          "ja": "5分後に出発して、バス停の近くで朝食を買おうと提案しましょう。"
+        },
+        "model": {
+          "en": "Let's leave at eight oh five and get breakfast near the bus stop.",
+          "zh-CN": "咱们八点零五出门，去公交站附近买早饭吧。",
+          "ja": "8時5分に出て、バス停の近くで朝ご飯を買おう。"
+        }
+      }
+    }
+  ]
+}

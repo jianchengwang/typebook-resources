@@ -8,7 +8,24 @@ from learning_series import localized, clean, SCENES, AUDIENCES, BANDS
 
 CATALOG = 'catalogs/courses.json'
 SPEAKING = 'courses/everyday-speaking/'
-SUPPORT = {'tools/course_catalog.py', 'tests/test_course_catalog.py', SPEAKING + 'about.json'}
+SUPPORT = {'tools/course_catalog.py', 'tools/check_speaking_vocabulary.py',
+           'tests/test_course_catalog.py', SPEAKING + 'about.json'}
+
+
+def ordered_units(sections):
+    require(isinstance(sections, list) and sections, 'Missing speaking sections')
+    result = []
+    for section in sections:
+        require(isinstance(section, dict) and localized(section.get('title')) and localized(section.get('goal'))
+                and isinstance(section.get('units'), list) and section['units']
+                and all(type(n) is int for n in section['units']), 'Invalid speaking section')
+        result.extend(section['units'])
+    require(sorted(result) == list(range(1, len(result) + 1)), 'Duplicate or missing speaking unit')
+    return result
+
+
+def appears_in(expression, lines):
+    return any(re.search(r'\b' + re.escape(expression) + r'\b', line['en'], re.I) for line in lines)
 
 
 def validate_unit(unit, number):
@@ -26,8 +43,12 @@ def validate_unit(unit, number):
             require(localized(row) and row['en'].isascii() and row['en'][0].isupper()
                     and row['en'][-1] in '.!?' and len(row['en'].split()) <= 26,
                     'Invalid line or translation in ' + context + ': ' + str(row))
-        require(clean(phrase, 64) and phrase.isascii() and ' ' in phrase and any(
-            re.search(r'\b' + re.escape(phrase) + r'\b', line['en'], re.I) for line in lines[1::2]),
+        words = lesson.get('words')
+        require(isinstance(words, list) and len(words) == 2 and all(
+            localized(w) and re.fullmatch(r"[a-z]+", w['en']) and appears_in(w['en'], lines) for w in words)
+            and words[0]['en'] != words[1]['en'], 'Expected two words from the dialogue in ' + context)
+        require(localized(phrase) and clean(phrase['en'], 64) and phrase['en'].isascii()
+                and ' ' in phrase['en'] and appears_in(phrase['en'], lines[1::2]),
             'Target phrase must occur in a learner line in ' + context)
         require(task['prompt']['en'] not in {line['en'] for line in lines[::2]}
                 and task['model']['en'] not in {line['en'] for line in lines[1::2]},
@@ -43,13 +64,17 @@ def speaking_course(root):
     cover = safe_path(root, path).read_bytes()
     require(ElementTree.fromstring(cover).tag == '{http://www.w3.org/2000/svg}svg', 'Missing speaking cover')
     files, units, titles, prompts, conversations = {path}, [], [], set(), set()
-    for i in range(1, 13):
+    # Published IDs remain the lookup keys for old links and local progress.
+    # Only sections define the sequence in which the learner encounters them.
+    sequence = ordered_units(about.get('sections'))
+    for i in range(1, len(sequence) + 1):
         source = f'{SPEAKING}unit-{i:02}.json'
         data = safe_path(root, source).read_bytes()
         unit = json.loads(data)
         validate_unit(unit, i)
         files.add(source)
-        units.append({'unit': i, 'title': unit['title'], 'body': body_ref(source, data)})
+        focus = [[*(word['en'] for word in lesson['words']), lesson['phrase']['en']] for lesson in unit['lessons']]
+        units.append({'unit': i, 'title': unit['title'], 'focus': focus, 'body': body_ref(source, data)})
         for lesson in unit['lessons']:
             titles.append(lesson['title'])
             prompts.add(lesson['task']['prompt']['en'].lower())

@@ -13,7 +13,11 @@
         "zh-CN": "点一杯饮料",
         "ja": "飲み物を注文する"
       },
-      "phrase": "could I get",
+      "phrase": {
+        "en": "could I get",
+        "zh-CN": "我能要一份……吗",
+        "ja": "〜をいただけますか"
+      },
       "dialogue": [
         {
           "en": "Good morning. What can I get you?",
@@ -72,7 +76,19 @@
           "zh-CN": "请给我一大杯无糖冰茶，在这儿喝。",
           "ja": "大きな無糖のアイスティーを店内でお願いします。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "small",
+          "zh-CN": "小份的",
+          "ja": "小さい"
+        },
+        {
+          "en": "coffee",
+          "zh-CN": "咖啡",
+          "ja": "コーヒー"
+        }
+      ]
     },
     {
       "number": 14,
@@ -81,7 +97,11 @@
         "zh-CN": "到餐厅等位",
         "ja": "レストランで席を頼む"
       },
-      "phrase": "a table for two",
+      "phrase": {
+        "en": "a table for two",
+        "zh-CN": "两人桌",
+        "ja": "二人用の席"
+      },
       "dialogue": [
         {
           "en": "Do you have a reservation?",
@@ -140,7 +160,19 @@
           "zh-CN": "请给我们室内四人座。需要等多久？",
           "ja": "店内で四人席をお願いします。どのくらい待ちますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "wait",
+          "zh-CN": "等待时间",
+          "ja": "待ち時間"
+        },
+        {
+          "en": "outside",
+          "zh-CN": "在外面",
+          "ja": "外で"
+        }
+      ]
     },
     {
       "number": 15,
@@ -149,7 +181,11 @@
         "zh-CN": "询问菜品",
         "ja": "メニューについて聞く"
       },
-      "phrase": "come with",
+      "phrase": {
+        "en": "come with",
+        "zh-CN": "随餐配有",
+        "ja": "付け合わせに〜が付く"
+      },
       "dialogue": [
         {
           "en": "Are you ready to order?",
@@ -208,7 +244,19 @@
           "zh-CN": "它配汤吗？能换成沙拉吗？",
           "ja": "スープは付きますか？代わりにサラダをお願いできますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "chicken",
+          "zh-CN": "鸡肉",
+          "ja": "鶏肉"
+        },
+        {
+          "en": "rice",
+          "zh-CN": "米饭",
+          "ja": "ご飯"
+        }
+      ]
     },
     {
       "number": 16,
@@ -217,7 +265,11 @@
         "zh-CN": "说明饮食偏好",
         "ja": "食事の好みを伝える"
       },
-      "phrase": "on the side",
+      "phrase": {
+        "en": "on the side",
+        "zh-CN": "另放、单独上",
+        "ja": "別添えで"
+      },
       "dialogue": [
         {
           "en": "Have you tried our beef noodles?",
@@ -276,7 +328,19 @@
           "zh-CN": "请把酱单放。能不加洋葱吗？",
           "ja": "ドレッシングは別で、玉ねぎは抜いてもらえますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "eat",
+          "zh-CN": "吃",
+          "ja": "食べる"
+        },
+        {
+          "en": "recommend",
+          "zh-CN": "推荐",
+          "ja": "勧める"
+        }
+      ]
     },
     {
       "number": 17,
@@ -285,7 +349,11 @@
         "zh-CN": "拿错餐了怎么办",
         "ja": "注文と違うとき"
       },
-      "phrase": "I ordered",
+      "phrase": {
+        "en": "I ordered",
+        "zh-CN": "我点的是",
+        "ja": "私が注文したのは"
+      },
       "dialogue": [
         {
           "en": "Here's your cheese sandwich.",
@@ -344,7 +412,19 @@
           "zh-CN": "不好意思，我点的是冰茶。可以帮我换一下吗？",
           "ja": "すみません、アイスティーを頼みました。替えていただけますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "item",
+          "zh-CN": "一项",
+          "ja": "品目"
+        },
+        {
+          "en": "pack",
+          "zh-CN": "打包",
+          "ja": "包む"
+        }
+      ]
     },
     {
       "number": 18,
@@ -353,7 +433,11 @@
         "zh-CN": "打包并分开结账",
         "ja": "持ち帰りと別会計"
       },
-      "phrase": "pay separately",
+      "phrase": {
+        "en": "pay separately",
+        "zh-CN": "分开结账",
+        "ja": "別々に払う"
+      },
       "dialogue": [
         {
           "en": "Can I clear these plates?",
@@ -412,7 +496,19 @@
           "zh-CN": "我们能分开付吗？我要付沙拉和咖啡。",
           "ja": "別々に払えますか？私はサラダとコーヒーです。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "pay",
+          "zh-CN": "付款",
+          "ja": "支払う"
+        },
+        {
+          "en": "card",
+          "zh-CN": "银行卡",
+          "ja": "カード"
+        }
+      ]
     }
   ]
 }

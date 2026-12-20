@@ -1,0 +1,514 @@
+{
+  "unit": 35,
+  "title": {
+    "en": "Living in an apartment complex",
+    "zh-CN": "小区物业、水电和网络",
+    "ja": "集合住宅の管理と生活インフラ"
+  },
+  "lessons": [
+    {
+      "number": 205,
+      "title": {
+        "en": "Getting a gate card",
+        "zh-CN": "办理门禁卡",
+        "ja": "入館カードを作る"
+      },
+      "words": [
+        {
+          "en": "card",
+          "zh-CN": "卡片",
+          "ja": "カード"
+        },
+        {
+          "en": "enter",
+          "zh-CN": "进入",
+          "ja": "入る"
+        }
+      ],
+      "phrase": {
+        "en": "apply for",
+        "zh-CN": "申请",
+        "ja": "申し込む"
+      },
+      "dialogue": [
+        {
+          "en": "Welcome to the management office. Have you just moved in?",
+          "zh-CN": "欢迎来物业服务中心，您刚搬来吗？",
+          "ja": "管理事務所へようこそ。引っ越してきたばかりですか？"
+        },
+        {
+          "en": "Yes, I'd like to apply for a gate card.",
+          "zh-CN": "对，我想办张门禁卡。",
+          "ja": "はい。入館カードを申し込みたいです。"
+        },
+        {
+          "en": "Do you own the flat or rent it?",
+          "zh-CN": "您是业主还是租户？",
+          "ja": "持ち家ですか、賃貸ですか？"
+        },
+        {
+          "en": "I rent it. What do I need to bring?",
+          "zh-CN": "我是租户，需要带什么？",
+          "ja": "賃貸です。何を持ってくればいいですか？"
+        },
+        {
+          "en": "For this building, we need to see your rental agreement.",
+          "zh-CN": "我们这栋楼需要看租房合同。",
+          "ja": "この建物では賃貸契約書を確認しています。"
+        },
+        {
+          "en": "I have a copy here. Can I enter through either gate with the card?",
+          "zh-CN": "这儿有份合同。办好卡两个门都能进吗？",
+          "ja": "写しがあります。このカードでどちらの門からも入れますか？"
+        },
+        {
+          "en": "Yes, but the side gate closes at ten.",
+          "zh-CN": "能，不过侧门十点关。",
+          "ja": "はい。ただし通用門は10時に閉まります。"
+        },
+        {
+          "en": "So after ten I use the main gate, right?",
+          "zh-CN": "那十点后走正门对吗？",
+          "ja": "では10時以降は正門ですね？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "My housemate works late. Can we share a card or get two?",
+          "zh-CN": "室友下班晚。我们共用一张卡还是能办两张？",
+          "ja": "同居人の帰りが遅いんです。カードは共用ですか、2枚作れますか？"
+        },
+        "cue": {
+          "en": "Ask the office about a second card and entry after ten.",
+          "zh-CN": "替室友询问第二张卡和十点后的入口。",
+          "ja": "同居人用の2枚目のカードと10時以降の入口を事務所に確認しましょう。"
+        },
+        "model": {
+          "en": "Can my housemate apply for a second card? Which gate should she use after ten?",
+          "zh-CN": "室友能再办一张卡吗？她十点以后应该走哪个门？",
+          "ja": "同居人はもう1枚申請できますか。10時以降はどの門を使えばいいですか？"
+        }
+      }
+    },
+    {
+      "number": 206,
+      "title": {
+        "en": "A visitor at the security desk",
+        "zh-CN": "跟门岗确认访客到访",
+        "ja": "入口で来客の到着を確認する"
+      },
+      "words": [
+        {
+          "en": "visit",
+          "zh-CN": "拜访",
+          "ja": "訪問する"
+        },
+        {
+          "en": "downstairs",
+          "zh-CN": "楼下",
+          "ja": "階下"
+        }
+      ],
+      "phrase": {
+        "en": "on my way down",
+        "zh-CN": "我正下楼",
+        "ja": "今下りるところ"
+      },
+      "dialogue": [
+        {
+          "en": "This is the front gate. Are you expecting a visitor?",
+          "zh-CN": "这里是小区门岗。您有访客要来吗？",
+          "ja": "正門の受付です。お客様の予定はありますか？"
+        },
+        {
+          "en": "Yes, my aunt is coming to visit.",
+          "zh-CN": "有，我阿姨要来。",
+          "ja": "はい、おばが訪ねてきます。"
+        },
+        {
+          "en": "She's here now. Does she know the way?",
+          "zh-CN": "她已经到了，认识路吗？",
+          "ja": "今いらっしゃいます。道はご存じですか？"
+        },
+        {
+          "en": "It's her first time here. I'll meet her downstairs.",
+          "zh-CN": "她第一次来，我下楼去接她。",
+          "ja": "初めてなので下まで迎えに行きます。"
+        },
+        {
+          "en": "She has a suitcase. Shall she wait inside the gate?",
+          "zh-CN": "她带着行李箱，要在门内等吗？",
+          "ja": "スーツケースをお持ちです。門の中でお待ちいただきますか？"
+        },
+        {
+          "en": "Could she sit by the front desk?",
+          "zh-CN": "能请她坐在前台旁边吗？",
+          "ja": "受付のそばに座ってもらえますか？"
+        },
+        {
+          "en": "Certainly. How long will you be?",
+          "zh-CN": "可以，您多久到？",
+          "ja": "もちろんです。どのくらいで来られますか？"
+        },
+        {
+          "en": "I'm on my way down. Give me three minutes.",
+          "zh-CN": "我正在下楼，三分钟就到。",
+          "ja": "今下りるところです。3分ほどで着きます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Your aunt is waiting by the side gate now. Shall I send her to your building?",
+          "zh-CN": "您阿姨现在在侧门等。要让她自己去您那栋楼吗？",
+          "ja": "おばさまは通用門でお待ちです。お住まいの棟までご案内しましょうか？"
+        },
+        "cue": {
+          "en": "Ask her to stay where she is and give a new meeting time.",
+          "zh-CN": "请她在原地等，给出新的碰面时间。",
+          "ja": "その場で待ってもらい、何分で着くか伝えましょう。"
+        },
+        "model": {
+          "en": "Please ask her to wait at the side gate. I'll meet her there in five minutes.",
+          "zh-CN": "请她在侧门等，我五分钟后到那儿接她。",
+          "ja": "通用門で待つよう伝えてください。5分で迎えに行きます。"
+        }
+      }
+    },
+    {
+      "number": 207,
+      "title": {
+        "en": "A notice about the water supply",
+        "zh-CN": "看懂小区停水通知",
+        "ja": "断水のお知らせを読む"
+      },
+      "words": [
+        {
+          "en": "supply",
+          "zh-CN": "供应",
+          "ja": "供給"
+        },
+        {
+          "en": "until",
+          "zh-CN": "直到",
+          "ja": "〜まで"
+        }
+      ],
+      "phrase": {
+        "en": "back on",
+        "zh-CN": "恢复供应",
+        "ja": "再開して"
+      },
+      "dialogue": [
+        {
+          "en": "Have you read the notice in the lift?",
+          "zh-CN": "你看了电梯里的通知吗？",
+          "ja": "エレベーターの掲示を読んだ？"
+        },
+        {
+          "en": "Is it about the water supply?",
+          "zh-CN": "是说供水的吗？",
+          "ja": "水道のこと？"
+        },
+        {
+          "en": "Yes, they're working on the pipes tomorrow.",
+          "zh-CN": "对，明天要修水管。",
+          "ja": "うん。明日、配管の工事をするんだって。"
+        },
+        {
+          "en": "Will the water be off all day?",
+          "zh-CN": "要停一整天水吗？",
+          "ja": "一日中断水なの？"
+        },
+        {
+          "en": "Only from nine in the morning until two.",
+          "zh-CN": "只停早上九点到下午两点。",
+          "ja": "朝9時から午後2時までだよ。"
+        },
+        {
+          "en": "So it won't be back on until two?",
+          "zh-CN": "也就是说两点才恢复供水？",
+          "ja": "つまり2時まで水は出ないの？"
+        },
+        {
+          "en": "That's what it says for our building.",
+          "zh-CN": "咱们这栋楼的通知是这么写的。",
+          "ja": "うちの棟はそう書いてあるよ。"
+        },
+        {
+          "en": "I'd better do the washing tonight, then.",
+          "zh-CN": "那我最好今晚就把衣服洗了。",
+          "ja": "それなら今夜のうちに洗濯しておくよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The notice has changed. Water will be off from one to five instead. Can I wash clothes at noon?",
+          "zh-CN": "通知改了，停水时间变成一点到五点。我中午能洗衣服吗？",
+          "ja": "掲示が変わって断水は1時から5時になったよ。正午に洗濯できるかな？"
+        },
+        "cue": {
+          "en": "Give the new hours and suggest waiting until the supply returns.",
+          "zh-CN": "说清新时段，建议等恢复供水后再洗。",
+          "ja": "新しい断水時間を伝えて、水が出るまで待とうと提案しましょう。"
+        },
+        "model": {
+          "en": "The water will be off from one to five. Let's wait until it's back on.",
+          "zh-CN": "一点到五点停水，等来水了再洗吧。",
+          "ja": "1時から5時まで断水だよ。水が出るようになってからにしよう。"
+        }
+      }
+    },
+    {
+      "number": 208,
+      "title": {
+        "en": "A higher electricity bill",
+        "zh-CN": "电费怎么比上月高",
+        "ja": "電気代が上がった理由を確かめる"
+      },
+      "words": [
+        {
+          "en": "bill",
+          "zh-CN": "账单",
+          "ja": "請求書"
+        },
+        {
+          "en": "higher",
+          "zh-CN": "更高的",
+          "ja": "高くなった"
+        }
+      ],
+      "phrase": {
+        "en": "compared with",
+        "zh-CN": "与……相比",
+        "ja": "〜と比べて"
+      },
+      "dialogue": [
+        {
+          "en": "You called about your electricity bill. What seems unusual?",
+          "zh-CN": "您来电咨询电费账单。哪里不太对？",
+          "ja": "電気料金のお問い合わせですね。何か気になる点がありますか？"
+        },
+        {
+          "en": "The bill is much higher compared with last month.",
+          "zh-CN": "和上个月比，账单金额高多了。",
+          "ja": "先月と比べて電気代がずっと高いんです。"
+        },
+        {
+          "en": "Can you see the dates at the top?",
+          "zh-CN": "您看到上面的日期了吗？",
+          "ja": "上のほうの日付が見えますか？"
+        },
+        {
+          "en": "Yes. Does this cover more than one month?",
+          "zh-CN": "看到了，这张账单不止一个月吗？",
+          "ja": "はい。これは1か月分以上ですか？"
+        },
+        {
+          "en": "It covers six weeks. The last bill was for four.",
+          "zh-CN": "这次算了六周，上次是四周。",
+          "ja": "今回は6週間分です。前回は4週間でした。"
+        },
+        {
+          "en": "That explains part of it. Has the price per unit changed?",
+          "zh-CN": "这样就说得通一些了。电费单价有变化吗？",
+          "ja": "一部はそれで分かりました。電気の単価は変わりましたか？"
+        },
+        {
+          "en": "No, you can compare the rates on the second page.",
+          "zh-CN": "没有，可以对照第二页的单价。",
+          "ja": "いいえ。2ページ目で料金を比べられます。"
+        },
+        {
+          "en": "I see them now. I'll check our weekly use instead.",
+          "zh-CN": "看到了。那我按每周用量来对比吧。",
+          "ja": "分かりました。週ごとの使用量を比べてみます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Both bills cover four weeks this time. What else do you want to check?",
+          "zh-CN": "这次两张账单都是四周。还想查什么？",
+          "ja": "今回はどちらも4週間分です。他に何を確認しますか？"
+        },
+        "cue": {
+          "en": "Ask whether the rate changed and where to compare electricity use.",
+          "zh-CN": "询问单价有无变化，以及在哪里对比用电量。",
+          "ja": "単価の変更と、使用量を比較できる場所を聞きましょう。"
+        },
+        "model": {
+          "en": "Has the rate changed? Where can I compare our electricity use for the two months?",
+          "zh-CN": "单价变了吗？在哪儿能比较这两个月的用电量？",
+          "ja": "単価は変わりましたか。2か月分の使用量はどこで比べられますか？"
+        }
+      }
+    },
+    {
+      "number": 209,
+      "title": {
+        "en": "An internet installation window",
+        "zh-CN": "约宽带上门安装",
+        "ja": "ネット回線の工事を予約する"
+      },
+      "words": [
+        {
+          "en": "install",
+          "zh-CN": "安装",
+          "ja": "設置する"
+        },
+        {
+          "en": "service",
+          "zh-CN": "服务",
+          "ja": "サービス"
+        }
+      ],
+      "phrase": {
+        "en": "set up",
+        "zh-CN": "安装配置好",
+        "ja": "使えるように設定する"
+      },
+      "dialogue": [
+        {
+          "en": "When would you like us to install your internet service?",
+          "zh-CN": "您希望我们什么时候上门装宽带？",
+          "ja": "インターネットの開通工事はいつがよろしいですか？"
+        },
+        {
+          "en": "Can you set up the connection before Friday?",
+          "zh-CN": "周五前能装好吗？",
+          "ja": "金曜までに接続できるようにしてもらえますか？"
+        },
+        {
+          "en": "We have a slot on Thursday from two to four.",
+          "zh-CN": "周四两点到四点有空。",
+          "ja": "木曜の2時から4時に空きがあります。"
+        },
+        {
+          "en": "Will someone need to be home while you install it?",
+          "zh-CN": "安装时家里需要留人吗？",
+          "ja": "設置中は誰か家にいる必要がありますか？"
+        },
+        {
+          "en": "Yes, someone needs to show us where to put the equipment.",
+          "zh-CN": "要，需要有人告诉我们设备放哪儿。",
+          "ja": "はい、機器を置く場所を教えていただくためです。"
+        },
+        {
+          "en": "My brother can be there. Is the first visit part of the service?",
+          "zh-CN": "我弟弟能在家。第一次上门包含在服务里吗？",
+          "ja": "弟が立ち会えます。初回の訪問はサービスに含まれていますか？"
+        },
+        {
+          "en": "Yes. We'll call half an hour before we arrive.",
+          "zh-CN": "包含，我们会提前半小时打电话。",
+          "ja": "はい。到着の30分前に電話します。"
+        },
+        {
+          "en": "Please call my brother directly. I'll be in a meeting.",
+          "zh-CN": "请直接打给我弟弟，那会儿我在开会。",
+          "ja": "弟に直接電話してください。私は会議中なので。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We can come Thursday at noon instead. Will your brother still be there?",
+          "zh-CN": "可以改到周四中午。你弟弟那时在吗？",
+          "ja": "木曜の正午にも伺えます。その時間も弟さんはいらっしゃいますか？"
+        },
+        "cue": {
+          "en": "Decline noon, keep the afternoon slot and repeat the request for a call.",
+          "zh-CN": "说明中午不行，保留下午的时段，重申提前来电的要求。",
+          "ja": "正午は断り、午後の枠をそのままにして、事前の電話を再度頼みましょう。"
+        },
+        "model": {
+          "en": "No one will be home at noon. Let's keep two to four and please call my brother thirty minutes ahead.",
+          "zh-CN": "中午没人。还是两点到四点，请提前三十分钟打给我弟弟。",
+          "ja": "正午は留守です。2時から4時のままで、30分前に弟に電話してください。"
+        }
+      }
+    },
+    {
+      "number": 210,
+      "title": {
+        "en": "When the whole building loses internet",
+        "zh-CN": "网络中断先核对影响范围",
+        "ja": "ネット障害の範囲を確かめる"
+      },
+      "words": [
+        {
+          "en": "connect",
+          "zh-CN": "连接",
+          "ja": "接続する"
+        },
+        {
+          "en": "problem",
+          "zh-CN": "问题",
+          "ja": "問題"
+        }
+      ],
+      "phrase": {
+        "en": "get back to me",
+        "zh-CN": "再联系我",
+        "ja": "折り返し連絡する"
+      },
+      "dialogue": [
+        {
+          "en": "Is the problem only on your laptop?",
+          "zh-CN": "只有笔记本电脑有问题吗？",
+          "ja": "問題があるのはノートパソコンだけですか？"
+        },
+        {
+          "en": "No, none of our phones can connect either.",
+          "zh-CN": "不是，家里的手机也都连不上。",
+          "ja": "いいえ、家のスマホも全部つながりません。"
+        },
+        {
+          "en": "When did you first notice the problem?",
+          "zh-CN": "您最早什么时候发现问题的？",
+          "ja": "最初に気づいたのはいつですか？"
+        },
+        {
+          "en": "At nine this morning. Our neighbors lost service too.",
+          "zh-CN": "今天早上九点。邻居家也断网了。",
+          "ja": "今朝9時です。隣の家も使えなくなりました。"
+        },
+        {
+          "en": "We're working on a fault in your building.",
+          "zh-CN": "我们正在处理您这栋楼的故障。",
+          "ja": "お住まいの建物で不具合を修理中です。"
+        },
+        {
+          "en": "Could you get back to me when you know how long it'll take?",
+          "zh-CN": "确定需要多久后，能联系我一下吗？",
+          "ja": "どのくらいかかるか分かったら連絡してもらえますか？"
+        },
+        {
+          "en": "Yes. Would you prefer a call or a text?",
+          "zh-CN": "可以，您希望接电话还是收短信？",
+          "ja": "はい。電話とメッセージのどちらがよろしいですか？"
+        },
+        {
+          "en": "A text, please. I need to decide where to work this afternoon.",
+          "zh-CN": "请发短信。我得决定下午在哪儿工作。",
+          "ja": "メッセージでお願いします。午後の仕事場所を決めたいので。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Your neighbors are back online. Is everything working for you now?",
+          "zh-CN": "邻居的网络已经恢复，您这边都正常了吗？",
+          "ja": "ご近所の回線は復旧しました。そちらもすべて使えますか？"
+        },
+        "cue": {
+          "en": "Explain that the phone works but the laptop still cannot connect, and ask for the next step.",
+          "zh-CN": "说明手机已能上网，电脑仍连不上，问接下来怎么办。",
+          "ja": "スマホはつながったがパソコンはまだだと伝え、次に何をすればいいか聞きましょう。"
+        },
+        "model": {
+          "en": "My phone works now, but my laptop still can't connect. What should I try next?",
+          "zh-CN": "手机能用了，但笔记本还是连不上。接下来我该试什么？",
+          "ja": "スマホは使えますが、パソコンはまだつながりません。次は何を試せばいいですか？"
+        }
+      }
+    }
+  ]
+}

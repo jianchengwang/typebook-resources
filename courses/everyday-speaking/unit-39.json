@@ -1,0 +1,514 @@
+{
+  "unit": 39,
+  "title": {
+    "en": "Shared bikes and app rides",
+    "zh-CN": "共享单车与网约车",
+    "ja": "シェアサイクルと配車アプリ"
+  },
+  "lessons": [
+    {
+      "number": 229,
+      "title": {
+        "en": "Finding the right shared bike",
+        "zh-CN": "找到预约的共享单车",
+        "ja": "予約した自転車を見つける"
+      },
+      "words": [
+        {
+          "en": "bike",
+          "zh-CN": "自行车",
+          "ja": "自転車"
+        },
+        {
+          "en": "number",
+          "zh-CN": "编号",
+          "ja": "番号"
+        }
+      ],
+      "phrase": {
+        "en": "ends in",
+        "zh-CN": "末尾是",
+        "ja": "末尾が〜だ"
+      },
+      "dialogue": [
+        {
+          "en": "I see a whole row of yellow bikes. Which one is yours?",
+          "zh-CN": "我看见一排黄车。你约的是哪辆？",
+          "ja": "黄色い自転車がずらっと並んでるよ。予約したのはどれ？"
+        },
+        {
+          "en": "The app says the bike number ends in six two.",
+          "zh-CN": "应用里说车号末尾是六二。",
+          "ja": "アプリだと自転車の番号の末尾は62だよ。"
+        },
+        {
+          "en": "This one ends in two six. Is that it?",
+          "zh-CN": "这辆末尾是二六。是它吗？",
+          "ja": "これは26で終わってるよ。これかな？"
+        },
+        {
+          "en": "No, it's the other way around.",
+          "zh-CN": "不是，正好反了。",
+          "ja": "ううん、その逆。"
+        },
+        {
+          "en": "Is there another row by the bus stop?",
+          "zh-CN": "公交站旁是不是还有一排？",
+          "ja": "バス停のそばにもう一列ある？"
+        },
+        {
+          "en": "Yes. The map puts it near the bus stop.",
+          "zh-CN": "有，地图显示就在公交站附近。",
+          "ja": "うん。地図ではバス停の近くになってる。"
+        },
+        {
+          "en": "Here's one with the right number. Does it unlock?",
+          "zh-CN": "这辆号码对了。锁能开吗？",
+          "ja": "番号が合うのがあったよ。鍵は開く？"
+        },
+        {
+          "en": "Yes, that's the one. Let's meet at the park entrance.",
+          "zh-CN": "开了，就是这辆。咱们公园门口见。",
+          "ja": "うん、これだ。公園の入口で会おう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "My bike number ends in nine four, but the one here ends in four nine. Are they the same?",
+          "zh-CN": "我约的车尾号九四，这辆是四九。是同一辆吗？",
+          "ja": "予約は末尾94だけど、ここにあるのは49だよ。同じかな？"
+        },
+        "cue": {
+          "en": "Correct the order of the digits and suggest checking the next row.",
+          "zh-CN": "指出数字顺序反了，提议到下一排找找。",
+          "ja": "数字の順序が逆だと説明し、次の列を探そうと提案しましょう。"
+        },
+        "model": {
+          "en": "No, the digits are the other way around. Let's check the next row for a bike ending in nine four.",
+          "zh-CN": "不是，数字正好反了。去下一排找尾号九四的吧。",
+          "ja": "違うよ、数字が逆だよ。次の列で末尾が94の自転車を探そう。"
+        }
+      }
+    },
+    {
+      "number": 230,
+      "title": {
+        "en": "Ending a bike rental",
+        "zh-CN": "还车后为什么仍在计费",
+        "ja": "自転車の返却と料金を確かめる"
+      },
+      "words": [
+        {
+          "en": "ride",
+          "zh-CN": "骑行、行程",
+          "ja": "乗車、利用"
+        },
+        {
+          "en": "end",
+          "zh-CN": "结束",
+          "ja": "終了する"
+        }
+      ],
+      "phrase": {
+        "en": "still running",
+        "zh-CN": "还在继续计时",
+        "ja": "まだ動いている"
+      },
+      "dialogue": [
+        {
+          "en": "Did you lock the bike when you got there?",
+          "zh-CN": "到了以后你锁车了吗？",
+          "ja": "着いたとき自転車の鍵はかけた？"
+        },
+        {
+          "en": "Yes, but the timer is still running.",
+          "zh-CN": "锁了，可还在计时。",
+          "ja": "うん。でもタイマーがまだ動いてる。"
+        },
+        {
+          "en": "Does the map show you're inside the parking area?",
+          "zh-CN": "地图显示你在停车区里面吗？",
+          "ja": "地図では駐輪エリアの中にいる？"
+        },
+        {
+          "en": "I'm just outside it. How do I end the ride?",
+          "zh-CN": "我刚好在外面。怎么结束行程？",
+          "ja": "少し外にいるよ。どうやって利用を終了するの？"
+        },
+        {
+          "en": "What does the app ask you to do?",
+          "zh-CN": "应用里提示你怎么做？",
+          "ja": "アプリには何て出てる？"
+        },
+        {
+          "en": "It says to move the bike into the marked area and lock it there.",
+          "zh-CN": "它说要把车移到标记区域再锁上。",
+          "ja": "指定の場所まで移動して鍵をかけるように書いてあるよ。"
+        },
+        {
+          "en": "Does it show a final price now?",
+          "zh-CN": "现在显示最终费用了吗？",
+          "ja": "今は最終料金が出てる？"
+        },
+        {
+          "en": "Yes. The ride has ended and the timer has stopped.",
+          "zh-CN": "显示了，行程结束，计时也停了。",
+          "ja": "うん。利用終了になってタイマーも止まったよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "You're inside the marked area and the bike is locked, but the timer is still going. What will you tell support?",
+          "zh-CN": "车已停在指定区域并上锁，仍在计时。你怎么跟客服联系？",
+          "ja": "指定エリアで施錠したのに時間が進んでいるよ。サポートに何と伝える？"
+        },
+        "cue": {
+          "en": "Report where you parked, when you locked the bike and what still shows in the app.",
+          "zh-CN": "说明停车地点、锁车时间和应用当前显示的状态。",
+          "ja": "駐輪場所と施錠時刻、アプリの表示を伝えましょう。"
+        },
+        "model": {
+          "en": "I locked the bike in the marked area at eight ten, but the timer is still running. Can you check my ride?",
+          "zh-CN": "八点十分我在指定区锁了车，可还在计时。能帮我查一下行程吗？",
+          "ja": "8時10分に指定エリアで施錠しましたが、まだ計時中です。利用記録を確認してもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 231,
+      "title": {
+        "en": "A pickup pin at the wrong entrance",
+        "zh-CN": "上车定位在商场另一侧",
+        "ja": "配車のピンがモールの反対側にある"
+      },
+      "words": [
+        {
+          "en": "map",
+          "zh-CN": "地图",
+          "ja": "地図"
+        },
+        {
+          "en": "front",
+          "zh-CN": "正面",
+          "ja": "正面"
+        }
+      ],
+      "phrase": {
+        "en": "across from",
+        "zh-CN": "在……对面",
+        "ja": "〜の向かい"
+      },
+      "dialogue": [
+        {
+          "en": "Hello, your pickup pin is near the cinema. I can't see you.",
+          "zh-CN": "您好，定位在电影院旁，我没看见您。",
+          "ja": "こんにちは。ピンは映画館のそばですが、見当たりません。"
+        },
+        {
+          "en": "The map seems to have the wrong entrance.",
+          "zh-CN": "地图好像定位到了另一个入口。",
+          "ja": "地図の入口が違うようです。"
+        },
+        {
+          "en": "Are you at the front of the mall?",
+          "zh-CN": "您在商场正面吗？",
+          "ja": "モールの正面にいますか？"
+        },
+        {
+          "en": "Yes, right across from the bus station.",
+          "zh-CN": "对，就在公交总站正对面。",
+          "ja": "はい、バスターミナルの向かいです。"
+        },
+        {
+          "en": "I can't stop there. Can you see a pickup sign?",
+          "zh-CN": "那里不能停车。能看见上车点的牌子吗？",
+          "ja": "そこでは停車できません。乗り場の表示が見えますか？"
+        },
+        {
+          "en": "There's one by the bank at the front.",
+          "zh-CN": "商场正面那家银行旁边有一个。",
+          "ja": "正面の銀行のそばにあります。"
+        },
+        {
+          "en": "Please move the pin there so I can follow the route.",
+          "zh-CN": "请把定位改到那里，我就能跟着路线开过去。",
+          "ja": "その場所にピンを移してください。経路に沿って向かえます。"
+        },
+        {
+          "en": "I've moved it. I'll wait under the sign by the bank.",
+          "zh-CN": "已改好，我在银行旁的牌子下等。",
+          "ja": "移しました。銀行横の表示の下で待ちます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The pickup point by the bank is closed today. Can you meet me near the cinema instead?",
+          "zh-CN": "银行边的上车点今天封了。您能改到电影院旁吗？",
+          "ja": "銀行横の乗り場は今日は閉鎖中です。映画館の近くに来られますか？"
+        },
+        "cue": {
+          "en": "Agree to walk there, estimate the time and confirm the new meeting landmark.",
+          "zh-CN": "同意步行过去，估算时间并确认新碰面标志。",
+          "ja": "歩いて行くと伝え、所要時間と新しい目印を確認しましょう。"
+        },
+        "model": {
+          "en": "I can walk there in five minutes. Shall I wait under the pickup sign across from the cinema?",
+          "zh-CN": "我走过去要五分钟。在电影院对面上车点的牌子下等吗？",
+          "ja": "歩いて5分で行けます。映画館の向かいの乗り場の表示の下で待ちましょうか？"
+        }
+      }
+    },
+    {
+      "number": 232,
+      "title": {
+        "en": "Two similar cars at the airport",
+        "zh-CN": "机场上车核对车牌",
+        "ja": "空港で配車のナンバーを確認する"
+      },
+      "words": [
+        {
+          "en": "car",
+          "zh-CN": "汽车",
+          "ja": "車"
+        },
+        {
+          "en": "driver",
+          "zh-CN": "司机",
+          "ja": "運転手"
+        }
+      ],
+      "phrase": {
+        "en": "could you tell me",
+        "zh-CN": "能告诉我……吗",
+        "ja": "教えていただけますか"
+      },
+      "dialogue": [
+        {
+          "en": "I'm at pickup zone C in a silver car.",
+          "zh-CN": "我开银色的车，在 C 区上车点。",
+          "ja": "銀色の車でC乗り場にいます。"
+        },
+        {
+          "en": "I can see two silver cars. Could you tell me your plate number?",
+          "zh-CN": "我看见两辆银色车。能告诉我车牌号吗？",
+          "ja": "銀色の車が2台見えます。ナンバーを教えていただけますか？"
+        },
+        {
+          "en": "It ends in seven three eight.",
+          "zh-CN": "尾号七三八。",
+          "ja": "末尾は738です。"
+        },
+        {
+          "en": "That's the number in my app. Are you the driver in the blue shirt?",
+          "zh-CN": "和应用里的一样。您是穿蓝衬衫的司机吗？",
+          "ja": "アプリの番号と同じです。青いシャツの運転手さんですか？"
+        },
+        {
+          "en": "Yes. How much luggage do you have?",
+          "zh-CN": "对。您有多少行李？",
+          "ja": "はい。荷物はどれくらいありますか？"
+        },
+        {
+          "en": "Two big cases. Is there enough space in the car?",
+          "zh-CN": "两个大箱子，车里放得下吗？",
+          "ja": "大きなスーツケース二つです。車に入りますか？"
+        },
+        {
+          "en": "They'll fit in the boot. I'll open it for you.",
+          "zh-CN": "后备箱放得下，我给您打开。",
+          "ja": "トランクに入ります。今開けますね。"
+        },
+        {
+          "en": "Thanks. We're coming over from the covered walkway.",
+          "zh-CN": "谢谢，我们从有顶棚的过道那边过来。",
+          "ja": "ありがとう。屋根付きの通路からそちらに向かいます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm by a silver car ending in seven eight three. Is this our ride?",
+          "zh-CN": "我在一辆尾号七八三的银色车旁。是我们叫的车吗？",
+          "ja": "末尾783の銀色の車のそばにいるよ。これが迎えの車かな？"
+        },
+        "cue": {
+          "en": "Correct the number to seven three eight and suggest checking the app together.",
+          "zh-CN": "纠正为七三八，提议一起核对应用。",
+          "ja": "正しい末尾は738だと伝え、一緒にアプリを確認しようと提案しましょう。"
+        },
+        "model": {
+          "en": "Ours ends in seven three eight, not seven eight three. Let's check the app together.",
+          "zh-CN": "我们的是七三八，不是七八三。一起核对一下应用吧。",
+          "ja": "私たちの車は783ではなく738だよ。一緒にアプリで確認しよう。"
+        }
+      }
+    },
+    {
+      "number": 233,
+      "title": {
+        "en": "A toll road or a longer trip?",
+        "zh-CN": "走收费路还是绕行",
+        "ja": "有料道路と一般道を選ぶ"
+      },
+      "words": [
+        {
+          "en": "road",
+          "zh-CN": "道路",
+          "ja": "道路"
+        },
+        {
+          "en": "save",
+          "zh-CN": "节省",
+          "ja": "節約する"
+        }
+      ],
+      "phrase": {
+        "en": "how much time",
+        "zh-CN": "多少时间",
+        "ja": "どれくらいの時間"
+      },
+      "dialogue": [
+        {
+          "en": "We can take the toll road or keep going through town.",
+          "zh-CN": "可以上收费路，也可以继续走市区。",
+          "ja": "有料道路を使うか、市内を通るか選べます。"
+        },
+        {
+          "en": "How much time would the toll road save?",
+          "zh-CN": "走收费路能省多少时间？",
+          "ja": "有料道路ならどれくらい時間を短縮できますか？"
+        },
+        {
+          "en": "About fifteen minutes in this traffic.",
+          "zh-CN": "照现在的路况，大概十五分钟。",
+          "ja": "この混み方なら15分くらいです。"
+        },
+        {
+          "en": "Is the toll already in the price I see here?",
+          "zh-CN": "我这里显示的价格包含过路费了吗？",
+          "ja": "ここに出ている金額に通行料は含まれていますか？"
+        },
+        {
+          "en": "No, it's another twelve ringgit.",
+          "zh-CN": "没有，另外要十二林吉特。",
+          "ja": "いいえ、別に12リンギットかかります。"
+        },
+        {
+          "en": "We're meeting someone at five. Can we get there without the toll road?",
+          "zh-CN": "我们约了五点见。不走收费路赶得上吗？",
+          "ja": "5時に待ち合わせです。有料道路を使わなくても間に合いますか？"
+        },
+        {
+          "en": "The map says four fifty, but that could change.",
+          "zh-CN": "地图显示四点五十到，但可能有变化。",
+          "ja": "地図では4時50分着ですが、変わるかもしれません。"
+        },
+        {
+          "en": "Let's stay on this road. I'll let our friends know if we're late.",
+          "zh-CN": "还是走这条路吧。晚了我跟朋友说。",
+          "ja": "このまま行きましょう。遅れそうなら友達に連絡します。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Traffic has built up. The free road now takes fifty minutes and the toll road takes thirty. Your train leaves in forty-five minutes.",
+          "zh-CN": "现在堵起来了。免费路线要五十分钟，收费路三十分钟。您的火车四十五分钟后开。",
+          "ja": "渋滞で一般道は50分、有料道路は30分です。列車の出発まで45分です。"
+        },
+        "cue": {
+          "en": "Choose the route, explain the timing and confirm the extra charge.",
+          "zh-CN": "选择路线，说明时间理由，并确认额外费用。",
+          "ja": "経路を選び、時間の理由と追加料金を確認しましょう。"
+        },
+        "model": {
+          "en": "Let's take the toll road. We only have forty-five minutes. Is it still twelve ringgit extra?",
+          "zh-CN": "走收费路吧，只剩四十五分钟了。还是另付十二林吉特吗？",
+          "ja": "有料道路でお願いします。あと45分しかありません。追加は今も12リンギットですか？"
+        }
+      }
+    },
+    {
+      "number": 234,
+      "title": {
+        "en": "Adding a stop for a passenger",
+        "zh-CN": "中途多接一位家人",
+        "ja": "途中で家族をもう一人迎える"
+      },
+      "words": [
+        {
+          "en": "add",
+          "zh-CN": "增加",
+          "ja": "追加する"
+        },
+        {
+          "en": "route",
+          "zh-CN": "路线",
+          "ja": "経路"
+        }
+      ],
+      "phrase": {
+        "en": "along the way",
+        "zh-CN": "沿途、顺路",
+        "ja": "途中で"
+      },
+      "dialogue": [
+        {
+          "en": "Are we going straight to the ferry terminal?",
+          "zh-CN": "我们直接去码头吗？",
+          "ja": "フェリー乗り場に直行ですか？"
+        },
+        {
+          "en": "My sister needs a ride too. Can we pick her up along the way?",
+          "zh-CN": "我姐姐也要搭车，能顺路接她吗？",
+          "ja": "姉も乗りたいんです。途中で拾えますか？"
+        },
+        {
+          "en": "Where is she waiting?",
+          "zh-CN": "她在哪儿等？",
+          "ja": "どこで待っていますか？"
+        },
+        {
+          "en": "At the library. I can add a stop in the app.",
+          "zh-CN": "图书馆。我可以在应用里加个途经点。",
+          "ja": "図書館です。アプリで経由地を追加できます。"
+        },
+        {
+          "en": "The new route adds about ten minutes.",
+          "zh-CN": "新路线要多十分钟左右。",
+          "ja": "新しい経路だと10分ほど余計にかかります。"
+        },
+        {
+          "en": "Will we reach the terminal by three thirty?",
+          "zh-CN": "三点半前能到码头吗？",
+          "ja": "3時半までに乗り場に着きますか？"
+        },
+        {
+          "en": "If she's ready when we arrive, we should.",
+          "zh-CN": "如果我们到时她已经在等，应该可以。",
+          "ja": "着いたときにすぐ乗れれば大丈夫そうです。"
+        },
+        {
+          "en": "I'll call and ask her to wait outside the library now.",
+          "zh-CN": "我这就打电话请她在图书馆外面等。",
+          "ja": "今電話して図書館の外で待つように伝えます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Your sister needs another fifteen minutes. If we wait, we'll miss the ferry. What should I do?",
+          "zh-CN": "您姐姐还要十五分钟。等她就赶不上船。怎么办？",
+          "ja": "お姉さんはあと15分かかるそうです。待つと船に間に合いません。どうしますか？"
+        },
+        "cue": {
+          "en": "Remove the extra stop, confirm the destination and explain how you will update your sister.",
+          "zh-CN": "取消途经点，确认目的地，说你会怎么通知姐姐。",
+          "ja": "経由地を取り消し、行き先と姉への連絡方法を伝えましょう。"
+        },
+        "model": {
+          "en": "Please go straight to the ferry terminal. I'll remove the stop and call my sister to arrange another ride.",
+          "zh-CN": "请直接去码头。我把途经点取消，给姐姐打电话另约车。",
+          "ja": "フェリー乗り場へ直行してください。経由地を消して、姉に電話して別の車を手配します。"
+        }
+      }
+    }
+  ]
+}

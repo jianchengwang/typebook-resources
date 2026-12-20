@@ -1,0 +1,514 @@
+{
+  "unit": 22,
+  "title": {
+    "en": "Celebrations with family and friends",
+    "zh-CN": "团圆饭与节庆往来",
+    "ja": "家族や友人と祝う行事"
+  },
+  "lessons": [
+    {
+      "number": 127,
+      "title": {
+        "en": "Planning the reunion dinner",
+        "zh-CN": "安排年夜饭",
+        "ja": "旧暦の大みそかの食事を計画する"
+      },
+      "words": [
+        {
+          "en": "year",
+          "zh-CN": "年",
+          "ja": "年"
+        },
+        {
+          "en": "person",
+          "zh-CN": "人",
+          "ja": "人"
+        }
+      ],
+      "phrase": {
+        "en": "in person",
+        "zh-CN": "亲自、当面",
+        "ja": "直接会って"
+      },
+      "dialogue": [
+        {
+          "en": "Will you be home for Chinese New Year?",
+          "zh-CN": "今年春节回家吗？",
+          "ja": "春節は実家に帰る？"
+        },
+        {
+          "en": "Yes! I got a train ticket this year.",
+          "zh-CN": "回！今年抢到火车票了。",
+          "ja": "うん！今年は列車の切符が取れたよ。"
+        },
+        {
+          "en": "Will you make it in time for the reunion dinner?",
+          "zh-CN": "年夜饭赶得上吗？",
+          "ja": "大みそかの家族の夕飯には間に合う？"
+        },
+        {
+          "en": "I should be there by five.",
+          "zh-CN": "我应该五点前能到。",
+          "ja": "5時には着けるはずだよ。"
+        },
+        {
+          "en": "Grandma will be so happy.",
+          "zh-CN": "奶奶一定特别开心。",
+          "ja": "おばあちゃんが喜ぶね。"
+        },
+        {
+          "en": "I can't wait to see her in person.",
+          "zh-CN": "我等不及要见到她了。",
+          "ja": "早く直接会いたいな。"
+        },
+        {
+          "en": "Should we tell her now?",
+          "zh-CN": "要现在跟她说吗？",
+          "ja": "今、伝えようか？"
+        },
+        {
+          "en": "Let's call her together after dinner.",
+          "zh-CN": "今晚饭后咱俩一起给她打电话吧。",
+          "ja": "今夜の食事の後、一緒に電話しようよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Your train gets in at six. Should we move dinner back a little?",
+          "zh-CN": "你的火车六点到。咱们晚点开饭吗？",
+          "ja": "列車は6時着だね。夕飯を少し遅らせようか？"
+        },
+        "cue": {
+          "en": "Thank them and suggest a seven o'clock dinner so you can join.",
+          "zh-CN": "表示感谢，建议七点开饭，这样你也能赶上。",
+          "ja": "お礼を言い、間に合うよう夕飯を7時にしてほしいと伝えましょう。"
+        },
+        "model": {
+          "en": "Thanks for waiting. Could we eat at seven so I can join you?",
+          "zh-CN": "谢谢你们等我。可以七点开饭吗？这样我就能一起吃了。",
+          "ja": "待ってくれてありがとう。私も一緒に食べられるように7時にしてもらえる？"
+        }
+      }
+    },
+    {
+      "number": 128,
+      "title": {
+        "en": "A red envelope for a niece",
+        "zh-CN": "给侄女准备红包",
+        "ja": "めいに渡すお年玉"
+      },
+      "words": [
+        {
+          "en": "give",
+          "zh-CN": "给",
+          "ja": "渡す"
+        },
+        {
+          "en": "red",
+          "zh-CN": "红色的",
+          "ja": "赤い"
+        }
+      ],
+      "phrase": {
+        "en": "how much should I",
+        "zh-CN": "我应该给多少",
+        "ja": "どれくらい〜すればいい"
+      },
+      "dialogue": [
+        {
+          "en": "Are you putting money in those red envelopes?",
+          "zh-CN": "你在往红包里装钱吗？",
+          "ja": "その赤い袋にお金を入れてるの？"
+        },
+        {
+          "en": "Yes, this red one is for my niece.",
+          "zh-CN": "对，这个红的是给我侄女的。",
+          "ja": "うん、この赤いのはめいの分だよ。"
+        },
+        {
+          "en": "It's my first New Year with your family.",
+          "zh-CN": "这是我头一次跟你家人过年。",
+          "ja": "あなたの家族とお正月を過ごすのは初めてだね。"
+        },
+        {
+          "en": "Then let me show you how we do it.",
+          "zh-CN": "那我来给你看看我们家怎么准备。",
+          "ja": "じゃあ、うちではどうするか見せるね。"
+        },
+        {
+          "en": "Are you putting the same amount in each one?",
+          "zh-CN": "每个包的金额都一样吗？",
+          "ja": "どれも同じ金額を入れるの？"
+        },
+        {
+          "en": "I did last year. How much should I give her now that she starts school?",
+          "zh-CN": "去年是一样的。她今年上学了，你觉得我该包多少？",
+          "ja": "去年はそうだよ。今年は入学するし、いくら渡そうかな。"
+        },
+        {
+          "en": "Let's ask your sister what she usually does.",
+          "zh-CN": "问问你姐姐平时怎么安排吧。",
+          "ja": "お姉さんがいつもどうしているか聞いてみよう。"
+        },
+        {
+          "en": "Good idea. I'll write a little note for her too.",
+          "zh-CN": "好主意，我再给侄女写张小卡片。",
+          "ja": "いいね。めいに短いメッセージも書こう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Do I need to bring red envelopes for every child at the party?",
+          "zh-CN": "聚会上每个孩子我都需要准备红包吗？",
+          "ja": "集まりに来る子ども全員にお年玉を用意する必要がある？"
+        },
+        "cue": {
+          "en": "Avoid guessing. Suggest asking the hosts how their family celebrates.",
+          "zh-CN": "别猜规矩，建议先问主人家平时怎么过节。",
+          "ja": "決めつけず、先方の家ではどう祝うか聞くことを提案しましょう。"
+        },
+        "model": {
+          "en": "I'm not sure. Let's ask our hosts what they usually do in their family.",
+          "zh-CN": "我也不确定，先问问主人家平时怎么做吧。",
+          "ja": "よく分からないな。招いてくれた家族にいつもどうしているか聞こう。"
+        }
+      }
+    },
+    {
+      "number": 129,
+      "title": {
+        "en": "Visiting after New Year",
+        "zh-CN": "约时间上门拜年",
+        "ja": "新年の挨拶に伺う"
+      },
+      "words": [
+        {
+          "en": "afternoon",
+          "zh-CN": "下午",
+          "ja": "午後"
+        },
+        {
+          "en": "morning",
+          "zh-CN": "上午",
+          "ja": "午前"
+        }
+      ],
+      "phrase": {
+        "en": "come by",
+        "zh-CN": "顺路拜访",
+        "ja": "立ち寄る"
+      },
+      "dialogue": [
+        {
+          "en": "Happy New Year! Are you in town?",
+          "zh-CN": "新年好！你回城里了吗？",
+          "ja": "あけましておめでとう！もう戻ってる？"
+        },
+        {
+          "en": "Happy New Year! We got back this morning.",
+          "zh-CN": "新年好！我们今天上午回来的。",
+          "ja": "あけましておめでとう！今朝帰ってきたよ。"
+        },
+        {
+          "en": "We'd love to see you and the kids.",
+          "zh-CN": "真想见见你和孩子们。",
+          "ja": "あなたや子どもたちに会いたいな。"
+        },
+        {
+          "en": "Could we come by tomorrow afternoon?",
+          "zh-CN": "我们明天下午能去拜个年吗？",
+          "ja": "明日の午後、ご挨拶に伺ってもいい？"
+        },
+        {
+          "en": "Of course. The baby sleeps until three.",
+          "zh-CN": "当然可以，宝宝午睡到三点。",
+          "ja": "もちろん。赤ちゃんは3時までお昼寝してるよ。"
+        },
+        {
+          "en": "Would four be a good time?",
+          "zh-CN": "四点方便吗？",
+          "ja": "4時なら大丈夫？"
+        },
+        {
+          "en": "Perfect. Please stay for tea.",
+          "zh-CN": "正好。留下喝杯茶吧。",
+          "ja": "ちょうどいいね。お茶を飲んでいって。"
+        },
+        {
+          "en": "We'd love to. We'll bring some oranges.",
+          "zh-CN": "好呀，我们带些橘子过来。",
+          "ja": "ぜひ。みかんを持っていくね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We're seeing relatives tomorrow afternoon. Could you come another time?",
+          "zh-CN": "明天下午我们要走亲戚，你们能换个时间来吗？",
+          "ja": "明日の午後は親戚に会いに行くの。別の時間に来られる？"
+        },
+        "cue": {
+          "en": "Offer the next morning and ask if ten works.",
+          "zh-CN": "提议第二天上午，问十点方不方便。",
+          "ja": "翌朝を提案し、10時でいいか聞きましょう。"
+        },
+        "model": {
+          "en": "Could we come by the following morning? Would ten work for you?",
+          "zh-CN": "我们隔天上午去好吗？十点方便吗？",
+          "ja": "その翌朝に伺ってもいい？10時はどうかな？"
+        }
+      }
+    },
+    {
+      "number": 130,
+      "title": {
+        "en": "Sharing mooncakes",
+        "zh-CN": "切月饼尝不同的馅",
+        "ja": "月餅を切り分けて味見する"
+      },
+      "words": [
+        {
+          "en": "cut",
+          "zh-CN": "切",
+          "ja": "切る"
+        },
+        {
+          "en": "piece",
+          "zh-CN": "一块",
+          "ja": "一切れ"
+        }
+      ],
+      "phrase": {
+        "en": "cut it into",
+        "zh-CN": "把它切成",
+        "ja": "〜に切り分ける"
+      },
+      "dialogue": [
+        {
+          "en": "Which mooncake should we open first?",
+          "zh-CN": "先拆哪个月饼？",
+          "ja": "どの月餅から開ける？"
+        },
+        {
+          "en": "Let's try the one with red bean paste.",
+          "zh-CN": "尝尝豆沙馅的吧。",
+          "ja": "あんこ入りから食べようよ。"
+        },
+        {
+          "en": "It's quite big. How shall we share it?",
+          "zh-CN": "这个挺大，怎么分？",
+          "ja": "大きいね。どう分けよう？"
+        },
+        {
+          "en": "I'll cut it into six pieces.",
+          "zh-CN": "我切成六块。",
+          "ja": "六つに切り分けるね。"
+        },
+        {
+          "en": "There are only five of us.",
+          "zh-CN": "咱们只有五个人。",
+          "ja": "5人しかいないよ。"
+        },
+        {
+          "en": "The last piece is for Uncle Jun.",
+          "zh-CN": "最后一块留给军叔。",
+          "ja": "最後の一切れはジュンおじさんの分だよ。"
+        },
+        {
+          "en": "Is he coming to see the moon with us?",
+          "zh-CN": "他要来和我们一起赏月吗？",
+          "ja": "一緒に月を見に来るの？"
+        },
+        {
+          "en": "Yes, after his shift at the restaurant.",
+          "zh-CN": "嗯，等他餐馆下班就来。",
+          "ja": "うん、レストランの仕事が終わったらね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "There are eight of us and two kinds of mooncake. How can we all try both?",
+          "zh-CN": "八个人，两种月饼，怎么让大家都尝到两种？",
+          "ja": "8人いて月餅は2種類だよ。全員が両方味わうにはどう分ける？"
+        },
+        "cue": {
+          "en": "Explain how many pieces to cut from each cake and what each person gets.",
+          "zh-CN": "说明每个月饼切几块，每人分到什么。",
+          "ja": "それぞれ何切れにして、一人分はどうなるか説明しましょう。"
+        },
+        "model": {
+          "en": "Cut each mooncake into eight pieces. Everyone gets one piece of each kind.",
+          "zh-CN": "每个月饼切成八块，每人每种吃一块。",
+          "ja": "どちらの月餅も八つに切ろう。一人がそれぞれ一切れずつ食べられるね。"
+        }
+      }
+    },
+    {
+      "number": 131,
+      "title": {
+        "en": "An invitation for Hari Raya",
+        "zh-CN": "受邀到吉隆坡朋友家过开斋节",
+        "ja": "クアラルンプールの友人宅でハリラヤを祝う"
+      },
+      "words": [
+        {
+          "en": "bring",
+          "zh-CN": "带来",
+          "ja": "持ってくる"
+        },
+        {
+          "en": "fruit",
+          "zh-CN": "水果",
+          "ja": "果物"
+        }
+      ],
+      "phrase": {
+        "en": "would it be all right",
+        "zh-CN": "可以吗",
+        "ja": "よろしいでしょうか"
+      },
+      "dialogue": [
+        {
+          "en": "We're having an open house for Hari Raya. Can you come?",
+          "zh-CN": "开斋节我们在家招待亲友，你能来吗？",
+          "ja": "ハリラヤに家でお客さんを迎えるんだ。来られる？"
+        },
+        {
+          "en": "I'd love to. What time should I come?",
+          "zh-CN": "很想去，几点合适？",
+          "ja": "ぜひ行きたいな。何時ごろ伺えばいい？"
+        },
+        {
+          "en": "Any time from two to six is fine.",
+          "zh-CN": "两点到六点之间都可以。",
+          "ja": "2時から6時の間ならいつでもいいよ。"
+        },
+        {
+          "en": "Would it be all right to bring my daughter?",
+          "zh-CN": "可以带上我女儿吗？",
+          "ja": "娘を連れていってもいいかな？"
+        },
+        {
+          "en": "Of course! Our kids will be here too.",
+          "zh-CN": "当然！我们家孩子也都在。",
+          "ja": "もちろん！うちの子もいるよ。"
+        },
+        {
+          "en": "We'd like to bring something. Would fruit be welcome?",
+          "zh-CN": "我们想带点东西，水果可以吗？",
+          "ja": "何か持っていきたいんだけど、果物はどうかな？"
+        },
+        {
+          "en": "Mangoes would be lovely. We have plenty of cakes.",
+          "zh-CN": "芒果就很好，家里糕点已经不少了。",
+          "ja": "マンゴーならうれしい。お菓子はたくさんあるんだ。"
+        },
+        {
+          "en": "Great. We'll see you around three with some mangoes.",
+          "zh-CN": "好，三点左右见，我们带些芒果去。",
+          "ja": "じゃあ3時ごろ、マンゴーを持って行くね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Our relatives will be here until four. Can you visit a little later?",
+          "zh-CN": "亲戚们会待到四点，你们能晚一点来吗？",
+          "ja": "親戚が4時までいるから、もう少し遅く来られる？"
+        },
+        "cue": {
+          "en": "Offer a later time within the visit window and check if your daughter can still come.",
+          "zh-CN": "在原定的两点到六点内另约晚些的时间，确认能否仍带女儿。",
+          "ja": "2時から6時の間で遅めの時刻を提案し、娘も行けるか確認しましょう。"
+        },
+        "model": {
+          "en": "How about four thirty? Would it still be all right to bring my daughter?",
+          "zh-CN": "四点半怎么样？我还能带女儿一起吗？",
+          "ja": "4時半はどうかな。娘も一緒で大丈夫？"
+        }
+      }
+    },
+    {
+      "number": 132,
+      "title": {
+        "en": "Two families, one holiday",
+        "zh-CN": "假期怎么兼顾两家",
+        "ja": "連休に両家を訪ねる"
+      },
+      "words": [
+        {
+          "en": "holiday",
+          "zh-CN": "假期",
+          "ja": "休暇"
+        },
+        {
+          "en": "spend",
+          "zh-CN": "度过",
+          "ja": "過ごす"
+        }
+      ],
+      "phrase": {
+        "en": "the day after",
+        "zh-CN": "……的后一天",
+        "ja": "〜の翌日"
+      },
+      "dialogue": [
+        {
+          "en": "We have three days off. Where should we spend the holiday?",
+          "zh-CN": "咱们放三天假，去哪儿过？",
+          "ja": "3連休だね。どこで過ごそうか？"
+        },
+        {
+          "en": "Let's spend the first day with your parents in Foshan.",
+          "zh-CN": "第一天跟你爸妈在佛山过吧。",
+          "ja": "初日は仏山であなたのご両親と過ごそう。"
+        },
+        {
+          "en": "My dad works until five that day.",
+          "zh-CN": "我爸那天五点才下班。",
+          "ja": "父はその日5時まで仕事だよ。"
+        },
+        {
+          "en": "Then we can get there just before dinner.",
+          "zh-CN": "那咱们可以晚饭前到。",
+          "ja": "じゃあ夕飯の少し前に着くようにしよう。"
+        },
+        {
+          "en": "When can we see your family in Guangzhou?",
+          "zh-CN": "什么时候去广州看你家人？",
+          "ja": "広州のご家族にはいつ会える？"
+        },
+        {
+          "en": "How about lunch the day after we visit your parents?",
+          "zh-CN": "看完你爸妈的第二天中午怎么样？",
+          "ja": "ご両親を訪ねた翌日のお昼はどう？"
+        },
+        {
+          "en": "Good. And on the last day?",
+          "zh-CN": "好，那最后一天呢？",
+          "ja": "いいね。最後の日は？"
+        },
+        {
+          "en": "Let's keep it free. We could both use a rest.",
+          "zh-CN": "先不安排吧，咱俩都该休息一下了。",
+          "ja": "空けておこう。二人ともちょっと休みたいし。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "My parents can only see us on the second evening. Can we still have a day at home?",
+          "zh-CN": "我爸妈只有第二天晚上有空。咱们还能留一天在家吗？",
+          "ja": "うちの親は2日目の夜しか空いてないよ。家で過ごす日も取れる？"
+        },
+        "cue": {
+          "en": "Reschedule both visits and leave one full day for rest.",
+          "zh-CN": "重新安排两次探亲，留出一整天休息。",
+          "ja": "両家を訪ねる予定を組み直し、丸一日休めるようにしましょう。"
+        },
+        "model": {
+          "en": "Let's see my family on the first day and yours on the second evening. We'll spend the last day at home.",
+          "zh-CN": "第一天去我家，第二天晚上去你家，最后一天留在家里吧。",
+          "ja": "初日は私の家族、2日目の夜はあなたの家族に会って、最終日は家で過ごそう。"
+        }
+      }
+    }
+  ]
+}

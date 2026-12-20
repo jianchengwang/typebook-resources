@@ -1,0 +1,514 @@
+{
+  "unit": 28,
+  "title": {
+    "en": "Getting dressed for the day",
+    "zh-CN": "看天气和场合穿衣",
+    "ja": "天気と予定に合わせて服を選ぶ"
+  },
+  "lessons": [
+    {
+      "number": 163,
+      "title": {
+        "en": "Hot outside, cool inside",
+        "zh-CN": "室外热，办公室冷",
+        "ja": "外は暑くオフィスは寒い"
+      },
+      "words": [
+        {
+          "en": "cold",
+          "zh-CN": "冷的",
+          "ja": "寒い"
+        },
+        {
+          "en": "light",
+          "zh-CN": "轻薄的",
+          "ja": "薄手の"
+        }
+      ],
+      "phrase": {
+        "en": "take it with you",
+        "zh-CN": "随身带上它",
+        "ja": "持っていく"
+      },
+      "dialogue": [
+        {
+          "en": "Why are you packing a jacket? It's thirty degrees outside.",
+          "zh-CN": "怎么还带外套？外面都三十度了。",
+          "ja": "上着を持っていくの？外は30度だよ。"
+        },
+        {
+          "en": "It's cold in our office with the air conditioning on.",
+          "zh-CN": "我们办公室空调一开就冷。",
+          "ja": "職場は冷房が効いて寒いんだ。"
+        },
+        {
+          "en": "Isn't that jacket too thick?",
+          "zh-CN": "那件外套是不是太厚了？",
+          "ja": "その上着は厚すぎない？"
+        },
+        {
+          "en": "You're right. I'll take a light one.",
+          "zh-CN": "也对，我换件薄的。",
+          "ja": "そうだね。薄手のにするよ。"
+        },
+        {
+          "en": "The gray one on the chair is mine.",
+          "zh-CN": "椅子上那件灰的是我的。",
+          "ja": "椅子のグレーのは私のだよ。"
+        },
+        {
+          "en": "Then take it with you. I'll wear the blue one.",
+          "zh-CN": "那你带上它吧，我穿蓝的。",
+          "ja": "じゃあ持っていきなよ。私は青いのを着るね。"
+        },
+        {
+          "en": "Aren't you going straight to your desk?",
+          "zh-CN": "你不直接去工位吗？",
+          "ja": "そのまま自分の席に行かないの？"
+        },
+        {
+          "en": "No, I have a meeting in the coldest room in the building.",
+          "zh-CN": "不，我要去整栋楼最冷的房间开会。",
+          "ja": "ううん、ビルで一番寒い部屋で会議があるんだ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm visiting your office this afternoon. Is a T-shirt enough?",
+          "zh-CN": "我下午去你们公司，一件短袖够吗？",
+          "ja": "午後にそちらへ行くけど、Tシャツだけでいい？"
+        },
+        "cue": {
+          "en": "Suggest packing something light and explain why.",
+          "zh-CN": "建议带件薄外套，并解释原因。",
+          "ja": "薄い上着を勧め、理由も説明しましょう。"
+        },
+        "model": {
+          "en": "Bring a light jacket. It gets cold inside when the air conditioning is on.",
+          "zh-CN": "带件薄外套吧，里面开空调会冷。",
+          "ja": "薄手の上着を持ってきて。冷房が入ると中は寒くなるよ。"
+        }
+      }
+    },
+    {
+      "number": 164,
+      "title": {
+        "en": "Shoes for a wet commute",
+        "zh-CN": "雨天通勤穿什么鞋",
+        "ja": "雨の通勤に履く靴"
+      },
+      "words": [
+        {
+          "en": "shoes",
+          "zh-CN": "鞋子",
+          "ja": "靴"
+        },
+        {
+          "en": "dry",
+          "zh-CN": "干的",
+          "ja": "乾いた"
+        }
+      ],
+      "phrase": {
+        "en": "a pair of",
+        "zh-CN": "一双",
+        "ja": "一足の"
+      },
+      "dialogue": [
+        {
+          "en": "The street outside is covered in water.",
+          "zh-CN": "外面路上都是积水。",
+          "ja": "外の道は水たまりだらけだよ。"
+        },
+        {
+          "en": "I don't want to get my work shoes wet.",
+          "zh-CN": "我可不想把上班穿的鞋弄湿。",
+          "ja": "仕事用の靴をぬらしたくないな。"
+        },
+        {
+          "en": "Have you got anything else to wear?",
+          "zh-CN": "还有别的鞋穿吗？",
+          "ja": "他に履くものはある？"
+        },
+        {
+          "en": "I've got a pair of sandals by the door.",
+          "zh-CN": "门边有双凉鞋。",
+          "ja": "玄関にサンダルが一足あるよ。"
+        },
+        {
+          "en": "What will you wear in the office?",
+          "zh-CN": "那到办公室穿什么？",
+          "ja": "オフィスでは何を履くの？"
+        },
+        {
+          "en": "I'll put my work shoes in a bag and change there.",
+          "zh-CN": "我把上班的鞋装袋里，到那儿再换。",
+          "ja": "仕事用の靴を袋に入れて、着いたら履き替えるよ。"
+        },
+        {
+          "en": "Don't forget your socks.",
+          "zh-CN": "别忘带袜子。",
+          "ja": "靴下も忘れずにね。"
+        },
+        {
+          "en": "Good point. I'll pack a dry pair too.",
+          "zh-CN": "提醒得好。我也带双干的。",
+          "ja": "そうだね。乾いたのも一足入れておくよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Your shoes are soaked. Have you got anything dry at work?",
+          "zh-CN": "你的鞋湿透了，单位有干鞋吗？",
+          "ja": "靴がずぶぬれだね。職場に乾いたものはある？"
+        },
+        "cue": {
+          "en": "Say you keep spare shoes at work but need dry socks.",
+          "zh-CN": "说明单位有备用鞋，但你还需要一双干袜子。",
+          "ja": "職場には予備の靴があるけれど、乾いた靴下が必要だと伝えましょう。"
+        },
+        "model": {
+          "en": "I keep a pair of shoes at work, but I need some dry socks.",
+          "zh-CN": "我在单位放了一双鞋，不过还需要一双干袜子。",
+          "ja": "職場に靴を一足置いてるけど、乾いた靴下が要るんだ。"
+        }
+      }
+    },
+    {
+      "number": 165,
+      "title": {
+        "en": "What to wear for a family photo",
+        "zh-CN": "拍全家福怎么搭配",
+        "ja": "家族写真の色合わせ"
+      },
+      "words": [
+        {
+          "en": "color",
+          "zh-CN": "颜色",
+          "ja": "色"
+        },
+        {
+          "en": "match",
+          "zh-CN": "相配",
+          "ja": "合う"
+        }
+      ],
+      "phrase": {
+        "en": "goes well with",
+        "zh-CN": "和……很搭",
+        "ja": "〜によく合う"
+      },
+      "dialogue": [
+        {
+          "en": "What color are you wearing for the photo?",
+          "zh-CN": "拍照你穿什么颜色？",
+          "ja": "写真を撮るときは何色を着る？"
+        },
+        {
+          "en": "White. Do we all have to match?",
+          "zh-CN": "白色。大家一定要穿一样的吗？",
+          "ja": "白だよ。みんなそろえるの？"
+        },
+        {
+          "en": "Not exactly. Mum just wants light colors.",
+          "zh-CN": "也不用，妈妈只希望大家穿浅色。",
+          "ja": "そこまでしなくていいよ。母は淡い色にしたいだけ。"
+        },
+        {
+          "en": "This shirt goes well with your light blue dress.",
+          "zh-CN": "这件衬衫和你的浅蓝色裙子很搭。",
+          "ja": "このシャツならその水色のワンピースによく合うよ。"
+        },
+        {
+          "en": "I was thinking of wearing the green one.",
+          "zh-CN": "我本来想穿绿色那件。",
+          "ja": "緑のを着ようと思ってたんだけど。"
+        },
+        {
+          "en": "Which shade of green?",
+          "zh-CN": "哪种绿？",
+          "ja": "どんな緑？"
+        },
+        {
+          "en": "The pale green one I wore in Xiamen.",
+          "zh-CN": "我在厦门穿过的浅绿那件。",
+          "ja": "アモイで着た薄い緑のほうだよ。"
+        },
+        {
+          "en": "That works too. I'll keep the white shirt.",
+          "zh-CN": "也很好看。我还是穿白衬衫。",
+          "ja": "それもいいね。私は白いシャツのままにするよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm wearing dark blue trousers. Do I need a blue shirt to match?",
+          "zh-CN": "我穿深蓝裤子。衬衫也得配蓝色的吗？",
+          "ja": "紺のズボンをはくけど、シャツも青にそろえる必要がある？"
+        },
+        "cue": {
+          "en": "Say matching is optional and suggest another color that goes well with blue.",
+          "zh-CN": "说不必同色，再推荐一个和蓝色相配的颜色。",
+          "ja": "同じ色でなくてもよいと伝え、青に合う色をもう一つ勧めましょう。"
+        },
+        "model": {
+          "en": "You don't have to match. White goes well with dark blue.",
+          "zh-CN": "不必穿一样的颜色。白色和深蓝色很搭。",
+          "ja": "同じ色にしなくていいよ。白は紺によく合うよ。"
+        }
+      }
+    },
+    {
+      "number": 166,
+      "title": {
+        "en": "Dinner after work",
+        "zh-CN": "下班直接去聚餐",
+        "ja": "仕事帰りの食事会の服装"
+      },
+      "words": [
+        {
+          "en": "dress",
+          "zh-CN": "穿衣、打扮",
+          "ja": "服を着る"
+        },
+        {
+          "en": "office",
+          "zh-CN": "办公室",
+          "ja": "オフィス"
+        }
+      ],
+      "phrase": {
+        "en": "dress up",
+        "zh-CN": "穿得正式些",
+        "ja": "きちんとした服装をする"
+      },
+      "dialogue": [
+        {
+          "en": "Are you going home before dinner with the team?",
+          "zh-CN": "跟同事聚餐前你先回家吗？",
+          "ja": "チームの食事会の前に家に帰る？"
+        },
+        {
+          "en": "No, I'm going straight from the office.",
+          "zh-CN": "不，我从公司直接去。",
+          "ja": "ううん、職場から直接行くよ。"
+        },
+        {
+          "en": "Do we need to change our clothes?",
+          "zh-CN": "咱们得换衣服吗？",
+          "ja": "着替える必要はある？"
+        },
+        {
+          "en": "I asked Li. We don't need to dress up.",
+          "zh-CN": "我问过小李，不用特意打扮。",
+          "ja": "リーさんに聞いたよ。おしゃれしなくていいって。"
+        },
+        {
+          "en": "So jeans would be okay?",
+          "zh-CN": "那穿牛仔裤可以吧？",
+          "ja": "じゃあジーンズでもいいかな？"
+        },
+        {
+          "en": "Yes. It's a small family restaurant.",
+          "zh-CN": "可以，就是家小饭馆。",
+          "ja": "うん、家族経営の小さなお店だから。"
+        },
+        {
+          "en": "Should I bring a jacket?",
+          "zh-CN": "我该带外套吗？",
+          "ja": "上着は持っていったほうがいい？"
+        },
+        {
+          "en": "Maybe. We might be sitting outside by the river.",
+          "zh-CN": "可以带，咱们可能坐室外靠河的位子。",
+          "ja": "持っていくといいかも。川沿いの屋外席になるかもしれないよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I only have my work shirt and jeans. Should I go home to change?",
+          "zh-CN": "我只有上班穿的衬衫和牛仔裤，需要回家换吗？",
+          "ja": "仕事用のシャツとジーンズしかないよ。家で着替えたほうがいい？"
+        },
+        "cue": {
+          "en": "Reassure your coworker and suggest going straight to the restaurant.",
+          "zh-CN": "让同事放心，提议直接去饭馆。",
+          "ja": "同僚を安心させ、直接店に行こうと誘いましょう。"
+        },
+        "model": {
+          "en": "You don't need to dress up. Let's go straight to the restaurant.",
+          "zh-CN": "不用特意打扮，咱们直接去饭馆吧。",
+          "ja": "服装はそのままで大丈夫。お店に直行しよう。"
+        }
+      }
+    },
+    {
+      "number": 167,
+      "title": {
+        "en": "The weather changes on the train ride",
+        "zh-CN": "坐火车去外地怎么带衣服",
+        "ja": "列車で気温の違う町へ"
+      },
+      "words": [
+        {
+          "en": "weather",
+          "zh-CN": "天气",
+          "ja": "天気"
+        },
+        {
+          "en": "cooler",
+          "zh-CN": "更凉快的",
+          "ja": "もっと涼しい"
+        }
+      ],
+      "phrase": {
+        "en": "put it on",
+        "zh-CN": "把它穿上",
+        "ja": "それを着る"
+      },
+      "dialogue": [
+        {
+          "en": "What's the weather like in Kunming this week?",
+          "zh-CN": "昆明这周天气怎么样？",
+          "ja": "今週の昆明の天気はどう？"
+        },
+        {
+          "en": "It's cooler than Guangzhou, especially at night.",
+          "zh-CN": "比广州凉快，尤其是晚上。",
+          "ja": "広州より涼しいよ。特に夜はね。"
+        },
+        {
+          "en": "Should I wear my sweater on the train?",
+          "zh-CN": "我要穿着毛衣坐车吗？",
+          "ja": "列車ではセーターを着たほうがいい？"
+        },
+        {
+          "en": "Keep it in your bag. You can put it on later.",
+          "zh-CN": "先放包里，晚点再穿。",
+          "ja": "かばんに入れておいて。後で着られるよ。"
+        },
+        {
+          "en": "I only have room for one warm thing.",
+          "zh-CN": "我只装得下一件厚衣服。",
+          "ja": "暖かい服は一つしか入らないよ。"
+        },
+        {
+          "en": "Then take the jacket. It's easier to take off.",
+          "zh-CN": "那就带外套，脱起来方便。",
+          "ja": "じゃあ上着にしよう。脱ぎやすいから。"
+        },
+        {
+          "en": "What if the weather turns warm again?",
+          "zh-CN": "天气又暖和起来怎么办？",
+          "ja": "また暖かくなったらどうする？"
+        },
+        {
+          "en": "Wear a T-shirt under it.",
+          "zh-CN": "里面穿件短袖。",
+          "ja": "下にTシャツを着ておけばいいよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "It's warm here, but we get to the mountains after dark. What should I keep with me?",
+          "zh-CN": "这儿很暖和，但我们天黑后才到山区。什么衣服要放手边？",
+          "ja": "ここは暖かいけど山に着くのは日が暮れてからだよ。何を手元に置くといい？"
+        },
+        "cue": {
+          "en": "Recommend a jacket within reach and say when to put it on.",
+          "zh-CN": "建议把外套放在手边，说什么时候穿。",
+          "ja": "上着をすぐ出せる所に入れるよう勧め、着るタイミングも伝えましょう。"
+        },
+        "model": {
+          "en": "Keep your jacket in your small bag and put it on when it gets cooler.",
+          "zh-CN": "把外套放在随身小包里，凉了就穿上。",
+          "ja": "上着は手荷物に入れておいて、涼しくなったら着てね。"
+        }
+      }
+    },
+    {
+      "number": 168,
+      "title": {
+        "en": "Clothes for a temple visit in Chiang Mai",
+        "zh-CN": "清迈参观寺庙前确认着装",
+        "ja": "チェンマイの寺院で服装を確認する"
+      },
+      "words": [
+        {
+          "en": "cover",
+          "zh-CN": "遮住",
+          "ja": "覆う"
+        },
+        {
+          "en": "rule",
+          "zh-CN": "规定",
+          "ja": "規則"
+        }
+      ],
+      "phrase": {
+        "en": "do we need to",
+        "zh-CN": "我们需要……吗",
+        "ja": "〜する必要がありますか"
+      },
+      "dialogue": [
+        {
+          "en": "Can we go straight to the temple from the hotel?",
+          "zh-CN": "我们能从酒店直接去寺庙吗？",
+          "ja": "ホテルからそのままお寺へ行ける？"
+        },
+        {
+          "en": "Let's check the dress rules at the entrance first.",
+          "zh-CN": "先看看入口的着装要求吧。",
+          "ja": "まず入口で服装の決まりを確認しよう。"
+        },
+        {
+          "en": "I can see a sign about shoulders.",
+          "zh-CN": "我看见一块关于肩膀的提示牌。",
+          "ja": "肩についての案内が見えるよ。"
+        },
+        {
+          "en": "Do we need to cover our knees too?",
+          "zh-CN": "膝盖也要遮住吗？",
+          "ja": "膝も隠す必要があるかな？"
+        },
+        {
+          "en": "Yes, that's the rule on this sign.",
+          "zh-CN": "对，这块牌子是这么写的。",
+          "ja": "うん、この表示ではそういう決まりだね。"
+        },
+        {
+          "en": "I'll change into long trousers. Have you got a shirt?",
+          "zh-CN": "我换成长裤。你带衬衫了吗？",
+          "ja": "長ズボンに着替えるよ。シャツは持ってる？"
+        },
+        {
+          "en": "No, but I have this scarf.",
+          "zh-CN": "没有，但我有条围巾。",
+          "ja": "ないけど、このスカーフがあるよ。"
+        },
+        {
+          "en": "Let's ask at the entrance whether that will do.",
+          "zh-CN": "去入口问问这样行不行吧。",
+          "ja": "それで大丈夫か入口で聞こう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The next building has a different sign. Can I go in with these shoes and this scarf?",
+          "zh-CN": "下一栋建筑的标牌不一样。我穿这双鞋、披这条围巾能进去吗？",
+          "ja": "次の建物は表示が違うよ。この靴とスカーフで入れるかな？"
+        },
+        "cue": {
+          "en": "Ask a staff member about shoes and what is accepted as a shoulder covering.",
+          "zh-CN": "向工作人员询问鞋子怎么处理、披围巾遮肩是否合适。",
+          "ja": "靴をどうするか、肩をスカーフで覆ってよいか係の人に聞きましょう。"
+        },
+        "model": {
+          "en": "Excuse me, do we need to take our shoes off? Is this scarf enough to cover my shoulders?",
+          "zh-CN": "请问我们需要脱鞋吗？用这条围巾遮住肩膀可以吗？",
+          "ja": "すみません、靴は脱ぎますか。このスカーフで肩を覆えば大丈夫ですか？"
+        }
+      }
+    }
+  ]
+}

@@ -28,7 +28,7 @@ class CourseCatalogTests(unittest.TestCase):
         self.assertEqual([c['mode'] for c in rows], ['speaking'] + ['paired'] * 17 + ['dialogue'] * 4)
         self.assertEqual({b['id'] for b in self.books}, {c['book_id'] for c in rows if 'book_id' in c})
         self.assertEqual({d['id'] for d in self.dicts}, {c['dictionary_id'] for c in rows if 'dictionary_id' in c})
-        self.assertEqual(len(files), 13)
+        self.assertEqual(len(files), 43)
         self.assertTrue(files <= set(read('profiles/default.json')['files']))
         for row in rows:
             self.assertEqual(len(row['titles']), row['lesson_count'])
@@ -48,23 +48,48 @@ class CourseCatalogTests(unittest.TestCase):
 
     def test_units_contain_complete_alternating_dialogues_and_unseen_tasks(self):
         course = self.rows[0]
-        self.assertEqual(course['lesson_count'], 72)
-        self.assertEqual(len(course['units']), 12)
+        self.assertEqual(course['lesson_count'], 252)
+        self.assertEqual(len(course['units']), 42)
         lessons = []
         for unit in course['units']:
             path = unit['body']['path']
             self.assertEqual(unit['body'], courses.body_ref(path, (ROOT / path).read_bytes()))
             lessons.extend(read(path)['lessons'])
-        self.assertEqual([lesson['number'] for lesson in lessons], list(range(1, 73)))
+        self.assertEqual([lesson['number'] for lesson in lessons], list(range(1, 253)))
         self.assertEqual([lesson['title'] for lesson in lessons], course['titles'])
-        self.assertEqual(len({lesson['task']['prompt']['en'] for lesson in lessons}), 72)
-        self.assertEqual(sum(len(lesson['dialogue'][1::2]) for lesson in lessons), 288)
+        self.assertEqual(len({lesson['task']['prompt']['en'] for lesson in lessons}), 252)
+        self.assertEqual(sum(len(lesson['dialogue'][1::2]) for lesson in lessons), 1008)
+        self.assertEqual(len({l['phrase']['en'].lower() for l in lessons}), len(lessons))
+        self.assertEqual(len({d['en'].lower() for l in lessons for d in l['dialogue'][1::2]}), 1008)
+        self.assertEqual([f for unit in course['units'] for f in unit['focus']],
+                         [[w['en'] for w in l['words']] + [l['phrase']['en']] for l in lessons])
+        # Sanity check from the existing local dictionary. The separate research
+        # audit additionally accounts for inflections, frequency and spoken words.
+        core = {w['name'].lower() for w in read('dictionaries/ngsl.json')}
+        targets = [w['en'] for l in lessons for w in l['words']]
+        self.assertEqual(len(targets), 504)
+        self.assertGreaterEqual(len(set(targets)), 350)
+        self.assertGreaterEqual(sum(w in core for w in targets) / len(targets), .90)
+
+    def test_sections_order_only_affects_presentation(self):
+        sections = self.rows[0]['sections']
+        self.assertEqual([len(s['units']) for s in sections], [6] * 7)
+        self.assertEqual(sorted(courses.ordered_units(sections)), list(range(1, 43)))
+        self.assertEqual(sections[0]['units'][0], 13)
+        self.assertEqual(sections[-1]['units'][-1], 12)
+        for invalid in [[], [*sections, sections[0]], sections[1:], [{'title': 'bad'}]]:
+            with self.assertRaises(ValueError):
+                courses.ordered_units(invalid)
 
     def test_invalid_learner_lines_hints_and_transfer_tasks_fail_validation(self):
         data = read(self.rows[0]['units'][0]['body']['path'])
         for change in (lambda l: l.update(number=100), lambda l: l['dialogue'].pop(),
                        lambda l: l['dialogue'][1].pop('ja'), lambda l: l['task'].pop('cue'),
                        lambda l: l.update(phrase='not present here'),
+                       lambda l: l['phrase'].update(en='not present here'),
+                       lambda l: l['words'][0].pop('zh-CN'), lambda l: l['words'].pop(),
+                       lambda l: l['words'][1].update(en='roundabout'),
+                       lambda l: l['words'].__setitem__(0, l['words'][1]),
                        lambda l: l['task'].update(model=l['dialogue'][1]),
                        lambda l: l['task'].update(prompt=l['dialogue'][0])):
             invalid = copy.deepcopy(data)

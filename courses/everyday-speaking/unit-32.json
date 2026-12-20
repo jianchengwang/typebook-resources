@@ -1,0 +1,514 @@
+{
+  "unit": 32,
+  "title": {
+    "en": "Online orders and returns",
+    "zh-CN": "网购、取件与退换",
+    "ja": "ネット通販と商品の受け取り・返品"
+  },
+  "lessons": [
+    {
+      "number": 187,
+      "title": {
+        "en": "Reading the size chart",
+        "zh-CN": "看网购尺码表",
+        "ja": "サイズ表を読み解く"
+      },
+      "words": [
+        {
+          "en": "size",
+          "zh-CN": "尺码",
+          "ja": "サイズ"
+        },
+        {
+          "en": "measure",
+          "zh-CN": "测量",
+          "ja": "測る"
+        }
+      ],
+      "phrase": {
+        "en": "how do I measure",
+        "zh-CN": "我该怎样量",
+        "ja": "どう測ればいいですか"
+      },
+      "dialogue": [
+        {
+          "en": "Are you looking at the size chart for the jacket?",
+          "zh-CN": "您在看外套的尺码表吗？",
+          "ja": "ジャケットのサイズ表をご覧ですか？"
+        },
+        {
+          "en": "Yes. Is this the size of the jacket or my body?",
+          "zh-CN": "对，表里写的是衣服尺寸还是身体尺寸？",
+          "ja": "はい。これは服の寸法ですか、それとも体の寸法ですか？"
+        },
+        {
+          "en": "It's the jacket itself. Compare it with one you own.",
+          "zh-CN": "是衣服的。您可以跟自己的外套比一比。",
+          "ja": "服の寸法です。お手持ちのものと比べてください。"
+        },
+        {
+          "en": "How do I measure the width?",
+          "zh-CN": "宽度应该怎么量？",
+          "ja": "幅はどう測ればいいですか？"
+        },
+        {
+          "en": "Lay it flat and measure across the chest.",
+          "zh-CN": "把衣服平铺，横着量胸前的宽度。",
+          "ja": "平らに置いて胸の部分を横に測ります。"
+        },
+        {
+          "en": "Mine is fifty centimeters across. Which size is closest?",
+          "zh-CN": "我的平铺量出来是五十厘米。哪个码最接近？",
+          "ja": "手持ちのものは身幅50センチです。どのサイズが近いですか？"
+        },
+        {
+          "en": "The medium is fifty-one. The large is fifty-four.",
+          "zh-CN": "中码五十一，大码五十四。",
+          "ja": "Mは51、Lは54センチです。"
+        },
+        {
+          "en": "I'll choose the medium. A little extra room is fine.",
+          "zh-CN": "我选中码，宽一点没关系。",
+          "ja": "Mにします。少しゆとりがあっても大丈夫です。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Our medium shirt is fifty centimeters across and the large is fifty-three. What do you normally wear?",
+          "zh-CN": "我们衬衫中码宽五十厘米，大码五十三。您平常穿多大的？",
+          "ja": "シャツの身幅はMが50センチ、Lが53センチです。普段はどれくらいですか？"
+        },
+        "cue": {
+          "en": "Explain yours measures fifty-two and choose the slightly larger option.",
+          "zh-CN": "说明平常穿的宽五十二厘米，选略宽一点的尺码。",
+          "ja": "手持ちの服は52センチだと伝え、少し広めのほうを選びましょう。"
+        },
+        "model": {
+          "en": "My shirt measures fifty-two centimeters across. I'll take the large for a little extra room.",
+          "zh-CN": "我的衬衫宽五十二厘米。要大码吧，稍微宽松点。",
+          "ja": "手持ちは身幅52センチです。少しゆとりのあるLにします。"
+        }
+      }
+    },
+    {
+      "number": 188,
+      "title": {
+        "en": "Changing a delivery address",
+        "zh-CN": "发货前改收货地址",
+        "ja": "発送前に届け先を変更する"
+      },
+      "words": [
+        {
+          "en": "address",
+          "zh-CN": "地址",
+          "ja": "住所"
+        },
+        {
+          "en": "old",
+          "zh-CN": "旧的",
+          "ja": "以前の"
+        }
+      ],
+      "phrase": {
+        "en": "sent it out",
+        "zh-CN": "把它寄出了",
+        "ja": "発送した"
+      },
+      "dialogue": [
+        {
+          "en": "Thanks for contacting us. What's wrong with the order?",
+          "zh-CN": "您好，订单有什么问题？",
+          "ja": "お問い合わせありがとうございます。ご注文はどうされましたか？"
+        },
+        {
+          "en": "I used my old address. Have you sent it out yet?",
+          "zh-CN": "我填了旧地址，已经发货了吗？",
+          "ja": "以前の住所を入力しました。もう発送しましたか？"
+        },
+        {
+          "en": "It's packed but hasn't left the shop.",
+          "zh-CN": "已打包，还没出店。",
+          "ja": "梱包済みですが、まだ発送していません。"
+        },
+        {
+          "en": "Can I change the address in the app?",
+          "zh-CN": "我能在应用里改地址吗？",
+          "ja": "アプリで住所を変更できますか？"
+        },
+        {
+          "en": "Yes, open the order and select a different address.",
+          "zh-CN": "可以，打开这笔订单，选另一个地址。",
+          "ja": "はい、注文を開いて別の住所を選んでください。"
+        },
+        {
+          "en": "I've selected my new flat. Do I need to do anything else?",
+          "zh-CN": "我选了新家地址，还要做别的吗？",
+          "ja": "新しい家を選びました。他に何か必要ですか？"
+        },
+        {
+          "en": "Please check the phone number before you confirm.",
+          "zh-CN": "确认前请核对电话号码。",
+          "ja": "確定する前に電話番号をご確認ください。"
+        },
+        {
+          "en": "The number is right. I've saved the change.",
+          "zh-CN": "号码正确，修改已保存。",
+          "ja": "番号は合っています。変更を保存しました。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Your parcel left this morning. We can't edit the address now. Would you like the delivery company's number?",
+          "zh-CN": "包裹早上发了，现在改不了地址。需要快递公司的电话吗？",
+          "ja": "荷物は今朝発送したので、住所を変更できません。配送会社の電話番号は必要ですか？"
+        },
+        "cue": {
+          "en": "Accept the number and ask where to find the tracking number.",
+          "zh-CN": "接受电话号码，再问在哪儿看运单号。",
+          "ja": "電話番号を教えてもらい、追跡番号の確認場所を聞きましょう。"
+        },
+        "model": {
+          "en": "Yes, please. Where can I find the tracking number for this parcel?",
+          "zh-CN": "麻烦给我一下。这个包裹的运单号在哪儿看？",
+          "ja": "お願いします。この荷物の追跡番号はどこで分かりますか？"
+        }
+      }
+    },
+    {
+      "number": 189,
+      "title": {
+        "en": "A locker door that won't open",
+        "zh-CN": "快递柜打不开",
+        "ja": "宅配ロッカーが開かない"
+      },
+      "words": [
+        {
+          "en": "open",
+          "zh-CN": "打开",
+          "ja": "開く"
+        },
+        {
+          "en": "correct",
+          "zh-CN": "正确的",
+          "ja": "正しい"
+        }
+      ],
+      "phrase": {
+        "en": "nothing happens",
+        "zh-CN": "没有反应",
+        "ja": "何も起きない"
+      },
+      "dialogue": [
+        {
+          "en": "Are you standing at the parcel locker now?",
+          "zh-CN": "您现在就在快递柜旁吗？",
+          "ja": "今、宅配ロッカーの前にいますか？"
+        },
+        {
+          "en": "Yes. I enter the code, but nothing happens.",
+          "zh-CN": "是的，输入取件码后没反应。",
+          "ja": "はい。番号を入れても何も起きません。"
+        },
+        {
+          "en": "Does the screen show a door number?",
+          "zh-CN": "屏幕上有柜门号吗？",
+          "ja": "画面に扉の番号が出ますか？"
+        },
+        {
+          "en": "It says twelve, but that door won't open.",
+          "zh-CN": "显示十二号，可那个门打不开。",
+          "ja": "12と表示されますが、扉が開きません。"
+        },
+        {
+          "en": "Are you at the locker by the gym or the one by the gate?",
+          "zh-CN": "您在健身房旁边还是大门旁边的柜子？",
+          "ja": "ジムの横と門の横、どちらのロッカーですか？"
+        },
+        {
+          "en": "By the gate. Is that the correct one?",
+          "zh-CN": "大门旁。是这个吗？",
+          "ja": "門の横です。ここで合っていますか？"
+        },
+        {
+          "en": "Yes. I'll try opening the door from here.",
+          "zh-CN": "对，我试试从这边开门。",
+          "ja": "はい。こちらから扉を開けてみます。"
+        },
+        {
+          "en": "It's open now. I've got my parcel, thanks.",
+          "zh-CN": "开了。我拿到包裹了，谢谢。",
+          "ja": "開きました。受け取れました。ありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The system says the door is open. Did you get your parcel?",
+          "zh-CN": "系统显示柜门开了，您拿到包裹了吗？",
+          "ja": "システムでは扉が開いています。荷物は受け取れましたか？"
+        },
+        "cue": {
+          "en": "Say door twelve opened but the locker was empty. Ask for a check.",
+          "zh-CN": "说明十二号门开了但里面是空的，请帮忙核查。",
+          "ja": "12番の扉は開いたものの中が空だったと伝え、確認を頼みましょう。"
+        },
+        "model": {
+          "en": "Door twelve opened, but the locker was empty. Could you check where my parcel is?",
+          "zh-CN": "十二号门开了，可里面是空的。能帮我查一下包裹在哪儿吗？",
+          "ja": "12番は開きましたが、中は空でした。荷物がどこにあるか確認してもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 190,
+      "title": {
+        "en": "A different color from the order",
+        "zh-CN": "实物颜色和订单不符",
+        "ja": "注文と違う色が届いた"
+      },
+      "words": [
+        {
+          "en": "wrong",
+          "zh-CN": "不对的",
+          "ja": "間違った"
+        },
+        {
+          "en": "send",
+          "zh-CN": "寄送",
+          "ja": "送る"
+        }
+      ],
+      "phrase": {
+        "en": "the wrong color",
+        "zh-CN": "不对的颜色",
+        "ja": "違う色"
+      },
+      "dialogue": [
+        {
+          "en": "Is there anything wrong with the shoes themselves?",
+          "zh-CN": "鞋子本身有问题吗？",
+          "ja": "靴そのものに問題がありますか？"
+        },
+        {
+          "en": "They fit, but I received the wrong color.",
+          "zh-CN": "大小合适，不过发错颜色了。",
+          "ja": "サイズは合いますが、違う色が届きました。"
+        },
+        {
+          "en": "Which color did you select?",
+          "zh-CN": "您选了什么颜色？",
+          "ja": "どの色を選びましたか？"
+        },
+        {
+          "en": "I chose dark brown. These are black.",
+          "zh-CN": "我选的深棕色，收到的是黑色。",
+          "ja": "濃い茶色を選びました。届いたのは黒です。"
+        },
+        {
+          "en": "Could you send a picture of the label on the box?",
+          "zh-CN": "可以发一张鞋盒标签的照片吗？",
+          "ja": "箱のラベルの写真を送っていただけますか？"
+        },
+        {
+          "en": "Sure. Can you send the brown pair in the same size?",
+          "zh-CN": "好。可以换寄一双同码的棕色吗？",
+          "ja": "はい。同じサイズの茶色を送ってもらえますか？"
+        },
+        {
+          "en": "We have one pair left. I'll hold it for you.",
+          "zh-CN": "还剩一双，我给您留着。",
+          "ja": "あと一足あるので取り置きします。"
+        },
+        {
+          "en": "Thanks. How do I send the black pair back?",
+          "zh-CN": "谢谢，黑色的怎么寄回去？",
+          "ja": "ありがとう。黒いほうはどう返送すればいいですか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We don't have brown in your size anymore. Would you like to keep the black ones at a discount?",
+          "zh-CN": "您穿的棕色没货了，打折留下黑色这双可以吗？",
+          "ja": "お客様のサイズの茶色は品切れです。黒を割引価格でお手元に残しますか？"
+        },
+        "cue": {
+          "en": "Politely decline the discount and ask how to get a full refund.",
+          "zh-CN": "婉拒折扣，问如何办理全额退款。",
+          "ja": "割引の提案を丁寧に断り、全額返金の手続きを聞きましょう。"
+        },
+        "model": {
+          "en": "Thanks, but I'd rather return them. How do I get a full refund?",
+          "zh-CN": "谢谢，但我还是想退货。怎么申请全额退款？",
+          "ja": "ありがとう。でも返品したいです。全額返金の手続きはどうしますか？"
+        }
+      }
+    },
+    {
+      "number": 191,
+      "title": {
+        "en": "A courier pickup from home",
+        "zh-CN": "预约上门取退件",
+        "ja": "返品の集荷を依頼する"
+      },
+      "words": [
+        {
+          "en": "collect",
+          "zh-CN": "上门取件",
+          "ja": "集荷する"
+        },
+        {
+          "en": "between",
+          "zh-CN": "在……之间",
+          "ja": "〜の間に"
+        }
+      ],
+      "phrase": {
+        "en": "pick it up",
+        "zh-CN": "上门取走",
+        "ja": "引き取りに来る"
+      },
+      "dialogue": [
+        {
+          "en": "I can collect your return this afternoon. Will you be home?",
+          "zh-CN": "今天下午可以上门取退件，您在家吗？",
+          "ja": "今日の午後に返品の集荷ができます。ご在宅ですか？"
+        },
+        {
+          "en": "Only after three. Can you pick it up between three and five?",
+          "zh-CN": "三点后才在。能在三点到五点之间来取吗？",
+          "ja": "3時以降なら。3時から5時の間に来てもらえますか？"
+        },
+        {
+          "en": "I can come at four. Is it packed?",
+          "zh-CN": "四点可以，打包好了吗？",
+          "ja": "4時に行けます。梱包はお済みですか？"
+        },
+        {
+          "en": "Yes. Do I need to print a label?",
+          "zh-CN": "好了，要自己打印面单吗？",
+          "ja": "はい。伝票を印刷する必要はありますか？"
+        },
+        {
+          "en": "No, I'll bring one. How many boxes should I collect?",
+          "zh-CN": "不用，我带过来。要取几个箱子？",
+          "ja": "いいえ、持参します。箱はいくつですか？"
+        },
+        {
+          "en": "One small box. Please call me when you arrive.",
+          "zh-CN": "一个小箱子。到了请打电话给我。",
+          "ja": "小さな箱が一つです。着いたら電話してください。"
+        },
+        {
+          "en": "Is the address still Building Five, flat six oh two?",
+          "zh-CN": "地址还是五号楼六零二吗？",
+          "ja": "住所は5号棟602号室でよろしいですか？"
+        },
+        {
+          "en": "That's right. Use the lift on the left.",
+          "zh-CN": "对，请坐左边的电梯。",
+          "ja": "はい。左側のエレベーターを使ってください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I won't reach you until six. Is there another time I can collect the return?",
+          "zh-CN": "我六点才能到您那儿。可以换个时间取件吗？",
+          "ja": "着くのは6時になりそうです。別の時間に集荷できますか？"
+        },
+        "cue": {
+          "en": "Say you leave at five and offer a two-hour window tomorrow morning.",
+          "zh-CN": "说明五点就出门，给出明早两小时的取件时段。",
+          "ja": "5時に出かけると伝え、明朝の2時間の枠を提案しましょう。"
+        },
+        "model": {
+          "en": "I leave at five. Could you pick it up tomorrow between nine and eleven instead?",
+          "zh-CN": "我五点出门。能改成明天早上九点到十一点来取吗？",
+          "ja": "5時に出ます。代わりに明日の朝9時から11時の間に来てもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 192,
+      "title": {
+        "en": "Following up on a return",
+        "zh-CN": "退件签收后跟进退款",
+        "ja": "返送後の返金状況を確認する"
+      },
+      "words": [
+        {
+          "en": "received",
+          "zh-CN": "已收到",
+          "ja": "受け取った"
+        },
+        {
+          "en": "account",
+          "zh-CN": "账户",
+          "ja": "口座"
+        }
+      ],
+      "phrase": {
+        "en": "according to",
+        "zh-CN": "根据",
+        "ja": "〜によると"
+      },
+      "dialogue": [
+        {
+          "en": "What would you like to check about your return?",
+          "zh-CN": "退货方面您想查什么？",
+          "ja": "返品について何を確認しますか？"
+        },
+        {
+          "en": "According to the tracking page, you received my parcel on Monday.",
+          "zh-CN": "物流页显示，你们周一就签收了。",
+          "ja": "追跡ページによると、月曜日にそちらに届いています。"
+        },
+        {
+          "en": "Yes, it passed our check yesterday.",
+          "zh-CN": "对，昨天验货通过了。",
+          "ja": "はい、昨日確認が完了しました。"
+        },
+        {
+          "en": "When will the money reach my account?",
+          "zh-CN": "款项什么时候能退到我的账户？",
+          "ja": "返金が口座に反映されるのはいつですか？"
+        },
+        {
+          "en": "The refund was sent this morning. It may take two working days.",
+          "zh-CN": "今天早上已退款，可能要两个工作日。",
+          "ja": "今朝返金処理をしました。2営業日かかる場合があります。"
+        },
+        {
+          "en": "Does that include the delivery fee?",
+          "zh-CN": "运费也退了吗？",
+          "ja": "送料も含まれていますか？"
+        },
+        {
+          "en": "No, that's a separate refund. I'll check it now.",
+          "zh-CN": "不包括，运费另外退。我现在查一下。",
+          "ja": "いいえ、送料は別の返金です。今確認します。"
+        },
+        {
+          "en": "Could you send me the amount and date for each refund?",
+          "zh-CN": "能把两笔退款各自的金额和日期发我吗？",
+          "ja": "それぞれの返金額と日付を送っていただけますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "According to our records, the whole refund is complete. What seems to be missing?",
+          "zh-CN": "记录显示已全部退款。您少收到哪一部分？",
+          "ja": "記録では返金はすべて完了しています。どの分が不足していますか？"
+        },
+        "cue": {
+          "en": "Confirm receipt of eighty yuan for the shoes, mention the missing ten-yuan fee and ask for the payment date.",
+          "zh-CN": "确认鞋款八十元已收，说明还差十元运费，询问退款日期。",
+          "ja": "靴代80元は受取済みで、送料10元が未着だと伝え、返金日を聞きましょう。"
+        },
+        "model": {
+          "en": "I received eighty yuan for the shoes, but not the ten-yuan delivery fee. When was that sent?",
+          "zh-CN": "鞋款八十元收到了，十元运费还没到。那笔是什么时候退的？",
+          "ja": "靴代80元は受け取りましたが、送料10元はまだです。いつ返金されましたか？"
+        }
+      }
+    }
+  ]
+}

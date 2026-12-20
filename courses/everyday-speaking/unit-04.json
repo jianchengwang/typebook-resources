@@ -13,7 +13,11 @@
         "zh-CN": "在超市找商品",
         "ja": "売り場を尋ねる"
       },
-      "phrase": "looking for",
+      "phrase": {
+        "en": "looking for",
+        "zh-CN": "在找",
+        "ja": "〜を探している"
+      },
       "dialogue": [
         {
           "en": "Can I help you find anything?",
@@ -72,7 +76,19 @@
           "zh-CN": "我还在找电池。它们在哪个通道？",
           "ja": "まだ電池を探しています。何番通路ですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "sell",
+          "zh-CN": "卖",
+          "ja": "売る"
+        },
+        {
+          "en": "fresh",
+          "zh-CN": "新鲜的",
+          "ja": "新鮮な"
+        }
+      ]
     },
     {
       "number": 20,
@@ -81,7 +97,11 @@
         "zh-CN": "试穿与挑尺码",
         "ja": "試着とサイズ選び"
       },
-      "phrase": "try this on",
+      "phrase": {
+        "en": "try this on",
+        "zh-CN": "试穿这件",
+        "ja": "これを試着する"
+      },
       "dialogue": [
         {
           "en": "That's our new raincoat.",
@@ -140,7 +160,19 @@
           "zh-CN": "有点紧。我能试试大一号吗？",
           "ja": "少しきついです。一つ大きいサイズを試せますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "try",
+          "zh-CN": "尝试",
+          "ja": "試す"
+        },
+        {
+          "en": "short",
+          "zh-CN": "短的",
+          "ja": "短い"
+        }
+      ]
     },
     {
       "number": 21,
@@ -149,7 +181,11 @@
         "zh-CN": "比较商品",
         "ja": "二つの商品を比べる"
       },
-      "phrase": "the difference between",
+      "phrase": {
+        "en": "the difference between",
+        "zh-CN": "……之间的区别",
+        "ja": "〜の違い"
+      },
       "dialogue": [
         {
           "en": "Both of these bags are on sale.",
@@ -208,7 +244,19 @@
           "zh-CN": "这两款有什么区别？哪个更便宜？",
           "ja": "二つの違いは何ですか？どちらが安いですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "difference",
+          "zh-CN": "区别",
+          "ja": "違い"
+        },
+        {
+          "en": "fit",
+          "zh-CN": "装得下",
+          "ja": "収まる"
+        }
+      ]
     },
     {
       "number": 22,
@@ -217,7 +265,11 @@
         "zh-CN": "收银台结账",
         "ja": "レジで支払う"
       },
-      "phrase": "was marked",
+      "phrase": {
+        "en": "was marked",
+        "zh-CN": "标价是",
+        "ja": "〜と値札に書いてあった"
+      },
       "dialogue": [
         {
           "en": "Your total is thirty-two dollars.",
@@ -276,7 +328,19 @@
           "zh-CN": "标价是九美元。可以帮我核对一下吗？",
           "ja": "九ドルと表示されていました。価格を確認してもらえますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "below",
+          "zh-CN": "在……下面",
+          "ja": "〜の下に"
+        },
+        {
+          "en": "own",
+          "zh-CN": "自己的东西",
+          "ja": "自分のもの"
+        }
+      ]
     },
     {
       "number": 23,
@@ -285,7 +349,11 @@
         "zh-CN": "换一件商品",
         "ja": "商品を交換する"
       },
-      "phrase": "exchange this",
+      "phrase": {
+        "en": "exchange this",
+        "zh-CN": "换这件商品",
+        "ja": "これを交換する"
+      },
       "dialogue": [
         {
           "en": "What can I do for you?",
@@ -344,7 +412,19 @@
           "zh-CN": "能把这件衬衫换成同码白色的吗？",
           "ja": "このシャツを同じサイズの白と交換できますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "exchange",
+          "zh-CN": "更换",
+          "ja": "交換する"
+        },
+        {
+          "en": "decide",
+          "zh-CN": "决定",
+          "ja": "決める"
+        }
+      ]
     },
     {
       "number": 24,
@@ -353,7 +433,11 @@
         "zh-CN": "退掉有问题的商品",
         "ja": "不具合のある商品を返品する"
       },
-      "phrase": "a refund",
+      "phrase": {
+        "en": "a refund",
+        "zh-CN": "一笔退款",
+        "ja": "返金"
+      },
       "dialogue": [
         {
           "en": "Hello. How can I help today?",
@@ -412,7 +496,19 @@
           "zh-CN": "不用了，谢谢。它漏水，我更想退款。",
           "ja": "いいえ、水が漏れるので返金をお願いします。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "yesterday",
+          "zh-CN": "昨天",
+          "ja": "昨日"
+        },
+        {
+          "en": "show",
+          "zh-CN": "给……看",
+          "ja": "見せる"
+        }
+      ]
     }
   ]
 }

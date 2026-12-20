@@ -13,7 +13,11 @@
         "zh-CN": "在街头问路",
         "ja": "道を尋ねる"
       },
-      "phrase": "get to",
+      "phrase": {
+        "en": "get to",
+        "zh-CN": "到达、前往",
+        "ja": "〜に行く"
+      },
       "dialogue": [
         {
           "en": "Do you need directions?",
@@ -72,7 +76,19 @@
           "zh-CN": "其实我想去车站，怎么走？走路能到吗？",
           "ja": "実は駅に行きたいんです。どう行けばいいですか？歩けますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "turn",
+          "zh-CN": "转弯",
+          "ja": "曲がる"
+        },
+        {
+          "en": "left",
+          "zh-CN": "左边",
+          "ja": "左"
+        }
+      ]
     },
     {
       "number": 26,
@@ -81,7 +97,11 @@
         "zh-CN": "确认公交线路",
         "ja": "バスの行き先を確かめる"
       },
-      "phrase": "go to",
+      "phrase": {
+        "en": "go to",
+        "zh-CN": "开往、前往",
+        "ja": "〜へ行く"
+      },
       "dialogue": [
         {
           "en": "Are you waiting for the number ten?",
@@ -140,7 +160,19 @@
           "zh-CN": "八路车到图书馆吗？我在哪儿坐？",
           "ja": "八番は図書館に行きますか？どこで乗れますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "wrong",
+          "zh-CN": "错误的",
+          "ja": "間違った"
+        },
+        {
+          "en": "cross",
+          "zh-CN": "穿过",
+          "ja": "渡る"
+        }
+      ]
     },
     {
       "number": 27,
@@ -149,7 +181,11 @@
         "zh-CN": "买火车票",
         "ja": "列車の切符を買う"
       },
-      "phrase": "one-way ticket",
+      "phrase": {
+        "en": "one-way ticket",
+        "zh-CN": "单程票",
+        "ja": "片道切符"
+      },
       "dialogue": [
         {
           "en": "Where would you like to go?",
@@ -208,7 +244,19 @@
           "zh-CN": "请给我两张去约克的单程票。几点发车？",
           "ja": "ヨークまで片道二枚お願いします。何時発ですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "ticket",
+          "zh-CN": "车票",
+          "ja": "切符"
+        },
+        {
+          "en": "change",
+          "zh-CN": "换乘",
+          "ja": "乗り換える"
+        }
+      ]
     },
     {
       "number": 28,
@@ -217,7 +265,11 @@
         "zh-CN": "换乘地铁",
         "ja": "地下鉄を乗り換える"
       },
-      "phrase": "get off at",
+      "phrase": {
+        "en": "get off at",
+        "zh-CN": "在……下车",
+        "ja": "〜で降りる"
+      },
       "dialogue": [
         {
           "en": "Where are you trying to get to?",
@@ -276,7 +328,19 @@
           "zh-CN": "我该坐哪个方向？去动物园在哪站下车？",
           "ja": "どちら方面ですか？動物園へはどこで降りますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "stop",
+          "zh-CN": "车站",
+          "ja": "停留所"
+        },
+        {
+          "en": "direction",
+          "zh-CN": "方向",
+          "ja": "方向"
+        }
+      ]
     },
     {
       "number": 29,
@@ -285,7 +349,11 @@
         "zh-CN": "和司机确认上车地点",
         "ja": "運転手と待ち合わせる"
       },
-      "phrase": "standing outside",
+      "phrase": {
+        "en": "standing outside",
+        "zh-CN": "站在……外面",
+        "ja": "〜の外に立っている"
+      },
       "dialogue": [
         {
           "en": "Hi, I'm here to pick you up. Where are you?",
@@ -344,7 +412,19 @@
           "zh-CN": "我站在酒店对面的咖啡馆外。",
           "ja": "ホテルの向かいのカフェの外に立っています。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "entrance",
+          "zh-CN": "入口",
+          "ja": "入口"
+        },
+        {
+          "en": "beside",
+          "zh-CN": "在……旁边",
+          "ja": "〜のそばに"
+        }
+      ]
     },
     {
       "number": 30,
@@ -353,7 +433,11 @@
         "zh-CN": "遇到列车晚点",
         "ja": "列車が遅れたら"
       },
-      "phrase": "in time for",
+      "phrase": {
+        "en": "in time for",
+        "zh-CN": "来得及赶上",
+        "ja": "〜に間に合って"
+      },
       "dialogue": [
         {
           "en": "The next train is running twenty minutes late.",
@@ -412,7 +496,19 @@
           "zh-CN": "我九点有个会。有没有更快的办法到那儿？",
           "ja": "九時に会議があります。もっと早く着く方法はありますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "train",
+          "zh-CN": "火车",
+          "ja": "列車"
+        },
+        {
+          "en": "connection",
+          "zh-CN": "接续的车次",
+          "ja": "乗り継ぎ"
+        }
+      ]
     }
   ]
 }

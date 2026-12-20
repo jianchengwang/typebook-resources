@@ -1,0 +1,514 @@
+{
+  "unit": 37,
+  "title": {
+    "en": "Everyday services near home",
+    "zh-CN": "家门口的便民服务",
+    "ja": "近所で用事を済ませる"
+  },
+  "lessons": [
+    {
+      "number": 217,
+      "title": {
+        "en": "Just a trim at the barber's",
+        "zh-CN": "理发只修短一点",
+        "ja": "髪を少しだけ整える"
+      },
+      "words": [
+        {
+          "en": "top",
+          "zh-CN": "顶部",
+          "ja": "上の部分"
+        },
+        {
+          "en": "sides",
+          "zh-CN": "两侧",
+          "ja": "両側"
+        }
+      ],
+      "phrase": {
+        "en": "a little off",
+        "zh-CN": "剪掉一点",
+        "ja": "少し切って"
+      },
+      "dialogue": [
+        {
+          "en": "What sort of haircut would you like today?",
+          "zh-CN": "今天想剪个什么发型？",
+          "ja": "今日はどんな髪型にしますか？"
+        },
+        {
+          "en": "Just a little off the sides, please.",
+          "zh-CN": "两边稍微剪短一点就行。",
+          "ja": "横を少しだけ切ってください。"
+        },
+        {
+          "en": "Shall I cut the top as well?",
+          "zh-CN": "头顶也剪短吗？",
+          "ja": "上も切りますか？"
+        },
+        {
+          "en": "I'd like to keep the top as it is.",
+          "zh-CN": "头顶想留原来的长度。",
+          "ja": "上は今の長さのままでお願いします。"
+        },
+        {
+          "en": "How short do you want it around the ears?",
+          "zh-CN": "耳朵周围剪多短？",
+          "ja": "耳の周りはどのくらい切りますか？"
+        },
+        {
+          "en": "Short enough to show my ears.",
+          "zh-CN": "露出耳朵就好。",
+          "ja": "耳が出るくらいで。"
+        },
+        {
+          "en": "I'll show you the back in the mirror. How's that?",
+          "zh-CN": "我拿镜子给你看后面。这样行吗？",
+          "ja": "鏡で後ろをお見せしますね。いかがですか？"
+        },
+        {
+          "en": "The back looks good. Could you even out the two sides?",
+          "zh-CN": "后面挺好。两边能再修齐一些吗？",
+          "ja": "後ろはいいです。左右をもう少しそろえてもらえますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Shall I cut it the same way as last time, very short all over?",
+          "zh-CN": "还跟上次一样，全部剪很短吗？",
+          "ja": "前回と同じように全体を短くしますか？"
+        },
+        "cue": {
+          "en": "Ask to leave more length on top and trim only around the ears.",
+          "zh-CN": "头顶多留一点，只修耳朵周围。",
+          "ja": "上は長めに残し、耳の周りだけ整えてもらいましょう。"
+        },
+        "model": {
+          "en": "Please leave it longer on top this time. Just a little off around the ears.",
+          "zh-CN": "这次头顶留长些，耳朵周围稍微修一下就好。",
+          "ja": "今回は上を長めに残して、耳の周りを少しだけ切ってください。"
+        }
+      }
+    },
+    {
+      "number": 218,
+      "title": {
+        "en": "A spare key for home",
+        "zh-CN": "给家里多配把钥匙",
+        "ja": "家の合鍵を作る"
+      },
+      "words": [
+        {
+          "en": "key",
+          "zh-CN": "钥匙",
+          "ja": "鍵"
+        },
+        {
+          "en": "extra",
+          "zh-CN": "额外的",
+          "ja": "追加の"
+        }
+      ],
+      "phrase": {
+        "en": "make a copy of",
+        "zh-CN": "复制、配一把",
+        "ja": "複製を作る"
+      },
+      "dialogue": [
+        {
+          "en": "Which key do you need copied?",
+          "zh-CN": "您要配哪把钥匙？",
+          "ja": "どの鍵の合鍵を作りますか？"
+        },
+        {
+          "en": "Could you make a copy of this small key?",
+          "zh-CN": "能配一把这把小钥匙吗？",
+          "ja": "この小さい鍵の合鍵を作ってもらえますか？"
+        },
+        {
+          "en": "The one with the blue cover?",
+          "zh-CN": "带蓝色套子的那把？",
+          "ja": "青いカバーがついたものですか？"
+        },
+        {
+          "en": "Yes. I need an extra one for my mum.",
+          "zh-CN": "对，给我妈多配一把。",
+          "ja": "はい。母の分をもう一本作りたいんです。"
+        },
+        {
+          "en": "It takes about ten minutes. Would you like a cover on the new one?",
+          "zh-CN": "大约十分钟。新钥匙也要套子吗？",
+          "ja": "10分ほどです。新しい鍵にもカバーをつけますか？"
+        },
+        {
+          "en": "A different color, please, so we can tell them apart.",
+          "zh-CN": "要个不同颜色的吧，方便区分。",
+          "ja": "区別できるように違う色でお願いします。"
+        },
+        {
+          "en": "I have red or green.",
+          "zh-CN": "有红色和绿色。",
+          "ja": "赤と緑があります。"
+        },
+        {
+          "en": "Green would be great. I'll wait here.",
+          "zh-CN": "绿色就好，我在这儿等。",
+          "ja": "緑でお願いします。ここで待ちます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I made one key with a green cover. Did you want another one as well?",
+          "zh-CN": "已经配好一把绿色套的了。您还要一把吗？",
+          "ja": "緑のカバーで一本作りました。もう一本要りますか？"
+        },
+        "cue": {
+          "en": "Ask for a second copy in red and check the price for both.",
+          "zh-CN": "再配一把红色的，问两把一共多少钱。",
+          "ja": "赤でもう一本頼み、2本の合計金額を確認しましょう。"
+        },
+        "model": {
+          "en": "Yes, one more with a red cover. How much for both keys?",
+          "zh-CN": "对，再配把红色套的。两把一共多少钱？",
+          "ja": "はい、赤いカバーでもう一本。2本でいくらですか？"
+        }
+      }
+    },
+    {
+      "number": 219,
+      "title": {
+        "en": "Printing an application at a copy shop",
+        "zh-CN": "打印店双面打印材料",
+        "ja": "印刷店で書類を両面印刷する"
+      },
+      "words": [
+        {
+          "en": "print",
+          "zh-CN": "打印",
+          "ja": "印刷する"
+        },
+        {
+          "en": "page",
+          "zh-CN": "页",
+          "ja": "ページ"
+        }
+      ],
+      "phrase": {
+        "en": "on both sides",
+        "zh-CN": "在正反两面",
+        "ja": "両面に"
+      },
+      "dialogue": [
+        {
+          "en": "How many copies of this form do you need?",
+          "zh-CN": "这份表格需要打几份？",
+          "ja": "この用紙は何部必要ですか？"
+        },
+        {
+          "en": "Two, please. Can you print on both sides?",
+          "zh-CN": "两份，能双面打印吗？",
+          "ja": "2部お願いします。両面印刷にできますか？"
+        },
+        {
+          "en": "Yes. All eight pages in color?",
+          "zh-CN": "可以，八页都打彩色吗？",
+          "ja": "はい。8ページ全部をカラーにしますか？"
+        },
+        {
+          "en": "Only the first page needs color.",
+          "zh-CN": "只有第一页需要彩色。",
+          "ja": "カラーは最初のページだけでいいです。"
+        },
+        {
+          "en": "Would you like the first page on its own sheet?",
+          "zh-CN": "首页要单独用一张纸吗？",
+          "ja": "最初のページは別の紙にしますか？"
+        },
+        {
+          "en": "No, the second page can go on the back.",
+          "zh-CN": "不用，第二页可以打在背面。",
+          "ja": "いいえ、裏に2ページ目を印刷してください。"
+        },
+        {
+          "en": "Shall I put the two sets together?",
+          "zh-CN": "两份装订在一起吗？",
+          "ja": "2部まとめて綴じますか？"
+        },
+        {
+          "en": "Please keep them separate. They're for different people.",
+          "zh-CN": "请分开装订，是给两个人的。",
+          "ja": "別々に綴じてください。別の人に渡すので。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The school now wants three copies with nothing printed on the back. Is color still needed?",
+          "zh-CN": "学校现在要三份单面打印的材料。还要彩色吗？",
+          "ja": "学校から片面で3部と言われました。カラーはまだ必要ですか？"
+        },
+        "cue": {
+          "en": "Order three single-sided copies with only the first page in color.",
+          "zh-CN": "确认三份单面，只有首页彩印。",
+          "ja": "3部を片面で、最初のページだけカラーで頼みましょう。"
+        },
+        "model": {
+          "en": "Please print three copies on one side only, with just the first page in color.",
+          "zh-CN": "请单面打三份，只有第一页用彩色。",
+          "ja": "片面で3部、1ページ目だけカラーでお願いします。"
+        }
+      }
+    },
+    {
+      "number": 220,
+      "title": {
+        "en": "A phone repair quote",
+        "zh-CN": "问手机维修报价",
+        "ja": "スマホ修理の見積もりを聞く"
+      },
+      "words": [
+        {
+          "en": "screen",
+          "zh-CN": "屏幕",
+          "ja": "画面"
+        },
+        {
+          "en": "price",
+          "zh-CN": "费用",
+          "ja": "料金"
+        }
+      ],
+      "phrase": {
+        "en": "how soon can",
+        "zh-CN": "最快多久能",
+        "ja": "最短でいつ〜できますか"
+      },
+      "dialogue": [
+        {
+          "en": "What happened to your phone?",
+          "zh-CN": "手机怎么了？",
+          "ja": "スマホはどうされましたか？"
+        },
+        {
+          "en": "I dropped it this morning. The screen is cracked.",
+          "zh-CN": "早上掉地上了，屏幕裂了。",
+          "ja": "今朝落として画面が割れました。"
+        },
+        {
+          "en": "Does the screen still respond when you touch it?",
+          "zh-CN": "现在点屏幕还有反应吗？",
+          "ja": "画面を触るとまだ反応しますか？"
+        },
+        {
+          "en": "Only at the top. How soon can you fix it?",
+          "zh-CN": "只有上半部分有反应。最快多久能修好？",
+          "ja": "上のほうだけです。最短でいつ直せますか？"
+        },
+        {
+          "en": "I have the part here. It should take about two hours.",
+          "zh-CN": "配件有现货，大约两小时。",
+          "ja": "部品があるので、2時間ほどです。"
+        },
+        {
+          "en": "What's the price, including the work?",
+          "zh-CN": "加上人工一共多少钱？",
+          "ja": "作業料込みでいくらですか？"
+        },
+        {
+          "en": "Four hundred yuan. I can test it in front of you afterwards.",
+          "zh-CN": "四百元。修好后可以当面测试。",
+          "ja": "400元です。修理後に目の前で動作を確認できます。"
+        },
+        {
+          "en": "Thanks. Could you write that price on the repair slip?",
+          "zh-CN": "谢谢，能把价格写在维修单上吗？",
+          "ja": "ありがとう。その金額を修理票に書いてもらえますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We have to order the screen after all. Can you leave the phone overnight?",
+          "zh-CN": "屏幕还是得订货。您能把手机留在店里过夜吗？",
+          "ja": "やはり画面の部品は取り寄せです。一晩預けられますか？"
+        },
+        "cue": {
+          "en": "Say you need the phone tonight and offer to return when the part arrives.",
+          "zh-CN": "说明今晚要用手机，提出配件到了再来。",
+          "ja": "今夜はスマホが必要なので、部品が届いたらまた来ると提案しましょう。"
+        },
+        "model": {
+          "en": "I need my phone tonight. Could you call me when the part arrives so I can bring it back?",
+          "zh-CN": "我今晚要用手机。配件到了来个电话，我再拿过来行吗？",
+          "ja": "今夜は必要なんです。部品が届いたら電話をいただいて、改めて持ってきてもいいですか？"
+        }
+      }
+    },
+    {
+      "number": 221,
+      "title": {
+        "en": "Refilling a water dispenser",
+        "zh-CN": "预约送桶装水",
+        "ja": "ウォーターサーバーの水を注文する"
+      },
+      "words": [
+        {
+          "en": "empty",
+          "zh-CN": "空的",
+          "ja": "空の"
+        },
+        {
+          "en": "full",
+          "zh-CN": "装满的",
+          "ja": "満杯の"
+        }
+      ],
+      "phrase": {
+        "en": "in exchange for",
+        "zh-CN": "用来交换",
+        "ja": "〜と引き換えに"
+      },
+      "dialogue": [
+        {
+          "en": "How many bottles of water do you need delivered?",
+          "zh-CN": "您需要送几桶水？",
+          "ja": "お水の配達は何本ですか？"
+        },
+        {
+          "en": "Two large ones for our water dispenser, please.",
+          "zh-CN": "两大桶，饮水机用的。",
+          "ja": "ウォーターサーバー用の大きいものを2本お願いします。"
+        },
+        {
+          "en": "How many empty bottles do you have?",
+          "zh-CN": "您家有几个空桶？",
+          "ja": "空のボトルは何本ありますか？"
+        },
+        {
+          "en": "I have one empty bottle in exchange for a full one.",
+          "zh-CN": "有一个空桶能换一桶满的。",
+          "ja": "満タンのものと交換できる空ボトルは1本あります。"
+        },
+        {
+          "en": "Then there's a deposit on the second bottle.",
+          "zh-CN": "那第二个桶要收押金。",
+          "ja": "では2本目は保証金がかかります。"
+        },
+        {
+          "en": "Can I return both bottles next time?",
+          "zh-CN": "我下次能把两个空桶都还给你们吗？",
+          "ja": "次回に2本とも返せますか？"
+        },
+        {
+          "en": "Yes, just keep the deposit slip.",
+          "zh-CN": "能，留好押金单就行。",
+          "ja": "はい、預かり証を保管してください。"
+        },
+        {
+          "en": "All right. Please come between six and seven tonight.",
+          "zh-CN": "好，麻烦今晚六点到七点送来。",
+          "ja": "分かりました。今夜6時から7時の間にお願いします。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Our driver is at your building with three full bottles. How many did you order and how many empties are there?",
+          "zh-CN": "司机带了三桶水到楼下。您订了几桶，有几个空桶？",
+          "ja": "配達員が3本持って着きました。注文は何本で、空ボトルは何本ありますか？"
+        },
+        "cue": {
+          "en": "Correct the delivery to two bottles, report one empty and request a deposit slip.",
+          "zh-CN": "纠正为两桶，说明一个空桶，索要押金单。",
+          "ja": "注文は2本で、空ボトルは1本だと伝え、預かり証を頼みましょう。"
+        },
+        "model": {
+          "en": "I only ordered two bottles. I have one empty one. Please give me a slip for the extra deposit.",
+          "zh-CN": "我只订了两桶，有一个空桶。多收的押金请给我开张单子。",
+          "ja": "注文は2本だけで、空きは1本です。追加の保証金の預かり証をください。"
+        }
+      }
+    },
+    {
+      "number": 222,
+      "title": {
+        "en": "Fitting three errands into lunch",
+        "zh-CN": "午休一趟办三件事",
+        "ja": "昼休みに三つの用事を済ませる"
+      },
+      "words": [
+        {
+          "en": "close",
+          "zh-CN": "关门",
+          "ja": "閉店する"
+        },
+        {
+          "en": "first",
+          "zh-CN": "先",
+          "ja": "最初に"
+        }
+      ],
+      "phrase": {
+        "en": "on the way back",
+        "zh-CN": "回来的路上",
+        "ja": "帰り道に"
+      },
+      "dialogue": [
+        {
+          "en": "We've got an hour for lunch. What's on your list?",
+          "zh-CN": "午休有一小时。你要办哪些事？",
+          "ja": "昼休みは1時間だね。何をするの？"
+        },
+        {
+          "en": "Print a form, pick up my phone and get the spare key.",
+          "zh-CN": "打印表格，拿手机，再取配好的钥匙。",
+          "ja": "用紙を印刷して、スマホと合鍵を受け取るよ。"
+        },
+        {
+          "en": "The key stall closes at twelve thirty.",
+          "zh-CN": "配钥匙的摊位十二点半关门。",
+          "ja": "合鍵の店は12時半に閉まるよ。"
+        },
+        {
+          "en": "Let's go there first. When does the print shop close?",
+          "zh-CN": "先去那儿。打印店几点关？",
+          "ja": "まずそこに行こう。印刷店は何時に閉まる？"
+        },
+        {
+          "en": "It stays open through lunch. Is your phone ready?",
+          "zh-CN": "午休不关门。你手机修好了吗？",
+          "ja": "昼休みも開いてるよ。スマホは直った？"
+        },
+        {
+          "en": "Not until twelve forty. I'll get it on the way back.",
+          "zh-CN": "十二点四十才好，我回来的路上拿。",
+          "ja": "12時40分までは無理。帰りに寄るよ。"
+        },
+        {
+          "en": "Will we have time to eat?",
+          "zh-CN": "还来得及吃饭吗？",
+          "ja": "食べる時間はあるかな？"
+        },
+        {
+          "en": "Let's order ahead and collect lunch after we print the form.",
+          "zh-CN": "先点好餐，打完表格再去取午饭。",
+          "ja": "先に注文して、印刷の後でお昼を受け取ろう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "It's twelve twenty-five now. The key stall is ten minutes away and your phone will be ready at twelve forty. What needs to change?",
+          "zh-CN": "现在十二点二十五。到配钥匙的地方要十分钟，手机十二点四十好。计划怎么改？",
+          "ja": "今12時25分。合鍵の店までは10分、スマホは12時40分に直るよ。どう予定を変える？"
+        },
+        "cue": {
+          "en": "Explain which closing time you will miss and give a new order for the remaining errands.",
+          "zh-CN": "说明哪家来不及，重新安排其余事情的先后。",
+          "ja": "どの店の閉店に間に合わないか説明し、残りの用事の順序を決め直しましょう。"
+        },
+        "model": {
+          "en": "We'll miss the key stall. Let's print the form, pick up lunch and collect my phone on the way back.",
+          "zh-CN": "配钥匙那里来不及了。先打表格，取午饭，回来再拿手机吧。",
+          "ja": "合鍵の店は間に合わないね。印刷して昼食を受け取り、帰りにスマホを取りに行こう。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "unit": 24,
+  "title": {
+    "en": "Cooking a meal together",
+    "zh-CN": "一起做家常饭",
+    "ja": "一緒に家庭料理を作る"
+  },
+  "lessons": [
+    {
+      "number": 139,
+      "title": {
+        "en": "Measuring rice for four",
+        "zh-CN": "四个人量米煮饭",
+        "ja": "4人分の米を量る"
+      },
+      "words": [
+        {
+          "en": "cup",
+          "zh-CN": "量杯、一杯",
+          "ja": "カップ"
+        },
+        {
+          "en": "four",
+          "zh-CN": "四",
+          "ja": "四"
+        }
+      ],
+      "phrase": {
+        "en": "one more cup",
+        "zh-CN": "再加一杯",
+        "ja": "もう1杯"
+      },
+      "dialogue": [
+        {
+          "en": "How much rice do we usually cook?",
+          "zh-CN": "平时咱们煮多少米？",
+          "ja": "いつもお米はどれくらい炊く？"
+        },
+        {
+          "en": "One cup for the two of us.",
+          "zh-CN": "咱俩吃一杯。",
+          "ja": "二人分で1カップだよ。"
+        },
+        {
+          "en": "But your parents are coming for dinner.",
+          "zh-CN": "可你爸妈要来吃晚饭。",
+          "ja": "でも今日はご両親が来るよね。"
+        },
+        {
+          "en": "Right. Let's add one more cup for them.",
+          "zh-CN": "对，给他们再加一杯。",
+          "ja": "そうだね。二人の分をもう1カップ足そう。"
+        },
+        {
+          "en": "Is that enough for four?",
+          "zh-CN": "四个人够吗？",
+          "ja": "4人分で足りる？"
+        },
+        {
+          "en": "Yes, two cups should feed all four of us.",
+          "zh-CN": "够，两杯应该够咱们四个吃。",
+          "ja": "うん、2カップで4人分になるよ。"
+        },
+        {
+          "en": "Where's the little measuring cup?",
+          "zh-CN": "那个小量杯在哪儿？",
+          "ja": "小さい計量カップはどこ？"
+        },
+        {
+          "en": "Inside the rice cooker. I'll rinse the rice.",
+          "zh-CN": "在电饭煲里，我来淘米。",
+          "ja": "炊飯器の中だよ。お米は私がとぐね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Two more friends are joining us. Is two cups of rice still enough?",
+          "zh-CN": "又有两个朋友要来，两杯米还够吗？",
+          "ja": "友達があと二人来るよ。お米は2カップで足りる？"
+        },
+        "cue": {
+          "en": "Allow one cup for every two people and give the new total for six.",
+          "zh-CN": "按两人一杯计算，说明六人一共要多少米。",
+          "ja": "二人で1カップとして、6人分の合計を伝えましょう。"
+        },
+        "model": {
+          "en": "Let's add one more cup. Three cups should be enough for six people.",
+          "zh-CN": "再加一杯吧，三杯应该够六个人吃。",
+          "ja": "もう1カップ足そう。3カップで6人分になるよ。"
+        }
+      }
+    },
+    {
+      "number": 140,
+      "title": {
+        "en": "Getting the vegetables ready",
+        "zh-CN": "洗菜、切菜、分工",
+        "ja": "野菜の下ごしらえを分担する"
+      },
+      "words": [
+        {
+          "en": "wash",
+          "zh-CN": "清洗",
+          "ja": "洗う"
+        },
+        {
+          "en": "thin",
+          "zh-CN": "薄的",
+          "ja": "薄い"
+        }
+      ],
+      "phrase": {
+        "en": "cut them into",
+        "zh-CN": "把它们切成",
+        "ja": "それらを〜に切る"
+      },
+      "dialogue": [
+        {
+          "en": "I've washed the tomatoes. What next?",
+          "zh-CN": "番茄洗好了，接下来呢？",
+          "ja": "トマトを洗ったよ。次は？"
+        },
+        {
+          "en": "Cut them into large pieces, please.",
+          "zh-CN": "麻烦切成大块。",
+          "ja": "大きめに切ってね。"
+        },
+        {
+          "en": "Should I do the same with the ginger?",
+          "zh-CN": "姜也这样切吗？",
+          "ja": "しょうがも同じように切るの？"
+        },
+        {
+          "en": "No, we need thin slices of ginger.",
+          "zh-CN": "不用，姜要切薄片。",
+          "ja": "ううん、しょうがは薄切りにするよ。"
+        },
+        {
+          "en": "Will you do the greens?",
+          "zh-CN": "青菜你来弄吗？",
+          "ja": "青菜はお願いできる？"
+        },
+        {
+          "en": "Sure. I'll wash them and take off the tough ends.",
+          "zh-CN": "好，我来洗，然后去掉老梗。",
+          "ja": "うん。洗って硬い根元を取るね。"
+        },
+        {
+          "en": "Do we need all these vegetables?",
+          "zh-CN": "这些菜全都要用吗？",
+          "ja": "この野菜は全部使うの？"
+        },
+        {
+          "en": "Keep half the greens for tomorrow's noodles.",
+          "zh-CN": "留一半青菜明天煮面。",
+          "ja": "青菜の半分は明日の麺に取っておいて。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Should I slice all the carrots for the soup?",
+          "zh-CN": "煮汤的胡萝卜都切片吗？",
+          "ja": "スープ用のにんじんは全部薄切りでいい？"
+        },
+        "cue": {
+          "en": "Ask for chunks instead and save one carrot for tomorrow.",
+          "zh-CN": "改切成块，留一根明天用。",
+          "ja": "薄切りではなくぶつ切りにして、1本は明日用に残してもらいましょう。"
+        },
+        "model": {
+          "en": "Please cut them into chunks and leave one carrot for tomorrow.",
+          "zh-CN": "麻烦切成块，给明天留一根。",
+          "ja": "ぶつ切りにして、1本は明日用に残してね。"
+        }
+      }
+    },
+    {
+      "number": 141,
+      "title": {
+        "en": "Tomatoes and eggs in the wok",
+        "zh-CN": "学做番茄炒蛋",
+        "ja": "トマトと卵の炒め物を教わる"
+      },
+      "words": [
+        {
+          "en": "oil",
+          "zh-CN": "食用油",
+          "ja": "油"
+        },
+        {
+          "en": "pan",
+          "zh-CN": "锅",
+          "ja": "フライパン"
+        }
+      ],
+      "phrase": {
+        "en": "put them back",
+        "zh-CN": "把它们放回去",
+        "ja": "元に戻す"
+      },
+      "dialogue": [
+        {
+          "en": "Do you know how to make tomato and egg stir-fry?",
+          "zh-CN": "你会做番茄炒蛋吗？",
+          "ja": "トマトと卵の炒め物は作れる？"
+        },
+        {
+          "en": "Not really. Do I heat the oil first?",
+          "zh-CN": "不太会。先把油烧热吗？",
+          "ja": "あまり。まず油を熱するの？"
+        },
+        {
+          "en": "Yes. Cook the eggs first, then take them out.",
+          "zh-CN": "对，先炒蛋，再盛出来。",
+          "ja": "うん。先に卵を炒めて取り出して。"
+        },
+        {
+          "en": "Do I use the same pan for the tomatoes?",
+          "zh-CN": "番茄也用这口锅炒吗？",
+          "ja": "トマトも同じフライパンで炒めるの？"
+        },
+        {
+          "en": "Yes, cook them until they're soft.",
+          "zh-CN": "对，把番茄炒软。",
+          "ja": "うん、柔らかくなるまで炒めて。"
+        },
+        {
+          "en": "When do I put the eggs back in?",
+          "zh-CN": "什么时候把鸡蛋放回去？",
+          "ja": "卵はいつ戻せばいい？"
+        },
+        {
+          "en": "When you see the juice coming out.",
+          "zh-CN": "等番茄出汁儿了就放。",
+          "ja": "トマトの汁が出てきたらね。"
+        },
+        {
+          "en": "I can see it now. I'll put them back.",
+          "zh-CN": "现在出汁儿了，我把鸡蛋放回去。",
+          "ja": "今出てきたよ。卵を戻すね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I've cooked the eggs, but the tomatoes are still hard. Should I mix them now?",
+          "zh-CN": "鸡蛋炒好了，番茄还硬着。现在就混在一起吗？",
+          "ja": "卵は炒めたけどトマトはまだ硬いよ。もう混ぜていい？"
+        },
+        "cue": {
+          "en": "Explain what to wait for and when to add the eggs again.",
+          "zh-CN": "说明要等到什么状态，再把鸡蛋放回去。",
+          "ja": "何を目安に卵を戻すか説明しましょう。"
+        },
+        "model": {
+          "en": "Wait until the tomatoes are soft and juicy. Then put the eggs back in.",
+          "zh-CN": "等番茄变软出汁儿，再把鸡蛋放回去。",
+          "ja": "トマトが柔らかくなって汁が出たら、卵を戻してね。"
+        }
+      }
+    },
+    {
+      "number": 142,
+      "title": {
+        "en": "A taste of the soup",
+        "zh-CN": "尝汤调味",
+        "ja": "スープの味見をする"
+      },
+      "words": [
+        {
+          "en": "taste",
+          "zh-CN": "尝味道",
+          "ja": "味見する"
+        },
+        {
+          "en": "salt",
+          "zh-CN": "盐",
+          "ja": "塩"
+        }
+      ],
+      "phrase": {
+        "en": "a little more",
+        "zh-CN": "再多一点",
+        "ja": "もう少し"
+      },
+      "dialogue": [
+        {
+          "en": "Could you taste the soup for me?",
+          "zh-CN": "能帮我尝尝汤吗？",
+          "ja": "ちょっとスープの味を見てくれる？"
+        },
+        {
+          "en": "Sure. Let me get a clean spoon.",
+          "zh-CN": "好，我拿把干净的勺子。",
+          "ja": "うん。きれいなスプーンを取るね。"
+        },
+        {
+          "en": "Does it need a little more salt?",
+          "zh-CN": "要不要再加点盐？",
+          "ja": "もう少し塩が要るかな？"
+        },
+        {
+          "en": "Taste it again. It's already quite salty.",
+          "zh-CN": "你再尝尝，已经挺咸的了。",
+          "ja": "もう一度味見してみて。もう結構しょっぱいよ。"
+        },
+        {
+          "en": "You're right. How can I fix it?",
+          "zh-CN": "还真是。怎么补救？",
+          "ja": "本当だね。どうしよう？"
+        },
+        {
+          "en": "Let's add a little more water.",
+          "zh-CN": "再加点水吧。",
+          "ja": "水をもう少し足そう。"
+        },
+        {
+          "en": "Is that better?",
+          "zh-CN": "这样好点了吗？",
+          "ja": "これでどう？"
+        },
+        {
+          "en": "Much better. We don't need any more salt.",
+          "zh-CN": "好多了，不用再加盐了。",
+          "ja": "ずっといいよ。もう塩はいらないね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The noodles taste fine, but the soup is a little plain. What would you add?",
+          "zh-CN": "面条味道刚好，汤有点淡。你想加点什么？",
+          "ja": "麺はちょうどいいけど、スープが薄いね。何を足す？"
+        },
+        "cue": {
+          "en": "Suggest a little salt in your own bowl and another taste.",
+          "zh-CN": "提议只在自己碗里加一点盐再尝尝。",
+          "ja": "自分のおわんにだけ少し塩を足して、もう一度味見すると言いましょう。"
+        },
+        "model": {
+          "en": "I'll add a little salt to my bowl and taste it again.",
+          "zh-CN": "我往自己碗里加一点盐再尝尝。",
+          "ja": "自分の分に少し塩を入れて、もう一度味を見てみるよ。"
+        }
+      }
+    },
+    {
+      "number": 143,
+      "title": {
+        "en": "No coconut milk at home",
+        "zh-CN": "做咖喱时发现缺椰奶",
+        "ja": "カレー用のココナッツミルクがない"
+      },
+      "words": [
+        {
+          "en": "use",
+          "zh-CN": "使用",
+          "ja": "使う"
+        },
+        {
+          "en": "instead",
+          "zh-CN": "改为、代替",
+          "ja": "代わりに"
+        }
+      ],
+      "phrase": {
+        "en": "use up",
+        "zh-CN": "用光",
+        "ja": "使い切る"
+      },
+      "dialogue": [
+        {
+          "en": "Did we use up the coconut milk last night?",
+          "zh-CN": "昨晚椰奶是不是用完了？",
+          "ja": "昨夜ココナッツミルクを使い切った？"
+        },
+        {
+          "en": "We did. Did you want to make curry?",
+          "zh-CN": "用完了，你想做咖喱吗？",
+          "ja": "うん。カレーを作りたかったの？"
+        },
+        {
+          "en": "Yes, the kind we had in Penang.",
+          "zh-CN": "对，想做咱们在槟城吃过的那种。",
+          "ja": "そう。ペナンで食べたみたいなの。"
+        },
+        {
+          "en": "I didn't mean to use up the last can.",
+          "zh-CN": "我本来没想把最后一罐都用掉的。",
+          "ja": "最後の一缶まで使うつもりじゃなかったんだ。"
+        },
+        {
+          "en": "Can you get some at the shop downstairs?",
+          "zh-CN": "你能下楼去店里买点吗？",
+          "ja": "下の店で買ってきてくれる？"
+        },
+        {
+          "en": "It's closed. Could we make fried rice instead?",
+          "zh-CN": "关门了。要不改做炒饭？",
+          "ja": "閉まってるよ。代わりにチャーハンにしない？"
+        },
+        {
+          "en": "We have eggs, but is there any rice?",
+          "zh-CN": "鸡蛋倒是有，还有米饭吗？",
+          "ja": "卵はあるけど、ご飯は残ってる？"
+        },
+        {
+          "en": "Yes, we can use the rice in the fridge.",
+          "zh-CN": "有，可以用冰箱里的饭。",
+          "ja": "うん、冷蔵庫のご飯が使えるよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "There's no rice left either. What else can we cook with the eggs?",
+          "zh-CN": "米饭也没有了，还能用鸡蛋做点什么？",
+          "ja": "ご飯も残ってないよ。卵で他に何が作れる？"
+        },
+        "cue": {
+          "en": "Suggest noodles instead and ask if there are any greens.",
+          "zh-CN": "改做面条，问还有没有青菜。",
+          "ja": "代わりに麺を提案して、青菜があるか聞きましょう。"
+        },
+        "model": {
+          "en": "Let's make egg noodles instead. Do we have any greens to go with them?",
+          "zh-CN": "改做鸡蛋面吧，还有青菜能搭配吗？",
+          "ja": "代わりに卵入りの麺にしよう。添える青菜はある？"
+        }
+      }
+    },
+    {
+      "number": 144,
+      "title": {
+        "en": "Everything on the table at six",
+        "zh-CN": "六点准时开饭",
+        "ja": "6時に食事をそろえる"
+      },
+      "words": [
+        {
+          "en": "ready",
+          "zh-CN": "准备好的",
+          "ja": "用意ができた"
+        },
+        {
+          "en": "before",
+          "zh-CN": "在……之前",
+          "ja": "〜の前に"
+        }
+      ],
+      "phrase": {
+        "en": "by the time",
+        "zh-CN": "到……的时候",
+        "ja": "〜する頃には"
+      },
+      "dialogue": [
+        {
+          "en": "Our guests will be here in twenty minutes. Are we on track?",
+          "zh-CN": "客人二十分钟后就到了。来得及吗？",
+          "ja": "あと20分でお客さんが来るよ。間に合いそう？"
+        },
+        {
+          "en": "The rice will be ready by the time they arrive.",
+          "zh-CN": "等他们到，饭就煮好了。",
+          "ja": "着く頃にはご飯が炊けているよ。"
+        },
+        {
+          "en": "What can I do before they get here?",
+          "zh-CN": "他们来之前我能做点什么？",
+          "ja": "みんなが来る前に何をすればいい？"
+        },
+        {
+          "en": "Set the table before you start the fish.",
+          "zh-CN": "先摆碗筷，再开始做鱼。",
+          "ja": "魚の調理を始める前に食器を並べてね。"
+        },
+        {
+          "en": "What about the last dish?",
+          "zh-CN": "最后一道菜呢？",
+          "ja": "最後の一品は？"
+        },
+        {
+          "en": "I'll cook the greens just before we eat.",
+          "zh-CN": "快开饭时我再炒青菜。",
+          "ja": "食べる直前に青菜を炒めるよ。"
+        },
+        {
+          "en": "Should I put the soup out now?",
+          "zh-CN": "汤现在就端出去吗？",
+          "ja": "スープはもう出しておく？"
+        },
+        {
+          "en": "Let's wait. I want it to stay hot.",
+          "zh-CN": "等一下吧，我想让大家喝到热汤。",
+          "ja": "ちょっと待とう。温かいまま出したいから。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Our guests are half an hour late. The rice is done. Should I start the last two dishes?",
+          "zh-CN": "客人要晚到半小时。米饭好了，最后两道菜现在做吗？",
+          "ja": "お客さんが30分遅れるよ。ご飯は炊けたけど、残りの二品を作り始める？"
+        },
+        "cue": {
+          "en": "Ask to keep the rice warm, delay the greens and get the table ready.",
+          "zh-CN": "请对方给米饭保温，青菜晚点炒，先摆好碗筷。",
+          "ja": "ご飯は保温し、青菜は後にして、食器を並べてもらいましょう。"
+        },
+        "model": {
+          "en": "Keep the rice warm and leave the greens until later. Could you set the table now?",
+          "zh-CN": "米饭先保温，青菜晚点炒。现在能先把碗筷摆好吗？",
+          "ja": "ご飯は保温して、青菜は後にしよう。今、食器を並べてくれる？"
+        }
+      }
+    }
+  ]
+}

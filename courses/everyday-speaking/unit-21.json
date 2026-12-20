@@ -1,0 +1,514 @@
+{
+  "unit": 21,
+  "title": {
+    "en": "Sharing care at home",
+    "zh-CN": "照应长辈与分担家务",
+    "ja": "家族の世話と家事の分担"
+  },
+  "lessons": [
+    {
+      "number": 121,
+      "title": {
+        "en": "A phone screen for Dad",
+        "zh-CN": "给爸爸调大手机字号",
+        "ja": "父のスマホの文字を大きくする"
+      },
+      "words": [
+        {
+          "en": "read",
+          "zh-CN": "阅读",
+          "ja": "読む"
+        },
+        {
+          "en": "size",
+          "zh-CN": "大小",
+          "ja": "大きさ"
+        }
+      ],
+      "phrase": {
+        "en": "make it bigger",
+        "zh-CN": "把它调大",
+        "ja": "大きくする"
+      },
+      "dialogue": [
+        {
+          "en": "I can't read the messages on my phone.",
+          "zh-CN": "手机上的消息我看不清。",
+          "ja": "スマホのメッセージが読みにくいな。"
+        },
+        {
+          "en": "Is the text too small, Dad?",
+          "zh-CN": "爸，字太小了吗？",
+          "ja": "お父さん、文字が小さすぎる？"
+        },
+        {
+          "en": "Yes, even with my glasses.",
+          "zh-CN": "是啊，戴着眼镜也小。",
+          "ja": "うん、眼鏡をかけても小さいよ。"
+        },
+        {
+          "en": "Let's make it bigger. Try this size.",
+          "zh-CN": "咱们调大点。试试这个字号。",
+          "ja": "大きくしてみよう。この大きさはどう？"
+        },
+        {
+          "en": "That's better. How did you do that?",
+          "zh-CN": "好多了。你怎么调的？",
+          "ja": "見やすくなった。どうやったの？"
+        },
+        {
+          "en": "I changed the text size in the settings.",
+          "zh-CN": "我在设置里改了文字大小。",
+          "ja": "設定で文字の大きさを変えたよ。"
+        },
+        {
+          "en": "Can I try it myself?",
+          "zh-CN": "我能自己试试吗？",
+          "ja": "自分でもやっていい？"
+        },
+        {
+          "en": "Sure. Open Settings and tap Text Size.",
+          "zh-CN": "当然。打开「设置」，点「文字大小」。",
+          "ja": "もちろん。「設定」を開いて「文字サイズ」を押してみて。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "These letters are too big now. Can we change them back?",
+          "zh-CN": "现在字太大了，能调回来吗？",
+          "ja": "今度は文字が大きすぎるよ。戻せる？"
+        },
+        "cue": {
+          "en": "Offer to reduce the text size and check if it is easier to read.",
+          "zh-CN": "帮忙调小字号，再问这样是否看得更清楚。",
+          "ja": "文字を少し小さくして、読みやすいか確認しましょう。"
+        },
+        "model": {
+          "en": "I'll make the text a little smaller. Is it easier to read now?",
+          "zh-CN": "我把字调小一点。现在看得更清楚了吗？",
+          "ja": "少し文字を小さくするね。今は読みやすい？"
+        }
+      }
+    },
+    {
+      "number": 122,
+      "title": {
+        "en": "Carrying groceries upstairs",
+        "zh-CN": "帮长辈提菜上楼",
+        "ja": "買い物袋を持って階段を上がる"
+      },
+      "words": [
+        {
+          "en": "carry",
+          "zh-CN": "提、拿",
+          "ja": "運ぶ"
+        },
+        {
+          "en": "heavy",
+          "zh-CN": "重的",
+          "ja": "重い"
+        }
+      ],
+      "phrase": {
+        "en": "let me help",
+        "zh-CN": "让我来帮忙",
+        "ja": "手伝わせて"
+      },
+      "dialogue": [
+        {
+          "en": "I'm back from the market!",
+          "zh-CN": "我买菜回来了！",
+          "ja": "市場から帰ったよ！"
+        },
+        {
+          "en": "Let me help, Mum. That looks heavy.",
+          "zh-CN": "妈，我来帮你，这看着挺重。",
+          "ja": "お母さん、手伝うよ。重そうだね。"
+        },
+        {
+          "en": "Can you take the bag of rice?",
+          "zh-CN": "你能提那袋米吗？",
+          "ja": "お米の袋を持ってくれる？"
+        },
+        {
+          "en": "I can carry the rice and the fruit.",
+          "zh-CN": "米和水果我都能提。",
+          "ja": "お米と果物は私が持てるよ。"
+        },
+        {
+          "en": "Be careful with the other bag.",
+          "zh-CN": "另一袋小心点。",
+          "ja": "もう一つの袋は気をつけてね。"
+        },
+        {
+          "en": "What's in it?",
+          "zh-CN": "里面装了什么？",
+          "ja": "何が入ってるの？"
+        },
+        {
+          "en": "Eggs and tofu. I'll take those.",
+          "zh-CN": "鸡蛋和豆腐，我来拿。",
+          "ja": "卵と豆腐。そっちは私が持つよ。"
+        },
+        {
+          "en": "All right. Let's take the lift.",
+          "zh-CN": "好，坐电梯吧。",
+          "ja": "わかった。エレベーターで行こう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The lift is out again. Can we manage all these bags?",
+          "zh-CN": "电梯又坏了，这些袋子咱们拿得动吗？",
+          "ja": "またエレベーターが故障だって。全部持っていけるかな？"
+        },
+        "cue": {
+          "en": "Offer to take the heavy bags upstairs in two trips.",
+          "zh-CN": "主动提出重的东西由你分两趟拿上楼。",
+          "ja": "重い袋は自分が2回に分けて運ぶと申し出ましょう。"
+        },
+        "model": {
+          "en": "I'll carry the heavy bags upstairs. I can make two trips.",
+          "zh-CN": "重的我拿上楼，可以分两趟。",
+          "ja": "重い袋は私が上まで運ぶよ。2回に分ければ大丈夫。"
+        }
+      }
+    },
+    {
+      "number": 123,
+      "title": {
+        "en": "A free morning for Grandma",
+        "zh-CN": "陪外婆去公园",
+        "ja": "祖母と公園に出かける朝"
+      },
+      "words": [
+        {
+          "en": "slow",
+          "zh-CN": "慢的",
+          "ja": "ゆっくりした"
+        },
+        {
+          "en": "rest",
+          "zh-CN": "休息",
+          "ja": "休む"
+        }
+      ],
+      "phrase": {
+        "en": "take your time",
+        "zh-CN": "不用着急",
+        "ja": "ゆっくりでいいよ"
+      },
+      "dialogue": [
+        {
+          "en": "Go on ahead. I'm a bit slow today.",
+          "zh-CN": "你先走吧，我今天走得有点慢。",
+          "ja": "先に行って。今日はちょっと歩くのが遅いから。"
+        },
+        {
+          "en": "Take your time, Grandma. We're in no hurry.",
+          "zh-CN": "外婆，慢慢来，咱们不赶时间。",
+          "ja": "おばあちゃん、ゆっくりでいいよ。急がないから。"
+        },
+        {
+          "en": "Is the tea house far from here?",
+          "zh-CN": "茶馆离这儿远吗？",
+          "ja": "お茶屋さんはここから遠い？"
+        },
+        {
+          "en": "It's a short walk along the lake.",
+          "zh-CN": "沿着湖走一小段就到了。",
+          "ja": "湖沿いを少し歩くと着くよ。"
+        },
+        {
+          "en": "I'd like to sit down first.",
+          "zh-CN": "我想先坐一会儿。",
+          "ja": "先に少し座りたいな。"
+        },
+        {
+          "en": "Let's rest on that bench in the shade.",
+          "zh-CN": "去树荫下的长椅上歇歇吧。",
+          "ja": "あの日陰のベンチで休もう。"
+        },
+        {
+          "en": "Can you see the boats from there?",
+          "zh-CN": "坐那儿能看到船吗？",
+          "ja": "そこから船は見える？"
+        },
+        {
+          "en": "Yes, and we can watch the birds too.",
+          "zh-CN": "能，还能看看鸟。",
+          "ja": "うん、鳥も見えるよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm tired, but I don't want you to miss your tea.",
+          "zh-CN": "我有点累，可又不想耽误你喝茶。",
+          "ja": "疲れたけど、お茶の時間に遅れさせたくないね。"
+        },
+        "cue": {
+          "en": "Reassure Grandma and suggest a five-minute rest nearby.",
+          "zh-CN": "请外婆别着急，提议在附近休息五分钟。",
+          "ja": "急がなくていいと祖母に伝え、近くで5分休むことを提案しましょう。"
+        },
+        "model": {
+          "en": "Take your time. Let's rest here for five minutes before we go on.",
+          "zh-CN": "别急，我们在这儿歇五分钟再走。",
+          "ja": "ゆっくりでいいよ。ここで5分休んでから行こう。"
+        }
+      }
+    },
+    {
+      "number": 124,
+      "title": {
+        "en": "A call between siblings",
+        "zh-CN": "和兄妹商量轮流探望",
+        "ja": "きょうだいで訪ねる日を決める"
+      },
+      "words": [
+        {
+          "en": "visit",
+          "zh-CN": "探望",
+          "ja": "訪ねる"
+        },
+        {
+          "en": "turns",
+          "zh-CN": "轮次",
+          "ja": "交代"
+        }
+      ],
+      "phrase": {
+        "en": "take turns",
+        "zh-CN": "轮流",
+        "ja": "交代で行う"
+      },
+      "dialogue": [
+        {
+          "en": "Have you talked to Dad this week?",
+          "zh-CN": "你这周跟爸聊过吗？",
+          "ja": "今週、お父さんと話した？"
+        },
+        {
+          "en": "Yes. He'd like us to visit more often.",
+          "zh-CN": "聊了，他想让咱们常去看看他。",
+          "ja": "うん。もっと会いに来てほしいって。"
+        },
+        {
+          "en": "We both went on Sunday last week.",
+          "zh-CN": "上周咱俩都是周日去的。",
+          "ja": "先週は二人とも日曜に行ったね。"
+        },
+        {
+          "en": "Why don't we take turns during the week?",
+          "zh-CN": "要不咱们这周轮流去？",
+          "ja": "平日は交代で行かない？"
+        },
+        {
+          "en": "I can go on Tuesday after work.",
+          "zh-CN": "我周二下班后能去。",
+          "ja": "私は火曜の仕事帰りに行けるよ。"
+        },
+        {
+          "en": "Then I'll go on Thursday and bring dinner.",
+          "zh-CN": "那我周四去，顺便带上晚饭。",
+          "ja": "じゃあ木曜は私が夕飯を持っていくね。"
+        },
+        {
+          "en": "Who will tell Dad?",
+          "zh-CN": "谁跟爸说？",
+          "ja": "誰がお父さんに伝える？"
+        },
+        {
+          "en": "I'll call him tonight and check those days work for him.",
+          "zh-CN": "我今晚打给他，问问这两天方不方便。",
+          "ja": "今晩私が電話して、その日でいいか聞くよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Thursday doesn't work for Dad. Can we switch days?",
+          "zh-CN": "爸周四没空，咱们能调整一下吗？",
+          "ja": "木曜はお父さんの都合が悪いって。予定を変えられる？"
+        },
+        "cue": {
+          "en": "Keep Tuesday's visit and offer Friday instead of Thursday.",
+          "zh-CN": "保留周二的安排，提议把周四改到周五。",
+          "ja": "火曜の予定はそのままにして、木曜の代わりに金曜を提案しましょう。"
+        },
+        "model": {
+          "en": "You can still visit on Tuesday. I'll go on Friday instead of Thursday.",
+          "zh-CN": "你还是周二去，我把周四换成周五。",
+          "ja": "火曜は予定どおり行ってね。私は木曜の代わりに金曜に行くよ。"
+        }
+      }
+    },
+    {
+      "number": 125,
+      "title": {
+        "en": "Taking out the rubbish",
+        "zh-CN": "谁去倒垃圾",
+        "ja": "ごみ出しの分担"
+      },
+      "words": [
+        {
+          "en": "paper",
+          "zh-CN": "纸",
+          "ja": "紙"
+        },
+        {
+          "en": "plastic",
+          "zh-CN": "塑料",
+          "ja": "プラスチック"
+        }
+      ],
+      "phrase": {
+        "en": "take out the rubbish",
+        "zh-CN": "把垃圾拿出去",
+        "ja": "ごみを出す"
+      },
+      "dialogue": [
+        {
+          "en": "Can you take these boxes downstairs?",
+          "zh-CN": "能把这些箱子搬下楼吗？",
+          "ja": "この箱を下に運んでくれる？"
+        },
+        {
+          "en": "Yes, I'm going to take out the rubbish anyway.",
+          "zh-CN": "可以，我正好要去倒垃圾。",
+          "ja": "うん、ちょうどごみを出しに行くところ。"
+        },
+        {
+          "en": "Should I keep the paper separate?",
+          "zh-CN": "纸要分开放吗？",
+          "ja": "紙は分けておこうか？"
+        },
+        {
+          "en": "Yes, the paper goes in that blue bag.",
+          "zh-CN": "对，纸放那个蓝袋子。",
+          "ja": "うん、紙はあの青い袋に入れて。"
+        },
+        {
+          "en": "What do you do with the plastic bottles here?",
+          "zh-CN": "你们这里塑料瓶怎么处理？",
+          "ja": "ここではペットボトルはどうするの？"
+        },
+        {
+          "en": "We put them in a bin by the gate.",
+          "zh-CN": "我们放在门口的回收桶里。",
+          "ja": "門のそばの回収箱に入れるんだ。"
+        },
+        {
+          "en": "Do you need a hand with all that?",
+          "zh-CN": "这么多，要我帮忙吗？",
+          "ja": "こんなにあるなら手伝おうか？"
+        },
+        {
+          "en": "Please. Could you bring the bottles?",
+          "zh-CN": "好啊，能帮我拿上瓶子吗？",
+          "ja": "お願い。ボトルを持ってくれる？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I just moved in. Where should I leave these old newspapers?",
+          "zh-CN": "我刚搬来，这些旧报纸放哪儿？",
+          "ja": "引っ越してきたばかりです。古新聞はどこに置けばいいですか？"
+        },
+        "cue": {
+          "en": "Show the neighbor the paper bag and offer to take it down.",
+          "zh-CN": "告诉邻居装废纸的袋子在哪儿，并提出帮忙拿下楼。",
+          "ja": "古紙用の袋を教えて、下まで運ぶと申し出ましょう。"
+        },
+        "model": {
+          "en": "The blue bag is for paper. I can take it downstairs for you.",
+          "zh-CN": "蓝袋子装废纸，我可以帮你拿下楼。",
+          "ja": "青い袋が古紙用です。下まで持っていきますよ。"
+        }
+      }
+    },
+    {
+      "number": 126,
+      "title": {
+        "en": "Covering for a busy sister",
+        "zh-CN": "家人临时加班怎么换班",
+        "ja": "残業になった家族の代わりをする"
+      },
+      "words": [
+        {
+          "en": "busy",
+          "zh-CN": "忙的",
+          "ja": "忙しい"
+        },
+        {
+          "en": "clean",
+          "zh-CN": "打扫",
+          "ja": "掃除する"
+        }
+      ],
+      "phrase": {
+        "en": "leave it to me",
+        "zh-CN": "交给我吧",
+        "ja": "私に任せて"
+      },
+      "dialogue": [
+        {
+          "en": "I'm stuck at work. Can you help with dinner at Mum's?",
+          "zh-CN": "我工作走不开。妈那边的晚饭你能帮忙吗？",
+          "ja": "仕事で帰れないの。母のところの夕飯をお願いできる？"
+        },
+        {
+          "en": "Leave it to me. What needs doing?",
+          "zh-CN": "交给我吧，有哪些事要做？",
+          "ja": "任せて。何をすればいい？"
+        },
+        {
+          "en": "The soup is ready, but there's no rice yet.",
+          "zh-CN": "汤做好了，饭还没煮。",
+          "ja": "スープはできてるけど、ご飯がまだなの。"
+        },
+        {
+          "en": "I'll cook the rice. Is Dad home?",
+          "zh-CN": "我来煮饭。爸在家吗？",
+          "ja": "ご飯は私が炊くね。父は家にいる？"
+        },
+        {
+          "en": "He's busy trying to fix the kitchen light.",
+          "zh-CN": "他正忙着修厨房的灯。",
+          "ja": "台所の照明の修理で忙しいみたい。"
+        },
+        {
+          "en": "Then I'll clean up after dinner too.",
+          "zh-CN": "那我吃完饭也把厨房收拾了。",
+          "ja": "じゃあ夕食後の片付けも私がするよ。"
+        },
+        {
+          "en": "Thanks. I can do something for you tomorrow.",
+          "zh-CN": "谢谢，明天我能替你做点什么。",
+          "ja": "ありがとう。明日は私が何か代わりにやるよ。"
+        },
+        {
+          "en": "Could you take Mum to the market in the morning?",
+          "zh-CN": "早上能陪妈去一趟菜市场吗？",
+          "ja": "朝、母と市場に行ってくれる？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I can go to the market, but I have to be at work by nine. What can we do?",
+          "zh-CN": "我可以去菜市场，但九点前得上班。怎么安排好？",
+          "ja": "市場には行けるけど9時には職場にいないと。どうしよう？"
+        },
+        "cue": {
+          "en": "Suggest an early start and offer to bring the shopping home yourself.",
+          "zh-CN": "建议早点出发，买好的东西由你带回家。",
+          "ja": "早めの出発を提案し、買ったものは自分が家に運ぶと伝えましょう。"
+        },
+        "model": {
+          "en": "Let's go at seven. You can go straight to work, and I'll bring everything home.",
+          "zh-CN": "七点去吧。你直接去上班，东西我全带回家。",
+          "ja": "7時に行こう。そのまま仕事に行っていいよ。荷物は全部私が家に運ぶね。"
+        }
+      }
+    }
+  ]
+}

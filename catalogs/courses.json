@@ -8,9 +8,9 @@
       "ja": "大人のための日常英会話"
     },
     "description_i18n": {
-      "en": "Listen to both sides, take four turns and try a new situation without a script. Start with introductions and work up to calls, errands and changes of plan.",
-      "zh-CN": "听完整对话，接着说四轮，再换个情境独立作答。从见面寒暄练到电话预约、日常办事和临时改计划。",
-      "ja": "会話を聞き、四回受け答えしてから、新しい場面に台本なしで挑戦。あいさつから電話予約、日々の用事や予定の変更まで練習します。"
+      "en": "From getting up to getting home, practise common words, phrases and four turns of dialogue. Try a new situation on your own in each lesson.",
+      "zh-CN": "从起床洗漱到下班回家，在中国大陆和东南亚的生活场景里学常用词和短语。每课接话四轮，再换个情境自己说。",
+      "ja": "朝の支度から帰宅まで、中国大陸や東南アジアでの暮らしを題材に、よく使う単語とフレーズを練習。4回の受け答えの後は、新しい場面で自分の言葉で答えます。"
     },
     "audiences": [
       "adults"
@@ -23,13 +23,155 @@
       "work"
     ],
     "difficulty": "beginner",
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
+    "sections": [
+      {
+        "title": {
+          "en": "A day in your life",
+          "zh-CN": "一日作息",
+          "ja": "一日の流れ"
+        },
+        "goal": {
+          "en": "Tell the time, share morning chores and plan the day from breakfast to bedtime.",
+          "zh-CN": "说清时间和先后顺序，商量早饭、上班、回家和睡前的安排。",
+          "ja": "時刻や順序を伝え、朝食や出勤、帰宅から就寝までの予定を相談します。"
+        },
+        "units": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "title": {
+          "en": "Family and neighbors",
+          "zh-CN": "家人与邻里",
+          "ja": "家族とご近所"
+        },
+        "goal": {
+          "en": "Introduce relatives, arrange school pickups, share chores and talk about family celebrations.",
+          "zh-CN": "介绍亲人，约好接送孩子和照看长辈的时间，也能聊聊家里的节庆习惯。",
+          "ja": "家族の紹介から送迎、家事の分担、お祝いの習慣まで話します。"
+        },
+        "units": [
+          1,
+          19,
+          20,
+          21,
+          8,
+          22
+        ]
+      },
+      {
+        "title": {
+          "en": "Markets and meals",
+          "zh-CN": "买菜与吃饭",
+          "ja": "買い物と食事"
+        },
+        "goal": {
+          "en": "Ask about quantities, cook and order food, explain preferences and sort out a delivery.",
+          "zh-CN": "在菜市场问价称重，和家人做饭，点餐时说清口味，遇到漏送能要求补送或退款。",
+          "ja": "市場で量や値段を尋ね、料理や注文の希望を伝え、出前の間違いにも対処します。"
+        },
+        "units": [
+          23,
+          24,
+          3,
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "title": {
+          "en": "Clothes and shopping",
+          "zh-CN": "穿衣与购物",
+          "ja": "服選びと買い物"
+        },
+        "goal": {
+          "en": "Choose a size, describe a repair, check a payment and follow up on returns.",
+          "zh-CN": "选尺码、说清衣服怎么改，核对扫码付款和找零，跟进网购退换货。",
+          "ja": "服のサイズやお直しを相談し、スマホ決済やお釣りを確認して、返品にも対応します。"
+        },
+        "units": [
+          28,
+          4,
+          29,
+          30,
+          31,
+          32
+        ]
+      },
+      {
+        "title": {
+          "en": "Housing and services",
+          "zh-CN": "住房与便民服务",
+          "ja": "住まいと身近なサービス"
+        },
+        "goal": {
+          "en": "Compare homes, organize a move, report problems and arrange a time for repairs.",
+          "zh-CN": "比较房租和通勤，约搬家、办门禁，向物业描述问题并约定上门时间。",
+          "ja": "物件を比べ、引っ越しの段取りを決め、住まいの不具合を説明して訪問を予約します。"
+        },
+        "units": [
+          33,
+          34,
+          35,
+          36,
+          7,
+          37
+        ]
+      },
+      {
+        "title": {
+          "en": "Commuting and travel",
+          "zh-CN": "通勤与出行",
+          "ja": "通勤と旅行"
+        },
+        "goal": {
+          "en": "Check numbers and directions, change trains, arrange a pickup and make a backup plan.",
+          "zh-CN": "听清车次和方向，问路换乘、约车接人，遇到延误能改走另一条路线。",
+          "ja": "番号や方向を聞き返し、乗り換えや配車を相談して、遅れた場合の別の経路を考えます。"
+        },
+        "units": [
+          2,
+          5,
+          38,
+          39,
+          40,
+          9
+        ]
+      },
+      {
+        "title": {
+          "en": "Plans and changes",
+          "zh-CN": "邀约、办事与应变",
+          "ja": "約束と予定の変更"
+        },
+        "goal": {
+          "en": "Bring several needs together, agree on a budget and tell everyone when plans change.",
+          "zh-CN": "综合时间、预算和家人的需要做决定，把约好的方案和临时变动告诉大家。",
+          "ja": "時間や予算、家族の希望を考えて相談し、決まった予定や急な変更をみんなに伝えます。"
+        },
+        "units": [
+          6,
+          41,
+          10,
+          11,
+          42,
+          12
+        ]
+      }
+    ],
     "mode": "speaking",
     "stages": {
       "adults": 1
     },
-    "lesson_count": 72,
+    "lesson_count": 252,
     "titles": [
       {
         "en": "Meet a neighbor",
@@ -390,6 +532,906 @@
         "en": "A new plan for the whole group",
         "zh-CN": "和大家敲定新安排",
         "ja": "みんなの予定を組み直す"
+      },
+      {
+        "en": "Five more minutes",
+        "zh-CN": "再睡五分钟",
+        "ja": "あと5分だけ"
+      },
+      {
+        "en": "A turn in the bathroom",
+        "zh-CN": "早上轮流用洗手间",
+        "ja": "朝の洗面所を譲り合う"
+      },
+      {
+        "en": "Which cup is mine?",
+        "zh-CN": "我的牙刷杯是哪只",
+        "ja": "私の歯磨きコップはどれ？"
+      },
+      {
+        "en": "Hot water for a shower",
+        "zh-CN": "洗澡的热水够吗",
+        "ja": "シャワーのお湯は足りる？"
+      },
+      {
+        "en": "Open the curtains",
+        "zh-CN": "拉开窗帘看看天气",
+        "ja": "カーテンを開けて天気を見る"
+      },
+      {
+        "en": "A late start",
+        "zh-CN": "起晚了怎么分工",
+        "ja": "寝坊した朝の分担"
+      },
+      {
+        "en": "A bag of steamed buns",
+        "zh-CN": "买一袋包子",
+        "ja": "中華まんを買う"
+      },
+      {
+        "en": "Warm soy milk",
+        "zh-CN": "来杯温豆浆",
+        "ja": "温かい豆乳を頼む"
+      },
+      {
+        "en": "An egg in my jianbing",
+        "zh-CN": "煎饼加个蛋",
+        "ja": "煎餅に卵を追加する"
+      },
+      {
+        "en": "Toast at a coffee shop in Penang",
+        "zh-CN": "槟城茶室点吐司",
+        "ja": "ペナンの喫茶店でトーストを頼む"
+      },
+      {
+        "en": "A queue for rice noodles",
+        "zh-CN": "排队等米粉",
+        "ja": "米粉麺の屋台に並ぶ"
+      },
+      {
+        "en": "Breakfast for two to go",
+        "zh-CN": "带两份早饭回家",
+        "ja": "二人分の朝食を持ち帰る"
+      },
+      {
+        "en": "Where are the keys?",
+        "zh-CN": "门钥匙去哪儿了",
+        "ja": "鍵を探す"
+      },
+      {
+        "en": "A phone at ten percent",
+        "zh-CN": "手机只剩一成电",
+        "ja": "スマホの充電が残り一割"
+      },
+      {
+        "en": "Pack the school bag",
+        "zh-CN": "帮孩子整理书包",
+        "ja": "通学かばんの中身を確認する"
+      },
+      {
+        "en": "One umbrella between us",
+        "zh-CN": "两个人一把伞",
+        "ja": "二人で傘を一本"
+      },
+      {
+        "en": "Turn off the fan",
+        "zh-CN": "关风扇、锁好门",
+        "ja": "扇風機を止めて戸締まり"
+      },
+      {
+        "en": "Meet at the other gate",
+        "zh-CN": "换个小区门口碰头",
+        "ja": "団地の別の門で待ち合わせ"
+      },
+      {
+        "en": "The first day at a new office",
+        "zh-CN": "第一天去哪儿打卡",
+        "ja": "初日の出勤打刻"
+      },
+      {
+        "en": "A seat near the window",
+        "zh-CN": "找个靠窗的工位",
+        "ja": "窓際の席を探す"
+      },
+      {
+        "en": "Hot water in the pantry",
+        "zh-CN": "茶水间接热水",
+        "ja": "給湯室でお湯をくむ"
+      },
+      {
+        "en": "A canteen lunch",
+        "zh-CN": "食堂打饭",
+        "ja": "社員食堂で昼食を選ぶ"
+      },
+      {
+        "en": "Heating up lunch from home",
+        "zh-CN": "热一下自带的午饭",
+        "ja": "持参したお弁当を温める"
+      },
+      {
+        "en": "A short rest before work",
+        "zh-CN": "午休后别错过会议",
+        "ja": "昼休みの後の会議に備える"
+      },
+      {
+        "en": "Finishing on time",
+        "zh-CN": "今天能按时下班吗",
+        "ja": "時間どおりに退勤できる？"
+      },
+      {
+        "en": "A lift from the station",
+        "zh-CN": "到地铁口接人",
+        "ja": "駅まで迎えに行く"
+      },
+      {
+        "en": "Milk on the shopping list",
+        "zh-CN": "顺路带盒牛奶",
+        "ja": "帰りに牛乳を買う"
+      },
+      {
+        "en": "A parcel at the pickup point",
+        "zh-CN": "顺路去驿站取件",
+        "ja": "受取所に荷物を取りに行く"
+      },
+      {
+        "en": "Rain at rush hour",
+        "zh-CN": "晚高峰突然下雨",
+        "ja": "帰宅ラッシュに急な雨"
+      },
+      {
+        "en": "Dinner will have to wait",
+        "zh-CN": "晚饭时间临时变动",
+        "ja": "夕食の時間をずらす"
+      },
+      {
+        "en": "The last bowl of rice",
+        "zh-CN": "最后一碗饭分着吃",
+        "ja": "残りのご飯を分ける"
+      },
+      {
+        "en": "Clearing the table",
+        "zh-CN": "饭后收碗筷",
+        "ja": "食卓を片付ける"
+      },
+      {
+        "en": "A walk around the block",
+        "zh-CN": "晚饭后到楼下散步",
+        "ja": "夕食後に近所を散歩する"
+      },
+      {
+        "en": "A video call with Grandma",
+        "zh-CN": "和奶奶打视频电话",
+        "ja": "祖母とビデオ通話"
+      },
+      {
+        "en": "Just one more page",
+        "zh-CN": "睡前再读一页",
+        "ja": "寝る前にあと1ページ"
+      },
+      {
+        "en": "Set the alarm for tomorrow",
+        "zh-CN": "睡前安排好明早的事",
+        "ja": "明日の朝に備えてアラームを設定する"
+      },
+      {
+        "en": "Who is in the photo?",
+        "zh-CN": "指着照片介绍家人",
+        "ja": "写真を見ながら家族を紹介する"
+      },
+      {
+        "en": "Which aunt is coming?",
+        "zh-CN": "今天来的是哪位阿姨",
+        "ja": "どちらのおばさんが来る？"
+      },
+      {
+        "en": "Two homes in one building",
+        "zh-CN": "两代人住同一栋楼",
+        "ja": "親子二世帯が同じ建物で暮らす"
+      },
+      {
+        "en": "A cousin back from Singapore",
+        "zh-CN": "表姐从新加坡回来",
+        "ja": "シンガポールから帰省したいとこ"
+      },
+      {
+        "en": "A gift for the new baby",
+        "zh-CN": "给新生儿挑礼物",
+        "ja": "赤ちゃんへの贈り物を選ぶ"
+      },
+      {
+        "en": "A family photo with everyone",
+        "zh-CN": "把全家人都拍进去",
+        "ja": "家族全員で記念撮影"
+      },
+      {
+        "en": "Morning drop-off",
+        "zh-CN": "早上送孩子上学",
+        "ja": "朝の学校への送り"
+      },
+      {
+        "en": "A note in the parents' group",
+        "zh-CN": "家长群里的通知",
+        "ja": "保護者グループの連絡を読む"
+      },
+      {
+        "en": "A uniform for sports day",
+        "zh-CN": "运动会穿哪套校服",
+        "ja": "運動会の服装を確認する"
+      },
+      {
+        "en": "An early finish on Friday",
+        "zh-CN": "周五提前放学",
+        "ja": "金曜日の早い下校"
+      },
+      {
+        "en": "Someone else at pickup",
+        "zh-CN": "临时换人接孩子",
+        "ja": "迎えに行く人の変更"
+      },
+      {
+        "en": "A club meeting runs late",
+        "zh-CN": "社团活动延迟结束",
+        "ja": "クラブ活動が長引いたら"
+      },
+      {
+        "en": "A phone screen for Dad",
+        "zh-CN": "给爸爸调大手机字号",
+        "ja": "父のスマホの文字を大きくする"
+      },
+      {
+        "en": "Carrying groceries upstairs",
+        "zh-CN": "帮长辈提菜上楼",
+        "ja": "買い物袋を持って階段を上がる"
+      },
+      {
+        "en": "A free morning for Grandma",
+        "zh-CN": "陪外婆去公园",
+        "ja": "祖母と公園に出かける朝"
+      },
+      {
+        "en": "A call between siblings",
+        "zh-CN": "和兄妹商量轮流探望",
+        "ja": "きょうだいで訪ねる日を決める"
+      },
+      {
+        "en": "Taking out the rubbish",
+        "zh-CN": "谁去倒垃圾",
+        "ja": "ごみ出しの分担"
+      },
+      {
+        "en": "Covering for a busy sister",
+        "zh-CN": "家人临时加班怎么换班",
+        "ja": "残業になった家族の代わりをする"
+      },
+      {
+        "en": "Planning the reunion dinner",
+        "zh-CN": "安排年夜饭",
+        "ja": "旧暦の大みそかの食事を計画する"
+      },
+      {
+        "en": "A red envelope for a niece",
+        "zh-CN": "给侄女准备红包",
+        "ja": "めいに渡すお年玉"
+      },
+      {
+        "en": "Visiting after New Year",
+        "zh-CN": "约时间上门拜年",
+        "ja": "新年の挨拶に伺う"
+      },
+      {
+        "en": "Sharing mooncakes",
+        "zh-CN": "切月饼尝不同的馅",
+        "ja": "月餅を切り分けて味見する"
+      },
+      {
+        "en": "An invitation for Hari Raya",
+        "zh-CN": "受邀到吉隆坡朋友家过开斋节",
+        "ja": "クアラルンプールの友人宅でハリラヤを祝う"
+      },
+      {
+        "en": "Two families, one holiday",
+        "zh-CN": "假期怎么兼顾两家",
+        "ja": "連休に両家を訪ねる"
+      },
+      {
+        "en": "What's good today?",
+        "zh-CN": "今天哪种菜新鲜",
+        "ja": "今日のおすすめの野菜"
+      },
+      {
+        "en": "From jin to kilos in Chengdu",
+        "zh-CN": "在成都买菜问清斤和公斤",
+        "ja": "成都の市場で斤とキロを確認する"
+      },
+      {
+        "en": "Ripe mangoes for the weekend",
+        "zh-CN": "挑周末吃的芒果",
+        "ja": "週末に食べ頃のマンゴーを選ぶ"
+      },
+      {
+        "en": "At the fish stall",
+        "zh-CN": "请鱼摊帮忙处理鱼",
+        "ja": "魚屋で下処理をお願いする"
+      },
+      {
+        "en": "Checking the scale",
+        "zh-CN": "称重时多了一点",
+        "ja": "量り売りで重さを調整する"
+      },
+      {
+        "en": "A meal on a budget",
+        "zh-CN": "按预算买齐一顿菜",
+        "ja": "予算内で一食分をそろえる"
+      },
+      {
+        "en": "Measuring rice for four",
+        "zh-CN": "四个人量米煮饭",
+        "ja": "4人分の米を量る"
+      },
+      {
+        "en": "Getting the vegetables ready",
+        "zh-CN": "洗菜、切菜、分工",
+        "ja": "野菜の下ごしらえを分担する"
+      },
+      {
+        "en": "Tomatoes and eggs in the wok",
+        "zh-CN": "学做番茄炒蛋",
+        "ja": "トマトと卵の炒め物を教わる"
+      },
+      {
+        "en": "A taste of the soup",
+        "zh-CN": "尝汤调味",
+        "ja": "スープの味見をする"
+      },
+      {
+        "en": "No coconut milk at home",
+        "zh-CN": "做咖喱时发现缺椰奶",
+        "ja": "カレー用のココナッツミルクがない"
+      },
+      {
+        "en": "Everything on the table at six",
+        "zh-CN": "六点准时开饭",
+        "ja": "6時に食事をそろえる"
+      },
+      {
+        "en": "One order for the whole office",
+        "zh-CN": "办公室一起点外卖",
+        "ja": "職場でまとめて出前を頼む"
+      },
+      {
+        "en": "A note for the kitchen",
+        "zh-CN": "写清外卖备注",
+        "ja": "出前の要望欄に書く"
+      },
+      {
+        "en": "Directions for the rider",
+        "zh-CN": "给外卖员指路",
+        "ja": "配達員に道を伝える"
+      },
+      {
+        "en": "Lunch is running late",
+        "zh-CN": "午饭迟迟没送到",
+        "ja": "昼食の配達が遅れている"
+      },
+      {
+        "en": "Only one drink arrived",
+        "zh-CN": "少送了一杯饮料",
+        "ja": "飲み物が一つ足りない"
+      },
+      {
+        "en": "Soup spilled in the bag",
+        "zh-CN": "汤洒了怎么处理",
+        "ja": "袋の中でスープがこぼれた"
+      },
+      {
+        "en": "A table at a Singapore hawker centre",
+        "zh-CN": "在新加坡熟食中心找座位",
+        "ja": "シンガポールの屋台街で席を探す"
+      },
+      {
+        "en": "Which queue for chicken rice?",
+        "zh-CN": "鸡饭档前排哪条队",
+        "ja": "チキンライスの列を見分ける"
+      },
+      {
+        "en": "Ordering kopi in a local coffee shop",
+        "zh-CN": "在南洋咖啡店点咖啡",
+        "ja": "地元の店でコピを注文する"
+      },
+      {
+        "en": "Choosing dishes at a mixed rice stall",
+        "zh-CN": "在经济饭档选菜",
+        "ja": "おかずを選んでご飯にのせてもらう"
+      },
+      {
+        "en": "Where do the trays go?",
+        "zh-CN": "饭后找托盘回收处",
+        "ja": "トレーの返却場所を探す"
+      },
+      {
+        "en": "One last stop at a Bangkok night market",
+        "zh-CN": "曼谷夜市最后一摊",
+        "ja": "バンコクの夜市で最後の一品"
+      },
+      {
+        "en": "Extra bowls to share a dish",
+        "zh-CN": "合菜多要几个小碗",
+        "ja": "取り分け用のおわんを頼む"
+      },
+      {
+        "en": "Two levels of spice",
+        "zh-CN": "一桌人吃辣程度不同",
+        "ja": "辛さの好みが違うとき"
+      },
+      {
+        "en": "Does the soup contain meat?",
+        "zh-CN": "素食者问清汤底",
+        "ja": "菜食の人がスープの材料を確かめる"
+      },
+      {
+        "en": "Choosing a halal restaurant together",
+        "zh-CN": "和朋友一起找清真餐厅",
+        "ja": "友人とハラールの店を選ぶ"
+      },
+      {
+        "en": "Checking ingredients before ordering",
+        "zh-CN": "点餐前说明过敏情况",
+        "ja": "注文前にアレルギーを伝える"
+      },
+      {
+        "en": "Ordering for a mixed group",
+        "zh-CN": "给不同口味的一桌人点菜",
+        "ja": "好みの違うグループの注文をまとめる"
+      },
+      {
+        "en": "Hot outside, cool inside",
+        "zh-CN": "室外热，办公室冷",
+        "ja": "外は暑くオフィスは寒い"
+      },
+      {
+        "en": "Shoes for a wet commute",
+        "zh-CN": "雨天通勤穿什么鞋",
+        "ja": "雨の通勤に履く靴"
+      },
+      {
+        "en": "What to wear for a family photo",
+        "zh-CN": "拍全家福怎么搭配",
+        "ja": "家族写真の色合わせ"
+      },
+      {
+        "en": "Dinner after work",
+        "zh-CN": "下班直接去聚餐",
+        "ja": "仕事帰りの食事会の服装"
+      },
+      {
+        "en": "The weather changes on the train ride",
+        "zh-CN": "坐火车去外地怎么带衣服",
+        "ja": "列車で気温の違う町へ"
+      },
+      {
+        "en": "Clothes for a temple visit in Chiang Mai",
+        "zh-CN": "清迈参观寺庙前确认着装",
+        "ja": "チェンマイの寺院で服装を確認する"
+      },
+      {
+        "en": "A white shirt in the dark load",
+        "zh-CN": "深色衣物里混了件白衬衫",
+        "ja": "濃い色の洗濯物に白いシャツ"
+      },
+      {
+        "en": "Checking the pockets",
+        "zh-CN": "洗前掏口袋",
+        "ja": "洗う前にポケットを確認する"
+      },
+      {
+        "en": "Sharing a washing machine",
+        "zh-CN": "合用洗衣机约时间",
+        "ja": "共用の洗濯機を使う順番"
+      },
+      {
+        "en": "Hanging sheets on a small balcony",
+        "zh-CN": "小阳台上晾床单",
+        "ja": "狭いベランダにシーツを干す"
+      },
+      {
+        "en": "A sudden shower in Johor Bahru",
+        "zh-CN": "新山午后阵雨赶紧收衣服",
+        "ja": "ジョホールバルのにわか雨で洗濯物を取り込む"
+      },
+      {
+        "en": "A stain before tomorrow's interview",
+        "zh-CN": "面试前发现衣服有污渍",
+        "ja": "面接前にシャツの染みに気づく"
+      },
+      {
+        "en": "Shortening new trousers",
+        "zh-CN": "新裤子改裤脚",
+        "ja": "新品のズボンの裾上げ"
+      },
+      {
+        "en": "A loose waist",
+        "zh-CN": "裤腰太松了",
+        "ja": "ウエストを詰めてもらう"
+      },
+      {
+        "en": "A button came off",
+        "zh-CN": "衬衫掉了一颗扣子",
+        "ja": "シャツのボタンが取れた"
+      },
+      {
+        "en": "A broken zip on a backpack",
+        "zh-CN": "修双肩包拉链",
+        "ja": "リュックのファスナーを修理する"
+      },
+      {
+        "en": "A shoe coming apart",
+        "zh-CN": "鞋底开胶了",
+        "ja": "靴底がはがれてきた"
+      },
+      {
+        "en": "Checking a repair before leaving",
+        "zh-CN": "取件时检查是否修好",
+        "ja": "受け取り時に仕上がりを確かめる"
+      },
+      {
+        "en": "Whose code do I scan?",
+        "zh-CN": "谁扫谁的码",
+        "ja": "どちらのコードを読み取る？"
+      },
+      {
+        "en": "Waiting for payment to go through",
+        "zh-CN": "支付显示处理中",
+        "ja": "決済が処理中のまま"
+      },
+      {
+        "en": "Checking the change",
+        "zh-CN": "核对现金找零",
+        "ja": "お釣りを確かめる"
+      },
+      {
+        "en": "A discount that didn't appear",
+        "zh-CN": "优惠券怎么没减钱",
+        "ja": "クーポンの割引が反映されない"
+      },
+      {
+        "en": "Splitting the bill with friends",
+        "zh-CN": "朋友聚餐怎么分账",
+        "ja": "友達と会計を分ける"
+      },
+      {
+        "en": "A receipt for the whole table",
+        "zh-CN": "核对整桌小票和发票",
+        "ja": "全員分の明細と領収書を確認する"
+      },
+      {
+        "en": "Reading the size chart",
+        "zh-CN": "看网购尺码表",
+        "ja": "サイズ表を読み解く"
+      },
+      {
+        "en": "Changing a delivery address",
+        "zh-CN": "发货前改收货地址",
+        "ja": "発送前に届け先を変更する"
+      },
+      {
+        "en": "A locker door that won't open",
+        "zh-CN": "快递柜打不开",
+        "ja": "宅配ロッカーが開かない"
+      },
+      {
+        "en": "A different color from the order",
+        "zh-CN": "实物颜色和订单不符",
+        "ja": "注文と違う色が届いた"
+      },
+      {
+        "en": "A courier pickup from home",
+        "zh-CN": "预约上门取退件",
+        "ja": "返品の集荷を依頼する"
+      },
+      {
+        "en": "Following up on a return",
+        "zh-CN": "退件签收后跟进退款",
+        "ja": "返送後の返金状況を確認する"
+      },
+      {
+        "en": "Calling about a listing",
+        "zh-CN": "打听房源是否还在",
+        "ja": "空室を問い合わせる"
+      },
+      {
+        "en": "Light and noise at different hours",
+        "zh-CN": "看采光和噪音",
+        "ja": "日当たりと騒音を確かめる"
+      },
+      {
+        "en": "What the rent covers",
+        "zh-CN": "房租里包了哪些费用",
+        "ja": "家賃に含まれる費用を聞く"
+      },
+      {
+        "en": "First month's payment",
+        "zh-CN": "算清入住前要付多少钱",
+        "ja": "入居時の支払額を確かめる"
+      },
+      {
+        "en": "Sharing a kitchen in a flat",
+        "zh-CN": "合租厨房怎么用",
+        "ja": "共用キッチンの使い方を相談する"
+      },
+      {
+        "en": "Choosing between two rooms",
+        "zh-CN": "在两间房之间做决定",
+        "ja": "二つの部屋から選ぶ"
+      },
+      {
+        "en": "Booking a moving van",
+        "zh-CN": "预约搬家车",
+        "ja": "引っ越しの車を手配する"
+      },
+      {
+        "en": "Labels for the movers",
+        "zh-CN": "给搬家纸箱贴标签",
+        "ja": "引っ越しの箱に行き先を書く"
+      },
+      {
+        "en": "Reserving the service lift",
+        "zh-CN": "预约搬家电梯",
+        "ja": "荷物用エレベーターの予約"
+      },
+      {
+        "en": "Will the sofa fit?",
+        "zh-CN": "沙发能搬进门吗",
+        "ja": "ソファが玄関を通るか測る"
+      },
+      {
+        "en": "Buying a secondhand desk",
+        "zh-CN": "买二手书桌约自提",
+        "ja": "中古の机を自分で引き取る"
+      },
+      {
+        "en": "One box short on moving day",
+        "zh-CN": "搬完家少了一箱",
+        "ja": "引っ越しの荷物が一箱足りない"
+      },
+      {
+        "en": "Getting a gate card",
+        "zh-CN": "办理门禁卡",
+        "ja": "入館カードを作る"
+      },
+      {
+        "en": "A visitor at the security desk",
+        "zh-CN": "跟门岗确认访客到访",
+        "ja": "入口で来客の到着を確認する"
+      },
+      {
+        "en": "A notice about the water supply",
+        "zh-CN": "看懂小区停水通知",
+        "ja": "断水のお知らせを読む"
+      },
+      {
+        "en": "A higher electricity bill",
+        "zh-CN": "电费怎么比上月高",
+        "ja": "電気代が上がった理由を確かめる"
+      },
+      {
+        "en": "An internet installation window",
+        "zh-CN": "约宽带上门安装",
+        "ja": "ネット回線の工事を予約する"
+      },
+      {
+        "en": "When the whole building loses internet",
+        "zh-CN": "网络中断先核对影响范围",
+        "ja": "ネット障害の範囲を確かめる"
+      },
+      {
+        "en": "Rain coming through a window",
+        "zh-CN": "窗边渗雨怎么说",
+        "ja": "窓から雨が入ることを伝える"
+      },
+      {
+        "en": "A damp smell in the wardrobe",
+        "zh-CN": "衣柜里有股潮味",
+        "ja": "クローゼットの湿ったにおい"
+      },
+      {
+        "en": "The air conditioner drips",
+        "zh-CN": "空调往屋里滴水",
+        "ja": "エアコンから室内に水が落ちる"
+      },
+      {
+        "en": "A slow drain after heavy rain",
+        "zh-CN": "大雨后阳台排水慢",
+        "ja": "大雨の後にベランダの水が引かない"
+      },
+      {
+        "en": "Who covers the repair?",
+        "zh-CN": "维修费用找谁确认",
+        "ja": "修理代の負担を相談する"
+      },
+      {
+        "en": "A repair that needs another visit",
+        "zh-CN": "问题复发，约第二次上门",
+        "ja": "不具合が再発して再訪問を頼む"
+      },
+      {
+        "en": "Just a trim at the barber's",
+        "zh-CN": "理发只修短一点",
+        "ja": "髪を少しだけ整える"
+      },
+      {
+        "en": "A spare key for home",
+        "zh-CN": "给家里多配把钥匙",
+        "ja": "家の合鍵を作る"
+      },
+      {
+        "en": "Printing an application at a copy shop",
+        "zh-CN": "打印店双面打印材料",
+        "ja": "印刷店で書類を両面印刷する"
+      },
+      {
+        "en": "A phone repair quote",
+        "zh-CN": "问手机维修报价",
+        "ja": "スマホ修理の見積もりを聞く"
+      },
+      {
+        "en": "Refilling a water dispenser",
+        "zh-CN": "预约送桶装水",
+        "ja": "ウォーターサーバーの水を注文する"
+      },
+      {
+        "en": "Fitting three errands into lunch",
+        "zh-CN": "午休一趟办三件事",
+        "ja": "昼休みに三つの用事を済ませる"
+      },
+      {
+        "en": "The right exit for the office",
+        "zh-CN": "哪个出口离公司最近",
+        "ja": "オフィスに近い出口を探す"
+      },
+      {
+        "en": "A fare gate won't let me out",
+        "zh-CN": "出站闸机打不开",
+        "ja": "改札を出られない"
+      },
+      {
+        "en": "Letting people off first",
+        "zh-CN": "高峰期先下后上",
+        "ja": "混雑時に降りる人を先に通す"
+      },
+      {
+        "en": "A bus stop has moved",
+        "zh-CN": "施工后公交站移位",
+        "ja": "工事でバス停が移動した"
+      },
+      {
+        "en": "Avoiding stairs with Mum",
+        "zh-CN": "陪妈妈走无台阶的换乘路线",
+        "ja": "母と階段を使わずに乗り換える"
+      },
+      {
+        "en": "Missing the last connection",
+        "zh-CN": "末班车换乘来不及",
+        "ja": "最終の乗り継ぎに間に合わない"
+      },
+      {
+        "en": "Finding the right shared bike",
+        "zh-CN": "找到预约的共享单车",
+        "ja": "予約した自転車を見つける"
+      },
+      {
+        "en": "Ending a bike rental",
+        "zh-CN": "还车后为什么仍在计费",
+        "ja": "自転車の返却と料金を確かめる"
+      },
+      {
+        "en": "A pickup pin at the wrong entrance",
+        "zh-CN": "上车定位在商场另一侧",
+        "ja": "配車のピンがモールの反対側にある"
+      },
+      {
+        "en": "Two similar cars at the airport",
+        "zh-CN": "机场上车核对车牌",
+        "ja": "空港で配車のナンバーを確認する"
+      },
+      {
+        "en": "A toll road or a longer trip?",
+        "zh-CN": "走收费路还是绕行",
+        "ja": "有料道路と一般道を選ぶ"
+      },
+      {
+        "en": "Adding a stop for a passenger",
+        "zh-CN": "中途多接一位家人",
+        "ja": "途中で家族をもう一人迎える"
+      },
+      {
+        "en": "Two stations in one city",
+        "zh-CN": "别把高铁站名听错",
+        "ja": "同じ町の駅名を聞き分ける"
+      },
+      {
+        "en": "When does boarding close?",
+        "zh-CN": "看清检票截止时间",
+        "ja": "改札締切の時刻を確かめる"
+      },
+      {
+        "en": "Finding the correct coach",
+        "zh-CN": "上车找车厢和座位",
+        "ja": "乗る車両と座席を探す"
+      },
+      {
+        "en": "A quick transfer with luggage",
+        "zh-CN": "拖着行李站内换乘",
+        "ja": "荷物を持って駅構内で乗り換える"
+      },
+      {
+        "en": "A ferry ticket in Penang",
+        "zh-CN": "在槟城买渡轮票",
+        "ja": "ペナンでフェリーの切符を買う"
+      },
+      {
+        "en": "Weather delays at the pier",
+        "zh-CN": "码头因天气延误",
+        "ja": "天候でフェリーが遅れたら"
+      },
+      {
+        "en": "Arriving early at a friend's flat",
+        "zh-CN": "比约定时间早到朋友家",
+        "ja": "約束より早く着いたら"
+      },
+      {
+        "en": "At the door in Bangkok",
+        "zh-CN": "在曼谷朋友家门口问礼节",
+        "ja": "バンコクの友人宅の玄関で"
+      },
+      {
+        "en": "A small gift from home",
+        "zh-CN": "给朋友带点家乡特产",
+        "ja": "地元のお土産を手渡す"
+      },
+      {
+        "en": "Making a guest comfortable",
+        "zh-CN": "客人进门怎样招呼",
+        "ja": "来客にくつろいでもらう"
+      },
+      {
+        "en": "When the host offers more food",
+        "zh-CN": "主人劝菜时怎么回应",
+        "ja": "料理をもっと勧められたら"
+      },
+      {
+        "en": "Leaving in time for the last bus",
+        "zh-CN": "告辞并约下次回请",
+        "ja": "終バスに合わせていとまを告げる"
+      },
+      {
+        "en": "A call across three cities",
+        "zh-CN": "三座城市约时间",
+        "ja": "三つの都市で通話時刻を合わせる"
+      },
+      {
+        "en": "An easy route for Dad",
+        "zh-CN": "给爸爸安排少走路的路线",
+        "ja": "父のために歩く距離を減らす"
+      },
+      {
+        "en": "A lunch everyone can enjoy",
+        "zh-CN": "选一家大家都能吃的餐厅",
+        "ja": "みんなで楽しめる昼食を選ぶ"
+      },
+      {
+        "en": "Keeping the day within budget",
+        "zh-CN": "把午饭和交通控制在预算里",
+        "ja": "昼食と交通費を予算に収める"
+      },
+      {
+        "en": "Moving the plan indoors",
+        "zh-CN": "下雨了，改成室内活动",
+        "ja": "雨なら屋内の予定に変える"
+      },
+      {
+        "en": "One clear update for the group",
+        "zh-CN": "把最终安排发到群里",
+        "ja": "決まった予定をグループに知らせる"
       }
     ],
     "units": [
@@ -400,10 +1442,42 @@
           "zh-CN": "见面与寒暄",
           "ja": "あいさつと雑談"
         },
+        "focus": [
+          [
+            "meet",
+            "quiet",
+            "just moved in"
+          ],
+          [
+            "sit",
+            "class",
+            "mind if I"
+          ],
+          [
+            "town",
+            "sea",
+            "grew up"
+          ],
+          [
+            "swim",
+            "week",
+            "in my free time"
+          ],
+          [
+            "soon",
+            "only",
+            "how have you been"
+          ],
+          [
+            "door",
+            "know",
+            "have to get going"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-01.json",
-          "sha256": "04798cd7f019b25e7b4980dc34d327c5a72fc4d3dcdaa951017e52ec6fb87635",
-          "bytes": 15443
+          "sha256": "379b747b50eb5c5cec39d4ec55fc5e2005d9267038bb905493175e91942017f7",
+          "bytes": 17429
         }
       },
       {
@@ -413,10 +1487,42 @@
           "zh-CN": "听不清时怎么说",
           "ja": "聞き返しと確認"
         },
+        "focus": [
+          [
+            "say",
+            "slowly",
+            "a bit more slowly"
+          ],
+          [
+            "call",
+            "sure",
+            "as in"
+          ],
+          [
+            "repeat",
+            "last",
+            "last four digits"
+          ],
+          [
+            "both",
+            "cash",
+            "did you say"
+          ],
+          [
+            "mean",
+            "deposit",
+            "what does"
+          ],
+          [
+            "desk",
+            "order",
+            "just to make sure"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-02.json",
-          "sha256": "b23aadfc2bb47f817b28bd7fbf0962de4d9b8fe7c0f86359e116c55a579110e0",
-          "bytes": 15302
+          "sha256": "50aa7417a125efcbdd7c1a51b62d248c56ef8071ea2dd10d4c73088467e5b752",
+          "bytes": 17326
         }
       },
       {
@@ -426,10 +1532,42 @@
           "zh-CN": "点餐与饮食",
           "ja": "食事と注文"
         },
+        "focus": [
+          [
+            "small",
+            "coffee",
+            "could I get"
+          ],
+          [
+            "wait",
+            "outside",
+            "a table for two"
+          ],
+          [
+            "chicken",
+            "rice",
+            "come with"
+          ],
+          [
+            "eat",
+            "recommend",
+            "on the side"
+          ],
+          [
+            "item",
+            "pack",
+            "I ordered"
+          ],
+          [
+            "pay",
+            "card",
+            "pay separately"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-03.json",
-          "sha256": "7a32e7f505f0bd74ad8d02eb0adf521488e6b63d4b05e180bd26a7d0832b36d6",
-          "bytes": 15084
+          "sha256": "5771089152167019db60c25e3a3714f06653eaed76c25ae7aa86635aa1c356eb",
+          "bytes": 17061
         }
       },
       {
@@ -439,10 +1577,42 @@
           "zh-CN": "购物与退换",
           "ja": "買い物と返品"
         },
+        "focus": [
+          [
+            "sell",
+            "fresh",
+            "looking for"
+          ],
+          [
+            "try",
+            "short",
+            "try this on"
+          ],
+          [
+            "difference",
+            "fit",
+            "the difference between"
+          ],
+          [
+            "below",
+            "own",
+            "was marked"
+          ],
+          [
+            "exchange",
+            "decide",
+            "exchange this"
+          ],
+          [
+            "yesterday",
+            "show",
+            "a refund"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-04.json",
-          "sha256": "046c85a3209ff53fb72bc14bcd573311e84155d4325446022b5be013f4ce0d92",
-          "bytes": 15412
+          "sha256": "6acac202569b9cd44d7b29d89503f8c4354f7638a7c2d8970bfc25ebcff07f08",
+          "bytes": 17394
         }
       },
       {
@@ -452,10 +1622,42 @@
           "zh-CN": "问路与出行",
           "ja": "道案内と交通"
         },
+        "focus": [
+          [
+            "turn",
+            "left",
+            "get to"
+          ],
+          [
+            "wrong",
+            "cross",
+            "go to"
+          ],
+          [
+            "ticket",
+            "change",
+            "one-way ticket"
+          ],
+          [
+            "stop",
+            "direction",
+            "get off at"
+          ],
+          [
+            "entrance",
+            "beside",
+            "standing outside"
+          ],
+          [
+            "train",
+            "connection",
+            "in time for"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-05.json",
-          "sha256": "5ea5edc60abebde77f9cd7b06c8c982e710314de4f77cbad75b647c98736edfb",
-          "bytes": 15407
+          "sha256": "050bc5e482438b4a3530fad5b674d18036da2335733bc58ce744df356354c764",
+          "bytes": 17387
         }
       },
       {
@@ -465,10 +1667,42 @@
           "zh-CN": "邀约与安排",
           "ja": "誘いと予定"
         },
+        "focus": [
+          [
+            "lake",
+            "morning",
+            "feel like"
+          ],
+          [
+            "show",
+            "meet",
+            "works best"
+          ],
+          [
+            "already",
+            "bring",
+            "I already have plans"
+          ],
+          [
+            "traffic",
+            "glass",
+            "running late"
+          ],
+          [
+            "hand",
+            "start",
+            "a hand with"
+          ],
+          [
+            "museum",
+            "place",
+            "instead of"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-06.json",
-          "sha256": "27beb65c5facf1c2300a08c56d0685b1d7bf6e8df641cdfbb3ddac31402295dc",
-          "bytes": 15092
+          "sha256": "047918c4b45a3bbf849700d8755e8c4deaf5ad8e8d8cc8c3f1bb670ba6c80f2c",
+          "bytes": 17102
         }
       },
       {
@@ -478,10 +1712,42 @@
           "zh-CN": "电话与预约",
           "ja": "電話と予約"
         },
+        "focus": [
+          [
+            "speak",
+            "ask",
+            "leave a message"
+          ],
+          [
+            "text",
+            "part",
+            "breaking up"
+          ],
+          [
+            "appointment",
+            "make",
+            "an appointment for"
+          ],
+          [
+            "move",
+            "perfect",
+            "move my appointment"
+          ],
+          [
+            "cancel",
+            "notice",
+            "need to cancel"
+          ],
+          [
+            "expect",
+            "details",
+            "could we make it"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-07.json",
-          "sha256": "095c36855b2afe46ccdefd193cf80eb8afdca00ca750f44f0a0150f8084e6747",
-          "bytes": 16379
+          "sha256": "e9a24c0fb479c3134f339b5ab6dee73e29ef6a7e368bb86ca4aee94cb3c67011",
+          "bytes": 18459
         }
       },
       {
@@ -491,10 +1757,42 @@
           "zh-CN": "居家与邻里",
           "ja": "暮らしと近所付き合い"
         },
+        "focus": [
+          [
+            "check",
+            "hour",
+            "a package for you"
+          ],
+          [
+            "under",
+            "together",
+            "I'll take care of"
+          ],
+          [
+            "loud",
+            "music",
+            "turn it down"
+          ],
+          [
+            "floor",
+            "kitchen",
+            "there's a leak"
+          ],
+          [
+            "bring",
+            "flat",
+            "bring it back"
+          ],
+          [
+            "favor",
+            "water",
+            "while I'm away"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-08.json",
-          "sha256": "a1d23e77cfd4f94d5710cf35d35e6c08b883268abf496f4bfb8e536b8e2410b4",
-          "bytes": 15520
+          "sha256": "749d69b795cd7bcd31f59de4048c1d10aacaa5155772d57e6c36a9c39f7dcb2c",
+          "bytes": 17523
         }
       },
       {
@@ -504,10 +1802,42 @@
           "zh-CN": "旅行与住宿",
           "ja": "旅行と宿泊"
         },
+        "focus": [
+          [
+            "breakfast",
+            "included",
+            "a reservation under"
+          ],
+          [
+            "leave",
+            "around",
+            "leave my bags"
+          ],
+          [
+            "work",
+            "room",
+            "doesn't seem to"
+          ],
+          [
+            "nearby",
+            "map",
+            "within walking distance"
+          ],
+          [
+            "bill",
+            "charge",
+            "what this charge is for"
+          ],
+          [
+            "flight",
+            "book",
+            "one more night"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-09.json",
-          "sha256": "958dad143844cfa83d04c1963b9d152c2b4fa92e3183998853e51ce064b77296",
-          "bytes": 16581
+          "sha256": "0834d8b3732b96be9c9f5932ac895b70c2d4646822830e68b639f72b2a8ac2d8",
+          "bytes": 18596
         }
       },
       {
@@ -517,10 +1847,42 @@
           "zh-CN": "办事与求助",
           "ja": "身近なサービス"
         },
+        "focus": [
+          [
+            "send",
+            "track",
+            "how much would it cost"
+          ],
+          [
+            "library",
+            "recent",
+            "sign up for"
+          ],
+          [
+            "fill",
+            "date",
+            "fill this in"
+          ],
+          [
+            "turn",
+            "first",
+            "here for"
+          ],
+          [
+            "brown",
+            "button",
+            "I may have left"
+          ],
+          [
+            "job",
+            "ready",
+            "calling to check"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-10.json",
-          "sha256": "3e1d47453fe123a6be4649d4d2974650a58ea98aa7462553b053b2ca2298ec52",
-          "bytes": 16007
+          "sha256": "87b8c5dea0da0c17431b07ee701dd527ff5a8c6e2c80650390b3e52c17a52ee0",
+          "bytes": 18060
         }
       },
       {
@@ -530,10 +1892,42 @@
           "zh-CN": "与同事沟通",
           "ja": "職場での会話"
         },
+        "focus": [
+          [
+            "team",
+            "meeting",
+            "just joined"
+          ],
+          [
+            "report",
+            "whole",
+            "do you mean"
+          ],
+          [
+            "use",
+            "change",
+            "show me how to"
+          ],
+          [
+            "answers",
+            "comments",
+            "so far"
+          ],
+          [
+            "might",
+            "send",
+            "a little more time"
+          ],
+          [
+            "guest",
+            "behind",
+            "take over"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-11.json",
-          "sha256": "e8869517a2e9e91d373702bc5dd7fbc44e62b6f66db9428afb88fd63f029d8ad",
-          "bytes": 16500
+          "sha256": "4916fa7dbfea98d1e8ba362d195ebc8b72a0e166bb6accb5a8ba202ec231f3f9",
+          "bytes": 18522
         }
       },
       {
@@ -543,10 +1937,1392 @@
           "zh-CN": "综合情景挑战",
           "ja": "実践チャレンジ"
         },
+        "focus": [
+          [
+            "main",
+            "street",
+            "across the street"
+          ],
+          [
+            "enough",
+            "fruit",
+            "enough for"
+          ],
+          [
+            "above",
+            "bridge",
+            "must be"
+          ],
+          [
+            "driver",
+            "before",
+            "is there any way"
+          ],
+          [
+            "spend",
+            "include",
+            "would that include"
+          ],
+          [
+            "move",
+            "together",
+            "let me make sure"
+          ]
+        ],
         "body": {
           "path": "courses/everyday-speaking/unit-12.json",
-          "sha256": "8324e533ae5176a3b6a07ad9ecc99813629830b0318961881a7ea0817102b643",
-          "bytes": 19928
+          "sha256": "09d2c029d8589a1e3158dbb5c811b1f1322462cd72595f3c04a6bc57be9d7b45",
+          "bytes": 21944
+        }
+      },
+      {
+        "unit": 13,
+        "title": {
+          "en": "Waking up together",
+          "zh-CN": "早起和洗漱",
+          "ja": "起きてから身支度まで"
+        },
+        "focus": [
+          [
+            "time",
+            "early",
+            "wake me up"
+          ],
+          [
+            "first",
+            "need",
+            "go ahead"
+          ],
+          [
+            "blue",
+            "mine",
+            "the one on the left"
+          ],
+          [
+            "hot",
+            "hair",
+            "wash my hair"
+          ],
+          [
+            "open",
+            "light",
+            "let some air in"
+          ],
+          [
+            "late",
+            "leave",
+            "on the way"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-13.json",
+          "sha256": "71f55e2f5e0461d0644809d048d03d0a7407d3b6b34b20ebe2b8973ca6ccf604",
+          "bytes": 15931
+        }
+      },
+      {
+        "unit": 14,
+        "title": {
+          "en": "Breakfast on the street",
+          "zh-CN": "楼下的早餐摊",
+          "ja": "街角で買う朝ご飯"
+        },
+        "focus": [
+          [
+            "two",
+            "meat",
+            "one of each"
+          ],
+          [
+            "warm",
+            "sugar",
+            "without sugar"
+          ],
+          [
+            "egg",
+            "extra",
+            "a little less"
+          ],
+          [
+            "bread",
+            "side",
+            "can I try some"
+          ],
+          [
+            "line",
+            "long",
+            "how long does it take"
+          ],
+          [
+            "take",
+            "both",
+            "to take away"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-14.json",
+          "sha256": "8f7f5e442c7cc2fc9e9bdbd56848593f14ccd624901183375edabbf4d8181be0",
+          "bytes": 17201
+        }
+      },
+      {
+        "unit": 15,
+        "title": {
+          "en": "Getting out the door",
+          "zh-CN": "出门前再检查一遍",
+          "ja": "家を出る前の確認"
+        },
+        "focus": [
+          [
+            "key",
+            "bag",
+            "have a look"
+          ],
+          [
+            "phone",
+            "charge",
+            "plug it in"
+          ],
+          [
+            "book",
+            "bottle",
+            "don't forget"
+          ],
+          [
+            "rain",
+            "share",
+            "just in case"
+          ],
+          [
+            "fan",
+            "door",
+            "turn off"
+          ],
+          [
+            "gate",
+            "wait",
+            "wait for me"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-15.json",
+          "sha256": "5721783cedfd9889e8d9e1aab8de9e7734afeb2d6f7450cfb053d737e3481dc7",
+          "bytes": 16648
+        }
+      },
+      {
+        "unit": 16,
+        "title": {
+          "en": "From clocking in to lunch",
+          "zh-CN": "从上班打卡到午休",
+          "ja": "出勤から昼休みまで"
+        },
+        "focus": [
+          [
+            "start",
+            "work",
+            "clock in"
+          ],
+          [
+            "free",
+            "desk",
+            "is this seat free"
+          ],
+          [
+            "water",
+            "button",
+            "press and hold"
+          ],
+          [
+            "rice",
+            "fish",
+            "half a bowl"
+          ],
+          [
+            "heat",
+            "minute",
+            "heat it up"
+          ],
+          [
+            "break",
+            "back",
+            "a short break"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-16.json",
+          "sha256": "09d02e9988735d6395707076f3f894ea4d51ee62cab300e3e096783eb731d806",
+          "bytes": 17058
+        }
+      },
+      {
+        "unit": 17,
+        "title": {
+          "en": "On the way home",
+          "zh-CN": "下班顺路办事",
+          "ja": "仕事帰りの用事"
+        },
+        "focus": [
+          [
+            "finish",
+            "home",
+            "on time"
+          ],
+          [
+            "pick",
+            "station",
+            "pick you up"
+          ],
+          [
+            "milk",
+            "shop",
+            "run out of"
+          ],
+          [
+            "name",
+            "number",
+            "here to collect"
+          ],
+          [
+            "bus",
+            "full",
+            "get on"
+          ],
+          [
+            "dinner",
+            "save",
+            "start without me"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-17.json",
+          "sha256": "753a961b01029eaccb07e704e824aaadc7c3e8fcafb88aa3ab8b6cee6f95e967",
+          "bytes": 16592
+        }
+      },
+      {
+        "unit": 18,
+        "title": {
+          "en": "An evening at home",
+          "zh-CN": "晚饭后到睡前",
+          "ja": "夕食後から寝るまで"
+        },
+        "focus": [
+          [
+            "enough",
+            "more",
+            "a bit more"
+          ],
+          [
+            "clear",
+            "table",
+            "clear the table"
+          ],
+          [
+            "walk",
+            "park",
+            "go for a walk"
+          ],
+          [
+            "hear",
+            "face",
+            "can you hear me"
+          ],
+          [
+            "page",
+            "bed",
+            "time for bed"
+          ],
+          [
+            "set",
+            "tomorrow",
+            "set the alarm"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-18.json",
+          "sha256": "704a78265a2f50b136ab6cc694bae287e403eb8b469fed3baebe06545492e718",
+          "bytes": 16896
+        }
+      },
+      {
+        "unit": 19,
+        "title": {
+          "en": "Family and relatives",
+          "zh-CN": "家人与亲戚",
+          "ja": "家族と親戚"
+        },
+        "focus": [
+          [
+            "family",
+            "brother",
+            "next to me"
+          ],
+          [
+            "sister",
+            "mother",
+            "on my mother's side"
+          ],
+          [
+            "parents",
+            "live",
+            "in the same building"
+          ],
+          [
+            "stay",
+            "month",
+            "back for a visit"
+          ],
+          [
+            "baby",
+            "gift",
+            "what about"
+          ],
+          [
+            "photo",
+            "everyone",
+            "fit everyone in"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-19.json",
+          "sha256": "1026a8eefd4f7da20d157129a119da3647c44aa1e28e8210954c51529009f2a8",
+          "bytes": 17788
+        }
+      },
+      {
+        "unit": 20,
+        "title": {
+          "en": "School runs and family messages",
+          "zh-CN": "接送孩子与家校沟通",
+          "ja": "送迎と学校からの連絡"
+        },
+        "focus": [
+          [
+            "school",
+            "drive",
+            "drop her off"
+          ],
+          [
+            "message",
+            "group",
+            "send it to me"
+          ],
+          [
+            "wear",
+            "white",
+            "they need to wear"
+          ],
+          [
+            "end",
+            "usual",
+            "earlier than usual"
+          ],
+          [
+            "father",
+            "change",
+            "a change of plan"
+          ],
+          [
+            "club",
+            "later",
+            "let me know"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-20.json",
+          "sha256": "c66729969fff0c5be2d37636eaf18b8ed25c3efb7089ba4a1a34eb52df8ff070",
+          "bytes": 18175
+        }
+      },
+      {
+        "unit": 21,
+        "title": {
+          "en": "Sharing care at home",
+          "zh-CN": "照应长辈与分担家务",
+          "ja": "家族の世話と家事の分担"
+        },
+        "focus": [
+          [
+            "read",
+            "size",
+            "make it bigger"
+          ],
+          [
+            "carry",
+            "heavy",
+            "let me help"
+          ],
+          [
+            "slow",
+            "rest",
+            "take your time"
+          ],
+          [
+            "visit",
+            "turns",
+            "take turns"
+          ],
+          [
+            "paper",
+            "plastic",
+            "take out the rubbish"
+          ],
+          [
+            "busy",
+            "clean",
+            "leave it to me"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-21.json",
+          "sha256": "65a0fbe8ff2cb722cdc1a0369e86f885289c162ea514e14aa664a4721050ea68",
+          "bytes": 18265
+        }
+      },
+      {
+        "unit": 22,
+        "title": {
+          "en": "Celebrations with family and friends",
+          "zh-CN": "团圆饭与节庆往来",
+          "ja": "家族や友人と祝う行事"
+        },
+        "focus": [
+          [
+            "year",
+            "person",
+            "in person"
+          ],
+          [
+            "give",
+            "red",
+            "how much should I"
+          ],
+          [
+            "afternoon",
+            "morning",
+            "come by"
+          ],
+          [
+            "cut",
+            "piece",
+            "cut it into"
+          ],
+          [
+            "bring",
+            "fruit",
+            "would it be all right"
+          ],
+          [
+            "holiday",
+            "spend",
+            "the day after"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-22.json",
+          "sha256": "2f2e104a6f82184ceb2217f3e4ef07232e4d4b8e96216171366b3e144a7d77c2",
+          "bytes": 19074
+        }
+      },
+      {
+        "unit": 23,
+        "title": {
+          "en": "A morning at the wet market",
+          "zh-CN": "逛早市和菜市场",
+          "ja": "朝市で食材を買う"
+        },
+        "focus": [
+          [
+            "today",
+            "fresh",
+            "in season"
+          ],
+          [
+            "price",
+            "half",
+            "half a kilo"
+          ],
+          [
+            "soft",
+            "hard",
+            "ready to eat"
+          ],
+          [
+            "whole",
+            "head",
+            "leave it whole"
+          ],
+          [
+            "weight",
+            "less",
+            "a little over"
+          ],
+          [
+            "cost",
+            "left",
+            "how much is left"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-23.json",
+          "sha256": "4b580f2f21f07b6050eb7fb572b098711d9bc25b02609cfbd1edce5633408b42",
+          "bytes": 18033
+        }
+      },
+      {
+        "unit": 24,
+        "title": {
+          "en": "Cooking a meal together",
+          "zh-CN": "一起做家常饭",
+          "ja": "一緒に家庭料理を作る"
+        },
+        "focus": [
+          [
+            "cup",
+            "four",
+            "one more cup"
+          ],
+          [
+            "wash",
+            "thin",
+            "cut them into"
+          ],
+          [
+            "oil",
+            "pan",
+            "put them back"
+          ],
+          [
+            "taste",
+            "salt",
+            "a little more"
+          ],
+          [
+            "use",
+            "instead",
+            "use up"
+          ],
+          [
+            "ready",
+            "before",
+            "by the time"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-24.json",
+          "sha256": "d1559d6d9bf3edd879fae51f75276a575175c7af3aff308acb6e404a35deead6",
+          "bytes": 18134
+        }
+      },
+      {
+        "unit": 25,
+        "title": {
+          "en": "Food delivery from order to refund",
+          "zh-CN": "从点外卖到售后",
+          "ja": "出前の注文から返金まで"
+        },
+        "focus": [
+          [
+            "order",
+            "join",
+            "count me in"
+          ],
+          [
+            "note",
+            "both",
+            "leave out"
+          ],
+          [
+            "building",
+            "right",
+            "on your right"
+          ],
+          [
+            "arrive",
+            "still",
+            "on its way"
+          ],
+          [
+            "missing",
+            "drink",
+            "one is missing"
+          ],
+          [
+            "bag",
+            "back",
+            "get my money back"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-25.json",
+          "sha256": "78a53e737dd1db1542b7487d08cdbbbac3beee5c872dff25e9f9fd522844d4a9",
+          "bytes": 18901
+        }
+      },
+      {
+        "unit": 26,
+        "title": {
+          "en": "Hawker centres and night markets",
+          "zh-CN": "熟食中心与夜市",
+          "ja": "ホーカーセンターと夜市"
+        },
+        "focus": [
+          [
+            "seat",
+            "taken",
+            "are these seats taken"
+          ],
+          [
+            "line",
+            "collect",
+            "line up here"
+          ],
+          [
+            "black",
+            "sweet",
+            "less sweet"
+          ],
+          [
+            "point",
+            "front",
+            "the one in front"
+          ],
+          [
+            "return",
+            "sign",
+            "where do I put"
+          ],
+          [
+            "each",
+            "cash",
+            "between us"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-26.json",
+          "sha256": "399c1710dc046b11e926e3e2b6d954eba23fecbdc96d45bc8d4f9cce72c1bcbc",
+          "bytes": 18890
+        }
+      },
+      {
+        "unit": 27,
+        "title": {
+          "en": "Eating together with different needs",
+          "zh-CN": "一起吃饭，照顾不同需求",
+          "ja": "好みや食事の条件に合わせて食卓を囲む"
+        },
+        "focus": [
+          [
+            "another",
+            "spoon",
+            "could we have"
+          ],
+          [
+            "mild",
+            "separate",
+            "keep it mild"
+          ],
+          [
+            "made",
+            "vegetables",
+            "is it made with"
+          ],
+          [
+            "place",
+            "choose",
+            "what works for you"
+          ],
+          [
+            "contain",
+            "sure",
+            "could you check with"
+          ],
+          [
+            "agree",
+            "check",
+            "just to check"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-27.json",
+          "sha256": "bf74a530b7aef4fcc11fed156bef74788d2bf925572614ffb995f4bf26ebbe8c",
+          "bytes": 20384
+        }
+      },
+      {
+        "unit": 28,
+        "title": {
+          "en": "Getting dressed for the day",
+          "zh-CN": "看天气和场合穿衣",
+          "ja": "天気と予定に合わせて服を選ぶ"
+        },
+        "focus": [
+          [
+            "cold",
+            "light",
+            "take it with you"
+          ],
+          [
+            "shoes",
+            "dry",
+            "a pair of"
+          ],
+          [
+            "color",
+            "match",
+            "goes well with"
+          ],
+          [
+            "dress",
+            "office",
+            "dress up"
+          ],
+          [
+            "weather",
+            "cooler",
+            "put it on"
+          ],
+          [
+            "cover",
+            "rule",
+            "do we need to"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-28.json",
+          "sha256": "8e52da5610e61ab61e06bcd3a120f08cd7b6c9850fd228933d23b1cf39cda238",
+          "bytes": 18959
+        }
+      },
+      {
+        "unit": 29,
+        "title": {
+          "en": "Washing and drying clothes",
+          "zh-CN": "洗衣、晾晒与收衣",
+          "ja": "洗濯から取り込みまで"
+        },
+        "focus": [
+          [
+            "white",
+            "dark",
+            "keep them separate"
+          ],
+          [
+            "pocket",
+            "empty",
+            "take it out"
+          ],
+          [
+            "machine",
+            "use",
+            "as soon as"
+          ],
+          [
+            "hang",
+            "space",
+            "make room for"
+          ],
+          [
+            "rain",
+            "outside",
+            "bring in"
+          ],
+          [
+            "clean",
+            "possible",
+            "by tomorrow morning"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-29.json",
+          "sha256": "1b5cbc3903372f7d4b4cfa8db3f746963ed2c01f2458e3f88ea953d2c8d4ae76",
+          "bytes": 18762
+        }
+      },
+      {
+        "unit": 30,
+        "title": {
+          "en": "Tailors and shoe repair stalls",
+          "zh-CN": "改衣与修鞋",
+          "ja": "服のお直しと靴の修理"
+        },
+        "focus": [
+          [
+            "shorter",
+            "length",
+            "take them up"
+          ],
+          [
+            "loose",
+            "tight",
+            "take it in"
+          ],
+          [
+            "button",
+            "lost",
+            "came off"
+          ],
+          [
+            "close",
+            "replace",
+            "gets stuck"
+          ],
+          [
+            "bottom",
+            "repair",
+            "coming apart"
+          ],
+          [
+            "check",
+            "again",
+            "try it on"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-30.json",
+          "sha256": "3e773418cd3081c46008abf794bb2d5a6758afa39b050c022baa4efcf684eba1",
+          "bytes": 18912
+        }
+      },
+      {
+        "unit": 31,
+        "title": {
+          "en": "Paying in shops and splitting bills",
+          "zh-CN": "扫码、找零和分账",
+          "ja": "店頭での支払いと割り勘"
+        },
+        "focus": [
+          [
+            "pay",
+            "code",
+            "show you my code"
+          ],
+          [
+            "screen",
+            "through",
+            "has it gone through"
+          ],
+          [
+            "change",
+            "gave",
+            "out of fifty"
+          ],
+          [
+            "total",
+            "count",
+            "does it apply to"
+          ],
+          [
+            "share",
+            "equal",
+            "split the bill"
+          ],
+          [
+            "company",
+            "copy",
+            "a copy of"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-31.json",
+          "sha256": "b31d08ddc9da93f3a5818fb829069ebbef9b1af4806e641ccd337b5daceff037",
+          "bytes": 19646
+        }
+      },
+      {
+        "unit": 32,
+        "title": {
+          "en": "Online orders and returns",
+          "zh-CN": "网购、取件与退换",
+          "ja": "ネット通販と商品の受け取り・返品"
+        },
+        "focus": [
+          [
+            "size",
+            "measure",
+            "how do I measure"
+          ],
+          [
+            "address",
+            "old",
+            "sent it out"
+          ],
+          [
+            "open",
+            "correct",
+            "nothing happens"
+          ],
+          [
+            "wrong",
+            "send",
+            "the wrong color"
+          ],
+          [
+            "collect",
+            "between",
+            "pick it up"
+          ],
+          [
+            "received",
+            "account",
+            "according to"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-32.json",
+          "sha256": "aa94a866b3a6e1c7b774ca9eb06405238e94af0c88d82fb77f74db4bbe4f75cc",
+          "bytes": 20615
+        }
+      },
+      {
+        "unit": 33,
+        "title": {
+          "en": "Looking for a place to live",
+          "zh-CN": "看房、租房与合租",
+          "ja": "部屋探しとシェア生活"
+        },
+        "focus": [
+          [
+            "available",
+            "near",
+            "still available"
+          ],
+          [
+            "face",
+            "quiet",
+            "at this time of day"
+          ],
+          [
+            "rent",
+            "include",
+            "included in the rent"
+          ],
+          [
+            "deposit",
+            "month",
+            "up front"
+          ],
+          [
+            "own",
+            "room",
+            "help yourself to"
+          ],
+          [
+            "closer",
+            "worth",
+            "worth the extra"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-33.json",
+          "sha256": "9720ccd4f732a8ec838d41503f01600f23577d143328a5a00f9223178582e045",
+          "bytes": 20098
+        }
+      },
+      {
+        "unit": 34,
+        "title": {
+          "en": "Moving day and furniture",
+          "zh-CN": "搬家与添置家具",
+          "ja": "引っ越しと家具の準備"
+        },
+        "focus": [
+          [
+            "move",
+            "floor",
+            "moving from"
+          ],
+          [
+            "box",
+            "write",
+            "this way up"
+          ],
+          [
+            "book",
+            "lift",
+            "book a time"
+          ],
+          [
+            "wide",
+            "fit",
+            "get it through"
+          ],
+          [
+            "sell",
+            "condition",
+            "in good condition"
+          ],
+          [
+            "count",
+            "find",
+            "one short"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-34.json",
+          "sha256": "6569ee4f4d8bc80aaf7f351af655e29614879e911a8b6d925fc40214804eac8c",
+          "bytes": 20329
+        }
+      },
+      {
+        "unit": 35,
+        "title": {
+          "en": "Living in an apartment complex",
+          "zh-CN": "小区物业、水电和网络",
+          "ja": "集合住宅の管理と生活インフラ"
+        },
+        "focus": [
+          [
+            "card",
+            "enter",
+            "apply for"
+          ],
+          [
+            "visit",
+            "downstairs",
+            "on my way down"
+          ],
+          [
+            "supply",
+            "until",
+            "back on"
+          ],
+          [
+            "bill",
+            "higher",
+            "compared with"
+          ],
+          [
+            "install",
+            "service",
+            "set up"
+          ],
+          [
+            "connect",
+            "problem",
+            "get back to me"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-35.json",
+          "sha256": "8cc2e7c45fc21ea3ffd00f186ce7ad40c29f97092bdce3155501130c350c88ae",
+          "bytes": 20380
+        }
+      },
+      {
+        "unit": 36,
+        "title": {
+          "en": "Home repairs in the rainy season",
+          "zh-CN": "雨季防潮与居家维修",
+          "ja": "雨の季節の住まいの修理"
+        },
+        "focus": [
+          [
+            "window",
+            "corner",
+            "coming in through"
+          ],
+          [
+            "smell",
+            "wall",
+            "smells like"
+          ],
+          [
+            "air",
+            "cool",
+            "turn it on"
+          ],
+          [
+            "away",
+            "level",
+            "go down"
+          ],
+          [
+            "part",
+            "cost",
+            "broken down into"
+          ],
+          [
+            "same",
+            "fixed",
+            "the same thing"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-36.json",
+          "sha256": "0cdb801e04c9362be9f0e06e39d08551a79b641809c351d9412ecd16e1bca18a",
+          "bytes": 20194
+        }
+      },
+      {
+        "unit": 37,
+        "title": {
+          "en": "Everyday services near home",
+          "zh-CN": "家门口的便民服务",
+          "ja": "近所で用事を済ませる"
+        },
+        "focus": [
+          [
+            "top",
+            "sides",
+            "a little off"
+          ],
+          [
+            "key",
+            "extra",
+            "make a copy of"
+          ],
+          [
+            "print",
+            "page",
+            "on both sides"
+          ],
+          [
+            "screen",
+            "price",
+            "how soon can"
+          ],
+          [
+            "empty",
+            "full",
+            "in exchange for"
+          ],
+          [
+            "close",
+            "first",
+            "on the way back"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-37.json",
+          "sha256": "257663f8d6b09c7b4a06edaea31d9c4fa3467db24c73072c557a752052526fe0",
+          "bytes": 19739
+        }
+      },
+      {
+        "unit": 38,
+        "title": {
+          "en": "A rush-hour commute",
+          "zh-CN": "早晚高峰坐地铁和公交",
+          "ja": "ラッシュ時の地下鉄とバス"
+        },
+        "focus": [
+          [
+            "exit",
+            "lead",
+            "the other side of"
+          ],
+          [
+            "enter",
+            "station",
+            "get through"
+          ],
+          [
+            "room",
+            "next",
+            "let people off"
+          ],
+          [
+            "stop",
+            "past",
+            "just past"
+          ],
+          [
+            "stairs",
+            "way",
+            "without using"
+          ],
+          [
+            "last",
+            "miss",
+            "in case we miss"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-38.json",
+          "sha256": "3c1fe397c312a0a243f36a3f48a9601bd5e9dad71661ceb985dc783e63b2874e",
+          "bytes": 20653
+        }
+      },
+      {
+        "unit": 39,
+        "title": {
+          "en": "Shared bikes and app rides",
+          "zh-CN": "共享单车与网约车",
+          "ja": "シェアサイクルと配車アプリ"
+        },
+        "focus": [
+          [
+            "bike",
+            "number",
+            "ends in"
+          ],
+          [
+            "ride",
+            "end",
+            "still running"
+          ],
+          [
+            "map",
+            "front",
+            "across from"
+          ],
+          [
+            "car",
+            "driver",
+            "could you tell me"
+          ],
+          [
+            "road",
+            "save",
+            "how much time"
+          ],
+          [
+            "add",
+            "route",
+            "along the way"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-39.json",
+          "sha256": "61030e02824a2e9f4e42b1410c5230bdc8151df99005ed394c1d045d32766649",
+          "bytes": 20919
+        }
+      },
+      {
+        "unit": 40,
+        "title": {
+          "en": "Intercity trains and ferries",
+          "zh-CN": "高铁与渡轮出行",
+          "ja": "高速鉄道とフェリーの旅"
+        },
+        "focus": [
+          [
+            "south",
+            "name",
+            "make sure we're"
+          ],
+          [
+            "leave",
+            "close",
+            "how early"
+          ],
+          [
+            "seat",
+            "behind",
+            "am I in"
+          ],
+          [
+            "follow",
+            "signs",
+            "do I have to"
+          ],
+          [
+            "trip",
+            "way",
+            "one way or both"
+          ],
+          [
+            "wait",
+            "next",
+            "keep me updated"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-40.json",
+          "sha256": "72fde08b2ea2592bc6cb8ecaca91827d2b9c384355f5ce03de1ad399320a131e",
+          "bytes": 21045
+        }
+      },
+      {
+        "unit": 41,
+        "title": {
+          "en": "Visiting friends and welcoming guests",
+          "zh-CN": "拜访朋友与在家待客",
+          "ja": "友人宅を訪ねる・自宅に迎える"
+        },
+        "focus": [
+          [
+            "early",
+            "outside",
+            "a little early"
+          ],
+          [
+            "shoes",
+            "inside",
+            "take my shoes off"
+          ],
+          [
+            "home",
+            "try",
+            "I brought you"
+          ],
+          [
+            "sit",
+            "prefer",
+            "make yourself at home"
+          ],
+          [
+            "full",
+            "kind",
+            "I've had plenty"
+          ],
+          [
+            "better",
+            "next",
+            "we'd better go"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-41.json",
+          "sha256": "fa608a5766dd7af270f882bc7265ad01aa5782defaef85071e7bc22f404e0a4b",
+          "bytes": 20458
+        }
+      },
+      {
+        "unit": 42,
+        "title": {
+          "en": "A weekend with friends in Singapore",
+          "zh-CN": "和朋友安排新加坡周末聚会",
+          "ja": "シンガポールで友人と週末の予定を立てる"
+        },
+        "focus": [
+          [
+            "ahead",
+            "local",
+            "an hour ahead of"
+          ],
+          [
+            "far",
+            "walk",
+            "the rest of the way"
+          ],
+          [
+            "choice",
+            "enough",
+            "as long as"
+          ],
+          [
+            "per",
+            "spend",
+            "no more than"
+          ],
+          [
+            "plan",
+            "weather",
+            "in case it rains"
+          ],
+          [
+            "everyone",
+            "change",
+            "here's the plan"
+          ]
+        ],
+        "body": {
+          "path": "courses/everyday-speaking/unit-42.json",
+          "sha256": "9a4536a1890b32d31ea174d1267389cc156d7a5a77e9b44ac65837e914bd59f0",
+          "bytes": 23131
         }
       }
     ],

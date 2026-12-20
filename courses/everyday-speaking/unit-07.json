@@ -13,7 +13,11 @@
         "zh-CN": "电话留言",
         "ja": "伝言を頼む"
       },
-      "phrase": "leave a message",
+      "phrase": {
+        "en": "leave a message",
+        "zh-CN": "留言",
+        "ja": "伝言を残す"
+      },
       "dialogue": [
         {
           "en": "Good afternoon, West Street Studio.",
@@ -72,7 +76,19 @@
           "zh-CN": "我是梅。能请亚历克斯把新地址发邮件给我吗？",
           "ja": "メイです。新しい住所をメールで送るようアレックスに伝えてもらえますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "speak",
+          "zh-CN": "说话、通话",
+          "ja": "話す"
+        },
+        {
+          "en": "ask",
+          "zh-CN": "请、请求",
+          "ja": "頼む"
+        }
+      ]
     },
     {
       "number": 38,
@@ -81,7 +97,11 @@
         "zh-CN": "电话信号不佳",
         "ja": "電話が途切れるとき"
       },
-      "phrase": "breaking up",
+      "phrase": {
+        "en": "breaking up",
+        "zh-CN": "声音断断续续",
+        "ja": "声が途切れている"
+      },
       "dialogue": [
         {
           "en": "Can you hear me now?",
@@ -140,7 +160,19 @@
           "zh-CN": "抱歉，刚才声音断了。能把地址发短信给我吗？",
           "ja": "すみません、音が途切れました。住所をメッセージで送ってもらえますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "text",
+          "zh-CN": "发短信",
+          "ja": "メッセージを送る"
+        },
+        {
+          "en": "part",
+          "zh-CN": "部分",
+          "ja": "部分"
+        }
+      ]
     },
     {
       "number": 39,
@@ -149,7 +181,11 @@
         "zh-CN": "预约理发",
         "ja": "美容院を予約する"
       },
-      "phrase": "an appointment for",
+      "phrase": {
+        "en": "an appointment for",
+        "zh-CN": "预约……",
+        "ja": "〜の予約"
+      },
       "dialogue": [
         {
           "en": "Hello, Oak Street Salon. How can I help?",
@@ -208,7 +244,19 @@
           "zh-CN": "我想约周四理发。四点后有哪些时间？",
           "ja": "木曜のカットでお願いします。四時以降は何時が空いていますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "appointment",
+          "zh-CN": "预约",
+          "ja": "予約"
+        },
+        {
+          "en": "make",
+          "zh-CN": "安排",
+          "ja": "手配する"
+        }
+      ]
     },
     {
       "number": 40,
@@ -217,7 +265,11 @@
         "zh-CN": "改预约时间",
         "ja": "予約を変更する"
       },
-      "phrase": "move my appointment",
+      "phrase": {
+        "en": "move my appointment",
+        "zh-CN": "改一下我的预约",
+        "ja": "予約の日時を変える"
+      },
       "dialogue": [
         {
           "en": "Hi, are you calling about a booking?",
@@ -276,7 +328,19 @@
           "zh-CN": "我明天要上班。能改到周五下午吗？",
           "ja": "明日は仕事です。金曜の午後に変更できますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "move",
+          "zh-CN": "更改时间",
+          "ja": "日時を変更する"
+        },
+        {
+          "en": "perfect",
+          "zh-CN": "正合适的",
+          "ja": "ぴったりの"
+        }
+      ]
     },
     {
       "number": 41,
@@ -285,7 +349,11 @@
         "zh-CN": "取消预订",
         "ja": "予約を取り消す"
       },
-      "phrase": "need to cancel",
+      "phrase": {
+        "en": "need to cancel",
+        "zh-CN": "需要取消",
+        "ja": "取り消す必要がある"
+      },
       "dialogue": [
         {
           "en": "Riverside Cafe. Are you calling to book a table?",
@@ -344,7 +412,19 @@
           "zh-CN": "我想取消今晚八点的两人桌。预订人姓陈。",
           "ja": "今夜八時の二人席をキャンセルしたいです。チェンです。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "cancel",
+          "zh-CN": "取消",
+          "ja": "キャンセルする"
+        },
+        {
+          "en": "notice",
+          "zh-CN": "提前通知",
+          "ja": "事前の連絡"
+        }
+      ]
     },
     {
       "number": 42,
@@ -353,7 +433,11 @@
         "zh-CN": "确认配送时间",
         "ja": "配達時間を調整する"
       },
-      "phrase": "could we make it",
+      "phrase": {
+        "en": "could we make it",
+        "zh-CN": "能否把时间定在……",
+        "ja": "〜にできますか"
+      },
       "dialogue": [
         {
           "en": "I'm calling about your desk delivery tomorrow.",
@@ -412,7 +496,19 @@
           "zh-CN": "是十三号，不是三十号。能改到明早吗？",
           "ja": "三十番地ではなく十三番地です。明日の午前にできますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "expect",
+          "zh-CN": "预期、预计",
+          "ja": "予定する"
+        },
+        {
+          "en": "details",
+          "zh-CN": "详情",
+          "ja": "詳細"
+        }
+      ]
     }
   ]
 }

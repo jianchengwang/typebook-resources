@@ -1,0 +1,514 @@
+{
+  "unit": 15,
+  "title": {
+    "en": "Getting out the door",
+    "zh-CN": "出门前再检查一遍",
+    "ja": "家を出る前の確認"
+  },
+  "lessons": [
+    {
+      "number": 85,
+      "title": {
+        "en": "Where are the keys?",
+        "zh-CN": "门钥匙去哪儿了",
+        "ja": "鍵を探す"
+      },
+      "words": [
+        {
+          "en": "key",
+          "zh-CN": "钥匙",
+          "ja": "鍵"
+        },
+        {
+          "en": "bag",
+          "zh-CN": "包",
+          "ja": "かばん"
+        }
+      ],
+      "phrase": {
+        "en": "have a look",
+        "zh-CN": "看一眼",
+        "ja": "ちょっと見る"
+      },
+      "dialogue": [
+        {
+          "en": "What's wrong?",
+          "zh-CN": "怎么了？",
+          "ja": "どうしたの？"
+        },
+        {
+          "en": "I can't find my key.",
+          "zh-CN": "找不到钥匙了。",
+          "ja": "鍵が見つからないの。"
+        },
+        {
+          "en": "Did you check your bag?",
+          "zh-CN": "看过包里了吗？",
+          "ja": "かばんは見た？"
+        },
+        {
+          "en": "Yes. It's not in my bag.",
+          "zh-CN": "看了，不在包里。",
+          "ja": "うん。かばんにはないよ。"
+        },
+        {
+          "en": "Have a look under the mail.",
+          "zh-CN": "看看信件下面。",
+          "ja": "郵便物の下を見てみて。"
+        },
+        {
+          "en": "I'll have a look. There it is!",
+          "zh-CN": "我看看。找到了！",
+          "ja": "見てみるね。あっ、あった！"
+        },
+        {
+          "en": "Where was it?",
+          "zh-CN": "在哪儿呢？",
+          "ja": "どこだった？"
+        },
+        {
+          "en": "Right under this letter.",
+          "zh-CN": "就在这封信下面。",
+          "ja": "この手紙の真下だよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "What are you looking for by the door?",
+          "zh-CN": "你在门边找什么呢？",
+          "ja": "玄関で何を探してるの？"
+        },
+        "cue": {
+          "en": "Say you lost your bus card. Ask someone to check the table.",
+          "zh-CN": "说你的公交卡找不到了，请对方看看桌上。",
+          "ja": "バスカードが見つからないと伝えて、テーブルの上を見てもらいましょう。"
+        },
+        "model": {
+          "en": "I can't find my bus card. Could you have a look on the table?",
+          "zh-CN": "我找不到公交卡了，能帮我看看桌上吗？",
+          "ja": "バスカードが見当たらないの。テーブルの上を見てくれる？"
+        }
+      }
+    },
+    {
+      "number": 86,
+      "title": {
+        "en": "A phone at ten percent",
+        "zh-CN": "手机只剩一成电",
+        "ja": "スマホの充電が残り一割"
+      },
+      "words": [
+        {
+          "en": "phone",
+          "zh-CN": "手机",
+          "ja": "携帯電話"
+        },
+        {
+          "en": "charge",
+          "zh-CN": "充电",
+          "ja": "充電する"
+        }
+      ],
+      "phrase": {
+        "en": "plug it in",
+        "zh-CN": "插上电源",
+        "ja": "コンセントにつなぐ"
+      },
+      "dialogue": [
+        {
+          "en": "Why is your screen so dark?",
+          "zh-CN": "你的屏幕怎么这么暗？",
+          "ja": "画面がずいぶん暗いね。"
+        },
+        {
+          "en": "My phone is at ten percent.",
+          "zh-CN": "我的手机只剩百分之十的电了。",
+          "ja": "スマホの充電があと10パーセントなの。"
+        },
+        {
+          "en": "Can you charge it here?",
+          "zh-CN": "在这儿能充吗？",
+          "ja": "ここで充電できる？"
+        },
+        {
+          "en": "Yes. I'll plug it in now.",
+          "zh-CN": "能，我现在就插上。",
+          "ja": "うん。今つなぐね。"
+        },
+        {
+          "en": "We have to go soon.",
+          "zh-CN": "咱们很快就得走了。",
+          "ja": "もうすぐ出るよ。"
+        },
+        {
+          "en": "Can I charge it in the car?",
+          "zh-CN": "车里能充电吗？",
+          "ja": "車の中でも充電できる？"
+        },
+        {
+          "en": "Sure. There's a cable by your seat.",
+          "zh-CN": "能，你座位旁有根线。",
+          "ja": "うん。座席の横にケーブルがあるよ。"
+        },
+        {
+          "en": "Good. I need it for the map.",
+          "zh-CN": "太好了，我得用手机看地图。",
+          "ja": "よかった。地図を見るのに必要だから。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Do you need this cable before I pack it?",
+          "zh-CN": "我把线收起来之前你还要用吗？",
+          "ja": "このケーブル、しまう前に使う？"
+        },
+        "cue": {
+          "en": "Ask to borrow it for five minutes to charge your phone.",
+          "zh-CN": "借用五分钟，给手机充会儿电。",
+          "ja": "スマホを充電するため、5分だけ貸してもらいましょう。"
+        },
+        "model": {
+          "en": "Can I borrow it for five minutes? I need to charge my phone.",
+          "zh-CN": "能借我用五分钟吗？我得给手机充一下电。",
+          "ja": "5分だけ借りてもいい？スマホを充電したいの。"
+        }
+      }
+    },
+    {
+      "number": 87,
+      "title": {
+        "en": "Pack the school bag",
+        "zh-CN": "帮孩子整理书包",
+        "ja": "通学かばんの中身を確認する"
+      },
+      "words": [
+        {
+          "en": "book",
+          "zh-CN": "书",
+          "ja": "本"
+        },
+        {
+          "en": "bottle",
+          "zh-CN": "瓶子",
+          "ja": "ボトル"
+        }
+      ],
+      "phrase": {
+        "en": "don't forget",
+        "zh-CN": "别忘了",
+        "ja": "忘れないで"
+      },
+      "dialogue": [
+        {
+          "en": "Mum, do I have art today?",
+          "zh-CN": "妈妈，我今天有美术课吗？",
+          "ja": "お母さん、今日は図工がある？"
+        },
+        {
+          "en": "Yes. Do you have your art book?",
+          "zh-CN": "有的。美术书带了吗？",
+          "ja": "あるよ。図工の教科書は持った？"
+        },
+        {
+          "en": "It's in my bag. What else do I need?",
+          "zh-CN": "在书包里。还要带什么？",
+          "ja": "かばんに入れたよ。他に何が要る？"
+        },
+        {
+          "en": "Don't forget your water bottle.",
+          "zh-CN": "别忘了水杯。",
+          "ja": "水筒を忘れないでね。"
+        },
+        {
+          "en": "Can you fill it for me?",
+          "zh-CN": "能帮我装满水吗？",
+          "ja": "水を入れてくれる？"
+        },
+        {
+          "en": "Of course. Where's the lid?",
+          "zh-CN": "当然可以，盖子呢？",
+          "ja": "もちろん。ふたはどこ？"
+        },
+        {
+          "en": "It's here by the lunch box.",
+          "zh-CN": "在这儿，饭盒旁边。",
+          "ja": "ここ、お弁当箱の横だよ。"
+        },
+        {
+          "en": "Thanks. Now put the bottle in the side pocket.",
+          "zh-CN": "好，现在把水杯放到侧袋里吧。",
+          "ja": "ありがとう。じゃあ水筒を横のポケットに入れてね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I've got my books. Can I go now?",
+          "zh-CN": "书都带齐了，现在能走了吗？",
+          "ja": "教科書は全部持ったよ。もう行っていい？"
+        },
+        "cue": {
+          "en": "Remind your child to take lunch and a bottle of water.",
+          "zh-CN": "提醒孩子带上午饭和一瓶水。",
+          "ja": "お昼ご飯と水を一本持っていくように伝えましょう。"
+        },
+        "model": {
+          "en": "Don't forget your lunch and a bottle of water.",
+          "zh-CN": "别忘了带午饭和一瓶水。",
+          "ja": "お昼ご飯と水を一本忘れないでね。"
+        }
+      }
+    },
+    {
+      "number": 88,
+      "title": {
+        "en": "One umbrella between us",
+        "zh-CN": "两个人一把伞",
+        "ja": "二人で傘を一本"
+      },
+      "words": [
+        {
+          "en": "rain",
+          "zh-CN": "下雨",
+          "ja": "雨が降る"
+        },
+        {
+          "en": "share",
+          "zh-CN": "共用",
+          "ja": "一緒に使う"
+        }
+      ],
+      "phrase": {
+        "en": "just in case",
+        "zh-CN": "以防万一",
+        "ja": "念のため"
+      },
+      "dialogue": [
+        {
+          "en": "It looks sunny. Do we need an umbrella?",
+          "zh-CN": "看着是晴天。用带伞吗？",
+          "ja": "晴れてるけど、傘は要る？"
+        },
+        {
+          "en": "It might rain this afternoon.",
+          "zh-CN": "下午可能会下雨。",
+          "ja": "午後は雨かもしれないよ。"
+        },
+        {
+          "en": "I left mine at the office.",
+          "zh-CN": "我的伞落在公司了。",
+          "ja": "私のは会社に置いてきちゃった。"
+        },
+        {
+          "en": "Let's take mine just in case.",
+          "zh-CN": "带上我的吧，以防万一。",
+          "ja": "念のため私のを持っていこう。"
+        },
+        {
+          "en": "Is it big enough for two?",
+          "zh-CN": "够两个人打吗？",
+          "ja": "二人で入れる大きさ？"
+        },
+        {
+          "en": "Yes, we can share it.",
+          "zh-CN": "够，咱俩可以共用。",
+          "ja": "うん、二人で入れるよ。"
+        },
+        {
+          "en": "What if I leave work first?",
+          "zh-CN": "我要是先下班呢？",
+          "ja": "私が先に仕事を終えたら？"
+        },
+        {
+          "en": "Then take the one at your office.",
+          "zh-CN": "那你就拿公司那把。",
+          "ja": "それなら会社にあるのを使ってね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "There's only one umbrella here. What if it rains on the way to the station?",
+          "zh-CN": "这里只有一把伞，去车站路上下雨怎么办？",
+          "ja": "傘が一本しかないよ。駅までに雨が降ったらどうする？"
+        },
+        "cue": {
+          "en": "Offer to share and suggest taking a spare bag for wet things.",
+          "zh-CN": "提议合打一把伞，再带个袋子装湿东西。",
+          "ja": "傘を一緒に使い、ぬれたもの用に袋も持っていこうと提案しましょう。"
+        },
+        "model": {
+          "en": "We can share the umbrella. Let's take a bag for wet things, too.",
+          "zh-CN": "咱俩可以共用这把伞。再带个袋子装湿东西吧。",
+          "ja": "一緒に傘に入れるよ。ぬれたものを入れる袋も持っていこう。"
+        }
+      }
+    },
+    {
+      "number": 89,
+      "title": {
+        "en": "Turn off the fan",
+        "zh-CN": "关风扇、锁好门",
+        "ja": "扇風機を止めて戸締まり"
+      },
+      "words": [
+        {
+          "en": "fan",
+          "zh-CN": "风扇",
+          "ja": "扇風機"
+        },
+        {
+          "en": "door",
+          "zh-CN": "门",
+          "ja": "ドア"
+        }
+      ],
+      "phrase": {
+        "en": "turn off",
+        "zh-CN": "关掉",
+        "ja": "電源を切る"
+      },
+      "dialogue": [
+        {
+          "en": "Are we the last ones out?",
+          "zh-CN": "咱们是最后出门的吗？",
+          "ja": "家を出るのは私たちが最後？"
+        },
+        {
+          "en": "Yes. Mum's already gone.",
+          "zh-CN": "对，妈已经走了。",
+          "ja": "うん。お母さんはもう出かけたよ。"
+        },
+        {
+          "en": "Can you hear that sound?",
+          "zh-CN": "你听见那个声音了吗？",
+          "ja": "あの音、聞こえる？"
+        },
+        {
+          "en": "Oh, I forgot to turn off the fan.",
+          "zh-CN": "哎呀，我忘关风扇了。",
+          "ja": "あ、扇風機を消し忘れた。"
+        },
+        {
+          "en": "I'll get it. Can you check the balcony?",
+          "zh-CN": "我去关。你看看阳台好吗？",
+          "ja": "私が消すよ。ベランダを見てくれる？"
+        },
+        {
+          "en": "The balcony door is closed.",
+          "zh-CN": "阳台门关好了。",
+          "ja": "ベランダの戸は閉まってるよ。"
+        },
+        {
+          "en": "All set?",
+          "zh-CN": "都好了？",
+          "ja": "準備できた？"
+        },
+        {
+          "en": "Yes. I'll lock the front door.",
+          "zh-CN": "好了，我来锁大门。",
+          "ja": "うん。玄関の鍵は私がかけるね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm taking the bags down. Can you check the flat?",
+          "zh-CN": "我先把包拿下去，你能检查一下家里吗？",
+          "ja": "荷物を下に運ぶね。部屋を確認してくれる？"
+        },
+        "cue": {
+          "en": "Agree to turn off the lights and lock up.",
+          "zh-CN": "答应关灯并锁门。",
+          "ja": "電気を消して鍵をかけると答えましょう。"
+        },
+        "model": {
+          "en": "Sure. I'll turn off the lights and lock the door.",
+          "zh-CN": "行，我会关灯锁门。",
+          "ja": "うん。電気を消して鍵をかけるね。"
+        }
+      }
+    },
+    {
+      "number": 90,
+      "title": {
+        "en": "Meet at the other gate",
+        "zh-CN": "换个小区门口碰头",
+        "ja": "団地の別の門で待ち合わせ"
+      },
+      "words": [
+        {
+          "en": "gate",
+          "zh-CN": "大门",
+          "ja": "門"
+        },
+        {
+          "en": "wait",
+          "zh-CN": "等候",
+          "ja": "待つ"
+        }
+      ],
+      "phrase": {
+        "en": "wait for me",
+        "zh-CN": "等我一下",
+        "ja": "私を待って"
+      },
+      "dialogue": [
+        {
+          "en": "I'm downstairs. Are you coming?",
+          "zh-CN": "我到楼下了，你下来了吗？",
+          "ja": "下に着いたよ。もう来る？"
+        },
+        {
+          "en": "I left my work pass upstairs.",
+          "zh-CN": "工牌忘在楼上了。",
+          "ja": "社員証を上に忘れちゃった。"
+        },
+        {
+          "en": "Do you want me to come back up?",
+          "zh-CN": "要我再上来吗？",
+          "ja": "上に戻ろうか？"
+        },
+        {
+          "en": "No, just wait for me at the gate.",
+          "zh-CN": "不用，在门口等我就好。",
+          "ja": "ううん、門で待ってて。"
+        },
+        {
+          "en": "The south gate by the fruit shop?",
+          "zh-CN": "水果店旁的南门？",
+          "ja": "果物屋のそばの南門？"
+        },
+        {
+          "en": "Use the east gate today. It's closer to the bus.",
+          "zh-CN": "今天走东门吧，离公交站更近。",
+          "ja": "今日は東門にしよう。バス停に近いから。"
+        },
+        {
+          "en": "How soon can you get there?",
+          "zh-CN": "你多久能到？",
+          "ja": "どれくらいで来られる？"
+        },
+        {
+          "en": "I'll be there in three minutes.",
+          "zh-CN": "我三分钟就到。",
+          "ja": "3分で着くよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm at the east gate. Shall I call a car now?",
+          "zh-CN": "我到东门了，现在叫车吗？",
+          "ja": "東門に着いたよ。今、車を呼ぼうか？"
+        },
+        "cue": {
+          "en": "Ask your friend to wait five minutes and meet you by the fruit shop instead.",
+          "zh-CN": "请朋友等五分钟，改在水果店旁边碰面。",
+          "ja": "5分待ってもらい、待ち合わせを果物屋のそばに変えましょう。"
+        },
+        "model": {
+          "en": "Please wait five minutes. Can we meet by the fruit shop instead?",
+          "zh-CN": "请等五分钟。我们改在水果店旁边见好吗？",
+          "ja": "5分待ってくれる？代わりに果物屋のそばで会えるかな？"
+        }
+      }
+    }
+  ]
+}

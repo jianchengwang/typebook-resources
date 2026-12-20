@@ -1,0 +1,514 @@
+{
+  "unit": 29,
+  "title": {
+    "en": "Washing and drying clothes",
+    "zh-CN": "洗衣、晾晒与收衣",
+    "ja": "洗濯から取り込みまで"
+  },
+  "lessons": [
+    {
+      "number": 169,
+      "title": {
+        "en": "A white shirt in the dark load",
+        "zh-CN": "深色衣物里混了件白衬衫",
+        "ja": "濃い色の洗濯物に白いシャツ"
+      },
+      "words": [
+        {
+          "en": "white",
+          "zh-CN": "白色的",
+          "ja": "白い"
+        },
+        {
+          "en": "dark",
+          "zh-CN": "深色的",
+          "ja": "濃い色の"
+        }
+      ],
+      "phrase": {
+        "en": "keep them separate",
+        "zh-CN": "把它们分开",
+        "ja": "別々にしておく"
+      },
+      "dialogue": [
+        {
+          "en": "I'm about to start the wash. Anything else?",
+          "zh-CN": "我要开洗衣机了，还有要洗的吗？",
+          "ja": "洗濯を始めるよ。他に何かある？"
+        },
+        {
+          "en": "Wait, is my white shirt in there?",
+          "zh-CN": "等等，里面有我的白衬衫吗？",
+          "ja": "待って、白いシャツが入ってる？"
+        },
+        {
+          "en": "Yes, under the new black jeans.",
+          "zh-CN": "有，在新买的黑牛仔裤下面。",
+          "ja": "うん、新しい黒のジーンズの下だよ。"
+        },
+        {
+          "en": "I'd rather keep them separate.",
+          "zh-CN": "我想把它们分开洗。",
+          "ja": "別々に洗いたいな。"
+        },
+        {
+          "en": "Do you think the color will run?",
+          "zh-CN": "你觉得会掉色吗？",
+          "ja": "色落ちしそう？"
+        },
+        {
+          "en": "It might. I'll wash the dark clothes first.",
+          "zh-CN": "可能会，我先洗深色衣服。",
+          "ja": "かもね。濃い色の服を先に洗うよ。"
+        },
+        {
+          "en": "What should I do with the shirt?",
+          "zh-CN": "衬衫放哪儿？",
+          "ja": "シャツはどうしておく？"
+        },
+        {
+          "en": "Leave it in the basket with the white towels.",
+          "zh-CN": "跟白毛巾一起放篮子里吧。",
+          "ja": "白いタオルと一緒にかごに入れておいて。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Can my new red dress go in with your white shirts?",
+          "zh-CN": "我新买的红裙子能跟你的白衬衫一起洗吗？",
+          "ja": "新しい赤いワンピースを白いシャツと一緒に洗ってもいい？"
+        },
+        "cue": {
+          "en": "Ask to wash it separately this time and explain the concern.",
+          "zh-CN": "请对方这次单独洗，解释为什么。",
+          "ja": "今回は別に洗うよう頼み、心配な理由も伝えましょう。"
+        },
+        "model": {
+          "en": "Let's keep them separate this time. The red might run.",
+          "zh-CN": "这次分开洗吧，红裙子可能会掉色。",
+          "ja": "今回は別々にしよう。赤い色が落ちるかもしれないから。"
+        }
+      }
+    },
+    {
+      "number": 170,
+      "title": {
+        "en": "Checking the pockets",
+        "zh-CN": "洗前掏口袋",
+        "ja": "洗う前にポケットを確認する"
+      },
+      "words": [
+        {
+          "en": "pocket",
+          "zh-CN": "口袋",
+          "ja": "ポケット"
+        },
+        {
+          "en": "empty",
+          "zh-CN": "空的",
+          "ja": "空の"
+        }
+      ],
+      "phrase": {
+        "en": "take it out",
+        "zh-CN": "把它拿出来",
+        "ja": "取り出す"
+      },
+      "dialogue": [
+        {
+          "en": "Did you check the pockets of these trousers?",
+          "zh-CN": "这条裤子的口袋检查过吗？",
+          "ja": "このズボンのポケットを確認した？"
+        },
+        {
+          "en": "I thought they were empty.",
+          "zh-CN": "我以为都是空的。",
+          "ja": "空だと思ってたよ。"
+        },
+        {
+          "en": "There's something in the back pocket.",
+          "zh-CN": "后口袋里有东西。",
+          "ja": "後ろのポケットに何か入ってる。"
+        },
+        {
+          "en": "Can you take it out for me?",
+          "zh-CN": "能帮我拿出来吗？",
+          "ja": "取り出してくれる？"
+        },
+        {
+          "en": "It's a folded receipt and a coin.",
+          "zh-CN": "一张折起来的小票和一枚硬币。",
+          "ja": "折りたたんだレシートと硬貨が1枚だよ。"
+        },
+        {
+          "en": "Keep the receipt. I need it for a return.",
+          "zh-CN": "小票留着，我退货要用。",
+          "ja": "レシートは取っておいて。返品に必要なんだ。"
+        },
+        {
+          "en": "What about the coin?",
+          "zh-CN": "硬币呢？",
+          "ja": "硬貨は？"
+        },
+        {
+          "en": "Put it in the jar by the door.",
+          "zh-CN": "放门口的罐子里吧。",
+          "ja": "玄関のびんに入れておいて。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "There's a card in the front pocket. Can I throw it away?",
+          "zh-CN": "前口袋有张卡，可以扔了吗？",
+          "ja": "前ポケットにカードがあるよ。捨てていい？"
+        },
+        "cue": {
+          "en": "Identify it as your travel card and ask for it to be put in your bag.",
+          "zh-CN": "说明是你的交通卡，请放到你的包里。",
+          "ja": "交通カードだと伝え、かばんに入れてもらいましょう。"
+        },
+        "model": {
+          "en": "Please don't. That's my travel card. Could you put it in my bag?",
+          "zh-CN": "别扔，那是我的交通卡。能放我包里吗？",
+          "ja": "捨てないで。交通カードなんだ。かばんに入れてくれる？"
+        }
+      }
+    },
+    {
+      "number": 171,
+      "title": {
+        "en": "Sharing a washing machine",
+        "zh-CN": "合用洗衣机约时间",
+        "ja": "共用の洗濯機を使う順番"
+      },
+      "words": [
+        {
+          "en": "machine",
+          "zh-CN": "机器",
+          "ja": "機械"
+        },
+        {
+          "en": "use",
+          "zh-CN": "使用",
+          "ja": "使う"
+        }
+      ],
+      "phrase": {
+        "en": "as soon as",
+        "zh-CN": "一……就……",
+        "ja": "〜したらすぐ"
+      },
+      "dialogue": [
+        {
+          "en": "Do you need the washing machine tonight?",
+          "zh-CN": "今晚你要用洗衣机吗？",
+          "ja": "今夜は洗濯機を使う？"
+        },
+        {
+          "en": "Yes, can I use it after you?",
+          "zh-CN": "嗯，等你用完我能用吗？",
+          "ja": "うん。次に使ってもいい？"
+        },
+        {
+          "en": "I've just put my sheets in.",
+          "zh-CN": "我刚放了床单进去。",
+          "ja": "今シーツを入れたところだよ。"
+        },
+        {
+          "en": "How long will the machine be running?",
+          "zh-CN": "机器还要转多久？",
+          "ja": "あとどれくらいで終わる？"
+        },
+        {
+          "en": "It says forty minutes, but I have to go out.",
+          "zh-CN": "显示四十分钟，可我得出门了。",
+          "ja": "40分って出てるけど、出かけないといけないんだ。"
+        },
+        {
+          "en": "Can I take your sheets out as soon as it's done?",
+          "zh-CN": "洗完我能马上帮你把床单拿出来吗？",
+          "ja": "終わったらすぐシーツを出してもいい？"
+        },
+        {
+          "en": "Yes, please. My basket is on top.",
+          "zh-CN": "好啊，谢谢。我的篮子在上面。",
+          "ja": "お願い。かごは上に置いてあるよ。"
+        },
+        {
+          "en": "I'll put them in your basket and start mine.",
+          "zh-CN": "我把床单放进你篮子里，再洗我的。",
+          "ja": "かごに入れてから自分のを洗うね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Your clothes are done. I need the machine now. Where should I put them?",
+          "zh-CN": "你衣服洗好了。我现在想用洗衣机，把衣服放哪儿？",
+          "ja": "洗濯が終わってるよ。今使いたいんだけど、服はどこに置けばいい？"
+        },
+        "cue": {
+          "en": "Give permission to move the clothes and describe the right basket.",
+          "zh-CN": "同意对方拿出衣服，并说清该用哪个篮子。",
+          "ja": "服を出していいと伝え、どのかごに入れるか説明しましょう。"
+        },
+        "model": {
+          "en": "Go ahead and take them out. Please use the blue basket by the window.",
+          "zh-CN": "你拿出来吧，请放在窗边的蓝篮子里。",
+          "ja": "出していいよ。窓辺の青いかごを使ってね。"
+        }
+      }
+    },
+    {
+      "number": 172,
+      "title": {
+        "en": "Hanging sheets on a small balcony",
+        "zh-CN": "小阳台上晾床单",
+        "ja": "狭いベランダにシーツを干す"
+      },
+      "words": [
+        {
+          "en": "hang",
+          "zh-CN": "挂、晾",
+          "ja": "干す"
+        },
+        {
+          "en": "space",
+          "zh-CN": "空间",
+          "ja": "スペース"
+        }
+      ],
+      "phrase": {
+        "en": "make room for",
+        "zh-CN": "给……腾地方",
+        "ja": "〜の場所を空ける"
+      },
+      "dialogue": [
+        {
+          "en": "There's no space left on the balcony.",
+          "zh-CN": "阳台上没地方了。",
+          "ja": "ベランダにもう空きがないよ。"
+        },
+        {
+          "en": "Can we make room for this sheet?",
+          "zh-CN": "能腾点地方晾这条床单吗？",
+          "ja": "このシーツを干す場所を空けられる？"
+        },
+        {
+          "en": "The towels are almost dry.",
+          "zh-CN": "毛巾快干了。",
+          "ja": "タオルはもうすぐ乾くよ。"
+        },
+        {
+          "en": "I'll hang them inside by the window.",
+          "zh-CN": "我把毛巾挂到屋里窗边。",
+          "ja": "タオルは室内の窓際に干すね。"
+        },
+        {
+          "en": "Can you reach the line from there?",
+          "zh-CN": "从那儿够得到晾衣绳吗？",
+          "ja": "そこから物干しロープに届く？"
+        },
+        {
+          "en": "Yes. Can you hold the other end of the sheet?",
+          "zh-CN": "够得到。你能帮忙拿住床单另一头吗？",
+          "ja": "うん。シーツの反対側を持ってくれる？"
+        },
+        {
+          "en": "Like this?",
+          "zh-CN": "这样吗？",
+          "ja": "こう？"
+        },
+        {
+          "en": "Exactly. Now it won't touch the floor.",
+          "zh-CN": "对，这样就不会拖地了。",
+          "ja": "そう。これで床につかないね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I need room for two work shirts, but the line is full. Any ideas?",
+          "zh-CN": "我还有两件工作衬衫要晾，可绳子上挂满了。有办法吗？",
+          "ja": "仕事用のシャツを2枚干したいけど、もういっぱいだよ。どうしよう？"
+        },
+        "cue": {
+          "en": "Offer to move the dry towels to make room.",
+          "zh-CN": "主动收走干了的毛巾，腾出位置。",
+          "ja": "乾いたタオルを取り込んで場所を空けると申し出ましょう。"
+        },
+        "model": {
+          "en": "I'll take the dry towels down to make room for your shirts.",
+          "zh-CN": "我把干毛巾收下来，给你的衬衫腾地方。",
+          "ja": "乾いたタオルを取り込んで、シャツを干す場所を空けるね。"
+        }
+      }
+    },
+    {
+      "number": 173,
+      "title": {
+        "en": "A sudden shower in Johor Bahru",
+        "zh-CN": "新山午后阵雨赶紧收衣服",
+        "ja": "ジョホールバルのにわか雨で洗濯物を取り込む"
+      },
+      "words": [
+        {
+          "en": "rain",
+          "zh-CN": "雨",
+          "ja": "雨"
+        },
+        {
+          "en": "outside",
+          "zh-CN": "在外面",
+          "ja": "外に"
+        }
+      ],
+      "phrase": {
+        "en": "bring in",
+        "zh-CN": "收进来",
+        "ja": "取り込む"
+      },
+      "dialogue": [
+        {
+          "en": "I'm still on the bus. Is it raining at home?",
+          "zh-CN": "我还在公交车上，家里那边下雨了吗？",
+          "ja": "まだバスの中なんだけど、家のほうは雨？"
+        },
+        {
+          "en": "Not yet, but I can see rain across the street.",
+          "zh-CN": "还没有，不过马路对面已经在下了。",
+          "ja": "まだだけど、通りの向こうでは降ってるよ。"
+        },
+        {
+          "en": "I left the washing outside this morning.",
+          "zh-CN": "我早上把衣服晾在外面了。",
+          "ja": "今朝、外に洗濯物を干したままだよ。"
+        },
+        {
+          "en": "I'll bring in the washing now.",
+          "zh-CN": "我这就去收衣服。",
+          "ja": "今すぐ取り込むね。"
+        },
+        {
+          "en": "Are the school uniforms dry?",
+          "zh-CN": "校服干了吗？",
+          "ja": "制服は乾いてる？"
+        },
+        {
+          "en": "The shirts are dry. The shorts are still damp.",
+          "zh-CN": "上衣干了，短裤还有点潮。",
+          "ja": "シャツは乾いたけど、半ズボンはまだ湿ってる。"
+        },
+        {
+          "en": "Can you hang the shorts inside?",
+          "zh-CN": "能把短裤晾在屋里吗？",
+          "ja": "半ズボンは室内に干してくれる？"
+        },
+        {
+          "en": "Already done. Just in time for the rain!",
+          "zh-CN": "已经晾好了，刚好赶在下雨前！",
+          "ja": "もう干したよ。ぎりぎり雨に間に合った！"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm at work and the rain has started. Can you check the balcony?",
+          "zh-CN": "我在上班，已经下雨了。你能看看阳台吗？",
+          "ja": "仕事中なんだけど雨が降り出したね。ベランダを見てくれる？"
+        },
+        "cue": {
+          "en": "Say you have brought the shirts inside but one sheet got wet.",
+          "zh-CN": "说明衬衫已经收进来了，但有一条床单淋湿了。",
+          "ja": "シャツは取り込んだけれどシーツが1枚ぬれたと伝えましょう。"
+        },
+        "model": {
+          "en": "I brought the shirts in, but one of the sheets got wet.",
+          "zh-CN": "衬衫收进来了，不过有一条床单淋湿了。",
+          "ja": "シャツは取り込んだけど、シーツが1枚ぬれちゃったよ。"
+        }
+      }
+    },
+    {
+      "number": 174,
+      "title": {
+        "en": "A stain before tomorrow's interview",
+        "zh-CN": "面试前发现衣服有污渍",
+        "ja": "面接前にシャツの染みに気づく"
+      },
+      "words": [
+        {
+          "en": "clean",
+          "zh-CN": "洗净",
+          "ja": "きれいにする"
+        },
+        {
+          "en": "possible",
+          "zh-CN": "可能的",
+          "ja": "可能な"
+        }
+      ],
+      "phrase": {
+        "en": "by tomorrow morning",
+        "zh-CN": "明天早上之前",
+        "ja": "明日の朝までに"
+      },
+      "dialogue": [
+        {
+          "en": "What can we clean for you today?",
+          "zh-CN": "今天想洗什么？",
+          "ja": "今日は何をお預かりしましょうか？"
+        },
+        {
+          "en": "Can you get this tea stain out of my shirt?",
+          "zh-CN": "能洗掉我衬衫上的茶渍吗？",
+          "ja": "シャツのこのお茶の染みを落とせますか？"
+        },
+        {
+          "en": "We'll do our best. When do you need it?",
+          "zh-CN": "我们会尽力。您什么时候要？",
+          "ja": "できるだけやってみます。いつ必要ですか？"
+        },
+        {
+          "en": "Is it possible to have it back by tomorrow morning?",
+          "zh-CN": "明天早上之前能拿回来吗？",
+          "ja": "明日の朝までに受け取ることは可能ですか？"
+        },
+        {
+          "en": "Our first pickup time is eleven.",
+          "zh-CN": "最早十一点能取。",
+          "ja": "一番早いお渡しは11時です。"
+        },
+        {
+          "en": "My interview is at ten. Can you clean it today for an extra fee?",
+          "zh-CN": "我十点面试。加钱能今天洗好吗？",
+          "ja": "面接は10時なんです。追加料金を払えば今日中に仕上がりますか？"
+        },
+        {
+          "en": "Yes, for an extra fifteen yuan. Come back at eight tonight.",
+          "zh-CN": "可以，加十五元。今晚八点来取。",
+          "ja": "はい、追加で15元です。今夜8時にお越しください。"
+        },
+        {
+          "en": "That works. Could you put the pickup time on my ticket?",
+          "zh-CN": "可以。能把取衣时间写在单子上吗？",
+          "ja": "それでお願いします。引換券に受取時刻を書いていただけますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We can have it ready at nine tonight for an extra twenty yuan. Is that okay?",
+          "zh-CN": "加二十元，今晚九点能洗好。可以吗？",
+          "ja": "追加20元で今夜9時に仕上がります。よろしいですか？"
+        },
+        "cue": {
+          "en": "Decline the rush fee, choose regular service and ask for the earliest pickup tomorrow.",
+          "zh-CN": "不要加急，选普通服务，问明天最早几点取。",
+          "ja": "特急料金を断って通常仕上げにし、明日の一番早い受取時刻を聞きましょう。"
+        },
+        "model": {
+          "en": "I'll take the regular service, thanks. What's the earliest I can pick it up tomorrow?",
+          "zh-CN": "普通洗就好，谢谢。明天最早几点能取？",
+          "ja": "通常でお願いします。明日は一番早くて何時に受け取れますか？"
+        }
+      }
+    }
+  ]
+}

@@ -13,7 +13,11 @@
         "zh-CN": "办理入住",
         "ja": "チェックインする"
       },
-      "phrase": "a reservation under",
+      "phrase": {
+        "en": "a reservation under",
+        "zh-CN": "以……名字订的房",
+        "ja": "〜の名前での予約"
+      },
       "dialogue": [
         {
           "en": "Welcome to the Bay Hotel. Are you checking in?",
@@ -72,7 +76,19 @@
           "zh-CN": "我用李这个姓订了三晚。含早餐吗？",
           "ja": "リーで三泊予約しています。朝食は含まれていますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "breakfast",
+          "zh-CN": "早餐",
+          "ja": "朝食"
+        },
+        {
+          "en": "included",
+          "zh-CN": "包含在内的",
+          "ja": "含まれている"
+        }
+      ]
     },
     {
       "number": 50,
@@ -81,7 +97,11 @@
         "zh-CN": "寄存行李",
         "ja": "荷物を預ける"
       },
-      "phrase": "leave my bags",
+      "phrase": {
+        "en": "leave my bags",
+        "zh-CN": "寄存我的行李",
+        "ja": "荷物を預ける"
+      },
       "dialogue": [
         {
           "en": "Your room won't be ready until three.",
@@ -140,7 +160,19 @@
           "zh-CN": "我今晚的航班很晚。能把两个箱子寄存到六点吗？",
           "ja": "今夜の便が遅いので、スーツケース二つを六時まで預けられますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "leave",
+          "zh-CN": "寄放",
+          "ja": "預ける"
+        },
+        {
+          "en": "around",
+          "zh-CN": "大约",
+          "ja": "〜ごろ"
+        }
+      ]
     },
     {
       "number": 51,
@@ -149,7 +181,11 @@
         "zh-CN": "房间设施有问题",
         "ja": "部屋の不具合を伝える"
       },
-      "phrase": "doesn't seem to",
+      "phrase": {
+        "en": "doesn't seem to",
+        "zh-CN": "好像没有……",
+        "ja": "〜していないようだ"
+      },
       "dialogue": [
         {
           "en": "Front desk. How may I help you?",
@@ -208,7 +244,19 @@
           "zh-CN": "淋浴没有热水。能给我换个房间吗？",
           "ja": "シャワーのお湯が出ません。部屋を替えてもらえますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "work",
+          "zh-CN": "正常运转",
+          "ja": "動く"
+        },
+        {
+          "en": "room",
+          "zh-CN": "房间",
+          "ja": "部屋"
+        }
+      ]
     },
     {
       "number": 52,
@@ -217,7 +265,11 @@
         "zh-CN": "请当地人推荐",
         "ja": "地元の人にお勧めを聞く"
       },
-      "phrase": "within walking distance",
+      "phrase": {
+        "en": "within walking distance",
+        "zh-CN": "步行可达",
+        "ja": "徒歩圏内"
+      },
       "dialogue": [
         {
           "en": "Do you have any plans for the afternoon?",
@@ -276,7 +328,19 @@
           "zh-CN": "附近有能走过去的安静公园吗？有多远？",
           "ja": "歩いて行ける静かな公園はありますか？どのくらいの距離ですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "nearby",
+          "zh-CN": "在附近",
+          "ja": "近くに"
+        },
+        {
+          "en": "map",
+          "zh-CN": "地图",
+          "ja": "地図"
+        }
+      ]
     },
     {
       "number": 53,
@@ -285,7 +349,11 @@
         "zh-CN": "核对酒店账单",
         "ja": "ホテルの明細を確認する"
       },
-      "phrase": "what this charge is for",
+      "phrase": {
+        "en": "what this charge is for",
+        "zh-CN": "这笔费用是收什么的",
+        "ja": "この料金が何の分か"
+      },
       "dialogue": [
         {
           "en": "Here's your bill. How was your stay?",
@@ -344,7 +412,19 @@
           "zh-CN": "我订的房间含早餐。您能帮忙查一下吗？",
           "ja": "朝食付きで予約しました。確認してもらえますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "bill",
+          "zh-CN": "账单",
+          "ja": "請求書"
+        },
+        {
+          "en": "charge",
+          "zh-CN": "收费项目",
+          "ja": "料金"
+        }
+      ]
     },
     {
       "number": 54,
@@ -353,7 +433,11 @@
         "zh-CN": "临时延长住宿",
         "ja": "宿泊を延長する"
       },
-      "phrase": "one more night",
+      "phrase": {
+        "en": "one more night",
+        "zh-CN": "再住一晚",
+        "ja": "もう一泊"
+      },
       "dialogue": [
         {
           "en": "Are you ready to check out?",
@@ -412,7 +496,19 @@
           "zh-CN": "我想再住两晚。可以不换房吗？",
           "ja": "あと二泊したいです。同じ部屋で大丈夫ですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "flight",
+          "zh-CN": "航班",
+          "ja": "便"
+        },
+        {
+          "en": "book",
+          "zh-CN": "预订",
+          "ja": "予約する"
+        }
+      ]
     }
   ]
 }

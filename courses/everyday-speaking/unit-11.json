@@ -13,7 +13,11 @@
         "zh-CN": "第一天上班",
         "ja": "初出勤の日"
       },
-      "phrase": "just joined",
+      "phrase": {
+        "en": "just joined",
+        "zh-CN": "刚加入",
+        "ja": "加わったばかり"
+      },
       "dialogue": [
         {
           "en": "Hi, I don't think we've met.",
@@ -72,7 +76,19 @@
           "zh-CN": "是的，我叫萨姆，刚加入销售部。茶水间在哪儿？",
           "ja": "はい、サムです。営業チームに入ったばかりです。給湯室はどこですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "team",
+          "zh-CN": "团队",
+          "ja": "チーム"
+        },
+        {
+          "en": "meeting",
+          "zh-CN": "会议",
+          "ja": "会議"
+        }
+      ]
     },
     {
       "number": 62,
@@ -81,7 +97,11 @@
         "zh-CN": "弄清具体要求",
         "ja": "依頼内容を確かめる"
       },
-      "phrase": "do you mean",
+      "phrase": {
+        "en": "do you mean",
+        "zh-CN": "你指的是……吗",
+        "ja": "〜という意味ですか"
+      },
       "dialogue": [
         {
           "en": "Can you send me the report today?",
@@ -140,7 +160,19 @@
           "zh-CN": "你说的是昨天的笔记吗？要几份？",
           "ja": "昨日のメモですか？何部必要ですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "report",
+          "zh-CN": "报告",
+          "ja": "報告書"
+        },
+        {
+          "en": "whole",
+          "zh-CN": "全部的",
+          "ja": "全体の"
+        }
+      ]
     },
     {
       "number": 63,
@@ -149,7 +181,11 @@
         "zh-CN": "请同事教你使用设备",
         "ja": "機器の使い方を教わる"
       },
-      "phrase": "show me how to",
+      "phrase": {
+        "en": "show me how to",
+        "zh-CN": "示范给我看怎么……",
+        "ja": "〜のやり方を教える"
+      },
       "dialogue": [
         {
           "en": "You look stuck. Can I help?",
@@ -208,7 +244,19 @@
           "zh-CN": "我第一次用。能教我怎么连接笔记本电脑吗？",
           "ja": "初めてです。ノートパソコンのつなぎ方を教えてもらえますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "use",
+          "zh-CN": "使用",
+          "ja": "使う"
+        },
+        {
+          "en": "change",
+          "zh-CN": "改动",
+          "ja": "変える"
+        }
+      ]
     },
     {
       "number": 64,
@@ -217,7 +265,11 @@
         "zh-CN": "简短汇报进度",
         "ja": "手短に進捗を伝える"
       },
-      "phrase": "so far",
+      "phrase": {
+        "en": "so far",
+        "zh-CN": "到目前为止",
+        "ja": "これまでのところ"
+      },
       "dialogue": [
         {
           "en": "How's the customer survey going?",
@@ -276,7 +328,19 @@
           "zh-CN": "到现在打包了十二单。四点前会完成剩下三单。",
           "ja": "今のところ十二件です。残り三件は四時までに終えます。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "answers",
+          "zh-CN": "答复",
+          "ja": "回答"
+        },
+        {
+          "en": "comments",
+          "zh-CN": "意见",
+          "ja": "コメント"
+        }
+      ]
     },
     {
       "number": 65,
@@ -285,7 +349,11 @@
         "zh-CN": "协商多一点时间",
         "ja": "時間の延長を相談する"
       },
-      "phrase": "a little more time",
+      "phrase": {
+        "en": "a little more time",
+        "zh-CN": "再多一点时间",
+        "ja": "もう少し時間"
+      },
       "dialogue": [
         {
           "en": "Can I see the draft before lunch?",
@@ -344,7 +412,19 @@
           "zh-CN": "能再给我一个小时吗？我可以先发第一页。",
           "ja": "あと一時間いただけますか？最初のページは今送れます。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "might",
+          "zh-CN": "可能",
+          "ja": "〜かもしれない"
+        },
+        {
+          "en": "send",
+          "zh-CN": "发送",
+          "ja": "送る"
+        }
+      ]
     },
     {
       "number": 66,
@@ -353,7 +433,11 @@
         "zh-CN": "交接未完成的工作",
         "ja": "仕事を引き継ぐ"
       },
-      "phrase": "take over",
+      "phrase": {
+        "en": "take over",
+        "zh-CN": "接替、接手",
+        "ja": "引き継ぐ"
+      },
       "dialogue": [
         {
           "en": "I'm here for the evening shift. Anything I should know?",
@@ -412,7 +496,19 @@
           "zh-CN": "你能给顾客打个电话吗？没人接的话请留张便条。",
           "ja": "お客様に電話してもらえますか？出なければメモを残してください。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "guest",
+          "zh-CN": "来客",
+          "ja": "来客"
+        },
+        {
+          "en": "behind",
+          "zh-CN": "在……后面",
+          "ja": "〜の後ろに"
+        }
+      ]
     }
   ]
 }

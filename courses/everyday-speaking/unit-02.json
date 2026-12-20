@@ -13,7 +13,11 @@
         "zh-CN": "请对方放慢语速",
         "ja": "ゆっくり話してもらう"
       },
-      "phrase": "a bit more slowly",
+      "phrase": {
+        "en": "a bit more slowly",
+        "zh-CN": "再说慢一点",
+        "ja": "もう少しゆっくり"
+      },
       "dialogue": [
         {
           "en": "We meet by the fountain at a quarter to nine.",
@@ -72,7 +76,19 @@
           "zh-CN": "是六点十五分，对吧？在哪儿集合？",
           "ja": "六時十五分ですね？どこに集合しますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "say",
+          "zh-CN": "说",
+          "ja": "言う"
+        },
+        {
+          "en": "slowly",
+          "zh-CN": "慢慢地",
+          "ja": "ゆっくり"
+        }
+      ]
     },
     {
       "number": 8,
@@ -81,7 +97,11 @@
         "zh-CN": "拼出姓名",
         "ja": "名前のつづりを伝える"
       },
-      "phrase": "as in",
+      "phrase": {
+        "en": "as in",
+        "zh-CN": "就像……里的那个字母",
+        "ja": "〜の頭文字の"
+      },
       "dialogue": [
         {
           "en": "Can I have your last name, please?",
@@ -140,7 +160,19 @@
           "zh-CN": "是B，书那个词的首字母。B、E、N。",
           "ja": "本を表すbookのBです。B、E、Nです。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "call",
+          "zh-CN": "称呼",
+          "ja": "呼ぶ"
+        },
+        {
+          "en": "sure",
+          "zh-CN": "当然",
+          "ja": "もちろん"
+        }
+      ]
     },
     {
       "number": 9,
@@ -149,7 +181,11 @@
         "zh-CN": "核对电话号码",
         "ja": "電話番号を確認する"
       },
-      "phrase": "last four digits",
+      "phrase": {
+        "en": "last four digits",
+        "zh-CN": "最后四位数字",
+        "ja": "下4桁"
+      },
       "dialogue": [
         {
           "en": "You can reach me on five five five, zero one eight two.",
@@ -208,7 +244,19 @@
           "zh-CN": "零一六九，对吧？能给你发短信吗？",
           "ja": "ゼロ一六九ですね。メッセージを送ってもいいですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "repeat",
+          "zh-CN": "重复",
+          "ja": "繰り返す"
+        },
+        {
+          "en": "last",
+          "zh-CN": "最后的",
+          "ja": "最後の"
+        }
+      ]
     },
     {
       "number": 10,
@@ -217,7 +265,11 @@
         "zh-CN": "分清十五和五十",
         "ja": "十五と五十を聞き分ける"
       },
-      "phrase": "did you say",
+      "phrase": {
+        "en": "did you say",
+        "zh-CN": "您刚才说的是……吗",
+        "ja": "〜とおっしゃいましたか"
+      },
       "dialogue": [
         {
           "en": "That comes to fifteen dollars.",
@@ -276,7 +328,19 @@
           "zh-CN": "您说的是十三天还是三十天？",
           "ja": "十三日とおっしゃいましたか、それとも三十日ですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "both",
+          "zh-CN": "两张都",
+          "ja": "両方"
+        },
+        {
+          "en": "cash",
+          "zh-CN": "现金",
+          "ja": "現金"
+        }
+      ]
     },
     {
       "number": 11,
@@ -285,7 +349,11 @@
         "zh-CN": "没听懂一个词",
         "ja": "知らない言葉を聞き返す"
       },
-      "phrase": "what does",
+      "phrase": {
+        "en": "what does",
+        "zh-CN": "……是什么意思",
+        "ja": "〜とはどういう意味ですか"
+      },
       "dialogue": [
         {
           "en": "You'll need a deposit for the bike.",
@@ -344,7 +412,19 @@
           "zh-CN": "服务费是什么意思？已经包含在价格里了吗？",
           "ja": "サービス料とは何ですか？料金に含まれていますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "mean",
+          "zh-CN": "意思是",
+          "ja": "意味する"
+        },
+        {
+          "en": "deposit",
+          "zh-CN": "押金",
+          "ja": "保証金"
+        }
+      ]
     },
     {
       "number": 12,
@@ -353,7 +433,11 @@
         "zh-CN": "发现听错后重新确认",
         "ja": "聞き間違いを訂正する"
       },
-      "phrase": "just to make sure",
+      "phrase": {
+        "en": "just to make sure",
+        "zh-CN": "再确认一下",
+        "ja": "念のために"
+      },
       "dialogue": [
         {
           "en": "Your pickup is on Thursday at four.",
@@ -412,7 +496,19 @@
           "zh-CN": "周五五点，对吧？是十三号门还是三十号门？",
           "ja": "金曜の五時ですね。十三番ゲートですか、三十番ですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "desk",
+          "zh-CN": "服务台",
+          "ja": "受付"
+        },
+        {
+          "en": "order",
+          "zh-CN": "订单",
+          "ja": "注文"
+        }
+      ]
     }
   ]
 }

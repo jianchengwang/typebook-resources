@@ -1,0 +1,514 @@
+{
+  "unit": 17,
+  "title": {
+    "en": "On the way home",
+    "zh-CN": "下班顺路办事",
+    "ja": "仕事帰りの用事"
+  },
+  "lessons": [
+    {
+      "number": 97,
+      "title": {
+        "en": "Finishing on time",
+        "zh-CN": "今天能按时下班吗",
+        "ja": "時間どおりに退勤できる？"
+      },
+      "words": [
+        {
+          "en": "finish",
+          "zh-CN": "结束",
+          "ja": "終える"
+        },
+        {
+          "en": "home",
+          "zh-CN": "回家",
+          "ja": "家へ"
+        }
+      ],
+      "phrase": {
+        "en": "on time",
+        "zh-CN": "准时",
+        "ja": "時間どおりに"
+      },
+      "dialogue": [
+        {
+          "en": "Are you still at work?",
+          "zh-CN": "你还在上班吗？",
+          "ja": "まだ仕事中？"
+        },
+        {
+          "en": "Yes, but I can finish on time today.",
+          "zh-CN": "嗯，不过今天能按时下班。",
+          "ja": "うん、でも今日は時間どおりに終われそう。"
+        },
+        {
+          "en": "Does that mean six?",
+          "zh-CN": "也就是六点？",
+          "ja": "それって6時？"
+        },
+        {
+          "en": "Six fifteen. I started late.",
+          "zh-CN": "六点一刻，我今天上班晚了点。",
+          "ja": "6時15分。今日は始めるのが遅かったんだ。"
+        },
+        {
+          "en": "Will you come straight home?",
+          "zh-CN": "你直接回家吗？",
+          "ja": "まっすぐ帰る？"
+        },
+        {
+          "en": "I need to stop at the bank first.",
+          "zh-CN": "我得先去趟银行。",
+          "ja": "先に銀行に寄らないと。"
+        },
+        {
+          "en": "Should I wait for you before I cook?",
+          "zh-CN": "要等你回来再做饭吗？",
+          "ja": "帰ってくるまでご飯を作るのを待とうか？"
+        },
+        {
+          "en": "Go ahead. I'll be home by seven.",
+          "zh-CN": "你先做吧，我七点前到家。",
+          "ja": "先に作ってて。7時までに帰るよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Can we start dinner at six thirty tonight?",
+          "zh-CN": "今晚六点半能开饭吗？",
+          "ja": "今夜は6時半に夕飯にできる？"
+        },
+        "cue": {
+          "en": "Explain you finish at six thirty and will get home at seven.",
+          "zh-CN": "说你六点半才下班，七点到家。",
+          "ja": "仕事が6時半に終わり、家に着くのは7時だと伝えましょう。"
+        },
+        "model": {
+          "en": "I don't finish until six thirty. I'll be home at seven.",
+          "zh-CN": "我六点半才下班，七点到家。",
+          "ja": "仕事が終わるのが6時半だから、家に着くのは7時だよ。"
+        }
+      }
+    },
+    {
+      "number": 98,
+      "title": {
+        "en": "A lift from the station",
+        "zh-CN": "到地铁口接人",
+        "ja": "駅まで迎えに行く"
+      },
+      "words": [
+        {
+          "en": "pick",
+          "zh-CN": "接人（与 up 连用）",
+          "ja": "迎えに行く（up と共に）"
+        },
+        {
+          "en": "station",
+          "zh-CN": "车站",
+          "ja": "駅"
+        }
+      ],
+      "phrase": {
+        "en": "pick you up",
+        "zh-CN": "去接你",
+        "ja": "迎えに行く"
+      },
+      "dialogue": [
+        {
+          "en": "My train is almost there.",
+          "zh-CN": "我坐的车快到站了。",
+          "ja": "もうすぐ駅に着くよ。"
+        },
+        {
+          "en": "Shall I pick you up at the station?",
+          "zh-CN": "要我去车站接你吗？",
+          "ja": "駅まで迎えに行こうか？"
+        },
+        {
+          "en": "That would help. My bag is heavy.",
+          "zh-CN": "太好了，我的包好重。",
+          "ja": "助かる。荷物が重くて。"
+        },
+        {
+          "en": "Which exit are you taking?",
+          "zh-CN": "你从哪个口出来？",
+          "ja": "どの出口から出る？"
+        },
+        {
+          "en": "Exit B, near the bakery.",
+          "zh-CN": "面包店附近的 B 口。",
+          "ja": "パン屋の近くのB出口。"
+        },
+        {
+          "en": "I'll wait across from the bakery.",
+          "zh-CN": "我在面包店对面等。",
+          "ja": "パン屋の向かいで待ってるよ。"
+        },
+        {
+          "en": "Are you in the white car?",
+          "zh-CN": "你开的是白车吗？",
+          "ja": "白い車に乗ってる？"
+        },
+        {
+          "en": "No, I'm in the small red one.",
+          "zh-CN": "不是，是那辆红色小车。",
+          "ja": "ううん、小さい赤い車だよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Exit B is closed. Can you meet me somewhere else?",
+          "zh-CN": "B 口关了，能换个地方接我吗？",
+          "ja": "B出口が閉まってるよ。別の場所に来てくれる？"
+        },
+        "cue": {
+          "en": "Offer to pick them up at Exit C beside the hotel.",
+          "zh-CN": "提议到酒店旁的 C 口接人。",
+          "ja": "ホテル横のC出口まで迎えに行くと伝えましょう。"
+        },
+        "model": {
+          "en": "I'll pick you up at Exit C next to the hotel.",
+          "zh-CN": "我去酒店旁边的 C 口接你。",
+          "ja": "ホテルの隣のC出口まで迎えに行くよ。"
+        }
+      }
+    },
+    {
+      "number": 99,
+      "title": {
+        "en": "Milk on the shopping list",
+        "zh-CN": "顺路带盒牛奶",
+        "ja": "帰りに牛乳を買う"
+      },
+      "words": [
+        {
+          "en": "milk",
+          "zh-CN": "牛奶",
+          "ja": "牛乳"
+        },
+        {
+          "en": "shop",
+          "zh-CN": "商店",
+          "ja": "店"
+        }
+      ],
+      "phrase": {
+        "en": "run out of",
+        "zh-CN": "用完、喝完",
+        "ja": "使い切る"
+      },
+      "dialogue": [
+        {
+          "en": "Are you anywhere near a shop?",
+          "zh-CN": "你附近有商店吗？",
+          "ja": "近くにお店はある？"
+        },
+        {
+          "en": "Yes, I'm outside the corner shop.",
+          "zh-CN": "有，我就在街角小店门口。",
+          "ja": "うん、角の店の前だよ。"
+        },
+        {
+          "en": "Could you get some milk?",
+          "zh-CN": "能带点牛奶吗？",
+          "ja": "牛乳を買ってきてくれる？"
+        },
+        {
+          "en": "Have we run out of milk again?",
+          "zh-CN": "牛奶又喝完了？",
+          "ja": "また牛乳がなくなったの？"
+        },
+        {
+          "en": "There's only a little left.",
+          "zh-CN": "只剩一点了。",
+          "ja": "あと少ししかないよ。"
+        },
+        {
+          "en": "One carton or two?",
+          "zh-CN": "一盒还是两盒？",
+          "ja": "1パック、それとも二つ？"
+        },
+        {
+          "en": "One is enough. Check the date, please.",
+          "zh-CN": "一盒就够了，记得看日期。",
+          "ja": "一つで十分。日付を確認してね。"
+        },
+        {
+          "en": "Will do. I'll send you a photo.",
+          "zh-CN": "好，我拍张照片发你。",
+          "ja": "わかった。写真を送るね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm in the shop. Do we still have eggs?",
+          "zh-CN": "我在店里，咱家还有鸡蛋吗？",
+          "ja": "今、お店にいるよ。まだ卵ある？"
+        },
+        "cue": {
+          "en": "Say the eggs are gone and ask for six.",
+          "zh-CN": "说鸡蛋用完了，请买六个。",
+          "ja": "卵を切らしたので、六つ買ってきてと頼みましょう。"
+        },
+        "model": {
+          "en": "We've run out of eggs. Could you get six?",
+          "zh-CN": "家里鸡蛋用完了，能买六个吗？",
+          "ja": "卵を切らしたよ。六つ買ってきてくれる？"
+        }
+      }
+    },
+    {
+      "number": 100,
+      "title": {
+        "en": "A parcel at the pickup point",
+        "zh-CN": "顺路去驿站取件",
+        "ja": "受取所に荷物を取りに行く"
+      },
+      "words": [
+        {
+          "en": "name",
+          "zh-CN": "姓名",
+          "ja": "名前"
+        },
+        {
+          "en": "number",
+          "zh-CN": "号码",
+          "ja": "番号"
+        }
+      ],
+      "phrase": {
+        "en": "here to collect",
+        "zh-CN": "来领取",
+        "ja": "受け取りに来た"
+      },
+      "dialogue": [
+        {
+          "en": "Can I help you?",
+          "zh-CN": "您好，有什么需要？",
+          "ja": "いらっしゃいませ。ご用件は？"
+        },
+        {
+          "en": "I'm here to collect a parcel.",
+          "zh-CN": "我来取包裹。",
+          "ja": "荷物を受け取りに来ました。"
+        },
+        {
+          "en": "What name is it under?",
+          "zh-CN": "收件人叫什么？",
+          "ja": "お名前は？"
+        },
+        {
+          "en": "It's under my name, Chen Lin.",
+          "zh-CN": "写的是我的名字，陈林。",
+          "ja": "私の名前で、チェン・リンです。"
+        },
+        {
+          "en": "Do you have the pickup number?",
+          "zh-CN": "有取件码吗？",
+          "ja": "受取番号はありますか？"
+        },
+        {
+          "en": "Yes, the number is eight four six two.",
+          "zh-CN": "有，号码是八四六二。",
+          "ja": "はい、8462です。"
+        },
+        {
+          "en": "Here's a big box and a small one.",
+          "zh-CN": "这里有一大一小两个箱子。",
+          "ja": "大きな箱と小さな箱がありますよ。"
+        },
+        {
+          "en": "Only the small one is mine.",
+          "zh-CN": "只有小的是我的。",
+          "ja": "私のは小さいほうだけです。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm looking for a box for Lin. Do you know the full name?",
+          "zh-CN": "我在找收件人姓林的箱子，知道全名吗？",
+          "ja": "リンさん宛ての箱ですね。フルネームは分かりますか？"
+        },
+        "cue": {
+          "en": "Give the name Lin Mei and describe a long box.",
+          "zh-CN": "报出姓名林梅，说明是个长箱子。",
+          "ja": "リン・メイという名前と、細長い箱だと伝えましょう。"
+        },
+        "model": {
+          "en": "The name is Lin Mei. It's a long box.",
+          "zh-CN": "收件人叫林梅，是个长箱子。",
+          "ja": "名前はリン・メイです。細長い箱です。"
+        }
+      }
+    },
+    {
+      "number": 101,
+      "title": {
+        "en": "Rain at rush hour",
+        "zh-CN": "晚高峰突然下雨",
+        "ja": "帰宅ラッシュに急な雨"
+      },
+      "words": [
+        {
+          "en": "bus",
+          "zh-CN": "公交车",
+          "ja": "バス"
+        },
+        {
+          "en": "full",
+          "zh-CN": "满的",
+          "ja": "満員の"
+        }
+      ],
+      "phrase": {
+        "en": "get on",
+        "zh-CN": "上车",
+        "ja": "乗り込む"
+      },
+      "dialogue": [
+        {
+          "en": "Are you on the bus yet?",
+          "zh-CN": "上公交车了吗？",
+          "ja": "もうバスに乗れた？"
+        },
+        {
+          "en": "No, it was full.",
+          "zh-CN": "没，车满了。",
+          "ja": "ううん、満員だった。"
+        },
+        {
+          "en": "Can you get a taxi?",
+          "zh-CN": "能打到车吗？",
+          "ja": "タクシーはつかまりそう？"
+        },
+        {
+          "en": "There's a long wait in this rain.",
+          "zh-CN": "下这么大雨，要等很久。",
+          "ja": "この雨だとずいぶん待つよ。"
+        },
+        {
+          "en": "What will you do then?",
+          "zh-CN": "那怎么办？",
+          "ja": "じゃあどうする？"
+        },
+        {
+          "en": "I'll get on the next bus.",
+          "zh-CN": "我坐下一班公交车。",
+          "ja": "次のバスに乗るよ。"
+        },
+        {
+          "en": "Is there somewhere dry to wait?",
+          "zh-CN": "有地方躲雨等车吗？",
+          "ja": "雨にぬれずに待てる所はある？"
+        },
+        {
+          "en": "Yes, I'm under the roof at the stop.",
+          "zh-CN": "有，我在车站的雨棚下。",
+          "ja": "うん、バス停の屋根の下にいるよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The bus is stuck in traffic. Do you want a ride?",
+          "zh-CN": "公交车堵在路上了。要搭我的车吗？",
+          "ja": "バスが渋滞に巻き込まれてるね。車に乗っていく？"
+        },
+        "cue": {
+          "en": "Accept the ride and say where you are waiting.",
+          "zh-CN": "接受搭车邀请，告诉对方你在哪儿等。",
+          "ja": "乗せてもらうことにして、待っている場所を伝えましょう。"
+        },
+        "model": {
+          "en": "Yes, thanks! I'm waiting under the roof at the bus stop.",
+          "zh-CN": "好呀，谢谢！我在公交站的雨棚下等。",
+          "ja": "ありがとう、お願い！バス停の屋根の下で待ってるよ。"
+        }
+      }
+    },
+    {
+      "number": 102,
+      "title": {
+        "en": "Dinner will have to wait",
+        "zh-CN": "晚饭时间临时变动",
+        "ja": "夕食の時間をずらす"
+      },
+      "words": [
+        {
+          "en": "dinner",
+          "zh-CN": "晚饭",
+          "ja": "夕食"
+        },
+        {
+          "en": "save",
+          "zh-CN": "留出",
+          "ja": "取っておく"
+        }
+      ],
+      "phrase": {
+        "en": "start without me",
+        "zh-CN": "你们先开始",
+        "ja": "私を待たずに始めて"
+      },
+      "dialogue": [
+        {
+          "en": "Dinner is almost ready. Where are you?",
+          "zh-CN": "饭快好了，你到哪儿了？",
+          "ja": "もうすぐ夕飯だよ。今どこ？"
+        },
+        {
+          "en": "I'm still at the station.",
+          "zh-CN": "我还在车站。",
+          "ja": "まだ駅にいるよ。"
+        },
+        {
+          "en": "Did you miss the train?",
+          "zh-CN": "没赶上车吗？",
+          "ja": "電車に乗り遅れたの？"
+        },
+        {
+          "en": "Yes, and the next one's late.",
+          "zh-CN": "对，下一班也晚点了。",
+          "ja": "うん、次の電車も遅れてる。"
+        },
+        {
+          "en": "Shall we keep dinner warm?",
+          "zh-CN": "要给你热着饭吗？",
+          "ja": "夕飯を温かくしておこうか？"
+        },
+        {
+          "en": "Please start without me. Just save me some rice.",
+          "zh-CN": "你们先吃吧，给我留点米饭就行。",
+          "ja": "先に食べてて。ご飯を少し残しておいてね。"
+        },
+        {
+          "en": "What about the soup?",
+          "zh-CN": "汤呢？",
+          "ja": "スープは？"
+        },
+        {
+          "en": "Some soup too, thanks. I'll call when I get off.",
+          "zh-CN": "汤也留点，谢谢。下车了我给你打电话。",
+          "ja": "スープも少しお願い。降りたら電話するね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We're about to order noodles. Will you be here soon?",
+          "zh-CN": "我们准备点面了，你快到了吗？",
+          "ja": "これから麺を注文するけど、もうすぐ来られる？"
+        },
+        "cue": {
+          "en": "Say you will be twenty minutes late and ask them to order for you.",
+          "zh-CN": "说你会迟到二十分钟，请他们帮你点一份。",
+          "ja": "20分遅れることを伝えて、自分の分も頼んでもらいましょう。"
+        },
+        "model": {
+          "en": "I'll be twenty minutes late. Could you order a bowl for me, too?",
+          "zh-CN": "我会迟到二十分钟，能帮我也点一碗吗？",
+          "ja": "20分遅れるよ。私の分も一杯頼んでもらえる？"
+        }
+      }
+    }
+  ]
+}

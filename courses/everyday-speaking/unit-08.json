@@ -13,7 +13,11 @@
         "zh-CN": "代收包裹",
         "ja": "荷物を預かる"
       },
-      "phrase": "a package for you",
+      "phrase": {
+        "en": "a package for you",
+        "zh-CN": "有你的一个包裹",
+        "ja": "あなた宛ての荷物"
+      },
       "dialogue": [
         {
           "en": "Hi, did someone ring my bell earlier?",
@@ -72,7 +76,19 @@
           "zh-CN": "你的包裹中午到了。你现在能来取吗？",
           "ja": "正午に荷物が届きました。今取りに来られますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "check",
+          "zh-CN": "核对",
+          "ja": "確認する"
+        },
+        {
+          "en": "hour",
+          "zh-CN": "小时",
+          "ja": "時間"
+        }
+      ]
     },
     {
       "number": 44,
@@ -81,7 +97,11 @@
         "zh-CN": "商量家务分工",
         "ja": "家事を分担する"
       },
-      "phrase": "I'll take care of",
+      "phrase": {
+        "en": "I'll take care of",
+        "zh-CN": "我来负责",
+        "ja": "私が引き受けます"
+      },
       "dialogue": [
         {
           "en": "The kitchen is a mess. Where should we start?",
@@ -140,7 +160,19 @@
           "zh-CN": "我来洗衣服。你等会儿能帮忙晾一下吗？",
           "ja": "洗濯は私がするよ。後で干してくれる？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "under",
+          "zh-CN": "在……下面",
+          "ja": "〜の下に"
+        },
+        {
+          "en": "together",
+          "zh-CN": "一起",
+          "ja": "一緒に"
+        }
+      ]
     },
     {
       "number": 45,
@@ -149,7 +181,11 @@
         "zh-CN": "礼貌地说声音太大",
         "ja": "騒音について相談する"
       },
-      "phrase": "turn it down",
+      "phrase": {
+        "en": "turn it down",
+        "zh-CN": "把音量调低",
+        "ja": "音量を下げる"
+      },
       "dialogue": [
         {
           "en": "Hi, is everything all right?",
@@ -208,7 +244,19 @@
           "zh-CN": "有一点。能调小点吗？我得打个电话。",
           "ja": "少しね。音を下げてくれる？電話をかけたいんだ。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "loud",
+          "zh-CN": "响的",
+          "ja": "うるさい"
+        },
+        {
+          "en": "music",
+          "zh-CN": "音乐",
+          "ja": "音楽"
+        }
+      ]
     },
     {
       "number": 46,
@@ -217,7 +265,11 @@
         "zh-CN": "报修漏水",
         "ja": "水漏れを知らせる"
       },
-      "phrase": "there's a leak",
+      "phrase": {
+        "en": "there's a leak",
+        "zh-CN": "有地方漏水",
+        "ja": "水漏れしている"
+      },
       "dialogue": [
         {
           "en": "Building office. What seems to be the problem?",
@@ -276,7 +328,19 @@
           "zh-CN": "浴室漏水，昨晚开始的。今天能派人来吗？",
           "ja": "浴室で水漏れしています。昨夜からです。今日どなたか来られますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "floor",
+          "zh-CN": "地板",
+          "ja": "床"
+        },
+        {
+          "en": "kitchen",
+          "zh-CN": "厨房",
+          "ja": "台所"
+        }
+      ]
     },
     {
       "number": 47,
@@ -285,7 +349,11 @@
         "zh-CN": "借用工具",
         "ja": "道具を借りる"
       },
-      "phrase": "bring it back",
+      "phrase": {
+        "en": "bring it back",
+        "zh-CN": "把它送回来",
+        "ja": "それを返しに来る"
+      },
       "dialogue": [
         {
           "en": "How's the new bookshelf coming along?",
@@ -344,7 +412,19 @@
           "zh-CN": "能借用一下你的铲子吗？我午饭前还你。",
           "ja": "シャベルを借りてもいい？お昼までに返すね。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "bring",
+          "zh-CN": "带来",
+          "ja": "持ってくる"
+        },
+        {
+          "en": "flat",
+          "zh-CN": "平的",
+          "ja": "平らな"
+        }
+      ]
     },
     {
       "number": 48,
@@ -353,7 +433,11 @@
         "zh-CN": "请邻居帮忙",
         "ja": "留守中のお願いをする"
       },
-      "phrase": "while I'm away",
+      "phrase": {
+        "en": "while I'm away",
+        "zh-CN": "我不在时",
+        "ja": "私が留守の間に"
+      },
       "dialogue": [
         {
           "en": "I hear you're going away this weekend.",
@@ -412,7 +496,19 @@
           "zh-CN": "周五能帮我收一下信吗？我周六就回来。",
           "ja": "金曜に郵便物を取ってもらえますか？土曜に戻ります。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "favor",
+          "zh-CN": "帮忙",
+          "ja": "頼みごと"
+        },
+        {
+          "en": "water",
+          "zh-CN": "浇水",
+          "ja": "水をやる"
+        }
+      ]
     }
   ]
 }

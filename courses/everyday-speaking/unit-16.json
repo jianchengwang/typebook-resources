@@ -1,0 +1,514 @@
+{
+  "unit": 16,
+  "title": {
+    "en": "From clocking in to lunch",
+    "zh-CN": "从上班打卡到午休",
+    "ja": "出勤から昼休みまで"
+  },
+  "lessons": [
+    {
+      "number": 91,
+      "title": {
+        "en": "The first day at a new office",
+        "zh-CN": "第一天去哪儿打卡",
+        "ja": "初日の出勤打刻"
+      },
+      "words": [
+        {
+          "en": "start",
+          "zh-CN": "开始",
+          "ja": "始まる"
+        },
+        {
+          "en": "work",
+          "zh-CN": "工作",
+          "ja": "仕事"
+        }
+      ],
+      "phrase": {
+        "en": "clock in",
+        "zh-CN": "上班打卡",
+        "ja": "出勤の打刻をする"
+      },
+      "dialogue": [
+        {
+          "en": "Is today your first day?",
+          "zh-CN": "今天第一天上班吗？",
+          "ja": "今日が初出勤ですか？"
+        },
+        {
+          "en": "Yes. Where do I clock in?",
+          "zh-CN": "对，在哪儿打卡？",
+          "ja": "はい。出勤の打刻はどこですか？"
+        },
+        {
+          "en": "See that small screen by the lift?",
+          "zh-CN": "看到电梯旁的小屏幕了吗？",
+          "ja": "エレベーター横の小さい画面が見えますか？"
+        },
+        {
+          "en": "Yes. Do I use my card?",
+          "zh-CN": "看到了，刷卡吗？",
+          "ja": "はい。カードを使いますか？"
+        },
+        {
+          "en": "Just hold it near the screen.",
+          "zh-CN": "把卡靠近屏幕就行。",
+          "ja": "画面にかざすだけです。"
+        },
+        {
+          "en": "What time does work start?",
+          "zh-CN": "几点开始上班？",
+          "ja": "仕事は何時からですか？"
+        },
+        {
+          "en": "Nine. You're a little early.",
+          "zh-CN": "九点，你来得有点早。",
+          "ja": "9時です。少し早いですね。"
+        },
+        {
+          "en": "Good. I have time for a cup of tea.",
+          "zh-CN": "那好，还来得及喝杯茶。",
+          "ja": "よかった。お茶を一杯飲めますね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The screen by the lift is off today. Do you have the app?",
+          "zh-CN": "电梯边的屏幕今天没开。你有那个应用吗？",
+          "ja": "今日はエレベーター横の画面が消えています。アプリはありますか？"
+        },
+        "cue": {
+          "en": "Say you have it and ask how to clock in on your phone.",
+          "zh-CN": "说已经装了，再问怎么用手机打卡。",
+          "ja": "アプリはあると伝えて、スマホで打刻する方法を聞きましょう。"
+        },
+        "model": {
+          "en": "Yes, I have it. How do I clock in on my phone?",
+          "zh-CN": "有的，用手机怎么打卡？",
+          "ja": "はい、入っています。スマホではどうやって打刻しますか？"
+        }
+      }
+    },
+    {
+      "number": 92,
+      "title": {
+        "en": "A seat near the window",
+        "zh-CN": "找个靠窗的工位",
+        "ja": "窓際の席を探す"
+      },
+      "words": [
+        {
+          "en": "free",
+          "zh-CN": "空着的",
+          "ja": "空いている"
+        },
+        {
+          "en": "desk",
+          "zh-CN": "办公桌",
+          "ja": "机"
+        }
+      ],
+      "phrase": {
+        "en": "is this seat free",
+        "zh-CN": "这个座位有人吗",
+        "ja": "この席は空いていますか"
+      },
+      "dialogue": [
+        {
+          "en": "Are you looking for a desk?",
+          "zh-CN": "你在找工位吗？",
+          "ja": "席をお探しですか？"
+        },
+        {
+          "en": "Yes. Is this seat free?",
+          "zh-CN": "对，这个座位有人吗？",
+          "ja": "はい。ここは空いていますか？"
+        },
+        {
+          "en": "Mei sits there on Mondays.",
+          "zh-CN": "小梅周一坐这儿。",
+          "ja": "月曜日はメイさんがそこに座ります。"
+        },
+        {
+          "en": "What about that desk by the window?",
+          "zh-CN": "窗边那张桌子呢？",
+          "ja": "窓際のあの机はどうですか？"
+        },
+        {
+          "en": "That one's free until lunch.",
+          "zh-CN": "那张午饭前都没人。",
+          "ja": "そこはお昼まで空いていますよ。"
+        },
+        {
+          "en": "Perfect. I only need it this morning.",
+          "zh-CN": "正好，我只用一上午。",
+          "ja": "ちょうどいいです。午前中だけ使います。"
+        },
+        {
+          "en": "Do you need a chair?",
+          "zh-CN": "你还缺椅子吗？",
+          "ja": "椅子は要りますか？"
+        },
+        {
+          "en": "I've got one, thanks.",
+          "zh-CN": "有了，谢谢。",
+          "ja": "もうあります。ありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "There's a free desk near the door. Would you like it?",
+          "zh-CN": "门边有个空位，你要坐吗？",
+          "ja": "ドアのそばの机が空いています。使いますか？"
+        },
+        "cue": {
+          "en": "Choose the desk by the door and ask if it is free all day.",
+          "zh-CN": "选门边的位置，问能不能用一整天。",
+          "ja": "ドアのそばの席を選び、一日使えるか聞きましょう。"
+        },
+        "model": {
+          "en": "Yes, please. Is that desk free all day?",
+          "zh-CN": "好啊，那张桌子一整天都空着吗？",
+          "ja": "はい、お願いします。そこは一日中空いていますか？"
+        }
+      }
+    },
+    {
+      "number": 93,
+      "title": {
+        "en": "Hot water in the pantry",
+        "zh-CN": "茶水间接热水",
+        "ja": "給湯室でお湯をくむ"
+      },
+      "words": [
+        {
+          "en": "water",
+          "zh-CN": "水",
+          "ja": "水"
+        },
+        {
+          "en": "button",
+          "zh-CN": "按钮",
+          "ja": "ボタン"
+        }
+      ],
+      "phrase": {
+        "en": "press and hold",
+        "zh-CN": "按住不放",
+        "ja": "長押しする"
+      },
+      "dialogue": [
+        {
+          "en": "Are you making tea?",
+          "zh-CN": "在泡茶吗？",
+          "ja": "お茶を入れてるの？"
+        },
+        {
+          "en": "I'm trying to get some hot water.",
+          "zh-CN": "我想接点热水。",
+          "ja": "お湯を出そうとしてるんです。"
+        },
+        {
+          "en": "The red button is for hot water.",
+          "zh-CN": "红色按钮出热水。",
+          "ja": "赤いボタンがお湯だよ。"
+        },
+        {
+          "en": "Do I press and hold it?",
+          "zh-CN": "要一直按住吗？",
+          "ja": "長押しするんですか？"
+        },
+        {
+          "en": "Yes. Let go when the cup is full.",
+          "zh-CN": "对，杯子满了就松手。",
+          "ja": "うん。いっぱいになったら離してね。"
+        },
+        {
+          "en": "There we go. Would you like some tea?",
+          "zh-CN": "接好了。你也来点茶吗？",
+          "ja": "出ました。お茶はいかがですか？"
+        },
+        {
+          "en": "I'd love some. What kind is it?",
+          "zh-CN": "好啊，什么茶？",
+          "ja": "うれしいな。何のお茶？"
+        },
+        {
+          "en": "It's green tea from Hangzhou.",
+          "zh-CN": "杭州的绿茶。",
+          "ja": "杭州の緑茶です。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I want cold water. Which button should I use?",
+          "zh-CN": "我想接凉水，按哪个键？",
+          "ja": "冷たい水が欲しいんですが、どのボタンですか？"
+        },
+        "cue": {
+          "en": "Tell your coworker to hold the blue button and then let go.",
+          "zh-CN": "请同事按住蓝色按钮，接好后松手。",
+          "ja": "青いボタンを押し続けて、入ったら離すように説明しましょう。"
+        },
+        "model": {
+          "en": "Press and hold the blue button. Let go when you have enough.",
+          "zh-CN": "按住蓝色按钮，接够了就松手。",
+          "ja": "青いボタンを長押しして、必要な分が入ったら離してください。"
+        }
+      }
+    },
+    {
+      "number": 94,
+      "title": {
+        "en": "A canteen lunch",
+        "zh-CN": "食堂打饭",
+        "ja": "社員食堂で昼食を選ぶ"
+      },
+      "words": [
+        {
+          "en": "rice",
+          "zh-CN": "米饭",
+          "ja": "ご飯"
+        },
+        {
+          "en": "fish",
+          "zh-CN": "鱼",
+          "ja": "魚"
+        }
+      ],
+      "phrase": {
+        "en": "half a bowl",
+        "zh-CN": "半碗",
+        "ja": "おわん半分"
+      },
+      "dialogue": [
+        {
+          "en": "Rice or noodles today?",
+          "zh-CN": "今天吃饭还是吃面？",
+          "ja": "今日はご飯と麺、どちらにしますか？"
+        },
+        {
+          "en": "Rice, please. Just half a bowl.",
+          "zh-CN": "米饭，半碗就好。",
+          "ja": "ご飯をおわん半分だけください。"
+        },
+        {
+          "en": "Which two dishes would you like?",
+          "zh-CN": "要哪两个菜？",
+          "ja": "おかずを二つ選んでください。"
+        },
+        {
+          "en": "The fish and the greens, please.",
+          "zh-CN": "鱼和青菜，谢谢。",
+          "ja": "魚と青菜をお願いします。"
+        },
+        {
+          "en": "Do you want some sauce on the rice?",
+          "zh-CN": "米饭上要浇点汁吗？",
+          "ja": "ご飯にたれをかけますか？"
+        },
+        {
+          "en": "A little, please. Is the soup extra?",
+          "zh-CN": "浇一点吧。汤要另外付钱吗？",
+          "ja": "少しお願いします。スープは別料金ですか？"
+        },
+        {
+          "en": "No, it comes with the meal.",
+          "zh-CN": "不用，套餐里含汤。",
+          "ja": "いいえ、セットについています。"
+        },
+        {
+          "en": "Then I'll have some soup too.",
+          "zh-CN": "那我也来点汤。",
+          "ja": "それならスープもいただきます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We're out of fish. Would chicken be all right?",
+          "zh-CN": "鱼卖完了，换成鸡肉行吗？",
+          "ja": "魚は売り切れました。鶏肉でいいですか？"
+        },
+        "cue": {
+          "en": "Accept the chicken and ask for half a bowl of rice with no sauce.",
+          "zh-CN": "同意换鸡肉，米饭要半碗，不浇汁。",
+          "ja": "鶏肉にして、ご飯は半分、たれなしで頼みましょう。"
+        },
+        "model": {
+          "en": "Chicken is fine. Half a bowl of rice with no sauce, please.",
+          "zh-CN": "鸡肉可以。米饭半碗，不浇汁，谢谢。",
+          "ja": "鶏肉で大丈夫です。ご飯は半分で、たれはなしでお願いします。"
+        }
+      }
+    },
+    {
+      "number": 95,
+      "title": {
+        "en": "Heating up lunch from home",
+        "zh-CN": "热一下自带的午饭",
+        "ja": "持参したお弁当を温める"
+      },
+      "words": [
+        {
+          "en": "heat",
+          "zh-CN": "加热",
+          "ja": "温める"
+        },
+        {
+          "en": "minute",
+          "zh-CN": "分钟",
+          "ja": "分"
+        }
+      ],
+      "phrase": {
+        "en": "heat it up",
+        "zh-CN": "把它热一下",
+        "ja": "温め直す"
+      },
+      "dialogue": [
+        {
+          "en": "Did you bring lunch today?",
+          "zh-CN": "你今天带饭了？",
+          "ja": "今日はお弁当を持ってきたの？"
+        },
+        {
+          "en": "Yes. Where can I heat it up?",
+          "zh-CN": "对，在哪儿能热一下？",
+          "ja": "うん。どこで温められる？"
+        },
+        {
+          "en": "There's a microwave next to the fridge.",
+          "zh-CN": "冰箱旁边有微波炉。",
+          "ja": "冷蔵庫の隣に電子レンジがあるよ。"
+        },
+        {
+          "en": "Is anyone using it now?",
+          "zh-CN": "现在有人用吗？",
+          "ja": "今、誰か使ってる？"
+        },
+        {
+          "en": "My lunch is in there. One more minute.",
+          "zh-CN": "我的饭在里面，还要一分钟。",
+          "ja": "私のが入ってるよ。あと1分。"
+        },
+        {
+          "en": "No problem. I'll get a spoon.",
+          "zh-CN": "没事，我先拿个勺子。",
+          "ja": "大丈夫。スプーンを取ってくるね。"
+        },
+        {
+          "en": "There you go. It's your turn.",
+          "zh-CN": "好了，轮到你了。",
+          "ja": "終わったよ。どうぞ。"
+        },
+        {
+          "en": "Thanks. Save me a seat, will you?",
+          "zh-CN": "谢谢，帮我留个座好吗？",
+          "ja": "ありがとう。席を取っておいてくれる？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Shall we go down for lunch together?",
+          "zh-CN": "咱们一起下楼吃饭吧？",
+          "ja": "一緒に下にお昼を食べに行かない？"
+        },
+        "cue": {
+          "en": "Explain that you brought lunch and need to warm it first.",
+          "zh-CN": "说你带了午饭，需要先热一下。",
+          "ja": "お弁当を持ってきたので、先に温めたいと説明しましょう。"
+        },
+        "model": {
+          "en": "I brought my lunch. Can I heat it up first?",
+          "zh-CN": "我带了饭，能让我先热一下吗？",
+          "ja": "お弁当を持ってきたんだ。先に温めてもいい？"
+        }
+      }
+    },
+    {
+      "number": 96,
+      "title": {
+        "en": "A short rest before work",
+        "zh-CN": "午休后别错过会议",
+        "ja": "昼休みの後の会議に備える"
+      },
+      "words": [
+        {
+          "en": "break",
+          "zh-CN": "休息时间",
+          "ja": "休憩"
+        },
+        {
+          "en": "back",
+          "zh-CN": "回来",
+          "ja": "戻って"
+        }
+      ],
+      "phrase": {
+        "en": "a short break",
+        "zh-CN": "短暂休息",
+        "ja": "短い休憩"
+      },
+      "dialogue": [
+        {
+          "en": "Want to get coffee downstairs?",
+          "zh-CN": "要下楼喝咖啡吗？",
+          "ja": "下にコーヒーを飲みに行かない？"
+        },
+        {
+          "en": "I'll pass. I need a short break.",
+          "zh-CN": "我就不去了，想歇一会儿。",
+          "ja": "今日はやめておく。少し休みたいんだ。"
+        },
+        {
+          "en": "Did you sleep badly last night?",
+          "zh-CN": "昨晚没睡好？",
+          "ja": "昨夜、よく眠れなかったの？"
+        },
+        {
+          "en": "The baby woke up three times.",
+          "zh-CN": "宝宝醒了三次。",
+          "ja": "赤ちゃんが3回起きたんだ。"
+        },
+        {
+          "en": "When do you have to be back?",
+          "zh-CN": "几点得回来？",
+          "ja": "何時に戻るの？"
+        },
+        {
+          "en": "Our meeting starts at one thirty.",
+          "zh-CN": "我们一点半开会。",
+          "ja": "1時半から会議があるよ。"
+        },
+        {
+          "en": "Should I give you a call at one?",
+          "zh-CN": "一点钟要我打电话叫你吗？",
+          "ja": "1時に電話しようか？"
+        },
+        {
+          "en": "Thanks. I'll set an alarm and be back by one fifteen.",
+          "zh-CN": "谢谢，我会定闹钟，一点一刻前回来。",
+          "ja": "ありがとう。アラームをかけて1時15分までに戻るよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The meeting is now at one. Can you still take a break?",
+          "zh-CN": "会议改到一点了，你还有时间休息吗？",
+          "ja": "会議が1時になったよ。まだ休めそう？"
+        },
+        "cue": {
+          "en": "Say you can rest for ten minutes and be back by twelve fifty.",
+          "zh-CN": "说还能休息十分钟，十二点五十前回来。",
+          "ja": "10分休んで12時50分までに戻れると伝えましょう。"
+        },
+        "model": {
+          "en": "Yes, I can take a ten-minute break. I'll be back by twelve fifty.",
+          "zh-CN": "可以，我还能休息十分钟，十二点五十前回来。",
+          "ja": "うん、10分休めるよ。12時50分までに戻るね。"
+        }
+      }
+    }
+  ]
+}

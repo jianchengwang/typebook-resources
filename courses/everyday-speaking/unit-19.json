@@ -1,0 +1,514 @@
+{
+  "unit": 19,
+  "title": {
+    "en": "Family and relatives",
+    "zh-CN": "家人与亲戚",
+    "ja": "家族と親戚"
+  },
+  "lessons": [
+    {
+      "number": 109,
+      "title": {
+        "en": "Who is in the photo?",
+        "zh-CN": "指着照片介绍家人",
+        "ja": "写真を見ながら家族を紹介する"
+      },
+      "words": [
+        {
+          "en": "family",
+          "zh-CN": "家人",
+          "ja": "家族"
+        },
+        {
+          "en": "brother",
+          "zh-CN": "兄弟",
+          "ja": "兄、弟"
+        }
+      ],
+      "phrase": {
+        "en": "next to me",
+        "zh-CN": "在我旁边",
+        "ja": "私の隣に"
+      },
+      "dialogue": [
+        {
+          "en": "Is that your family on the beach?",
+          "zh-CN": "海边那张是你的全家照吗？",
+          "ja": "浜辺の写真に写っているのはご家族ですか？"
+        },
+        {
+          "en": "Yes, that's my family in Sanya.",
+          "zh-CN": "对，那是我们一家在三亚拍的。",
+          "ja": "はい。家族で三亜に行ったときの写真です。"
+        },
+        {
+          "en": "Who's the man in the yellow shirt?",
+          "zh-CN": "黄衬衫那位是谁？",
+          "ja": "黄色いシャツを着た男性は誰ですか？"
+        },
+        {
+          "en": "The one next to me? That's my brother.",
+          "zh-CN": "我旁边那位吗？那是我弟弟。",
+          "ja": "私の隣の人ですか。弟です。"
+        },
+        {
+          "en": "You look alike. Is he younger?",
+          "zh-CN": "你们真像。他比你小吗？",
+          "ja": "よく似ていますね。年下ですか？"
+        },
+        {
+          "en": "Yes, by three years.",
+          "zh-CN": "对，小三岁。",
+          "ja": "はい、3歳下です。"
+        },
+        {
+          "en": "And who's taking the photo?",
+          "zh-CN": "那谁拍的照片？",
+          "ja": "撮影したのは誰ですか？"
+        },
+        {
+          "en": "My mother. She's never in the pictures!",
+          "zh-CN": "我妈妈。每次拍照都没有她！",
+          "ja": "母です。いつも撮るばかりで写真に写らないんですよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Is the woman next to you your mother?",
+          "zh-CN": "你旁边的女士是你妈妈吗？",
+          "ja": "隣の女性はお母さんですか？"
+        },
+        "cue": {
+          "en": "Explain she is your older sister and your mother took the photo.",
+          "zh-CN": "解释那是你姐姐，照片是妈妈拍的。",
+          "ja": "姉だと説明し、撮影したのは母だと伝えましょう。"
+        },
+        "model": {
+          "en": "That's my older sister next to me. My mother took the picture.",
+          "zh-CN": "我旁边的是姐姐，照片是我妈拍的。",
+          "ja": "私の隣は姉です。写真は母が撮りました。"
+        }
+      }
+    },
+    {
+      "number": 110,
+      "title": {
+        "en": "Which aunt is coming?",
+        "zh-CN": "今天来的是哪位阿姨",
+        "ja": "どちらのおばさんが来る？"
+      },
+      "words": [
+        {
+          "en": "sister",
+          "zh-CN": "姐妹",
+          "ja": "姉、妹"
+        },
+        {
+          "en": "mother",
+          "zh-CN": "母亲",
+          "ja": "母"
+        }
+      ],
+      "phrase": {
+        "en": "on my mother's side",
+        "zh-CN": "我妈妈那边的",
+        "ja": "母方の"
+      },
+      "dialogue": [
+        {
+          "en": "You said your aunt was coming. Have I met her?",
+          "zh-CN": "你说有位阿姨要来，我见过她吗？",
+          "ja": "おばさんが来るんだって。会ったことあるかな？"
+        },
+        {
+          "en": "Yes, she's on my mother's side.",
+          "zh-CN": "见过，是我妈妈那边的亲戚。",
+          "ja": "うん。母方のおばさんだよ。"
+        },
+        {
+          "en": "The one who lives in Kunming?",
+          "zh-CN": "住昆明的那位？",
+          "ja": "昆明に住んでる人？"
+        },
+        {
+          "en": "Right. She's my mum's younger sister.",
+          "zh-CN": "对，她是我小姨。",
+          "ja": "そう。母の妹だよ。"
+        },
+        {
+          "en": "Is your mother coming too?",
+          "zh-CN": "你妈妈也来吗？",
+          "ja": "お母さんも来るの？"
+        },
+        {
+          "en": "Yes, my mother is meeting her at the station.",
+          "zh-CN": "嗯，我妈去车站接她。",
+          "ja": "うん。母が駅まで迎えに行くよ。"
+        },
+        {
+          "en": "What should I call your aunt?",
+          "zh-CN": "我该怎么称呼你小姨？",
+          "ja": "おばさんのことは何と呼べばいい？"
+        },
+        {
+          "en": "She likes to be called Auntie Lan.",
+          "zh-CN": "她喜欢别人叫她兰姨。",
+          "ja": "ランおばさんって呼ばれるのが好きだよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "How is Uncle Ming related to you?",
+          "zh-CN": "明叔是你什么人？",
+          "ja": "ミンおじさんとはどんな親戚なの？"
+        },
+        "cue": {
+          "en": "Say he is your father's older brother and lives nearby.",
+          "zh-CN": "解释他是你伯父，住在附近。",
+          "ja": "父の兄で、近くに住んでいると説明しましょう。"
+        },
+        "model": {
+          "en": "He's my father's older brother. He lives near us.",
+          "zh-CN": "他是我爸的哥哥，住在我家附近。",
+          "ja": "父の兄だよ。うちの近くに住んでるんだ。"
+        }
+      }
+    },
+    {
+      "number": 111,
+      "title": {
+        "en": "Two homes in one building",
+        "zh-CN": "两代人住同一栋楼",
+        "ja": "親子二世帯が同じ建物で暮らす"
+      },
+      "words": [
+        {
+          "en": "parents",
+          "zh-CN": "父母",
+          "ja": "両親"
+        },
+        {
+          "en": "live",
+          "zh-CN": "居住",
+          "ja": "住む"
+        }
+      ],
+      "phrase": {
+        "en": "in the same building",
+        "zh-CN": "在同一栋楼里",
+        "ja": "同じ建物に"
+      },
+      "dialogue": [
+        {
+          "en": "Do you live with your parents?",
+          "zh-CN": "你和父母住一起吗？",
+          "ja": "ご両親と一緒に住んでいますか？"
+        },
+        {
+          "en": "We live in the same building, but in different flats.",
+          "zh-CN": "我们住同一栋楼，不过是不同的两套房。",
+          "ja": "同じ建物ですが、部屋は別々です。"
+        },
+        {
+          "en": "How far apart are you?",
+          "zh-CN": "你们隔多远？",
+          "ja": "どれくらい離れていますか？"
+        },
+        {
+          "en": "I'm on the fifth floor. My parents are on the third.",
+          "zh-CN": "我住五楼，爸妈住三楼。",
+          "ja": "私は5階、両親は3階です。"
+        },
+        {
+          "en": "Do you see them every day?",
+          "zh-CN": "你每天都见得到他们吗？",
+          "ja": "毎日会いますか？"
+        },
+        {
+          "en": "Most days. Dad often brings us fruit.",
+          "zh-CN": "大多数时候都见。我爸常给我们送水果。",
+          "ja": "たいてい会います。父がよく果物を届けてくれます。"
+        },
+        {
+          "en": "That sounds nice. Do you cook together?",
+          "zh-CN": "真好。你们一起做饭吗？",
+          "ja": "いいですね。料理も一緒にしますか？"
+        },
+        {
+          "en": "On Sundays we all eat at my place.",
+          "zh-CN": "周日都到我家吃饭。",
+          "ja": "日曜日はみんなでうちで食事をします。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Is your sister in the flat across the hall?",
+          "zh-CN": "你姐姐就住在门对面吗？",
+          "ja": "お姉さんは廊下の向かいの部屋ですか？"
+        },
+        "cue": {
+          "en": "Explain she is in the same building but two floors up.",
+          "zh-CN": "说明她住同一栋楼，在你楼上两层。",
+          "ja": "同じ建物の2階上に住んでいると説明しましょう。"
+        },
+        "model": {
+          "en": "We're in the same building, but she lives two floors above me.",
+          "zh-CN": "我们住同一栋楼，不过她比我高两层。",
+          "ja": "同じ建物ですが、姉は私の2階上に住んでいます。"
+        }
+      }
+    },
+    {
+      "number": 112,
+      "title": {
+        "en": "A cousin back from Singapore",
+        "zh-CN": "表姐从新加坡回来",
+        "ja": "シンガポールから帰省したいとこ"
+      },
+      "words": [
+        {
+          "en": "stay",
+          "zh-CN": "停留",
+          "ja": "滞在する"
+        },
+        {
+          "en": "month",
+          "zh-CN": "月",
+          "ja": "月"
+        }
+      ],
+      "phrase": {
+        "en": "back for a visit",
+        "zh-CN": "回来探亲",
+        "ja": "帰省している"
+      },
+      "dialogue": [
+        {
+          "en": "Who's that with your grandma?",
+          "zh-CN": "你外婆旁边是谁？",
+          "ja": "おばあちゃんと一緒にいるのは誰？"
+        },
+        {
+          "en": "My cousin Jing. She's back for a visit.",
+          "zh-CN": "我表姐静。她回来探亲。",
+          "ja": "いとこのジンだよ。帰省してるんだ。"
+        },
+        {
+          "en": "Does she still work in Singapore?",
+          "zh-CN": "她还在新加坡工作吗？",
+          "ja": "まだシンガポールで働いてるの？"
+        },
+        {
+          "en": "Yes. She flew in last night.",
+          "zh-CN": "对，昨晚飞回来的。",
+          "ja": "うん。昨夜の便で帰ってきたよ。"
+        },
+        {
+          "en": "How long can she stay?",
+          "zh-CN": "她能待多久？",
+          "ja": "どれくらいいられるの？"
+        },
+        {
+          "en": "She can stay until the end of the month.",
+          "zh-CN": "能待到月底。",
+          "ja": "今月末までいられるよ。"
+        },
+        {
+          "en": "Can we all have dinner before she goes?",
+          "zh-CN": "她走之前咱们一起吃顿饭吧？",
+          "ja": "帰る前にみんなで夕飯を食べない？"
+        },
+        {
+          "en": "I'll ask her which evening works best.",
+          "zh-CN": "我问问她哪天晚上方便。",
+          "ja": "いつの夜がいいか聞いてみるね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Is Jing moving back here for good?",
+          "zh-CN": "静这次是要搬回来定居吗？",
+          "ja": "ジンはここに戻って暮らすの？"
+        },
+        "cue": {
+          "en": "Say it is a visit and she flies back next Friday.",
+          "zh-CN": "说明她只是探亲，下周五飞回去。",
+          "ja": "帰省中で、来週金曜の便で戻ると伝えましょう。"
+        },
+        "model": {
+          "en": "No, she's back for a visit. She flies back next Friday.",
+          "zh-CN": "不是，她回来探亲，下周五飞回去。",
+          "ja": "ううん、帰省してるだけだよ。来週の金曜に飛行機で戻るよ。"
+        }
+      }
+    },
+    {
+      "number": 113,
+      "title": {
+        "en": "A gift for the new baby",
+        "zh-CN": "给新生儿挑礼物",
+        "ja": "赤ちゃんへの贈り物を選ぶ"
+      },
+      "words": [
+        {
+          "en": "baby",
+          "zh-CN": "婴儿",
+          "ja": "赤ちゃん"
+        },
+        {
+          "en": "gift",
+          "zh-CN": "礼物",
+          "ja": "贈り物"
+        }
+      ],
+      "phrase": {
+        "en": "what about",
+        "zh-CN": "……怎么样",
+        "ja": "〜はどう"
+      },
+      "dialogue": [
+        {
+          "en": "Did you hear? My sister had a baby!",
+          "zh-CN": "听说了吗？我姐姐生宝宝了！",
+          "ja": "聞いた？姉に赤ちゃんが生まれたよ！"
+        },
+        {
+          "en": "Congratulations! How's the baby?",
+          "zh-CN": "恭喜！宝宝好吗？",
+          "ja": "おめでとう！赤ちゃんは元気？"
+        },
+        {
+          "en": "She's doing well. They're home now.",
+          "zh-CN": "她挺好的，已经到家了。",
+          "ja": "元気だよ。もう家に帰ってる。"
+        },
+        {
+          "en": "I'd like to send a gift. What do they need?",
+          "zh-CN": "我想送份礼物，他们需要什么？",
+          "ja": "贈り物をしたいな。何が必要かな？"
+        },
+        {
+          "en": "They already have plenty of clothes.",
+          "zh-CN": "衣服已经很多了。",
+          "ja": "服はもうたくさんあるよ。"
+        },
+        {
+          "en": "What about a few picture books?",
+          "zh-CN": "那几本绘本怎么样？",
+          "ja": "絵本を何冊か贈るのはどう？"
+        },
+        {
+          "en": "Great idea. Her big brother can read to her.",
+          "zh-CN": "好主意，哥哥能念给她听。",
+          "ja": "いいね。お兄ちゃんが読んであげられる。"
+        },
+        {
+          "en": "I'll write both their names on the card.",
+          "zh-CN": "我把两个孩子的名字都写在卡片上。",
+          "ja": "カードには二人の名前を書くね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We already have lots of picture books. Any other ideas?",
+          "zh-CN": "我们已经有很多绘本了，还有别的建议吗？",
+          "ja": "絵本はもうたくさんあるんだ。他に何かある？"
+        },
+        "cue": {
+          "en": "Suggest a small blanket and ask what color they like.",
+          "zh-CN": "提议送条小毯子，问喜欢什么颜色。",
+          "ja": "小さな毛布を提案し、好きな色を聞きましょう。"
+        },
+        "model": {
+          "en": "What about a little blanket? What color would you like?",
+          "zh-CN": "送条小毯子怎么样？你喜欢什么颜色？",
+          "ja": "小さい毛布はどう？何色がいいかな？"
+        }
+      }
+    },
+    {
+      "number": 114,
+      "title": {
+        "en": "A family photo with everyone",
+        "zh-CN": "把全家人都拍进去",
+        "ja": "家族全員で記念撮影"
+      },
+      "words": [
+        {
+          "en": "photo",
+          "zh-CN": "照片",
+          "ja": "写真"
+        },
+        {
+          "en": "everyone",
+          "zh-CN": "每个人",
+          "ja": "みんな"
+        }
+      ],
+      "phrase": {
+        "en": "fit everyone in",
+        "zh-CN": "让所有人都入镜",
+        "ja": "全員が入るようにする"
+      },
+      "dialogue": [
+        {
+          "en": "Are we ready for the family photo?",
+          "zh-CN": "可以拍全家福了吗？",
+          "ja": "家族写真を撮ってもいい？"
+        },
+        {
+          "en": "Wait, Grandpa's still on his way up.",
+          "zh-CN": "等一下，爷爷还在上楼。",
+          "ja": "待って、おじいちゃんがまだ上がってきてるところ。"
+        },
+        {
+          "en": "Where should the children stand?",
+          "zh-CN": "孩子们站哪儿？",
+          "ja": "子どもたちはどこに立てばいい？"
+        },
+        {
+          "en": "In front, so we can fit everyone in.",
+          "zh-CN": "站前排，这样大家都能拍到。",
+          "ja": "全員入るように前に立ってね。"
+        },
+        {
+          "en": "Grandpa's here. Does he need a chair?",
+          "zh-CN": "爷爷来了，要给他拿把椅子吗？",
+          "ja": "おじいちゃんが来たよ。椅子は要る？"
+        },
+        {
+          "en": "Yes, put one in the middle, please.",
+          "zh-CN": "要，麻烦在中间放一把。",
+          "ja": "うん。真ん中に一つ置いて。"
+        },
+        {
+          "en": "Who's going to take the photo this time?",
+          "zh-CN": "这次谁拍照？",
+          "ja": "今度は誰が撮るの？"
+        },
+        {
+          "en": "I'll set the timer so Mum can be in it too.",
+          "zh-CN": "我来定时拍照，这样妈妈也能入镜。",
+          "ja": "タイマーを使うよ。お母さんも一緒に写れるようにね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I can only see half of Grandma. Could people move a little?",
+          "zh-CN": "奶奶只露出一半。大家能挪一下吗？",
+          "ja": "おばあちゃんが半分しか見えないよ。少し動いてくれる？"
+        },
+        "cue": {
+          "en": "Ask the adults to move closer and give Grandma a seat in front.",
+          "zh-CN": "请大人靠拢一些，让奶奶在前面坐下。",
+          "ja": "大人は少し詰めて、祖母には手前に座ってもらいましょう。"
+        },
+        "model": {
+          "en": "Could the adults move closer together? Grandma, please take this seat in front.",
+          "zh-CN": "大人们能再靠拢一点吗？奶奶，您坐前面这个位子吧。",
+          "ja": "大人はもう少し詰めてくれる？おばあちゃんは前のこの席に座ってね。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "unit": 23,
+  "title": {
+    "en": "A morning at the wet market",
+    "zh-CN": "逛早市和菜市场",
+    "ja": "朝市で食材を買う"
+  },
+  "lessons": [
+    {
+      "number": 133,
+      "title": {
+        "en": "What's good today?",
+        "zh-CN": "今天哪种菜新鲜",
+        "ja": "今日のおすすめの野菜"
+      },
+      "words": [
+        {
+          "en": "today",
+          "zh-CN": "今天",
+          "ja": "今日"
+        },
+        {
+          "en": "fresh",
+          "zh-CN": "新鲜的",
+          "ja": "新鮮な"
+        }
+      ],
+      "phrase": {
+        "en": "in season",
+        "zh-CN": "正当季",
+        "ja": "旬の"
+      },
+      "dialogue": [
+        {
+          "en": "What are you cooking today?",
+          "zh-CN": "今天打算做什么菜？",
+          "ja": "今日は何を作りますか？"
+        },
+        {
+          "en": "Something quick. What's fresh today?",
+          "zh-CN": "想做个快手菜。今天什么新鲜？",
+          "ja": "すぐ作れるものを。今日は何が新鮮ですか？"
+        },
+        {
+          "en": "These greens came in this morning.",
+          "zh-CN": "这些青菜今早刚到。",
+          "ja": "この青菜が今朝入ったばかりです。"
+        },
+        {
+          "en": "Are those beans in season yet?",
+          "zh-CN": "那些豆角现在当季了吗？",
+          "ja": "あの豆はもう旬ですか？"
+        },
+        {
+          "en": "Yes, and they're very sweet.",
+          "zh-CN": "对，而且很清甜。",
+          "ja": "はい。甘みもありますよ。"
+        },
+        {
+          "en": "Could I try a small bag of those?",
+          "zh-CN": "能给我来一小袋尝尝吗？",
+          "ja": "試しに小さい袋で一つもらえますか？"
+        },
+        {
+          "en": "Sure. Anything else?",
+          "zh-CN": "行，还要别的吗？",
+          "ja": "はい。他には？"
+        },
+        {
+          "en": "A bunch of the greens as well, please.",
+          "zh-CN": "再来一把青菜，谢谢。",
+          "ja": "その青菜も一束お願いします。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We have fresh beans and baby corn today. Which do you prefer?",
+          "zh-CN": "今天有新鲜豆角和玉米笋，想要哪种？",
+          "ja": "今日は新鮮な豆とヤングコーンがあります。どちらがいいですか？"
+        },
+        "cue": {
+          "en": "Ask which is in season and request enough for two.",
+          "zh-CN": "问哪种正当季，请摊主拿够两个人吃的量。",
+          "ja": "どちらが旬か聞いて、二人分を頼みましょう。"
+        },
+        "model": {
+          "en": "Which one is in season? I'd like enough for two people.",
+          "zh-CN": "哪种正当季？我想买够两个人吃的。",
+          "ja": "どちらが旬ですか。二人分ください。"
+        }
+      }
+    },
+    {
+      "number": 134,
+      "title": {
+        "en": "From jin to kilos in Chengdu",
+        "zh-CN": "在成都买菜问清斤和公斤",
+        "ja": "成都の市場で斤とキロを確認する"
+      },
+      "words": [
+        {
+          "en": "price",
+          "zh-CN": "价格",
+          "ja": "値段"
+        },
+        {
+          "en": "half",
+          "zh-CN": "一半",
+          "ja": "半分"
+        }
+      ],
+      "phrase": {
+        "en": "half a kilo",
+        "zh-CN": "半公斤",
+        "ja": "500グラム"
+      },
+      "dialogue": [
+        {
+          "en": "These tomatoes are six yuan a jin.",
+          "zh-CN": "这西红柿六块钱一斤。",
+          "ja": "このトマトは1斤6元です。"
+        },
+        {
+          "en": "Sorry, is that the price for a kilo?",
+          "zh-CN": "不好意思，这是每公斤的价格吗？",
+          "ja": "すみません、1キロの値段ですか？"
+        },
+        {
+          "en": "No, one jin here is five hundred grams.",
+          "zh-CN": "不是，我们这里一斤是五百克。",
+          "ja": "いいえ、ここでは1斤は500グラムですよ。"
+        },
+        {
+          "en": "Oh, so six yuan for half a kilo?",
+          "zh-CN": "哦，就是半公斤六块？",
+          "ja": "ああ、では500グラムで6元ですね？"
+        },
+        {
+          "en": "That's right. How much do you need?",
+          "zh-CN": "对。您要多少？",
+          "ja": "そうです。どのくらい要りますか？"
+        },
+        {
+          "en": "A kilo, please. That makes twelve yuan, right?",
+          "zh-CN": "要一公斤，也就是十二块，对吗？",
+          "ja": "1キロください。12元ですよね？"
+        },
+        {
+          "en": "Exactly. Shall I pick some soft ones?",
+          "zh-CN": "对，挑几个软的吗？",
+          "ja": "はい。柔らかいのをいくつか入れますか？"
+        },
+        {
+          "en": "Yes, I'm making soup tonight.",
+          "zh-CN": "好，今晚要煮汤。",
+          "ja": "はい、今夜はスープにするので。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "These cucumbers are four yuan a jin. Is a kilo enough?",
+          "zh-CN": "黄瓜四块一斤，一公斤够吗？",
+          "ja": "きゅうりは1斤4元です。1キロで足りますか？"
+        },
+        "cue": {
+          "en": "Ask for just half a kilo and confirm the total in yuan.",
+          "zh-CN": "只要半公斤，确认一共多少钱。",
+          "ja": "500グラムだけ頼み、合計金額を確認しましょう。"
+        },
+        "model": {
+          "en": "Just half a kilo, please. That's four yuan in total, right?",
+          "zh-CN": "只要半公斤。总共四块，对吧？",
+          "ja": "500グラムだけください。全部で4元ですね？"
+        }
+      }
+    },
+    {
+      "number": 135,
+      "title": {
+        "en": "Ripe mangoes for the weekend",
+        "zh-CN": "挑周末吃的芒果",
+        "ja": "週末に食べ頃のマンゴーを選ぶ"
+      },
+      "words": [
+        {
+          "en": "soft",
+          "zh-CN": "软的",
+          "ja": "柔らかい"
+        },
+        {
+          "en": "hard",
+          "zh-CN": "硬的",
+          "ja": "硬い"
+        }
+      ],
+      "phrase": {
+        "en": "ready to eat",
+        "zh-CN": "熟得可以吃了",
+        "ja": "食べ頃の"
+      },
+      "dialogue": [
+        {
+          "en": "These mangoes smell lovely. Want a taste?",
+          "zh-CN": "芒果很香，想尝尝吗？",
+          "ja": "このマンゴーは香りがいいですよ。味見しますか？"
+        },
+        {
+          "en": "Yes, please. Is this one ready to eat?",
+          "zh-CN": "想，这个现在能吃了吗？",
+          "ja": "はい。これはもう食べ頃ですか？"
+        },
+        {
+          "en": "It is. Feel how soft it is here.",
+          "zh-CN": "能，你摸摸这里，多软。",
+          "ja": "はい。ここが柔らかいでしょう。"
+        },
+        {
+          "en": "I'd like one soft one for today.",
+          "zh-CN": "我想要一个软的今天吃。",
+          "ja": "今日食べる柔らかいのを一つください。"
+        },
+        {
+          "en": "And these green ones?",
+          "zh-CN": "这些青的呢？",
+          "ja": "こちらの緑のものは？"
+        },
+        {
+          "en": "Are they too hard for Saturday?",
+          "zh-CN": "周六吃会不会还太硬？",
+          "ja": "土曜日に食べるには硬すぎますか？"
+        },
+        {
+          "en": "Try these two instead. They should be just right by then.",
+          "zh-CN": "换这两个吧，到时候应该正好。",
+          "ja": "代わりにこの二つなら、その頃ちょうどよさそうです。"
+        },
+        {
+          "en": "Great. Could you pack the soft one separately?",
+          "zh-CN": "好，软的那个能单独装吗？",
+          "ja": "では、柔らかいほうを別に包んでいただけますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Are all these mangoes for tonight?",
+          "zh-CN": "这些芒果都是今晚吃吗？",
+          "ja": "このマンゴーは全部今夜召し上がりますか？"
+        },
+        "cue": {
+          "en": "Choose two for tonight and one firmer mango for later.",
+          "zh-CN": "挑两个今晚吃，再要一个硬些的以后吃。",
+          "ja": "今夜食べるものを二つと、後日用に少し硬めのものを一つ頼みましょう。"
+        },
+        "model": {
+          "en": "Two that are ready to eat, please, and a firmer one for later.",
+          "zh-CN": "两个要熟的，再来一个硬点的留着以后吃。",
+          "ja": "食べ頃を二つと、後で食べる硬めのものを一つください。"
+        }
+      }
+    },
+    {
+      "number": 136,
+      "title": {
+        "en": "At the fish stall",
+        "zh-CN": "请鱼摊帮忙处理鱼",
+        "ja": "魚屋で下処理をお願いする"
+      },
+      "words": [
+        {
+          "en": "whole",
+          "zh-CN": "整条的",
+          "ja": "丸ごとの"
+        },
+        {
+          "en": "head",
+          "zh-CN": "头",
+          "ja": "頭"
+        }
+      ],
+      "phrase": {
+        "en": "leave it whole",
+        "zh-CN": "保持整条不切",
+        "ja": "切らずに丸ごとにする"
+      },
+      "dialogue": [
+        {
+          "en": "How many people are you cooking for?",
+          "zh-CN": "给几个人做饭？",
+          "ja": "何人分の料理ですか？"
+        },
+        {
+          "en": "Three. Is this fish big enough?",
+          "zh-CN": "三个人，这条鱼够大吗？",
+          "ja": "3人です。この魚で足りますか？"
+        },
+        {
+          "en": "Yes. Do you want me to clean it for you?",
+          "zh-CN": "够了。需要帮你处理干净吗？",
+          "ja": "十分です。下処理をしましょうか？"
+        },
+        {
+          "en": "Please do. Can you leave it whole?",
+          "zh-CN": "麻烦了，能留一整条不切吗？",
+          "ja": "お願いします。切らずに丸ごとにできますか？"
+        },
+        {
+          "en": "Even the head?",
+          "zh-CN": "鱼头也留着吗？",
+          "ja": "頭も残しますか？"
+        },
+        {
+          "en": "Yes, keep the head on. I'll steam it.",
+          "zh-CN": "嗯，留着鱼头，我要清蒸。",
+          "ja": "はい、頭もつけたままで。蒸すので。"
+        },
+        {
+          "en": "Would you like some ice in the bag?",
+          "zh-CN": "袋子里要放点冰吗？",
+          "ja": "袋に氷を入れますか？"
+        },
+        {
+          "en": "Yes, please. I have another stop to make.",
+          "zh-CN": "好的，我还得去别处买点东西。",
+          "ja": "お願いします。もう一か所寄るので。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Shall I leave this fish whole like last time?",
+          "zh-CN": "这条鱼也像上次一样留整条吗？",
+          "ja": "前と同じように丸ごとにしますか？"
+        },
+        "cue": {
+          "en": "This time ask for four pieces and the head in a separate bag.",
+          "zh-CN": "这次请切成四块，鱼头单独装袋。",
+          "ja": "今回は四つに切って、頭は別の袋に入れてもらいましょう。"
+        },
+        "model": {
+          "en": "Could you cut it into four pieces this time and put the head in a separate bag?",
+          "zh-CN": "这次能切成四块，再把鱼头单独装一袋吗？",
+          "ja": "今回は四つに切って、頭は別の袋に入れていただけますか？"
+        }
+      }
+    },
+    {
+      "number": 137,
+      "title": {
+        "en": "Checking the scale",
+        "zh-CN": "称重时多了一点",
+        "ja": "量り売りで重さを調整する"
+      },
+      "words": [
+        {
+          "en": "weight",
+          "zh-CN": "重量",
+          "ja": "重さ"
+        },
+        {
+          "en": "less",
+          "zh-CN": "少一些",
+          "ja": "より少なく"
+        }
+      ],
+      "phrase": {
+        "en": "a little over",
+        "zh-CN": "稍微超过",
+        "ja": "少し超えて"
+      },
+      "dialogue": [
+        {
+          "en": "How much chicken would you like?",
+          "zh-CN": "鸡肉要多少？",
+          "ja": "鶏肉はどのくらい要りますか？"
+        },
+        {
+          "en": "About half a kilo. A little less is fine.",
+          "zh-CN": "半公斤左右，少一点也行。",
+          "ja": "500グラムほど。少なくても大丈夫です。"
+        },
+        {
+          "en": "That's five hundred and eighty grams.",
+          "zh-CN": "现在是五百八十克。",
+          "ja": "今580グラムです。"
+        },
+        {
+          "en": "That's a little over. Could you take one piece out?",
+          "zh-CN": "多了一点，能拿掉一块吗？",
+          "ja": "少し多いですね。一切れ取ってもらえますか？"
+        },
+        {
+          "en": "How does that look?",
+          "zh-CN": "你看这样行吗？",
+          "ja": "これでいかがですか？"
+        },
+        {
+          "en": "I can't see the weight from here.",
+          "zh-CN": "我在这边看不到重量。",
+          "ja": "ここからだと重さの表示が見えません。"
+        },
+        {
+          "en": "It's four hundred and ninety grams now.",
+          "zh-CN": "现在四百九十克。",
+          "ja": "今は490グラムです。"
+        },
+        {
+          "en": "That's close enough. I'll take it.",
+          "zh-CN": "差不多了，就这些吧。",
+          "ja": "それくらいで十分です。それをください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "It weighs a little over a kilo. Shall I take some out?",
+          "zh-CN": "称出来比一公斤多一点，要拿掉一点吗？",
+          "ja": "1キロを少し超えています。少し減らしますか？"
+        },
+        "cue": {
+          "en": "Accept the extra weight and ask the final price.",
+          "zh-CN": "表示多一点没关系，再问最后的价格。",
+          "ja": "少しくらい多くても構わないと伝え、合計を聞きましょう。"
+        },
+        "model": {
+          "en": "A little over is fine. How much is it altogether?",
+          "zh-CN": "多一点没关系，一共多少钱？",
+          "ja": "少しくらい多くても大丈夫です。全部でいくらですか？"
+        }
+      }
+    },
+    {
+      "number": 138,
+      "title": {
+        "en": "A meal on a budget",
+        "zh-CN": "按预算买齐一顿菜",
+        "ja": "予算内で一食分をそろえる"
+      },
+      "words": [
+        {
+          "en": "cost",
+          "zh-CN": "花费",
+          "ja": "費用がかかる"
+        },
+        {
+          "en": "left",
+          "zh-CN": "剩下的",
+          "ja": "残っている"
+        }
+      ],
+      "phrase": {
+        "en": "how much is left",
+        "zh-CN": "还剩多少",
+        "ja": "いくら残っているか"
+      },
+      "dialogue": [
+        {
+          "en": "We've got thirty yuan for dinner. What do we need?",
+          "zh-CN": "晚饭有三十块预算，需要买什么？",
+          "ja": "夕飯の予算は30元だよ。何が要る？"
+        },
+        {
+          "en": "Eggs, tomatoes and something green.",
+          "zh-CN": "鸡蛋、西红柿还有点绿叶菜。",
+          "ja": "卵とトマト、それに青菜かな。"
+        },
+        {
+          "en": "The eggs cost twelve yuan.",
+          "zh-CN": "鸡蛋花了十二块。",
+          "ja": "卵は12元だったよ。"
+        },
+        {
+          "en": "And the tomatoes cost eight. How much is left?",
+          "zh-CN": "西红柿花了八块。还剩多少？",
+          "ja": "トマトは8元だったね。あといくら？"
+        },
+        {
+          "en": "Ten yuan. Two bunches of greens are six.",
+          "zh-CN": "十块。两把青菜六块。",
+          "ja": "10元。青菜は二束で6元だよ。"
+        },
+        {
+          "en": "That leaves four yuan. Can we get some tofu too?",
+          "zh-CN": "还剩四块。能再买点豆腐吗？",
+          "ja": "あと4元だね。豆腐も買えるかな？"
+        },
+        {
+          "en": "A block of tofu is three yuan.",
+          "zh-CN": "一块豆腐三块钱。",
+          "ja": "豆腐は一丁3元だよ。"
+        },
+        {
+          "en": "Perfect. We'll have a yuan left for tomorrow.",
+          "zh-CN": "正好，还能剩一块钱明天用。",
+          "ja": "ちょうどいいね。明日に1元残せるよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We have twenty yuan left. The fish costs eighteen and the greens cost five. Can we get both?",
+          "zh-CN": "还剩二十块，鱼十八块，青菜五块。两样都能买吗？",
+          "ja": "残りは20元。魚が18元で青菜が5元だよ。両方買える？"
+        },
+        "cue": {
+          "en": "Explain the shortfall and suggest a cheaper fish within budget.",
+          "zh-CN": "说明差多少钱，并提出预算内更便宜的鱼价。",
+          "ja": "いくら足りないか説明し、予算に収まる魚の値段を提案しましょう。"
+        },
+        "model": {
+          "en": "We're three yuan short. Let's find a fish for fifteen yuan or less.",
+          "zh-CN": "还差三块。找条不超过十五块的鱼吧。",
+          "ja": "3元足りないね。15元以下の魚を探そう。"
+        }
+      }
+    }
+  ]
+}

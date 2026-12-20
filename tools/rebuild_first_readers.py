@@ -103,7 +103,7 @@ def make_plan(root):
         if path == course_catalog.CATALOG:
             item.update(category='catalog')
         if path in sessions:
-            item.update(category='course', source={'kind': 'typebook-original', 'import_id': 'everyday-speaking-v1',
+            item.update(category='course', source={'kind': 'typebook-original', 'import_id': 'everyday-speaking-v2',
                                                    'provenance': course_catalog.SPEAKING + 'about.json'})
         if path in paired:
             item.update(category='dictionary' if path.startswith('dictionaries/') else 'book',

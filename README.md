@@ -12,7 +12,7 @@ the application source remains in its existing repository.
 | Additional starter articles | 3 original articles retained in the official catalog |
 | Books | 117 entries, including 17 course books and 100 library books (96 English originals for young readers, 3 retained books and one 64-story anthology). 2,561 public reading sections. 100 standalone records retained for compatibility |
 | Dictionaries | 49 dictionaries, 82,037 entries including 630 words, chunks and sentences from the learning series and 288 exercises from 96 short dialogues |
-| Courses | 22 courses in a separate index, including 17 reading pairs, 4 dialogue collections and a 72-lesson adult speaking course |
+| Courses | 22 courses in a separate index, including 17 reading pairs, 4 dialogue collections and a 252-lesson adult speaking course |
 | Learning prompts | 3 preserved built-ins + 18 English learning, image and children's story tasks, including four practical conversation scenarios; titles and prompt bodies in English, Chinese and Japanese |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
@@ -38,7 +38,7 @@ bytes. Git attributes disable newline conversion for payload files.
 
 ## Courses
 
-The [course index](catalogs/courses.json) is discoverable via `manifest.catalogs.courses`. The adult course *Everyday English in Action* adds 12 units with 288 learner turns and 72 new situations for independent replies. Its payloads are separate from all book and dictionary entries. Existing courses share their original edition IDs and checksums.
+The [course index](catalogs/courses.json) is discoverable via `manifest.catalogs.courses`. The adult course *Everyday English in Action* covers 7 stages of 36 lessons, with 1,008 learner turns and 252 new situations for independent replies. Each lesson highlights two common words and an expression from the conversation. See [the syllabus and vocabulary audit](docs/learning-series.md#everyday-english-in-action). Its payloads are separate from all book and dictionary entries. Existing courses share their original edition IDs and checksums.
 
 ## Learning series
 

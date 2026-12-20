@@ -1,0 +1,514 @@
+{
+  "unit": 25,
+  "title": {
+    "en": "Food delivery from order to refund",
+    "zh-CN": "从点外卖到售后",
+    "ja": "出前の注文から返金まで"
+  },
+  "lessons": [
+    {
+      "number": 145,
+      "title": {
+        "en": "One order for the whole office",
+        "zh-CN": "办公室一起点外卖",
+        "ja": "職場でまとめて出前を頼む"
+      },
+      "words": [
+        {
+          "en": "order",
+          "zh-CN": "下单",
+          "ja": "注文する"
+        },
+        {
+          "en": "join",
+          "zh-CN": "加入",
+          "ja": "参加する"
+        }
+      ],
+      "phrase": {
+        "en": "count me in",
+        "zh-CN": "算我一个",
+        "ja": "私も入れて"
+      },
+      "dialogue": [
+        {
+          "en": "I'm ordering lunch on my phone. Want to join us?",
+          "zh-CN": "我在手机上点午饭，要一起吗？",
+          "ja": "スマホでお昼を注文するよ。一緒にどう？"
+        },
+        {
+          "en": "Count me in. Which place are you ordering from?",
+          "zh-CN": "算我一个。你点哪家？",
+          "ja": "私も入れて。どこのお店？"
+        },
+        {
+          "en": "The noodle shop across from the station.",
+          "zh-CN": "车站对面的面馆。",
+          "ja": "駅の向かいの麺のお店だよ。"
+        },
+        {
+          "en": "Can I still join the group order?",
+          "zh-CN": "我现在还来得及拼单吗？",
+          "ja": "今からでも一緒に頼める？"
+        },
+        {
+          "en": "Yes, use the link I sent to the team.",
+          "zh-CN": "可以，点我发到工作群的链接。",
+          "ja": "うん。チームに送ったリンクを開いて。"
+        },
+        {
+          "en": "When are you going to place the order?",
+          "zh-CN": "打算几点下单？",
+          "ja": "何時に注文する予定？"
+        },
+        {
+          "en": "At eleven thirty, before the rush.",
+          "zh-CN": "十一点半，赶在高峰前。",
+          "ja": "混む前の11時半にね。"
+        },
+        {
+          "en": "I'll order now, then. Thanks for including me.",
+          "zh-CN": "那我现在就点，谢谢你叫上我。",
+          "ja": "じゃあ今注文するね。誘ってくれてありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I've already placed the lunch order. Did you want something?",
+          "zh-CN": "我已经下好午餐单了。你也想点吗？",
+          "ja": "もう昼食の注文を済ませたよ。何か欲しかった？"
+        },
+        "cue": {
+          "en": "Ask if rice can be added and say you can order separately if needed.",
+          "zh-CN": "问能否加份米饭，不方便的话你可以单点。",
+          "ja": "ご飯を追加できるか聞き、無理なら自分で注文すると伝えましょう。"
+        },
+        "model": {
+          "en": "Can you add some rice? If it's too late, I can order it separately.",
+          "zh-CN": "能加份米饭吗？来不及的话我可以单点。",
+          "ja": "ご飯を追加できる？間に合わなければ自分で注文するよ。"
+        }
+      }
+    },
+    {
+      "number": 146,
+      "title": {
+        "en": "A note for the kitchen",
+        "zh-CN": "写清外卖备注",
+        "ja": "出前の要望欄に書く"
+      },
+      "words": [
+        {
+          "en": "note",
+          "zh-CN": "备注",
+          "ja": "備考"
+        },
+        {
+          "en": "both",
+          "zh-CN": "两者都",
+          "ja": "両方とも"
+        }
+      ],
+      "phrase": {
+        "en": "leave out",
+        "zh-CN": "不放、省去",
+        "ja": "入れないでおく"
+      },
+      "dialogue": [
+        {
+          "en": "What's this box under the menu for?",
+          "zh-CN": "菜单下面这个框是做什么的？",
+          "ja": "メニューの下の欄は何？"
+        },
+        {
+          "en": "You can leave a note for the kitchen.",
+          "zh-CN": "可以给后厨写备注。",
+          "ja": "調理する人に要望を書けるよ。"
+        },
+        {
+          "en": "I don't like fresh coriander.",
+          "zh-CN": "我不喜欢吃香菜。",
+          "ja": "パクチーが苦手なんだ。"
+        },
+        {
+          "en": "Just ask them to leave out the coriander.",
+          "zh-CN": "请他们不要放香菜就行。",
+          "ja": "パクチーを抜いてもらえばいいよ。"
+        },
+        {
+          "en": "Does that apply to both bowls?",
+          "zh-CN": "两碗都这么做吗？",
+          "ja": "両方ともそうなるの？"
+        },
+        {
+          "en": "Add a note saying it's just for the beef noodles.",
+          "zh-CN": "再写一句，说明只有牛肉面不要。",
+          "ja": "牛肉麺だけだと書き足して。"
+        },
+        {
+          "en": "Should I ask for chopsticks?",
+          "zh-CN": "要备注需要筷子吗？",
+          "ja": "箸も頼んだほうがいい？"
+        },
+        {
+          "en": "No, thanks. We have some at home.",
+          "zh-CN": "不用，家里有。",
+          "ja": "ううん、家にあるよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "What should I write if only the chicken rice needs to be mild?",
+          "zh-CN": "如果只有鸡饭那份要不辣的，怎么写？",
+          "ja": "チキンライスだけ辛くしないでほしいときはどう書く？"
+        },
+        "cue": {
+          "en": "Dictate a short note with the dish and the ingredient to omit.",
+          "zh-CN": "说一句简短备注，写明哪道菜不放什么。",
+          "ja": "料理名と抜いてほしいものが分かる短い文を伝えましょう。"
+        },
+        "model": {
+          "en": "Please leave out the chili in the chicken rice only.",
+          "zh-CN": "只给鸡饭那份去掉辣椒，谢谢。",
+          "ja": "チキンライスだけ唐辛子抜きでお願いします。"
+        }
+      }
+    },
+    {
+      "number": 147,
+      "title": {
+        "en": "Directions for the rider",
+        "zh-CN": "给外卖员指路",
+        "ja": "配達員に道を伝える"
+      },
+      "words": [
+        {
+          "en": "building",
+          "zh-CN": "楼栋",
+          "ja": "建物"
+        },
+        {
+          "en": "right",
+          "zh-CN": "右边",
+          "ja": "右側"
+        }
+      ],
+      "phrase": {
+        "en": "on your right",
+        "zh-CN": "在你右手边",
+        "ja": "右手に"
+      },
+      "dialogue": [
+        {
+          "en": "Hi, I'm at the north gate with your food. Which way now?",
+          "zh-CN": "您好，外卖到北门了，接下来怎么走？",
+          "ja": "配達です。北門に着きました。どちらへ行けばいいですか？"
+        },
+        {
+          "en": "Go past the little shop on your right.",
+          "zh-CN": "经过你右手边那家小店。",
+          "ja": "右手の小さい店を通り過ぎてください。"
+        },
+        {
+          "en": "Is that Building Eight behind it?",
+          "zh-CN": "店后面是八号楼吗？",
+          "ja": "その裏が8号棟ですか？"
+        },
+        {
+          "en": "Yes. I'm in Building Nine, just behind Eight.",
+          "zh-CN": "对，我在九号楼，就在八号楼后面。",
+          "ja": "はい。うちはその奥の9号棟です。"
+        },
+        {
+          "en": "Which entrance do I use?",
+          "zh-CN": "走哪个单元门？",
+          "ja": "どの入口を使いますか？"
+        },
+        {
+          "en": "Use the one on the right, by the bike racks.",
+          "zh-CN": "右边自行车架旁边那个。",
+          "ja": "右側の自転車置き場の横です。"
+        },
+        {
+          "en": "Do I need a code to get in?",
+          "zh-CN": "进去要密码吗？",
+          "ja": "入るのに暗証番号が必要ですか？"
+        },
+        {
+          "en": "No need. I'll come down and meet you there.",
+          "zh-CN": "不用，我下楼去接你。",
+          "ja": "大丈夫です。私が下りてそちらに行きます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I can see Building Nine, but both doors are locked. Where can I meet you?",
+          "zh-CN": "我看见九号楼了，但两个门都锁着。在哪儿碰面？",
+          "ja": "9号棟は見えますが、両方の扉に鍵がかかっています。どこでお渡ししましょうか？"
+        },
+        "cue": {
+          "en": "Ask the rider to wait by the bikes and give your arrival time.",
+          "zh-CN": "请外卖员在自行车旁等，说你多久能到。",
+          "ja": "自転車のそばで待ってもらい、何分で着くか伝えましょう。"
+        },
+        "model": {
+          "en": "Please wait by the bikes on your right. I'll be down in two minutes.",
+          "zh-CN": "请在右手边的自行车旁等我，两分钟就下去。",
+          "ja": "右手の自転車のところで待ってください。2分で下ります。"
+        }
+      }
+    },
+    {
+      "number": 148,
+      "title": {
+        "en": "Lunch is running late",
+        "zh-CN": "午饭迟迟没送到",
+        "ja": "昼食の配達が遅れている"
+      },
+      "words": [
+        {
+          "en": "arrive",
+          "zh-CN": "到达",
+          "ja": "到着する"
+        },
+        {
+          "en": "still",
+          "zh-CN": "还、仍然",
+          "ja": "まだ"
+        }
+      ],
+      "phrase": {
+        "en": "on its way",
+        "zh-CN": "在送来的路上",
+        "ja": "こちらへ向かっている"
+      },
+      "dialogue": [
+        {
+          "en": "Hello, how can I help with your order?",
+          "zh-CN": "您好，您的订单有什么问题？",
+          "ja": "ご注文について、どうされましたか？"
+        },
+        {
+          "en": "My lunch is still not here. Is it on its way?",
+          "zh-CN": "午餐还没到，已经在送了吗？",
+          "ja": "お昼がまだ届きません。もう配達中ですか？"
+        },
+        {
+          "en": "Let me check. It left the shop ten minutes ago.",
+          "zh-CN": "我查一下，十分钟前出店了。",
+          "ja": "確認します。10分前に店を出ています。"
+        },
+        {
+          "en": "When do you expect it to arrive?",
+          "zh-CN": "预计什么时候能到？",
+          "ja": "到着はいつごろですか？"
+        },
+        {
+          "en": "Around twelve forty. There's heavy traffic.",
+          "zh-CN": "大概十二点四十，路上很堵。",
+          "ja": "12時40分ごろです。道が混んでいます。"
+        },
+        {
+          "en": "My lunch break ends at one.",
+          "zh-CN": "我一点就结束午休了。",
+          "ja": "昼休みは1時までなんです。"
+        },
+        {
+          "en": "Shall I ask the rider to call when he's close?",
+          "zh-CN": "需要我让骑手快到时打电话吗？",
+          "ja": "近くに着いたら電話するよう配達員に伝えましょうか？"
+        },
+        {
+          "en": "Yes, please. I'll meet him downstairs.",
+          "zh-CN": "好，麻烦了。我到楼下接他。",
+          "ja": "お願いします。下で受け取ります。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The new delivery time is one fifteen. Will you still be at the office?",
+          "zh-CN": "预计改为一点一刻送到。那时您还在公司吗？",
+          "ja": "新しい配達予定は1時15分です。その時間も会社にいますか？"
+        },
+        "cue": {
+          "en": "Explain you leave at one and ask whether cancellation is possible.",
+          "zh-CN": "说你一点离开，问能否取消。",
+          "ja": "1時には出るので、キャンセルできるか聞きましょう。"
+        },
+        "model": {
+          "en": "I have to leave at one. Is it still possible to cancel the order?",
+          "zh-CN": "我一点必须离开，现在还能取消订单吗？",
+          "ja": "1時に出なければなりません。まだ注文をキャンセルできますか？"
+        }
+      }
+    },
+    {
+      "number": 149,
+      "title": {
+        "en": "Only one drink arrived",
+        "zh-CN": "少送了一杯饮料",
+        "ja": "飲み物が一つ足りない"
+      },
+      "words": [
+        {
+          "en": "missing",
+          "zh-CN": "缺少的",
+          "ja": "足りない"
+        },
+        {
+          "en": "drink",
+          "zh-CN": "饮料",
+          "ja": "飲み物"
+        }
+      ],
+      "phrase": {
+        "en": "one is missing",
+        "zh-CN": "少了一份",
+        "ja": "一つ足りない"
+      },
+      "dialogue": [
+        {
+          "en": "Did you receive your food?",
+          "zh-CN": "餐送到了吗？",
+          "ja": "お食事は届きましたか？"
+        },
+        {
+          "en": "Yes, but I ordered two drinks and one is missing.",
+          "zh-CN": "到了，但我点了两杯饮料，只收到一杯。",
+          "ja": "はい。でも飲み物を二つ頼んで、一つ足りません。"
+        },
+        {
+          "en": "Which drink did you get?",
+          "zh-CN": "您收到了哪杯？",
+          "ja": "どちらが届きましたか？"
+        },
+        {
+          "en": "I got the iced tea. The orange juice is missing.",
+          "zh-CN": "冰茶到了，少了橙汁。",
+          "ja": "アイスティーです。オレンジジュースがありません。"
+        },
+        {
+          "en": "Is the juice listed on the receipt?",
+          "zh-CN": "小票上有橙汁吗？",
+          "ja": "レシートにジュースは載っていますか？"
+        },
+        {
+          "en": "Yes. It's the last drink on the list.",
+          "zh-CN": "有，在饮料那栏最后一项。",
+          "ja": "はい、飲み物の欄の最後にあります。"
+        },
+        {
+          "en": "We can send another one or refund the juice.",
+          "zh-CN": "可以补送，也可以退橙汁的钱。",
+          "ja": "お届けし直すか、ジュース代を返金できます。"
+        },
+        {
+          "en": "A refund for the juice would be great, thanks.",
+          "zh-CN": "请退橙汁的钱吧，谢谢。",
+          "ja": "ジュース代の返金をお願いします。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I see one bag in the photo. Is anything from the order missing?",
+          "zh-CN": "照片里只有一袋，订单里有什么没送到吗？",
+          "ja": "写真では一袋ですね。注文したもので足りないものはありますか？"
+        },
+        "cue": {
+          "en": "Report two missing bowls of rice and ask to have them sent.",
+          "zh-CN": "说明少了两碗米饭，请求补送。",
+          "ja": "ご飯が二つ足りないので、届けてもらいましょう。"
+        },
+        "model": {
+          "en": "Two bowls of rice are missing. Could you send them over, please?",
+          "zh-CN": "少了两碗米饭，可以补送过来吗？",
+          "ja": "ご飯が二つ足りません。届けてもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 150,
+      "title": {
+        "en": "Soup spilled in the bag",
+        "zh-CN": "汤洒了怎么处理",
+        "ja": "袋の中でスープがこぼれた"
+      },
+      "words": [
+        {
+          "en": "bag",
+          "zh-CN": "袋子",
+          "ja": "袋"
+        },
+        {
+          "en": "back",
+          "zh-CN": "退回",
+          "ja": "戻って"
+        }
+      ],
+      "phrase": {
+        "en": "get my money back",
+        "zh-CN": "拿到退款",
+        "ja": "返金してもらう"
+      },
+      "dialogue": [
+        {
+          "en": "What happened to your delivery?",
+          "zh-CN": "您的外卖出了什么问题？",
+          "ja": "配達で何がありましたか？"
+        },
+        {
+          "en": "The lid came off and the soup spilled inside the bag.",
+          "zh-CN": "盖子掉了，汤洒在袋子里了。",
+          "ja": "ふたが外れて袋の中にスープがこぼれました。"
+        },
+        {
+          "en": "Was the rest of the food affected?",
+          "zh-CN": "其他餐品也受影响了吗？",
+          "ja": "他の料理にもかかりましたか？"
+        },
+        {
+          "en": "The rice is wet, but the noodles are fine.",
+          "zh-CN": "米饭湿了，面没事。",
+          "ja": "ご飯はぬれましたが、麺は大丈夫です。"
+        },
+        {
+          "en": "Can you send a photo of the bag and the containers?",
+          "zh-CN": "能发张袋子和餐盒的照片吗？",
+          "ja": "袋と容器の写真を送っていただけますか？"
+        },
+        {
+          "en": "I've just sent one. Can I get my money back for those two items?",
+          "zh-CN": "刚发了。那两样可以退款吗？",
+          "ja": "今送りました。その二品は返金してもらえますか？"
+        },
+        {
+          "en": "Yes, we'll return the money to your original payment method.",
+          "zh-CN": "可以，会按原支付方式退回。",
+          "ja": "はい。お支払い時と同じ方法で返金します。"
+        },
+        {
+          "en": "Thanks. When should I expect to see it?",
+          "zh-CN": "谢谢，大概要多久能到账？",
+          "ja": "ありがとう。いつごろ反映されますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We can replace the whole order in forty minutes. Does that work?",
+          "zh-CN": "四十分钟后可以整单重送，可以吗？",
+          "ja": "40分後に注文分をすべて再配達できます。いかがですか？"
+        },
+        "cue": {
+          "en": "Decline the wait, keep the noodles and request a refund only for the soup and rice.",
+          "zh-CN": "说明等不了，面留下，只退汤和米饭。",
+          "ja": "待てないと伝え、麺はそのままでスープとご飯だけ返金を頼みましょう。"
+        },
+        "model": {
+          "en": "I can't wait that long. I'll keep the noodles. Could I get my money back just for the soup and rice?",
+          "zh-CN": "我等不了那么久。面我留下，只退汤和米饭的钱可以吗？",
+          "ja": "そんなに待てません。麺はこのままで、スープとご飯だけ返金してもらえますか？"
+        }
+      }
+    }
+  ]
+}

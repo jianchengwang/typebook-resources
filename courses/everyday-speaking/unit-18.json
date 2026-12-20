@@ -1,0 +1,514 @@
+{
+  "unit": 18,
+  "title": {
+    "en": "An evening at home",
+    "zh-CN": "晚饭后到睡前",
+    "ja": "夕食後から寝るまで"
+  },
+  "lessons": [
+    {
+      "number": 103,
+      "title": {
+        "en": "The last bowl of rice",
+        "zh-CN": "最后一碗饭分着吃",
+        "ja": "残りのご飯を分ける"
+      },
+      "words": [
+        {
+          "en": "enough",
+          "zh-CN": "足够的",
+          "ja": "十分な"
+        },
+        {
+          "en": "more",
+          "zh-CN": "更多",
+          "ja": "もっと"
+        }
+      ],
+      "phrase": {
+        "en": "a bit more",
+        "zh-CN": "再来一点",
+        "ja": "もう少し"
+      },
+      "dialogue": [
+        {
+          "en": "Have you had enough?",
+          "zh-CN": "吃饱了吗？",
+          "ja": "もうおなかいっぱい？"
+        },
+        {
+          "en": "I'd like a bit more rice.",
+          "zh-CN": "我想再来一点米饭。",
+          "ja": "もう少しご飯が欲しいな。"
+        },
+        {
+          "en": "There's one bowl left.",
+          "zh-CN": "还剩一碗。",
+          "ja": "あと一膳あるよ。"
+        },
+        {
+          "en": "Is that enough for both of us?",
+          "zh-CN": "够我们俩吃吗？",
+          "ja": "二人で足りるかな？"
+        },
+        {
+          "en": "I only want a spoonful.",
+          "zh-CN": "我就要一勺。",
+          "ja": "私はひとさじでいいよ。"
+        },
+        {
+          "en": "Here, take some of mine.",
+          "zh-CN": "来，分你一点我的。",
+          "ja": "はい、私のを少しどうぞ。"
+        },
+        {
+          "en": "Thanks. Can you pass the soup?",
+          "zh-CN": "谢谢，能把汤递给我吗？",
+          "ja": "ありがとう。スープを取ってくれる？"
+        },
+        {
+          "en": "Here you are. It's still hot.",
+          "zh-CN": "给，还烫呢。",
+          "ja": "はい。まだ熱いよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "There's a little rice and a lot of soup. What would you like?",
+          "zh-CN": "还剩一点米饭和好多汤，你想要什么？",
+          "ja": "ご飯は少しで、スープはたくさんあるよ。何がいい？"
+        },
+        "cue": {
+          "en": "Say you have enough rice and ask for more soup.",
+          "zh-CN": "说米饭够了，想再要点汤。",
+          "ja": "ご飯は足りていると伝え、スープのお代わりを頼みましょう。"
+        },
+        "model": {
+          "en": "I have enough rice. Could I have a bit more soup?",
+          "zh-CN": "我的饭够了，能再给我点汤吗？",
+          "ja": "ご飯はもう十分。スープをもう少しもらえる？"
+        }
+      }
+    },
+    {
+      "number": 104,
+      "title": {
+        "en": "Clearing the table",
+        "zh-CN": "饭后收碗筷",
+        "ja": "食卓を片付ける"
+      },
+      "words": [
+        {
+          "en": "clear",
+          "zh-CN": "收拾",
+          "ja": "片付ける"
+        },
+        {
+          "en": "table",
+          "zh-CN": "餐桌",
+          "ja": "食卓"
+        }
+      ],
+      "phrase": {
+        "en": "clear the table",
+        "zh-CN": "收拾餐桌",
+        "ja": "食卓を片付ける"
+      },
+      "dialogue": [
+        {
+          "en": "Who's doing the dishes tonight?",
+          "zh-CN": "今晚谁洗碗？",
+          "ja": "今夜は誰が食器を洗う？"
+        },
+        {
+          "en": "I'll clear the table if you wash up.",
+          "zh-CN": "你洗碗的话，我就收桌子。",
+          "ja": "食器を洗ってくれるなら、私が食卓を片付けるよ。"
+        },
+        {
+          "en": "Deal. Where do these chopsticks go?",
+          "zh-CN": "行。这些筷子放哪儿？",
+          "ja": "いいよ。この箸はどこに置く？"
+        },
+        {
+          "en": "Put them in the sink.",
+          "zh-CN": "放水池里吧。",
+          "ja": "流しに入れて。"
+        },
+        {
+          "en": "Do we keep the rest of the fish?",
+          "zh-CN": "剩下的鱼要留吗？",
+          "ja": "残った魚は取っておく？"
+        },
+        {
+          "en": "Yes. I'll put it in a box.",
+          "zh-CN": "留着，我拿个盒子装起来。",
+          "ja": "うん、容器に入れるね。"
+        },
+        {
+          "en": "There's a clean one on the shelf.",
+          "zh-CN": "架子上有个干净的。",
+          "ja": "棚にきれいなのがあるよ。"
+        },
+        {
+          "en": "Got it. I'll put the fish in the fridge.",
+          "zh-CN": "找到了，我把鱼放冰箱。",
+          "ja": "あった。魚を冷蔵庫に入れるね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I've cleared the table. Can you do the rest?",
+          "zh-CN": "桌子我收好了，剩下的你来好吗？",
+          "ja": "食卓は片付けたよ。残りをお願いできる？"
+        },
+        "cue": {
+          "en": "Offer to wash the bowls and put away the rice.",
+          "zh-CN": "主动说你来洗碗，把米饭收好。",
+          "ja": "おわんを洗って、ご飯をしまうと申し出ましょう。"
+        },
+        "model": {
+          "en": "Sure, I'll wash the bowls and put the rice away.",
+          "zh-CN": "行，我来洗碗，把饭收起来。",
+          "ja": "うん、おわんを洗ってご飯をしまうね。"
+        }
+      }
+    },
+    {
+      "number": 105,
+      "title": {
+        "en": "A walk around the block",
+        "zh-CN": "晚饭后到楼下散步",
+        "ja": "夕食後に近所を散歩する"
+      },
+      "words": [
+        {
+          "en": "walk",
+          "zh-CN": "散步",
+          "ja": "散歩"
+        },
+        {
+          "en": "park",
+          "zh-CN": "公园",
+          "ja": "公園"
+        }
+      ],
+      "phrase": {
+        "en": "go for a walk",
+        "zh-CN": "去散步",
+        "ja": "散歩に出かける"
+      },
+      "dialogue": [
+        {
+          "en": "Fancy some fresh air?",
+          "zh-CN": "想出去透透气吗？",
+          "ja": "外の空気を吸いに行かない？"
+        },
+        {
+          "en": "Let's go for a walk.",
+          "zh-CN": "去散步吧。",
+          "ja": "散歩に行こう。"
+        },
+        {
+          "en": "Around the lake or through the park?",
+          "zh-CN": "绕湖走还是穿过公园？",
+          "ja": "湖を一周する？それとも公園を通る？"
+        },
+        {
+          "en": "The park. Mum's dancing there tonight.",
+          "zh-CN": "去公园吧，妈妈今晚在那儿跳舞。",
+          "ja": "公園にしよう。今夜は母がそこで踊ってるんだ。"
+        },
+        {
+          "en": "Is she with her usual group?",
+          "zh-CN": "还是跟平时那群人吗？",
+          "ja": "いつもの仲間と一緒？"
+        },
+        {
+          "en": "Yes, near the big tree.",
+          "zh-CN": "是的，就在大树旁。",
+          "ja": "うん、大きな木の近くだよ。"
+        },
+        {
+          "en": "Shall we join them?",
+          "zh-CN": "我们也去跳吗？",
+          "ja": "私たちも一緒に踊る？"
+        },
+        {
+          "en": "Maybe next time. Let's just say hello.",
+          "zh-CN": "下次吧，今天去打个招呼就好。",
+          "ja": "また今度ね。今日は挨拶だけしよう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "It's nice and cool now. Do you want to go out?",
+          "zh-CN": "现在挺凉快的，想出去吗？",
+          "ja": "涼しくなったね。出かけたい？"
+        },
+        "cue": {
+          "en": "Suggest a short walk by the lake before eight.",
+          "zh-CN": "提议八点前去湖边走一小会儿。",
+          "ja": "8時前に湖のそばを少し歩こうと提案しましょう。"
+        },
+        "model": {
+          "en": "Let's go for a short walk by the lake before eight.",
+          "zh-CN": "八点前去湖边走一小圈吧。",
+          "ja": "8時前に湖のそばを少し散歩しよう。"
+        }
+      }
+    },
+    {
+      "number": 106,
+      "title": {
+        "en": "A video call with Grandma",
+        "zh-CN": "和奶奶打视频电话",
+        "ja": "祖母とビデオ通話"
+      },
+      "words": [
+        {
+          "en": "hear",
+          "zh-CN": "听见",
+          "ja": "聞こえる"
+        },
+        {
+          "en": "face",
+          "zh-CN": "脸",
+          "ja": "顔"
+        }
+      ],
+      "phrase": {
+        "en": "can you hear me",
+        "zh-CN": "你能听见我吗",
+        "ja": "声が聞こえる？"
+      },
+      "dialogue": [
+        {
+          "en": "Hello? Your picture is frozen.",
+          "zh-CN": "喂？你的画面卡住了。",
+          "ja": "もしもし？映像が止まってるよ。"
+        },
+        {
+          "en": "Grandma, can you hear me?",
+          "zh-CN": "奶奶，你能听见我吗？",
+          "ja": "おばあちゃん、声は聞こえる？"
+        },
+        {
+          "en": "Yes, but all I see is the wall.",
+          "zh-CN": "能，可我只看得到墙。",
+          "ja": "うん。でも壁しか見えないよ。"
+        },
+        {
+          "en": "Sorry. Can you see my face now?",
+          "zh-CN": "不好意思。现在看到我的脸了吗？",
+          "ja": "ごめん。今は顔が見える？"
+        },
+        {
+          "en": "There you are! Is that your new flat?",
+          "zh-CN": "看到了！那是你的新家吗？",
+          "ja": "見えた！そこが新しい家？"
+        },
+        {
+          "en": "Yes. Let me show you the kitchen.",
+          "zh-CN": "对，我带你看看厨房。",
+          "ja": "うん。台所を見せるね。"
+        },
+        {
+          "en": "What a big window!",
+          "zh-CN": "窗户真大啊！",
+          "ja": "大きな窓だね！"
+        },
+        {
+          "en": "You can see the river from here.",
+          "zh-CN": "从这儿能看见河。",
+          "ja": "ここから川が見えるよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I can see you now. Can you see and hear me?",
+          "zh-CN": "现在我能看到你了。你能看见我、听见我吗？",
+          "ja": "こちらは映ったよ。そっちは映像も音も大丈夫？"
+        },
+        "cue": {
+          "en": "Explain you can see the picture but cannot hear anything. Ask to call again.",
+          "zh-CN": "解释有画面但没声音，提议重新拨一次。",
+          "ja": "映像は見えても音が聞こえないと伝え、かけ直すことを提案しましょう。"
+        },
+        "model": {
+          "en": "I can see you, but I can't hear you. Can I call you back?",
+          "zh-CN": "我能看见你，但听不到声音。我重新打给你好吗？",
+          "ja": "姿は見えるけど、声が聞こえないよ。かけ直していい？"
+        }
+      }
+    },
+    {
+      "number": 107,
+      "title": {
+        "en": "Just one more page",
+        "zh-CN": "睡前再读一页",
+        "ja": "寝る前にあと1ページ"
+      },
+      "words": [
+        {
+          "en": "page",
+          "zh-CN": "页",
+          "ja": "ページ"
+        },
+        {
+          "en": "bed",
+          "zh-CN": "床",
+          "ja": "ベッド"
+        }
+      ],
+      "phrase": {
+        "en": "time for bed",
+        "zh-CN": "该睡觉了",
+        "ja": "寝る時間だ"
+      },
+      "dialogue": [
+        {
+          "en": "Can we read another story?",
+          "zh-CN": "还能再读个故事吗？",
+          "ja": "もう一つお話を読んでくれる？"
+        },
+        {
+          "en": "It's almost time for bed.",
+          "zh-CN": "快到睡觉时间了。",
+          "ja": "もうすぐ寝る時間だよ。"
+        },
+        {
+          "en": "But the little cat is still lost!",
+          "zh-CN": "可是小猫还没找到家！",
+          "ja": "でも子猫がまだ迷子だよ！"
+        },
+        {
+          "en": "All right. One more page.",
+          "zh-CN": "那好吧，再读一页。",
+          "ja": "わかった。あと1ページね。"
+        },
+        {
+          "en": "Can I read it to you?",
+          "zh-CN": "我读给你听好吗？",
+          "ja": "私が読んであげてもいい？"
+        },
+        {
+          "en": "I'd love that. Start here.",
+          "zh-CN": "好呀，从这里开始。",
+          "ja": "うれしいな。ここからね。"
+        },
+        {
+          "en": "Look! The cat found its mum.",
+          "zh-CN": "看！小猫找到妈妈了。",
+          "ja": "見て！お母さんが見つかったよ。"
+        },
+        {
+          "en": "Now we can both sleep well.",
+          "zh-CN": "这下我们俩都能睡个好觉了。",
+          "ja": "これで二人ともよく眠れるね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Can I watch one more cartoon before bed?",
+          "zh-CN": "睡前还能再看一集动画片吗？",
+          "ja": "寝る前にもう一本アニメを見てもいい？"
+        },
+        "cue": {
+          "en": "Say it is bedtime and offer to watch together tomorrow.",
+          "zh-CN": "说该睡觉了，提议明天一起看。",
+          "ja": "もう寝る時間だと伝えて、明日一緒に見ようと誘いましょう。"
+        },
+        "model": {
+          "en": "It's time for bed now. Let's watch it together tomorrow.",
+          "zh-CN": "现在该睡了，明天一起看吧。",
+          "ja": "もう寝る時間だよ。明日一緒に見ようね。"
+        }
+      }
+    },
+    {
+      "number": 108,
+      "title": {
+        "en": "Set the alarm for tomorrow",
+        "zh-CN": "睡前安排好明早的事",
+        "ja": "明日の朝に備えてアラームを設定する"
+      },
+      "words": [
+        {
+          "en": "set",
+          "zh-CN": "设定",
+          "ja": "設定する"
+        },
+        {
+          "en": "tomorrow",
+          "zh-CN": "明天",
+          "ja": "明日"
+        }
+      ],
+      "phrase": {
+        "en": "set the alarm",
+        "zh-CN": "定闹钟",
+        "ja": "アラームを設定する"
+      },
+      "dialogue": [
+        {
+          "en": "What time is your train tomorrow?",
+          "zh-CN": "你明天几点的火车？",
+          "ja": "明日の電車は何時？"
+        },
+        {
+          "en": "It leaves at seven thirty.",
+          "zh-CN": "七点半开。",
+          "ja": "7時半発だよ。"
+        },
+        {
+          "en": "How long does it take to get there?",
+          "zh-CN": "去车站要多久？",
+          "ja": "駅までどれくらいかかる？"
+        },
+        {
+          "en": "About half an hour. Let's leave at six thirty.",
+          "zh-CN": "大约半小时，咱们六点半出门吧。",
+          "ja": "30分くらい。6時半に出よう。"
+        },
+        {
+          "en": "Shall I set the alarm for six?",
+          "zh-CN": "我把闹钟定到六点好吗？",
+          "ja": "アラームは6時にする？"
+        },
+        {
+          "en": "Please set the alarm for five fifty.",
+          "zh-CN": "麻烦定到五点五十。",
+          "ja": "5時50分にしてくれる？"
+        },
+        {
+          "en": "Do you need the extra ten minutes?",
+          "zh-CN": "需要多留十分钟吗？",
+          "ja": "もう10分必要なの？"
+        },
+        {
+          "en": "Yes, I want to make breakfast for us.",
+          "zh-CN": "对，我想给咱们做早饭。",
+          "ja": "うん、二人分の朝ご飯を作りたいから。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Our bus leaves at eight. When do we get up and head out?",
+          "zh-CN": "咱们的车八点开。几点起床，几点出门？",
+          "ja": "バスは8時発だよ。何時に起きて何時に出る？"
+        },
+        "cue": {
+          "en": "Set a wake-up time, allow thirty minutes to get ready and say when you will leave.",
+          "zh-CN": "定一个起床时间，留半小时准备，再说出门时间。",
+          "ja": "起床時刻を決め、準備に30分取って出発時刻も伝えましょう。"
+        },
+        "model": {
+          "en": "Let's set the alarm for six thirty. We can get ready and leave at seven.",
+          "zh-CN": "闹钟定到六点半吧，收拾好七点出门。",
+          "ja": "アラームを6時半にしよう。準備をして7時に出られるよ。"
+        }
+      }
+    }
+  ]
+}

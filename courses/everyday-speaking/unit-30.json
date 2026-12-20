@@ -1,0 +1,514 @@
+{
+  "unit": 30,
+  "title": {
+    "en": "Tailors and shoe repair stalls",
+    "zh-CN": "改衣与修鞋",
+    "ja": "服のお直しと靴の修理"
+  },
+  "lessons": [
+    {
+      "number": 175,
+      "title": {
+        "en": "Shortening new trousers",
+        "zh-CN": "新裤子改裤脚",
+        "ja": "新品のズボンの裾上げ"
+      },
+      "words": [
+        {
+          "en": "shorter",
+          "zh-CN": "更短的",
+          "ja": "より短い"
+        },
+        {
+          "en": "length",
+          "zh-CN": "长度",
+          "ja": "長さ"
+        }
+      ],
+      "phrase": {
+        "en": "take them up",
+        "zh-CN": "把裤脚改短",
+        "ja": "裾を上げる"
+      },
+      "dialogue": [
+        {
+          "en": "What would you like me to do with these trousers?",
+          "zh-CN": "您这条裤子想怎么改？",
+          "ja": "こちらのズボンはどう直しましょうか？"
+        },
+        {
+          "en": "The legs are too long. Could you take them up?",
+          "zh-CN": "裤腿太长了，能改短吗？",
+          "ja": "丈が長すぎるので、裾上げしていただけますか？"
+        },
+        {
+          "en": "How much shorter would you like them?",
+          "zh-CN": "想改短多少？",
+          "ja": "どれくらい短くしますか？"
+        },
+        {
+          "en": "About three centimeters shorter, I think.",
+          "zh-CN": "我想缩短三厘米左右。",
+          "ja": "3センチほど短くしたいです。"
+        },
+        {
+          "en": "Try them on with your usual shoes first.",
+          "zh-CN": "先穿上平常穿的鞋试试吧。",
+          "ja": "まず普段の靴で試着してみてください。"
+        },
+        {
+          "en": "Will this length work with flat shoes too?",
+          "zh-CN": "这个长度穿平底鞋也合适吗？",
+          "ja": "この丈ならぺたんこ靴でも大丈夫ですか？"
+        },
+        {
+          "en": "Let's pin one side and see.",
+          "zh-CN": "先别住一边看看吧。",
+          "ja": "片方をピンで留めて見てみましょう。"
+        },
+        {
+          "en": "That's just right. Please match the other side.",
+          "zh-CN": "刚好，另一边也改成这样吧。",
+          "ja": "ちょうどいいです。反対側も同じにしてください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I've pinned them five centimeters shorter. Is this the right length?",
+          "zh-CN": "我暂时别短了五厘米。这个长度合适吗？",
+          "ja": "5センチ短く留めました。丈はこれでいいですか？"
+        },
+        "cue": {
+          "en": "Say that is too short and request only three centimeters off.",
+          "zh-CN": "说太短了，只改短三厘米。",
+          "ja": "短すぎると伝え、3センチだけ詰めてもらいましょう。"
+        },
+        "model": {
+          "en": "That's a bit too short. Could you take them up by just three centimeters?",
+          "zh-CN": "有点太短了。能只改短三厘米吗？",
+          "ja": "少し短すぎます。3センチだけ裾上げしてもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 176,
+      "title": {
+        "en": "A loose waist",
+        "zh-CN": "裤腰太松了",
+        "ja": "ウエストを詰めてもらう"
+      },
+      "words": [
+        {
+          "en": "loose",
+          "zh-CN": "宽松的",
+          "ja": "緩い"
+        },
+        {
+          "en": "tight",
+          "zh-CN": "紧的",
+          "ja": "きつい"
+        }
+      ],
+      "phrase": {
+        "en": "take it in",
+        "zh-CN": "把它改窄",
+        "ja": "幅を詰める"
+      },
+      "dialogue": [
+        {
+          "en": "How does the skirt fit?",
+          "zh-CN": "裙子合身吗？",
+          "ja": "スカートのサイズはいかがですか？"
+        },
+        {
+          "en": "It's a little loose around the waist.",
+          "zh-CN": "腰这儿有点松。",
+          "ja": "ウエストが少し緩いです。"
+        },
+        {
+          "en": "Would you like me to take it in here?",
+          "zh-CN": "要我从这里收一点吗？",
+          "ja": "ここを少し詰めましょうか？"
+        },
+        {
+          "en": "Yes, but don't make it too tight.",
+          "zh-CN": "好，不过别改得太紧。",
+          "ja": "はい。でもきつくしすぎないでください。"
+        },
+        {
+          "en": "Try sitting down for a moment.",
+          "zh-CN": "您坐下试试。",
+          "ja": "少し座ってみてください。"
+        },
+        {
+          "en": "Could you take it in a little less?",
+          "zh-CN": "能少收一点吗？",
+          "ja": "もう少しゆとりを残してもらえますか？"
+        },
+        {
+          "en": "How about now? Can you sit comfortably?",
+          "zh-CN": "现在呢？坐着舒服吗？",
+          "ja": "今はどうですか。座っても楽ですか？"
+        },
+        {
+          "en": "Much better. Please leave the length as it is.",
+          "zh-CN": "好多了。裙长不用改。",
+          "ja": "だいぶ楽です。丈はそのままでお願いします。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Shall I make the whole skirt narrower while I'm at it?",
+          "zh-CN": "要不要顺便把整条裙子都改窄？",
+          "ja": "ついでにスカート全体の幅も詰めますか？"
+        },
+        "cue": {
+          "en": "Ask for a smaller waist only and explain that you need room to walk.",
+          "zh-CN": "只收腰，说明走路需要留出空间。",
+          "ja": "ウエストだけ詰めて、歩きやすいようにゆとりを残してほしいと伝えましょう。"
+        },
+        "model": {
+          "en": "Just take it in at the waist, please. I need room to walk.",
+          "zh-CN": "只收裙腰就行，谢谢。走路得留点空间。",
+          "ja": "ウエストだけ詰めてください。歩くときにゆとりが必要です。"
+        }
+      }
+    },
+    {
+      "number": 177,
+      "title": {
+        "en": "A button came off",
+        "zh-CN": "衬衫掉了一颗扣子",
+        "ja": "シャツのボタンが取れた"
+      },
+      "words": [
+        {
+          "en": "button",
+          "zh-CN": "纽扣",
+          "ja": "ボタン"
+        },
+        {
+          "en": "lost",
+          "zh-CN": "弄丢了",
+          "ja": "なくした"
+        }
+      ],
+      "phrase": {
+        "en": "came off",
+        "zh-CN": "脱落了",
+        "ja": "取れた"
+      },
+      "dialogue": [
+        {
+          "en": "Is there a problem with the shirt I fixed?",
+          "zh-CN": "上次修过的衬衫有问题吗？",
+          "ja": "前に直したシャツに何かありましたか？"
+        },
+        {
+          "en": "It's a different shirt. A button came off this one.",
+          "zh-CN": "这是另一件。这件掉了颗扣子。",
+          "ja": "別のシャツです。こちらのボタンが取れました。"
+        },
+        {
+          "en": "Did you keep the button?",
+          "zh-CN": "扣子还在吗？",
+          "ja": "ボタンは取ってありますか？"
+        },
+        {
+          "en": "No, I lost it on the way to work.",
+          "zh-CN": "没有，上班路上丢了。",
+          "ja": "いいえ、通勤中になくしました。"
+        },
+        {
+          "en": "Sometimes there's a spare inside the shirt.",
+          "zh-CN": "衬衫里面有时会缝个备用扣。",
+          "ja": "シャツの内側に予備がついていることもありますよ。"
+        },
+        {
+          "en": "Here's one near the label. Will it fit?",
+          "zh-CN": "标签旁有一颗。能用吗？",
+          "ja": "タグのそばにありました。使えますか？"
+        },
+        {
+          "en": "It's a perfect match. Shall I sew it on now?",
+          "zh-CN": "正好一样。现在帮你缝上吗？",
+          "ja": "ぴったりです。今つけましょうか？"
+        },
+        {
+          "en": "Please. Could you check the other buttons too?",
+          "zh-CN": "好。能顺便看看其他扣子吗？",
+          "ja": "お願いします。他のボタンも見ていただけますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Did the same button come off again?",
+          "zh-CN": "又是同一颗扣子掉了吗？",
+          "ja": "また同じボタンが取れたんですか？"
+        },
+        "cue": {
+          "en": "Explain another one fell off and this time you kept it.",
+          "zh-CN": "说明是另一颗掉了，这次留着扣子。",
+          "ja": "別のボタンが取れて、今回は取ってあると伝えましょう。"
+        },
+        "model": {
+          "en": "No, a different button came off. I kept it this time.",
+          "zh-CN": "不是，这次是另一颗。我把扣子留住了。",
+          "ja": "いいえ、別のボタンが取れました。今回は持ってきました。"
+        }
+      }
+    },
+    {
+      "number": 178,
+      "title": {
+        "en": "A broken zip on a backpack",
+        "zh-CN": "修双肩包拉链",
+        "ja": "リュックのファスナーを修理する"
+      },
+      "words": [
+        {
+          "en": "close",
+          "zh-CN": "合上",
+          "ja": "閉める"
+        },
+        {
+          "en": "replace",
+          "zh-CN": "更换",
+          "ja": "取り替える"
+        }
+      ],
+      "phrase": {
+        "en": "gets stuck",
+        "zh-CN": "卡住了",
+        "ja": "引っかかる"
+      },
+      "dialogue": [
+        {
+          "en": "Show me what happens when you close the bag.",
+          "zh-CN": "给我看看拉上包的时候怎么了。",
+          "ja": "かばんを閉めるところを見せてください。"
+        },
+        {
+          "en": "The zip gets stuck halfway.",
+          "zh-CN": "拉链拉到一半就卡住。",
+          "ja": "ファスナーが途中で引っかかるんです。"
+        },
+        {
+          "en": "Can you open it again?",
+          "zh-CN": "还能拉开吗？",
+          "ja": "また開けられますか？"
+        },
+        {
+          "en": "Yes, but I can't close it all the way.",
+          "zh-CN": "能，但没法完全拉上。",
+          "ja": "はい、でも最後まで閉まりません。"
+        },
+        {
+          "en": "I might need to replace the whole zip.",
+          "zh-CN": "可能整条拉链都要换。",
+          "ja": "ファスナーを全部取り替える必要がありそうです。"
+        },
+        {
+          "en": "Can you replace just the small metal part first?",
+          "zh-CN": "能不能先只换那个小金属头？",
+          "ja": "先に小さい金具だけ交換してみてもらえますか？"
+        },
+        {
+          "en": "I can try that. It'll cost less if it works.",
+          "zh-CN": "可以试试。能修好就便宜些。",
+          "ja": "試せますよ。それで直れば安く済みます。"
+        },
+        {
+          "en": "Please call me before doing anything more.",
+          "zh-CN": "如果还要别的修理，请先打电话告诉我。",
+          "ja": "他の修理が必要なら、先に電話してください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The new metal part didn't help. May I replace the whole zip?",
+          "zh-CN": "换了金属头也不行。能换整条拉链吗？",
+          "ja": "金具を替えても直りませんでした。ファスナー全体を交換していいですか？"
+        },
+        "cue": {
+          "en": "Ask for the total cost and repair time before agreeing.",
+          "zh-CN": "答应前先问总价和用时。",
+          "ja": "了承する前に合計金額と修理にかかる時間を聞きましょう。"
+        },
+        "model": {
+          "en": "Before you replace it, how much will it cost in total and how long will it take?",
+          "zh-CN": "换之前先问一下，一共多少钱，要多久？",
+          "ja": "交換の前に、総額とどれくらい時間がかかるか教えてください。"
+        }
+      }
+    },
+    {
+      "number": 179,
+      "title": {
+        "en": "A shoe coming apart",
+        "zh-CN": "鞋底开胶了",
+        "ja": "靴底がはがれてきた"
+      },
+      "words": [
+        {
+          "en": "bottom",
+          "zh-CN": "底部",
+          "ja": "底"
+        },
+        {
+          "en": "repair",
+          "zh-CN": "修理",
+          "ja": "修理する"
+        }
+      ],
+      "phrase": {
+        "en": "coming apart",
+        "zh-CN": "正在裂开、脱开",
+        "ja": "はがれかけている"
+      },
+      "dialogue": [
+        {
+          "en": "What needs fixing today?",
+          "zh-CN": "今天要修什么？",
+          "ja": "今日は何を直しますか？"
+        },
+        {
+          "en": "My left shoe is coming apart at the bottom.",
+          "zh-CN": "左脚这只鞋的鞋底开胶了。",
+          "ja": "左の靴の底がはがれかけています。"
+        },
+        {
+          "en": "Just near the front?",
+          "zh-CN": "只有鞋头这里吗？",
+          "ja": "つま先のところだけですか？"
+        },
+        {
+          "en": "Yes. Can you repair it while I wait?",
+          "zh-CN": "对。能当场修好吗？",
+          "ja": "はい。ここで待っている間に直せますか？"
+        },
+        {
+          "en": "I can glue it now, but don't wear it straight away.",
+          "zh-CN": "现在能粘好，不过别马上穿。",
+          "ja": "今接着できますが、すぐには履かないでください。"
+        },
+        {
+          "en": "When can I wear it again?",
+          "zh-CN": "什么时候能穿？",
+          "ja": "いつから履けますか？"
+        },
+        {
+          "en": "Tomorrow morning. Have you got another pair?",
+          "zh-CN": "明天早上。还有别的鞋穿吗？",
+          "ja": "明日の朝です。他の靴はありますか？"
+        },
+        {
+          "en": "Yes, I'll leave these here and come back tomorrow.",
+          "zh-CN": "有，我把鞋放这儿，明天来取。",
+          "ja": "はい、ここに預けて明日取りに来ます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I've fixed the front of the shoe. Was there anything else?",
+          "zh-CN": "鞋头修好了。还有别的地方吗？",
+          "ja": "つま先は直りました。他にも何かありますか？"
+        },
+        "cue": {
+          "en": "Point out the back of the other shoe and ask for an estimate.",
+          "zh-CN": "指出另一只鞋的后跟也开了，请对方估价。",
+          "ja": "もう片方のかかともはがれていると伝え、見積もりを頼みましょう。"
+        },
+        "model": {
+          "en": "The back of the other shoe is coming apart too. How much would that cost to repair?",
+          "zh-CN": "另一只鞋的后跟也开胶了。修一下多少钱？",
+          "ja": "もう片方のかかともはがれかけています。修理はいくらになりますか？"
+        }
+      }
+    },
+    {
+      "number": 180,
+      "title": {
+        "en": "Checking a repair before leaving",
+        "zh-CN": "取件时检查是否修好",
+        "ja": "受け取り時に仕上がりを確かめる"
+      },
+      "words": [
+        {
+          "en": "check",
+          "zh-CN": "检查",
+          "ja": "確認する"
+        },
+        {
+          "en": "again",
+          "zh-CN": "再次",
+          "ja": "もう一度"
+        }
+      ],
+      "phrase": {
+        "en": "try it on",
+        "zh-CN": "试穿一下",
+        "ja": "試着してみる"
+      },
+      "dialogue": [
+        {
+          "en": "Here's your jacket. The new zip is in.",
+          "zh-CN": "您的外套，拉链换好了。",
+          "ja": "上着です。ファスナーを交換しました。"
+        },
+        {
+          "en": "Can I try it on before I pay?",
+          "zh-CN": "付款前能试穿一下吗？",
+          "ja": "払う前に着てみてもいいですか？"
+        },
+        {
+          "en": "Of course. Does everything look right?",
+          "zh-CN": "当然。看着都好吗？",
+          "ja": "もちろんです。仕上がりはどうですか？"
+        },
+        {
+          "en": "Could you check this pocket again?",
+          "zh-CN": "能再看看这个口袋吗？",
+          "ja": "このポケットをもう一度見てもらえますか？"
+        },
+        {
+          "en": "Is there still a hole in it?",
+          "zh-CN": "里面还有洞吗？",
+          "ja": "まだ穴がありますか？"
+        },
+        {
+          "en": "Yes, near the bottom. My keys could fall through.",
+          "zh-CN": "是的，在底下。钥匙会掉出去。",
+          "ja": "はい、底の近くです。鍵が落ちてしまいそうです。"
+        },
+        {
+          "en": "Sorry, I missed that. It will only take five minutes.",
+          "zh-CN": "抱歉，我漏了这儿。五分钟就能补好。",
+          "ja": "すみません、見落としました。5分で直せます。"
+        },
+        {
+          "en": "Thanks. Is that included in the price we agreed on?",
+          "zh-CN": "谢谢。这个也算在说好的价格里吧？",
+          "ja": "ありがとう。これも最初の金額に含まれていますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The pocket is fixed now, but I need another ten minutes for the zip. Can you wait?",
+          "zh-CN": "口袋补好了，拉链还得十分钟。您能等吗？",
+          "ja": "ポケットは直りましたが、ファスナーにあと10分かかります。お待ちになれますか？"
+        },
+        "cue": {
+          "en": "Say you must leave, arrange a pickup after work and confirm the price will stay the same.",
+          "zh-CN": "说明必须走了，约下班后取件，确认价格不变。",
+          "ja": "もう出ないといけないと伝え、仕事後の受け取りと料金が変わらないことを確認しましょう。"
+        },
+        "model": {
+          "en": "I need to go. Can I collect it after work at six for the same price?",
+          "zh-CN": "我得走了。下班后六点来拿可以吗？还是原价吧？",
+          "ja": "もう出ないといけません。仕事後の6時に、同じ料金で受け取れますか？"
+        }
+      }
+    }
+  ]
+}

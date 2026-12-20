@@ -1,0 +1,514 @@
+{
+  "unit": 33,
+  "title": {
+    "en": "Looking for a place to live",
+    "zh-CN": "看房、租房与合租",
+    "ja": "部屋探しとシェア生活"
+  },
+  "lessons": [
+    {
+      "number": 193,
+      "title": {
+        "en": "Calling about a listing",
+        "zh-CN": "打听房源是否还在",
+        "ja": "空室を問い合わせる"
+      },
+      "words": [
+        {
+          "en": "available",
+          "zh-CN": "可租的",
+          "ja": "空いている"
+        },
+        {
+          "en": "near",
+          "zh-CN": "在……附近",
+          "ja": "〜の近くに"
+        }
+      ],
+      "phrase": {
+        "en": "still available",
+        "zh-CN": "现在还能租吗",
+        "ja": "まだ空いている"
+      },
+      "dialogue": [
+        {
+          "en": "Hello, which flat are you asking about?",
+          "zh-CN": "您好，您问的是哪套房？",
+          "ja": "こんにちは。どの部屋についてですか？"
+        },
+        {
+          "en": "Is the one near the university still available?",
+          "zh-CN": "大学附近那套还在出租吗？",
+          "ja": "大学の近くの部屋はまだ空いていますか？"
+        },
+        {
+          "en": "The one-bedroom flat or the room in a shared flat?",
+          "zh-CN": "是一居室，还是合租房里的单间？",
+          "ja": "一人用のアパートですか、シェア物件の個室ですか？"
+        },
+        {
+          "en": "The room with the big window. Is it near the metro?",
+          "zh-CN": "大窗户那间。离地铁近吗？",
+          "ja": "大きい窓がある個室です。地下鉄の駅は近いですか？"
+        },
+        {
+          "en": "It's about ten minutes on foot.",
+          "zh-CN": "走路大概十分钟。",
+          "ja": "歩いて10分ほどです。"
+        },
+        {
+          "en": "Could I come and see it after work?",
+          "zh-CN": "我下班后能去看看吗？",
+          "ja": "仕事の後に見に行けますか？"
+        },
+        {
+          "en": "I can show it at seven. Does that suit you?",
+          "zh-CN": "七点能带您看，方便吗？",
+          "ja": "7時にご案内できますが、いかがですか？"
+        },
+        {
+          "en": "Seven is good. Could you send me the location?",
+          "zh-CN": "七点行。可以发个定位给我吗？",
+          "ja": "7時で大丈夫です。場所を送っていただけますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The room by the university has gone. Would you like to see one near the park?",
+          "zh-CN": "大学旁的房间租出去了。要不要看看公园附近的？",
+          "ja": "大学のそばの部屋は決まりました。公園近くの部屋も見ますか？"
+        },
+        "cue": {
+          "en": "Ask about the walk to the metro and suggest a viewing tomorrow evening.",
+          "zh-CN": "问走到地铁站要多久，提议明晚看房。",
+          "ja": "地下鉄の駅までの徒歩時間を聞き、明日の夜の内見を提案しましょう。"
+        },
+        "model": {
+          "en": "How long is the walk to the metro? Could I see the room tomorrow evening?",
+          "zh-CN": "走到地铁站要多久？我能明晚看房吗？",
+          "ja": "地下鉄の駅まで歩いて何分ですか。明日の夜、部屋を見られますか？"
+        }
+      }
+    },
+    {
+      "number": 194,
+      "title": {
+        "en": "Light and noise at different hours",
+        "zh-CN": "看采光和噪音",
+        "ja": "日当たりと騒音を確かめる"
+      },
+      "words": [
+        {
+          "en": "face",
+          "zh-CN": "朝向",
+          "ja": "面する"
+        },
+        {
+          "en": "quiet",
+          "zh-CN": "安静的",
+          "ja": "静かな"
+        }
+      ],
+      "phrase": {
+        "en": "at this time of day",
+        "zh-CN": "每天这个时候",
+        "ja": "この時間帯に"
+      },
+      "dialogue": [
+        {
+          "en": "What do you think of the bedroom?",
+          "zh-CN": "您觉得卧室怎么样？",
+          "ja": "寝室はいかがですか？"
+        },
+        {
+          "en": "It's bright. Which way does the window face?",
+          "zh-CN": "挺亮的。窗户朝哪儿？",
+          "ja": "明るいですね。窓はどちら向きですか？"
+        },
+        {
+          "en": "East, toward the school across the road.",
+          "zh-CN": "朝东，对着马路对面的学校。",
+          "ja": "東向きで、道路の向かいの学校が見えます。"
+        },
+        {
+          "en": "Is it always this quiet at this time of day?",
+          "zh-CN": "每天这个时候都这么安静吗？",
+          "ja": "この時間帯はいつもこんなに静かですか？"
+        },
+        {
+          "en": "It's Sunday. On weekdays you can hear the school bell.",
+          "zh-CN": "今天是周日，工作日能听到学校铃声。",
+          "ja": "今日は日曜です。平日は学校のチャイムが聞こえます。"
+        },
+        {
+          "en": "I work nights and sleep in the morning.",
+          "zh-CN": "我上夜班，早上要睡觉。",
+          "ja": "夜勤で朝に寝るんです。"
+        },
+        {
+          "en": "There's another room facing the garden.",
+          "zh-CN": "还有一间朝花园的房间。",
+          "ja": "庭に面した別の部屋もあります。"
+        },
+        {
+          "en": "Can I come back on a weekday morning to compare them?",
+          "zh-CN": "我能工作日早上再来比较一下吗？",
+          "ja": "平日の朝にもう一度来て比べてもいいですか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "This room is cooler but faces the main road. Will that be a problem?",
+          "zh-CN": "这间凉快些，不过临主路，会有问题吗？",
+          "ja": "こちらは涼しいですが大通りに面しています。気になりますか？"
+        },
+        "cue": {
+          "en": "Explain when you sleep and ask to hear the traffic with the windows closed.",
+          "zh-CN": "说明你的睡觉时间，提出关窗听听车流声。",
+          "ja": "寝る時間帯を説明し、窓を閉めたときの車の音を確認させてもらいましょう。"
+        },
+        "model": {
+          "en": "I sleep in the morning. Could we close the windows and listen to the traffic for a moment?",
+          "zh-CN": "我早上睡觉，能关上窗听一会儿车流声吗？",
+          "ja": "朝に寝るので、窓を閉めて少し車の音を聞いてもいいですか？"
+        }
+      }
+    },
+    {
+      "number": 195,
+      "title": {
+        "en": "What the rent covers",
+        "zh-CN": "房租里包了哪些费用",
+        "ja": "家賃に含まれる費用を聞く"
+      },
+      "words": [
+        {
+          "en": "rent",
+          "zh-CN": "房租",
+          "ja": "家賃"
+        },
+        {
+          "en": "include",
+          "zh-CN": "包括",
+          "ja": "含む"
+        }
+      ],
+      "phrase": {
+        "en": "included in the rent",
+        "zh-CN": "包含在租金里",
+        "ja": "家賃に含まれる"
+      },
+      "dialogue": [
+        {
+          "en": "The rent is two thousand yuan a month.",
+          "zh-CN": "月租两千元。",
+          "ja": "家賃は月2000元です。"
+        },
+        {
+          "en": "What's included in the rent?",
+          "zh-CN": "房租包含哪些费用？",
+          "ja": "家賃に何が含まれていますか？"
+        },
+        {
+          "en": "Internet and the building management fee.",
+          "zh-CN": "网络和物业费。",
+          "ja": "インターネット代と管理費です。"
+        },
+        {
+          "en": "Does that include water as well?",
+          "zh-CN": "水费也包括吗？",
+          "ja": "水道代も入っていますか？"
+        },
+        {
+          "en": "No, you share the water and electricity bills.",
+          "zh-CN": "不包括，水电费合租的人分摊。",
+          "ja": "いいえ、水道代と電気代は同居の方と分けます。"
+        },
+        {
+          "en": "How much do those usually come to per person?",
+          "zh-CN": "这些费用一般每人多少钱？",
+          "ja": "だいたい一人いくらくらいですか？"
+        },
+        {
+          "en": "About a hundred in winter and more in summer.",
+          "zh-CN": "冬天一百左右，夏天贵些。",
+          "ja": "冬は100元ぐらいで、夏はもっとかかります。"
+        },
+        {
+          "en": "Could I see last summer's bills to get an idea?",
+          "zh-CN": "可以看看去年夏天的账单，让我有个数吗？",
+          "ja": "参考に去年の夏の請求額を見せてもらえますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Another flat costs a hundred more per month, but it includes water. How will you compare the two?",
+          "zh-CN": "另一套月租贵一百，但包水费。你会怎么比较？",
+          "ja": "もう一方は月100元高いけど水道代込みだよ。どう比べる？"
+        },
+        "cue": {
+          "en": "Ask about the average water bill and whether both rents include internet.",
+          "zh-CN": "询问平均水费，确认两套房租是否都包网络。",
+          "ja": "平均の水道代を聞き、両方ともネット代込みか確認しましょう。"
+        },
+        "model": {
+          "en": "What's the average monthly water bill? Is internet included in the rent for both flats?",
+          "zh-CN": "水费平均每月多少？两套的房租都包网络吗？",
+          "ja": "月の水道代は平均いくらですか。どちらも家賃にネット代が含まれていますか？"
+        }
+      }
+    },
+    {
+      "number": 196,
+      "title": {
+        "en": "First month's payment",
+        "zh-CN": "算清入住前要付多少钱",
+        "ja": "入居時の支払額を確かめる"
+      },
+      "words": [
+        {
+          "en": "deposit",
+          "zh-CN": "押金",
+          "ja": "保証金"
+        },
+        {
+          "en": "month",
+          "zh-CN": "月",
+          "ja": "月"
+        }
+      ],
+      "phrase": {
+        "en": "up front",
+        "zh-CN": "预先支付",
+        "ja": "前払いで"
+      },
+      "dialogue": [
+        {
+          "en": "Would you like to move in on the first of next month?",
+          "zh-CN": "您打算下个月一号入住吗？",
+          "ja": "来月1日から入居したいですか？"
+        },
+        {
+          "en": "Possibly. How much do I need to pay up front?",
+          "zh-CN": "有这个打算。要预付多少钱？",
+          "ja": "そのつもりです。最初にいくら支払いますか？"
+        },
+        {
+          "en": "One month's rent as a deposit and three months' rent in advance.",
+          "zh-CN": "一个月押金，预付三个月房租。",
+          "ja": "保証金が家賃1か月分と、家賃の前払いが3か月分です。"
+        },
+        {
+          "en": "At two thousand a month, that's eight thousand altogether?",
+          "zh-CN": "每月两千，那总共是八千？",
+          "ja": "月2000元なら全部で8000元ですね？"
+        },
+        {
+          "en": "Yes. There's no extra fee for the furniture.",
+          "zh-CN": "对，家具不额外收费。",
+          "ja": "はい。家具の追加料金はありません。"
+        },
+        {
+          "en": "When would I get the deposit back?",
+          "zh-CN": "押金什么时候退？",
+          "ja": "保証金はいつ戻りますか？"
+        },
+        {
+          "en": "We check the room together when you move out, then arrange the return.",
+          "zh-CN": "退房时一起检查房间，然后安排退还。",
+          "ja": "退去時に一緒に部屋を確認してから返金の手続きをします。"
+        },
+        {
+          "en": "Could you put the timing and the amount in writing?",
+          "zh-CN": "可以把退款时间和金额写下来吗？",
+          "ja": "返金の時期と金額を書面にしていただけますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "For this room, it's one month's deposit and just one month's rent in advance. Rent is eighteen hundred. Is that clear?",
+          "zh-CN": "这间押一付一，月租一千八。清楚吗？",
+          "ja": "この部屋は保証金と前払い家賃が各1か月分です。月1800元です。よろしいですか？"
+        },
+        "cue": {
+          "en": "Confirm the total due before moving in and ask when the next payment falls.",
+          "zh-CN": "确认入住前应付总额，问下一次交租时间。",
+          "ja": "入居前の合計額を確認し、次の支払日を聞きましょう。"
+        },
+        "model": {
+          "en": "So I pay thirty-six hundred yuan up front. When is the next rent payment due?",
+          "zh-CN": "那我先付三千六百元。下一次什么时候交租？",
+          "ja": "最初に3600元ですね。次の家賃はいつ支払いますか？"
+        }
+      }
+    },
+    {
+      "number": 197,
+      "title": {
+        "en": "Sharing a kitchen in a flat",
+        "zh-CN": "合租厨房怎么用",
+        "ja": "共用キッチンの使い方を相談する"
+      },
+      "words": [
+        {
+          "en": "own",
+          "zh-CN": "自己的",
+          "ja": "自分の"
+        },
+        {
+          "en": "room",
+          "zh-CN": "空间",
+          "ja": "空き"
+        }
+      ],
+      "phrase": {
+        "en": "help yourself to",
+        "zh-CN": "请随意取用",
+        "ja": "自由に使ってください"
+      },
+      "dialogue": [
+        {
+          "en": "Do you cook at home most nights?",
+          "zh-CN": "你大部分晚上都在家做饭吗？",
+          "ja": "たいてい夜は自炊する？"
+        },
+        {
+          "en": "Yes, usually around seven. Is there room in the fridge?",
+          "zh-CN": "是的，通常七点左右。冰箱有空位吗？",
+          "ja": "うん、だいたい7時ごろ。冷蔵庫に空きはある？"
+        },
+        {
+          "en": "Each of us has a shelf. The top one is yours.",
+          "zh-CN": "一人一层，最上面是你的。",
+          "ja": "一人一段だよ。一番上があなたの分。"
+        },
+        {
+          "en": "Thanks. Should I buy my own cooking oil?",
+          "zh-CN": "谢谢。食用油要各买各的吗？",
+          "ja": "ありがとう。油は自分で買うの？"
+        },
+        {
+          "en": "We share the oil and salt. Do you have a rice cooker?",
+          "zh-CN": "油和盐共用。你有电饭煲吗？",
+          "ja": "油と塩は共同だよ。炊飯器は持ってる？"
+        },
+        {
+          "en": "Yes, help yourself to it whenever I'm not using it.",
+          "zh-CN": "有，我不用的时候你随便用。",
+          "ja": "うん。使ってないときは自由に使ってね。"
+        },
+        {
+          "en": "Great. I'll wash it as soon as I'm done.",
+          "zh-CN": "太好了，我用完就洗。",
+          "ja": "助かる。使い終わったらすぐ洗うね。"
+        },
+        {
+          "en": "That works. I'll do the same with your pans.",
+          "zh-CN": "好，我用完你的锅也会马上洗。",
+          "ja": "うん。私もフライパンを借りたらそうするね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Can I use your oil and the eggs on your shelf when I cook tonight?",
+          "zh-CN": "我今晚做饭能用你的油和你那层的鸡蛋吗？",
+          "ja": "今夜料理するとき、油とあなたの棚の卵を使ってもいい？"
+        },
+        "cue": {
+          "en": "Offer the oil but explain that you need the eggs for breakfast.",
+          "zh-CN": "油可以随便用，但说明早饭要用鸡蛋。",
+          "ja": "油は自由に使っていいが、卵は朝食に必要だと伝えましょう。"
+        },
+        "model": {
+          "en": "Help yourself to the oil, but I need those eggs for breakfast tomorrow.",
+          "zh-CN": "油你随便用，不过那些鸡蛋我明天早饭要用。",
+          "ja": "油は自由に使ってね。でもその卵は明日の朝食に必要なんだ。"
+        }
+      }
+    },
+    {
+      "number": 198,
+      "title": {
+        "en": "Choosing between two rooms",
+        "zh-CN": "在两间房之间做决定",
+        "ja": "二つの部屋から選ぶ"
+      },
+      "words": [
+        {
+          "en": "closer",
+          "zh-CN": "更近的",
+          "ja": "より近い"
+        },
+        {
+          "en": "worth",
+          "zh-CN": "值得的",
+          "ja": "価値がある"
+        }
+      ],
+      "phrase": {
+        "en": "worth the extra",
+        "zh-CN": "值得多花这笔钱",
+        "ja": "追加で払う価値がある"
+      },
+      "dialogue": [
+        {
+          "en": "Which room do you like better?",
+          "zh-CN": "你更喜欢哪间房？",
+          "ja": "どっちの部屋が気に入った？"
+        },
+        {
+          "en": "The smaller one is closer to work, but it costs more.",
+          "zh-CN": "小的那间离单位近，但更贵。",
+          "ja": "小さいほうは職場に近いけど、家賃が高いね。"
+        },
+        {
+          "en": "How much more a month?",
+          "zh-CN": "一个月多多少？",
+          "ja": "毎月いくら高いの？"
+        },
+        {
+          "en": "Two hundred yuan. I'm not sure it's worth the extra money.",
+          "zh-CN": "两百元，我不确定值不值得多花这笔钱。",
+          "ja": "200元だよ。それだけ余分に払う価値があるかな。"
+        },
+        {
+          "en": "How much would you save on the bus?",
+          "zh-CN": "坐公交能省多少钱？",
+          "ja": "バス代はいくら浮くの？"
+        },
+        {
+          "en": "About a hundred a month, plus half an hour a day.",
+          "zh-CN": "每月一百左右，每天还省半小时。",
+          "ja": "月100元くらい。それに毎日30分節約できるよ。"
+        },
+        {
+          "en": "Can you live with the smaller space?",
+          "zh-CN": "房间小一点你能接受吗？",
+          "ja": "狭くても暮らせそう？"
+        },
+        {
+          "en": "If my desk fits, I'll take the one near work.",
+          "zh-CN": "要是放得下书桌，我就选近的。",
+          "ja": "机が入るなら、職場に近いほうにするよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The smaller room won't fit your desk. The other room is cheaper but farther away. What matters most to you?",
+          "zh-CN": "小房间放不下书桌。另一间更便宜但更远。你最看重什么？",
+          "ja": "小さい部屋に机は入らないよ。もう一つは安いけど遠いね。何が一番大切？"
+        },
+        "cue": {
+          "en": "Choose a room, explain one trade-off and say what you want to check next.",
+          "zh-CN": "选一间房，说明取舍，再说还想确认什么。",
+          "ja": "一つ選び、何を優先したかと、次に確認したいことを伝えましょう。"
+        },
+        "model": {
+          "en": "I'll take the larger room. I need my desk, even if the trip takes longer. Can we check the bus route?",
+          "zh-CN": "我选大房间。即使路上久些，也得放下书桌。咱们查查公交路线吧？",
+          "ja": "広いほうにするよ。通勤が長くても机は必要だから。バスの経路を調べてみようか？"
+        }
+      }
+    }
+  ]
+}

@@ -19,9 +19,26 @@ A book can be useful to several age groups. Each path refers to the same book an
 
 ## Everyday English in Action
 
-Adults begin with 12 units of six lessons. They start with introductions and clarification, then practise meals, shopping, directions, invitations, calls, home life, travel, local services and conversations at work. The final unit combines multiple skills under changed circumstances. For example, the learner arranges a meeting after a train delay and comes up with a new meeting point when the planned exit is closed.
+Adults start with seven stages, each with six units of six lessons. The 252 scenarios draw on daily life in mainland China and Southeast Asia. The examples include morning routines, family and neighbors, buying food and eating out, clothing and shopping, housing and local services, commuting and travel, and making or adjusting plans. Names, prices, transit schedules and service arrangements belong to individual teaching scenarios. Learners ask hosts or staff about local expectations.
 
-The `courses/everyday-speaking/unit-XX.json` files contain English, simplified Chinese and Japanese text. Each lesson has eight lines, starting with the other speaker. The learner takes turns 2, 4, 6 and 8. The target phrase occurs in one of these answers. Each transfer task provides a new prompt, a goal with different details, and one possible answer for self-assessment. Keep alternate phrasings valid. Speaking is self-assessed and the course grants no proficiency certificate.
+The `sections` in `courses/everyday-speaking/about.json` define the order in the course. Each section includes a goal and an ordered list of unit IDs. Unit IDs, lesson numbers and the catalog's `titles` array are stable lookup keys for bookmarks and progress. Follow the ordered list for display and next-lesson navigation. Each unit's `focus` lists the English words and expression per lesson for previews and search.
+
+The `unit-XX.json` files contain English, simplified Chinese and Japanese text. Two `words` and one `phrase` have contextual meanings. The learner takes turns 2, 4, 6 and 8 of each conversation. Each word occurs in the conversation. The expression occurs verbatim in a learner reply. Each transfer task provides a new prompt, a goal with different details, and one possible answer for self-assessment. Other answers can also be valid. Speaking is self-assessed and the course grants no proficiency certificate.
+
+### Vocabulary audit
+
+The English teaching examples and contextual glosses are original. We used the [New General Service List 1.2](https://www.newgeneralservicelist.com/new-general-service-list) by Browne, Culligan and Phillips and the [NGSL-Spoken 1.2](https://www.newgeneralservicelist.com/ngsl-spoken) by Browne and Culligan as frequency references. Both lists are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Their definitions and research CSVs are not included in the course.
+
+To reproduce the offline check, download the [general stats](https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv), [general forms](https://www.newgeneralservicelist.com/s/NGSL_12_lemmatized_for_research.csv), [spoken stats](https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_stats.csv) and [spoken forms](https://www.newgeneralservicelist.com/s/NGSL-Spoken_12_lemmatized_for_research.csv) to a local folder. Run `python3 tools/check_speaking_vocabulary.py <folder>`. The script verifies all four original file hashes and uses lowercased written forms from the research lists, irrespective of sense.
+
+| Reference | Matches among 504 practice slots | Matches among 386 distinct written forms |
+| --- | ---: | ---: |
+| NGSL first 1,000 | 377 | 278 |
+| All NGSL | 496 | 378 |
+| NGSL-Spoken | 336 | 241 |
+| Either list | 498 | 380 |
+
+These overlapping counts describe the two highlighted words per lesson only. They do not measure whole-dialogue coverage, unique lemmas or learner proficiency. A few useful scenario terms such as “spoon” remain even where neither list provides a match.
 
 The adult path begins at step 1 with this course. The index advances adult paired steps by one while keeping the original edition numbers intact. Other paths are unchanged. Dialogue collections can supplement any stage in their audience group.
 

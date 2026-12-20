@@ -1,0 +1,514 @@
+{
+  "unit": 20,
+  "title": {
+    "en": "School runs and family messages",
+    "zh-CN": "接送孩子与家校沟通",
+    "ja": "送迎と学校からの連絡"
+  },
+  "lessons": [
+    {
+      "number": 115,
+      "title": {
+        "en": "Morning drop-off",
+        "zh-CN": "早上送孩子上学",
+        "ja": "朝の学校への送り"
+      },
+      "words": [
+        {
+          "en": "school",
+          "zh-CN": "学校",
+          "ja": "学校"
+        },
+        {
+          "en": "drive",
+          "zh-CN": "开车",
+          "ja": "車を運転する"
+        }
+      ],
+      "phrase": {
+        "en": "drop her off",
+        "zh-CN": "开车送她过去",
+        "ja": "車で送り届ける"
+      },
+      "dialogue": [
+        {
+          "en": "Can you take An to school today?",
+          "zh-CN": "今天你能送安安上学吗？",
+          "ja": "今日はアンを学校まで送れる？"
+        },
+        {
+          "en": "Yes, I can drop her off before work.",
+          "zh-CN": "行，上班前我可以送她。",
+          "ja": "うん。出勤前に送っていけるよ。"
+        },
+        {
+          "en": "Will you walk or drive?",
+          "zh-CN": "步行还是开车？",
+          "ja": "歩き？車？"
+        },
+        {
+          "en": "I'll drive. She's carrying a big project.",
+          "zh-CN": "我开车吧，她带了件很大的手工作品。",
+          "ja": "車で行くよ。大きな工作を持ってるから。"
+        },
+        {
+          "en": "The school gate gets busy around eight.",
+          "zh-CN": "八点左右校门口很挤。",
+          "ja": "8時ごろは校門が混むよ。"
+        },
+        {
+          "en": "Then we'll leave a little earlier.",
+          "zh-CN": "那我们早点出发。",
+          "ja": "じゃあ少し早めに出よう。"
+        },
+        {
+          "en": "Can you pick her up too?",
+          "zh-CN": "放学也能去接她吗？",
+          "ja": "迎えも行ける？"
+        },
+        {
+          "en": "Not today. Could you do that?",
+          "zh-CN": "今天不行，你去接好吗？",
+          "ja": "今日は無理なんだ。お願いできる？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I can do the morning run. Can you get An after school?",
+          "zh-CN": "早上我来送，放学你能去接安安吗？",
+          "ja": "朝は私が送るよ。放課後はアンを迎えに行ける？"
+        },
+        "cue": {
+          "en": "Accept and confirm the pickup time and gate.",
+          "zh-CN": "答应去接，并确认时间和校门。",
+          "ja": "引き受けて、迎えの時刻と門を確認しましょう。"
+        },
+        "model": {
+          "en": "Sure. Is it still four o'clock at the west gate?",
+          "zh-CN": "可以，还是四点在西门吗？",
+          "ja": "うん。いつもどおり4時に西門でいい？"
+        }
+      }
+    },
+    {
+      "number": 116,
+      "title": {
+        "en": "A note in the parents' group",
+        "zh-CN": "家长群里的通知",
+        "ja": "保護者グループの連絡を読む"
+      },
+      "words": [
+        {
+          "en": "message",
+          "zh-CN": "消息",
+          "ja": "メッセージ"
+        },
+        {
+          "en": "group",
+          "zh-CN": "群组",
+          "ja": "グループ"
+        }
+      ],
+      "phrase": {
+        "en": "send it to me",
+        "zh-CN": "把它发给我",
+        "ja": "私に送る"
+      },
+      "dialogue": [
+        {
+          "en": "Did you see the message in the parents' group chat?",
+          "zh-CN": "你看到家长群里那条通知了吗？",
+          "ja": "保護者のグループチャットの連絡、見た？"
+        },
+        {
+          "en": "Which message? There are so many.",
+          "zh-CN": "哪条？消息太多了。",
+          "ja": "どの連絡？たくさん来ていて。"
+        },
+        {
+          "en": "The teacher posted a list for tomorrow's trip.",
+          "zh-CN": "老师发了明天出游的物品清单。",
+          "ja": "先生が明日の遠足の持ち物リストを送ったよ。"
+        },
+        {
+          "en": "Could you send it to me again?",
+          "zh-CN": "能再发给我一次吗？",
+          "ja": "もう一度送ってくれる？"
+        },
+        {
+          "en": "Done. Look at the last line.",
+          "zh-CN": "发好了，看看最后一行。",
+          "ja": "送ったよ。最後の行を見て。"
+        },
+        {
+          "en": "Oh, each group needs a bag for rubbish.",
+          "zh-CN": "哦，每组都需要一个垃圾袋。",
+          "ja": "あ、グループごとにごみ袋が要るんだ。"
+        },
+        {
+          "en": "Can you bring one for our group?",
+          "zh-CN": "你能帮我们这组带一个吗？",
+          "ja": "私たちのグループの分を持ってきてくれる？"
+        },
+        {
+          "en": "Yes. I'll put one in An's bag now.",
+          "zh-CN": "可以，我这就往安安书包里放一个。",
+          "ja": "うん。今アンのかばんに入れておくね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Did the teacher send a map as well as the list?",
+          "zh-CN": "老师除了清单，还发地图了吗？",
+          "ja": "先生はリストのほかに地図も送った？"
+        },
+        "cue": {
+          "en": "Say you only see the list and ask for the map.",
+          "zh-CN": "说只看到了清单，请对方把地图发来。",
+          "ja": "リストしか見ていないと伝え、地図を送ってもらいましょう。"
+        },
+        "model": {
+          "en": "I only see the list. If you have the map, could you send it to me?",
+          "zh-CN": "我只看到清单。你有地图的话，能发给我吗？",
+          "ja": "リストしか見当たらないよ。地図があったら送ってくれる？"
+        }
+      }
+    },
+    {
+      "number": 117,
+      "title": {
+        "en": "A uniform for sports day",
+        "zh-CN": "运动会穿哪套校服",
+        "ja": "運動会の服装を確認する"
+      },
+      "words": [
+        {
+          "en": "wear",
+          "zh-CN": "穿",
+          "ja": "着る"
+        },
+        {
+          "en": "white",
+          "zh-CN": "白色的",
+          "ja": "白い"
+        }
+      ],
+      "phrase": {
+        "en": "they need to wear",
+        "zh-CN": "他们需要穿",
+        "ja": "着る必要がある"
+      },
+      "dialogue": [
+        {
+          "en": "Do the children need to wear their uniforms tomorrow?",
+          "zh-CN": "孩子们明天要穿校服吗？",
+          "ja": "明日、子どもたちは制服を着ますか？"
+        },
+        {
+          "en": "They need to wear their sports shirts.",
+          "zh-CN": "要穿运动衫。",
+          "ja": "体操着のシャツを着ます。"
+        },
+        {
+          "en": "The white ones with the school name?",
+          "zh-CN": "印着校名的白色那件？",
+          "ja": "校名の入った白いものですか？"
+        },
+        {
+          "en": "Yes, the white shirt instead of the blue one.",
+          "zh-CN": "对，穿白的，不穿蓝的。",
+          "ja": "はい、青の代わりに白いほうです。"
+        },
+        {
+          "en": "And what about shoes?",
+          "zh-CN": "鞋子呢？",
+          "ja": "靴はどうですか？"
+        },
+        {
+          "en": "Running shoes are fine.",
+          "zh-CN": "跑鞋就行。",
+          "ja": "運動靴で大丈夫です。"
+        },
+        {
+          "en": "Should I pack a change of clothes?",
+          "zh-CN": "要再带一套换洗衣服吗？",
+          "ja": "着替えも持たせたほうがいいですか？"
+        },
+        {
+          "en": "A dry shirt would be useful after the race.",
+          "zh-CN": "跑完步有件干爽的上衣换挺好。",
+          "ja": "競走の後に乾いたシャツがあると便利ですね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The white shirt is still wet. What should my son wear?",
+          "zh-CN": "白上衣还没干，我儿子穿什么好？",
+          "ja": "白いシャツがまだぬれています。息子は何を着ればいいでしょう？"
+        },
+        "cue": {
+          "en": "Suggest a plain white shirt and asking the teacher first.",
+          "zh-CN": "建议穿纯白上衣，先问一下老师。",
+          "ja": "無地の白いシャツを提案し、先に先生に確認するよう勧めましょう。"
+        },
+        "model": {
+          "en": "How about a plain white shirt instead? Let's check with the teacher first.",
+          "zh-CN": "换件纯白上衣怎么样？先问问老师吧。",
+          "ja": "代わりに無地の白いシャツはどうですか。先に先生に確認しましょう。"
+        }
+      }
+    },
+    {
+      "number": 118,
+      "title": {
+        "en": "An early finish on Friday",
+        "zh-CN": "周五提前放学",
+        "ja": "金曜日の早い下校"
+      },
+      "words": [
+        {
+          "en": "end",
+          "zh-CN": "结束",
+          "ja": "終わる"
+        },
+        {
+          "en": "usual",
+          "zh-CN": "平常的",
+          "ja": "いつもの"
+        }
+      ],
+      "phrase": {
+        "en": "earlier than usual",
+        "zh-CN": "比平时早",
+        "ja": "いつもより早く"
+      },
+      "dialogue": [
+        {
+          "en": "What time do classes end on Friday?",
+          "zh-CN": "周五几点放学？",
+          "ja": "金曜は授業が何時に終わりますか？"
+        },
+        {
+          "en": "They end at three, earlier than usual.",
+          "zh-CN": "三点结束，比平时早。",
+          "ja": "いつもより早く、3時に終わります。"
+        },
+        {
+          "en": "Does the school bus leave at three too?",
+          "zh-CN": "校车也是三点开吗？",
+          "ja": "スクールバスも3時に出ますか？"
+        },
+        {
+          "en": "No, it leaves at the usual time.",
+          "zh-CN": "不，还是照常发车。",
+          "ja": "いいえ、いつもの時刻に出ます。"
+        },
+        {
+          "en": "So where will the children wait?",
+          "zh-CN": "那孩子们在哪儿等？",
+          "ja": "では子どもたちはどこで待つんですか？"
+        },
+        {
+          "en": "They can read in the library.",
+          "zh-CN": "可以在图书馆看书。",
+          "ja": "図書室で本を読めます。"
+        },
+        {
+          "en": "Will a teacher be there?",
+          "zh-CN": "会有老师在吗？",
+          "ja": "先生もいますか？"
+        },
+        {
+          "en": "Yes, Mr. Wu will stay with them.",
+          "zh-CN": "有，吴老师会陪着他们。",
+          "ja": "はい、ウー先生がついています。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Are lessons ending at three again next Monday?",
+          "zh-CN": "下周一也三点下课吗？",
+          "ja": "来週の月曜も3時に終わりますか？"
+        },
+        "cue": {
+          "en": "Explain Friday is different and Monday ends at four as usual.",
+          "zh-CN": "说明只有周五提前，周一照常四点结束。",
+          "ja": "早く終わるのは金曜だけで月曜は通常どおり4時だと説明しましょう。"
+        },
+        "model": {
+          "en": "Only Friday ends early. On Monday, classes end at four as usual.",
+          "zh-CN": "只有周五提前放学。周一照常四点下课。",
+          "ja": "早く終わるのは金曜だけです。月曜はいつもどおり4時までです。"
+        }
+      }
+    },
+    {
+      "number": 119,
+      "title": {
+        "en": "Someone else at pickup",
+        "zh-CN": "临时换人接孩子",
+        "ja": "迎えに行く人の変更"
+      },
+      "words": [
+        {
+          "en": "father",
+          "zh-CN": "父亲",
+          "ja": "父"
+        },
+        {
+          "en": "change",
+          "zh-CN": "变化、变更",
+          "ja": "変更"
+        }
+      ],
+      "phrase": {
+        "en": "a change of plan",
+        "zh-CN": "计划有变",
+        "ja": "予定の変更"
+      },
+      "dialogue": [
+        {
+          "en": "Hello, this is An's teacher. Is everything all right?",
+          "zh-CN": "您好，我是安安的老师。有什么事吗？",
+          "ja": "こんにちは、アンの担任です。どうしましたか？"
+        },
+        {
+          "en": "There's been a change of plan for pickup.",
+          "zh-CN": "今天接孩子的安排有变。",
+          "ja": "今日のお迎えの予定が変わりました。"
+        },
+        {
+          "en": "Who will be coming today?",
+          "zh-CN": "今天谁来接？",
+          "ja": "今日はどなたが来ますか？"
+        },
+        {
+          "en": "Her father will be there instead of me.",
+          "zh-CN": "她爸爸代我去接。",
+          "ja": "私の代わりに父親が行きます。"
+        },
+        {
+          "en": "Is he on the pickup list?",
+          "zh-CN": "他在接送名单上吗？",
+          "ja": "お迎えの名簿に載っていますか？"
+        },
+        {
+          "en": "Yes. His name is Liu Wei.",
+          "zh-CN": "在的，他叫刘伟。",
+          "ja": "はい、リウ・ウェイです。"
+        },
+        {
+          "en": "Please remind him to bring his pickup card.",
+          "zh-CN": "请提醒他带接送卡。",
+          "ja": "お迎えカードを持ってくるようにお伝えください。"
+        },
+        {
+          "en": "I will. Does he still go to Gate Two?",
+          "zh-CN": "好的。他还是去二号门吗？",
+          "ja": "わかりました。いつもどおり2番ゲートですか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Who should I expect at Gate Two this afternoon?",
+          "zh-CN": "今天下午来二号门接孩子的是谁？",
+          "ja": "今日の午後、2番ゲートにはどなたがお迎えに来ますか？"
+        },
+        "cue": {
+          "en": "Say you will come yourself today and confirm the card is needed.",
+          "zh-CN": "说明今天你本人来接，确认是否需要带接送卡。",
+          "ja": "今日は自分が行くと伝え、カードが必要か確認しましょう。"
+        },
+        "model": {
+          "en": "I'll come myself today. Should I bring my pickup card?",
+          "zh-CN": "今天我自己来接。需要带接送卡吗？",
+          "ja": "今日は私が行きます。お迎えカードは必要ですか？"
+        }
+      }
+    },
+    {
+      "number": 120,
+      "title": {
+        "en": "A club meeting runs late",
+        "zh-CN": "社团活动延迟结束",
+        "ja": "クラブ活動が長引いたら"
+      },
+      "words": [
+        {
+          "en": "club",
+          "zh-CN": "社团",
+          "ja": "クラブ"
+        },
+        {
+          "en": "later",
+          "zh-CN": "较晚、稍后",
+          "ja": "後で"
+        }
+      ],
+      "phrase": {
+        "en": "let me know",
+        "zh-CN": "告诉我一声",
+        "ja": "知らせて"
+      },
+      "dialogue": [
+        {
+          "en": "The music club is still practicing. Are you outside?",
+          "zh-CN": "音乐社还在排练，你在外面了吗？",
+          "ja": "音楽クラブがまだ練習中だよ。もう外にいる？"
+        },
+        {
+          "en": "Yes, I'm waiting at the main gate.",
+          "zh-CN": "嗯，我在正门等。",
+          "ja": "うん、正門で待ってる。"
+        },
+        {
+          "en": "They need another twenty minutes.",
+          "zh-CN": "还要二十分钟。",
+          "ja": "あと20分かかるって。"
+        },
+        {
+          "en": "Can you let me know when they finish?",
+          "zh-CN": "结束时能告诉我一声吗？",
+          "ja": "終わったら知らせてくれる？"
+        },
+        {
+          "en": "Of course. Shall we meet here later?",
+          "zh-CN": "当然。晚点还在这儿见吗？",
+          "ja": "もちろん。後でここで会う？"
+        },
+        {
+          "en": "Let's meet at the music room instead. It's raining.",
+          "zh-CN": "改在音乐教室见吧，下雨了。",
+          "ja": "雨だから音楽室で会おうよ。"
+        },
+        {
+          "en": "Parents need to sign in at the office first.",
+          "zh-CN": "家长得先去办公室登记。",
+          "ja": "保護者は先に事務室で受付をするんだよ。"
+        },
+        {
+          "en": "Thanks. I'll sign in and come over later.",
+          "zh-CN": "谢谢，我先去登记，晚点再过来。",
+          "ja": "ありがとう。受付を済ませてからそちらに行くね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Practice ends at five fifteen, but the main gate closes at five. Where shall we meet?",
+          "zh-CN": "排练五点一刻结束，正门五点就关了。咱们在哪儿见？",
+          "ja": "練習は5時15分までだけど、正門は5時に閉まるよ。どこで会おう？"
+        },
+        "cue": {
+          "en": "Choose another gate, give a time and ask for a message if plans change.",
+          "zh-CN": "换个门，给出时间，提醒有变化就发消息。",
+          "ja": "別の門と時刻を決め、変更があれば連絡してもらいましょう。"
+        },
+        "model": {
+          "en": "Let's meet at the side gate at five twenty. Please let me know if anything changes.",
+          "zh-CN": "五点二十分在侧门见吧，有变化告诉我一声。",
+          "ja": "5時20分に脇の門で会おう。変更があったら知らせてね。"
+        }
+      }
+    }
+  ]
+}

@@ -13,7 +13,11 @@
         "zh-CN": "寄包裹",
         "ja": "小包を送る"
       },
-      "phrase": "how much would it cost",
+      "phrase": {
+        "en": "how much would it cost",
+        "zh-CN": "要花多少钱",
+        "ja": "いくらかかりますか"
+      },
       "dialogue": [
         {
           "en": "Where is this package going?",
@@ -72,7 +76,19 @@
           "zh-CN": "最迟周二要到。加急寄送多少钱？",
           "ja": "火曜までに届けたいです。速達はいくらですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "send",
+          "zh-CN": "寄送",
+          "ja": "送る"
+        },
+        {
+          "en": "track",
+          "zh-CN": "追踪",
+          "ja": "追跡する"
+        }
+      ]
     },
     {
       "number": 56,
@@ -81,7 +97,11 @@
         "zh-CN": "申请借书证",
         "ja": "図書館のカードを作る"
       },
-      "phrase": "sign up for",
+      "phrase": {
+        "en": "sign up for",
+        "zh-CN": "登记办理",
+        "ja": "〜に申し込む"
+      },
       "dialogue": [
         {
           "en": "Is this your first time at our library?",
@@ -140,7 +160,19 @@
           "zh-CN": "怎么报名上课？我需要带什么？",
           "ja": "講座にはどう申し込みますか？何を持っていけばいいですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "library",
+          "zh-CN": "图书馆",
+          "ja": "図書館"
+        },
+        {
+          "en": "recent",
+          "zh-CN": "近期的",
+          "ja": "最近の"
+        }
+      ]
     },
     {
       "number": 57,
@@ -149,7 +181,11 @@
         "zh-CN": "请人解释表格",
         "ja": "用紙の書き方を聞く"
       },
-      "phrase": "fill this in",
+      "phrase": {
+        "en": "fill this in",
+        "zh-CN": "填写这张表",
+        "ja": "これに記入する"
+      },
       "dialogue": [
         {
           "en": "Do you need help with the form?",
@@ -208,7 +244,19 @@
           "zh-CN": "我不太明白这一栏。这里应该填什么？",
           "ja": "この欄がよく分かりません。ここには何を書けばいいですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "fill",
+          "zh-CN": "填写",
+          "ja": "記入する"
+        },
+        {
+          "en": "date",
+          "zh-CN": "日期",
+          "ja": "日付"
+        }
+      ]
     },
     {
       "number": 58,
@@ -217,7 +265,11 @@
         "zh-CN": "在前台签到",
         "ja": "受付で手続きをする"
       },
-      "phrase": "here for",
+      "phrase": {
+        "en": "here for",
+        "zh-CN": "为……而来",
+        "ja": "〜のために来た"
+      },
       "dialogue": [
         {
           "en": "Good morning. Do you have an appointment?",
@@ -276,7 +328,19 @@
           "zh-CN": "我是来参加两点的面试的。在哪儿等呢？",
           "ja": "二時の面接に来ました。どこで待てばいいですか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "turn",
+          "zh-CN": "轮次",
+          "ja": "順番"
+        },
+        {
+          "en": "first",
+          "zh-CN": "首先",
+          "ja": "先に"
+        }
+      ]
     },
     {
       "number": 59,
@@ -285,7 +349,11 @@
         "zh-CN": "描述遗失物品",
         "ja": "落とし物を説明する"
       },
-      "phrase": "I may have left",
+      "phrase": {
+        "en": "I may have left",
+        "zh-CN": "我可能把……落下了",
+        "ja": "〜を置き忘れたかもしれない"
+      },
       "dialogue": [
         {
           "en": "Lost and found. What are you missing?",
@@ -344,7 +412,19 @@
           "zh-CN": "我今天上午可能把红伞落在咖啡馆了。",
           "ja": "今朝カフェに赤い傘を置き忘れたかもしれません。"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "brown",
+          "zh-CN": "棕色的",
+          "ja": "茶色の"
+        },
+        {
+          "en": "button",
+          "zh-CN": "纽扣、搭扣",
+          "ja": "ボタン"
+        }
+      ]
     },
     {
       "number": 60,
@@ -353,7 +433,11 @@
         "zh-CN": "跟进维修进度",
         "ja": "修理の進み具合を確認する"
       },
-      "phrase": "calling to check",
+      "phrase": {
+        "en": "calling to check",
+        "zh-CN": "打电话来确认",
+        "ja": "電話で確認したい"
+      },
       "dialogue": [
         {
           "en": "City Bike Repair. Can I help?",
@@ -412,7 +496,19 @@
           "zh-CN": "是六十四号。手表什么时候能修好？届时能打电话给我吗？",
           "ja": "六十四番です。時計はいつ直りますか？そのときに電話をもらえますか？"
         }
-      }
+      },
+      "words": [
+        {
+          "en": "job",
+          "zh-CN": "工单、任务",
+          "ja": "作業"
+        },
+        {
+          "en": "ready",
+          "zh-CN": "修好的、可取的",
+          "ja": "仕上がった"
+        }
+      ]
     }
   ]
 }
