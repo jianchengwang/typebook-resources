@@ -1,0 +1,514 @@
+{
+  "unit": 45,
+  "title": {
+    "en": "Joining a neighbourhood reading day",
+    "zh-CN": "带家人参加社区阅读日",
+    "ja": "家族で地域の読書会へ"
+  },
+  "lessons": [
+    {
+      "number": 265,
+      "title": {
+        "en": "Is the event for us?",
+        "zh-CN": "这场活动适合我们吗",
+        "ja": "この会に参加できる？"
+      },
+      "words": [
+        {
+          "en": "age",
+          "zh-CN": "年龄",
+          "ja": "年齢"
+        },
+        {
+          "en": "group",
+          "zh-CN": "小组",
+          "ja": "グループ"
+        }
+      ],
+      "phrase": {
+        "en": "open to families",
+        "zh-CN": "对家庭开放",
+        "ja": "家族で参加できる"
+      },
+      "dialogue": [
+        {
+          "en": "Did you see the reading day notice downstairs?",
+          "zh-CN": "看到楼下的阅读日通知了吗？",
+          "ja": "下の読書会のお知らせを見ましたか。"
+        },
+        {
+          "en": "Yes. Is it open to families who just moved in?",
+          "zh-CN": "看到了。刚搬来的家庭也能参加吗？",
+          "ja": "はい。引っ越したばかりの家族も参加できますか。"
+        },
+        {
+          "en": "Everyone on this street is welcome.",
+          "zh-CN": "这条街上的住户都欢迎。",
+          "ja": "この通りの方はどなたでも歓迎です。"
+        },
+        {
+          "en": "My niece is visiting. What age is the story group for?",
+          "zh-CN": "我外甥女来玩。故事组是给多大孩子的？",
+          "ja": "めいが遊びに来ます。お話のグループは何歳向けですか。"
+        },
+        {
+          "en": "That group is for children from six to nine.",
+          "zh-CN": "那个组是六到九岁。",
+          "ja": "六歳から九歳の子たちです。"
+        },
+        {
+          "en": "She's eight. Can an adult stay with her?",
+          "zh-CN": "她八岁。大人能陪着她吗？",
+          "ja": "八歳です。大人が付き添えますか。"
+        },
+        {
+          "en": "Yes, we ask one adult to stay with each family.",
+          "zh-CN": "可以，我们希望每家留一位大人。",
+          "ja": "はい、各家庭から大人一人に付き添いをお願いしています。"
+        },
+        {
+          "en": "Great. I'll check with her mum before I book.",
+          "zh-CN": "好。我先问问她妈妈再报名。",
+          "ja": "よかった。予約の前に母親に確認します。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Would you like to come to our weekend painting class? It's usually for local children.",
+          "zh-CN": "周末要来我们的画画课吗？平常主要是附近的孩子。",
+          "ja": "週末の絵画教室に来ませんか。普段は近所の子ども向けです。"
+        },
+        "cue": {
+          "en": "Ask whether a visiting nephew aged ten can join and if you should stay.",
+          "zh-CN": "问问来做客的十岁侄子能否参加，你是否需要陪同。",
+          "ja": "遊びに来た十歳のおいが参加できるか、付き添いは必要か聞きましょう。"
+        },
+        "model": {
+          "en": "My nephew is ten and he's visiting for a week. Could he join the class? Should I stay with him?",
+          "zh-CN": "我侄子十岁，来玩一周。他能参加吗？我需要陪着他吗？",
+          "ja": "十歳のおいが一週間来ています。参加できますか。付き添った方がいいですか。"
+        }
+      }
+    },
+    {
+      "number": 266,
+      "title": {
+        "en": "A full Saturday session",
+        "zh-CN": "周六场满员了",
+        "ja": "土曜の回が満席"
+      },
+      "words": [
+        {
+          "en": "list",
+          "zh-CN": "名单",
+          "ja": "名簿"
+        },
+        {
+          "en": "space",
+          "zh-CN": "空位",
+          "ja": "空き"
+        }
+      ],
+      "phrase": {
+        "en": "if a place opens up",
+        "zh-CN": "如果空出名额",
+        "ja": "空きが出たら"
+      },
+      "dialogue": [
+        {
+          "en": "Sorry, the Saturday morning group is full.",
+          "zh-CN": "不好意思，周六上午那组满了。",
+          "ja": "すみません、土曜の午前は満員です。"
+        },
+        {
+          "en": "Could you call me if a place opens up?",
+          "zh-CN": "如果有人退出，能给我打个电话吗？",
+          "ja": "空きが出たら電話していただけますか。"
+        },
+        {
+          "en": "I'll add you to the list. Would Sunday work as well?",
+          "zh-CN": "我把你记上。周日也可以吗？",
+          "ja": "リストに入れます。日曜でもいいですか。"
+        },
+        {
+          "en": "Possibly. Is there space for two children on Sunday?",
+          "zh-CN": "或许可以。周日还有两个孩子的位置吗？",
+          "ja": "たぶん。日曜は子ども二人分空いていますか。"
+        },
+        {
+          "en": "Two places at ten, but only one at three.",
+          "zh-CN": "十点还有两个，三点只有一个。",
+          "ja": "十時なら二人分、三時は一人分です。"
+        },
+        {
+          "en": "Let's book ten for both cousins, then.",
+          "zh-CN": "那就给两个表姐妹报十点的。",
+          "ja": "では、いとこ二人とも十時でお願いします。"
+        },
+        {
+          "en": "Do you still want a call about Saturday?",
+          "zh-CN": "周六有空位还给你打电话吗？",
+          "ja": "土曜の空きについて電話は必要ですか。"
+        },
+        {
+          "en": "No, please take us off the Saturday list.",
+          "zh-CN": "不用了，请把我们从周六名单上划掉。",
+          "ja": "いいえ、土曜のリストから外してください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Two places have opened up at four today. Do you still want tomorrow's booking?",
+          "zh-CN": "今天四点空出了两个名额。明天的预约还要吗？",
+          "ja": "今日四時に二人分空きました。明日の予約はそのままにしますか。"
+        },
+        "cue": {
+          "en": "Keep tomorrow's places, explain why and release today's offer.",
+          "zh-CN": "保留明天的名额，解释原因，让出今天的位置。",
+          "ja": "明日の予約を残す理由を説明し、今日の枠はほかの人に譲りましょう。"
+        },
+        "model": {
+          "en": "We'll keep tomorrow's booking. The girls are at swimming practice today, so please offer those places to someone else.",
+          "zh-CN": "我们保留明天的预约。孩子们今天练游泳，今天的名额给别人吧。",
+          "ja": "明日の予約のままでお願いします。今日は子どもたちが水泳の練習なので、ほかの方に譲ってください。"
+        }
+      }
+    },
+    {
+      "number": 267,
+      "title": {
+        "en": "Which details go on the form?",
+        "zh-CN": "表格上填谁的信息",
+        "ja": "申込書には誰の情報？"
+      },
+      "words": [
+        {
+          "en": "child",
+          "zh-CN": "孩子",
+          "ja": "子ども"
+        },
+        {
+          "en": "contact",
+          "zh-CN": "联系人",
+          "ja": "連絡先"
+        }
+      ],
+      "phrase": {
+        "en": "in this box",
+        "zh-CN": "在这个框里",
+        "ja": "この欄に"
+      },
+      "dialogue": [
+        {
+          "en": "Do you need help with the form?",
+          "zh-CN": "需要帮忙填表吗？",
+          "ja": "記入をお手伝いしましょうか。"
+        },
+        {
+          "en": "Thanks. Does the child's name go in this box?",
+          "zh-CN": "谢谢。这个框里填孩子的名字吗？",
+          "ja": "ありがとうございます。この欄は子どもの名前ですか。"
+        },
+        {
+          "en": "Yes. The next box is for the adult coming along.",
+          "zh-CN": "对。下一栏是陪同的大人。",
+          "ja": "はい。次の欄は付き添いの大人です。"
+        },
+        {
+          "en": "I'll be there. Should I put my number under contact?",
+          "zh-CN": "我会到场。联系人那里留我的号码吗？",
+          "ja": "私が付き添います。連絡先に私の番号を書きますか。"
+        },
+        {
+          "en": "Please do. That's the number we'll use on the day.",
+          "zh-CN": "对，活动当天我们会打这个号码。",
+          "ja": "はい。当日はその番号にかけます。"
+        },
+        {
+          "en": "And do I need a second form for her cousin?",
+          "zh-CN": "她表姐要另填一张吗？",
+          "ja": "いとこの分はもう一枚必要ですか。"
+        },
+        {
+          "en": "Yes, one form per child. I have a spare.",
+          "zh-CN": "对，一个孩子一张。我有张空白的。",
+          "ja": "はい、子ども一人につき一枚です。予備があります。"
+        },
+        {
+          "en": "Thank you. I'll fill that one out here too.",
+          "zh-CN": "谢谢。我把那张也在这儿填好。",
+          "ja": "ありがとうございます。もう一枚もここで書きますね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "You wrote your sister's name here. Who should we call if the class ends early?",
+          "zh-CN": "这里写的是你姐姐的名字。提前下课我们该联系谁？",
+          "ja": "ここにはお姉さんの名前があります。早く終わったら誰に連絡しますか。"
+        },
+        "cue": {
+          "en": "Explain that your sister booked but you are collecting the children and give the correct contact.",
+          "zh-CN": "说明是姐姐报名、你来接孩子，请对方用你的联系方式。",
+          "ja": "予約は姉、迎えは自分だと説明し、自分の連絡先を案内しましょう。"
+        },
+        "model": {
+          "en": "My sister made the booking, but I'm collecting the children. Please call me on the number in the second box.",
+          "zh-CN": "我姐姐报的名，但由我接孩子。请打第二栏里我的号码。",
+          "ja": "申し込んだのは姉ですが、私が迎えに来ます。二つ目の欄の番号に電話してください。"
+        }
+      }
+    },
+    {
+      "number": 268,
+      "title": {
+        "en": "A story in two languages",
+        "zh-CN": "用两种语言讲故事",
+        "ja": "二つの言葉で読み聞かせ"
+      },
+      "words": [
+        {
+          "en": "read",
+          "zh-CN": "朗读",
+          "ja": "読む"
+        },
+        {
+          "en": "page",
+          "zh-CN": "页",
+          "ja": "ページ"
+        }
+      ],
+      "phrase": {
+        "en": "every other page",
+        "zh-CN": "每隔一页",
+        "ja": "一ページおきに"
+      },
+      "dialogue": [
+        {
+          "en": "Would you read a story with me on Sunday?",
+          "zh-CN": "周日你愿意和我一起读故事吗？",
+          "ja": "日曜日に一緒にお話を読んでくれますか。"
+        },
+        {
+          "en": "Yes. Do you want me to read every other page?",
+          "zh-CN": "可以。要我隔一页读一页吗？",
+          "ja": "はい。一ページおきに読みますか。"
+        },
+        {
+          "en": "Could you do the English and I'll do the Chinese?",
+          "zh-CN": "你读英语，我读中文好吗？",
+          "ja": "英語をお願いして、私が中国語を読むのはどうですか。"
+        },
+        {
+          "en": "Of course. Let's pause after each short section.",
+          "zh-CN": "当然。每读完一小段停一下吧。",
+          "ja": "もちろん。短いまとまりごとに一度止まりましょう。"
+        },
+        {
+          "en": "The little ones might lose interest if we read it twice.",
+          "zh-CN": "读两遍，小孩子可能会走神。",
+          "ja": "二度読むと小さい子が飽きるかもしれません。"
+        },
+        {
+          "en": "We could ask them to point to something in the picture.",
+          "zh-CN": "可以请他们指出图里的东西。",
+          "ja": "絵の中のものを指さしてもらえますよ。"
+        },
+        {
+          "en": "For the first page, how about the red boat?",
+          "zh-CN": "第一页就找红船怎么样？",
+          "ja": "最初のページは赤い舟にしますか。"
+        },
+        {
+          "en": "Perfect. I'll ask where the boat is before you read.",
+          "zh-CN": "很好。你读之前，我先问船在哪儿。",
+          "ja": "いいですね。あなたが読む前に舟の場所を聞きます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We have ten minutes for two readers and a room full of six-year-olds. How shall we do this?",
+          "zh-CN": "两个朗读人，一屋子六岁孩子，只有十分钟。怎么安排？",
+          "ja": "読み手二人と六歳の子たちで十分間です。どう進めましょうか。"
+        },
+        "cue": {
+          "en": "Offer to read the short bits and suggest a question children can answer by pointing.",
+          "zh-CN": "主动读短段，再设计一个孩子能用手指回答的问题。",
+          "ja": "短い部分を読むと申し出て、指さしで答えられる質問を提案しましょう。"
+        },
+        "model": {
+          "en": "I'll read the short parts. After each one, could you ask the children to point to the animal they heard about?",
+          "zh-CN": "我读短段。每段之后，你能请孩子指出刚听到的动物吗？",
+          "ja": "短い部分を読みます。各場面のあと、出てきた動物を指さすように聞いてもらえますか。"
+        }
+      }
+    },
+    {
+      "number": 269,
+      "title": {
+        "en": "A child who prefers to watch",
+        "zh-CN": "想先旁听的孩子",
+        "ja": "まず見ていたい子"
+      },
+      "words": [
+        {
+          "en": "quiet",
+          "zh-CN": "安静的",
+          "ja": "静かな"
+        },
+        {
+          "en": "choose",
+          "zh-CN": "选择",
+          "ja": "選ぶ"
+        }
+      ],
+      "phrase": {
+        "en": "join in when",
+        "zh-CN": "等到……时再参加",
+        "ja": "～したら参加する"
+      },
+      "dialogue": [
+        {
+          "en": "Your niece is sitting by the door. Is she all right?",
+          "zh-CN": "你外甥女坐在门边。她还好吗？",
+          "ja": "めいごさんが扉のそばにいます。大丈夫ですか。"
+        },
+        {
+          "en": "She's fine. She likes a quiet spot at first.",
+          "zh-CN": "没事，她刚来时喜欢坐在安静的地方。",
+          "ja": "大丈夫です。最初は静かな所が好きなんです。"
+        },
+        {
+          "en": "Should I bring her to the front with the others?",
+          "zh-CN": "要把她带到前面和大家一起吗？",
+          "ja": "みんなのいる前の席に連れてきましょうか。"
+        },
+        {
+          "en": "She can join in when she's ready. I'll stay here.",
+          "zh-CN": "她准备好了再参加就行。我陪她在这儿。",
+          "ja": "本人がその気になったら参加できます。私がそばにいます。"
+        },
+        {
+          "en": "Would she like to choose a picture card?",
+          "zh-CN": "她想选一张图卡吗？",
+          "ja": "絵カードを一枚選んでもらいましょうか。"
+        },
+        {
+          "en": "I'll ask her. Can she hold it up without speaking?",
+          "zh-CN": "我问问她。她可以只举卡片不说话吗？",
+          "ja": "聞いてみます。声を出さずにカードを上げるだけでもいいですか。"
+        },
+        {
+          "en": "Absolutely. That would help us tell the story.",
+          "zh-CN": "当然，那也能帮助我们讲故事。",
+          "ja": "もちろんです。お話を進める助けになります。"
+        },
+        {
+          "en": "She'd like the blue fish. I'll show her when to lift it.",
+          "zh-CN": "她想拿蓝鱼。我会提醒她什么时候举起来。",
+          "ja": "青い魚がいいそうです。上げる時を教えます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Your son doesn't want to read aloud. Shall I ask him again in front of everyone?",
+          "zh-CN": "你儿子不想朗读。要我当着大家再问他一次吗？",
+          "ja": "息子さんが音読をしたくないそうです。みんなの前でもう一度聞きますか。"
+        },
+        "cue": {
+          "en": "Decline gently, give him time and suggest a role without speaking.",
+          "zh-CN": "委婉谢绝，给孩子时间，提议一个不需要开口的角色。",
+          "ja": "丁寧に断り、時間をあげて、声を出さない役を提案しましょう。"
+        },
+        "model": {
+          "en": "Let's give him a little time. Could he turn the pages for you today? He might like that.",
+          "zh-CN": "让他缓一缓吧。今天让他帮你翻页好吗？他可能会喜欢。",
+          "ja": "少し時間をあげましょう。今日はページをめくる役でもいいですか。それなら喜ぶかもしれません。"
+        }
+      }
+    },
+    {
+      "number": 270,
+      "title": {
+        "en": "Tell the parents how it went",
+        "zh-CN": "和家长说说活动情况",
+        "ja": "保護者に様子を伝える"
+      },
+      "words": [
+        {
+          "en": "smile",
+          "zh-CN": "微笑",
+          "ja": "笑顔"
+        },
+        {
+          "en": "proud",
+          "zh-CN": "自豪的",
+          "ja": "誇らしい"
+        }
+      ],
+      "phrase": {
+        "en": "by the end",
+        "zh-CN": "到结束时",
+        "ja": "終わる頃には"
+      },
+      "dialogue": [
+        {
+          "en": "How did the girls get on at the reading day?",
+          "zh-CN": "两个孩子在阅读日表现怎么样？",
+          "ja": "二人は読書会でどうでしたか。"
+        },
+        {
+          "en": "They were quiet at first, but both joined in by the end.",
+          "zh-CN": "开始时很安静，结束前都参与进来了。",
+          "ja": "最初は静かでしたが、最後には二人とも参加しました。"
+        },
+        {
+          "en": "Did the younger one read anything?",
+          "zh-CN": "小的那个读了吗？",
+          "ja": "下の子も何か読みましたか。"
+        },
+        {
+          "en": "Just one word. You should have seen her smile.",
+          "zh-CN": "就一个词。你真该看看她笑得多开心。",
+          "ja": "一語だけです。あの笑顔を見せたかったです。"
+        },
+        {
+          "en": "She practised that word all week.",
+          "zh-CN": "那个词她练了整整一周。",
+          "ja": "その言葉を一週間ずっと練習していました。"
+        },
+        {
+          "en": "She looked so proud. Her cousin turned the pages for us.",
+          "zh-CN": "她看起来可自豪了。她表姐帮我们翻页。",
+          "ja": "とても誇らしげでした。いとこはページをめくってくれました。"
+        },
+        {
+          "en": "Would they like to come again next month?",
+          "zh-CN": "下个月她们还想来吗？",
+          "ja": "来月もまた来たいでしょうか。"
+        },
+        {
+          "en": "They asked on the way home. I'll send you the dates tonight.",
+          "zh-CN": "回家路上她们就问了。我今晚把日期发给你。",
+          "ja": "帰り道でもう聞かれました。今夜日程を送りますね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Was my daughter comfortable at her first music group? What could we try next time?",
+          "zh-CN": "女儿第一次参加音乐小组还自在吗？下次可以试什么？",
+          "ja": "娘は初めての音楽の会を楽しめましたか。次は何を試せそうですか。"
+        },
+        "cue": {
+          "en": "Describe one change you noticed and suggest a small new role.",
+          "zh-CN": "说出一个观察到的变化，建议下次试一个小角色。",
+          "ja": "気づいた変化を一つ伝え、次の小さな役割を提案しましょう。"
+        },
+        "model": {
+          "en": "She listened at first and clapped by the end. Next time she could help us choose the first song.",
+          "zh-CN": "她开始只听，到最后就跟着拍手了。下回可以请她帮忙选第一首歌。",
+          "ja": "最初は聞くだけでしたが、最後には手をたたいていました。次は一曲目を選んでもらえそうです。"
+        }
+      }
+    }
+  ]
+}

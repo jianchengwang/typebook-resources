@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-20-everyday-english",
+  "revision": "2026-12-21-life-courses",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -12,8 +12,8 @@
     },
     "books": {
       "path": "catalogs/books.json",
-      "bytes": 2921710,
-      "sha256": "58e07ec5df7c5221da87a3040b5fad700740aa441f1d74c21864a96b5352bb07"
+      "bytes": 3703948,
+      "sha256": "e3e030dc4a94eb97e52f837894d28389a38bf91d38dad4ca652f2635e7d1377d"
     },
     "collections": {
       "path": "catalogs/collections.json",
@@ -22,8 +22,8 @@
     },
     "dictionaries": {
       "path": "catalogs/dictionaries.json",
-      "bytes": 51706,
-      "sha256": "c3628ad0e7a500b72fa8272e1f565a4be76b8b1d12b9be545169e55fe07e3c33"
+      "bytes": 53131,
+      "sha256": "a389d0eb7b14b36fd020c252b2168c659757298d6fcceee867577abcb582747e"
     },
     "live2d": {
       "path": "catalogs/live2d.json",
@@ -38,19 +38,19 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 424,
-      "sha256": "dd429c57d47c1436c1b9c524ad4951672defe6c423fd053d6c0169af00b71bd3"
+      "sha256": "e4079cc4386c57f957a737dd8c1097a75760ed44fd5567c81fe9646cd4b22336"
     },
     "courses": {
       "path": "catalogs/courses.json",
-      "bytes": 146707,
-      "sha256": "f1ca72a0793cc3b9aa4a3cd4d7ac05cbaf4330380406128b24219389ff383ccf"
+      "bytes": 525739,
+      "sha256": "9bcdfd2287f012e17cfcc5a32f4f56e937eae59b34cffc4147a85fd1f8f3e218"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 203375,
-      "sha256": "febf7554e35e1dd62baa59c202ce893dfa1b1fdf7b07c88aea6f0c75b8c3ea51"
+      "bytes": 240372,
+      "sha256": "3eea70bc102e0f9c7fa653cb142d0b8e36e26d9eab15bfb0a4f6e51ae569fbe3"
     }
   },
   "counts": {
@@ -58,20 +58,20 @@
     "demo_articles": 3,
     "additional_starter_articles": 3,
     "books": 117,
-    "chapters": 2561,
+    "chapters": 3167,
     "dictionaries": 49,
-    "dictionary_entries": 82037,
+    "dictionary_entries": 85295,
     "prompts": 21,
     "live2d_models": 8,
     "live2d_files": 158,
     "cloudflare_objects_verified": 218,
     "archived_standalone_books": 100,
     "archived_standalone_chapters": 100,
-    "stored_chapter_payloads": 2597,
+    "stored_chapter_payloads": 3203,
     "courses": 22,
-    "speaking_lessons": 252
+    "speaking_lessons": 288
   },
-  "total_bytes": 362890754,
+  "total_bytes": 368717488,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -86,12 +86,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 281624,
-    "sha256": "33eae1c9f4973dd0a6751d4daa5353f2b573fadad559fe0c01a3cbaa98b133e5"
+    "bytes": 317992,
+    "sha256": "1400905f34ba04d0b45a89f1797d14526544410029e6f89efed9d62fee7270d8"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 784578,
-    "sha256": "5241ea1e122316b83f232a146f452842fa2b7940e1eed52f9966406cd9f64747"
+    "bytes": 911818,
+    "sha256": "039bd77a8c10344636f4cea9fae60862c187ef9354f457a5ab0b71ee435a39ba"
   }
 }

@@ -562,7 +562,7 @@
   {
     "id": "dict:830000",
     "legacy_id": 830000,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -580,14 +580,15 @@
       "ja": "はじめての英語物語集・語句と例文"
     },
     "difficulty": "easy",
-    "description": "18 lessons from First Readers. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from First Readers. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "18 lessons from First Readers. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《少儿英语分级故事合集》的 18 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『はじめての英語物語集』に沿った全18課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from First Readers. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《少儿英语分级故事合集》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『はじめての英語物語集』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "children"
       ],
@@ -601,17 +602,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830000"
     },
-    "word_count": 54,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/first-readers.json",
-      "sha256": "68f86245d624a1e097c6eec8c08355eab72a46468f90921982d1dc6c19c4dbc2",
-      "bytes": 20179
+      "sha256": "248a30776b6c2806bc862ed5565d934cfbf9167bbf6c2f009a19bcd0ff77f41d",
+      "bytes": 53538
     }
   },
   {
     "id": "dict:830001",
     "legacy_id": 830001,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -629,14 +630,15 @@
       "ja": "ポケット動物園・語句と例文"
     },
     "difficulty": "easy",
-    "description": "12 lessons from The Pocket Zoo. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from The Pocket Zoo. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from The Pocket Zoo. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《口袋动物园》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『ポケット動物園』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from The Pocket Zoo. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《口袋动物园》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『ポケット動物園』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "children"
       ],
@@ -650,17 +652,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830001"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/pocket-zoo.json",
-      "sha256": "ad406aa81f342b38675e4d96fd71b2142eaa716c1e9b9ac0233cc5cedc96ef6d",
-      "bytes": 13668
+      "sha256": "cc083bbacf12f0ce1943492402f78962e32f086239dbf827076519e6171ce75a",
+      "bytes": 54448
     }
   },
   {
     "id": "dict:830002",
     "legacy_id": 830002,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -678,14 +680,15 @@
       "ja": "キットの家の毎日・語句と例文"
     },
     "difficulty": "easy",
-    "description": "12 lessons from At Home with Kit. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from At Home with Kit. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from At Home with Kit. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《小奇家的日常》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『キットの家の毎日』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from At Home with Kit. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《小奇家的日常》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『キットの家の毎日』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "children"
       ],
@@ -701,17 +704,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830002"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/number-seven.json",
-      "sha256": "efc8655851d71b3c998d40c8ae3895bb8c6a6971f397f668240a3f1e0ea559f3",
-      "bytes": 13533
+      "sha256": "2b8b89b4ee2728982e615e36522d7d87854cc6da7df0d1e103503af36446cdc6",
+      "bytes": 53335
     }
   },
   {
     "id": "dict:830003",
     "legacy_id": 830003,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -729,14 +732,15 @@
       "ja": "9番教室の仲間たち・語句と例文"
     },
     "difficulty": "easy",
-    "description": "12 lessons from Room Nine. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from Room Nine. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from Room Nine. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《九号教室的故事》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『9番教室の仲間たち』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from Room Nine. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《九号教室的故事》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『9番教室の仲間たち』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "children"
       ],
@@ -752,17 +756,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830003"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/room-nine.json",
-      "sha256": "aea148fc59cfd171b63028c7ca910e90e15f2ad9e33cbe4365aaa845bf296bd5",
-      "bytes": 13490
+      "sha256": "9a0ab09b46527a9d958651be37f2e4905c72e715c08ac8f6925718a8fb9882d5",
+      "bytes": 54351
     }
   },
   {
     "id": "dict:830004",
     "legacy_id": 830004,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -780,14 +784,15 @@
       "ja": "真夜中の路面電車・語句と例文"
     },
     "difficulty": "medium",
-    "description": "12 lessons from The Midnight Tram. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from The Midnight Tram. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from The Midnight Tram. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《午夜电车历险记》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『真夜中の路面電車』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from The Midnight Tram. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《午夜电车历险记》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『真夜中の路面電車』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "children",
         "teens"
@@ -804,17 +809,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830004"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/midnight-tram.json",
-      "sha256": "06f75efe61832e226b9f869a0c037e988b8bedaf74631da3a01843da6e820131",
-      "bytes": 14065
+      "sha256": "ed9dc46c72e5cd1ad8b9a23c0ad947a04b590922b9aa4d22585a92fc80a66404",
+      "bytes": 54900
     }
   },
   {
     "id": "dict:830005",
     "legacy_id": 830005,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -832,14 +837,15 @@
       "ja": "六時の謎の電波・語句と例文"
     },
     "difficulty": "medium",
-    "description": "12 lessons from The Signal at Six. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from The Signal at Six. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from The Signal at Six. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《六点钟的神秘信号》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『六時の謎の電波』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from The Signal at Six. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《六点钟的神秘信号》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『六時の謎の電波』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "teens"
       ],
@@ -854,17 +860,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830005"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/signal-at-six.json",
-      "sha256": "ac091e7606b65aa8de0f95228b6fda53dd26846033b4360ac88e60896f00303e",
-      "bytes": 13151
+      "sha256": "b2a87d60462868564cbc5053fac77e3d82448bca54dd706bbd0f984f549939dd",
+      "bytes": 56452
     }
   },
   {
     "id": "dict:830006",
     "legacy_id": 830006,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -882,14 +888,15 @@
       "ja": "学校新聞編集部・語句と例文"
     },
     "difficulty": "medium",
-    "description": "12 lessons from The School Paper. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from The School Paper. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from The School Paper. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《校园报编辑部》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『学校新聞編集部』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from The School Paper. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《校园报编辑部》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『学校新聞編集部』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "teens"
       ],
@@ -905,17 +912,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830006"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/school-paper.json",
-      "sha256": "7c2e9fb5b8056c390b898384eab6375f5e5b1500a09ce918d8ae4f17116c5ff2",
-      "bytes": 13647
+      "sha256": "1857e78f38e983c4acfff6209b305ae18b3a826f14e952ad894ff505365b9a8e",
+      "bytes": 58303
     }
   },
   {
     "id": "dict:830007",
     "legacy_id": 830007,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -933,14 +940,15 @@
       "ja": "ちょっと話せる？・語句と例文"
     },
     "difficulty": "easy",
-    "description": "12 lessons from Can We Talk?. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from Can We Talk?. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from Can We Talk?. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《朋友之间怎么说》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『ちょっと話せる？』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from Can We Talk?. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《朋友之间怎么说》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『ちょっと話せる？』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "teens"
       ],
@@ -957,17 +965,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830007"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/can-we-talk.json",
-      "sha256": "e2bc81a589f048c2f462b09fcf371b4d218ced9e955712b2b8f20c6038e092ea",
-      "bytes": 13325
+      "sha256": "48b25c10f92216db69468b06566aeffcb431c79037f11f6fb4d69f4df483cf86",
+      "bytes": 55586
     }
   },
   {
     "id": "dict:830008",
     "legacy_id": 830008,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -985,14 +993,15 @@
       "ja": "日記からスピーチまで・語句と例文"
     },
     "difficulty": "medium",
-    "description": "12 lessons from Write It Your Way. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from Write It Your Way. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from Write It Your Way. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《从日记到演讲稿》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『日記からスピーチまで』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from Write It Your Way. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《从日记到演讲稿》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『日記からスピーチまで』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "teens"
       ],
@@ -1007,17 +1016,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830008"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/write-your-way.json",
-      "sha256": "c0b5759ef6d0833f510bb258bd6d9353cf42ead2e9cfe90bef4602b44f4a966e",
-      "bytes": 14120
+      "sha256": "1fcb0298f41a9e672cd2a8be34617701d5e264cb1f52a21e4edc45fd1e5849c1",
+      "bytes": 58769
     }
   },
   {
     "id": "dict:830009",
     "legacy_id": 830009,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1035,14 +1044,15 @@
       "ja": "大学最初の学期・語句と例文"
     },
     "difficulty": "medium",
-    "description": "12 lessons from First Term. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from First Term. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from First Term. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《大学第一学期》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『大学最初の学期』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from First Term. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《大学第一学期》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『大学最初の学期』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "college"
       ],
@@ -1059,17 +1069,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830009"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/first-term.json",
-      "sha256": "0d0c8e26daa3723b3ad14c1c3937246105e8bb36e3fda8a11335ddbf6f772f3c",
-      "bytes": 13774
+      "sha256": "78afcba08038163ce1130c1260af8e9a8b0db20410eb1db65b7456755d33d33d",
+      "bytes": 58235
     }
   },
   {
     "id": "dict:830010",
     "legacy_id": 830010,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1087,14 +1097,15 @@
       "ja": "大学の英語ライティング・語句と例文"
     },
     "difficulty": "hard",
-    "description": "12 lessons from The Writing Lab. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from The Writing Lab. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from The Writing Lab. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《大学英语写作工坊》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『大学の英語ライティング』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from The Writing Lab. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《大学英语写作工坊》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『大学の英語ライティング』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "college",
         "adults"
@@ -1111,17 +1122,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830010"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/writing-lab.json",
-      "sha256": "63090f05184ff77099afacf976304cfefc85c795db62ec24f73333ec80937bc8",
-      "bytes": 14120
+      "sha256": "385eef1be1b588435ff3c328b213e7aaaa669b9689d90d40166a091c2e064471",
+      "bytes": 64127
     }
   },
   {
     "id": "dict:830011",
     "legacy_id": 830011,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1139,14 +1150,15 @@
       "ja": "初めてのインターン・語句と例文"
     },
     "difficulty": "medium",
-    "description": "12 lessons from My First Internship. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from My First Internship. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from My First Internship. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《从面试到实习》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『初めてのインターン』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from My First Internship. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《从面试到实习》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『初めてのインターン』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "college",
         "adults"
@@ -1164,17 +1176,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830011"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/first-internship.json",
-      "sha256": "2aae879e56f468a09aaf76ab8fb75c87d5427f5ed781e59e6cbd5ae3266f29eb",
-      "bytes": 13639
+      "sha256": "16cd0870ce3bb679d1c3d70720add7eac19bd8b7ed481c8557795fbaba3dd2a3",
+      "bytes": 60063
     }
   },
   {
     "id": "dict:830012",
     "legacy_id": 830012,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1192,14 +1204,15 @@
       "ja": "留学と旅の英語・語句と例文"
     },
     "difficulty": "medium",
-    "description": "12 lessons from On Exchange. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from On Exchange. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from On Exchange. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《交换生的旅行英语》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『留学と旅の英語』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from On Exchange. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《交换生的旅行英语》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『留学と旅の英語』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "college",
         "adults"
@@ -1218,17 +1231,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830012"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/on-exchange.json",
-      "sha256": "42685d91a50347fc07e5de4a0e6cb00955fd6d2d109a26436aae1413d922de58",
-      "bytes": 13900
+      "sha256": "c3382029e6bb34a81056c147d92b76852d8aeb8847f4055170b73b5f0fcdc714",
+      "bytes": 60040
     }
   },
   {
     "id": "dict:830013",
     "legacy_id": 830013,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1246,14 +1259,15 @@
       "ja": "暮らしの英会話・語句と例文"
     },
     "difficulty": "easy",
-    "description": "12 lessons from Everyday English. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from Everyday English. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from Everyday English. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《日常交流英语》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『暮らしの英会話』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from Everyday English. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《日常交流英语》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『暮らしの英会話』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "adults",
         "college",
@@ -1272,17 +1286,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830013"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/everyday-english.json",
-      "sha256": "3f6f1b029e198dc5a46bc68c0741615e1d50e8c6c9fe24649a1efc5aa283784e",
-      "bytes": 13411
+      "sha256": "11af3554604ab16a9cb81943fec9229334ff8a4d4b539161b151fc96114ed06b",
+      "bytes": 54726
     }
   },
   {
     "id": "dict:830014",
     "legacy_id": 830014,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1300,14 +1314,15 @@
       "ja": "同じ屋根の下で・語句と例文"
     },
     "difficulty": "medium",
-    "description": "12 lessons from The People Upstairs. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from The People Upstairs. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from The People Upstairs. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《楼上楼下的家庭故事》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『同じ屋根の下で』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from The People Upstairs. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《楼上楼下的家庭故事》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『同じ屋根の下で』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "adults"
       ],
@@ -1323,17 +1338,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830014"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/people-upstairs.json",
-      "sha256": "3d434f863e215208828efc2e02ad3c3a8032dd220fe8775064638de3a409ad0a",
-      "bytes": 13448
+      "sha256": "056819924c8fb84690921cf2ebf6030b4adc3402dd59e8f687645725b3ec056d",
+      "bytes": 56828
     }
   },
   {
     "id": "dict:830015",
     "legacy_id": 830015,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1351,14 +1366,15 @@
       "ja": "会議とチームの英語・語句と例文"
     },
     "difficulty": "medium",
-    "description": "12 lessons from In the Meeting Room. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from In the Meeting Room. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from In the Meeting Room. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《职场会议与协作》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『会議とチームの英語』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from In the Meeting Room. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《职场会议与协作》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『会議とチームの英語』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "adults",
         "college"
@@ -1375,17 +1391,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830015"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/meeting-room.json",
-      "sha256": "f2c255480c99ee806f1e212853340d2f2b6ed5094996a2f8fe339ba521ffa144",
-      "bytes": 14093
+      "sha256": "74760f67e79ee56eed5d1897b871cb72fd25595bc7b9da25fd1a2fec738f4b54",
+      "bytes": 58965
     }
   },
   {
     "id": "dict:830016",
     "legacy_id": 830016,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1403,14 +1419,15 @@
       "ja": "仕事のメールと実用文・語句と例文"
     },
     "difficulty": "hard",
-    "description": "12 lessons from The Working Inbox. Practice a word, a phrase and a complete sentence in each lesson.",
+    "description": "48 lessons from The Working Inbox. Practice a word, a phrase and a complete sentence in each lesson.",
     "description_i18n": {
-      "en": "12 lessons from The Working Inbox. Practice a word, a phrase and a complete sentence in each lesson.",
-      "zh-CN": "配合《职场邮件与实用写作》的 12 课练习。每课从单词、词块练到原文短句。",
-      "ja": "『仕事のメールと実用文』に沿った全12課。単語、フレーズ、本文の一文を順に練習します。"
+      "en": "48 lessons from The Working Inbox. Practice a word, a phrase and a complete sentence in each lesson.",
+      "zh-CN": "配合《职场邮件与实用写作》的 48 课练习。每课从单词、词块练到原文短句。",
+      "ja": "『仕事のメールと実用文』に沿った全48課。単語、フレーズ、本文の一文を順に練習します。"
     },
     "practice": {
       "series": true,
+      "lesson_count": 48,
       "audiences": [
         "adults",
         "college"
@@ -1427,17 +1444,17 @@
       "not_cefr_tested": true,
       "paired_id": "book:830016"
     },
-    "word_count": 36,
+    "word_count": 144,
     "body": {
       "path": "dictionaries/learning-series/working-inbox.json",
-      "sha256": "c6dbbd01bb03c2728b73d439a6a0e4859a07ab90b76e18ac1e1f5ac08eed392f",
-      "bytes": 14577
+      "sha256": "12fb482a8b33490dffa0a47cf0103deb596674062bc64df880ba26c6b6c0b6b3",
+      "bytes": 62391
     }
   },
   {
     "id": "dict:840000",
     "legacy_id": 840000,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1455,13 +1472,13 @@
       "ja": "はじめての会話・家と教室"
     },
     "difficulty": "easy",
-    "description": "Ask to join a game, share supplies, talk about feelings and tell someone what happened.",
+    "description": "From breakfast to the playground, a night market and a school garden, practise short exchanges that grow into plans, explanations and stories.",
     "description_i18n": {
-      "en": "Ask to join a game, share supplies, talk about feelings and tell someone what happened.",
-      "zh-CN": "从打招呼、借彩笔开始，练习加入游戏、表达感受和讲一件小事。",
-      "ja": "あいさつや色鉛筆の貸し借りから、遊びに誘うこと、気持ちを伝えること、出来事を話すことまで。"
+      "en": "From breakfast to the playground, a night market and a school garden, practise short exchanges that grow into plans, explanations and stories.",
+      "zh-CN": "从起床、吃早饭到上学、坐车、逛夜市、带人参观菜园。先接住一句话，再学会追问、表达感受和讲清计划。",
+      "ja": "朝の支度や学校、バス、夜市、畑の案内まで。短い受け答えから、気持ちの伝え方や予定の相談へ進みます。"
     },
-    "word_count": 72,
+    "word_count": 432,
     "practice": {
       "dialogue": true,
       "audiences": [
@@ -1474,19 +1491,19 @@
         "daily"
       ],
       "difficulty": "beginner",
-      "lesson_count": 12,
+      "lesson_count": 72,
       "not_cefr_tested": true
     },
     "body": {
       "path": "dictionaries/dialogues/little-chats.json",
-      "sha256": "119137641d36ca78bf4f7973a00160d9521c14842e8a8d7f6978bbb5c19e628e",
-      "bytes": 28258
+      "sha256": "1629f4e8e637d551cf6ea285929233d1be3f8f611f2aa64bd2559b4be293d419",
+      "bytes": 180897
     }
   },
   {
     "id": "dict:840001",
     "legacy_id": 840001,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1504,13 +1521,13 @@
       "ja": "放課後の会話・友だちと部活"
     },
     "difficulty": "medium",
-    "description": "Make plans, ask for help with a project and sort out a misunderstanding with a friend.",
+    "description": "Join drama club, find a comic sale, run a relay and manage a game night. Then make a short film with a class in Penang and host a school book swap.",
     "description_i18n": {
-      "en": "Make plans, ask for help with a project and sort out a misunderstanding with a friend.",
-      "zh-CN": "约朋友、做小组作业、排练演出，再试着解释误会、提出不同意见。",
-      "ja": "友だちとの約束、共同課題、発表の練習、誤解の解き方や意見の伝え方を学びます。"
+      "en": "Join drama club, find a comic sale, run a relay and manage a game night. Then make a short film with a class in Penang and host a school book swap.",
+      "zh-CN": "进戏剧社、逛漫画特卖会、练接力、约朋友打游戏，再跟槟城伙伴班互拍短片，在学校办一场换书活动。",
+      "ja": "演劇部に入り、マンガを探し、リレーやゲームに挑戦。ペナンの交流クラスと動画を交換し、学校で本の交換会を開きます。"
     },
-    "word_count": 72,
+    "word_count": 432,
     "practice": {
       "dialogue": true,
       "audiences": [
@@ -1523,19 +1540,19 @@
         "writing"
       ],
       "difficulty": "intermediate",
-      "lesson_count": 12,
+      "lesson_count": 72,
       "not_cefr_tested": true
     },
     "body": {
       "path": "dictionaries/dialogues/after-class.json",
-      "sha256": "458265b8dde0fc3ad0162c7cc9b4278fbf78328fd70a5ce99fb1178882c7365a",
-      "bytes": 30107
+      "sha256": "6040675d713482b9f9d7e1866571fd15a2131444eac831ab4acaebceae64380b",
+      "bytes": 200945
     }
   },
   {
     "id": "dict:840002",
     "legacy_id": 840002,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1553,13 +1570,13 @@
       "ja": "キャンパス会話・履修から研究発表まで"
     },
     "difficulty": "medium",
-    "description": "Find your way around campus, compare sources, rehearse an argument and respond to questions.",
+    "description": "Practice conversations with roommates, musicians, exchange partners and radio editors. Take an evening bus study from its first question to a proposal for the campus committee.",
     "description_i18n": {
-      "en": "Find your way around campus, compare sources, rehearse an argument and respond to questions.",
-      "zh-CN": "从问路、选课和室友协商，逐步练到引用资料、论证观点和回答提问。",
-      "ja": "道案内や履修登録、ルームメイトとの相談から、資料の引用や研究発表の質疑応答まで。"
+      "en": "Practice conversations with roommates, musicians, exchange partners and radio editors. Take an evening bus study from its first question to a proposal for the campus committee.",
+      "zh-CN": "跟室友、乐队伙伴、交换生和校园电台编辑练习对话。从晚班车研究的第一个问题出发，一直练到向校方提出建议。",
+      "ja": "ルームメイト、バンド仲間、交流先の学生、学内ラジオの編集者と話す練習をします。夜のバスの調査は、最初の問いから大学への提案まで取り組みます。"
     },
-    "word_count": 72,
+    "word_count": 432,
     "practice": {
       "dialogue": true,
       "audiences": [
@@ -1572,19 +1589,19 @@
         "conversation"
       ],
       "difficulty": "intermediate",
-      "lesson_count": 12,
+      "lesson_count": 72,
       "not_cefr_tested": true
     },
     "body": {
       "path": "dictionaries/dialogues/campus-talk.json",
-      "sha256": "5aff7bbf3eeaf2ebc0e9fbaf95f708aaa12c8bf9d3f2ea9ca32fd73612f628b4",
-      "bytes": 31519
+      "sha256": "60a39a0b10edf5ff95dd82df4cdcca2ebae10ccd8f527e2265dea9f048a0433a",
+      "bytes": 211991
     }
   },
   {
     "id": "dict:840003",
     "legacy_id": 840003,
-    "revision": 1,
+    "revision": 2,
     "license_status": "typebook-original",
     "source": {
       "import_id": "typebook-learning-series-v1",
@@ -1602,13 +1619,13 @@
       "ja": "暮らしと仕事・相談と交渉"
     },
     "difficulty": "medium",
-    "description": "Handle errands, change a booking, agree on priorities, negotiate a deadline and follow up in writing.",
+    "description": "Practise two linked exchanges at a time. Compare prices, share family jobs, travel from Guangzhou to Penang, cover a shift and negotiate a first order at a food fair.",
     "description_i18n": {
-      "en": "Handle errands, change a booking, agree on priorities, negotiate a deadline and follow up in writing.",
-      "zh-CN": "从日常办事、改订行程，练到商定工作重点、协商交期和书面跟进。",
-      "ja": "日々の用事や予約の変更から、仕事の優先順位、納期の交渉、文書での確認まで。"
+      "en": "Practise two linked exchanges at a time. Compare prices, share family jobs, travel from Guangzhou to Penang, cover a shift and negotiate a first order at a food fair.",
+      "zh-CN": "每次练两轮相连的问答。从采购比价、分担家务、广州到槟城的出行，练到班次协调和美食节首单洽谈。",
+      "ja": "1回2往復の会話で、買い物の比較や家事の分担、広州からペナンへの旅、シフトの調整、食品フェアでの初取引を練習します。"
     },
-    "word_count": 72,
+    "word_count": 432,
     "practice": {
       "dialogue": true,
       "audiences": [
@@ -1623,13 +1640,13 @@
         "family"
       ],
       "difficulty": "intermediate",
-      "lesson_count": 12,
+      "lesson_count": 72,
       "not_cefr_tested": true
     },
     "body": {
       "path": "dictionaries/dialogues/lets-talk.json",
-      "sha256": "ed692df29bdf546ece7544944749586c26dcccc61648506db6450c2bca6e4362",
-      "bytes": 31499
+      "sha256": "f6c5998f65d80e88c0b08731d9e26c5e9fe2ab1148c12972bcadb2a22c6a9511",
+      "bytes": 210501
     }
   }
 ]

@@ -10,9 +10,9 @@ the application source remains in its existing repository.
 | --- | --- |
 | Demo anthology | 3 original articles |
 | Additional starter articles | 3 original articles retained in the official catalog |
-| Books | 117 entries, including 17 course books and 100 library books (96 English originals for young readers, 3 retained books and one 64-story anthology). 2,561 public reading sections. 100 standalone records retained for compatibility |
-| Dictionaries | 49 dictionaries, 82,037 entries including 630 words, chunks and sentences from the learning series and 288 exercises from 96 short dialogues |
-| Courses | 22 courses in a separate index, including 17 reading pairs, 4 dialogue collections and a 252-lesson adult speaking course |
+| Books | 117 entries, including 17 course books and 100 library books (96 English originals for young readers, 3 retained books and one 64-story anthology). 3,167 public reading sections. 100 standalone records retained for compatibility |
+| Dictionaries | 49 dictionaries, 85,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
+| Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Learning prompts | 3 preserved built-ins + 18 English learning, image and children's story tasks, including four practical conversation scenarios; titles and prompt bodies in English, Chinese and Japanese |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
@@ -38,13 +38,13 @@ bytes. Git attributes disable newline conversion for payload files.
 
 ## Courses
 
-The [course index](catalogs/courses.json) is discoverable via `manifest.catalogs.courses`. The adult course *Everyday English in Action* covers 7 stages of 36 lessons, with 1,008 learner turns and 252 new situations for independent replies. Each lesson highlights two common words and an expression from the conversation. See [the syllabus and vocabulary audit](docs/learning-series.md#everyday-english-in-action). Its payloads are separate from all book and dictionary entries. Existing courses share their original edition IDs and checksums.
+The [course index](catalogs/courses.json) is discoverable via `manifest.catalogs.courses`. The adult course *Everyday English in Action* covers 8 stages of 36 lessons, with 1,152 learner turns and 288 new situations for independent replies. Each lesson highlights two common words and an expression from the conversation. See [the syllabus and vocabulary audit](docs/learning-series.md#everyday-english-in-action). Its payloads are separate from all book and dictionary entries. Append-only updates keep published lesson IDs, original texts and unit checksums stable.
 
 ## Learning series
 
-[Seventeen paired books and dictionaries](docs/learning-series.md) offer suggested paths for children, teens, college students and adults. The 192 new chapters and 18 complete First Readers stories include 246 comprehension checks. Each chapter has a word, phrase and sentence for typing practice.
+[Seventeen paired books and dictionaries](docs/learning-series.md) offer suggested paths for children, teens, college students and adults. Each course contains 48 texts. The 816 readings include 912 comprehension checks. All reading and dialogue courses include stage goals and a total of 96 original challenges with example answers. Each chapter has a word, phrase and sentence for typing practice.
 
-[First Readers](docs/first-readers.md) is the first children's course. Its 18 stories each
+[First Readers](docs/first-readers.md) is the first children's course. Its 48 stories each
 have three comprehension checks and three typing exercises. The reading library lists
 the separate 64-story anthology and other general reading, with no duplicate course stories.
 

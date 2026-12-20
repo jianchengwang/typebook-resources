@@ -1,0 +1,514 @@
+{
+  "unit": 46,
+  "title": {
+    "en": "Solving problems over the phone",
+    "zh-CN": "打电话把事情办妥",
+    "ja": "電話で困り事を解決する"
+  },
+  "lessons": [
+    {
+      "number": 271,
+      "title": {
+        "en": "Calling back about a parcel",
+        "zh-CN": "回电问包裹",
+        "ja": "荷物について折り返す"
+      },
+      "words": [
+        {
+          "en": "call",
+          "zh-CN": "电话",
+          "ja": "電話"
+        },
+        {
+          "en": "work",
+          "zh-CN": "上班",
+          "ja": "仕事"
+        }
+      ],
+      "phrase": {
+        "en": "returning your call",
+        "zh-CN": "给您回电话",
+        "ja": "折り返し電話しています"
+      },
+      "dialogue": [
+        {
+          "en": "Hello, this is the shop by the south gate.",
+          "zh-CN": "您好，这里是南门旁的小店。",
+          "ja": "もしもし、南門のそばの店です。"
+        },
+        {
+          "en": "Hi, I'm returning your call about a parcel for Mei Lin.",
+          "zh-CN": "您好，我回电问一下林梅的包裹。",
+          "ja": "リン・メイ宛ての荷物の件で折り返しました。"
+        },
+        {
+          "en": "We have two people with that name today.",
+          "zh-CN": "今天有两位同名的。",
+          "ja": "今日は同じお名前の方が二人います。"
+        },
+        {
+          "en": "Mine should be a long box from Guangzhou.",
+          "zh-CN": "我的应该是广州寄来的长盒子。",
+          "ja": "私のは広州からの細長い箱だと思います。"
+        },
+        {
+          "en": "I see it. Could you collect it before six?",
+          "zh-CN": "找到了，您能六点前来拿吗？",
+          "ja": "ありました。六時までに取りに来られますか。"
+        },
+        {
+          "en": "I finish work at six. How late are you open?",
+          "zh-CN": "我六点才下班。你们开到几点？",
+          "ja": "六時に仕事が終わります。何時まで開いていますか。"
+        },
+        {
+          "en": "We close at half past six on Fridays.",
+          "zh-CN": "周五我们六点半关门。",
+          "ja": "金曜日は六時半までです。"
+        },
+        {
+          "en": "I'll come straight from work. I should get there by six twenty.",
+          "zh-CN": "我下班就来，应该六点二十前能到。",
+          "ja": "仕事から直接向かいます。六時二十分までには着けそうです。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "You called about a coat you left here. Can you describe it and say when you'll collect it?",
+          "zh-CN": "您打电话问落在店里的外套。能描述一下，告诉我什么时候来拿吗？",
+          "ja": "お忘れの上着の件ですね。特徴と取りに来る時間を教えてください。"
+        },
+        "cue": {
+          "en": "Describe a grey coat with a broken pocket and offer to collect it at lunch.",
+          "zh-CN": "描述一件口袋破了的灰外套，表示午休来拿。",
+          "ja": "ポケットが破れた灰色のコートと説明し、昼休みに受け取ると伝えましょう。"
+        },
+        "model": {
+          "en": "It's a long grey coat with a tear in the left pocket. Can I pick it up during my lunch break?",
+          "zh-CN": "是件灰色长外套，左口袋有个破洞。我午休来拿可以吗？",
+          "ja": "左のポケットが破れた灰色の長いコートです。昼休みに取りに行ってもいいですか。"
+        }
+      }
+    },
+    {
+      "number": 272,
+      "title": {
+        "en": "The screen keeps freezing",
+        "zh-CN": "屏幕老是卡住",
+        "ja": "何度も画面が止まる"
+      },
+      "words": [
+        {
+          "en": "screen",
+          "zh-CN": "屏幕",
+          "ja": "画面"
+        },
+        {
+          "en": "sound",
+          "zh-CN": "声音",
+          "ja": "音"
+        }
+      ],
+      "phrase": {
+        "en": "keeps freezing",
+        "zh-CN": "一直卡住",
+        "ja": "何度も固まる"
+      },
+      "dialogue": [
+        {
+          "en": "Are you watching the lesson on a phone or a computer?",
+          "zh-CN": "您用手机还是电脑看课？",
+          "ja": "授業はスマホとパソコンのどちらで見ていますか。"
+        },
+        {
+          "en": "On my phone. The screen keeps freezing every few minutes.",
+          "zh-CN": "手机。屏幕每隔几分钟就卡住。",
+          "ja": "スマホです。数分ごとに画面が止まります。"
+        },
+        {
+          "en": "Does the sound stop at the same time?",
+          "zh-CN": "声音也跟着停吗？",
+          "ja": "音も同時に止まりますか。"
+        },
+        {
+          "en": "No, I can hear the teacher even when the picture stops.",
+          "zh-CN": "没有，画面停了我还能听见老师说话。",
+          "ja": "いいえ、映像が止まっても先生の声は聞こえます。"
+        },
+        {
+          "en": "Does it happen with other videos too?",
+          "zh-CN": "看别的视频也这样吗？",
+          "ja": "ほかの動画でも同じですか。"
+        },
+        {
+          "en": "Only with the live lesson. Yesterday's recording played fine.",
+          "zh-CN": "只有直播课这样。昨天的回放正常。",
+          "ja": "生配信の授業だけです。昨日の録画は普通に見られました。"
+        },
+        {
+          "en": "We can send you a link to the recording in an hour.",
+          "zh-CN": "一小时后我们可以发回放链接。",
+          "ja": "一時間後に録画のリンクを送れます。"
+        },
+        {
+          "en": "Please do. Will I still be able to ask questions after class?",
+          "zh-CN": "麻烦发给我。课后我还能提问吗？",
+          "ja": "お願いします。授業後も質問はできますか。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Is it the picture or the sound that's giving you trouble on our video call?",
+          "zh-CN": "视频通话是画面还是声音有问题？",
+          "ja": "ビデオ通話で困っているのは映像ですか、音声ですか。"
+        },
+        "cue": {
+          "en": "Explain that the picture is clear but the sound cuts out. Suggest a phone call.",
+          "zh-CN": "说明画面清楚但声音断断续续，建议改打电话。",
+          "ja": "映像は鮮明ですが音が途切れると説明し、電話に切り替える提案をしましょう。"
+        },
+        "model": {
+          "en": "I can see you clearly, but the sound keeps cutting out. Could we finish this on the phone?",
+          "zh-CN": "我看得很清楚，但声音老断。我们能改打电话说完吗？",
+          "ja": "よく見えますが音が途切れます。続きは電話にしませんか。"
+        }
+      }
+    },
+    {
+      "number": 273,
+      "title": {
+        "en": "Checking a repair estimate",
+        "zh-CN": "问清修理报价",
+        "ja": "修理の見積もりを確認"
+      },
+      "words": [
+        {
+          "en": "repair",
+          "zh-CN": "修理",
+          "ja": "修理"
+        },
+        {
+          "en": "cost",
+          "zh-CN": "费用",
+          "ja": "費用"
+        }
+      ],
+      "phrase": {
+        "en": "does that cover",
+        "zh-CN": "这包括……吗",
+        "ja": "それに含まれますか"
+      },
+      "dialogue": [
+        {
+          "en": "We can repair the fan for eighty yuan.",
+          "zh-CN": "这台风扇八十块能修好。",
+          "ja": "扇風機の修理は八十元です。"
+        },
+        {
+          "en": "Does that cover the new part and the work?",
+          "zh-CN": "这包括新零件和工钱吗？",
+          "ja": "部品代と作業代が含まれますか。"
+        },
+        {
+          "en": "Yes, but there's a separate cost if we collect it.",
+          "zh-CN": "对，不过上门取件另收费。",
+          "ja": "はい。ただし引き取りは別料金です。"
+        },
+        {
+          "en": "How much would it cost to collect it from my flat?",
+          "zh-CN": "到我家取要收多少钱？",
+          "ja": "自宅まで引き取りに来てもらうといくらですか。"
+        },
+        {
+          "en": "Twenty yuan each way, including the trip back to you.",
+          "zh-CN": "单程二十，送回去那趟也收二十。",
+          "ja": "片道二十元で、お届けも同じ料金です。"
+        },
+        {
+          "en": "So it comes to a hundred and twenty with both trips?",
+          "zh-CN": "那来回加上修理一共一百二十，对吗？",
+          "ja": "では往復と修理で合計百二十元ですか。"
+        },
+        {
+          "en": "That's right. Do you want us to come today?",
+          "zh-CN": "对。今天来取吗？",
+          "ja": "はい。今日伺いましょうか。"
+        },
+        {
+          "en": "I'll bring it in myself tomorrow and save the forty.",
+          "zh-CN": "我明天自己拿过去，省下这四十。",
+          "ja": "明日自分で持ち込んで四十元節約します。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The repair is sixty and delivery is fifteen. Would you like us to go ahead?",
+          "zh-CN": "修理六十，送货十五。可以开始了吗？",
+          "ja": "修理が六十、配達が十五です。進めてもいいですか。"
+        },
+        "cue": {
+          "en": "Check the total, ask when it will be ready and agree if it's done by Friday.",
+          "zh-CN": "核对总价，问何时能好，周五前能完成就同意。",
+          "ja": "合計と仕上がりを確認し、金曜までにできるなら依頼しましょう。"
+        },
+        "model": {
+          "en": "That's seventy-five in total, right? When will it be ready? If it's done by Friday, please go ahead.",
+          "zh-CN": "合计七十五，对吗？什么时候能好？周五前能好就麻烦修吧。",
+          "ja": "合計七十五ですね。いつできますか。金曜までにできるならお願いします。"
+        }
+      }
+    },
+    {
+      "number": 274,
+      "title": {
+        "en": "A missed appointment window",
+        "zh-CN": "约好的师傅还没到",
+        "ja": "訪問予定の時間を過ぎたら"
+      },
+      "words": [
+        {
+          "en": "visit",
+          "zh-CN": "上门",
+          "ja": "訪問"
+        },
+        {
+          "en": "late",
+          "zh-CN": "迟到的",
+          "ja": "遅い"
+        }
+      ],
+      "phrase": {
+        "en": "was due at",
+        "zh-CN": "原定于……到",
+        "ja": "～時に来る予定だった"
+      },
+      "dialogue": [
+        {
+          "en": "Good afternoon. How can we help with your home visit?",
+          "zh-CN": "下午好，请问您预约的上门服务有什么问题？",
+          "ja": "こんにちは。訪問についてどうされましたか。"
+        },
+        {
+          "en": "The repair person was due at two. It's nearly three now.",
+          "zh-CN": "维修师傅原定两点到，现在快到三点了。",
+          "ja": "修理の方が二時の予定でしたが、もうすぐ三時です。"
+        },
+        {
+          "en": "I'm sorry they're late. Let me find the booking.",
+          "zh-CN": "抱歉迟到了，我查一下预约。",
+          "ja": "遅れてすみません。予約を調べます。"
+        },
+        {
+          "en": "It's under Lin, building seven, flat five.",
+          "zh-CN": "登记的姓林，七栋五号。",
+          "ja": "林の名義で、七号棟の五号室です。"
+        },
+        {
+          "en": "They're finishing another job nearby. Can you wait until four?",
+          "zh-CN": "师傅在附近收尾，您能等到四点吗？",
+          "ja": "近くの作業が終わるところです。四時まで待てますか。"
+        },
+        {
+          "en": "I need to leave at half past three to collect my niece.",
+          "zh-CN": "我三点半得出门接外甥女。",
+          "ja": "三時半にめいを迎えに出ます。"
+        },
+        {
+          "en": "Would first thing tomorrow suit you?",
+          "zh-CN": "明天一早您方便吗？",
+          "ja": "明日の朝一番はいかがですか。"
+        },
+        {
+          "en": "Yes, please make me the first visit and call before you come.",
+          "zh-CN": "可以，请把我排第一个，来之前打个电话。",
+          "ja": "はい、最初の訪問にして、来る前に電話をお願いします。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We're running forty minutes late with your sofa. Will anyone be home at noon?",
+          "zh-CN": "沙发配送要晚四十分钟，中午十二点家里有人吗？",
+          "ja": "ソファのお届けが四十分遅れます。正午はご在宅ですか。"
+        },
+        "cue": {
+          "en": "Say when you must leave and propose a later window the same day.",
+          "zh-CN": "说明几点必须离开，提议当天晚些时候送。",
+          "ja": "何時に出る必要があるか伝え、同じ日の遅い時間を提案しましょう。"
+        },
+        "model": {
+          "en": "I have to leave at eleven thirty. Can you deliver it between three and five this afternoon instead?",
+          "zh-CN": "我十一点半必须走。能改成今天下午三点到五点送吗？",
+          "ja": "十一時半に出ます。今日の午後三時から五時の間に変更できますか。"
+        }
+      }
+    },
+    {
+      "number": 275,
+      "title": {
+        "en": "The line went quiet",
+        "zh-CN": "电话那头没声音了",
+        "ja": "電話の声が途切れたら"
+      },
+      "words": [
+        {
+          "en": "line",
+          "zh-CN": "电话线路",
+          "ja": "電話回線"
+        },
+        {
+          "en": "number",
+          "zh-CN": "号码",
+          "ja": "番号"
+        }
+      ],
+      "phrase": {
+        "en": "we got cut off",
+        "zh-CN": "我们刚才断线了",
+        "ja": "途中で電話が切れた"
+      },
+      "dialogue": [
+        {
+          "en": "Hello again. I think we've spoken already.",
+          "zh-CN": "您好，我们刚才好像通过话。",
+          "ja": "またお電話ありがとうございます。先ほどお話ししましたね。"
+        },
+        {
+          "en": "Yes, we got cut off while you were giving me a number.",
+          "zh-CN": "对，您报号码时报到一半断线了。",
+          "ja": "はい、番号を伺っている途中で切れました。"
+        },
+        {
+          "en": "The line is better now. How much did you get?",
+          "zh-CN": "现在线路好些了，您记到哪儿了？",
+          "ja": "今はよく聞こえますね。どこまで聞き取れましたか。"
+        },
+        {
+          "en": "I got the first four numbers, three, eight, six, two.",
+          "zh-CN": "记下了前四位，三、八、六、二。",
+          "ja": "最初の四桁、三、八、六、二までです。"
+        },
+        {
+          "en": "Good. The last two are nine and five.",
+          "zh-CN": "对，最后两位是九和五。",
+          "ja": "合っています。最後は九と五です。"
+        },
+        {
+          "en": "Let me read that back. Three, eight, six, two, nine, five.",
+          "zh-CN": "我复述一下。三、八、六、二、九、五。",
+          "ja": "復唱します。三、八、六、二、九、五。"
+        },
+        {
+          "en": "That's your repair number. Keep it until you get the fan back.",
+          "zh-CN": "这是维修单号，拿回风扇前请保留。",
+          "ja": "修理番号です。扇風機が戻るまで控えてください。"
+        },
+        {
+          "en": "I've written it next to the date. Thanks for your patience.",
+          "zh-CN": "我写在日期旁了。谢谢您这么耐心。",
+          "ja": "日付の横に書きました。丁寧にありがとうございます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Sorry about the connection. Did you get the street name and the building number?",
+          "zh-CN": "抱歉信号不好。街道名和楼号都听清了吗？",
+          "ja": "回線が悪くてすみません。通りの名前と建物の番号は聞こえましたか。"
+        },
+        "cue": {
+          "en": "Repeat the street name River Road and ask for the building number again.",
+          "zh-CN": "复述街道名 River Road，再问一次楼号。",
+          "ja": "通りはリバー・ロードと復唱し、建物の番号を聞き直しましょう。"
+        },
+        "model": {
+          "en": "I've got River Road, but we got cut off after that. Could you repeat the building number?",
+          "zh-CN": "我听到了 River Road，之后就断了。能再说一遍楼号吗？",
+          "ja": "リバー・ロードまでは聞こえましたが、その後切れました。建物の番号をもう一度お願いします。"
+        }
+      }
+    },
+    {
+      "number": 276,
+      "title": {
+        "en": "Following up without starting over",
+        "zh-CN": "再次跟进，不从头说起",
+        "ja": "用件を引き継いでもらう"
+      },
+      "words": [
+        {
+          "en": "case",
+          "zh-CN": "这件事",
+          "ja": "案件"
+        },
+        {
+          "en": "notes",
+          "zh-CN": "记录",
+          "ja": "記録"
+        }
+      ],
+      "phrase": {
+        "en": "pick up where we left off",
+        "zh-CN": "从上次停下的地方继续",
+        "ja": "前回のところから続ける"
+      },
+      "dialogue": [
+        {
+          "en": "Do you want to report a new problem with your fan?",
+          "zh-CN": "是要反映风扇的新问题吗？",
+          "ja": "扇風機の新しい不具合のご連絡ですか。"
+        },
+        {
+          "en": "It's the same case. Can we pick up where we left off yesterday?",
+          "zh-CN": "还是那件事。能接着昨天的进度说吗？",
+          "ja": "同じ件です。昨日の続きからお願いできますか。"
+        },
+        {
+          "en": "I can see the notes. The part arrived this morning.",
+          "zh-CN": "我能看到记录，零件今天早上到了。",
+          "ja": "記録があります。部品は今朝届きました。"
+        },
+        {
+          "en": "Great. Has anyone tested the fan with the new part yet?",
+          "zh-CN": "太好了。装上新零件试过风扇了吗？",
+          "ja": "よかったです。部品を替えて動作確認は済みましたか。"
+        },
+        {
+          "en": "Yes, it ran quietly for an hour.",
+          "zh-CN": "试过了，安静地转了一小时。",
+          "ja": "はい、一時間静かに動きました。"
+        },
+        {
+          "en": "Then I'd like to collect it after work today.",
+          "zh-CN": "那我今天下班后想去取。",
+          "ja": "では今日仕事の後に取りに行きたいです。"
+        },
+        {
+          "en": "We'll have it ready by five at the front desk.",
+          "zh-CN": "五点前会放在前台备好。",
+          "ja": "五時までに受付に用意しておきます。"
+        },
+        {
+          "en": "Thanks. I'll bring the repair number and pay at the desk.",
+          "zh-CN": "谢谢，我带上维修单号，在前台付款。",
+          "ja": "ありがとう。修理番号を持って受付で支払います。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I found yesterday's notes about your missing delivery. What do you need from us today?",
+          "zh-CN": "查到您昨天关于包裹没收到的记录了。今天需要我们做什么？",
+          "ja": "昨日の未配達の記録がありました。本日はどうしましょうか。"
+        },
+        "cue": {
+          "en": "Ask for the latest information and request a call when the parcel reaches the shop.",
+          "zh-CN": "询问最新情况，要求包裹到店后电话通知。",
+          "ja": "最新状況を尋ね、荷物が店に届いたら電話を頼みましょう。"
+        },
+        "model": {
+          "en": "Has the driver found my parcel yet? Could you call me when it arrives at the shop?",
+          "zh-CN": "司机找到我的包裹了吗？包裹到店时能给我打电话吗？",
+          "ja": "配達員さんは荷物を見つけましたか。店に届いたら電話していただけますか。"
+        }
+      }
+    }
+  ]
+}

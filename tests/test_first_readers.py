@@ -19,10 +19,11 @@ class FirstReaderTests(unittest.TestCase):
         cls.lessons = json.loads((ROOT / 'tools/series/first-readers.json').read_text())
 
     def test_reading_bands_and_checks_are_complete(self):
-        self.assertEqual(len(self.chapters), 18)
-        self.assertEqual([c['practice']['first_reader_level'] for c in self.chapters], [1]*6 + [2]*6 + [3]*6)
-        self.assertEqual(len({c['body']['sha256'] for c in self.chapters}), 18)
-        self.assertEqual(self.course['word_count'], 2860)
+        self.assertEqual(len(self.chapters), 48)
+        self.assertEqual([c['practice']['first_reader_level'] for c in self.chapters], [1]*6 + [2]*6 + [3]*6 + [1, 1, 2, 2, 3, 3]*5)
+        self.assertEqual(len({c['body']['sha256'] for c in self.chapters}), 48)
+        self.assertEqual(sum(c['word_count'] for c in self.chapters[:18]), 2860)
+        self.assertEqual(self.course['word_count'], sum(c['word_count'] for c in self.chapters))
         checks = []
         for c in self.chapters:
             self.assertTrue(c['practice']['not_cefr_tested'])
@@ -30,8 +31,8 @@ class FirstReaderTests(unittest.TestCase):
             self.assertEqual(len(c['additional_checks']), 2)
             self.assertNotIn('source_book_id', c)
             checks.extend([c['reading_check'], *c['additional_checks']])
-        self.assertEqual(len({q['question'] for q in checks}), 54)
-        self.assertEqual(len({q['vocabulary']['term'] for q in checks}), 54)
+        self.assertEqual(len({q['question'] for q in checks}), 144)
+        self.assertEqual(len({q['vocabulary']['term'] for q in checks}), 144)
 
     def test_stories_only_appear_in_the_course(self):
         profile = json.loads((ROOT / 'profiles/default.json').read_text())

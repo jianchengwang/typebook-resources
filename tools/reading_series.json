@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-20-everyday-english",
+  "revision": "2026-12-21-life-courses",
   "paths": {
     "children": [
       "first-readers",
@@ -46,9 +46,9 @@
         "ja": "はじめての英語物語集"
       },
       "description_i18n": {
-        "en": "Read 18 complete stories in three stages. Each story keeps all three questions, word cards and original passages.",
-        "zh-CN": "三个级别，18 篇完整故事。每篇保留原来的三道题、词汇卡和全部正文。",
-        "ja": "3段階で読む全18話。各話の本文、3つの読解問題と単語カードをまとめました。"
+        "en": "Read 48 stories with three questions each. Start with three reading levels, then work from short to longer stories in five everyday settings.",
+        "zh-CN": "48 篇故事，每篇 3 道理解题。先从三个级别入门，再走进早餐街、操场、公交车、节日和海边，每个主题都从短篇读到长篇。",
+        "ja": "全48話、各話に読解問題が3問。三つのレベルを体験した後、朝市、校庭、バス、お祝い、海辺の五つの場面で短い話から長い話へ進みます。"
       },
       "audiences": [
         "children"
@@ -56,7 +56,225 @@
       "scenes": [
         "stories"
       ],
-      "difficulty": "graded"
+      "difficulty": "graded",
+      "sections": [
+        {
+          "title": {
+            "en": "Level 1 · Little things at home",
+            "zh-CN": "一级 · 身边的小东西",
+            "ja": "レベル1・身近なもの"
+          },
+          "goal": {
+            "en": "Name a familiar thing and tell someone where it is.",
+            "zh-CN": "说出身边的物品，告诉别人它在哪儿。",
+            "ja": "身近なものの名前と場所を言おう。"
+          },
+          "units": [
+            1
+          ],
+          "task": {
+            "prompt": {
+              "en": "You found one red sock. Tell a friend where it is and ask about the other one.",
+              "zh-CN": "你找到了一只红袜子。告诉朋友它在哪儿，再问另一只的下落。",
+              "ja": "赤い靴下を片方見つけました。場所を伝え、もう片方はどこか聞こう。"
+            },
+            "model": {
+              "en": "One sock is under my bed. Where is the other one?",
+              "zh-CN": "一只袜子在我床底下。另一只呢？",
+              "ja": "片方はベッドの下だよ。もう片方はどこ？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Level 2 · Small discoveries",
+            "zh-CN": "二级 · 身边的新发现",
+            "ja": "レベル2・小さな発見"
+          },
+          "goal": {
+            "en": "Put two events in order and explain what changed.",
+            "zh-CN": "按顺序讲两件事，说说发生了什么变化。",
+            "ja": "二つの出来事を順番に話し、変化を説明しよう。"
+          },
+          "units": [
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Tell a friend what you did with a seed and what you noticed a week later.",
+              "zh-CN": "告诉朋友你怎样种下一颗种子，一周后发现了什么。",
+              "ja": "種をどうしたか、一週間後に何に気づいたか友だちに話そう。"
+            },
+            "model": {
+              "en": "I put a seed in a cup of soil. A week later I saw two small leaves.",
+              "zh-CN": "我把种子种在一杯土里。一周后，我看到了两片小叶子。",
+              "ja": "土の入ったカップに種をまいたよ。一週間後、小さな葉が二枚見えたよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Level 3 · Follow the clues",
+            "zh-CN": "三级 · 顺着线索读",
+            "ja": "レベル3・手がかりを追う"
+          },
+          "goal": {
+            "en": "Point to a detail in a story and explain your guess.",
+            "zh-CN": "从故事里找一个细节，说明自己为什么这样猜。",
+            "ja": "物語の一つの描写を手がかりに、予想した理由を言おう。"
+          },
+          "units": [
+            3
+          ],
+          "task": {
+            "prompt": {
+              "en": "A light moves across the sea in the fog. What do you think it is? Give a reason.",
+              "zh-CN": "雾里有一束光在海上移动。你猜是什么？说一个理由。",
+              "ja": "霧の海を光が動いています。何だと思うか、理由を添えて話そう。"
+            },
+            "model": {
+              "en": "I think it is a boat. The light moves and I can hear an engine.",
+              "zh-CN": "我猜是一艘船。灯光在移动，我还听到了发动机声。",
+              "ja": "船だと思う。光が動いていて、エンジンの音も聞こえるから。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Breakfast street",
+            "zh-CN": "早餐街的一天",
+            "ja": "朝ごはんの通り"
+          },
+          "goal": {
+            "en": "Read an order, check an amount and spot a mix-up.",
+            "zh-CN": "看懂早餐单，核对数量，发现点餐时的误会。",
+            "ja": "注文を読み取り、数と取り違えを確かめよう。"
+          },
+          "units": [
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A shopkeeper gives you two bowls of noodles. Ask for one bowl with two eggs instead.",
+              "zh-CN": "摊主给了你两碗面。说明你要的是一碗面加两个蛋。",
+              "ja": "麺が二杯来ました。一杯に卵二つと伝え直そう。"
+            },
+            "model": {
+              "en": "Sorry, I meant one bowl with two eggs. Could you change it, please?",
+              "zh-CN": "不好意思，我要的是一碗加两个蛋。能帮我换一下吗？",
+              "ja": "すみません、一杯に卵二つのつもりでした。替えてもらえますか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Games in the school yard",
+            "zh-CN": "操场上的游戏",
+            "ja": "校庭の遊び"
+          },
+          "goal": {
+            "en": "Explain a game and change one rule so someone else can play.",
+            "zh-CN": "解释游戏玩法，再调整一条规则，让别人也能加入。",
+            "ja": "遊び方を説明して、みんなが参加できるように決まりを一つ変えよう。"
+          },
+          "units": [
+            5
+          ],
+          "task": {
+            "prompt": {
+              "en": "A friend cannot hear the starting call from across the yard. Suggest a signal.",
+              "zh-CN": "朋友在操场另一头听不见起跑口令。想个信号告诉对方。",
+              "ja": "校庭の向こうにいる友だちに合図の声が届きません。別の方法を伝えよう。"
+            },
+            "model": {
+              "en": "Watch my blue book. When I hold it above my head, start running.",
+              "zh-CN": "看着我的蓝本子。我把它举过头顶时就开始跑。",
+              "ja": "青いノートを見て。頭の上に上げたら走り出してね。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "On the way home",
+            "zh-CN": "回家的路上",
+            "ja": "帰り道"
+          },
+          "goal": {
+            "en": "Describe a stop, explain what went wrong and ask for help.",
+            "zh-CN": "描述车站，说明遇到的问题，向工作人员求助。",
+            "ja": "停留所や困ったことを説明し、係の人に助けを求めよう。"
+          },
+          "units": [
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "You left a blue bag on the bus. Tell the driver where you sat and what is inside.",
+              "zh-CN": "你把蓝书包落在公交车上了。告诉司机你坐在哪儿，里面有什么。",
+              "ja": "バスに青いかばんを忘れました。座った場所と中身を運転手に伝えよう。"
+            },
+            "model": {
+              "en": "I left a blue bag by the back window. My red raincoat is inside. Could you help me find it?",
+              "zh-CN": "我把蓝书包落在后排窗边了。里面有我的红雨衣。您能帮我找找吗？",
+              "ja": "後ろの窓際に青いかばんを忘れました。赤いレインコートが入っています。探すのを手伝っていただけますか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Family celebrations",
+            "zh-CN": "团圆的日子",
+            "ja": "家族のお祝い"
+          },
+          "goal": {
+            "en": "Describe a family custom and make a guest feel welcome.",
+            "zh-CN": "介绍家里的习惯，邀请客人一起参与。",
+            "ja": "家の習慣を紹介して、お客さんを誘おう。"
+          },
+          "units": [
+            7
+          ],
+          "task": {
+            "prompt": {
+              "en": "A new neighbour is spending the festival with you. Explain one activity and invite them to try it.",
+              "zh-CN": "新邻居和你一起过节。介绍一项活动，请对方一起来试试。",
+              "ja": "近所に越してきた人とお祝いします。何をするか説明して、誘ってみよう。"
+            },
+            "model": {
+              "en": "We make dumplings together tonight. Would you like to try? I'll show you how to close one.",
+              "zh-CN": "今晚我们一起包饺子。想试试吗？我教你怎么捏口。",
+              "ja": "今夜はみんなでギョーザを作るよ。やってみる？ 閉じ方を教えるよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "By the sea",
+            "zh-CN": "海边观察记",
+            "ja": "海辺の観察"
+          },
+          "goal": {
+            "en": "Describe something surprising and say how you checked your idea.",
+            "zh-CN": "描述一个意外发现，再说说你怎样验证猜想。",
+            "ja": "意外な発見と、予想をどう確かめたかを話そう。"
+          },
+          "units": [
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your leaf boat comes back. Tell a classmate what you saw and how you could test it again.",
+              "zh-CN": "小叶船自己回来了。告诉同学你看到了什么，怎样再试一次。",
+              "ja": "葉っぱの舟が戻ってきました。見たことと、もう一度試す方法を話そう。"
+            },
+            "model": {
+              "en": "The boat went round in a circle. Let's put another leaf in the same spot and watch where it goes.",
+              "zh-CN": "小船绕了一圈。我们把另一片叶子放在同一个地方，看看它往哪儿漂。",
+              "ja": "舟がぐるっと回ったよ。同じ場所にもう一枚葉を置いて、どこへ行くか見よう。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 1,
@@ -67,9 +285,9 @@
         "ja": "ポケット動物園"
       },
       "description_i18n": {
-        "en": "A snail races a train, a crab lends a hand and a mouse opens a museum. Read one animal tale at a time.",
-        "zh-CN": "和火车赛跑的蜗牛、乐于助人的螃蟹、开博物馆的老鼠。每次读完一个动物故事。",
-        "ja": "電車と競走するカタツムリ、手を貸すカニ、博物館を開くネズミ。動物たちの短編集です。"
+        "en": "Meet a duck on a bus, a cricket in a storm and a mouse who runs a floating market. Read short animal tales and tell the next part in your own words.",
+        "zh-CN": "跟鸭子坐公交，帮蟋蟀找舞台，和小老鼠逛水上夜市。从描述小动物练到自己续讲一段故事。",
+        "ja": "バスに乗るアヒルや舞台を探すコオロギと出会い、ネズミと水上の夜市へ。動物を描写し、物語の続きを語ります。"
       },
       "audiences": [
         "children"
@@ -77,7 +295,121 @@
       "scenes": [
         "stories"
       ],
-      "difficulty": "beginner"
+      "difficulty": "beginner",
+      "sections": [
+        {
+          "title": {
+            "en": "Small animals, big ideas",
+            "zh-CN": "小动物的大主意",
+            "ja": "小さな動物の大発見"
+          },
+          "goal": {
+            "en": "Name an animal and describe an unusual thing it can do.",
+            "zh-CN": "说出小动物的名字，描述它意想不到的本领。",
+            "ja": "動物の名前と、ちょっと変わった特技を紹介しよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Invent a tiny animal for the pocket museum. What can it do with a pencil?",
+              "zh-CN": "给口袋博物馆设计一只小动物。它能拿铅笔做什么？",
+              "ja": "ポケット博物館に小さな動物を考えよう。鉛筆で何ができる？"
+            },
+            "model": {
+              "en": "This is a little green frog. It can ride a pencil across a pond.",
+              "zh-CN": "这是一只小绿蛙。它会骑着铅笔过池塘。",
+              "ja": "これは小さな緑のカエル。鉛筆に乗って池を渡れるよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Market day",
+            "zh-CN": "动物赶集日",
+            "ja": "動物の市場"
+          },
+          "goal": {
+            "en": "Ask for a different size or a little help at a stall.",
+            "zh-CN": "在摊位上说清需要什么尺寸，或请摊主帮个忙。",
+            "ja": "店で欲しい大きさを伝えたり、助けを求めたりしよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A hat keeps slipping over a rabbit's eyes. Be the rabbit and talk to the seller.",
+              "zh-CN": "一顶帽子总滑下来挡住小兔的眼睛。扮演小兔，和摊主说说。",
+              "ja": "帽子がずり落ちて目が隠れるウサギになり、お店の人に相談しよう。"
+            },
+            "model": {
+              "en": "This hat is too big. Do you have a smaller one with holes for my ears?",
+              "zh-CN": "这顶帽子太大了。有没有小一点、给耳朵留了洞的？",
+              "ja": "この帽子は大きすぎます。耳を出す穴のある小さいのはありますか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Rain, sun and wind",
+            "zh-CN": "雨天和大太阳",
+            "ja": "雨と太陽と風"
+          },
+          "goal": {
+            "en": "Link a change in the weather to a problem and a solution.",
+            "zh-CN": "把天气变化、遇到的困难和解决办法连起来讲。",
+            "ja": "天気の変化と困ったこと、解決方法をつなげて話そう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A storm washes away a mouse's bridge. Tell how a duck could help.",
+              "zh-CN": "暴雨冲走了小老鼠的桥。讲讲鸭子怎么帮忙。",
+              "ja": "嵐でネズミの橋が流れました。アヒルがどう助けるか話そう。"
+            },
+            "model": {
+              "en": "The rain took the bridge away. The duck gave the mouse a ride on her back.",
+              "zh-CN": "雨水冲走了桥。鸭子让小老鼠坐在背上，载它过了河。",
+              "ja": "雨で橋が流れました。アヒルはネズミを背中に乗せて渡りました。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A night on the canal",
+            "zh-CN": "运河上的夜市",
+            "ja": "運河の夜市"
+          },
+          "goal": {
+            "en": "Retell an adventure in order and write an invitation of your own.",
+            "zh-CN": "按顺序讲一段冒险，再自己写一封邀请。",
+            "ja": "冒険を順番に語り、自分でも招待状を書こう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "Tell a friend about the wind and the boats. Invite them to the next market and say what to bring.",
+              "zh-CN": "告诉朋友风和小船的故事。邀请对方来下次夜市，说说要带什么。",
+              "ja": "風と舟の話をしたら、次の夜市に友だちを誘い、持ち物を伝えよう。"
+            },
+            "model": {
+              "en": "The wind pushed us away, so we tied our boats together. Come next Friday and bring a song!",
+              "zh-CN": "风把我们吹散了，我们就把船绑在一起。下周五来吧，带一首歌来！",
+              "ja": "風で流されたので舟をつなぎました。来週の金曜日は歌を一つ持ってきてね！"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 2,
@@ -88,9 +420,9 @@
         "ja": "キットの家の毎日"
       },
       "description_i18n": {
-        "en": "Join Kit and the family for breakfast, chores and bedtime. Ask for help, take turns and make plans together.",
-        "zh-CN": "跟小奇一家吃早饭、做家务、讲睡前故事，练习求助、轮流和商量计划。",
-        "ja": "キット一家の朝食からおやすみまで。手伝いを頼んだり、順番や予定を相談したりします。"
+        "en": "Join Kit for breakfast, a trip to the market and a family visit. Ask for help, share a job and give a guest directions.",
+        "zh-CN": "跟小奇吃早饭、逛早市、接待来住的表亲。练习求助、分家务、问路和招待客人。",
+        "ja": "キットと朝ごはんを食べ、市場に出かけ、いとこを迎えます。頼み事、家事の分担、道案内を練習します。"
       },
       "audiences": [
         "children"
@@ -100,7 +432,121 @@
         "daily",
         "conversation"
       ],
-      "difficulty": "beginner"
+      "difficulty": "beginner",
+      "sections": [
+        {
+          "title": {
+            "en": "Our family at home",
+            "zh-CN": "我们家的一天",
+            "ja": "家族の一日"
+          },
+          "goal": {
+            "en": "Say what you would like and ask someone to repeat it.",
+            "zh-CN": "说清自己想要什么，没听清时请对方再说一次。",
+            "ja": "希望を伝え、聞き取れなかったらもう一度お願いしよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "You are taking breakfast orders. Ask Dad to repeat his order and check the topping.",
+              "zh-CN": "你在记早餐单。请爸爸再说一遍，确认他想抹什么。",
+              "ja": "朝食の注文を取ります。お父さんにもう一度聞いて、パンに何を塗るか確かめよう。"
+            },
+            "model": {
+              "en": "Could you say that again, Dad? Just butter on yours?",
+              "zh-CN": "爸爸，你能再说一次吗？你那份只抹黄油吗？",
+              "ja": "お父さん、もう一度言ってくれる？ バターだけでいい？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "From breakfast to the market",
+            "zh-CN": "从早餐到买菜",
+            "ja": "朝ごはんから買い物まで"
+          },
+          "goal": {
+            "en": "Describe a small problem and ask for help with one part of a job.",
+            "zh-CN": "说出碰到的小麻烦，请家人帮一个具体的忙。",
+            "ja": "ちょっとした困り事を伝え、手伝ってほしいことを一つ頼もう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "The fruit bag is heavy and you need a free hand to open the door. Ask May for help.",
+              "zh-CN": "水果袋很重，你要腾出手开门。请小梅来帮忙。",
+              "ja": "果物の袋が重く、ドアを開けるのに手が空きません。メイに頼んでみよう。"
+            },
+            "model": {
+              "en": "This bag is heavy. Can you hold it while I open the door?",
+              "zh-CN": "这袋东西好重。我开门的时候你能拿一下吗？",
+              "ja": "この袋、重いよ。ドアを開ける間、持ってくれる？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Out and about together",
+            "zh-CN": "出门一起想办法",
+            "ja": "お出かけの工夫"
+          },
+          "goal": {
+            "en": "Give directions and suggest a way to share something.",
+            "zh-CN": "说清路线，再想个大家都能参与的办法。",
+            "ja": "行き方を説明し、みんなで楽しむ方法を提案しよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your cousins want to fly one kite at the park. Tell them where to turn and how to share it.",
+              "zh-CN": "表亲们想去公园放同一只风筝。告诉他们在哪儿转弯，怎么分着玩。",
+              "ja": "いとこたちが公園で一つのたこをあげます。曲がる場所と、交代の仕方を教えよう。"
+            },
+            "model": {
+              "en": "Turn left at the shop. We can fly the kite for five minutes each.",
+              "zh-CN": "在商店那儿左转。我们可以每人放五分钟风筝。",
+              "ja": "店で左に曲がって。たこは一人五分ずつあげよう。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A guest at Number Seven",
+            "zh-CN": "七号家来了客人",
+            "ja": "七番地のお客さま"
+          },
+          "goal": {
+            "en": "Explain a house rule gently and help a visitor feel welcome.",
+            "zh-CN": "温和地说明家里的约定，让客人住得自在。",
+            "ja": "家の決まりを優しく伝え、お客さんを迎えよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "Jin is staying on a school night. Offer him a place to sleep and agree on a quiet time.",
+              "zh-CN": "明天要上学，阿进今晚留宿。给他安排床位，商量几点安静下来。",
+              "ja": "明日は学校で、ジンが泊まりに来ます。寝る場所と静かにする時間を相談しよう。"
+            },
+            "model": {
+              "en": "You can sleep on this mat. Shall we stop talking at nine? I have school tomorrow.",
+              "zh-CN": "你可以睡这张垫子。我们九点就不聊天了，好吗？我明天要上学。",
+              "ja": "このマットで寝ていいよ。九時になったらおしゃべりをやめようか。明日は学校なんだ。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 3,
@@ -111,9 +557,9 @@
         "ja": "9番教室の仲間たち"
       },
       "description_i18n": {
-        "en": "Meet the children of Room Nine. Learn to give directions, explain a mix-up and invite a classmate to join in.",
-        "zh-CN": "和九号教室的同学一起指路、解释误会、邀请新朋友参加活动。",
-        "ja": "9番教室の仲間と、道案内や勘違いの説明、友達の誘い方を学びます。"
+        "en": "Join Room Nine for lunch duty, a bean experiment and a short film with a class in Penang. Give directions, ask questions and agree on a plan.",
+        "zh-CN": "在九号教室轮值、种豆子、办展览，和槟城的伙伴互拍短片。练习指路、提问、征求同意、商量分工。",
+        "ja": "九組で当番や豆の実験、展示を経験し、ペナンの友だちと動画を交換。案内、質問、相談の仕方を学びます。"
       },
       "audiences": [
         "children"
@@ -123,7 +569,121 @@
         "stories",
         "conversation"
       ],
-      "difficulty": "beginner"
+      "difficulty": "beginner",
+      "sections": [
+        {
+          "title": {
+            "en": "Welcome to Room Nine",
+            "zh-CN": "欢迎来九号教室",
+            "ja": "九組へようこそ"
+          },
+          "goal": {
+            "en": "Help a new classmate find a place and join an activity.",
+            "zh-CN": "给新同学指路，再邀请对方一起玩。",
+            "ja": "転校生に道を教えて遊びに誘おう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "A new pupil is looking for the playground. Give one direction and offer a place on your team.",
+              "zh-CN": "新同学在找操场。指一下路，再邀请对方加入你的小队。",
+              "ja": "新しい友だちが校庭を探しています。道を教えてチームに誘おう。"
+            },
+            "model": {
+              "en": "Go past the library. The playground is on your left. Would you like to join our team?",
+              "zh-CN": "经过图书馆，左边就是操场。想加入我们队吗？",
+              "ja": "図書室を過ぎると左に校庭があるよ。仲間に入らない？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Taking turns at school",
+            "zh-CN": "值日和课间活动",
+            "ja": "当番と休み時間"
+          },
+          "goal": {
+            "en": "Ask about a classroom job, explain a mistake and put it right.",
+            "zh-CN": "询问值日安排，解释自己弄错的地方，提出补救办法。",
+            "ja": "当番を確認し、間違えたことを説明してやり直そう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "You swept the floor on your friend's day. Find out whose job it was and offer a swap.",
+              "zh-CN": "你在同学值日的那天扫了地。确认今天谁值日，再提议换班。",
+              "ja": "友だちの当番の日に掃除をしました。当番を確かめ、交代を提案しよう。"
+            },
+            "model": {
+              "en": "Was it your turn today? I read the list wrong. Could you take my turn tomorrow?",
+              "zh-CN": "今天轮到你吗？我看错表了。明天你能替我吗？",
+              "ja": "今日は君の番だった？ 表を読み間違えたよ。明日代わってくれる？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "From seed to school fair",
+            "zh-CN": "从种豆到办展",
+            "ja": "種まきから展示会まで"
+          },
+          "goal": {
+            "en": "Describe a change and invite a visitor to check the evidence.",
+            "zh-CN": "说出观察到的变化，请参观者自己找证据。",
+            "ja": "観察した変化を説明して、来た人にも確かめてもらおう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A visitor says the roots grow up. Show them what happened to your seed in the jar.",
+              "zh-CN": "有人说根是往上长的。请对方观察你放在玻璃罐里的种子，说说发现。",
+              "ja": "根は上に伸びると言う人に、瓶の中の種を見せて発見を伝えよう。"
+            },
+            "model": {
+              "en": "Look through the glass here. Can you see the white line? Our root grew down.",
+              "zh-CN": "从这儿透过玻璃看。你看到那条白线了吗？我们的根是往下长的。",
+              "ja": "ここから瓶を見て。白い線が見える？ 根は下に伸びたよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Five minutes on film",
+            "zh-CN": "拍下校园五分钟",
+            "ja": "学校の五分間を撮ろう"
+          },
+          "goal": {
+            "en": "Agree on a role and ask before filming another person.",
+            "zh-CN": "商量拍摄分工，拍摄别人前先征求同意。",
+            "ja": "撮影の役割を決め、人を撮る前に許可をもらおう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "You want to film the skipping team for a partner class. Explain who will see it and offer a way to stay off camera.",
+              "zh-CN": "你想拍跳绳队给伙伴班看。说清谁会看，告诉不想入镜的同学怎么办。",
+              "ja": "交流先のクラスに見せる大なわの動画を撮ります。誰が見るか、映りたくない人はどうするか伝えよう。"
+            },
+            "model": {
+              "en": "Our friends in Penang will see this. Is it OK to film you? You can stand behind me if you prefer.",
+              "zh-CN": "槟城的小伙伴会看到这段视频。可以拍你吗？你愿意的话也可以站到我身后。",
+              "ja": "ペナンの友だちが見ます。撮ってもいい？ よければ私の後ろに立ってもいいよ。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 4,
@@ -134,9 +694,9 @@
         "ja": "真夜中の路面電車"
       },
       "description_i18n": {
-        "en": "An empty tram stops at Lina's window. Follow one adventure over twelve chapters as she tries to get a lost town home.",
-        "zh-CN": "一辆空电车停在莉娜窗前。跟着她穿过十二章冒险，送一座迷路的小镇回家。",
-        "ja": "リナの窓に停まった無人の電車。迷子の町を家に送り届ける全12章の冒険です。"
+        "en": "Take four night journeys with Lina. Read maps, follow a letter through a floating market, find the missing winds and return seven borrowed minutes.",
+        "zh-CN": "和莉娜乘电车开始四次夜行。在水上集市追一封信，到稻田找风，再穿过时钟归还借来的七分钟。",
+        "ja": "リナと電車で四つの夜の旅へ。水上の市場で手紙を追い、田んぼで風を探し、借りた七分間を返します。"
       },
       "audiences": [
         "children",
@@ -146,7 +706,121 @@
         "stories",
         "travel"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "The town that went to sea",
+            "zh-CN": "漂向大海的小镇",
+            "ja": "海へ流れた町"
+          },
+          "goal": {
+            "en": "Read a map, name a landmark and explain how to get home.",
+            "zh-CN": "读懂地图，找出地标，说明回家的路。",
+            "ja": "地図の目印を見つけ、帰り道を説明しよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your town is moving and the bridge is gone. Tell Tom what to look for and where to turn.",
+              "zh-CN": "小镇正在移动，桥也不见了。告诉汤姆找什么标记，在哪儿转弯。",
+              "ja": "町が動いて橋が消えました。何を目印にどこで曲がるか、トムに教えよう。"
+            },
+            "model": {
+              "en": "Look for the lamp outside the bakery. Turn right when it flashes twice.",
+              "zh-CN": "找面包店外的路灯。它闪两次时就右转。",
+              "ja": "パン屋の前の街灯を探して。二回光ったら右に曲がってね。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Post on the canal",
+            "zh-CN": "运河上的夜班邮局",
+            "ja": "運河の夜間郵便"
+          },
+          "goal": {
+            "en": "Follow two clues, explain a delay and make a new promise.",
+            "zh-CN": "串起两条线索，解释迟到的原因，重新约好时间。",
+            "ja": "二つの手がかりをつなぎ、遅れた理由と新しい約束を伝えよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "You recognize an old friend's umbrella and drawing. Leave a note saying why you missed them and suggest a new meeting.",
+              "zh-CN": "你认出了老朋友的伞和画。留张便条，解释失约原因，约个新时间。",
+              "ja": "昔の友だちの傘と絵に気づきました。会えなかった理由と次の約束をメモに書こう。"
+            },
+            "model": {
+              "en": "I knew your umbrella and the bird you drew. The flood closed our road. Can we meet here on Saturday?",
+              "zh-CN": "我认出了你的伞和你画的鸟。洪水封了路。周六能在这儿见吗？",
+              "ja": "傘と君の描いた鳥でわかったよ。洪水で道が通れなかったんだ。土曜日にここで会える？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "The wind library",
+            "zh-CN": "借风图书馆",
+            "ja": "風の図書館"
+          },
+          "goal": {
+            "en": "Use a clue to make a guess, then suggest a way to test it.",
+            "zh-CN": "根据线索做猜测，再提出验证办法。",
+            "ja": "手がかりから予想を立て、確かめる方法を考えよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your kite is down but the flags on the hill are moving. Explain what might be happening and how to check.",
+              "zh-CN": "你的风筝飞不起来，山上的旗子却在动。猜猜怎么回事，说说怎么验证。",
+              "ja": "たこは飛ばないのに丘の旗は動いています。理由の予想と確かめ方を話そう。"
+            },
+            "model": {
+              "en": "The houses may be blocking the wind. Let's take the kite to the hill and try again.",
+              "zh-CN": "可能是房子挡住了风。我们把风筝带到山上再试试吧。",
+              "ja": "家が風をさえぎっているのかも。丘でもう一度たこをあげてみよう。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "The borrowed minutes",
+            "zh-CN": "借来的七分钟",
+            "ja": "借りた七分間"
+          },
+          "goal": {
+            "en": "Explain a time problem, compare two choices and defend a solution.",
+            "zh-CN": "解释时间上的麻烦，比较两种选择，说出支持某种做法的理由。",
+            "ja": "時間の問題を説明し、二つの案を比べて、選んだ理由を伝えよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your last bus leaves as a concert ends. Should the driver wait each night or change the stop? Give a reason.",
+              "zh-CN": "末班车在音乐会结束时开走。司机该每晚等人，还是换个站点？说说理由。",
+              "ja": "演奏会が終わると同時に最終バスが出ます。毎晩待つか、停留所を移すか。理由も言おう。"
+            },
+            "model": {
+              "en": "Waiting helps tonight, but the bus will be late every night. I'd move the stop closer to the hall.",
+              "zh-CN": "等一等今晚能帮上忙，可每天都会晚点。我会把车站移到离音乐厅近一点的地方。",
+              "ja": "待てば今夜は助かるけど、毎晩遅れてしまう。停留所を会場に近づけたい。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 5,
@@ -157,9 +831,9 @@
         "ja": "六時の謎の電波"
       },
       "description_i18n": {
-        "en": "Two school radio hosts hear tomorrow's news on a dead channel. Piece together the clues across twelve episodes.",
-        "zh-CN": "校园电台的两名主持人在空频道听到了明天的新闻。跟着十二集连载拼出真相。",
-        "ja": "学校放送の二人が空きチャンネルで明日のニュースを聞きます。全12話の謎を解きましょう。"
+        "en": "Why is tomorrow's news on the radio? Follow Bea, Leo and Tess from a school archive to a game in Penang, then solve a live mystery using only the sounds on stage.",
+        "zh-CN": "电台怎么播起了明天的新闻？跟贝娅、利奥和泰丝翻找校园录音，追踪来自槟城的游戏口哨声，再听音破解舞台上的谜案。",
+        "ja": "なぜラジオから明日のニュースが流れるのか。ベア、レオ、テスと学校の古い録音やペナンのゲームの口笛を調べ、最後は舞台の音を頼りに謎を解きます。"
       },
       "audiences": [
         "teens"
@@ -168,7 +842,121 @@
         "stories",
         "school"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "Tomorrow on the radio",
+            "zh-CN": "电台里的明天",
+            "ja": "ラジオから届く明日"
+          },
+          "goal": {
+            "en": "Separate what you heard from what you guessed and suggest a way to check.",
+            "zh-CN": "分清亲耳听到的内容和自己的猜测，想个办法核实。",
+            "ja": "聞こえたことと自分の推測を分け、確かめ方を考えよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "A recording mentions rain at tomorrow's concert. Give a possible explanation and say what you would check first.",
+              "zh-CN": "一段录音提到明天的音乐会下雨了。提出一种解释，说说你会先查什么。",
+              "ja": "録音では明日の演奏会で雨が降ったと言っています。考えられる理由を一つ挙げ、最初に調べることを伝えよう。"
+            },
+            "model": {
+              "en": "The voice mentions rain, but it could be last year's concert. I'd check the date on the recording.",
+              "zh-CN": "录音里说下雨了，也可能说的是去年的音乐会。我会先查录音日期。",
+              "ja": "雨が降ったと言っているけれど、去年の演奏会かもしれない。まず録音の日付を調べたい。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Six seconds to play",
+            "zh-CN": "还剩六秒",
+            "ja": "残り六秒"
+          },
+          "goal": {
+            "en": "Compare two recordings and use a small detail to explain how they might be connected.",
+            "zh-CN": "比较两段录音，用一个小细节解释它们可能有什么联系。",
+            "ja": "録音を二つ比べ、小さな手がかりからどんな関係がありそうか説明しよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "Two race reports name different winners. You hear the same sneeze just before both finishes. Describe what that suggests.",
+              "zh-CN": "两段赛跑报道的冠军不同，冲线前却有一模一样的喷嚏声。说说这可能意味着什么。",
+              "ja": "優勝者が違う二つの実況で、ゴール直前に同じくしゃみが聞こえます。そこから考えられることを話そう。"
+            },
+            "model": {
+              "en": "The runners have different names, but the sneeze comes at exactly the same moment. Someone may have used the crowd recording twice.",
+              "zh-CN": "选手名字不同，喷嚏声出现的时刻却分毫不差。也许有人把同一段观众录音用了两次。",
+              "ja": "選手の名前は違うのに、くしゃみが全く同じ瞬間に聞こえる。観客の録音を二度使ったのかもしれない。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A whistle across the water",
+            "zh-CN": "越过海面的口哨声",
+            "ja": "海を渡る口笛"
+          },
+          "goal": {
+            "en": "Trace a shared tune back to the people behind it and check what they want to share.",
+            "zh-CN": "追溯一段大家都会的旋律，确认当事人愿意公开哪些内容。",
+            "ja": "広まったメロディーの由来をたどり、関わった人がどこまで公開したいか確認しよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A partner class sends a chant their captain learned at home. Ask where it began and offer to leave a detail off your show.",
+              "zh-CN": "伙伴班发来队长在家学的助威口号。问问来历，再主动提出播出时可以隐去哪项信息。",
+              "ja": "交流先からキャプテンが家で覚えた応援のかけ声が届きました。由来を尋ね、放送で伏せられる情報を一つ提案しよう。"
+            },
+            "model": {
+              "en": "Who taught you the chant? We'd love to tell its story on Friday. We can leave your family name out if you like.",
+              "zh-CN": "这句口号是谁教你的？我们想在周五讲讲它的故事。你愿意的话，我们可以不提你家的姓氏。",
+              "ja": "そのかけ声は誰に教わったの？ 金曜日に番組で紹介したいんだ。希望があれば名字は出さないよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "The missing cat on air",
+            "zh-CN": "直播寻猫记",
+            "ja": "生放送で猫探し"
+          },
+          "goal": {
+            "en": "Design a fair sound puzzle, test it on a listener and explain how to follow the clues.",
+            "zh-CN": "设计能靠声音解开的谜题，找人试听，说明该怎么找线索。",
+            "ja": "音を頼りに解ける謎を作って試してもらい、手がかりの見つけ方を説明しよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "A toy train carries a ticking clock. There is a tunnel after each station. Explain how listeners could work out where the clock was taken off.",
+              "zh-CN": "玩具火车运着一只滴答响的钟，每站过后都要穿隧道。告诉听众怎样推断钟在哪一站被卸下。",
+              "ja": "おもちゃの列車がカチカチ鳴る時計を運びます。各駅の先にはトンネルがあります。時計を降ろした駅を耳で確かめる方法を伝えよう。"
+            },
+            "model": {
+              "en": "Listen for the ticking as the train enters each tunnel. The first time you hear only the wheels, the clock came off at the station just before it.",
+              "zh-CN": "每次火车进隧道都留意滴答声。头一次只听见车轮声，就说明钟在刚才那一站被卸下了。",
+              "ja": "トンネルに入るたびに時計の音を聞いてね。初めて車輪の音しか聞こえなくなったら、その直前の駅で時計を降ろしたんだ。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 6,
@@ -179,9 +967,9 @@
         "ja": "学校新聞編集部"
       },
       "description_i18n": {
-        "en": "Follow a student newsroom from story pitch to print. Interview classmates, check a claim and correct a headline.",
-        "zh-CN": "从选题到印刷，跟学生记者做采访、核实说法、修改标题。",
-        "ja": "企画から印刷まで、生徒記者と取材し、情報を確かめ、見出しを直します。"
+        "en": "Join Sal and Mei on the school paper. Follow missing footballs, price the ride home, trace a game rumor to its source and find out who gets to use a crowded library.",
+        "zh-CN": "跟萨尔和梅一起办校报，追查丢失的足球，算清放学回家的车费，核实游戏比赛的传言，报道图书馆座位如何分配。",
+        "ja": "サルとメイと学校新聞を作ろう。消えたボールを追い、帰りのバス代を調べ、ゲーム大会のうわさを確かめ、図書室の席をめぐる議論を取材します。"
       },
       "audiences": [
         "teens"
@@ -191,7 +979,121 @@
         "writing",
         "stories"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "Where do our footballs go?",
+            "zh-CN": "足球都去哪儿了",
+            "ja": "ボールはどこへ？"
+          },
+          "goal": {
+            "en": "Turn an observation into a reporting question, check the evidence and fix a mistake in print.",
+            "zh-CN": "从观察中提出采访问题，核实证据，在报上更正错误。",
+            "ja": "観察から取材の問いを立て、証拠を確かめて紙面の誤りを訂正しよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your article says the team lost five shirts. The coach says three were returned. Write a correction and a question for the next interview.",
+              "zh-CN": "报道说球队丢了五件球衣，教练说已有三件归还。写一条更正，准备一个追问。",
+              "ja": "ユニフォームが五枚なくなったと報じましたが、監督によると三枚は戻りました。訂正と次の取材の質問を書こう。"
+            },
+            "model": {
+              "en": "We reported five missing shirts. Three have been returned, so two are still missing. Coach, where were the three found?",
+              "zh-CN": "我们曾报道五件球衣失踪。现已有三件归还，仍有两件未找到。教练，那三件是在哪儿找到的？",
+              "ja": "五枚が行方不明と報じましたが、三枚が戻り、今も見つからないのは二枚です。監督、三枚はどこで見つかったのですか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "The last bus after practice",
+            "zh-CN": "排练后的末班车",
+            "ja": "練習帰りの最終バス"
+          },
+          "goal": {
+            "en": "Compare times and costs, look for missing voices and explain who benefits from a change.",
+            "zh-CN": "比较时间与费用，找出没听到的声音，说明改动能帮到谁。",
+            "ja": "時間と費用を比べ、声を聞けていない人を探し、変更が誰の役に立つかを伝えよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "Eight of twelve swimmers present want later practice. Four others had left for a bus. Report the result and name your next step.",
+              "zh-CN": "在场的十二名游泳队员中有八人想晚点训练，另有四人已去赶车。报道结果，说说下一步怎么做。",
+              "ja": "その場にいた水泳部員十二人中八人が練習を遅らせたいそうです。ほかの四人はバスのため帰りました。結果と次の取材先を伝えよう。"
+            },
+            "model": {
+              "en": "Eight of the twelve swimmers we spoke to want a later start. We'll ask the four who left early how that would affect their ride home.",
+              "zh-CN": "接受采访的十二名队员中有八人希望晚点开始。我们会问问提前离开的四人，这会怎样影响他们乘车回家。",
+              "ja": "話を聞いた十二人中八人が開始を遅らせたいと答えました。先に帰った四人にも、帰りのバスにどんな影響があるか聞きます。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A final off the calendar",
+            "zh-CN": "日程表上消失的决赛",
+            "ja": "予定表から消えた決勝"
+          },
+          "goal": {
+            "en": "Track down an image, separate a player's view from the news and publish a clear update.",
+            "zh-CN": "追溯图片出处，分清参赛者的观点和已核实的消息，写一则进展简讯。",
+            "ja": "画像の出どころをたどり、選手の意見と事実を分けて続報を出そう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A screenshot says the dance contest is full. You confirm only that seats are taken. Write a short update while you check whether dancers can enter.",
+              "zh-CN": "截图显示舞蹈比赛已满员，你只确认了观众席已满。写一则简讯，说明还在核实舞者能否报名。",
+              "ja": "ダンス大会が満員という画像が出回っています。確認できたのは客席が満席ということだけです。参加申込を確認中だと伝える続報を書こう。"
+            },
+            "model": {
+              "en": "All seats for spectators have been taken. We've asked the dance club whether performers can still enter and will update this page at noon.",
+              "zh-CN": "观众席已满。我们已向舞蹈社询问表演者能否继续报名，中午会在本页更新。",
+              "ja": "観客席は満席です。出演者の申込はまだ可能かダンス部に問い合わせました。正午にこのページを更新します。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Who gets a seat?",
+            "zh-CN": "谁能坐到这张桌旁",
+            "ja": "座れるのは誰？"
+          },
+          "goal": {
+            "en": "Follow a proposal from petition to trial and report who is still waiting.",
+            "zh-CN": "跟进提议从联名申请到试行的过程，报道还有谁没能参加。",
+            "ja": "署名から試行まで提案を追い、まだ参加できていない人のことも報じよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "A lunchtime chess trial fills all ten places. Seven names remain on the list. Write a balanced result and a question for the organizer.",
+              "zh-CN": "午休国际象棋活动试办，十个名额全满，仍有七人候补。兼顾两方面写出结果，再向主办者提问。",
+              "ja": "昼休みのチェス体験会は十席が埋まり、七人が順番待ちです。両方の数字を報じ、主催者に質問しよう。"
+            },
+            "model": {
+              "en": "All ten seats were used, and seven students were still waiting. Could you offer another session for those who missed out?",
+              "zh-CN": "十个座位都有人使用，仍有七名学生在等。能为没轮上的同学再开一场吗？",
+              "ja": "十席すべてが使われ、七人が順番を待っていました。参加できなかった人向けにもう一回開けますか。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 7,
@@ -202,9 +1104,9 @@
         "ja": "ちょっと話せる？"
       },
       "description_i18n": {
-        "en": "Try both sides of conversations about friendships, family rules and group chats. Ask, refuse, apologize and listen.",
-        "zh-CN": "练习朋友相处、家庭约定和群聊中的真实对话，学会请求、拒绝、道歉和倾听。",
-        "ja": "友達との付き合い、家のルール、グループチャットで、頼み方、断り方、謝り方を練習します。"
+        "en": "Take both sides of conversations between friends and family. Ask for time alone, set limits in a game, fix a misunderstanding online and run a rainy-day activity together.",
+        "zh-CN": "轮流扮演朋友和家人，练习开口要一点独处时间、约定游戏界限、化解群聊误会，再合作办一场雨天桌游活动。",
+        "ja": "友だちや家族の両方の立場で話してみよう。一人の時間をお願いし、ゲームで守りたいことを伝え、チャットの誤解を解いて、雨の日の遊びを一緒に企画します。"
       },
       "audiences": [
         "teens"
@@ -215,7 +1117,121 @@
         "family",
         "school"
       ],
-      "difficulty": "beginner"
+      "difficulty": "beginner",
+      "sections": [
+        {
+          "title": {
+            "en": "A little room to talk",
+            "zh-CN": "给彼此说话的机会",
+            "ja": "話せる時間をつくる"
+          },
+          "goal": {
+            "en": "Invite a friend, listen to a concern and find another way to spend time together.",
+            "zh-CN": "邀请朋友，听听对方的顾虑，再换个办法一起玩。",
+            "ja": "友だちを誘い、気がかりなことを聞いて、別の過ごし方を考えよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your friend wants to skip a noisy party. Show you understand and offer something quieter for another day.",
+              "zh-CN": "朋友不想去吵闹的聚会。表示理解，另约一天做件安静些的事。",
+              "ja": "友だちはにぎやかなパーティーを休みたいそうです。気持ちを受け止め、別の日に静かにできることに誘おう。"
+            },
+            "model": {
+              "en": "I get it. It's hard to talk with the music so loud. Would you like to walk by the river with me tomorrow?",
+              "zh-CN": "我懂，音乐那么响，都没法好好说话。明天想跟我去河边走走吗？",
+              "ja": "分かるよ。音楽が大きいと話しにくいよね。明日、一緒に川沿いを歩かない？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Things I want to keep to myself",
+            "zh-CN": "有些事我想留给自己",
+            "ja": "自分だけにしておきたいこと"
+          },
+          "goal": {
+            "en": "Say what you can share, explain a limit and offer help you can give.",
+            "zh-CN": "说清自己愿意分享什么、界限在哪儿，再提出力所能及的帮助。",
+            "ja": "何を共有できて、どこまでならよいかを伝え、自分にできる手助けを申し出よう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your cousin asks to borrow your diary for a school task. Keep the private pages to yourself and offer a different example.",
+              "zh-CN": "表亲想借你的日记做作业。说明私密内容不能外借，再提供一个别的例子。",
+              "ja": "いとこが学校の課題で日記を借りたがっています。個人的なページは見せずに、代わりの例を提案しよう。"
+            },
+            "model": {
+              "en": "I'd rather keep my diary private. I can write a new page about our trip to the lake and show you that.",
+              "zh-CN": "我的日记想留给自己看。我可以另外写一页我们去湖边玩的事，拿给你参考。",
+              "ja": "日記は自分だけのものにしておきたいな。湖に行った日のことを新しく一ページ書いて見せるよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Online with friends",
+            "zh-CN": "和朋友一起上网",
+            "ja": "友だちとオンラインで"
+          },
+          "goal": {
+            "en": "Check before sharing a clip, clear up a message and give a friend time to reply.",
+            "zh-CN": "分享片段前先确认，澄清消息，也给朋友留出回应的时间。",
+            "ja": "動画の共有前に確認し、メッセージの誤解を解き、友だちの返事を待とう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A friend asks why you left a game. Explain what happened and ask them to check with you before sharing the final minute.",
+              "zh-CN": "朋友问你为什么中途离开。解释原因，请对方在分享最后一分钟的录像前先问问你。",
+              "ja": "友だちにゲームを抜けた理由を聞かれました。事情を説明し、最後の一分を共有する前に確認してほしいと頼もう。"
+            },
+            "model": {
+              "en": "My brother needed me, so I left in a hurry. You can hear him at the end. Could you check with me before you post that part?",
+              "zh-CN": "我弟弟找我帮忙，所以走得很急。最后能听见他说话。发那段之前能先问问我吗？",
+              "ja": "弟に呼ばれて急いで抜けたんだ。最後に弟の声が入っているよ。その部分を投稿する前に確認してくれる？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A game we made together",
+            "zh-CN": "我们一起做的桌游",
+            "ja": "みんなで作ったゲーム"
+          },
+          "goal": {
+            "en": "Agree on a fair share of the work, offer choices and make room for a new idea.",
+            "zh-CN": "商量公平分工，给参与者选择，听取新主意。",
+            "ja": "仕事の分け方を相談し、参加者に選択肢を出して、新しい案を聞いてみよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "A younger player is nervous about reading a card aloud. Offer two ways to join in and ask which feels better.",
+              "zh-CN": "小玩家不敢当众读卡片。给出两种参与办法，问问哪种更自在。",
+              "ja": "年下の子がカードを声に出して読むのをためらっています。参加する方法を二つ提案し、どちらがいいか聞こう。"
+            },
+            "model": {
+              "en": "We can read the card together, or you can show us the picture and I'll read it. Which would you like to try?",
+              "zh-CN": "我们可以一起读，你也可以展示图画，由我来读。你想试哪一种？",
+              "ja": "一緒に読んでもいいし、絵を見せてくれたら私が読むよ。どっちをやってみたい？"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 8,
@@ -226,9 +1242,9 @@
         "ja": "日記からスピーチまで"
       },
       "description_i18n": {
-        "en": "Type complete examples of journals, reviews, opinion pieces, speeches and letters. See how each writer finds a voice.",
-        "zh-CN": "跟打日记、书评、观点短文、演讲稿和书信，学习用不同口吻表达自己。",
-        "ja": "日記、書評、意見文、スピーチ、手紙を打ちながら、文体の違いを学びます。"
+        "en": "Read a diary and its invitation, a captain's memory and a rookie's thank-you. Write reviews, argue a case and help the North Street club turn neighborhood stories into an exhibition.",
+        "zh-CN": "读日记和邀请函，听队长回忆比赛，再读新人写的感谢信。练写评论和观点短文，跟北街学校写作社一起把街坊故事办成展览。",
+        "ja": "日記と招待状、キャプテンの回想と新人のお礼状を読み比べ、レビューや意見文を書こう。北通り学校の文芸部と一緒に、町の物語を展示にまとめます。"
       },
       "audiences": [
         "teens"
@@ -237,7 +1253,121 @@
         "writing",
         "school"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "A voice for each reader",
+            "zh-CN": "写给不同的读者",
+            "ja": "読み手に合う語り方"
+          },
+          "goal": {
+            "en": "Choose a form and an opening that suit the person who will read your piece.",
+            "zh-CN": "根据读者选择文体，写出合适的开头。",
+            "ja": "誰に読んでもらうかを考えて、文章の形と書き出しを選ぼう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "You got lost on the way to a club. Write the first two lines of a friendly guide for a nervous new member.",
+              "zh-CN": "你去社团的路上迷了路。给紧张的新成员写一份亲切的指南，先写头两句。",
+              "ja": "部室へ行く途中で迷った経験を生かし、不安そうな新入部員にやさしく案内する冒頭の二文を書こう。"
+            },
+            "model": {
+              "en": "If you can hear the drums, you're close. Take the stairs by the gym and look for the door with a shoe holding it open.",
+              "zh-CN": "听到鼓声就快到了。走体育馆旁边的楼梯，找那扇用鞋抵着的门。",
+              "ja": "太鼓が聞こえたらもうすぐだよ。体育館の横の階段を上がって、靴で開けてあるドアを探してね。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "One moment, two voices",
+            "zh-CN": "同一瞬间，两种声音",
+            "ja": "一つの場面、二つの声"
+          },
+          "goal": {
+            "en": "Retell a moment from a second point of view and let one detail change its meaning.",
+            "zh-CN": "换个视角重写同一瞬间，让一个细节带出不同的含义。",
+            "ja": "視点を変えて同じ瞬間を書き直し、一つの細部に別の意味を持たせよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A runner waves just before the finish. Write one line from the runner and one from the friend holding a water bottle.",
+              "zh-CN": "跑者冲线前挥了挥手。分别用跑者和拿水瓶的朋友的口吻写一句话。",
+              "ja": "ゴール手前で走者が手を振りました。走者と水筒を持つ友だちの立場で一文ずつ書こう。"
+            },
+            "model": {
+              "en": "\"I waved to show Dad I could still smile,\" said the runner. \"I thought she wanted water and ran after her,\" said her friend.",
+              "zh-CN": "跑者说：“我挥手让爸爸看看我还有力气笑。”朋友说：“我以为她想喝水，就拿着水追了上去。”",
+              "ja": "走者は「まだ笑えるよと父に手を振った」と言った。友だちは「水が欲しいのかと思って追いかけたよ」と言った。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "An opinion worth testing",
+            "zh-CN": "有依据的观点",
+            "ja": "理由のある意見"
+          },
+          "goal": {
+            "en": "Support a judgment with a specific example and consider who might disagree.",
+            "zh-CN": "用具体例子支持判断，再考虑谁可能有不同意见。",
+            "ja": "判断の根拠になる例を挙げ、違う意見を持つ人のことも考えよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "Review a study app that rewards quick answers. Give one useful feature and explain when you would turn it off.",
+              "zh-CN": "点评一款奖励快速作答的学习应用。举出一个有用的功能，说说什么时候你会把它关掉。",
+              "ja": "早く答えると点が付く学習アプリを評価します。便利な機能を一つ挙げ、どんな時に切るか説明しよう。"
+            },
+            "model": {
+              "en": "The timer helps me practice sums I already know. I switch it off for new problems because I need time to draw them out.",
+              "zh-CN": "计时器帮我练熟悉的算式。碰到新题我就把它关掉，好留出时间画图思考。",
+              "ja": "慣れた計算の練習にはタイマーが便利だ。新しい問題は図を描いて考える時間がほしいので切っている。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A street in print",
+            "zh-CN": "把一条街写进书里",
+            "ja": "町を一冊にまとめる"
+          },
+          "goal": {
+            "en": "Adapt a local story for an invitation, an interview and an exhibition with real readers in mind.",
+            "zh-CN": "围绕街坊故事练写邀请函、采访和展签，考虑不同读者的需要。",
+            "ja": "町の話を題材に、読む人を考えながら招待状、インタビュー、展示の説明文を書き分けよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "You want to display a neighbor's story about an old cinema. Ask permission, say who will see it and offer a chance to check your draft.",
+              "zh-CN": "你想展出邻居讲的老影院故事。征求许可，说明观众是谁，再提出先请对方看稿。",
+              "ja": "近所の人から聞いた古い映画館の話を展示します。許可を求め、誰が見るかを伝え、原稿の確認をお願いしよう。"
+            },
+            "model": {
+              "en": "May I include your cinema story in our school show? Students and their families will see it. I can bring you a copy to check on Friday.",
+              "zh-CN": "我能把您讲的影院故事放进学校展览吗？学生和家长会来参观。周五我可以带稿子来请您过目。",
+              "ja": "映画館のお話を学校の展示で紹介してもいいですか。生徒と家族が見に来ます。金曜日に確認用の原稿をお持ちできます。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 9,
@@ -248,9 +1378,9 @@
         "ja": "大学最初の学期"
       },
       "description_i18n": {
-        "en": "Move into a shared room, navigate tutorials and plan a student event. Pick up the phrases students use on campus.",
-        "zh-CN": "从入住寝室到小组辅导、社团活动，跟新生练习大学校园常用表达。",
-        "ja": "寮への引っ越しから少人数授業や学生イベントまで、大学で使う表現を学びます。"
+        "en": "Follow Jo through a first term of shared breakfasts, rowing photos, bookshop shifts and a history presentation. Make plans with friends and speak up when they need to change.",
+        "zh-CN": "跟着乔度过大学第一学期，和舍友做早餐，拍赛艇照，在书店打工，完成历史课展示。练习和朋友商量计划，遇到变化及时开口。",
+        "ja": "ジョーと大学最初の学期を過ごそう。寮の朝食会、ボート部の撮影、書店のバイト、歴史の発表を通して、友だちと相談し、予定を調整する表現を学びます。"
       },
       "audiences": [
         "college"
@@ -261,7 +1391,121 @@
         "conversation",
         "daily"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "Finding your feet on campus",
+            "zh-CN": "初到校园",
+            "ja": "大学生活の始まり"
+          },
+          "goal": {
+            "en": "Ask for help with classes, equipment and a society event. Offer a practical alternative when plans clash.",
+            "zh-CN": "为上课、借设备和办社团活动寻求帮助，时间冲突时提出替代方案。",
+            "ja": "授業や機材の貸し出し、サークル活動で助けを求め、予定が重なったら別の案を出そう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your art class ends after the equipment desk closes. Explain the problem and ask to return your tripod another time.",
+              "zh-CN": "美术课下课时，器材借还处已经关门。说明情况，询问能否另找时间还三脚架。",
+              "ja": "美術の授業が終わる頃には機材の窓口が閉まっています。事情を説明し、三脚を別の時間に返せるか尋ねよう。"
+            },
+            "model": {
+              "en": "My art class runs until six, and the desk closes at five. Could I bring the tripod back first thing tomorrow?",
+              "zh-CN": "我的美术课上到六点，借还处五点就关门了。我能明天一早来还三脚架吗？",
+              "ja": "美術の授業は6時までで、窓口は5時に閉まります。明日の朝一番に三脚を返してもいいですか？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Breakfast in the shared kitchen",
+            "zh-CN": "公用厨房的早餐会",
+            "ja": "共同キッチンで朝食会"
+          },
+          "goal": {
+            "en": "Check what friends can afford, find a time everyone can make and ask before sharing their work.",
+            "zh-CN": "了解朋友的预算，商量大家都方便的时间，分享别人的作品前先征求同意。",
+            "ja": "友だちの予算を聞き、みんなが参加できる時間を探そう。人の作品を共有するときは許可を取ろう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A friend wants to host a dumpling night. Suggest a way to keep costs down and check whether a friend with a late class can come.",
+              "zh-CN": "朋友想办包饺子聚会。提个省钱的主意，再问问晚课下课的同学能不能赶上。",
+              "ja": "友だちが餃子パーティーを開きます。費用を抑える案を出し、遅くまで授業がある人も来られるか確認しよう。"
+            },
+            "model": {
+              "en": "We could each bring one ingredient. Would a seven o'clock start give Lin enough time to get here after class?",
+              "zh-CN": "我们可以每人带一样食材。七点开始的话，小林下课后能赶到吗？",
+              "ja": "一人一つずつ食材を持ち寄ろうか。7時に始めたら、リンも授業の後で間に合うかな？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Fitting work around classes",
+            "zh-CN": "平衡兼职与课业",
+            "ja": "バイトと授業の両立"
+          },
+          "goal": {
+            "en": "Set limits on your hours, check a record and offer a classmate a specific kind of help.",
+            "zh-CN": "说明可工作的时段，核对记录，告诉同学你能具体帮什么忙。",
+            "ja": "働ける時間を伝え、記録を確認し、クラスメートに手伝えることを具体的に伝えよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your cafe needs help on Saturday, when you have band practice. Tell the manager when you can work and when you must leave.",
+              "zh-CN": "咖啡馆周六缺人，你还有乐队排练。告诉店长你几点能来、最晚几点必须走。",
+              "ja": "土曜はバンドの練習がありますが、カフェも人手不足です。何時から働けて、何時に出る必要があるか店長に伝えよう。"
+            },
+            "model": {
+              "en": "I can open the cafe at eight on Saturday. I'll need to leave by noon to get to band practice.",
+              "zh-CN": "周六早上八点我能来开店。为了赶上乐队排练，最晚中午十二点我就得走。",
+              "ja": "土曜は朝8時に店を開けられます。バンドの練習に間に合うよう、正午までに出る必要があります。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Questions from the back row",
+            "zh-CN": "后排的提问",
+            "ja": "後ろの席からの質問"
+          },
+          "goal": {
+            "en": "Explain a comparison, divide a presentation between partners and say when you can answer a question.",
+            "zh-CN": "解释比较的依据，商量展示分工，说明什么时候能回应提问。",
+            "ja": "比較の根拠を説明し、発表の分担を決め、質問にいつ答えられるか伝えよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "A classmate asks why one meal plan costs more. Explain the difference in what is included and hand over to your partner for the figures.",
+              "zh-CN": "同学问为什么一种食堂套餐更贵。解释套餐内容的差别，再请搭档介绍具体数字。",
+              "ja": "食事プランの一方がなぜ高いのか質問されました。含まれる内容の違いを説明し、具体的な金額の説明はペアの相手に任せよう。"
+            },
+            "model": {
+              "en": "The cheaper plan covers weekdays only. The other one includes weekends. I'll let Sam show you the cost per meal.",
+              "zh-CN": "便宜的方案只包工作日，另一种连周末也包。下面请萨姆介绍每餐的费用。",
+              "ja": "安い方は平日だけですが、もう一方は週末も含んでいます。一食あたりの金額はサムが説明します。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 10,
@@ -272,9 +1516,9 @@
         "ja": "大学の英語ライティング"
       },
       "description_i18n": {
-        "en": "Study model paragraphs, project abstracts, comparisons and critiques. Practice making a precise claim and explaining its limits.",
-        "zh-CN": "跟打段落、项目摘要、对比分析和评论，练习提出清晰的论点并说明局限。",
-        "ja": "段落、要旨、比較、批評の例を読み、主張を明確にし、その限界を示す表現を学びます。"
+        "en": "Revise a library study, investigate dinner after choir practice and review an exhibition of sounds from three cities. Try each edit yourself, then compare your choices with the writers' drafts.",
+        "zh-CN": "修改图书馆调查报告，追踪合唱排练后的晚餐问题，再为三座城市的声音展写评论。先动手改写，再对照作者的不同版本。",
+        "ja": "図書館の調査報告を直し、合唱練習後の夕食事情を取材し、三都市の音を集めた展示を批評します。自分で推敲してから書き手の原稿と比べましょう。"
       },
       "audiences": [
         "college",
@@ -284,7 +1528,121 @@
         "writing",
         "campus"
       ],
-      "difficulty": "advanced"
+      "difficulty": "advanced",
+      "sections": [
+        {
+          "title": {
+            "en": "What a seat count can tell you",
+            "zh-CN": "座位统计能说明什么",
+            "ja": "座席数から読み取れること"
+          },
+          "goal": {
+            "en": "Turn a broad topic into a measurable question, report a comparison and state what the counts leave unknown.",
+            "zh-CN": "把大话题改成能用数据回答的问题，写出比较结果，说明统计还不能回答什么。",
+            "ja": "広いテーマを測定できる問いに絞り、比較の結果と数値だけでは分からない点を書こう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "You counted twelve laptops in the lounge and four in the cafe at noon. Replace the claim that students study harder in the lounge with a finding and a limit.",
+              "zh-CN": "中午你在休息室数到十二台笔记本电脑，在咖啡厅数到四台。把“学生在休息室学得更用功”改写成观察结果和局限。",
+              "ja": "正午にラウンジで12台、カフェで4台のパソコンを数えました。「ラウンジの学生の方が熱心に勉強する」を観察結果と限界に書き換えよう。"
+            },
+            "model": {
+              "en": "At noon we counted twelve laptops in the lounge and four in the cafe. We could not tell what their owners were doing or how long they stayed.",
+              "zh-CN": "中午我们在休息室数到十二台笔记本电脑，在咖啡厅数到四台。我们无法判断使用者当时在做什么，也不知道他们待了多久。",
+              "ja": "正午にラウンジで12台、カフェで4台のパソコンを確認した。利用者の作業内容や滞在時間は分からなかった。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A trial the library can use",
+            "zh-CN": "给图书馆一份实用的试行报告",
+            "ja": "図書館で役立つ試行報告"
+          },
+          "goal": {
+            "en": "Define what you count, compare matching periods and write a recommendation that acknowledges missing information.",
+            "zh-CN": "界定统计单位，对比相同时间段的数据，在建议中交代信息缺口。",
+            "ja": "数える単位を決め、同じ期間で比較し、欠けている情報にも触れて提案を書こう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A locker log shows six requests on Monday and a blank on Tuesday. Write a note for the manager explaining what to check before adding the days together.",
+              "zh-CN": "储物柜登记表周一有六次申请，周二一栏空白。给管理员写个便条，说明合计之前要核实什么。",
+              "ja": "ロッカーの記録は月曜が6件、火曜は空欄です。合計を出す前に何を確認するか、管理者へのメモを書こう。"
+            },
+            "model": {
+              "en": "Monday's log shows six requests. Tuesday's entry is blank. Could we check with the desk whether there were no requests or the record is missing before we report a total?",
+              "zh-CN": "周一登记了六次申请，周二一栏空着。汇报总数前，能否向服务台确认周二是没人申请，还是记录缺失？",
+              "ja": "月曜は6件で、火曜は空欄です。合計を出す前に、火曜は依頼がなかったのか、記録が抜けたのかを窓口に確認しませんか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Reporting dinner after rehearsal",
+            "zh-CN": "调查排练后的晚饭",
+            "ja": "練習後の夕食を取材する"
+          },
+          "goal": {
+            "en": "Combine dated observations with interviews, attribute an estimate and make clear when a service is still a proposal.",
+            "zh-CN": "结合有日期的观察和采访，交代估算来自谁，写清服务是否还在提议阶段。",
+            "ja": "日付のある観察と取材を組み合わせ、見積もりの出所を示し、サービスが提案段階なら明記しよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A coach estimates that ten players would use a late bus. The student paper says the bus starts on Friday. Write a correction distinguishing the estimate from the decision.",
+              "zh-CN": "教练估计有十名球员会搭晚班车。校报却说周五就发车。写一则更正，区分估算和已经作出的决定。",
+              "ja": "コーチは夜のバスを選手10人が利用すると見込んでいます。学生新聞は金曜に運行開始と報じました。見込みと決定を区別して訂正を書こう。"
+            },
+            "model": {
+              "en": "We were wrong to announce a Friday start. The coach estimates that ten players would use a late bus. The college is still considering the proposal.",
+              "zh-CN": "我们误报了周五发车的消息。教练估计会有十名球员搭乘晚班车，学院仍在考虑这项提议。",
+              "ja": "金曜から運行すると報じたのは誤りでした。コーチは夜のバスを選手10人が利用すると見込んでいます。大学ではまだ提案を検討中です。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Writing a critical review",
+            "zh-CN": "写一篇有依据的评论",
+            "ja": "根拠のある批評を書く"
+          },
+          "goal": {
+            "en": "Describe a work precisely, defend a judgment and revise it in light of a different experience.",
+            "zh-CN": "准确描述作品，为评价提供依据，再根据不同体验修正观点。",
+            "ja": "作品を正確に描写し、評価の理由を説明し、異なる体験を踏まえて見直そう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "A gallery gives visitors a map only at the exit. You liked discovering rooms by chance, but a friend missed the last display. Review the choice and suggest one change.",
+              "zh-CN": "展馆只在出口提供地图。你喜欢随意探索，却有朋友漏看了最后一个展区。评价这个安排，并提出一项调整。",
+              "ja": "展示室の地図は出口にしかありません。あなたは偶然の発見を楽しみましたが、友人は最後の展示を見落としました。この工夫を評価し、改善案を一つ書こう。"
+            },
+            "model": {
+              "en": "I enjoyed finding a new room around each corner. My friend walked past the last display without seeing it. A folded map at the entrance would let visitors decide when to look.",
+              "zh-CN": "我喜欢每拐一个弯就发现一间新展室。朋友却从最后一个展区旁走过，没看到展品。入口放一张折叠地图，就能让访客自己决定什么时候看。",
+              "ja": "角を曲がるたびに新しい部屋を見つけるのが楽しかった。友人は最後の展示に気づかず通り過ぎた。入口に折り畳んだ地図があれば、見るタイミングを自分で選べる。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 11,
@@ -295,9 +1653,9 @@
         "ja": "初めてのインターン"
       },
       "description_i18n": {
-        "en": "Follow a student from the first interview to a final handover. Clarify a brief, ask for feedback and discuss a mistake.",
-        "zh-CN": "跟实习生从面试走到交接，练习确认任务、请求反馈和说明失误。",
-        "ja": "面接から最終日の引き継ぎまで、指示の確認、意見の求め方、ミスの説明を練習します。"
+        "en": "Follow two interns at Kite Print from interview to handover. Ask for feedback, plan a school workshop, quote for concert shirts and describe your own contribution in a job application.",
+        "zh-CN": "跟着两位印刷工作室实习生，从面试走到交接。练习征求反馈、筹备校内工作坊、为演出衫报价，并在求职时说清自己的贡献。",
+        "ja": "印刷工房の実習生二人を面接から引き継ぎまで追います。助言を求め、学校での体験授業を企画し、コンサート用シャツの見積もりを出し、応募先に自分の実績を伝えます。"
       },
       "audiences": [
         "college",
@@ -308,7 +1666,121 @@
         "conversation",
         "campus"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "Ari's first print job",
+            "zh-CN": "阿里的第一笔印刷订单",
+            "ja": "アリが初めて担当する印刷の仕事"
+          },
+          "goal": {
+            "en": "Clarify an assignment, ask for specific feedback and explain how you will fix a mistake.",
+            "zh-CN": "问清任务，针对具体问题征求反馈，说明如何补救失误。",
+            "ja": "仕事内容を確認し、具体的に助言を求め、ミスの直し方を伝えよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "The date on a poster is correct but hard to read. Ask a colleague to check your revision and tell them when you can send it to the customer.",
+              "zh-CN": "海报上的日期没错，但看不清楚。请同事检查修改稿，再说明什么时候能发给顾客。",
+              "ja": "ポスターの日付は合っていますが読みにくいです。修正版の確認を同僚に頼み、いつお客さんに送れるか伝えよう。"
+            },
+            "model": {
+              "en": "I've made the date larger. Could you check it from across the room? If it's clear, I can send the new poster by two.",
+              "zh-CN": "我把日期放大了。你能站到房间另一头看看吗？如果看得清，我两点前就能发新版海报。",
+              "ja": "日付を大きくしました。部屋の反対側から見てもらえますか。読めれば2時までに新しいポスターを送れます。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Ren takes a lesson to school",
+            "zh-CN": "小任给学生上体验课",
+            "ja": "レンが学校で体験授業を担当"
+          },
+          "goal": {
+            "en": "Estimate the time and cost of a visit, explain a process simply and ask how someone got an answer.",
+            "zh-CN": "估算到校活动的时间和成本，把流程讲明白，追问对方是怎么算出来的。",
+            "ja": "訪問にかかる時間と費用を見積もり、作業を分かりやすく説明し、答えを出した手順を尋ねよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A class needs thirty bookmarks. One sheet makes six, but a pupil wants six sheets. Check the reasoning and explain what an extra sheet would allow.",
+              "zh-CN": "班里需要三十张书签，每张纸能做六张，有位学生却要六张纸。问问理由，再说明多一张纸能做什么。",
+              "ja": "しおりを30枚作ります。紙1枚で6枚作れますが、生徒が紙を6枚欲しいと言います。理由を聞き、余分な1枚の使い道を説明しよう。"
+            },
+            "model": {
+              "en": "Five sheets give us thirty bookmarks. How did you get six sheets? An extra one would let us try the design before we cut the rest.",
+              "zh-CN": "五张纸能做三十张书签。你怎么算出要六张纸的？多一张可以让我们先试做，再裁其余的。",
+              "ja": "紙5枚でしおりが30枚作れるね。6枚と考えた理由を教えてくれる？ もう1枚あれば、残りを切る前に試作できるね。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A quote for the music club",
+            "zh-CN": "给音乐社报价",
+            "ja": "音楽サークルへの見積もり"
+          },
+          "goal": {
+            "en": "Explain what a price includes, offer a lower-cost option and check who can approve the final design.",
+            "zh-CN": "解释报价包含什么，提出省钱的选项，再确认谁能给设计定稿。",
+            "ja": "見積もりに含まれる内容を伝え、安くできる案を示し、デザインの最終確認を誰に頼むか確かめよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A dance group wants two colors on its bags but has a small budget. Explain your one-color price and ask who can approve a change.",
+              "zh-CN": "舞蹈社想在包上印两种颜色，但预算有限。说明单色报价，问谁能批准修改。",
+              "ja": "ダンス部はバッグを2色で印刷したいのですが予算が限られています。1色での見積もりを伝え、変更を承認できる人を尋ねよう。"
+            },
+            "model": {
+              "en": "The price includes one color on each bag. We can stay within your budget if we print the whole design in blue. Who can approve that change?",
+              "zh-CN": "报价包含每只包印一种颜色。整个图案都用蓝色印就不会超预算。哪位能确认这个改动？",
+              "ja": "この価格にはバッグ1枚につき1色の印刷が含まれます。全部青にすれば予算内に収まります。どなたに変更の承認をお願いできますか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Putting experience into words",
+            "zh-CN": "把实习经历讲清楚",
+            "ja": "経験を言葉にする"
+          },
+          "goal": {
+            "en": "Agree on a remedy, report what you can verify and describe your own responsibility in an interview.",
+            "zh-CN": "商量补救办法，汇报能核实的结果，面试时说清自己的职责。",
+            "ja": "対応策を相談し、確認できた結果を報告し、面接で自分が担当した仕事を説明しよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "An interviewer asks about an order that arrived late. Explain what you did, give a concrete result and credit a teammate.",
+              "zh-CN": "面试官问起一笔迟到的订单。说说你做了什么，给出具体结果，并说明同事的贡献。",
+              "ja": "面接で納品が遅れた注文について聞かれました。自分の対応と具体的な結果を話し、同僚の貢献にも触れよう。"
+            },
+            "model": {
+              "en": "I called the buyer and arranged delivery in two parts. We got forty programs to the hall before the show. My teammate brought the rest at the break.",
+              "zh-CN": "我联系买家，安排分批送货。开演前有四十份节目单送到了礼堂，同事在中场休息时送来了剩下的。",
+              "ja": "購入者に連絡して納品を2回に分けました。開演前にプログラム40部を会場に届け、残りは同僚が休憩時間に届けてくれました。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 12,
@@ -319,9 +1791,9 @@
         "ja": "留学と旅の英語"
       },
       "description_i18n": {
-        "en": "Travel with a student on exchange. Ask about fares, fix a reservation and find your way in an unfamiliar city.",
-        "zh-CN": "和交换生一起查票价、改预订、在陌生城市问路，练习旅行和留学对话。",
-        "ja": "交換留学生と一緒に、運賃を尋ね、予約を変更し、知らない街で道を聞いてみましょう。"
+        "en": "Join Lian and her friends on an exchange, a sound walk in Guangzhou and Penang and a radio show in Hanoi. Check travel details, guide a group and ask permission to share a story.",
+        "zh-CN": "跟着陈莲和朋友们参加交换项目，在广州和槟城循声逛街，到河内做广播节目。练习核实行程、带队出行和征求他人同意后再分享故事。",
+        "ja": "リアンたちと交換留学を経験し、広州とペナンで音を集め、ハノイでラジオ番組を作ります。旅程の確認や道案内、取材した話の使用許可の取り方を学びます。"
       },
       "audiences": [
         "college",
@@ -333,7 +1805,121 @@
         "daily",
         "campus"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "A new city and an island trip",
+            "zh-CN": "初到异乡和周末海岛游",
+            "ja": "初めての街と週末の島旅"
+          },
+          "goal": {
+            "en": "Confirm where to meet, check what a ticket covers and explain what has gone wrong with a booking.",
+            "zh-CN": "确认碰面地点，问清车船票能用到哪一段，说明预订出了什么问题。",
+            "ja": "待ち合わせ場所や切符の有効区間を確認し、予約の間違いを説明しよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your hostel offers a ride from the station. There are two exits and your train is late. Ask where to wait and whether the ride is still available.",
+              "zh-CN": "旅舍可以到车站接你。车站有两个出口，火车又晚点了。问清在哪里等，是否还能来接。",
+              "ja": "宿が駅まで迎えに来てくれます。出口は二つあり、列車も遅れています。どこで待てばいいか、まだ迎えを頼めるか聞こう。"
+            },
+            "model": {
+              "en": "My train is twenty minutes late. Can you still pick me up? Should I wait at the east exit or the west one?",
+              "zh-CN": "我的火车晚了二十分钟。你们还能来接我吗？我该在东出口还是西出口等？",
+              "ja": "列車が20分遅れています。まだ迎えに来てもらえますか。東口と西口のどちらで待てばいいでしょうか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Guangzhou by ear",
+            "zh-CN": "听见广州",
+            "ja": "音で巡る広州"
+          },
+          "goal": {
+            "en": "Check local names and measures, order food the way you like it and explain a problem with a sound map.",
+            "zh-CN": "询问当地叫法和计量方式，按自己的口味点餐，解释声音地图出了什么问题。",
+            "ja": "地元の呼び名や量の単位を確かめ、好みに合わせて注文し、音の地図の間違いを説明しよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "At a tea stall in Guangzhou, you like a sample but cannot read the label. Ask for the name in writing and find out how much a small amount costs.",
+              "zh-CN": "你在广州的茶摊试到一款喜欢的茶，却看不懂标签。请摊主写下茶名，再问买一点要多少钱。",
+              "ja": "広州の茶店で試飲したお茶が気に入りましたが、表示が読めません。名前を書いてもらい、少量の値段を聞こう。"
+            },
+            "model": {
+              "en": "Could you write the name of this tea in my notebook? How much would fifty grams cost?",
+              "zh-CN": "能把这款茶的名字写在我的本子上吗？五十克多少钱？",
+              "ja": "このお茶の名前をノートに書いてもらえますか。50グラムだといくらですか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A walk through Penang",
+            "zh-CN": "带队逛槟城",
+            "ja": "ペナンの街歩き"
+          },
+          "goal": {
+            "en": "Describe a route, negotiate a change with a shop owner and adapt a walk to different needs.",
+            "zh-CN": "介绍路线，和店主商量调整安排，根据参与者的需要修改步行方案。",
+            "ja": "道順を伝え、店の人に予定の変更を相談し、参加者の都合に合わせてコースを調整しよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A visitor wants to see a craft workshop but cannot stand for long. Ask the owner about seating and offer a shorter visit.",
+              "zh-CN": "一位游客想看手工艺演示，但不能久站。问问店主有没有座位，并提议缩短参观时间。",
+              "ja": "工房の見学を希望する人が長く立っていられません。座れる場所があるか店主に聞き、見学を短くする案を出そう。"
+            },
+            "model": {
+              "en": "One of our visitors has trouble standing for long. Is there a chair near the workbench? We could stay for just the first ten minutes.",
+              "zh-CN": "我们有位游客不方便久站。工作台附近有椅子吗？我们也可以只看开头十分钟。",
+              "ja": "長い間立っていられない方がいます。作業台の近くに椅子はありますか。最初の10分だけ見学することもできます。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Hanoi on the radio",
+            "zh-CN": "河内电台见",
+            "ja": "ハノイからラジオで"
+          },
+          "goal": {
+            "en": "Check what a speaker means, ask how an interview may be used and give directions that work after dark.",
+            "zh-CN": "核实对方的意思，确认采访内容可以怎样使用，给出晚上也能照着走的路线。",
+            "ja": "相手の意図や取材音声の利用範囲を確認し、夜でも迷わない道順を伝えよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "A musician agreed to a classroom recording. You now want a short clip for a student podcast. Ask for permission and offer a choice about credit.",
+              "zh-CN": "一位乐手同意在课堂上播放录音。现在你想在学生播客中用一小段。征求同意，再让对方选择是否署名。",
+              "ja": "授業での録音使用を許可してくれた演奏者に、学生のポッドキャストでも一部を使ってよいか聞き、名前を出すか選んでもらおう。"
+            },
+            "model": {
+              "en": "May we use thirty seconds of your song in our student podcast? We can introduce you by name or leave your name out if you prefer.",
+              "zh-CN": "我们可以在学生播客里放三十秒你的歌吗？我们可以介绍你的名字，你愿意的话也可以不署名。",
+              "ja": "学生のポッドキャストで曲を30秒使ってもいいですか。お名前を紹介することも、伏せることもできます。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 13,
@@ -344,9 +1930,9 @@
         "ja": "暮らしの英会話"
       },
       "description_i18n": {
-        "en": "Practice everyday exchanges at the bakery, on the phone and around town. Ask follow-up questions and check details.",
-        "zh-CN": "在面包店、电话里、街坊间练习日常对话，学会追问和核对细节。",
-        "ja": "パン屋や電話、街中での会話を通して、質問を重ねたり、詳細を確認したりします。"
+        "en": "Follow Ed from a new flat and a job at a flower shop to a family visit in Guangzhou. Ask for what you need, compare choices and make plans with other people.",
+        "zh-CN": "跟着埃德搬新家、去花店上班，再到广州探亲。练习说出需求、比较选项，和别人一起做安排。",
+        "ja": "エドの新居や花屋での仕事、広州の家族を訪ねる旅を通して、希望を伝え、選択肢を比べ、人と予定を立てる練習をします。"
       },
       "audiences": [
         "adults",
@@ -357,7 +1943,121 @@
         "daily",
         "conversation"
       ],
-      "difficulty": "beginner"
+      "difficulty": "beginner",
+      "sections": [
+        {
+          "title": {
+            "en": "Around a new home",
+            "zh-CN": "新家附近",
+            "ja": "新しい家の近くで"
+          },
+          "goal": {
+            "en": "Ask for something in a shop or at home and check one detail.",
+            "zh-CN": "在店里或家里提出请求，再确认一个细节。",
+            "ja": "店や家で頼み事をして、気になる点を一つ確かめよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your neighbour has a spare lamp. Ask to borrow it for dinner tonight and check when to bring it back.",
+              "zh-CN": "邻居有盏闲置的灯。借来今晚吃饭时用，问问什么时候归还。",
+              "ja": "隣の人に今晩の食事で使う照明を借りて、いつ返せばいいか尋ねよう。"
+            },
+            "model": {
+              "en": "Could I borrow your lamp for dinner tonight? Would it be all right to bring it back tomorrow morning?",
+              "zh-CN": "今晚吃饭时能借用一下你的灯吗？明早还你可以吗？",
+              "ja": "今晩の食事に照明をお借りできますか。明日の朝お返ししてもいいですか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Shopping and having a guest",
+            "zh-CN": "买东西，招待客人",
+            "ja": "買い物と来客の準備"
+          },
+          "goal": {
+            "en": "Compare price, size or time and explain why one choice suits you.",
+            "zh-CN": "比较价格、大小或时间，说说自己为什么这么选。",
+            "ja": "値段や大きさ、時間を比べて、自分に合うものを選んだ理由を伝えよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A friend is staying one night. Towels come in packs of two or six. Tell the shop assistant which pack you want, why, and how you want to pay.",
+              "zh-CN": "朋友来住一晚。毛巾有两条装和六条装。告诉店员你选哪种、为什么、想怎么付款。",
+              "ja": "友人が一泊します。タオルは2枚入りと6枚入り。店員にどちらを買うか、理由と支払い方法も伝えよう。"
+            },
+            "model": {
+              "en": "I'll take the pack of two. One friend's coming for the night, so two will be enough. Can I pay by card?",
+              "zh-CN": "我要两条装的。就一个朋友来住一晚，两条够了。可以刷卡吗？",
+              "ja": "2枚入りにします。友人が一人泊まるだけなので、2枚で足ります。カードで払えますか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Getting around Guangzhou",
+            "zh-CN": "在广州出行",
+            "ja": "広州の街を歩く"
+          },
+          "goal": {
+            "en": "Give directions from a landmark and agree on a meeting place.",
+            "zh-CN": "用地标指路，约好碰头地点。",
+            "ja": "目印を使って道を案内し、待ち合わせ場所を決めよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A visitor is at the bookshop opposite your building. Explain how to get to your floor and say where you will wait.",
+              "zh-CN": "客人在你家楼对面的书店。告诉对方怎么到你家那一层，约好在哪儿等。",
+              "ja": "お客さんが向かいの本屋にいます。家のある階までの行き方と、どこで待つかを伝えよう。"
+            },
+            "model": {
+              "en": "Cross the road at the lights and go in through the glass doors. Take the lift to the third floor. I'll wait by the lift.",
+              "zh-CN": "从红绿灯处过马路，走玻璃门进来。坐电梯到三楼。我在电梯口等你。",
+              "ja": "信号で道を渡り、ガラスのドアから入って、エレベーターで3階まで来てね。エレベーターの前で待ってるよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A meal together",
+            "zh-CN": "一起张罗一顿饭",
+            "ja": "みんなで食事を"
+          },
+          "goal": {
+            "en": "Check a guest's preferences and share out the work of making a meal.",
+            "zh-CN": "问清客人的饮食偏好，商量怎么分工做饭。",
+            "ja": "お客さんの好みを聞き、食事の準備を分担しよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "A friend is coming for noodles. Ask about food they avoid, offer to make the soup and ask them to bring one thing.",
+              "zh-CN": "朋友来家里吃面。问问有什么忌口，主动说你来煮汤，请对方带一样东西。",
+              "ja": "友人が麺料理を食べに来ます。食べないものを聞き、スープ作りを引き受け、一品持ってきてもらおう。"
+            },
+            "model": {
+              "en": "Is there anything you don't eat? I'll make the soup for the noodles. Could you bring some fruit for afterwards?",
+              "zh-CN": "你有什么不吃的吗？我来煮面汤。你能带点饭后吃的水果吗？",
+              "ja": "何か食べないものはある？ 麺のスープは私が作るね。食後の果物を持ってきてもらえる？"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 14,
@@ -368,9 +2068,9 @@
         "ja": "同じ屋根の下で"
       },
       "description_i18n": {
-        "en": "Three generations share a building above a shop. Read linked stories about care, privacy, work and making a home.",
-        "zh-CN": "一家三代住在小店楼上。在相连的故事里，读懂他们如何分担照护、尊重隐私、经营家庭。",
-        "ja": "店の上に暮らす三世代の物語。家族の世話、プライバシー、仕事や家づくりを描きます。"
+        "en": "A cloth shop, three generations and a standing date for tea. Read Nina's stories of moving home, teaching a sewing class, saying goodbye to a neighbour and giving an old ambition another chance.",
+        "zh-CN": "一家布店，三代人，还有每周的茶约。跟着妮娜搬家、教缝纫、为街坊送行，读懂一家人如何给彼此留出追梦的时间。",
+        "ja": "布地店と三世代の家族、そしてお茶の約束。ニーナの語りで、引っ越し、裁縫教室、ご近所さんの送別会、昔の夢への再挑戦を読みます。"
       },
       "audiences": [
         "adults"
@@ -380,7 +2080,121 @@
         "stories",
         "daily"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "Sharing the flat above the shop",
+            "zh-CN": "布店楼上的日子",
+            "ja": "店の上で一緒に暮らす"
+          },
+          "goal": {
+            "en": "Explain a need for company or privacy and agree on a routine that works at home.",
+            "zh-CN": "说出自己想要陪伴或独处的需要，和家人商量合适的日常安排。",
+            "ja": "一緒に過ごしたいときも一人でいたいときも、希望を伝えて家族と決め事をしよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your father likes to talk while you finish work at home. Ask for a quiet half hour and suggest something you could do together afterwards.",
+              "zh-CN": "你在家收尾工作，父亲想和你聊聊。请他给你半小时安静的时间，约他之后一起做件事。",
+              "ja": "在宅の仕事を終えるころ、お父さんが話しかけてきます。30分だけ静かにしてもらい、その後一緒にすることを提案しよう。"
+            },
+            "model": {
+              "en": "Dad, I need half an hour to finish this. Could we go for a walk at six? I'd love to hear about your day.",
+              "zh-CN": "爸，我还得半小时才能忙完。六点咱们一起散步好吗？我想听听你今天过得怎么样。",
+              "ja": "お父さん、これを終えるのにあと30分ほしいんだ。6時に散歩しない？ 今日の話を聞きたいな。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Thursday evenings",
+            "zh-CN": "每周四的缝纫课",
+            "ja": "木曜の夜の裁縫教室"
+          },
+          "goal": {
+            "en": "Offer specific help, set a limit on your time and suggest when to finish the rest.",
+            "zh-CN": "说明能帮什么忙、能帮多久，再约时间把剩下的事做完。",
+            "ja": "手伝える内容と時間を具体的に伝え、残りをいつ片付けるか相談しよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A neighbour wants help painting a room tonight. You have an early start tomorrow. Say what you can do now and offer another time for the rest.",
+              "zh-CN": "邻居今晚想请你帮忙刷墙，但你明早要早起。说说现在能做什么，另约个时间做剩下的活儿。",
+              "ja": "近所の人に今夜の部屋のペンキ塗りを頼まれました。明日は早起きです。今できる分と残りを手伝える日を伝えよう。"
+            },
+            "model": {
+              "en": "I can help move the furniture until eight. I'm up early tomorrow. Could I come back on Saturday to help with the painting?",
+              "zh-CN": "我可以帮忙搬家具到八点。明天得早起，我周六再来帮你刷墙行吗？",
+              "ja": "8時までなら家具を動かすのを手伝えるよ。明日は早いんだ。土曜に改めて塗りに来てもいい？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A farewell meal for the street",
+            "zh-CN": "街坊的送别饭",
+            "ja": "ご近所の送別会"
+          },
+          "goal": {
+            "en": "Ask the guest of honour what they want and work within a budget or a practical limit.",
+            "zh-CN": "询问主角的心愿，根据预算或实际条件调整安排。",
+            "ja": "主役の希望を聞いて、予算や場所の制約に合わせて計画を立てよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "A friend is moving away. Ask what kind of send-off they would enjoy and suggest a way to keep costs down for the guests.",
+              "zh-CN": "朋友要搬走了。问问对方喜欢怎样的送别活动，再提个能帮大家省钱的方案。",
+              "ja": "友人が引っ越します。どんな送別会にしたいか聞き、みんなの負担を抑える案を出そう。"
+            },
+            "model": {
+              "en": "Would you enjoy a picnic by the river? We could each bring a dish from home so nobody has to spend much.",
+              "zh-CN": "去河边野餐你喜欢吗？我们每人从家里带道菜，大家都不用花太多钱。",
+              "ja": "川辺でピクニックはどう？ みんなが一品ずつ持ち寄れば、あまりお金がかからないよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A day of her own",
+            "zh-CN": "属于她的一天",
+            "ja": "自分のための一日"
+          },
+          "goal": {
+            "en": "Talk through a change in family responsibilities while leaving room for each person's choices.",
+            "zh-CN": "商量怎么调整家庭分工，给每个人留出自己做决定的空间。",
+            "ja": "家族の役割の変化について話し合い、それぞれの選択を尊重しよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your sister wants to stop helping at the family cafe on Saturdays. Ask about her plans without pressing her and suggest a trial arrangement.",
+              "zh-CN": "姐姐想不再每周六到家里的咖啡馆帮忙。委婉地问问她的打算，提出一个可以试行的安排。",
+              "ja": "姉が土曜の家の喫茶店の手伝いをやめたいと言っています。無理に聞き出さずに予定を尋ね、お試しの案を出そう。"
+            },
+            "model": {
+              "en": "Would you like to tell me what you have in mind for Saturdays? We could try closing after lunch for a month and see how it goes.",
+              "zh-CN": "愿意跟我聊聊你周六想做什么吗？我们可以试一个月，周六午饭后就打烊，看看怎么样。",
+              "ja": "土曜日に何をしたいか、よかったら聞かせて。1か月だけ土曜はランチのあとに閉めて、様子を見ようか。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 15,
@@ -391,9 +2205,9 @@
         "ja": "会議とチームの英語"
       },
       "description_i18n": {
-        "en": "Join a team preparing a public exhibition. Negotiate scope, disagree tactfully, report delays and reach decisions.",
-        "zh-CN": "加入筹备展览的团队，练习商量范围、得体地提出异议、汇报延期和达成共识。",
-        "ja": "展示会を準備するチームで、範囲の調整、丁寧な反論、遅れの報告や意思決定を練習します。"
+        "en": "Chair a meeting about an exhibition, plan interviews with Sunday workers and test story cards on a bus. Work with colleagues in Guangzhou and Penang to compare costs, check assumptions and share decisions.",
+        "zh-CN": "从开会筹展到采访周日上班的人，再到公交车上试用故事卡。和广州、槟城的伙伴一起核算开销、核实猜想、达成共识。",
+        "ja": "展示会の打ち合わせから、日曜に働く人への取材、バス車内でのカードの試用まで。広州やペナンの仲間と費用や仮説を確かめ、方針を決めます。"
       },
       "audiences": [
         "adults",
@@ -403,7 +2217,121 @@
         "work",
         "conversation"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "Getting an exhibition ready",
+            "zh-CN": "筹备展览",
+            "ja": "展示会の準備"
+          },
+          "goal": {
+            "en": "Name the decision a meeting must reach, hear a concern and assign the next job.",
+            "zh-CN": "说清会议要做的决定，听取顾虑，再明确下一步由谁负责。",
+            "ja": "会議で決めたいことを示し、懸念を聞いて次の担当者を決めよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Two teams want the same room for a training day. Open a short meeting, ask what matters most and offer to check another room.",
+              "zh-CN": "两组人想在培训日用同一间教室。主持一个短会，问清最重要的需求，主动去查看另一间教室。",
+              "ja": "研修日に二つのチームが同じ部屋を希望しています。会議を始め、優先事項を聞き、別の部屋の確認を引き受けよう。"
+            },
+            "model": {
+              "en": "We need to agree on rooms by noon. What does each team need most? I'll check whether the room upstairs has enough seats.",
+              "zh-CN": "我们得在中午前定下场地。两个组各自最需要什么？我去看看楼上那间的座位够不够。",
+              "ja": "正午までに部屋を決めましょう。各チームにとって一番大切な条件は何ですか。上の階の部屋の席数は私が確認します。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Listening to Sunday workers",
+            "zh-CN": "听听周日上班的人怎么说",
+            "ja": "日曜に働く人の声を聞く"
+          },
+          "goal": {
+            "en": "Agree on the time, effort and permission needed for a short interview.",
+            "zh-CN": "为短访谈商定时间、人手和需要征得的同意。",
+            "ja": "短い取材に必要な時間や人手、許可について合意しよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A hotel cleaner can spare ten minutes after a shift. Propose one question, limit the visit and explain how you will ask to use the answer.",
+              "zh-CN": "酒店保洁员下班后能抽出十分钟。提出一个问题，限定采访时长，说明使用回答前会如何征得同意。",
+              "ja": "ホテルの清掃担当者が終業後に10分取れます。質問を一つ考え、時間を区切り、回答を使う許可をどう得るか伝えよう。"
+            },
+            "model": {
+              "en": "Could we talk for ten minutes after your shift? What do you check first in an empty room? I'll send you the quote for approval before we print it.",
+              "zh-CN": "下班后能聊十分钟吗？进空房间你最先检查什么？印刷前我会把要引用的话发给你，请你确认。",
+              "ja": "お仕事のあと10分伺えますか。空室で最初に何を確認しますか。引用部分は印刷前にお送りして、了承をいただきます。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "One project in three cities",
+            "zh-CN": "三座城市的协作",
+            "ja": "三つの街で進める企画"
+          },
+          "goal": {
+            "en": "Confirm local constraints, clarify a cost and check what each partner has agreed to deliver.",
+            "zh-CN": "确认各地的限制，问清成本，复述各方承诺交付的内容。",
+            "ja": "各地の制約や費用を確かめ、各チームが何を届けるか確認しよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "Two offices will share a welcome leaflet. Check who reviews each translation and ask the printer to separate the fixed fee from the cost per copy.",
+              "zh-CN": "两个办公室共用一份迎新单页。确认译文分别由谁校对，请印厂列出固定费用和每份单价。",
+              "ja": "二つの事業所で共通の案内を作ります。翻訳を誰が確認するか尋ね、印刷所には固定費と単価を分けてもらおう。"
+            },
+            "model": {
+              "en": "Could each office name a reader for its translation today? I'll ask the printer to list the setup fee and the price per copy separately.",
+              "zh-CN": "两个办公室能在今天各指定一位译文校对人吗？我会请印厂把开机费和每份单价分开列。",
+              "ja": "今日中に各事業所で翻訳の確認者を決めていただけますか。印刷所には初期費用と1部あたりの単価を分けて出してもらいます。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Testing on a real route",
+            "zh-CN": "在运营线路上试用",
+            "ja": "実際の路線で試す"
+          },
+          "goal": {
+            "en": "Separate observations from guesses, test one change and agree who will review the result.",
+            "zh-CN": "分清观察结果和猜测，一次试一项改动，约定谁来复盘。",
+            "ja": "観察と推測を区別し、一つの変更を試して結果を確認する担当を決めよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "Few visitors used a new help desk. Tell the team what you know, suggest a test of the sign and offer to report the result.",
+              "zh-CN": "新咨询台少有人用。说清已知情况，提议测试指示牌，主动汇报结果。",
+              "ja": "新しい案内窓口の利用が少ないようです。わかっている事実を伝え、標識のテストを提案し、結果の報告を引き受けよう。"
+            },
+            "model": {
+              "en": "Only three visitors stopped this morning. We don't know who saw the sign. Could we move it to the entrance tomorrow? I'll count visits and report back at noon.",
+              "zh-CN": "今天上午只有三位访客停留。我们不知道谁看到了指示牌。明天把牌子移到入口试试好吗？我来统计人数，中午汇报。",
+              "ja": "午前中に立ち寄ったのは3人です。誰が標識を見たかは不明です。明日は入り口に動かしてみませんか。私が利用者を数えて正午に報告します。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 16,
@@ -414,9 +2342,9 @@
         "ja": "仕事のメールと実用文"
       },
       "description_i18n": {
-        "en": "Type full emails, proposals, status reports and handovers. Practice writing a specific request for a real reader.",
-        "zh-CN": "跟打完整邮件、提案、进度报告和交接说明，学习把要求写得清楚、具体。",
-        "ja": "メール、提案、進捗報告、引き継ぎ文を打ちながら、相手に伝わる具体的な依頼を学びます。"
+        "en": "Write through the life of Sunday Voices, from a loan request to a workshop handover. Read emails, incident reports, supplier queries, applications and feedback from a depot, a hotel in Guangzhou and a ferry desk in Penang.",
+        "zh-CN": "从借设备到工作坊交接，跟着“周日之声”练习邮件、情况报告、账单核对、求职和反馈，走进公交车场、广州酒店和槟城渡轮售票处。",
+        "ja": "「日曜の声」の機材借用から研修の引き継ぎまで。車庫、広州のホテル、ペナンのフェリー窓口を舞台に、メールや報告、請求の照会、応募、助言の書き方を学びます。"
       },
       "audiences": [
         "adults",
@@ -426,7 +2354,121 @@
         "work",
         "writing"
       ],
-      "difficulty": "advanced"
+      "difficulty": "advanced",
+      "sections": [
+        {
+          "title": {
+            "en": "Asking, replying and handing over",
+            "zh-CN": "提出请求、回信、交接",
+            "ja": "依頼、返信、引き継ぎ"
+          },
+          "goal": {
+            "en": "Write a request with a deadline and a practical alternative for the recipient.",
+            "zh-CN": "说明请求和答复期限，给收件人一个可行的备选方案。",
+            "ja": "依頼と回答期限を明記し、相手が選べる代案を用意しよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Ask the library to lend your team a projector for Friday. Give a reply deadline and a fallback if it is already booked.",
+              "zh-CN": "写信给图书馆借周五要用的投影仪，写明答复期限和借不到时的备选方案。",
+              "ja": "図書館に金曜日のプロジェクター貸し出しを依頼し、回答期限と予約済みの場合の代案を伝えよう。"
+            },
+            "model": {
+              "en": "Could we borrow a projector for Friday's workshop? If it's booked, could we use the screen in the reading room? A reply by Wednesday would let us confirm the venue.",
+              "zh-CN": "周五的工作坊能借一台投影仪吗？如果已被预约，能改用阅览室的屏幕吗？请在周三前答复，方便我们确定场地。",
+              "ja": "金曜の研修にプロジェクターをお借りできますか。予約済みなら閲覧室の画面を使えますか。水曜までにお返事をいただければ会場を確定できます。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "When plans go wrong",
+            "zh-CN": "计划有变时",
+            "ja": "予定が変わったとき"
+          },
+          "goal": {
+            "en": "Acknowledge a problem, describe its impact and commit to a specific follow-up.",
+            "zh-CN": "承认问题，说清影响，承诺一次具体的后续反馈。",
+            "ja": "問題と影響を説明し、次にいつ何を報告するか約束しよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "A customer arrived for a collection after receiving an outdated pickup time. Reply with an apology, a remedy and the date of your next update.",
+              "zh-CN": "顾客按过期通知的时间来取货，白跑一趟。回信致歉，提供补救方案并说明下次反馈的时间。",
+              "ja": "古い受け取り時刻を知らせたため、お客様が無駄足を踏みました。謝罪し、対応策と次の連絡日を伝えよう。"
+            },
+            "model": {
+              "en": "I'm sorry we gave you the wrong collection time and you had to leave empty-handed. We can deliver the order free tomorrow. I'll write by noon today to confirm the delivery window.",
+              "zh-CN": "抱歉，我们发错了取货时间，让您白跑一趟。明天可以为您免费送货。今天中午前我会来信确认送达时段。",
+              "ja": "古い受け取り時刻をお伝えし、無駄足を踏ませてしまい申し訳ありません。明日無料でお届けできます。本日正午までに配達時間帯をご連絡します。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Notes for the next shift",
+            "zh-CN": "写给接班人的话",
+            "ja": "次のシフトに伝える"
+          },
+          "goal": {
+            "en": "Separate completed work from open tasks and identify who needs to act next.",
+            "zh-CN": "区分已完成的工作和待办事项，写清下一步由谁处理。",
+            "ja": "完了した作業と残った作業を分け、次の担当者を明示しよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "Leave a handover for the evening lead at a cafe. A delivery arrived one box short. State what you checked, who will follow up and when.",
+              "zh-CN": "给咖啡馆晚班负责人写交接说明。到货少了一箱，写清核对了什么、谁来跟进以及何时跟进。",
+              "ja": "カフェの遅番責任者に引き継ぎを書きます。納品が1箱不足しています。確認内容と、誰がいつ対応するかを伝えよう。"
+            },
+            "model": {
+              "en": "I checked the delivery against the order. We received seven boxes of cups instead of eight. The supplier will call at five. Mina, please confirm a delivery time for the missing box.",
+              "zh-CN": "我已按订单核对。杯子应到八箱，实到七箱。供应商五点来电。米娜，请确认补送那一箱的时间。",
+              "ja": "発注書と照合しました。カップは8箱のところ7箱届いています。5時に納入業者から電話があります。ミナさん、不足分の納品時刻を確認してください。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "From application to final report",
+            "zh-CN": "从应聘到结项报告",
+            "ja": "応募から最終報告まで"
+          },
+          "goal": {
+            "en": "Show what you changed at work, support it with evidence and state what remains uncertain.",
+            "zh-CN": "用事实说明自己改进了什么，指出还有什么需要验证。",
+            "ja": "職場で変えたことを根拠とともに示し、まだ不明な点を伝えよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "You're applying to train new staff. Describe an improvement you made to a welcome sheet, the result you saw and one thing you still need to check.",
+              "zh-CN": "你在应聘新员工培训岗位。写出你对入职说明单做过的改进、观察到的结果和一个待验证的问题。",
+              "ja": "新人研修の仕事に応募します。入社案内の改善点、確認できた効果、さらに確かめたいことを一つ書こう。"
+            },
+            "model": {
+              "en": "I added a map to the welcome sheet. All six new starters found the training room without help on Monday. I still need to check whether the map works for people using the side entrance.",
+              "zh-CN": "我在入职说明单上加了地图。周一六位新人都独自找到了培训室。我还得确认走侧门的人能否看懂这张图。",
+              "ja": "入社案内に地図を加えました。月曜は新人6人全員が自力で研修室に着けました。裏口から入る人にも使いやすいかは未確認です。"
+            }
+          }
+        }
+      ]
     }
   ],
   "dialogues": [
@@ -439,9 +2481,9 @@
         "ja": "はじめての会話・家と教室"
       },
       "description_i18n": {
-        "en": "Ask to join a game, share supplies, talk about feelings and tell someone what happened.",
-        "zh-CN": "从打招呼、借彩笔开始，练习加入游戏、表达感受和讲一件小事。",
-        "ja": "あいさつや色鉛筆の貸し借りから、遊びに誘うこと、気持ちを伝えること、出来事を話すことまで。"
+        "en": "From breakfast to the playground, a night market and a school garden, practise short exchanges that grow into plans, explanations and stories.",
+        "zh-CN": "从起床、吃早饭到上学、坐车、逛夜市、带人参观菜园。先接住一句话，再学会追问、表达感受和讲清计划。",
+        "ja": "朝の支度や学校、バス、夜市、畑の案内まで。短い受け答えから、気持ちの伝え方や予定の相談へ進みます。"
       },
       "audiences": [
         "children"
@@ -452,7 +2494,177 @@
         "conversation",
         "daily"
       ],
-      "difficulty": "beginner"
+      "difficulty": "beginner",
+      "sections": [
+        {
+          "title": {
+            "en": "First words with friends",
+            "zh-CN": "和朋友说第一句话",
+            "ja": "友だちと最初の一言"
+          },
+          "goal": {
+            "en": "Greet a classmate and ask to join an activity.",
+            "zh-CN": "打招呼，说出名字，问问能不能一起玩。",
+            "ja": "あいさつして名前を伝え、遊びに入れてもらおう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Two children are drawing a rocket. Say hello and ask if you can add a star.",
+              "zh-CN": "两个小朋友在画火箭。打个招呼，问能不能添一颗星星。",
+              "ja": "二人がロケットを描いています。あいさつして、星を描いてもいいか聞こう。"
+            },
+            "model": {
+              "en": "Hi, I'm Lin. Can I draw a star next to your rocket?",
+              "zh-CN": "嗨，我是小林。能在你们的火箭旁边画一颗星星吗？",
+              "ja": "こんにちは、リンだよ。ロケットの隣に星を描いてもいい？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "From morning to bedtime",
+            "zh-CN": "从起床到睡前",
+            "ja": "朝から寝るまで"
+          },
+          "goal": {
+            "en": "Ask for help, check your bag and offer to do a small job.",
+            "zh-CN": "请求帮助、检查书包、主动分担一件家务。",
+            "ja": "手伝いを頼み、かばんを確認して、家の仕事を一つ引き受けよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "An extra guest is coming for dinner. Offer to set the table and ask where the bowls are.",
+              "zh-CN": "晚饭多了一位客人。主动去摆餐具，问问碗放在哪儿。",
+              "ja": "夕食にお客さんが一人増えます。食卓の準備を申し出て、おわんの場所を聞こう。"
+            },
+            "model": {
+              "en": "I can set the table for five. Where do we keep the extra bowls?",
+              "zh-CN": "我来摆五个人的餐具吧。备用的碗放在哪儿？",
+              "ja": "五人分の食器を並べるよ。予備のおわんはどこ？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "In class and at break",
+            "zh-CN": "课堂和课间",
+            "ja": "授業と休み時間"
+          },
+          "goal": {
+            "en": "Ask a follow-up question when you miss an instruction.",
+            "zh-CN": "没有听清安排时，追问一个具体细节。",
+            "ja": "指示がわからなかったら、具体的なことを一つ聞き返そう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your teacher asks you to draw something on page ten. Check the page and ask what to draw.",
+              "zh-CN": "老师让你在第十页上画画。确认页码，再问清画什么。",
+              "ja": "十ページに絵を描くよう言われました。ページを確認し、何を描くか聞こう。"
+            },
+            "model": {
+              "en": "Did you say page ten? What should I draw there?",
+              "zh-CN": "您说的是第十页吗？我要在上面画什么？",
+              "ja": "十ページですか。そこに何を描けばいいですか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Out with the family",
+            "zh-CN": "和家人一起出门",
+            "ja": "家族とお出かけ"
+          },
+          "goal": {
+            "en": "Order a snack, ask about a bus and agree where to meet.",
+            "zh-CN": "买点心、问车次、约好见面的地方。",
+            "ja": "おやつを買い、バスを確かめ、待ち合わせ場所を決めよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your family is going to the park by bus. Check whether bus eight goes there and suggest a gate to meet at.",
+              "zh-CN": "一家人坐公交去公园。确认八路到不到，再提议在哪个门碰头。",
+              "ja": "家族で公園に行きます。八番のバスが行くか聞き、待ち合わせの門を提案しよう。"
+            },
+            "model": {
+              "en": "Does bus eight go to the park? Let's meet at the north gate by the lions.",
+              "zh-CN": "八路到公园吗？我们在北门的狮子旁边碰头吧。",
+              "ja": "八番は公園に行く？ 北門のライオンのそばで会おう。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Making things right",
+            "zh-CN": "和朋友好好说",
+            "ja": "友だちと気持ちを伝え合う"
+          },
+          "goal": {
+            "en": "Say how you feel, listen and offer a way to make things right.",
+            "zh-CN": "说出自己的感受，听听对方的想法，想一个补救办法。",
+            "ja": "自分の気持ちを伝え、相手の話を聞いて、仲直りの方法を考えよう。"
+          },
+          "units": [
+            9,
+            10
+          ],
+          "task": {
+            "prompt": {
+              "en": "You drew on a friend's picture without asking. Apologize and offer to help.",
+              "zh-CN": "你没问就画在朋友的画上了。道个歉，想想可以怎么补救。",
+              "ja": "友だちの絵に勝手に描き足しました。謝って、できることを提案しよう。"
+            },
+            "model": {
+              "en": "I'm sorry I didn't ask first. Would you like a clean sheet? I can help you start again.",
+              "zh-CN": "对不起，我没先问你。要张新纸吗？我可以帮你重画。",
+              "ja": "先に聞かなくてごめん。新しい紙がいる？ 描き直すのを手伝うよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A visit to remember",
+            "zh-CN": "一次难忘的做客经历",
+            "ja": "思い出に残る一日"
+          },
+          "goal": {
+            "en": "Invite someone, explain an activity and tell them what happened later.",
+            "zh-CN": "邀请朋友，讲清玩法，事后再分享结果。",
+            "ja": "友だちを誘って遊び方を説明し、あとで結果を伝えよう。"
+          },
+          "units": [
+            11,
+            12
+          ],
+          "task": {
+            "prompt": {
+              "en": "Call a friend about a kite you made together. Thank them, say what went wrong and invite them back.",
+              "zh-CN": "打电话给一起做风筝的朋友。表示感谢，说说遇到的小问题，再邀请对方来玩。",
+              "ja": "一緒にたこを作った友だちに電話し、お礼と困ったことを伝えて、もう一度誘おう。"
+            },
+            "model": {
+              "en": "Thanks for making the kite with me. The tail came off, but I fixed it. Can you come over on Sunday?",
+              "zh-CN": "谢谢你和我一起做风筝。尾巴掉了，不过我修好了。你周日能来玩吗？",
+              "ja": "一緒にたこを作ってくれてありがとう。しっぽが外れたけど直したよ。日曜日に遊びに来られる？"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 1,
@@ -463,9 +2675,9 @@
         "ja": "放課後の会話・友だちと部活"
       },
       "description_i18n": {
-        "en": "Make plans, ask for help with a project and sort out a misunderstanding with a friend.",
-        "zh-CN": "约朋友、做小组作业、排练演出，再试着解释误会、提出不同意见。",
-        "ja": "友だちとの約束、共同課題、発表の練習、誤解の解き方や意見の伝え方を学びます。"
+        "en": "Join drama club, find a comic sale, run a relay and manage a game night. Then make a short film with a class in Penang and host a school book swap.",
+        "zh-CN": "进戏剧社、逛漫画特卖会、练接力、约朋友打游戏，再跟槟城伙伴班互拍短片，在学校办一场换书活动。",
+        "ja": "演劇部に入り、マンガを探し、リレーやゲームに挑戦。ペナンの交流クラスと動画を交換し、学校で本の交換会を開きます。"
       },
       "audiences": [
         "teens"
@@ -476,7 +2688,177 @@
         "conversation",
         "writing"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "New friends and a first show",
+            "zh-CN": "新朋友和第一场演出",
+            "ja": "新しい友だちと初舞台"
+          },
+          "goal": {
+            "en": "Make plans with a classmate and ask for specific help before a performance.",
+            "zh-CN": "跟同学商量安排，在演出前说清自己需要什么帮助。",
+            "ja": "クラスメートと予定を立て、本番前にどんな助けがほしいか伝えよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "You are free after lunch but worried about your opening line. Ask a friend to practice and agree on a signal.",
+              "zh-CN": "你午饭后有空，但担心第一句台词。邀请朋友排练，约定一个提示信号。",
+              "ja": "昼食後は時間がありますが、最初のせりふが不安です。友だちを練習に誘って合図を決めよう。"
+            },
+            "model": {
+              "en": "Can we practice after lunch? If I forget how to start, could you tap the table twice?",
+              "zh-CN": "午饭后能一起排练吗？要是我忘了怎么开头，你能敲两下桌子吗？",
+              "ja": "お昼のあとに練習しない？ 出だしを忘れたら机を二回たたいてくれる？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Sunday at the comic sale",
+            "zh-CN": "周日去淘漫画",
+            "ja": "日曜日のマンガ市"
+          },
+          "goal": {
+            "en": "Agree on a meeting point, compare prices and help a friend leave on time.",
+            "zh-CN": "约好碰头地点，比较价格，帮朋友按时离开。",
+            "ja": "待ち合わせ場所を決め、値段を比べ、友だちが時間どおり帰れるようにしよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your friend needs to leave the book fair before a signing starts. Offer to stay and arrange when to return their book.",
+              "zh-CN": "朋友得在签售开始前离开书展。主动提出替朋友排队，约好什么时候还书。",
+              "ja": "友だちはサイン会の前に会場を出る必要があります。代わりに並ぶことを申し出て、本を返す日時を決めよう。"
+            },
+            "model": {
+              "en": "I can stay and get your book signed. Shall I give it back at the bus stop on Monday morning?",
+              "zh-CN": "我可以留下来帮你的书签上名。周一早上在车站还给你，好吗？",
+              "ja": "代わりに並んで本にサインをもらうよ。月曜の朝、バス停で返そうか？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Four runners, one team",
+            "zh-CN": "四个人的接力赛",
+            "ja": "四人でつなぐリレー"
+          },
+          "goal": {
+            "en": "Ask for a practice turn, agree on a signal and give a teammate credit.",
+            "zh-CN": "争取一次试跑，约定交接信号，肯定队友的帮助。",
+            "ja": "練習の機会を頼み、合図を決め、仲間の助けを言葉にしよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "You missed a relay handoff because you couldn't hear the call. Thank the teammate who noticed and suggest a different signal.",
+              "zh-CN": "你没听见口令，接棒失误了。谢谢发现问题的队友，提议换个信号。",
+              "ja": "声が聞こえずバトンを受け取り損ねました。気づいてくれた仲間にお礼を言い、別の合図を提案しよう。"
+            },
+            "model": {
+              "en": "Thanks for spotting that. I couldn't hear my name over the crowd. Could we try a shorter call like \"now\" on the next run?",
+              "zh-CN": "谢谢你看出问题。人声太吵，我没听见自己的名字。下一趟换句短口令，比如“接”，行吗？",
+              "ja": "気づいてくれてありがとう。歓声で名前が聞こえなかったよ。次は「今」みたいに短い合図を試さない？"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Playing online together",
+            "zh-CN": "在线组队",
+            "ja": "オンラインで一緒に遊ぶ"
+          },
+          "goal": {
+            "en": "Invite a player, explain a game and set limits on messages or sharing clips.",
+            "zh-CN": "邀请队友、解释玩法，说明接收消息或分享片段的界限。",
+            "ja": "仲間を誘って遊び方を説明し、連絡や動画の共有について条件を伝えよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "A teammate wants to post the winning moment. Your name is on screen and your family can be heard. Ask for two edits.",
+              "zh-CN": "队友想发获胜瞬间的录像，画面里有你的名字，还能听见家人说话。请对方改两处。",
+              "ja": "仲間が勝った瞬間を投稿したがっています。名前が映り、家族の声も入っています。二つの編集を頼もう。"
+            },
+            "model": {
+              "en": "Could you hide my name and turn off the sound? My family is talking in the background.",
+              "zh-CN": "能把我的名字遮住，再把声音关掉吗？背景里有家人说话的声音。",
+              "ja": "名前を隠して音を消してくれる？ 後ろで家族が話しているんだ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Breakfast on film",
+            "zh-CN": "镜头里的早餐",
+            "ja": "朝ごはんを撮ろう"
+          },
+          "goal": {
+            "en": "Ask permission to film, improve a caption and explain a local dish to another class.",
+            "zh-CN": "征求拍摄许可、修改字幕，向伙伴班介绍本地小吃。",
+            "ja": "撮影の許可を取り、字幕を直し、地元の料理を交流先に紹介しよう。"
+          },
+          "units": [
+            9,
+            10
+          ],
+          "task": {
+            "prompt": {
+              "en": "You want to film a stall owner's hands making dumplings. Explain who will watch and offer to keep customers out of view.",
+              "zh-CN": "你想拍摊主包饺子的手。说明谁会看，主动提出避开顾客。",
+              "ja": "屋台で餃子を包む手元を撮りたいと思っています。誰が見るのか伝え、お客さんを映さないと申し出よう。"
+            },
+            "model": {
+              "en": "May we film your hands as you make the dumplings? Only our two classes will watch. We'll keep customers out of the picture.",
+              "zh-CN": "可以拍您包饺子的手吗？只有我们两个班会看。我们会避开顾客。",
+              "ja": "餃子を包む手元を撮影してもいいですか。見るのは二つのクラスだけです。お客さんは映しません。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A book swap after the show",
+            "zh-CN": "演出后的换书会",
+            "ja": "終演後の本の交換会"
+          },
+          "goal": {
+            "en": "Explain the rules, solve a problem at the desk and suggest one improvement for next time.",
+            "zh-CN": "讲清换书规则，处理现场问题，为下次活动提一个改进办法。",
+            "ja": "交換の決まりを伝え、受付の困りごとに対応し、次回への改善案を出そう。"
+          },
+          "units": [
+            11,
+            12
+          ],
+          "task": {
+            "prompt": {
+              "en": "A student arrives with no book and only five minutes to spare. Explain the free table and suggest an earlier visit next time.",
+              "zh-CN": "一名同学没带书，只有五分钟时间。介绍免费领书桌，建议下次早点来。",
+              "ja": "本を持っていない人が来ました。時間は五分しかありません。無料の机を案内し、次回は早めに来るよう勧めよう。"
+            },
+            "model": {
+              "en": "You can choose a free book from this table without a ticket. Come at the start next time for a wider choice.",
+              "zh-CN": "这桌的书不用券就能免费选一本。下次一开始就来，可挑的书会更多。",
+              "ja": "この机からは券なしで一冊無料で選べるよ。次は開始時間に来ると、もっとたくさんの中から選べるよ。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 2,
@@ -487,9 +2869,9 @@
         "ja": "キャンパス会話・履修から研究発表まで"
       },
       "description_i18n": {
-        "en": "Find your way around campus, compare sources, rehearse an argument and respond to questions.",
-        "zh-CN": "从问路、选课和室友协商，逐步练到引用资料、论证观点和回答提问。",
-        "ja": "道案内や履修登録、ルームメイトとの相談から、資料の引用や研究発表の質疑応答まで。"
+        "en": "Practice conversations with roommates, musicians, exchange partners and radio editors. Take an evening bus study from its first question to a proposal for the campus committee.",
+        "zh-CN": "跟室友、乐队伙伴、交换生和校园电台编辑练习对话。从晚班车研究的第一个问题出发，一直练到向校方提出建议。",
+        "ja": "ルームメイト、バンド仲間、交流先の学生、学内ラジオの編集者と話す練習をします。夜のバスの調査は、最初の問いから大学への提案まで取り組みます。"
       },
       "audiences": [
         "college"
@@ -500,7 +2882,177 @@
         "writing",
         "conversation"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "From registration to a first defense",
+            "zh-CN": "从选课到第一次答辩",
+            "ja": "履修登録から初めての質疑応答まで"
+          },
+          "goal": {
+            "en": "Ask about classes, narrow a research question and explain a limitation in a presentation.",
+            "zh-CN": "咨询选课，缩小研究问题的范围，在汇报中说明局限。",
+            "ja": "授業の相談をし、研究の問いを絞り、発表で調査の限界を説明しよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "A tutor says your project on campus life is too broad. Name a specific question about the library and one limit on what you can observe.",
+              "zh-CN": "导师说“校园生活”这个题目太大。提出一个具体的图书馆研究问题，再说明一项观察上的限制。",
+              "ja": "大学生活というテーマは広すぎると指摘されました。図書館に関する具体的な問いと、観察できる範囲の限界を一つ伝えよう。"
+            },
+            "model": {
+              "en": "I'd like to study how long students wait for a library computer at noon. I can only observe on weekdays, so I'll leave weekends out.",
+              "zh-CN": "我想研究中午学生要等多久才能用上图书馆的电脑。我只能在工作日观察，所以暂时不研究周末。",
+              "ja": "昼に図書館のパソコンを使うまでの待ち時間を調べたいです。観察できるのは平日だけなので、週末は対象から外します。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Sharing a room and a meal",
+            "zh-CN": "合住宿舍，一起吃饭",
+            "ja": "部屋と食事を分け合う"
+          },
+          "goal": {
+            "en": "Agree on routines, ask before borrowing or posting and invite someone to join a weekend plan.",
+            "zh-CN": "商量作息，借东西或发照片前先问一声，邀请同学参加周末活动。",
+            "ja": "生活の決まりを相談し、借り物や写真の投稿は事前に確認して、友だちを週末の予定に誘おう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "You want to cook with friends in the shared kitchen on Saturday. Ask to borrow a roommate's pan and say when you will return it.",
+              "zh-CN": "周六你想和朋友在公用厨房做饭。向室友借锅，说明什么时候归还。",
+              "ja": "土曜に共同キッチンで友だちと料理をします。ルームメイトに鍋を借り、いつ返すか伝えよう。"
+            },
+            "model": {
+              "en": "Could I borrow your pan for lunch on Saturday? I'll wash it and put it back by two. You're welcome to join us.",
+              "zh-CN": "周六中午我能借你的锅用一下吗？两点前我会洗好放回去。欢迎你一起来吃。",
+              "ja": "土曜のお昼に鍋を借りてもいい？ 2時までに洗って戻すね。よかったら一緒に食べよう。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "An evening on stage",
+            "zh-CN": "上台演出的晚上",
+            "ja": "ステージに立つ夜"
+          },
+          "goal": {
+            "en": "Book rehearsal space, ask for useful feedback and negotiate a change to the running order.",
+            "zh-CN": "预约排练室，请人给出具体反馈，协商调整演出顺序。",
+            "ja": "練習室を予約し、具体的な感想を聞き、出演順の変更を相談しよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your duet is scheduled after the last train. Ask another act to switch and offer help in return.",
+              "zh-CN": "你们的二重唱排在末班车之后。问问另一组能否对调，再提出可以帮他们做什么。",
+              "ja": "二人で歌う出番が終電の後になりました。別の出演者に順番の交代を頼み、代わりにできる手伝いを申し出よう。"
+            },
+            "model": {
+              "en": "Could we take your slot at seven? Our last train leaves at nine. We can set up your microphones before we go.",
+              "zh-CN": "能把你们七点的时段换给我们吗？我们末班车九点开。走之前我们可以帮你们架好话筒。",
+              "ja": "7時の出番と替わってもらえませんか。終電が9時なんです。帰る前にそちらのマイクを準備します。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A music exchange in two cities",
+            "zh-CN": "两座城市的音乐交流",
+            "ja": "二つの街で音楽交流"
+          },
+          "goal": {
+            "en": "Arrange a meeting, ask about food and check permission before recording or sharing a sound.",
+            "zh-CN": "约定碰面地点，询问当地吃食，录音和分享声音前确认对方是否同意。",
+            "ja": "待ち合わせを決め、食べ物について尋ね、録音や共有の前に許可を確認しよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "You recorded a drummer in Chengdu for a class exercise. Ask before playing it at a public concert in Kuala Lumpur and offer an alternative.",
+              "zh-CN": "你在成都录了一段鼓声做课堂练习。想在吉隆坡的公开演出播放，先征求鼓手同意，并提出备选方案。",
+              "ja": "成都で授業用に録音したドラムを、クアラルンプールの公開ライブで流したいです。演奏者の許可を求め、別の案も伝えよう。"
+            },
+            "model": {
+              "en": "Would it be all right to play your recording at our concert in Kuala Lumpur? If you'd prefer to keep it in class, we can record our own drums.",
+              "zh-CN": "我们能在吉隆坡的演出里放你的录音吗？如果你希望只限课堂使用，我们就自己录一段鼓声。",
+              "ja": "クアラルンプールのライブで録音を使ってもいいですか。授業だけにしてほしければ、こちらで新たに演奏して録音します。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "An internship at student radio",
+            "zh-CN": "校园电台实习",
+            "ja": "学内ラジオで実習"
+          },
+          "goal": {
+            "en": "Discuss a sample of your work, clarify a shift and check a fact before a broadcast.",
+            "zh-CN": "介绍作品样本，确认排班，播出前核实信息。",
+            "ja": "作品例について説明し、シフトを確認し、放送前に事実関係を確かめよう。"
+          },
+          "units": [
+            9,
+            10
+          ],
+          "task": {
+            "prompt": {
+              "en": "A guest gives two different times for a film screening. Tell your editor what you heard and offer to confirm the correct time.",
+              "zh-CN": "嘉宾说了两个不同的放映时间。告诉编辑你听到了什么，主动提出去核实。",
+              "ja": "ゲストが上映時刻を二通り話しています。聞いた内容を編集者に伝え、正しい時刻を確認すると申し出よう。"
+            },
+            "model": {
+              "en": "The guest said six at first and six thirty later. Can I call the cinema now and check which time we should announce?",
+              "zh-CN": "嘉宾一开始说六点，后来又说六点半。我现在可以打给影院，确认该播报哪个时间吗？",
+              "ja": "ゲストは最初に6時、その後で6時半と言っていました。今、映画館に電話してどちらを案内すべきか確認してもいいですか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Defending the evening bus study",
+            "zh-CN": "晚班车研究答辩",
+            "ja": "夜のバス調査の質疑応答"
+          },
+          "goal": {
+            "en": "Explain a counting rule, compare rates and defend a recommendation without claiming more than the evidence shows.",
+            "zh-CN": "解释统计口径，比较比例，在证据支持的范围内为建议答辩。",
+            "ja": "集計の基準を説明し、割合を比べ、根拠のある範囲で提案の理由を述べよう。"
+          },
+          "units": [
+            11,
+            12
+          ],
+          "task": {
+            "prompt": {
+              "en": "One stop had three late buses out of ten. Another had six out of twenty. Answer a claim that the second stop was less reliable and name one more useful measure.",
+              "zh-CN": "一站十班中三班晚点，另一站二十班中六班晚点。回应“第二站更不可靠”的说法，再提一项值得看的指标。",
+              "ja": "一方は10便中3便、もう一方は20便中6便が遅れました。後者の方が当てにならないという意見に答え、ほかに調べたい指標を一つ挙げよう。"
+            },
+            "model": {
+              "en": "Both stops had a delay rate of thirty percent. The second had more departures. I'd also compare how many minutes passengers had to wait.",
+              "zh-CN": "两站的晚点率都是百分之三十，第二站的班次更多。我还会比较乘客实际等了多少分钟。",
+              "ja": "どちらも遅延率は30パーセントで、後者は便数が多いです。乗客が実際に何分待ったかも比べたいです。"
+            }
+          }
+        }
+      ]
     },
     {
       "number": 3,
@@ -511,9 +3063,9 @@
         "ja": "暮らしと仕事・相談と交渉"
       },
       "description_i18n": {
-        "en": "Handle errands, change a booking, agree on priorities, negotiate a deadline and follow up in writing.",
-        "zh-CN": "从日常办事、改订行程，练到商定工作重点、协商交期和书面跟进。",
-        "ja": "日々の用事や予約の変更から、仕事の優先順位、納期の交渉、文書での確認まで。"
+        "en": "Practise two linked exchanges at a time. Compare prices, share family jobs, travel from Guangzhou to Penang, cover a shift and negotiate a first order at a food fair.",
+        "zh-CN": "每次练两轮相连的问答。从采购比价、分担家务、广州到槟城的出行，练到班次协调和美食节首单洽谈。",
+        "ja": "1回2往復の会話で、買い物の比較や家事の分担、広州からペナンへの旅、シフトの調整、食品フェアでの初取引を練習します。"
       },
       "audiences": [
         "adults"
@@ -526,7 +3078,177 @@
         "writing",
         "family"
       ],
-      "difficulty": "intermediate"
+      "difficulty": "intermediate",
+      "sections": [
+        {
+          "title": {
+            "en": "Making and confirming plans",
+            "zh-CN": "商定并确认安排",
+            "ja": "予定を決めて確認する"
+          },
+          "goal": {
+            "en": "Ask for a change, check a condition and confirm the next step.",
+            "zh-CN": "提出变更，核对条件，确认下一步。",
+            "ja": "変更を依頼し、条件と次の手順を確認しよう。"
+          },
+          "units": [
+            1,
+            2
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your delivery is due on a workday. Ask to move it to Saturday, check the cost and ask for confirmation.",
+              "zh-CN": "包裹原定工作日送达。请对方改到周六，询问费用并要求确认。",
+              "ja": "荷物の配送が出勤日に重なりました。土曜への変更を依頼し、料金と確認方法を尋ねよう。"
+            },
+            "model": {
+              "en": "Could you move my delivery to Saturday? Would that cost extra? Please text me when the new time is confirmed.",
+              "zh-CN": "能把我的配送改到周六吗？要加钱吗？新时间定了请发短信告诉我。",
+              "ja": "配達を土曜日に変更できますか。追加料金はかかりますか。新しい時間が決まったらメッセージをください。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "From market stall to dinner table",
+            "zh-CN": "从买菜到聚餐",
+            "ja": "市場から食卓まで"
+          },
+          "goal": {
+            "en": "Check quantities, ask for a change to a dish and share the cost fairly.",
+            "zh-CN": "确认分量，提出做法上的要求，商量怎么分摊费用。",
+            "ja": "量を確かめ、料理の変更を頼み、代金の分け方を相談しよう。"
+          },
+          "units": [
+            3,
+            4
+          ],
+          "task": {
+            "prompt": {
+              "en": "Three of you want to share a curry but order separate drinks. Check the size, ask for less spice and suggest how to pay.",
+              "zh-CN": "三个人合点一份咖喱，饮料各点各的。问分量、要求少辣，再说说怎么分账。",
+              "ja": "3人でカレーを分け、飲み物は別々に注文します。量を聞き、辛さを控えめに頼み、支払い方を提案しよう。"
+            },
+            "model": {
+              "en": "Is one large curry enough for three? Could you make it mild? Let's split the curry three ways and pay for our own drinks.",
+              "zh-CN": "大份咖喱够三个人吃吗？能做成微辣吗？咖喱钱咱们三人平摊，饮料各付各的吧。",
+              "ja": "大きいカレー一つで3人分ありますか。辛さは控えめにできますか。カレーは3人で割って、飲み物は各自で払おう。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Fitting errands around family life",
+            "zh-CN": "在家务和跑腿之间安排时间",
+            "ja": "家族の予定と用事を調整する"
+          },
+          "goal": {
+            "en": "Explain a clash, ask for help with a specific job and agree on a time.",
+            "zh-CN": "说明时间冲突，请人帮一件具体的忙，再约定时间。",
+            "ja": "予定の重なりを伝え、具体的な用事を頼み、時間を決めよう。"
+          },
+          "units": [
+            5,
+            6
+          ],
+          "task": {
+            "prompt": {
+              "en": "The washing machine repair overlaps with school pickup. Ask your brother to meet the repairer and tell him when you'll be back.",
+              "zh-CN": "修洗衣机的时间和接孩子放学撞了。请哥哥帮忙接待师傅，告诉他你几点回来。",
+              "ja": "洗濯機の修理と学校のお迎えが重なりました。お兄さんに修理の人の応対を頼み、帰る時刻を伝えよう。"
+            },
+            "model": {
+              "en": "The repairer is due at four, just as school finishes. Could you let her in and show her the machine? I'll be back by four thirty.",
+              "zh-CN": "维修师傅四点来，正好赶上放学。你能给她开门，带她去看洗衣机吗？我四点半前回来。",
+              "ja": "修理の人が来る4時はちょうど下校時間なの。家に入ってもらって洗濯機を見せてくれる？ 4時半までに戻るよ。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "From Guangzhou to Penang",
+            "zh-CN": "从广州到槟城",
+            "ja": "広州からペナンへ"
+          },
+          "goal": {
+            "en": "Check your route, clarify a local arrangement and make a backup plan.",
+            "zh-CN": "确认路线、问清当地安排，再准备备选方案。",
+            "ja": "道順や現地の決まりを確かめ、間に合わない場合の案を考えよう。"
+          },
+          "units": [
+            7,
+            8
+          ],
+          "task": {
+            "prompt": {
+              "en": "You may miss the last shuttle to your hotel. Check the pickup point and ask the hotel what to do if you arrive late.",
+              "zh-CN": "你可能赶不上酒店末班接驳车。确认上车点，并向酒店询问晚到怎么办。",
+              "ja": "ホテルの最終送迎バスに乗り遅れそうです。乗り場を確かめ、遅れた場合の行き方をホテルに尋ねよう。"
+            },
+            "model": {
+              "en": "Does the last shuttle leave from the arrivals hall? Our flight is late. Could you arrange a car if we miss it?",
+              "zh-CN": "末班接驳车从到达大厅发车吗？我们航班晚点了。要是没赶上，能帮我们安排辆车吗？",
+              "ja": "最終の送迎バスは到着ロビーから出ますか。飛行機が遅れています。間に合わなければ車を手配していただけますか。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "Working a shift together",
+            "zh-CN": "和同事一起当班",
+            "ja": "同じシフトで働く"
+          },
+          "goal": {
+            "en": "Flag a shortage, request help and leave a useful note for the next person.",
+            "zh-CN": "指出短缺，提出支援请求，给接班人留下有用的信息。",
+            "ja": "不足を伝えて応援を頼み、次の担当者に役立つメモを残そう。"
+          },
+          "units": [
+            9,
+            10
+          ],
+          "task": {
+            "prompt": {
+              "en": "A cafe delivery is missing a box of tea. Ask a nearby branch for help and tell the next shift what still needs checking.",
+              "zh-CN": "咖啡馆到货少了一箱茶。向附近分店求助，告诉下个班还要核实什么。",
+              "ja": "カフェの納品が紅茶1箱分不足しています。近くの支店に助けを頼み、次の担当者に確認事項を伝えよう。"
+            },
+            "model": {
+              "en": "We're a box of tea short. Could your branch spare two packs for today? I'll ask the evening team to check when the rest is due.",
+              "zh-CN": "我们少到一箱茶。你们分店今天能先匀两包吗？我会请晚班确认剩下的什么时候送到。",
+              "ja": "紅茶が1箱足りません。そちらのお店から今日の分を2袋分けてもらえますか。残りの納品予定は遅番に確認してもらいます。"
+            }
+          }
+        },
+        {
+          "title": {
+            "en": "A first order at the fair",
+            "zh-CN": "在美食节谈成首单",
+            "ja": "食品フェアでの初取引"
+          },
+          "goal": {
+            "en": "Negotiate a smaller order, read back the terms and choose a suitable follow-up date.",
+            "zh-CN": "协商小批量首单，复述约定，选好跟进时间。",
+            "ja": "少量での取引を交渉し、条件を復唱して次の連絡日を決めよう。"
+          },
+          "units": [
+            11,
+            12
+          ],
+          "task": {
+            "prompt": {
+              "en": "Your shop has room for only six bottles of sauce. Ask for a trial order, confirm Friday delivery and propose a call after the weekend.",
+              "zh-CN": "店里只放得下六瓶酱。试着谈一笔小额试单，确认周五送达，约好周末后再通话。",
+              "ja": "店に置けるソースは6本だけです。お試しの注文を頼み、金曜の納品を確認し、週明けの電話を提案しよう。"
+            },
+            "model": {
+              "en": "Could we try six bottles first? So that's six bottles for Friday delivery, right? Shall we talk on Monday once we've seen how they sell?",
+              "zh-CN": "我们能先试订六瓶吗？确认一下，六瓶，周五送到，对吧？等周末看看销量，周一再聊好吗？",
+              "ja": "まず6本試せますか。では、6本を金曜日に納品ですね。週末の売れ行きを見て月曜にお話ししませんか。"
+            }
+          }
+        }
+      ]
     }
   ]
 }

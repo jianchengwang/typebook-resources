@@ -1,0 +1,514 @@
+{
+  "unit": 47,
+  "title": {
+    "en": "A day out when the weather changes",
+    "zh-CN": "天气说变就变的周末出游",
+    "ja": "天気に合わせて変える日帰り旅行"
+  },
+  "lessons": [
+    {
+      "number": 277,
+      "title": {
+        "en": "Choosing a route for a mixed group",
+        "zh-CN": "三代人出行怎么选路线",
+        "ja": "三世代で歩ける道を選ぶ"
+      },
+      "words": [
+        {
+          "en": "walk",
+          "zh-CN": "步行",
+          "ja": "歩く"
+        },
+        {
+          "en": "flat",
+          "zh-CN": "平坦的",
+          "ja": "平らな"
+        }
+      ],
+      "phrase": {
+        "en": "easy to walk",
+        "zh-CN": "走起来轻松",
+        "ja": "歩きやすい"
+      },
+      "dialogue": [
+        {
+          "en": "The old town has a hill path and a road along the water. Which do you prefer?",
+          "zh-CN": "古镇有山路和滨水路，你更喜欢哪条？",
+          "ja": "古い町には山道と水辺の道があります。どちらがいいですか。"
+        },
+        {
+          "en": "Is the road along the water easy to walk with a pushchair?",
+          "zh-CN": "推着婴儿车走滨水路方便吗？",
+          "ja": "水辺の道はベビーカーでも歩きやすいですか。"
+        },
+        {
+          "en": "It's flat, but there's very little shade until the first bridge.",
+          "zh-CN": "路是平的，不过第一座桥前没什么树荫。",
+          "ja": "平らですが、最初の橋までは日陰がほとんどありません。"
+        },
+        {
+          "en": "Then let's do that part early, before it gets hot.",
+          "zh-CN": "那趁天还不热，我们早点走那一段。",
+          "ja": "では暑くなる前にその区間を歩きましょう。"
+        },
+        {
+          "en": "My dad likes a rest every twenty minutes or so.",
+          "zh-CN": "我爸走二十分钟左右就想歇会儿。",
+          "ja": "父は二十分おきくらいに休みたいんです。"
+        },
+        {
+          "en": "Can we stop at the tea shop by the bridge?",
+          "zh-CN": "我们能在桥边的茶馆歇脚吗？",
+          "ja": "橋のそばのお茶屋さんで休めますか。"
+        },
+        {
+          "en": "Yes, that's about fifteen minutes from the gate.",
+          "zh-CN": "可以，离入口大约十五分钟。",
+          "ja": "はい、入口から十五分くらいです。"
+        },
+        {
+          "en": "That should work for everyone. I'll tell Dad where we'll stop.",
+          "zh-CN": "那大家应该都合适。我告诉爸爸在哪儿歇脚。",
+          "ja": "それならみんな大丈夫ですね。父に休む場所を伝えます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The short way has steps and the longer way goes past a cafe. Which one suits your group?",
+          "zh-CN": "近路有台阶，远路经过咖啡馆。你们适合走哪条？",
+          "ja": "近道には階段があり、遠回りするとカフェがあります。どちらがいいですか。"
+        },
+        "cue": {
+          "en": "Choose the longer way for the pushchair and suggest a break at the cafe.",
+          "zh-CN": "因为带着婴儿车选远路，提议在咖啡馆休息。",
+          "ja": "ベビーカーのために遠回りを選び、カフェでの休憩を提案しましょう。"
+        },
+        "model": {
+          "en": "We'll take the longer way with the pushchair. Could we stop for a drink at the cafe?",
+          "zh-CN": "我们推婴儿车，走远路吧。能在咖啡馆停下来喝点东西吗？",
+          "ja": "ベビーカーがあるので遠回りします。カフェで飲み物を買って休めますか。"
+        }
+      }
+    },
+    {
+      "number": 278,
+      "title": {
+        "en": "The pickup point has moved",
+        "zh-CN": "上车点临时挪了",
+        "ja": "乗り場が変更になったら"
+      },
+      "words": [
+        {
+          "en": "corner",
+          "zh-CN": "拐角",
+          "ja": "角"
+        },
+        {
+          "en": "driver",
+          "zh-CN": "司机",
+          "ja": "運転手"
+        }
+      ],
+      "phrase": {
+        "en": "around the corner from",
+        "zh-CN": "从……拐个弯就到",
+        "ja": "～の角を曲がった所"
+      },
+      "dialogue": [
+        {
+          "en": "The bus driver says we can't stop by the old gate today.",
+          "zh-CN": "司机说今天不能在老门口停车。",
+          "ja": "運転手さんによると今日は古い門の前には止まれません。"
+        },
+        {
+          "en": "Where's the new stop? Half the group is already there.",
+          "zh-CN": "新站点在哪儿？一半人已经在老门口了。",
+          "ja": "新しい乗り場はどこですか。半分の人はもう古い門にいます。"
+        },
+        {
+          "en": "It's outside the post office on Market Street.",
+          "zh-CN": "在市场街邮局门外。",
+          "ja": "市場通りの郵便局の前です。"
+        },
+        {
+          "en": "Is that around the corner from the flower shop?",
+          "zh-CN": "是从花店拐过去就到的那家吗？",
+          "ja": "花屋の角を曲がった所ですか。"
+        },
+        {
+          "en": "Yes, the driver will wait by the red post box.",
+          "zh-CN": "是，司机会在红邮筒旁等。",
+          "ja": "はい、赤いポストのそばで待ってくれます。"
+        },
+        {
+          "en": "I'll walk the others over. Can you tell him we'll need five minutes?",
+          "zh-CN": "我带其他人走过去。你能告诉他我们要五分钟吗？",
+          "ja": "ほかの人を連れて行きます。五分かかると伝えてくれますか。"
+        },
+        {
+          "en": "He's happy to wait, but the street is busy.",
+          "zh-CN": "他愿意等，不过那条街很忙。",
+          "ja": "待ってくれますが、通りが混んでいます。"
+        },
+        {
+          "en": "We'll meet on the pavement and board together.",
+          "zh-CN": "我们在人行道上集合，一起上车。",
+          "ja": "歩道に集まって一緒に乗ります。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Our coach can't reach the hotel entrance. Where can all eight of you meet it?",
+          "zh-CN": "大巴到不了酒店门口。你们八个人能在哪里集合上车？",
+          "ja": "バスがホテルの入口に行けません。八人全員どこで乗れますか。"
+        },
+        "cue": {
+          "en": "Suggest the library corner, say how long it will take and check the driver knows.",
+          "zh-CN": "提议图书馆拐角，说明需要多久，确认司机知道。",
+          "ja": "図書館の角を提案し、かかる時間を伝え、運転手にも伝わっているか確認しましょう。"
+        },
+        "model": {
+          "en": "We can meet at the corner by the library in ten minutes. Does the driver know that spot?",
+          "zh-CN": "我们十分钟后能在图书馆拐角碰头。司机知道那里吗？",
+          "ja": "十分後に図書館の角で会えます。運転手さんはそこをご存じですか。"
+        }
+      }
+    },
+    {
+      "number": 279,
+      "title": {
+        "en": "An hour of rain before lunch",
+        "zh-CN": "午饭前遇上一场雨",
+        "ja": "昼食前のにわか雨"
+      },
+      "words": [
+        {
+          "en": "rain",
+          "zh-CN": "雨",
+          "ja": "雨"
+        },
+        {
+          "en": "hour",
+          "zh-CN": "小时",
+          "ja": "時間"
+        }
+      ],
+      "phrase": {
+        "en": "wait it out",
+        "zh-CN": "等它过去",
+        "ja": "やむまで待つ"
+      },
+      "dialogue": [
+        {
+          "en": "The rain is getting heavier. Shall we give up on the walk?",
+          "zh-CN": "雨越来越大，还要继续散步吗？",
+          "ja": "雨が強くなっています。散歩はやめましょうか。"
+        },
+        {
+          "en": "Let's wait it out in the covered market for a while.",
+          "zh-CN": "先去有顶的市场等雨停吧。",
+          "ja": "屋根のある市場でしばらく雨宿りしましょう。"
+        },
+        {
+          "en": "It could last an hour. Won't the children get bored?",
+          "zh-CN": "可能会下一小时，孩子们不会无聊吗？",
+          "ja": "一時間降るかも。子どもたちは退屈しませんか。"
+        },
+        {
+          "en": "There's a stall where they can watch someone make sweets.",
+          "zh-CN": "有个摊位能看人做糖。",
+          "ja": "お菓子作りを見られるお店があります。"
+        },
+        {
+          "en": "Is that the one that makes little animals out of sugar?",
+          "zh-CN": "是那家用糖做小动物的吗？",
+          "ja": "砂糖で小さな動物を作る店ですか。"
+        },
+        {
+          "en": "Yes, near the entrance. We could eat lunch early too.",
+          "zh-CN": "对，在入口附近。我们还可以早点吃午饭。",
+          "ja": "はい、入口の近くです。お昼を早めてもいいですね。"
+        },
+        {
+          "en": "What if it's still wet after lunch?",
+          "zh-CN": "要是饭后还下雨呢？",
+          "ja": "お昼の後も雨だったら？"
+        },
+        {
+          "en": "We'll skip the river walk and visit the small museum opposite.",
+          "zh-CN": "那就不走河边了，去对面的小博物馆。",
+          "ja": "川沿いはやめて、向かいの小さな博物館に行きましょう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "It's too hot for the outdoor show and we've already bought tickets. What do you suggest?",
+          "zh-CN": "户外演出太热了，我们又已经买了票。你怎么建议？",
+          "ja": "屋外の公演は暑すぎますが、もう券を買いました。どうしましょう。"
+        },
+        "cue": {
+          "en": "Suggest asking about an evening show and finding somewhere cool until then.",
+          "zh-CN": "建议问问能否改晚场，先找个凉快的地方。",
+          "ja": "夜の回への変更を相談し、それまで涼しい所で過ごすことを提案しましょう。"
+        },
+        "model": {
+          "en": "Let's ask if we can switch to the evening show. We can spend the afternoon somewhere cool nearby.",
+          "zh-CN": "我们问问能否换晚场。下午先在附近找个凉快的地方待着。",
+          "ja": "夜の回に替えられるか聞きましょう。午後は近くの涼しい所で過ごせます。"
+        }
+      }
+    },
+    {
+      "number": 280,
+      "title": {
+        "en": "The child left a drawing behind",
+        "zh-CN": "孩子的画落在店里了",
+        "ja": "お店に忘れた子どもの絵"
+      },
+      "words": [
+        {
+          "en": "picture",
+          "zh-CN": "画",
+          "ja": "絵"
+        },
+        {
+          "en": "chair",
+          "zh-CN": "椅子",
+          "ja": "椅子"
+        }
+      ],
+      "phrase": {
+        "en": "might have left",
+        "zh-CN": "可能落下了",
+        "ja": "置き忘れたかもしれない"
+      },
+      "dialogue": [
+        {
+          "en": "Hello, Riverside Tea House. How can I help?",
+          "zh-CN": "您好，这里是河边茶馆，请问有什么事？",
+          "ja": "川辺の茶館です。どうされましたか。"
+        },
+        {
+          "en": "We might have left a child's picture under a chair this morning.",
+          "zh-CN": "今天上午我们可能把孩子的画落在椅子下面了。",
+          "ja": "今朝、子どもの絵を椅子の下に置き忘れたかもしれません。"
+        },
+        {
+          "en": "Do you remember where you were sitting?",
+          "zh-CN": "您记得当时坐在哪儿吗？",
+          "ja": "どのお席だったか覚えていますか。"
+        },
+        {
+          "en": "At the long table by the window, near the fish tank.",
+          "zh-CN": "靠窗的长桌，在鱼缸旁。",
+          "ja": "窓際の長いテーブルで、水槽の近くです。"
+        },
+        {
+          "en": "I found a blue folder. Can you describe the picture inside?",
+          "zh-CN": "我找到了一个蓝文件夹。能描述一下里面的画吗？",
+          "ja": "青いファイルがありました。中の絵を説明していただけますか。"
+        },
+        {
+          "en": "It's a boat with eight people and a very large yellow dog.",
+          "zh-CN": "是一艘船，上面有八个人和一只很大的黄狗。",
+          "ja": "八人と、とても大きな黄色い犬が乗った舟です。"
+        },
+        {
+          "en": "That's the one. We're closing in twenty minutes.",
+          "zh-CN": "就是这张。我们再过二十分钟关门。",
+          "ja": "その絵です。あと二十分で閉店します。"
+        },
+        {
+          "en": "Could you leave it with the bookshop next door? My dad is there now.",
+          "zh-CN": "能交给隔壁书店吗？我爸爸正在那里。",
+          "ja": "隣の本屋に預けてもらえますか。今、父がそこにいます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We found two shopping bags after the workshop. How can I tell which one is yours?",
+          "zh-CN": "活动结束后我们捡到两个购物袋。怎么分辨哪个是您的？",
+          "ja": "体験会のあと買い物袋が二つありました。どちらがお客様のものですか。"
+        },
+        "cue": {
+          "en": "Describe a cloth bag, name two things inside and ask them to hold it until four.",
+          "zh-CN": "描述一个布袋，说出两件物品，请对方保管到四点。",
+          "ja": "布の袋と中身二つを説明し、四時まで預かってもらいましょう。"
+        },
+        "model": {
+          "en": "Mine is a white cloth bag with a fan and a blue book inside. Could you keep it until four?",
+          "zh-CN": "我的是白布袋，里面有扇子和一本蓝色的书。能帮我保管到四点吗？",
+          "ja": "白い布の袋で、扇子と青い本が入っています。四時まで預かっていただけますか。"
+        }
+      }
+    },
+    {
+      "number": 281,
+      "title": {
+        "en": "Counting everyone before the bus leaves",
+        "zh-CN": "上车前再点一遍人",
+        "ja": "出発前の人数確認"
+      },
+      "words": [
+        {
+          "en": "count",
+          "zh-CN": "数",
+          "ja": "数える"
+        },
+        {
+          "en": "missing",
+          "zh-CN": "没到的",
+          "ja": "足りない"
+        }
+      ],
+      "phrase": {
+        "en": "one person short",
+        "zh-CN": "还差一个人",
+        "ja": "一人足りない"
+      },
+      "dialogue": [
+        {
+          "en": "Have you got everyone? We're nearly ready to leave.",
+          "zh-CN": "人都到了吗？快发车了。",
+          "ja": "全員そろいましたか。そろそろ出発です。"
+        },
+        {
+          "en": "Let me count again. I think we're one person short.",
+          "zh-CN": "我再数一下，好像还差一个人。",
+          "ja": "もう一度数えます。一人足りないようです。"
+        },
+        {
+          "en": "Who's missing from the group?",
+          "zh-CN": "组里谁还没到？",
+          "ja": "いないのは誰ですか。"
+        },
+        {
+          "en": "I can see the children and all three grandparents. Where's Mei?",
+          "zh-CN": "孩子们和三位老人都在。小梅呢？",
+          "ja": "子どもたちとおじいちゃんたち三人はいます。メイさんは？"
+        },
+        {
+          "en": "She went back to get a picture from the bookshop.",
+          "zh-CN": "她回书店拿画了。",
+          "ja": "本屋に絵を取りに戻りました。"
+        },
+        {
+          "en": "I'll call her now. Could you keep the door open?",
+          "zh-CN": "我现在给她打电话。能先别关门吗？",
+          "ja": "今電話します。ドアを開けておいてもらえますか。"
+        },
+        {
+          "en": "Wait, is that her with the blue folder?",
+          "zh-CN": "等等，拿蓝文件夹的是她吗？",
+          "ja": "待って、青いファイルを持っているのが彼女ですか。"
+        },
+        {
+          "en": "Yes, that's Mei. All eight of us are here now.",
+          "zh-CN": "是她。现在我们八个人都到了。",
+          "ja": "はい、メイさんです。八人全員そろいました。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The boat leaves in five minutes. Are all six passengers from your family here?",
+          "zh-CN": "船五分钟后开，你们一家六口都到了吗？",
+          "ja": "船は五分後に出ます。ご家族六人ともおそろいですか。"
+        },
+        "cue": {
+          "en": "Say that two relatives are buying water and offer to bring them back immediately.",
+          "zh-CN": "说明两位亲戚去买水了，主动马上把他们叫回来。",
+          "ja": "親戚二人が水を買いに行ったと伝え、すぐに呼んでくると申し出ましょう。"
+        },
+        "model": {
+          "en": "Four of us are here. My aunt and uncle are buying water. I'll go and get them right now.",
+          "zh-CN": "到了四位。我阿姨和姨父在买水，我马上去叫他们。",
+          "ja": "四人います。おばとおじが水を買っています。今すぐ呼んできます。"
+        }
+      }
+    },
+    {
+      "number": 282,
+      "title": {
+        "en": "Settling the day's costs",
+        "zh-CN": "算清一天的花销",
+        "ja": "一日の費用を精算する"
+      },
+      "words": [
+        {
+          "en": "total",
+          "zh-CN": "总计",
+          "ja": "合計"
+        },
+        {
+          "en": "share",
+          "zh-CN": "分摊的份额",
+          "ja": "負担分"
+        }
+      ],
+      "phrase": {
+        "en": "comes to",
+        "zh-CN": "合计为",
+        "ja": "合計で～になる"
+      },
+      "dialogue": [
+        {
+          "en": "I've got the lunch receipt. Did you pay for the bus?",
+          "zh-CN": "午饭的小票在我这儿。车费是你付的吗？",
+          "ja": "昼食のレシートは私が持っています。バス代はあなたが払いましたか。"
+        },
+        {
+          "en": "Yes, for both families. It comes to eighty yuan in total.",
+          "zh-CN": "对，两家一起付的，一共八十元。",
+          "ja": "はい、二家族分で合計八十元です。"
+        },
+        {
+          "en": "Lunch was two hundred. Shall we split everything equally?",
+          "zh-CN": "午饭两百。所有费用平分吗？",
+          "ja": "昼食は二百元でした。全部折半しますか。"
+        },
+        {
+          "en": "That works. Each family's share is a hundred and forty.",
+          "zh-CN": "可以，每家分摊一百四十。",
+          "ja": "いいですね。一家族百四十元です。"
+        },
+        {
+          "en": "You've already paid eighty. What's the difference?",
+          "zh-CN": "你付过八十了。还差多少？",
+          "ja": "もう八十元払いましたね。差額はいくらですか。"
+        },
+        {
+          "en": "I owe you sixty yuan. I'll send it now.",
+          "zh-CN": "我还要给你六十元，我这就转。",
+          "ja": "私があと六十元払います。今送りますね。"
+        },
+        {
+          "en": "What about the children's sweets?",
+          "zh-CN": "孩子们买糖的钱呢？",
+          "ja": "子どもたちのお菓子代は？"
+        },
+        {
+          "en": "Dad paid for those as a treat. We can leave them out.",
+          "zh-CN": "爸爸请他们吃的，不用算进去。",
+          "ja": "あれは父のおごりなので計算に入れなくて大丈夫です。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "You paid ninety for our tickets and I paid fifty for lunch. How do we settle up for two people?",
+          "zh-CN": "你付了九十的门票，我付了五十的午饭。两个人怎么算？",
+          "ja": "あなたは券に九十、私は食事に五十払いました。二人でどう精算しましょうか。"
+        },
+        "cue": {
+          "en": "Calculate the equal share and say who owes whom the difference.",
+          "zh-CN": "算出均摊金额，说清谁还要给谁多少钱。",
+          "ja": "折半した額を計算し、誰が誰にいくら払うか伝えましょう。"
+        },
+        "model": {
+          "en": "It's a hundred and forty altogether, so that's seventy each. You paid fifty, so you owe me twenty.",
+          "zh-CN": "一共一百四十，每人七十。你付了五十，再给我二十就行。",
+          "ja": "合計百四十で一人七十です。あなたは五十払ったので、あと二十私にください。"
+        }
+      }
+    }
+  ]
+}

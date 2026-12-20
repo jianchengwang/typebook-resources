@@ -1,0 +1,514 @@
+{
+  "unit": 44,
+  "title": {
+    "en": "Shopping for a shared kitchen",
+    "zh-CN": "一起采买，商量怎么用厨房",
+    "ja": "共同の台所で買い出しと相談"
+  },
+  "lessons": [
+    {
+      "number": 259,
+      "title": {
+        "en": "Breakfast before the market",
+        "zh-CN": "逛早市前先吃点什么",
+        "ja": "朝市の前の朝ごはん"
+      },
+      "words": [
+        {
+          "en": "share",
+          "zh-CN": "分着吃",
+          "ja": "分け合う"
+        },
+        {
+          "en": "try",
+          "zh-CN": "尝尝",
+          "ja": "試す"
+        }
+      ],
+      "phrase": {
+        "en": "a taste of",
+        "zh-CN": "尝一点",
+        "ja": "少し味見する"
+      },
+      "dialogue": [
+        {
+          "en": "What's that white roll on the next table?",
+          "zh-CN": "隔壁桌那条白色的卷是什么？",
+          "ja": "隣の席の白い巻物は何ですか。"
+        },
+        {
+          "en": "It's a rice roll. Would you like a taste of mine?",
+          "zh-CN": "是肠粉。想尝尝我的吗？",
+          "ja": "米粉で作った腸粉です。私のを少し味見しますか。"
+        },
+        {
+          "en": "Please. Is there any meat inside?",
+          "zh-CN": "好呀。里面有肉吗？",
+          "ja": "ぜひ。中に肉は入っていますか。"
+        },
+        {
+          "en": "I ordered mine with egg. You can try this end.",
+          "zh-CN": "我点的是鸡蛋的，你尝这头吧。",
+          "ja": "卵入りにしました。こちらの端をどうぞ。"
+        },
+        {
+          "en": "We have something like this in Penang, with a darker sauce.",
+          "zh-CN": "槟城也有类似的，酱汁颜色更深。",
+          "ja": "ペナンにも似たものがあって、たれはもっと濃い色です。"
+        },
+        {
+          "en": "I'd love to try that. Shall we share another plate here?",
+          "zh-CN": "我也想尝尝。我们再合点一份这里的吧？",
+          "ja": "それも食べてみたいです。もう一皿二人で食べますか。"
+        },
+        {
+          "en": "Let's try the one with mushrooms.",
+          "zh-CN": "我们试试蘑菇的吧。",
+          "ja": "キノコ入りにしましょう。"
+        },
+        {
+          "en": "I'll ask for two small dishes so we can share the sauce too.",
+          "zh-CN": "我去要两个小碟，酱汁也分开装。",
+          "ja": "たれも分けられるように小皿を二つ頼みます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I've never tried these dumplings. Which filling did you order?",
+          "zh-CN": "我没吃过这种饺子。你点的什么馅？",
+          "ja": "このギョーザは初めてです。何の具を頼みましたか。"
+        },
+        "cue": {
+          "en": "Describe your vegetable filling and offer a taste before ordering more.",
+          "zh-CN": "说说你的蔬菜馅，请对方先尝再加点。",
+          "ja": "野菜の具を説明し、追加注文の前に味見を勧めましょう。"
+        },
+        "model": {
+          "en": "Mine have cabbage and mushrooms inside. Would you like to try one before we order more?",
+          "zh-CN": "我这份是白菜蘑菇馅。再点之前你要尝一个吗？",
+          "ja": "私のは白菜とキノコです。追加する前に一つ食べますか。"
+        }
+      }
+    },
+    {
+      "number": 260,
+      "title": {
+        "en": "A bunch for two meals",
+        "zh-CN": "一把青菜吃两顿",
+        "ja": "一束の青菜で二食分"
+      },
+      "words": [
+        {
+          "en": "enough",
+          "zh-CN": "足够的",
+          "ja": "十分な"
+        },
+        {
+          "en": "last",
+          "zh-CN": "够用",
+          "ja": "もつ"
+        }
+      ],
+      "phrase": {
+        "en": "enough for two",
+        "zh-CN": "够两个人",
+        "ja": "二人分に足りる"
+      },
+      "dialogue": [
+        {
+          "en": "How much of this green vegetable should I buy?",
+          "zh-CN": "这种青菜我该买多少？",
+          "ja": "この青菜はどれくらい買えばいいですか。"
+        },
+        {
+          "en": "One bunch is enough for two if we're making soup.",
+          "zh-CN": "做汤的话，一把就够我们俩了。",
+          "ja": "スープなら一束で二人分に足ります。"
+        },
+        {
+          "en": "I'd like some for lunch tomorrow too.",
+          "zh-CN": "我明天午饭也想吃一点。",
+          "ja": "明日の昼にも少し食べたいです。"
+        },
+        {
+          "en": "Then take the large bunch. It should last until tomorrow.",
+          "zh-CN": "那就拿大把的，应该能吃到明天。",
+          "ja": "それなら大きい一束を。明日まで足りそうです。"
+        },
+        {
+          "en": "Could you ask them to leave the roots on?",
+          "zh-CN": "你能请摊主把根留着吗？",
+          "ja": "根を残してもらえるように頼めますか。"
+        },
+        {
+          "en": "Sure. Do you use the roots for soup?",
+          "zh-CN": "没问题。你用根煮汤吗？",
+          "ja": "もちろん。根をスープに使うんですか。"
+        },
+        {
+          "en": "No, the leaves stay fresh a little longer that way.",
+          "zh-CN": "不是，这样叶子能多放一会儿。",
+          "ja": "いいえ、その方が葉が少し長くもちます。"
+        },
+        {
+          "en": "Right, I'll ask for the whole bunch with the roots.",
+          "zh-CN": "好，我就说整把连根都要。",
+          "ja": "わかりました。根つきのまま一束くださいと伝えます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "There are four of us tonight and one guest tomorrow. Will a small bag of rice do?",
+          "zh-CN": "今晚四个人，明天还有客人。一小袋米够吗？",
+          "ja": "今夜は四人で明日もお客さんが来ます。小さな米袋で足りますか。"
+        },
+        "cue": {
+          "en": "Recommend a larger bag and explain that you want some left for breakfast.",
+          "zh-CN": "建议大袋，说明还想留一些做早餐。",
+          "ja": "大きい袋を勧め、朝食の分も残したいと伝えましょう。"
+        },
+        "model": {
+          "en": "I'd buy the larger bag. We'll need rice for five tomorrow, and I'd like some left for breakfast.",
+          "zh-CN": "我会买大袋的。明天五个人吃，还想留点做早餐。",
+          "ja": "大きい袋にします。明日は五人分必要だし、朝食の分も残したいです。"
+        }
+      }
+    },
+    {
+      "number": 261,
+      "title": {
+        "en": "A local name for a familiar fruit",
+        "zh-CN": "熟悉的水果，本地怎么叫",
+        "ja": "知っている果物の地元の呼び名"
+      },
+      "words": [
+        {
+          "en": "name",
+          "zh-CN": "名称",
+          "ja": "名前"
+        },
+        {
+          "en": "skin",
+          "zh-CN": "果皮",
+          "ja": "皮"
+        }
+      ],
+      "phrase": {
+        "en": "what do you call",
+        "zh-CN": "你们怎么称呼",
+        "ja": "何と呼ぶ"
+      },
+      "dialogue": [
+        {
+          "en": "We eat this in Malaysia. Is it easy to find here?",
+          "zh-CN": "马来西亚常吃这个，在这里好买吗？",
+          "ja": "マレーシアでよく食べます。ここでも手に入りますか。"
+        },
+        {
+          "en": "Yes, in summer. What do you call it at home?",
+          "zh-CN": "夏天好买。你们家乡怎么叫它？",
+          "ja": "夏なら買えます。地元では何と呼びますか。"
+        },
+        {
+          "en": "We say longan. It's brown with a thin skin.",
+          "zh-CN": "我们叫 longan，棕色，皮薄。",
+          "ja": "ロンガンと言います。茶色で皮が薄いです。"
+        },
+        {
+          "en": "The name sounds similar here. We say longyan.",
+          "zh-CN": "这儿叫法听起来很像，我们说龙眼。",
+          "ja": "こちらも似た音で、ロンイエンと言います。"
+        },
+        {
+          "en": "Can you say that a little slower?",
+          "zh-CN": "能说慢一点吗？",
+          "ja": "もう少しゆっくり言えますか。"
+        },
+        {
+          "en": "Long, then yan. I'll write it on your list.",
+          "zh-CN": "先说龙，再说眼。我写在清单上。",
+          "ja": "ロン、それからイエン。メモに書きますね。"
+        },
+        {
+          "en": "Great. I'll try asking for it myself.",
+          "zh-CN": "太好了，我自己试着问问。",
+          "ja": "よかった。自分で聞いてみます。"
+        },
+        {
+          "en": "I'll wait by the fruit stall if you need me.",
+          "zh-CN": "我就在水果摊旁，有需要叫我。",
+          "ja": "果物の店のそばで待っています。必要なら呼んでください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Is this the same vegetable you used in last night's soup?",
+          "zh-CN": "这就是昨晚汤里那种菜吗？",
+          "ja": "これは昨夜のスープに使った野菜ですか。"
+        },
+        "cue": {
+          "en": "Say yes, describe its long leaves and ask for the local name.",
+          "zh-CN": "确认是，描述长叶子，再问当地叫什么。",
+          "ja": "そうだと答え、細長い葉を説明し、地元での呼び名を聞きましょう。"
+        },
+        "model": {
+          "en": "Yes, the one with the long green leaves. What do you call it here?",
+          "zh-CN": "对，就是长着绿色长叶子的那种。你们这儿怎么叫？",
+          "ja": "はい、緑の葉が長いものです。ここでは何と呼びますか。"
+        }
+      }
+    },
+    {
+      "number": 262,
+      "title": {
+        "en": "One shelf each",
+        "zh-CN": "冰箱一人一层",
+        "ja": "冷蔵庫は一人一段"
+      },
+      "words": [
+        {
+          "en": "space",
+          "zh-CN": "空间",
+          "ja": "スペース"
+        },
+        {
+          "en": "free",
+          "zh-CN": "空着的",
+          "ja": "空いている"
+        }
+      ],
+      "phrase": {
+        "en": "room on the shelf",
+        "zh-CN": "架子上的空间",
+        "ja": "棚の空き"
+      },
+      "dialogue": [
+        {
+          "en": "My flatmate left a note about the fridge. Can you read it?",
+          "zh-CN": "室友留了张关于冰箱的便条，你能看看吗？",
+          "ja": "同居人が冷蔵庫のことでメモを残しました。読んでもらえますか。"
+        },
+        {
+          "en": "There's room on the shelf above the fruit. That space is yours.",
+          "zh-CN": "水果上面那层有空，那是你的地方。",
+          "ja": "果物の上の棚に空きがあります。そこがあなたの場所です。"
+        },
+        {
+          "en": "What about the bottles in the door?",
+          "zh-CN": "那门上的瓶子呢？",
+          "ja": "ドアのボトルはどうですか。"
+        },
+        {
+          "en": "The top part is free. She uses the bottom for milk.",
+          "zh-CN": "上面空着，她把牛奶放下面。",
+          "ja": "上は空いています。下は彼女の牛乳用です。"
+        },
+        {
+          "en": "There's a big bag of oranges in my spot.",
+          "zh-CN": "我的位置上有一大袋橘子。",
+          "ja": "私の場所にミカンの大きな袋があります。"
+        },
+        {
+          "en": "Look at the last line. She bought those for you.",
+          "zh-CN": "看最后一行，那是她给你买的。",
+          "ja": "最後の行を見て。あなたに買ってくれたんですよ。"
+        },
+        {
+          "en": "That's lovely. I'll leave her a few of these cakes.",
+          "zh-CN": "真贴心。我留几块糕点给她。",
+          "ja": "うれしいです。お菓子をいくつかお返しに置こうかな。"
+        },
+        {
+          "en": "Write her name on the bag so she knows they're hers.",
+          "zh-CN": "把她的名字写在袋子上，她就知道是给她的。",
+          "ja": "自分の分だとわかるように袋に名前を書きましょう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I can't fit my lunch box in the fridge. Can I move your things?",
+          "zh-CN": "饭盒放不下，我能挪一下你的东西吗？",
+          "ja": "お弁当箱が入りません。あなたの物を動かしてもいいですか。"
+        },
+        "cue": {
+          "en": "Offer your top shelf and ask them to leave the milk in the door.",
+          "zh-CN": "把上层让给对方，请对方别挪门上的牛奶。",
+          "ja": "上の棚を譲り、ドアの牛乳はそのままにするよう頼みましょう。"
+        },
+        "model": {
+          "en": "You can use my top shelf today. Could you leave the milk in the door, though?",
+          "zh-CN": "今天你可以用我的上层。不过，门上的牛奶能别挪吗？",
+          "ja": "今日は私の上の棚を使ってください。ただ、ドアの牛乳はそのままでいいですか。"
+        }
+      }
+    },
+    {
+      "number": 263,
+      "title": {
+        "en": "Two cooks and one pan",
+        "zh-CN": "只有一口锅，谁先用",
+        "ja": "フライパンが一つしかない"
+      },
+      "words": [
+        {
+          "en": "first",
+          "zh-CN": "先",
+          "ja": "先に"
+        },
+        {
+          "en": "ready",
+          "zh-CN": "准备好的",
+          "ja": "準備ができた"
+        }
+      ],
+      "phrase": {
+        "en": "go first",
+        "zh-CN": "先来",
+        "ja": "先にする"
+      },
+      "dialogue": [
+        {
+          "en": "I'm back from work. Are you using the pan now?",
+          "zh-CN": "我下班回来了。你现在要用锅吗？",
+          "ja": "仕事から帰りました。今フライパンを使いますか。"
+        },
+        {
+          "en": "You can go first. My vegetables aren't ready yet.",
+          "zh-CN": "你先用吧，我的菜还没备好。",
+          "ja": "先にどうぞ。まだ野菜の準備ができていません。"
+        },
+        {
+          "en": "I only need it for about ten minutes.",
+          "zh-CN": "我大概只用十分钟。",
+          "ja": "十分くらいしか使いません。"
+        },
+        {
+          "en": "That's fine. I can wash the rice while you cook.",
+          "zh-CN": "没问题。你做菜的时候我淘米。",
+          "ja": "大丈夫です。料理の間にお米をとぎます。"
+        },
+        {
+          "en": "Should I wash the pan or leave it for you?",
+          "zh-CN": "我把锅洗了还是留给你？",
+          "ja": "フライパンを洗いましょうか、それとも置いておきますか。"
+        },
+        {
+          "en": "Please give it a quick wash. I'm cooking something sweet.",
+          "zh-CN": "麻烦冲洗一下。我要做点甜的。",
+          "ja": "さっと洗ってください。甘いものを作ります。"
+        },
+        {
+          "en": "Are you making those little rice cakes again?",
+          "zh-CN": "你又要做那种小米糕吗？",
+          "ja": "またあの小さなお米のお菓子ですか。"
+        },
+        {
+          "en": "Yes, and I'll save a couple for your lunch tomorrow.",
+          "zh-CN": "是呀，我给你留两块明天午饭吃。",
+          "ja": "はい。明日のお昼に二つ取っておきますね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We both need the washing machine tonight. I have an early train tomorrow. Can I go first?",
+          "zh-CN": "今晚我们都要洗衣服。我明早赶车，能先洗吗？",
+          "ja": "今夜は二人とも洗濯ですね。明日は早い電車なので先に使ってもいいですか。"
+        },
+        "cue": {
+          "en": "Agree, ask when it will be free and suggest a handover time.",
+          "zh-CN": "同意，问什么时候能用，再提议交接时间。",
+          "ja": "了承し、何時に空くか聞き、交代の時刻を提案しましょう。"
+        },
+        "model": {
+          "en": "Sure, go first. When will it be free? Could I start my load at eight?",
+          "zh-CN": "当然，你先洗。什么时候能空出来？我八点开始洗可以吗？",
+          "ja": "どうぞ先に。何時に空きますか。八時に私の分を始めてもいいですか。"
+        }
+      }
+    },
+    {
+      "number": 264,
+      "title": {
+        "en": "A note about shared supplies",
+        "zh-CN": "共用调料怎么算",
+        "ja": "共用の調味料の分担"
+      },
+      "words": [
+        {
+          "en": "buy",
+          "zh-CN": "买",
+          "ja": "買う"
+        },
+        {
+          "en": "oil",
+          "zh-CN": "食用油",
+          "ja": "油"
+        }
+      ],
+      "phrase": {
+        "en": "the next bottle",
+        "zh-CN": "下一瓶",
+        "ja": "次の一本"
+      },
+      "dialogue": [
+        {
+          "en": "I noticed we're nearly out of cooking oil.",
+          "zh-CN": "我看食用油快用完了。",
+          "ja": "油がそろそろなくなりますね。"
+        },
+        {
+          "en": "I'll buy the next bottle. You got the last one.",
+          "zh-CN": "下一瓶我来买。上次是你买的。",
+          "ja": "次の一本は私が買います。前回はあなたでしたね。"
+        },
+        {
+          "en": "Should we do that for salt and sugar too?",
+          "zh-CN": "盐和糖也这么轮流买吗？",
+          "ja": "塩と砂糖もそうしますか。"
+        },
+        {
+          "en": "That works for salt. I hardly ever use sugar.",
+          "zh-CN": "盐可以。我几乎不用糖。",
+          "ja": "塩ならいいです。砂糖はほとんど使いません。"
+        },
+        {
+          "en": "Then I'll keep the sugar with my own things.",
+          "zh-CN": "那糖我就和自己的东西放一起。",
+          "ja": "では砂糖は自分の物と一緒に置きます。"
+        },
+        {
+          "en": "Thanks. Shall we keep a shopping list on the fridge?",
+          "zh-CN": "谢谢。要不要在冰箱上贴张购物单？",
+          "ja": "ありがとうございます。冷蔵庫に買い物メモを貼りましょうか。"
+        },
+        {
+          "en": "Yes, could you start it tonight?",
+          "zh-CN": "好，你今晚先写起来好吗？",
+          "ja": "はい。今夜書き始めてもらえますか。"
+        },
+        {
+          "en": "I'll put oil and salt on it and add my name.",
+          "zh-CN": "我写上油和盐，再签上我的名字。",
+          "ja": "油と塩を書いて、私の名前を添えますね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I bought washing powder and coffee last week. What should we share this time?",
+          "zh-CN": "我上周买了洗衣粉和咖啡。这回哪些共用？",
+          "ja": "先週は洗剤とコーヒーを買いました。今回は何を共有しますか。"
+        },
+        "cue": {
+          "en": "Offer to buy washing powder, explain that you drink tea and agree on a list.",
+          "zh-CN": "主动买洗衣粉，说明自己喝茶，再约好写清单。",
+          "ja": "洗剤を買うと伝え、自分はお茶を飲むと説明し、リストの使い方を決めましょう。"
+        },
+        "model": {
+          "en": "I'll buy the washing powder. I drink tea, so please get your own coffee. Let's list shared things on the fridge.",
+          "zh-CN": "我买洗衣粉。我喝茶，咖啡你自己买吧。共用的东西写在冰箱上的清单里。",
+          "ja": "洗剤は私が買います。私はお茶を飲むのでコーヒーは各自で。共用の物は冷蔵庫のメモに書きましょう。"
+        }
+      }
+    }
+  ]
+}

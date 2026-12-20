@@ -48,7 +48,7 @@ def make_plan(root):
     books = series + originals
     previous_dicts = read('catalogs/dictionaries.json')
     dictionaries = courses.align_revisions(study, previous_dicts) + study
-    index, sessions = course_catalog.build(root, series, study)
+    index, sessions = course_catalog.build(root, series, study, generated)
     spoken = next(c for c in index if c['mode'] == 'speaking')
     course_import = f"{spoken['slug']}-v{spoken['revision']}"
     generated[course_catalog.CATALOG] = json_bytes(index)
@@ -104,9 +104,12 @@ def make_plan(root):
         item.setdefault('category', 'documentation' if path.startswith('docs/') else 'tooling')
         if path == course_catalog.CATALOG:
             item.update(category='catalog')
-        if path in sessions:
+        if path in sessions and path.startswith(course_catalog.SPEAKING):
             item.update(category='course', source={'kind': 'typebook-original', 'import_id': course_import,
                                                    'provenance': course_catalog.SPEAKING + 'about.json'})
+        elif path in sessions:
+            item.update(category='course', source={'kind': 'typebook-original', 'import_id': courses.SERIES,
+                                                   'provenance': courses.SOURCE})
         if path in paired:
             item.update(category='dictionary' if path.startswith('dictionaries/') else 'book',
                         source={'kind': 'typebook-original', 'import_id': courses.SERIES,

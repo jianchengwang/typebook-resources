@@ -6,6 +6,7 @@ import argparse
 import csv
 import hashlib
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
@@ -38,8 +39,8 @@ def word_forms(folder, series, limit=None):
     return forms
 
 
-def report(folder, units):
-    words = Counter(w['en'].lower() for unit in units for lesson in unit['lessons'] for w in lesson['words'])
+def report(folder, targets):
+    words = Counter(w.lower() for w in targets)
     general = word_forms(folder, 'NGSL')
     spoken = word_forms(folder, 'NGSL-Spoken')
     print(f'{sum(words.values())} word slots, {len(words)} distinct written forms')
@@ -54,5 +55,20 @@ def report(folder, units):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('folder', type=Path, help='Directory with the four original reference files')
-    base = Path(__file__).resolve().parents[1] / 'courses/everyday-speaking'
-    report(parser.parse_args().folder, [json.loads(path.read_text()) for path in sorted(base.glob('unit-*.json'))])
+    parser.add_argument('--study', action='store_true', help='Also check readings and individual words in dialogue phrases')
+    args = parser.parse_args()
+    root = Path(__file__).resolve().parents[1]
+    units = [json.loads(path.read_text()) for path in sorted((root / 'courses/everyday-speaking').glob('unit-*.json'))]
+    print('Speaking course: two highlighted words per lesson')
+    report(args.folder, (word['en'] for unit in units for lesson in unit['lessons'] for word in lesson['words']))
+    if args.study:
+        texts = {path.stem: json.loads(path.read_text()) for path in sorted((root / 'tools/series').glob('*.json'))}
+        print('Reading courses: one highlighted word per lesson')
+        report(args.folder, (lesson['drills'][0]['name'] for lessons in texts.values() for lesson in lessons))
+        print('Reading courses: added lessons only')
+        report(args.folder, (lesson['drills'][0]['name'] for slug, lessons in texts.items()
+                             for lesson in lessons[18 if slug == 'first-readers' else 12:]))
+        dialogues = [json.loads(path.read_text()) for path in sorted((root / 'tools/dialogues').glob('*.json'))]
+        print('Dialogue courses: word tokens in the two focus phrases only')
+        report(args.folder, (token for lessons in dialogues for lesson in lessons for pair in lesson['pairs']
+                             for token in re.findall(r"[A-Za-z]+(?:[-'][A-Za-z]+)*", pair['phrase']['en'])))

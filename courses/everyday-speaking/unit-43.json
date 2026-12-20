@@ -1,0 +1,514 @@
+{
+  "unit": 43,
+  "title": {
+    "en": "Meeting a new neighbour from Penang",
+    "zh-CN": "接到从槟城来的新邻居",
+    "ja": "ペナンから来た新しい隣人を迎える"
+  },
+  "lessons": [
+    {
+      "number": 253,
+      "title": {
+        "en": "Two exits with the same sign",
+        "zh-CN": "两处出口都写着出租车",
+        "ja": "タクシー乗り場が二つ"
+      },
+      "words": [
+        {
+          "en": "exit",
+          "zh-CN": "出口",
+          "ja": "出口"
+        },
+        {
+          "en": "level",
+          "zh-CN": "楼层",
+          "ja": "階"
+        }
+      ],
+      "phrase": {
+        "en": "which level are you on",
+        "zh-CN": "你在哪一层",
+        "ja": "何階にいますか"
+      },
+      "dialogue": [
+        {
+          "en": "Hi, it's Mei. I'm outside arrivals by the taxi sign.",
+          "zh-CN": "你好，我是小梅，我在到达大厅外的出租车标志旁。",
+          "ja": "メイです。到着ロビーの外のタクシーの看板の所にいます。"
+        },
+        {
+          "en": "I see two taxi signs. Which level are you on?",
+          "zh-CN": "我看到两处出租车标志。你在哪一层？",
+          "ja": "タクシーの看板が二つあります。何階ですか。"
+        },
+        {
+          "en": "I'm on the lower level. I took the lift down.",
+          "zh-CN": "我在下面那层，刚坐电梯下来的。",
+          "ja": "下の階です。エレベーターで降りました。"
+        },
+        {
+          "en": "Can you see a number above the exit?",
+          "zh-CN": "你看得到出口上方的编号吗？",
+          "ja": "出口の上の番号は見えますか。"
+        },
+        {
+          "en": "It says six. There's a coffee shop beside it.",
+          "zh-CN": "写着六，旁边有家咖啡店。",
+          "ja": "六と書いてあります。隣はカフェです。"
+        },
+        {
+          "en": "Stay by the coffee shop. I'm coming down now.",
+          "zh-CN": "在咖啡店旁等我，我这就下来。",
+          "ja": "カフェのそばで待ってください。今降ります。"
+        },
+        {
+          "en": "I'm wearing a green jacket and carrying a white bag.",
+          "zh-CN": "我穿绿外套，提着白包。",
+          "ja": "緑の上着で白いバッグを持っています。"
+        },
+        {
+          "en": "I can see you, Mei. I'm waving by the lift.",
+          "zh-CN": "小梅，我看到你了，我在电梯旁挥手。",
+          "ja": "メイさん、見えました。エレベーターのそばで手を振っています。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm at the east exit but I can't see you. Where should I wait?",
+          "zh-CN": "我在东出口，但没看见你。在哪儿等？",
+          "ja": "東口にいますが見つかりません。どこで待ちましょうか。"
+        },
+        "cue": {
+          "en": "Check the floor and ask the visitor to wait inside by the lift.",
+          "zh-CN": "先核对楼层，再请客人到室内电梯旁等。",
+          "ja": "階を確認し、建物の中のエレベーターのそばで待つよう頼みましょう。"
+        },
+        "model": {
+          "en": "Which floor are you on? Please wait inside by the lift. I'll come to you.",
+          "zh-CN": "你在几楼？请在里面电梯旁等，我去找你。",
+          "ja": "何階ですか。中のエレベーターのそばで待ってください。そちらに行きます。"
+        }
+      }
+    },
+    {
+      "number": 254,
+      "title": {
+        "en": "A suitcase and a box of gifts",
+        "zh-CN": "一只箱子和一盒手信",
+        "ja": "スーツケースとお土産の箱"
+      },
+      "words": [
+        {
+          "en": "carry",
+          "zh-CN": "提着",
+          "ja": "運ぶ"
+        },
+        {
+          "en": "break",
+          "zh-CN": "弄坏",
+          "ja": "壊す"
+        }
+      ],
+      "phrase": {
+        "en": "give you a hand with",
+        "zh-CN": "帮你拿",
+        "ja": "運ぶのを手伝う"
+      },
+      "dialogue": [
+        {
+          "en": "Sorry I have so much luggage.",
+          "zh-CN": "不好意思，我带的行李有点多。",
+          "ja": "荷物が多くてすみません。"
+        },
+        {
+          "en": "Can I give you a hand with that box?",
+          "zh-CN": "我帮你拿那个盒子好吗？",
+          "ja": "その箱を運ぶのを手伝いましょうか。"
+        },
+        {
+          "en": "Actually, could you take the suitcase? The box has cakes in it.",
+          "zh-CN": "要不你帮我拿行李箱？盒子里是糕点。",
+          "ja": "できればスーツケースをお願いできますか。箱にはお菓子が入っています。"
+        },
+        {
+          "en": "Of course. I'll carry the case down the steps.",
+          "zh-CN": "当然，我把箱子提下台阶。",
+          "ja": "もちろん。スーツケースを持って階段を降りますね。"
+        },
+        {
+          "en": "Can we put the cakes in the boot too?",
+          "zh-CN": "糕点也能放后备厢吗？",
+          "ja": "お菓子もトランクに入れられますか。"
+        },
+        {
+          "en": "I'd keep them with you. They might break back there.",
+          "zh-CN": "还是拿在手里吧，放后面可能会碎。",
+          "ja": "手元に置く方がいいですよ。後ろだと割れるかもしれません。"
+        },
+        {
+          "en": "Good idea. They're for your parents.",
+          "zh-CN": "好主意。这是给你父母的。",
+          "ja": "そうですね。ご両親へのお土産なんです。"
+        },
+        {
+          "en": "That's very kind. They love those little bean cakes.",
+          "zh-CN": "你真有心，他们很喜欢那种小豆饼。",
+          "ja": "ありがとうございます。二人ともあの小さな豆のお菓子が大好きです。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Can you take both bags while I fold the pushchair?",
+          "zh-CN": "我收婴儿车时，你能帮我拿两个包吗？",
+          "ja": "ベビーカーを畳む間、バッグを二つ持ってくれますか。"
+        },
+        "cue": {
+          "en": "Offer to take the heavy bag and ask which one holds glass.",
+          "zh-CN": "主动拿重的那个，问哪个袋里有玻璃制品。",
+          "ja": "重い方を持つと申し出て、どちらにガラス製品が入っているか聞きましょう。"
+        },
+        "model": {
+          "en": "I'll take the heavy one first. Which bag has the glass in it?",
+          "zh-CN": "我先拿重的。哪个包里有玻璃制品？",
+          "ja": "重い方を先に持ちます。ガラス製品はどちらのバッグですか。"
+        }
+      }
+    },
+    {
+      "number": 255,
+      "title": {
+        "en": "A quieter route across Shenzhen",
+        "zh-CN": "穿过深圳，选条安静点的路",
+        "ja": "深圳で静かな道を選ぶ"
+      },
+      "words": [
+        {
+          "en": "road",
+          "zh-CN": "道路",
+          "ja": "道"
+        },
+        {
+          "en": "traffic",
+          "zh-CN": "车流",
+          "ja": "交通量"
+        }
+      ],
+      "phrase": {
+        "en": "a bit longer",
+        "zh-CN": "稍久一点",
+        "ja": "少し長く"
+      },
+      "dialogue": [
+        {
+          "en": "How far is the flat from the airport?",
+          "zh-CN": "公寓离机场多远？",
+          "ja": "空港から部屋までどのくらいですか。"
+        },
+        {
+          "en": "About forty minutes by car in light traffic.",
+          "zh-CN": "车少时开车大约四十分钟。",
+          "ja": "道がすいていれば車で四十分くらいです。"
+        },
+        {
+          "en": "Is the main road busy now?",
+          "zh-CN": "现在主路堵吗？",
+          "ja": "今、大通りは混んでいますか。"
+        },
+        {
+          "en": "Yes. The coast road takes a bit longer, but it's quieter.",
+          "zh-CN": "堵。走海边会久一点，不过更安静。",
+          "ja": "はい。海沿いは少し遠回りですが静かです。"
+        },
+        {
+          "en": "Will we see the sea from the car?",
+          "zh-CN": "坐车能看到海吗？",
+          "ja": "車から海は見えますか。"
+        },
+        {
+          "en": "Only for a few minutes, just before the bridge.",
+          "zh-CN": "只有几分钟，就在上桥前。",
+          "ja": "橋の手前で数分だけ見えます。"
+        },
+        {
+          "en": "I'd like that. I'm in no hurry.",
+          "zh-CN": "那挺好，我不赶时间。",
+          "ja": "いいですね。急いでいません。"
+        },
+        {
+          "en": "Let's take the coast road, then. You can sit by the window.",
+          "zh-CN": "那就走海边吧。你可以靠窗坐。",
+          "ja": "では海沿いを行きましょう。窓側にどうぞ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Should we take the train or the bus to the museum with my parents?",
+          "zh-CN": "和我爸妈去博物馆坐地铁还是公交好？",
+          "ja": "両親と博物館に行くなら電車とバス、どちらがいいですか。"
+        },
+        "cue": {
+          "en": "Compare walking distance and travel time. Recommend the bus to save walking.",
+          "zh-CN": "比较步行距离和时间，建议坐公交少走路。",
+          "ja": "歩く距離と所要時間を比べ、歩きが少ないバスを勧めましょう。"
+        },
+        "model": {
+          "en": "The bus takes ten minutes longer, but it stops at the door. I'd take it with your parents.",
+          "zh-CN": "公交多花十分钟，但就在门口停。带爸妈的话我选公交。",
+          "ja": "バスは十分余計にかかりますが、入口で止まります。ご両親とならバスにします。"
+        }
+      }
+    },
+    {
+      "number": 256,
+      "title": {
+        "en": "Which building is ours?",
+        "zh-CN": "我们住哪一栋",
+        "ja": "住むのはどの棟？"
+      },
+      "words": [
+        {
+          "en": "building",
+          "zh-CN": "楼栋",
+          "ja": "建物"
+        },
+        {
+          "en": "garden",
+          "zh-CN": "花园",
+          "ja": "庭"
+        }
+      ],
+      "phrase": {
+        "en": "the one facing",
+        "zh-CN": "朝向……的那栋",
+        "ja": "～に面した方"
+      },
+      "dialogue": [
+        {
+          "en": "Are those two tall buildings part of the same place?",
+          "zh-CN": "那两栋高楼是同一个小区的吗？",
+          "ja": "あの高い建物二つは同じ団地ですか。"
+        },
+        {
+          "en": "Yes, yours is the one facing the garden.",
+          "zh-CN": "对，你住的是朝花园的那栋。",
+          "ja": "はい、あなたの部屋は庭に面した方です。"
+        },
+        {
+          "en": "The building with the red doors?",
+          "zh-CN": "红门那栋？",
+          "ja": "赤い扉の建物ですか。"
+        },
+        {
+          "en": "That's the school. Look behind the small shop.",
+          "zh-CN": "那是学校，往小店后面看。",
+          "ja": "それは学校です。小さな店の後ろを見てください。"
+        },
+        {
+          "en": "I see a big seven on the wall.",
+          "zh-CN": "我看到墙上有个很大的七。",
+          "ja": "壁に大きな七が見えます。"
+        },
+        {
+          "en": "That's it. The entrance is under that number.",
+          "zh-CN": "就是那栋。入口就在数字下面。",
+          "ja": "そこです。その数字の下が入口です。"
+        },
+        {
+          "en": "Will the driver stop there?",
+          "zh-CN": "司机会停在那儿吗？",
+          "ja": "運転手さんはそこで止まりますか。"
+        },
+        {
+          "en": "He'll stop at the gate. It's a short walk from there.",
+          "zh-CN": "他会停在门口，再走一小段就到。",
+          "ja": "門で止まります。そこから少し歩きます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm delivering flowers. Is block two the one near the pool?",
+          "zh-CN": "我来送花。二栋是靠泳池那栋吗？",
+          "ja": "花の配達です。二号棟はプールの近くですか。"
+        },
+        "cue": {
+          "en": "Correct the landmark and give the driver one way to recognize the entrance.",
+          "zh-CN": "纠正地标，再告诉对方一个辨认入口的方法。",
+          "ja": "目印を訂正し、入口の見分け方を一つ伝えましょう。"
+        },
+        "model": {
+          "en": "It's the one facing the playground, not the pool. Look for the blue door below the number two.",
+          "zh-CN": "是朝操场的那栋，泳池那边不是。找数字二下方的蓝门。",
+          "ja": "プール側ではなく運動場側です。二の数字の下の青い扉が目印です。"
+        }
+      }
+    },
+    {
+      "number": 257,
+      "title": {
+        "en": "Getting a temporary gate pass",
+        "zh-CN": "先领一张临时门卡",
+        "ja": "仮の入館証を受け取る"
+      },
+      "words": [
+        {
+          "en": "pass",
+          "zh-CN": "通行证",
+          "ja": "通行証"
+        },
+        {
+          "en": "office",
+          "zh-CN": "办公室",
+          "ja": "事務所"
+        }
+      ],
+      "phrase": {
+        "en": "good for a week",
+        "zh-CN": "有效期一周",
+        "ja": "一週間有効"
+      },
+      "dialogue": [
+        {
+          "en": "My landlord left a key, but I can't open the gate.",
+          "zh-CN": "房东留了钥匙，可我打不开大门。",
+          "ja": "大家さんから鍵をもらいましたが、門が開きません。"
+        },
+        {
+          "en": "That key is for your flat. You need a gate pass too.",
+          "zh-CN": "那把钥匙开家门。大门还需要门卡。",
+          "ja": "それは部屋の鍵です。門には通行証も必要です。"
+        },
+        {
+          "en": "Can I get one here tonight?",
+          "zh-CN": "今晚可以在这里办吗？",
+          "ja": "今夜ここで受け取れますか。"
+        },
+        {
+          "en": "The guard has a visitor pass. It's good for a week.",
+          "zh-CN": "保安那里有访客卡，有效期一周。",
+          "ja": "警備員さんに来客用の通行証があります。一週間有効です。"
+        },
+        {
+          "en": "Where do I get my own card?",
+          "zh-CN": "我自己的卡去哪儿办？",
+          "ja": "自分のカードはどこで作れますか。"
+        },
+        {
+          "en": "Ask at the office beside the letter boxes tomorrow.",
+          "zh-CN": "明天去信箱旁边的办公室问问。",
+          "ja": "明日、郵便受けの隣の事務所で聞いてください。"
+        },
+        {
+          "en": "Could you come with me after breakfast?",
+          "zh-CN": "早饭后你能陪我去吗？",
+          "ja": "朝食のあと一緒に来てくれますか。"
+        },
+        {
+          "en": "Sure, let's meet downstairs at nine with your key.",
+          "zh-CN": "可以，带上钥匙，九点楼下见。",
+          "ja": "いいですよ。鍵を持って九時に下で会いましょう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "My guest pass ends tomorrow, but the office is closed. What can I do?",
+          "zh-CN": "访客卡明天到期，办公室却关着，怎么办？",
+          "ja": "来客用の通行証が明日切れますが、事務所が閉まっています。どうしましょう。"
+        },
+        "cue": {
+          "en": "Suggest asking the guard for one extra day and going to the office on Monday.",
+          "zh-CN": "建议问保安能否延长一天，周一再去办公室。",
+          "ja": "警備員に一日延長を頼み、月曜に事務所へ行くよう提案しましょう。"
+        },
+        "model": {
+          "en": "Could you ask the guard for one more day? We can go to the office on Monday morning.",
+          "zh-CN": "你可以问保安能不能再用一天。我们周一早上可以去办公室。",
+          "ja": "警備員さんにもう一日頼んでみては？ 月曜の朝に事務所へ行きましょう。"
+        }
+      }
+    },
+    {
+      "number": 258,
+      "title": {
+        "en": "A first evening without a kitchen",
+        "zh-CN": "厨房还没收拾好，晚饭怎么吃",
+        "ja": "台所が使えない初日の夕食"
+      },
+      "words": [
+        {
+          "en": "cook",
+          "zh-CN": "做饭",
+          "ja": "料理する"
+        },
+        {
+          "en": "open",
+          "zh-CN": "营业的",
+          "ja": "営業中の"
+        }
+      ],
+      "phrase": {
+        "en": "feel like eating",
+        "zh-CN": "想吃",
+        "ja": "食べたい気分"
+      },
+      "dialogue": [
+        {
+          "en": "I haven't unpacked the kitchen things. Is anywhere still open?",
+          "zh-CN": "厨具还没拆，附近还有店开着吗？",
+          "ja": "台所の荷物をまだ出していません。開いているお店はありますか。"
+        },
+        {
+          "en": "The rice shop is open. What do you feel like eating?",
+          "zh-CN": "那家饭店还开着。你想吃点什么？",
+          "ja": "ご飯屋さんが開いています。何を食べたい気分ですか。"
+        },
+        {
+          "en": "Something warm, but I don't want a big meal.",
+          "zh-CN": "想吃点热乎的，但不想吃太多。",
+          "ja": "温かいものがいいけど、量は少なめで。"
+        },
+        {
+          "en": "They cook a nice fish soup. We could share a bowl.",
+          "zh-CN": "他们家鱼汤不错，我们可以分一碗。",
+          "ja": "魚のスープがおいしいですよ。一杯を分けてもいいですね。"
+        },
+        {
+          "en": "Could we get some rice with it?",
+          "zh-CN": "能配点米饭吗？",
+          "ja": "ご飯も頼めますか。"
+        },
+        {
+          "en": "Yes. Shall I ask them to pack it for us?",
+          "zh-CN": "可以。要我请店里打包吗？",
+          "ja": "はい。持ち帰りにしてもらいますか。"
+        },
+        {
+          "en": "I'd rather sit down there and eat.",
+          "zh-CN": "我想直接在那里坐下来吃。",
+          "ja": "お店で座って食べたいです。"
+        },
+        {
+          "en": "Good idea. I'll show you the breakfast place on our way out.",
+          "zh-CN": "好啊，出去时我顺便指给你看早餐店在哪儿。",
+          "ja": "いいですね。出るときに朝ごはんのお店も教えますね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Your train was late. Do you want dinner now or just a drink?",
+          "zh-CN": "你坐的车晚点了。现在吃饭还是只喝点东西？",
+          "ja": "列車が遅れましたね。夕食にしますか、飲み物だけにしますか。"
+        },
+        "cue": {
+          "en": "Ask for a light meal nearby and check whether you can eat in.",
+          "zh-CN": "想在附近简单吃点，确认能否堂食。",
+          "ja": "近くで軽く食べたいと伝え、店内で食べられるか聞きましょう。"
+        },
+        "model": {
+          "en": "I'd like something light near here. Is there a noodle shop where we can sit down and eat?",
+          "zh-CN": "我想在附近简单吃点。有能坐下来吃的面馆吗？",
+          "ja": "近くで軽く食べたいです。座って食べられる麺のお店はありますか。"
+        }
+      }
+    }
+  ]
+}

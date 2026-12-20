@@ -106,6 +106,8 @@ def main():
     require(catalogs['summary']['courses'] == len(course_rows), 'Course count mismatch')
     for row in course_rows:
         verify_body(row['cover'])
+        if row['mode'] == 'paired':
+            verify_body(row['materials']['chapters'])
         for unit in row.get('units', []):
             verify_body(unit['body'])
 

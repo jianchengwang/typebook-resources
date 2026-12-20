@@ -24,6 +24,20 @@ def localized(value):
     return isinstance(value, dict) and set(value) == set(LANGUAGES) and all(clean(x) for x in value.values())
 
 
+def phrase_in_line(phrase, line):
+    """Allow a sentence-opening capital to drop, but preserve names and the pronoun I."""
+    if re.search(r"\bi\b", phrase):
+        return False
+    for match in re.finditer(r'\b' + re.escape(phrase) + r'\b', line, re.I):
+        original = match.group()
+        if phrase == original:
+            return True
+        initial = match.start() == 0 or line[:match.start()].endswith(('. ', '? ', '! '))
+        if initial and phrase == original[0].lower() + original[1:]:
+            return True
+    return False
+
+
 def entries(drills, title, lesson, text):
     require(isinstance(drills, list) and len(drills) == 3, 'Expected a word, chunk and sentence')
     for row in drills:
@@ -32,7 +46,7 @@ def entries(drills, title, lesson, text):
     word, chunk, sentence = [d['name'] for d in drills]
     require(re.fullmatch("[a-z]+(?:['-][a-z]+)*", word) and ' ' in chunk and chunk.isascii()
             and re.search(r'\b' + re.escape(word) + r'\b', chunk, re.I)
-            and re.search(r'\b' + re.escape(chunk) + r'\b', sentence, re.I)
+            and phrase_in_line(chunk, sentence)
             and len(chunk) < len(sentence) - 1, 'Broken exercise progression: ' + str(drills))
     require(sentence in text and re.match('[A-Z]', sentence) and sentence[-1] in '.?!'
             and 3 <= len(sentence.split()) <= 18, 'Practice sentence absent or unsuitable: ' + sentence)
@@ -44,7 +58,7 @@ def entries(drills, title, lesson, text):
 
 
 def dialogue_entries(lessons, slug):
-    require(isinstance(lessons, list) and len(lessons) == 12, 'Expected 12 lessons: ' + slug)
+    require(isinstance(lessons, list) and lessons and len(lessons) % 6 == 0, 'Expected complete dialogue units: ' + slug)
     result = []
     turns = ('phrase', 'lead', 'reply')
     for number, lesson in enumerate(lessons, 1):
@@ -58,7 +72,7 @@ def dialogue_entries(lessons, slug):
                     and all(localized(x) and x['en'].isascii() for x in pair.values()),
                     'Missing dialogue text or translation: ' + context)
             phrase, lead, reply = [pair[key]['en'] for key in turns]
-            require(' ' in phrase and re.search(r'\b' + re.escape(phrase) + r'\b', lead, re.I)
+            require(' ' in phrase and phrase_in_line(phrase, lead)
                     and len(phrase) < len(lead) - 1, 'Missing phrase in dialogue: ' + context)
             require(all(s[0].isupper() and s[-1] in '.?!' and 2 <= len(s.split()) <= 18 for s in (lead, reply)),
                     'Invalid dialogue line: ' + context)
@@ -106,7 +120,10 @@ def dialogue_dictionary(root, course, number, support, payloads, generated):
 def first_reader_checks(lesson, number, count):
     level = lesson.get('level')
     additional = lesson.get('additional_checks')
-    require(type(level) is int and 1 <= level <= 3 and level == (number - 1) // 6 + 1,
+    # Start with three six-story levels. Each themed unit then revisits
+    # the three reading lengths, two independent stories per level.
+    expected = (number - 1) // 6 + 1 if number <= 18 else (number - 1) % 6 // 2 + 1
+    require(type(level) is int and 1 <= level <= 3 and level == expected,
             f'Invalid reading level for story {number}')
     low, high = {1: (45, 105), 2: (120, 195), 3: (225, 345)}[level]
     require(low <= count <= high, f'Story {number} outside reading band')
@@ -142,7 +159,7 @@ def assemble(root, validate_check):
         source = f'tools/series/{slug}.json'
         support.add(source)
         lessons = json.loads(safe_path(root, source).read_text(encoding='utf-8'))
-        require(len(lessons) == (18 if slug == 'first-readers' else 12), 'Missing lessons: ' + slug)
+        require(0 < len(lessons) < 100 and len(lessons) % 6 == 0, 'Incomplete reading units: ' + slug)
         chapters, words = [], []
         for i, lesson in enumerate(lessons, 1):
             path = f'{folder}/chapters/{i:03}.txt'
@@ -178,7 +195,8 @@ def assemble(root, validate_check):
         cover = safe_path(root, cover_path).read_bytes()
         require(ElementTree.fromstring(cover).tag == '{http://www.w3.org/2000/svg}svg', 'Missing SVG: ' + slug)
         payloads.add(cover_path)
-        guide = {'series': True, 'audiences': audiences, 'scenes': scenes, 'difficulty': course['difficulty'],
+        guide = {'series': True, 'lesson_count': len(lessons), 'audiences': audiences,
+                 'scenes': scenes, 'difficulty': course['difficulty'],
                  'stages': {a: paths[a].index(slug) + 1 for a in audiences}, 'not_cefr_tested': True}
         shared = {'legacy_id': series_id, 'revision': 1, 'license_status': 'typebook-original',
                   'source': {'import_id': SERIES, 'path': source}, 'cover': body_ref(cover_path, cover)}
@@ -223,7 +241,7 @@ def align_revisions(rows, existing):
         require(row['source']['path'] == previous['source']['path'], 'Published course ID has changed')
         if 'chapters' in row:
             before = previous['chapters']
-            require(len(before) == len(row['chapters']), 'Published lesson count changed')
+            require(len(before) <= len(row['chapters']), 'Published lessons may only be appended')
             for chapter, prior in zip(row['chapters'], before):
                 require(chapter['id'] == prior['id'] and chapter['body']['path'] == prior['body']['path'],
                         'Published chapter identity changed')

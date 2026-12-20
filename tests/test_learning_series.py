@@ -27,8 +27,8 @@ class LearningSeriesTests(unittest.TestCase):
     def test_paired_catalog_and_curriculum(self):
         self.assertEqual(len(self.series), 17)
         self.assertEqual(len(self.dicts), 17)
-        self.assertEqual(sum(b['chapter_count'] for b in self.series), 210)
-        self.assertEqual(sum(d['word_count'] for d in self.dicts.values()), 630)
+        self.assertEqual(sum(b['chapter_count'] for b in self.series), 816)
+        self.assertEqual(sum(d['word_count'] for d in self.dicts.values()), 2448)
         stages = defaultdict(list)
         bodies = set()
         questions = set()
@@ -41,7 +41,8 @@ class LearningSeriesTests(unittest.TestCase):
             self.assertEqual(set(guide['stages']), set(guide['audiences']))
             for age, stage in guide['stages'].items():
                 stages[age].append(stage)
-            self.assertEqual(book['chapter_count'], 18 if book['legacy_id'] == 830000 else 12)
+            self.assertEqual(book['chapter_count'], 48)
+            self.assertEqual(guide['lesson_count'], book['chapter_count'])
             words = read(dictionary['body']['path'])
             self.assertEqual(len(words), 3 * book['chapter_count'])
             for i, chapter in enumerate(book['chapters']):
@@ -61,11 +62,11 @@ class LearningSeriesTests(unittest.TestCase):
                 for kind, item in zip(courses.KINDS, unit):
                     self.assertEqual(item['study'], dict(lesson=i+1, title_i18n=chapter['title_i18n'], kind=kind))
                     self.assertTrue(item['trans'][0] and item['trans_ja'])
-                self.assertIn(unit[0]['name'], unit[1]['name'])
-                self.assertIn(unit[1]['name'], unit[2]['name'].lower())
+                self.assertIn(unit[0]['name'], unit[1]['name'].casefold())
+                self.assertTrue(courses.phrase_in_line(unit[1]['name'], unit[2]['name']))
                 self.assertEqual(unit[0]['example'], unit[2]['name'])
                 self.assertIn(unit[2]['name'], text)
-        self.assertEqual(len(questions), 246)
+        self.assertEqual(len(questions), 912)
         self.assertEqual(set(stages), set(courses.AUDIENCES))
         for steps in stages.values():
             self.assertEqual(sorted(steps), list(range(1, len(steps)+1)))
@@ -80,10 +81,10 @@ class LearningSeriesTests(unittest.TestCase):
             self.assertNotIn('series', guide)
             self.assertEqual(guide['audiences'], [age])
             self.assertIn('conversation', guide['scenes'])
-            self.assertEqual(guide['lesson_count'], 12)
+            self.assertEqual(guide['lesson_count'], 72)
             rows = read(course['body']['path'])
             self.assertEqual(len(rows), course['word_count'])
-            self.assertEqual(len(rows), 72)
+            self.assertEqual(len(rows), 432)
             self.assertEqual(rows, courses.dialogue_entries(read(course['source']['path']), age))
             for i in range(0, len(rows), 3):
                 phrase, lead, reply = rows[i:i+3]
@@ -99,7 +100,7 @@ class LearningSeriesTests(unittest.TestCase):
                     self.assertTrue(item['trans'][0] and item['trans_ja'])
                     self.assertNotIn(item['name'].casefold(), seen)
                     seen.add(item['name'].casefold())
-        self.assertEqual(len(seen), 288)
+        self.assertEqual(len(seen), 1728)
 
     def test_dialogue_validation(self):
         original = read('tools/dialogues/after-class.json')
@@ -129,6 +130,14 @@ class LearningSeriesTests(unittest.TestCase):
             self.assertEqual([d['name'] for d in lesson['drills']],
                              [d['name'] for d in drills if d['study']['lesson'] == lesson['number']])
 
+    def test_phrase_capitals_keep_names_and_pronouns(self):
+        self.assertTrue(courses.phrase_in_line("what happens next", "I'm here. What happens next?"))
+        self.assertTrue(courses.phrase_in_line("should I offer", "Should I offer to help?"))
+        self.assertFalse(courses.phrase_in_line("wish i'd listened", "I wish I'd listened."))
+        self.assertFalse(courses.phrase_in_line("i know someone", "I know someone who can help."))
+        self.assertFalse(courses.phrase_in_line("ask li", "I'll ask Li."))
+        self.assertFalse(courses.phrase_in_line("meet on friday", "Can we meet on Friday?"))
+
     def test_reject_out_of_context_drills(self):
         row = read('tools/series/first-term.json')[0]
         text = (ROOT / self.series[9]['chapters'][0]['body']['path']).read_text()
@@ -137,6 +146,21 @@ class LearningSeriesTests(unittest.TestCase):
             drills[index]['name'] = value
             with self.assertRaises(ValueError):
                 courses.entries(drills, row['title_i18n'], 1, text)
+
+    def test_extending_a_course_preserves_existing_chapter_identifiers_and_revisions(self):
+        current = self.series[1]
+        before = copy.deepcopy(current)
+        before['chapters'] = before['chapters'][:12]
+        before['chapter_count'] = 12
+        updated = copy.deepcopy(current)
+        courses.align_revisions([updated], [before])
+        self.assertEqual(updated['chapters'][:12], before['chapters'])
+        self.assertEqual(updated['revision'], before['revision'] + 1)
+        with self.assertRaisesRegex(ValueError, 'appended'):
+            courses.align_revisions([before], [current])
+        updated['chapters'].reverse()
+        with self.assertRaisesRegex(ValueError, 'identity'):
+            courses.align_revisions([updated], [current])
 
     def test_stable_public_revision(self):
         original = self.series[1]

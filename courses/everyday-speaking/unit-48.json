@@ -1,0 +1,514 @@
+{
+  "unit": 48,
+  "title": {
+    "en": "A return visit to Penang",
+    "zh-CN": "回访槟城的朋友",
+    "ja": "ペナンの友だちを訪ねる"
+  },
+  "lessons": [
+    {
+      "number": 283,
+      "title": {
+        "en": "Choosing where to stay in Penang",
+        "zh-CN": "在槟城选住处",
+        "ja": "ペナンでの滞在先選び"
+      },
+      "words": [
+        {
+          "en": "stay",
+          "zh-CN": "住",
+          "ja": "泊まる"
+        },
+        {
+          "en": "near",
+          "zh-CN": "靠近",
+          "ja": "近くの"
+        }
+      ],
+      "phrase": {
+        "en": "within walking distance",
+        "zh-CN": "步行可达",
+        "ja": "歩いて行ける距離"
+      },
+      "dialogue": [
+        {
+          "en": "I'm glad you're coming to Penang. You could stay with my parents.",
+          "zh-CN": "很高兴你要来槟城。你可以住我爸妈家。",
+          "ja": "ペナンに来てくれてうれしいです。両親の家に泊まれますよ。"
+        },
+        {
+          "en": "Thanks, Mei. Are they near the centre of George Town?",
+          "zh-CN": "谢谢，小梅。他们住得离乔治市中心近吗？",
+          "ja": "ありがとう、メイ。ご両親の家はジョージタウンの中心部に近いですか。"
+        },
+        {
+          "en": "It's a bus ride away. My dad could drive you in.",
+          "zh-CN": "得坐一段公交。我爸可以开车送你。",
+          "ja": "バスで少し行きます。父が車で送ることもできます。"
+        },
+        {
+          "en": "That's kind, but I'd love to be within walking distance of the old streets.",
+          "zh-CN": "谢谢你们的好意，不过我想住在走路就能逛老街的地方。",
+          "ja": "ありがたいですが、古い街並みを歩いて回れる所に泊まりたいです。"
+        },
+        {
+          "en": "There's a small hotel near my aunt's coffee shop.",
+          "zh-CN": "我阿姨的咖啡店附近有家小酒店。",
+          "ja": "おばの喫茶店の近くに小さなホテルがあります。"
+        },
+        {
+          "en": "That sounds ideal. Could you send me the name?",
+          "zh-CN": "听起来很合适。能把名字发我吗？",
+          "ja": "ぴったりです。名前を送ってもらえますか。"
+        },
+        {
+          "en": "Of course. Can you still come to my parents' place for dinner?",
+          "zh-CN": "当然。你还是能来我爸妈家吃晚饭吧？",
+          "ja": "もちろん。夕食は両親の家に来られますよね。"
+        },
+        {
+          "en": "I'd love to. Would Friday evening suit them?",
+          "zh-CN": "很乐意。周五晚上他们方便吗？",
+          "ja": "ぜひ。金曜の夜はご都合どうですか。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "My spare room is free, but we're far from your morning class. What would you prefer?",
+          "zh-CN": "我家有空房，不过离你早上的课有点远。你想怎么安排？",
+          "ja": "空き部屋はありますが、朝の教室から遠いです。どうしますか。"
+        },
+        "cue": {
+          "en": "Thank the host, choose a place near class and arrange to visit for tea.",
+          "zh-CN": "感谢对方，选择住在教室附近，约好去喝茶。",
+          "ja": "お礼を言い、教室の近くに泊まることにして、お茶に訪ねる約束をしましょう。"
+        },
+        "model": {
+          "en": "Thanks for offering. I'll stay near the school so I can walk there. Could I visit you for tea on Saturday?",
+          "zh-CN": "谢谢你愿意招待我。我住学校附近，方便走过去。周六能去你家喝茶吗？",
+          "ja": "ありがとう。歩いて通えるよう学校の近くに泊まります。土曜日にお茶に伺ってもいいですか。"
+        }
+      }
+    },
+    {
+      "number": 284,
+      "title": {
+        "en": "Helping at the family coffee shop",
+        "zh-CN": "在家里的咖啡店搭把手",
+        "ja": "家族の喫茶店を手伝う"
+      },
+      "words": [
+        {
+          "en": "order",
+          "zh-CN": "点单",
+          "ja": "注文"
+        },
+        {
+          "en": "table",
+          "zh-CN": "桌子",
+          "ja": "テーブル"
+        }
+      ],
+      "phrase": {
+        "en": "which table is",
+        "zh-CN": "哪一桌是",
+        "ja": "どのテーブルが"
+      },
+      "dialogue": [
+        {
+          "en": "Could you help me with these drinks? My aunt's on her own this morning.",
+          "zh-CN": "能帮我送送饮料吗？我阿姨今早一个人忙。",
+          "ja": "飲み物を運ぶのを手伝ってもらえますか。今朝はおばが一人なんです。"
+        },
+        {
+          "en": "Of course. Which table is waiting for the two hot coffees?",
+          "zh-CN": "可以。哪一桌在等两杯热咖啡？",
+          "ja": "もちろん。温かいコーヒー二つはどのテーブルですか。"
+        },
+        {
+          "en": "The one by the window. One coffee has no milk.",
+          "zh-CN": "窗边那桌。一杯没加奶。",
+          "ja": "窓際です。一つはミルクなしです。"
+        },
+        {
+          "en": "Is the black coffee in the taller cup?",
+          "zh-CN": "高杯里的是黑咖啡吗？",
+          "ja": "背の高いカップがブラックですか。"
+        },
+        {
+          "en": "Right. The cold tea is a separate order.",
+          "zh-CN": "对。冰茶是另一个订单。",
+          "ja": "はい。冷たいお茶は別の注文です。"
+        },
+        {
+          "en": "I'll take the hot drinks first and come back for the tea.",
+          "zh-CN": "我先送热饮，再回来拿茶。",
+          "ja": "温かい飲み物を先に運んで、お茶を取りに戻ります。"
+        },
+        {
+          "en": "Thanks. The lady at the window may ask for more sugar.",
+          "zh-CN": "谢谢。窗边的女士可能会再要些糖。",
+          "ja": "ありがとう。窓際のお客さんが砂糖をもっと欲しがるかもしれません。"
+        },
+        {
+          "en": "I'll bring a little sugar with me and ask her.",
+          "zh-CN": "我带点糖过去，顺便问问她。",
+          "ja": "砂糖も少し持っていって聞いてみます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "These bowls look the same, but one has no fish. Can you help serve them?",
+          "zh-CN": "两碗看起来一样，其中一碗没有鱼。能帮着端过去吗？",
+          "ja": "同じに見えますが片方は魚なしです。運んでもらえますか。"
+        },
+        "cue": {
+          "en": "Ask how to tell the bowls apart and which person ordered the one without fish.",
+          "zh-CN": "问怎么分清两碗，以及谁点了不加鱼的那份。",
+          "ja": "見分け方と、魚なしを誰が注文したのか聞きましょう。"
+        },
+        "model": {
+          "en": "Sure. How can I tell which bowl has no fish? Who ordered that one?",
+          "zh-CN": "可以。我怎么分辨哪一碗没有鱼？那份是谁点的？",
+          "ja": "いいですよ。魚なしはどう見分けますか。どなたのご注文ですか。"
+        }
+      }
+    },
+    {
+      "number": 285,
+      "title": {
+        "en": "Asking before taking a photo",
+        "zh-CN": "拍老店之前先问一句",
+        "ja": "古い店で撮影の許可を求める"
+      },
+      "words": [
+        {
+          "en": "photo",
+          "zh-CN": "照片",
+          "ja": "写真"
+        },
+        {
+          "en": "sign",
+          "zh-CN": "招牌",
+          "ja": "看板"
+        }
+      ],
+      "phrase": {
+        "en": "would you mind if",
+        "zh-CN": "您介意我……吗",
+        "ja": "～してもよろしいですか"
+      },
+      "dialogue": [
+        {
+          "en": "You've been looking at our old shop sign. My father painted it.",
+          "zh-CN": "你一直在看我们店的老招牌。那是我爸爸画的。",
+          "ja": "古い看板をご覧ですね。父が描いたんです。"
+        },
+        {
+          "en": "It's beautiful. Would you mind if I took a photo of it?",
+          "zh-CN": "真漂亮。您介意我拍张照片吗？",
+          "ja": "すてきですね。写真を撮ってもよろしいですか。"
+        },
+        {
+          "en": "The sign is fine. Please keep the customers out of the picture.",
+          "zh-CN": "招牌可以拍，别把客人拍进去就好。",
+          "ja": "看板ならいいですよ。お客さんは写さないでください。"
+        },
+        {
+          "en": "I'll stand outside and point the camera up at the sign.",
+          "zh-CN": "我站到外面，镜头向上对着招牌。",
+          "ja": "外に立ってカメラを看板に向けますね。"
+        },
+        {
+          "en": "Are you going to put it online?",
+          "zh-CN": "打算发到网上吗？",
+          "ja": "ネットに載せる予定ですか。"
+        },
+        {
+          "en": "I'd like to send it to my mum. She paints signs too.",
+          "zh-CN": "我想发给妈妈看看，她也画招牌。",
+          "ja": "母に送りたいんです。母も看板を描きます。"
+        },
+        {
+          "en": "Then take a look at the back as well. There's a date there.",
+          "zh-CN": "那也看看背面，上面有日期。",
+          "ja": "では裏も見てください。日付がありますよ。"
+        },
+        {
+          "en": "Thank you. I'll tell her the story behind it.",
+          "zh-CN": "谢谢，我会把这块招牌的故事讲给她听。",
+          "ja": "ありがとうございます。看板の話も母に伝えます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "You may photograph the food, but please don't show the inside of our home. Is that all right?",
+          "zh-CN": "菜可以拍，请别拍到家里的布置。可以吗？",
+          "ja": "料理は撮ってもいいですが、家の中は写さないでください。いいですか。"
+        },
+        "cue": {
+          "en": "Accept the limit, explain how you will frame the photo and ask about sharing it privately.",
+          "zh-CN": "答应对方，说明怎么取景，询问能否私下分享。",
+          "ja": "了承し、写す範囲を説明して、個人的に共有してよいか聞きましょう。"
+        },
+        "model": {
+          "en": "Of course. I'll take a close photo of the plate only. Is it OK to send it to my sister?",
+          "zh-CN": "当然。我只拍盘子里的菜。能发给我姐姐吗？",
+          "ja": "もちろんです。お皿だけを近くから撮ります。姉に送ってもいいですか。"
+        }
+      }
+    },
+    {
+      "number": 286,
+      "title": {
+        "en": "Offering a hand without getting in the way",
+        "zh-CN": "到朋友家做客怎么帮忙",
+        "ja": "訪問先で気の利いた手伝い"
+      },
+      "words": [
+        {
+          "en": "help",
+          "zh-CN": "帮忙",
+          "ja": "手伝い"
+        },
+        {
+          "en": "outside",
+          "zh-CN": "在外面",
+          "ja": "外で"
+        }
+      ],
+      "phrase": {
+        "en": "what can I do to help",
+        "zh-CN": "我能帮什么忙",
+        "ja": "何を手伝えますか"
+      },
+      "dialogue": [
+        {
+          "en": "Welcome! We've almost finished getting dinner ready.",
+          "zh-CN": "欢迎！晚饭快准备好了。",
+          "ja": "ようこそ。夕食の支度はもうすぐ終わります。"
+        },
+        {
+          "en": "It smells wonderful. What can I do to help?",
+          "zh-CN": "闻着好香。我能帮什么忙？",
+          "ja": "いいにおいですね。何かお手伝いできますか。"
+        },
+        {
+          "en": "Could you put the drinks outside on the long table?",
+          "zh-CN": "能把饮料摆到外面的长桌上吗？",
+          "ja": "外の長いテーブルに飲み物を並べてもらえますか。"
+        },
+        {
+          "en": "Sure. Should I take the cold ones out now or later?",
+          "zh-CN": "好。冰的现在拿出去还是等会儿？",
+          "ja": "はい。冷たいものは今出しますか、それとも後で？"
+        },
+        {
+          "en": "Later, please. They'll warm up too quickly.",
+          "zh-CN": "待会儿吧，不然很快就不凉了。",
+          "ja": "後でお願いします。すぐぬるくなりますから。"
+        },
+        {
+          "en": "I'll start with the cups. How many people are coming?",
+          "zh-CN": "那我先摆杯子。一共来多少人？",
+          "ja": "カップから並べます。何人来ますか。"
+        },
+        {
+          "en": "Ten of us, including the two little ones.",
+          "zh-CN": "加上两个小的，一共十个人。",
+          "ja": "小さい子二人を入れて十人です。"
+        },
+        {
+          "en": "I'll put out eight glasses and two small cups for the children.",
+          "zh-CN": "我摆八只玻璃杯，再给孩子摆两个小杯子。",
+          "ja": "グラス八つと子ども用の小さなカップ二つを出しますね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We're taking food to the tables downstairs. Could you help for a few minutes?",
+          "zh-CN": "我们要把食物拿到楼下桌上。能帮几分钟吗？",
+          "ja": "下のテーブルに料理を運んでいます。少し手伝ってもらえますか。"
+        },
+        "cue": {
+          "en": "Offer to carry the light items and check which things should stay in the kitchen.",
+          "zh-CN": "主动拿轻的物品，确认哪些要留在厨房。",
+          "ja": "軽いものを運ぶと申し出て、台所に残すものを確認しましょう。"
+        },
+        "model": {
+          "en": "I can carry the bread and fruit. Is there anything you want me to leave in the kitchen for now?",
+          "zh-CN": "我来拿面包和水果。有什么要暂时留在厨房吗？",
+          "ja": "パンと果物を運べます。今は台所に置いておくものはありますか。"
+        }
+      }
+    },
+    {
+      "number": 287,
+      "title": {
+        "en": "Talking about home over dinner",
+        "zh-CN": "饭桌上聊家乡",
+        "ja": "食卓でふるさとの話をする"
+      },
+      "words": [
+        {
+          "en": "home",
+          "zh-CN": "家乡",
+          "ja": "地元"
+        },
+        {
+          "en": "different",
+          "zh-CN": "不同的",
+          "ja": "違う"
+        }
+      ],
+      "phrase": {
+        "en": "reminds me of",
+        "zh-CN": "让我想起",
+        "ja": "～を思い出す"
+      },
+      "dialogue": [
+        {
+          "en": "Is our food very different from what you eat in Shenzhen?",
+          "zh-CN": "我们这儿的菜和你在深圳吃的差别大吗？",
+          "ja": "ここの食事は深圳で食べるものとかなり違いますか。"
+        },
+        {
+          "en": "Some of it is, but this soup reminds me of home.",
+          "zh-CN": "有些是，不过这碗汤让我想起了家。",
+          "ja": "違うものもありますが、このスープはふるさとを思い出します。"
+        },
+        {
+          "en": "Does someone in your family make it too?",
+          "zh-CN": "你家也有人做这种汤吗？",
+          "ja": "ご家族も作るんですか。"
+        },
+        {
+          "en": "My dad makes something similar on Sunday mornings.",
+          "zh-CN": "我爸周日早上会做差不多的。",
+          "ja": "日曜の朝に父が似たものを作ります。"
+        },
+        {
+          "en": "What's different about his soup?",
+          "zh-CN": "他做的汤有什么不同？",
+          "ja": "お父さんのスープは何が違いますか。"
+        },
+        {
+          "en": "He uses more pepper, and we have it with rice noodles.",
+          "zh-CN": "他放的胡椒多些，我们还会配米粉吃。",
+          "ja": "こしょうを多めに入れて、米の麺と食べます。"
+        },
+        {
+          "en": "That sounds good. Could you show me next time?",
+          "zh-CN": "听起来不错，下次能教我吗？",
+          "ja": "おいしそう。今度教えてくれますか。"
+        },
+        {
+          "en": "I'd love to. I'll ask Dad to show us on a video call.",
+          "zh-CN": "当然。我请爸爸视频教我们。",
+          "ja": "ぜひ。父にビデオ通話で教えてもらいます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Does this morning market feel anything like the one near your family home?",
+          "zh-CN": "这个早市跟你老家附近的像吗？",
+          "ja": "この朝市はご実家の近くの市場に似ていますか。"
+        },
+        "cue": {
+          "en": "Mention one familiar smell, one difference and a memory of going with a relative.",
+          "zh-CN": "说一种熟悉的气味、一处不同，再讲和家人逛市场的回忆。",
+          "ja": "懐かしい匂い、違う点、家族と行った思い出を話しましょう。"
+        },
+        "model": {
+          "en": "The fresh bread smells familiar, but our market is smaller. I used to go there with my grandfather every Sunday.",
+          "zh-CN": "刚出炉的面包味很熟悉，不过我们的市场小些。以前每周日我都跟爷爷去。",
+          "ja": "焼きたてのパンの匂いは懐かしいですが、地元の市場はもっと小さく、毎週日曜に祖父と通いました。"
+        }
+      }
+    },
+    {
+      "number": 288,
+      "title": {
+        "en": "An invitation to visit us next",
+        "zh-CN": "临别时约好下次相聚",
+        "ja": "別れ際に次の訪問を約束する"
+      },
+      "words": [
+        {
+          "en": "visit",
+          "zh-CN": "拜访",
+          "ja": "訪問"
+        },
+        {
+          "en": "parents",
+          "zh-CN": "父母",
+          "ja": "両親"
+        }
+      ],
+      "phrase": {
+        "en": "our turn to",
+        "zh-CN": "轮到我们来",
+        "ja": "今度は私たちが～する番"
+      },
+      "dialogue": [
+        {
+          "en": "It's hard to believe you're flying back tomorrow.",
+          "zh-CN": "真不敢相信你明天就飞回去了。",
+          "ja": "もう明日帰るなんて信じられませんね。"
+        },
+        {
+          "en": "The week went so fast. Please thank your parents for having us.",
+          "zh-CN": "这一周过得太快了。请替我们谢谢你父母的招待。",
+          "ja": "あっという間でした。ご両親におもてなしのお礼をお伝えください。"
+        },
+        {
+          "en": "They loved meeting you. Dad wants to try your father's soup.",
+          "zh-CN": "他们很喜欢你。我爸想尝你爸爸的汤。",
+          "ja": "二人とも会えて喜んでいました。父はお父さんのスープを食べたいそうです。"
+        },
+        {
+          "en": "Then it's our turn to have you over. When can you visit Shenzhen?",
+          "zh-CN": "那轮到我们招待你们了。你们什么时候能来深圳？",
+          "ja": "今度は私たちが招く番です。いつ深圳に来られますか。"
+        },
+        {
+          "en": "Maybe in October, after the busy week at the shop.",
+          "zh-CN": "也许十月，等店里最忙的那周过了。",
+          "ja": "十月に店の忙しい週が過ぎてからなら行けそうです。"
+        },
+        {
+          "en": "Could you send me two possible weekends once you know?",
+          "zh-CN": "确定后能给我两个备选的周末吗？",
+          "ja": "わかったら候補の週末を二つ教えてくれますか。"
+        },
+        {
+          "en": "Yes. Will we need to book a hotel early?",
+          "zh-CN": "好。我们需要早点订酒店吗？",
+          "ja": "はい。ホテルは早めに予約した方がいいですか。"
+        },
+        {
+          "en": "Let's settle the dates first. I'll find a place near us and send you the details.",
+          "zh-CN": "先把日期定好。我找个离我家近的地方，把详情发你。",
+          "ja": "まず日を決めましょう。うちの近くで探して詳細を送ります。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We're leaving tonight. Could you leave my parents a short thank-you message and invite them over next spring?",
+          "zh-CN": "我们今晚走。你能给我父母留段感谢的话，邀请他们明春来吗？",
+          "ja": "今夜出発です。両親にお礼の伝言を残し、来春の訪問に誘ってもらえますか。"
+        },
+        "cue": {
+          "en": "Thank them for a specific meal, invite them for spring and promise one practical arrangement.",
+          "zh-CN": "具体感谢一顿饭，邀请他们春天来，主动承诺一项安排。",
+          "ja": "食事のお礼を具体的に伝え、春に招待し、手配を一つ引き受けましょう。"
+        },
+        "model": {
+          "en": "Thank you for the lovely fish dinner. Please come and see us next spring. I'll meet you at the airport.",
+          "zh-CN": "谢谢你们那顿美味的鱼。明年春天来看看我们吧，我会去机场接你们。",
+          "ja": "おいしい魚料理をごちそうさまでした。来年の春はぜひ遊びに来てください。空港へお迎えに行きます。"
+        }
+      }
+    }
+  ]
+}
