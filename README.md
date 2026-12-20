@@ -10,8 +10,8 @@ the application source remains in its existing repository.
 | --- | --- |
 | Demo anthology | 3 original articles |
 | Additional starter articles | 3 original articles retained in the official catalog |
-| Books | 118 public entries, including 18 First Readers, 96 English originals for young readers, 3 retained books and one 64-story anthology. 2,405 public reading sections. 100 standalone records retained for compatibility |
-| Dictionaries | 28 dictionaries, 81,119 entries |
+| Books | 135 public entries, including 17 learning series, 18 original First Readers editions, 96 English originals for young readers, 3 retained books and one 64-story anthology. 2,615 public reading sections. 100 standalone records retained for compatibility |
+| Dictionaries | 45 dictionaries, 81,749 entries including 630 words, chunks and sentences from the learning series |
 | Learning prompts | 3 preserved built-ins + 18 English learning, image and children's story tasks, including four practical conversation scenarios; titles and prompt bodies in English, Chinese and Japanese |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
@@ -34,6 +34,10 @@ For the original three books, chapter boundaries and content are preserved as cu
 does not assert that every edition's original chapter structure is represented.
 Dictionary JSON, chapter text, images and model binaries retain their original
 bytes. Git attributes disable newline conversion for payload files.
+
+## Learning series
+
+[Seventeen paired books and dictionaries](docs/learning-series.md) offer suggested paths for children, teens, college students and adults. The 192 new chapters and 18 complete First Readers stories include 246 comprehension checks. Each chapter has a word, phrase and sentence for typing practice. The original short editions remain available for compatibility.
 
 ## First Readers
 

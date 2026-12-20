@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the TypeBook First Readers series and update the v2 catalog offline."""
+"""Build First Readers, graded reading collections and companion dictionaries offline."""
 import argparse
 import json
 import re
@@ -8,6 +8,7 @@ from xml.etree import ElementTree
 from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
                                resource_files, safe_path, sha256, transaction_directory)
 from manifest_io import finish_manifest, load_manifest
+import learning_series as courses
 
 SERIES = 'typebook-first-readers-v1'
 SOURCE = 'tools/first_readers.json'
@@ -119,23 +120,35 @@ def make_plan(root):
             if book != old:
                 book['revision'] += 1
 
-    # Keep existing non-series order and the compatibility anthology at the end.
-    books = readers + [b for b in previous if b['id'] not in existing]
+    series, study, generated, paired, support, revision = courses.assemble(root, readers, validate_check)
+    # Preserve existing catalog order and keep the compatibility anthology last.
+    originals = courses.align_revisions(series, [b for b in previous if b['id'] not in existing])
+    books = readers + series + originals
+    previous_dicts = read('catalogs/dictionaries.json')
+    dictionaries = courses.align_revisions(study, previous_dicts) + study
+    dict_titles = read('tools/dictionary_titles.json')
+    for dictionary in study:
+        dict_titles['dictionaries'][dictionary['id']] = dictionary['title_i18n']
     all_books = books + read('catalogs/standalone-readers.json')
     chapters = [c for b in all_books for c in b['chapters']]
-    for rows in (all_books, chapters):
+    for rows in (all_books, chapters, dictionaries):
         require(len({row['id'] for row in rows}) == len(rows), 'Public or archive ID collision')
     titles = read('tools/book_titles.json')
-    for book in readers:
+    for book in readers + series:
         titles['books'][book['id']] = book['title_i18n']
     summary = read('catalogs/summary.json')
-    summary.update(books=len(books), chapters=sum(b['chapter_count'] for b in books),
+    summary.update(books=len(books), dictionaries=len(dictionaries),
+                   dictionary_entries=sum(d['word_count'] for d in dictionaries),
+                   chapters=sum(b['chapter_count'] for b in books),
                    stored_chapter_payloads=len({c['body']['path'] for c in chapters}))
     outputs = {'catalogs/books.json': json_bytes(books), 'catalogs/summary.json': json_bytes(summary),
-               'tools/book_titles.json': json_bytes(titles)}
+               'tools/book_titles.json': json_bytes(titles),
+               'tools/dictionary_titles.json': json_bytes(dict_titles),
+               'catalogs/dictionaries.json': json_bytes(dictionaries), **generated}
     profile = read('profiles/default.json')
     profile['books'] = [b['id'] for b in books]
-    profile['files'] = sorted(set(profile['files']) | payloads)
+    profile['dictionaries'] = [d['id'] for d in dictionaries]
+    profile['files'] = sorted(set(profile['files']) | payloads | paired)
     profile['payload_bytes'] = sum(len(outputs[p]) if p in outputs else safe_path(root, p).stat().st_size
                                    for p in profile['files'])
     outputs['profiles/default.json'] = json_bytes(profile)
@@ -143,8 +156,9 @@ def make_plan(root):
     manifest = load_manifest(root)
     recorded = {f['path']: f for f in manifest['files']}
     actual = {p.relative_to(root).as_posix() for p in resource_files(root)}
+    actual |= generated.keys()
     require(not set(recorded) - actual, 'Missing recorded files')
-    extra = actual - set(recorded) - payloads - SUPPORT
+    extra = actual - set(recorded) - payloads - SUPPORT - paired - support
     require(not extra, 'Unexpected new files: ' + str(sorted(extra)))
     files = []
     for path in sorted(actual):
@@ -152,8 +166,8 @@ def make_plan(root):
         require(not disk.is_symlink(), 'Symlinked resource: ' + path)
         data = outputs[path] if path in outputs else disk.read_bytes()
         item = dict(recorded.get(path, {}))
-        if path not in payloads and path not in outputs and item.get('category') == 'book':
-            require(sha256(data) == item['sha256'], 'Unrelated book modified: ' + path)
+        if path not in payloads | paired and path not in outputs and item.get('category') in ('book', 'dictionary'):
+            require(sha256(data) == item['sha256'], 'Unrelated payload modified: ' + path)
         item.update(body_ref(path, data))
         if not item.get('content_type'):
             item['content_type'] = {'.txt': 'text/plain', '.svg': 'image/svg+xml', '.json': 'application/json',
@@ -161,9 +175,13 @@ def make_plan(root):
         item.setdefault('category', 'documentation' if path.startswith('docs/') else 'tooling')
         if path in payloads:
             item.update(category='book', source={'kind': 'typebook-original', 'import_id': SERIES, 'provenance': SOURCE})
+        if path in paired:
+            item.update(category='dictionary' if path.startswith('dictionaries/') else 'book',
+                        source={'kind': 'typebook-original', 'import_id': courses.SERIES,
+                                'provenance': courses.SOURCE})
         files.append(item)
-    if books != previous:
-        manifest['revision'] = config['revision']
+    if books != previous or dictionaries != previous_dicts:
+        manifest['revision'] = revision
     manifest.update(counts=summary, files=files)
     finish_manifest(manifest, outputs)
     return outputs
@@ -177,7 +195,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     require(not transaction_directory(ROOT).exists(), 'Unfinished import. Use import_hf_readers.py --recover.')
     plan = make_plan(ROOT)
-    changed = [p for p, data in plan.items() if (ROOT / p).read_bytes() != data]
+    changed = [p for p, data in plan.items() if not (ROOT / p).exists() or (ROOT / p).read_bytes() != data]
     if args.check:
         require(not changed, 'Rebuild differs: ' + str(changed))
     if args.write:
