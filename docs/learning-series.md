@@ -1,4 +1,6 @@
-# Learning series and companion dictionaries
+# Courses and companion dictionaries
+
+The 22 entries in `catalogs/courses.json` have stable slugs, translations, audiences, scenes, lesson titles, covers and optional path positions. A paired entry points to a book and a dictionary. A dialogue entry points to a standalone exercise collection. The speaking course has its own unit files. Use these references to keep course study separate from general-purpose reading and dictionary pickers. Older clients can keep using their existing book and dictionary catalogs and continue from the same local records.
 
 TypeBook's original English curriculum adds 16 series of 12 chapters and a collected edition of First Readers. Each chapter pairs a complete reading with three typing items drawn from the text. A learner can type a word, meet it in a phrase, then type the full sentence. A multiple-choice question points back to a passage and introduces a word in context. Each collected First Readers chapter retains the three checks from its original short edition.
 
@@ -11,9 +13,17 @@ The people, institutions, research observations, prices, travel arrangements, co
 | Children | First Readers, The Pocket Zoo, At Home with Kit, Room Nine, The Midnight Tram |
 | Teens | Can We Talk?, Everyday English, The Midnight Tram, The Signal at Six, The School Paper, Write It Your Way |
 | College | Everyday English, First Term, On Exchange, My First Internship, In the Meeting Room, The Writing Lab, The Working Inbox |
-| Adults | Everyday English, The People Upstairs, On Exchange, My First Internship, In the Meeting Room, The Working Inbox, The Writing Lab |
+| Adults | Everyday English in Action, Everyday English, The People Upstairs, On Exchange, My First Internship, In the Meeting Room, The Working Inbox, The Writing Lab |
 
 A book can be useful to several age groups. Each path refers to the same book and dictionary IDs, so overlapping paths need only one copy. The classes include conversation, school, campus life, family, work, travel, writing and stories.
+
+## Everyday English in Action
+
+Adults begin with 12 units of six lessons. They start with introductions and clarification, then practise meals, shopping, directions, invitations, calls, home life, travel, local services and conversations at work. The final unit combines multiple skills under changed circumstances. For example, the learner arranges a meeting after a train delay and comes up with a new meeting point when the planned exit is closed.
+
+The `courses/everyday-speaking/unit-XX.json` files contain English, simplified Chinese and Japanese text. Each lesson has eight lines, starting with the other speaker. The learner takes turns 2, 4, 6 and 8. The target phrase occurs in one of these answers. Each transfer task provides a new prompt, a goal with different details, and one possible answer for self-assessment. Keep alternate phrasings valid. Speaking is self-assessed and the course grants no proficiency certificate.
+
+The adult path begins at step 1 with this course. The index advances adult paired steps by one while keeping the original edition numbers intact. Other paths are unchanged. Dialogue collections can supplement any stage in their audience group.
 
 ## Standalone dialogues
 

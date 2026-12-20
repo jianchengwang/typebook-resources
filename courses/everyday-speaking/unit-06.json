@@ -1,0 +1,418 @@
+{
+  "unit": 6,
+  "title": {
+    "en": "Plans and invitations",
+    "zh-CN": "邀约与安排",
+    "ja": "誘いと予定"
+  },
+  "lessons": [
+    {
+      "number": 31,
+      "title": {
+        "en": "Make an invitation",
+        "zh-CN": "主动发出邀请",
+        "ja": "自分から誘う"
+      },
+      "phrase": "feel like",
+      "dialogue": [
+        {
+          "en": "What are you up to this weekend?",
+          "zh-CN": "你周末有什么安排？",
+          "ja": "週末は何をするの？"
+        },
+        {
+          "en": "Not much. Do you feel like going for a walk?",
+          "zh-CN": "没什么事。想不想一起散步？",
+          "ja": "特にないよ。一緒に散歩しない？"
+        },
+        {
+          "en": "Sure. Where did you have in mind?",
+          "zh-CN": "好啊，你想去哪儿？",
+          "ja": "いいね。どこに行くつもり？"
+        },
+        {
+          "en": "There's a new trail by the lake.",
+          "zh-CN": "湖边有条新步道。",
+          "ja": "湖のそばに新しい散歩道があるよ。"
+        },
+        {
+          "en": "Sounds nice. Is Saturday okay?",
+          "zh-CN": "听起来不错。周六可以吗？",
+          "ja": "いいね。土曜でどう？"
+        },
+        {
+          "en": "Saturday morning works for me.",
+          "zh-CN": "周六上午我有空。",
+          "ja": "土曜の午前なら大丈夫。"
+        },
+        {
+          "en": "I'll bring some fruit.",
+          "zh-CN": "我带点水果。",
+          "ja": "果物を持っていくね。"
+        },
+        {
+          "en": "Great, I'll bring water for both of us.",
+          "zh-CN": "好，我带咱俩的水。",
+          "ja": "じゃあ、二人分の水は私が持っていくよ。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Are you doing anything after work?",
+          "zh-CN": "你下班后有事吗？",
+          "ja": "仕事の後に予定はある？"
+        },
+        "cue": {
+          "en": "Invite your friend to have coffee at the new cafe.",
+          "zh-CN": "邀请朋友一起去新开的咖啡馆喝杯咖啡。",
+          "ja": "新しいカフェでコーヒーを飲もうと誘いましょう。"
+        },
+        "model": {
+          "en": "Do you feel like getting coffee at the new cafe?",
+          "zh-CN": "想不想去新开的咖啡馆喝杯咖啡？",
+          "ja": "新しいカフェでコーヒーでも飲まない？"
+        }
+      }
+    },
+    {
+      "number": 32,
+      "title": {
+        "en": "Set a time and place",
+        "zh-CN": "敲定时间地点",
+        "ja": "時間と場所を決める"
+      },
+      "phrase": "works best",
+      "dialogue": [
+        {
+          "en": "Let's see a movie tonight.",
+          "zh-CN": "今晚去看电影吧。",
+          "ja": "今夜映画を見よう。"
+        },
+        {
+          "en": "Sure. What time works best for you?",
+          "zh-CN": "好啊，你几点最方便？",
+          "ja": "いいよ。何時が一番都合がいい？"
+        },
+        {
+          "en": "I finish work at six.",
+          "zh-CN": "我六点下班。",
+          "ja": "六時に仕事が終わるよ。"
+        },
+        {
+          "en": "How about the seven o'clock show?",
+          "zh-CN": "七点那场怎么样？",
+          "ja": "七時の回はどう？"
+        },
+        {
+          "en": "That gives me enough time. Where should we meet?",
+          "zh-CN": "那时间够了。在哪儿见？",
+          "ja": "それなら間に合うね。どこで会う？"
+        },
+        {
+          "en": "Let's meet outside the theater at six forty.",
+          "zh-CN": "六点四十在电影院外见吧。",
+          "ja": "六時四十分に映画館の外で会おう。"
+        },
+        {
+          "en": "I'll get the tickets online.",
+          "zh-CN": "我在网上买票。",
+          "ja": "チケットはネットで取っておくよ。"
+        },
+        {
+          "en": "Thanks. I'll get the popcorn.",
+          "zh-CN": "谢谢。爆米花我来买。",
+          "ja": "ありがとう。ポップコーンは私が買うね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Where and when should we meet for lunch?",
+          "zh-CN": "午饭我们几点在哪儿碰面？",
+          "ja": "ランチは何時にどこで待ち合わせる？"
+        },
+        "cue": {
+          "en": "Suggest meeting at the station entrance at half past twelve.",
+          "zh-CN": "提议十二点半在车站入口见。",
+          "ja": "十二時半に駅の入口で会うことを提案しましょう。"
+        },
+        "model": {
+          "en": "How about meeting at the station entrance at twelve thirty?",
+          "zh-CN": "十二点半在车站入口见怎么样？",
+          "ja": "十二時半に駅の入口で会うのはどう？"
+        }
+      }
+    },
+    {
+      "number": 33,
+      "title": {
+        "en": "Decline and suggest another day",
+        "zh-CN": "谢绝并改约",
+        "ja": "断って別の日を提案する"
+      },
+      "phrase": "I already have plans",
+      "dialogue": [
+        {
+          "en": "Want to come over for dinner on Friday?",
+          "zh-CN": "周五想来我家吃晚饭吗？",
+          "ja": "金曜にうちで夕食を食べない？"
+        },
+        {
+          "en": "I'd love to, but I already have plans.",
+          "zh-CN": "我很想去，可我已经有安排了。",
+          "ja": "行きたいけど、もう予定があるんだ。"
+        },
+        {
+          "en": "No worries. Maybe next week?",
+          "zh-CN": "没关系。要不下周？",
+          "ja": "大丈夫。来週はどう？"
+        },
+        {
+          "en": "Would Wednesday work for you?",
+          "zh-CN": "周三你方便吗？",
+          "ja": "水曜は都合がいい？"
+        },
+        {
+          "en": "Yes, my sister will be here too.",
+          "zh-CN": "方便，我妹妹也会在。",
+          "ja": "うん、妹も来るよ。"
+        },
+        {
+          "en": "Great. Can I bring anything?",
+          "zh-CN": "太好了。我带点什么好吗？",
+          "ja": "いいね。何か持っていこうか？"
+        },
+        {
+          "en": "Something for dessert would be nice.",
+          "zh-CN": "带点甜点就好。",
+          "ja": "デザートをお願いできるとうれしいな。"
+        },
+        {
+          "en": "I'll bring a lemon cake.",
+          "zh-CN": "我带个柠檬蛋糕来。",
+          "ja": "レモンケーキを持っていくね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Can you join us for lunch tomorrow?",
+          "zh-CN": "你明天能和我们一起吃午饭吗？",
+          "ja": "明日一緒にお昼を食べられる？"
+        },
+        "cue": {
+          "en": "Decline because of a meeting and offer Thursday instead.",
+          "zh-CN": "因为有会而谢绝，提议改到周四。",
+          "ja": "会議があるので断り、代わりに木曜を提案しましょう。"
+        },
+        "model": {
+          "en": "Sorry, I have a meeting tomorrow. How about Thursday?",
+          "zh-CN": "抱歉，我明天有会。周四怎么样？",
+          "ja": "ごめん、明日は会議があるんだ。木曜はどう？"
+        }
+      }
+    },
+    {
+      "number": 34,
+      "title": {
+        "en": "Let someone know you are late",
+        "zh-CN": "告知对方会迟到",
+        "ja": "遅れると連絡する"
+      },
+      "phrase": "running late",
+      "dialogue": [
+        {
+          "en": "Hey, are you on your way?",
+          "zh-CN": "嗨，你出发了吗？",
+          "ja": "もしもし、もう向かってる？"
+        },
+        {
+          "en": "Yes, but I'm running late. I'm sorry.",
+          "zh-CN": "是的，但我要迟到了。对不起。",
+          "ja": "うん、でも遅れそう。ごめんね。"
+        },
+        {
+          "en": "Is everything okay?",
+          "zh-CN": "一切都还好吗？",
+          "ja": "大丈夫？"
+        },
+        {
+          "en": "Yes, the bus got stuck in traffic.",
+          "zh-CN": "没事，公交车堵在路上了。",
+          "ja": "うん、バスが渋滞にはまってね。"
+        },
+        {
+          "en": "How much longer do you think you'll be?",
+          "zh-CN": "你估计还要多久？",
+          "ja": "あとどのくらいかかりそう？"
+        },
+        {
+          "en": "About fifteen minutes. Go ahead and order.",
+          "zh-CN": "大约十五分钟。你们先点菜吧。",
+          "ja": "十五分くらい。先に注文してて。"
+        },
+        {
+          "en": "Want me to get you anything?",
+          "zh-CN": "要我帮你点什么吗？",
+          "ja": "何か頼んでおこうか？"
+        },
+        {
+          "en": "A glass of water would be great, thanks.",
+          "zh-CN": "来杯水就好，谢谢。",
+          "ja": "水を一杯お願い。ありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We're at the entrance. Where are you?",
+          "zh-CN": "我们在入口了。你在哪儿？",
+          "ja": "入口に着いたよ。今どこ？"
+        },
+        "cue": {
+          "en": "Apologize, say you will be ten minutes late and suggest they go inside.",
+          "zh-CN": "道歉并说明会迟到十分钟，建议大家先进去。",
+          "ja": "十分遅れることを謝り、先に入るよう勧めましょう。"
+        },
+        "model": {
+          "en": "Sorry, I'm running ten minutes late. Please go inside without me.",
+          "zh-CN": "对不起，我会迟到十分钟。你们先进去吧。",
+          "ja": "ごめん、十分遅れるよ。先に入っててね。"
+        }
+      }
+    },
+    {
+      "number": 35,
+      "title": {
+        "en": "Offer a hand",
+        "zh-CN": "主动帮忙",
+        "ja": "手伝いを申し出る"
+      },
+      "phrase": "a hand with",
+      "dialogue": [
+        {
+          "en": "I've got all these boxes to move before dinner.",
+          "zh-CN": "晚饭前我得把这些箱子都搬走。",
+          "ja": "夕食までにこの箱を全部運ばないと。"
+        },
+        {
+          "en": "Do you need a hand with those?",
+          "zh-CN": "搬这些需要我帮忙吗？",
+          "ja": "運ぶのを手伝おうか？"
+        },
+        {
+          "en": "That would be great. Are you sure you have time?",
+          "zh-CN": "那太好了。你确定有时间吗？",
+          "ja": "助かるよ。本当に時間は大丈夫？"
+        },
+        {
+          "en": "I have about half an hour.",
+          "zh-CN": "我有大约半个小时。",
+          "ja": "三十分くらいなら大丈夫。"
+        },
+        {
+          "en": "Could you take the lighter ones?",
+          "zh-CN": "你能搬轻一点的吗？",
+          "ja": "軽いほうを運んでくれる？"
+        },
+        {
+          "en": "Sure. Where should I put them?",
+          "zh-CN": "没问题。放在哪儿？",
+          "ja": "いいよ。どこに置けばいい？"
+        },
+        {
+          "en": "In the hall, next to the stairs.",
+          "zh-CN": "放在门厅楼梯旁。",
+          "ja": "玄関ホールの階段の横にお願い。"
+        },
+        {
+          "en": "I'll start with these two.",
+          "zh-CN": "我先搬这两个。",
+          "ja": "この二つから運ぶね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I still need to set up the chairs.",
+          "zh-CN": "我还得摆椅子。",
+          "ja": "まだ椅子を並べないと。"
+        },
+        "cue": {
+          "en": "Offer to help for twenty minutes and ask where to start.",
+          "zh-CN": "表示能帮忙二十分钟，并问从哪里开始。",
+          "ja": "二十分手伝えると伝え、何から始めるか聞きましょう。"
+        },
+        "model": {
+          "en": "I can help for twenty minutes. Where should I start?",
+          "zh-CN": "我能帮二十分钟。先做什么？",
+          "ja": "二十分なら手伝えるよ。何から始めようか？"
+        }
+      }
+    },
+    {
+      "number": 36,
+      "title": {
+        "en": "Change an outdoor plan",
+        "zh-CN": "天气变了，换个计划",
+        "ja": "天気に合わせて予定を変える"
+      },
+      "phrase": "instead of",
+      "dialogue": [
+        {
+          "en": "It looks like rain. Are we still going to the lake?",
+          "zh-CN": "看起来要下雨。我们还去湖边吗？",
+          "ja": "雨が降りそう。湖にはまだ行く？"
+        },
+        {
+          "en": "How about a museum instead of the lake?",
+          "zh-CN": "不去湖边，改去博物馆怎么样？",
+          "ja": "湖の代わりに博物館はどう？"
+        },
+        {
+          "en": "Good idea, but I've been to the city museum.",
+          "zh-CN": "好主意，不过市博物馆我去过了。",
+          "ja": "いいね。でも市立博物館はもう行ったよ。"
+        },
+        {
+          "en": "There's a photo show near the station.",
+          "zh-CN": "车站附近有个摄影展。",
+          "ja": "駅の近くで写真展をやってるよ。"
+        },
+        {
+          "en": "What time does it open?",
+          "zh-CN": "几点开门？",
+          "ja": "何時に開くの？"
+        },
+        {
+          "en": "At ten. Shall we meet at the usual place?",
+          "zh-CN": "十点。我们在老地方见好吗？",
+          "ja": "十時。いつもの場所で会おうか？"
+        },
+        {
+          "en": "The cafe across from the station?",
+          "zh-CN": "车站对面的咖啡馆？",
+          "ja": "駅の向かいのカフェだよね？"
+        },
+        {
+          "en": "Exactly. See you there at nine forty-five.",
+          "zh-CN": "对，九点四十五在那里见。",
+          "ja": "そうだよ。九時四十五分にそこでね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The park is closed today. Should we cancel?",
+          "zh-CN": "公园今天不开放。要取消吗？",
+          "ja": "今日は公園が閉まってる。中止にする？"
+        },
+        "cue": {
+          "en": "Suggest lunch instead and propose a meeting time and place.",
+          "zh-CN": "提议改吃午饭，并定一个见面时间和地点。",
+          "ja": "代わりにランチを提案し、時間と場所を決めましょう。"
+        },
+        "model": {
+          "en": "Let's get lunch instead. Can we meet at noon by the fountain?",
+          "zh-CN": "改吃午饭吧。中午十二点在喷泉旁见好吗？",
+          "ja": "代わりにランチにしよう。正午に噴水のそばで会える？"
+        }
+      }
+    }
+  ]
+}

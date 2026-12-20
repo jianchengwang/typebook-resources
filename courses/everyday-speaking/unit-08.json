@@ -1,0 +1,418 @@
+{
+  "unit": 8,
+  "title": {
+    "en": "Home and neighbors",
+    "zh-CN": "居家与邻里",
+    "ja": "暮らしと近所付き合い"
+  },
+  "lessons": [
+    {
+      "number": 43,
+      "title": {
+        "en": "A package next door",
+        "zh-CN": "代收包裹",
+        "ja": "荷物を預かる"
+      },
+      "phrase": "a package for you",
+      "dialogue": [
+        {
+          "en": "Hi, did someone ring my bell earlier?",
+          "zh-CN": "嗨，刚才有人按我家门铃吗？",
+          "ja": "こんにちは。さっきうちのベルが鳴りましたか？"
+        },
+        {
+          "en": "Yes, I have a package for you.",
+          "zh-CN": "是的，我这儿有你的包裹。",
+          "ja": "ええ、荷物を預かっています。"
+        },
+        {
+          "en": "That's kind of you. When did it arrive?",
+          "zh-CN": "谢谢你。什么时候送到的？",
+          "ja": "助かります。いつ届きましたか？"
+        },
+        {
+          "en": "About an hour ago. Let me get it.",
+          "zh-CN": "大约一小时前。我去拿。",
+          "ja": "一時間くらい前です。取ってきますね。"
+        },
+        {
+          "en": "Is it the long box?",
+          "zh-CN": "是那个长盒子吗？",
+          "ja": "長い箱ですか？"
+        },
+        {
+          "en": "Yes. Could you check the name on it?",
+          "zh-CN": "是的。你能看一下上面的名字吗？",
+          "ja": "はい。宛名を確認してもらえますか？"
+        },
+        {
+          "en": "That's mine. Thanks for taking it in.",
+          "zh-CN": "是我的。谢谢你帮我收。",
+          "ja": "私のです。預かってくれてありがとう。"
+        },
+        {
+          "en": "No problem. Have a good evening!",
+          "zh-CN": "不客气，晚上愉快！",
+          "ja": "どういたしまして。よい夜を！"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Did a delivery come for me today?",
+          "zh-CN": "今天有东西送给我吗？",
+          "ja": "今日、私宛ての配達はありましたか？"
+        },
+        "cue": {
+          "en": "Say a parcel arrived at noon and ask if they can collect it now.",
+          "zh-CN": "说包裹中午到了，问对方现在能不能来取。",
+          "ja": "正午に荷物が届いたと伝え、今取りに来られるか聞きましょう。"
+        },
+        "model": {
+          "en": "A package came for you at noon. Can you pick it up now?",
+          "zh-CN": "你的包裹中午到了。你现在能来取吗？",
+          "ja": "正午に荷物が届きました。今取りに来られますか？"
+        }
+      }
+    },
+    {
+      "number": 44,
+      "title": {
+        "en": "Divide the chores",
+        "zh-CN": "商量家务分工",
+        "ja": "家事を分担する"
+      },
+      "phrase": "I'll take care of",
+      "dialogue": [
+        {
+          "en": "The kitchen is a mess. Where should we start?",
+          "zh-CN": "厨房好乱，先从哪里收拾？",
+          "ja": "台所が散らかってるね。どこから始めようか？"
+        },
+        {
+          "en": "I'll take care of the dishes.",
+          "zh-CN": "我来洗碗。",
+          "ja": "食器は私が洗うよ。"
+        },
+        {
+          "en": "I can wipe the counters.",
+          "zh-CN": "我可以擦台面。",
+          "ja": "調理台は私が拭くね。"
+        },
+        {
+          "en": "Could you take out the trash too?",
+          "zh-CN": "你能顺便倒个垃圾吗？",
+          "ja": "ごみも出してくれる？"
+        },
+        {
+          "en": "Sure. Do we need new trash bags?",
+          "zh-CN": "可以。需要买垃圾袋吗？",
+          "ja": "いいよ。ごみ袋を買い足す必要はある？"
+        },
+        {
+          "en": "There's one roll under the sink.",
+          "zh-CN": "水槽下面还有一卷。",
+          "ja": "流しの下に一巻きあるよ。"
+        },
+        {
+          "en": "What about the floor?",
+          "zh-CN": "地板呢？",
+          "ja": "床はどうする？"
+        },
+        {
+          "en": "Let's sweep it together after dinner.",
+          "zh-CN": "吃完晚饭我们一起扫吧。",
+          "ja": "夕食の後で一緒に掃こう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Who's going to do the laundry?",
+          "zh-CN": "谁来洗衣服？",
+          "ja": "洗濯は誰がする？"
+        },
+        "cue": {
+          "en": "Offer to wash the clothes and ask the other person to hang them up.",
+          "zh-CN": "主动洗衣服，请对方负责晾。",
+          "ja": "洗濯を引き受け、相手に干してもらいましょう。"
+        },
+        "model": {
+          "en": "I'll take care of the laundry. Could you hang it up later?",
+          "zh-CN": "我来洗衣服。你等会儿能帮忙晾一下吗？",
+          "ja": "洗濯は私がするよ。後で干してくれる？"
+        }
+      }
+    },
+    {
+      "number": 45,
+      "title": {
+        "en": "Talk about noise",
+        "zh-CN": "礼貌地说声音太大",
+        "ja": "騒音について相談する"
+      },
+      "phrase": "turn it down",
+      "dialogue": [
+        {
+          "en": "Hi, is everything all right?",
+          "zh-CN": "你好，没什么事吧？",
+          "ja": "こんばんは。どうしましたか？"
+        },
+        {
+          "en": "Sorry to bother you. The music is quite loud.",
+          "zh-CN": "不好意思打扰了，音乐声有点大。",
+          "ja": "お邪魔してすみません。音楽がかなり大きく聞こえます。"
+        },
+        {
+          "en": "I didn't realize you could hear it.",
+          "zh-CN": "我没想到你那边能听见。",
+          "ja": "そちらまで聞こえるとは思いませんでした。"
+        },
+        {
+          "en": "Could you turn it down a little?",
+          "zh-CN": "能稍微调小点吗？",
+          "ja": "少し音量を下げてもらえますか？"
+        },
+        {
+          "en": "Is that better?",
+          "zh-CN": "现在好点了吗？",
+          "ja": "これでどうですか？"
+        },
+        {
+          "en": "Yes, much better. I have an early start tomorrow.",
+          "zh-CN": "好多了。我明天一早要出门。",
+          "ja": "はい、ずっといいです。明日は朝早いんです。"
+        },
+        {
+          "en": "I'll use headphones after this song.",
+          "zh-CN": "这首歌放完我就戴耳机。",
+          "ja": "この曲が終わったらヘッドホンを使います。"
+        },
+        {
+          "en": "I appreciate it. Good night.",
+          "zh-CN": "谢谢体谅。晚安。",
+          "ja": "助かります。おやすみなさい。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Is the TV too loud for you?",
+          "zh-CN": "电视声音对你来说太大了吗？",
+          "ja": "テレビの音が大きすぎますか？"
+        },
+        "cue": {
+          "en": "Ask them to lower it because you are about to make a call.",
+          "zh-CN": "你正要打电话，请对方把音量调小。",
+          "ja": "これから電話するので音量を下げてもらいましょう。"
+        },
+        "model": {
+          "en": "A little. Could you turn it down? I need to make a call.",
+          "zh-CN": "有一点。能调小点吗？我得打个电话。",
+          "ja": "少しね。音を下げてくれる？電話をかけたいんだ。"
+        }
+      }
+    },
+    {
+      "number": 46,
+      "title": {
+        "en": "Report a leak",
+        "zh-CN": "报修漏水",
+        "ja": "水漏れを知らせる"
+      },
+      "phrase": "there's a leak",
+      "dialogue": [
+        {
+          "en": "Building office. What seems to be the problem?",
+          "zh-CN": "这里是物业办公室。遇到什么问题了？",
+          "ja": "管理事務所です。どうされましたか？"
+        },
+        {
+          "en": "There's a leak under my kitchen sink.",
+          "zh-CN": "我家厨房水槽下面漏水。",
+          "ja": "台所の流しの下で水漏れしています。"
+        },
+        {
+          "en": "When did you first notice it?",
+          "zh-CN": "您最早什么时候发现的？",
+          "ja": "いつ気づきましたか？"
+        },
+        {
+          "en": "This morning. The floor was wet.",
+          "zh-CN": "今天早上，地板都湿了。",
+          "ja": "今朝です。床がぬれていました。"
+        },
+        {
+          "en": "Which apartment are you in?",
+          "zh-CN": "您住哪一户？",
+          "ja": "何号室ですか？"
+        },
+        {
+          "en": "Apartment seven on the second floor.",
+          "zh-CN": "二楼七号。",
+          "ja": "二階の七号室です。"
+        },
+        {
+          "en": "I can send someone over this afternoon.",
+          "zh-CN": "我可以今天下午派人过去。",
+          "ja": "今日の午後に担当者を向かわせます。"
+        },
+        {
+          "en": "Could they call me before they arrive?",
+          "zh-CN": "来之前能先给我打个电话吗？",
+          "ja": "到着前に電話してもらえますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "What needs fixing in your apartment?",
+          "zh-CN": "您家里什么需要修理？",
+          "ja": "お部屋のどこを修理する必要がありますか？"
+        },
+        "cue": {
+          "en": "Report a bathroom leak that started last night and ask for a visit today.",
+          "zh-CN": "报告浴室从昨晚开始漏水，问今天能否上门。",
+          "ja": "昨夜から浴室で水漏れしていると伝え、今日来てもらえるか聞きましょう。"
+        },
+        "model": {
+          "en": "There's a leak in the bathroom. It started last night. Can someone come today?",
+          "zh-CN": "浴室漏水，昨晚开始的。今天能派人来吗？",
+          "ja": "浴室で水漏れしています。昨夜からです。今日どなたか来られますか？"
+        }
+      }
+    },
+    {
+      "number": 47,
+      "title": {
+        "en": "Borrow a tool",
+        "zh-CN": "借用工具",
+        "ja": "道具を借りる"
+      },
+      "phrase": "bring it back",
+      "dialogue": [
+        {
+          "en": "How's the new bookshelf coming along?",
+          "zh-CN": "新书架装得怎么样了？",
+          "ja": "新しい本棚の組み立ては進んでる？"
+        },
+        {
+          "en": "Almost done. Do you have a screwdriver?",
+          "zh-CN": "快装好了。你有螺丝刀吗？",
+          "ja": "もう少しだよ。ドライバーはある？"
+        },
+        {
+          "en": "Yes. What kind do you need?",
+          "zh-CN": "有，你要哪种？",
+          "ja": "うん。どんなのが必要？"
+        },
+        {
+          "en": "One with a flat tip, if possible.",
+          "zh-CN": "可以的话，想要一字的。",
+          "ja": "できれば先が平らなものがいいな。"
+        },
+        {
+          "en": "You can borrow this one.",
+          "zh-CN": "这把可以借你。",
+          "ja": "これを貸すよ。"
+        },
+        {
+          "en": "Thanks. I'll bring it back tonight.",
+          "zh-CN": "谢谢，今晚我就还回来。",
+          "ja": "ありがとう。今夜返しに来るね。"
+        },
+        {
+          "en": "Tomorrow is fine too.",
+          "zh-CN": "明天也行。",
+          "ja": "明日でも大丈夫だよ。"
+        },
+        {
+          "en": "I'll leave it by your door if you're out.",
+          "zh-CN": "如果你不在家，我就放你家门边。",
+          "ja": "留守だったらドアのそばに置くね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Did you need something for your garden?",
+          "zh-CN": "你在花园干活需要什么吗？",
+          "ja": "庭仕事に何か必要？"
+        },
+        "cue": {
+          "en": "Ask to borrow a shovel and promise to return it before lunch.",
+          "zh-CN": "借一把铲子，答应午饭前归还。",
+          "ja": "シャベルを借りて、昼食前に返すと約束しましょう。"
+        },
+        "model": {
+          "en": "Could I borrow your shovel? I'll bring it back before lunch.",
+          "zh-CN": "能借用一下你的铲子吗？我午饭前还你。",
+          "ja": "シャベルを借りてもいい？お昼までに返すね。"
+        }
+      }
+    },
+    {
+      "number": 48,
+      "title": {
+        "en": "Arrange a favor",
+        "zh-CN": "请邻居帮忙",
+        "ja": "留守中のお願いをする"
+      },
+      "phrase": "while I'm away",
+      "dialogue": [
+        {
+          "en": "I hear you're going away this weekend.",
+          "zh-CN": "听说你这周末要出门。",
+          "ja": "今週末は出かけるそうですね。"
+        },
+        {
+          "en": "Yes. Could you do me a favor while I'm away?",
+          "zh-CN": "对。我不在的时候能帮个忙吗？",
+          "ja": "はい。留守の間にお願いがあるんですが。"
+        },
+        {
+          "en": "Of course. What do you need?",
+          "zh-CN": "当然，需要我做什么？",
+          "ja": "もちろん。何をすればいいですか？"
+        },
+        {
+          "en": "Could you water the pots on my front steps?",
+          "zh-CN": "能帮我浇一下门前台阶上的盆栽吗？",
+          "ja": "玄関の階段にある鉢植えに水をやってもらえますか？"
+        },
+        {
+          "en": "How often should I water them?",
+          "zh-CN": "需要多久浇一次？",
+          "ja": "どのくらいの頻度で水をやればいいですか？"
+        },
+        {
+          "en": "Just once on Sunday, unless it rains.",
+          "zh-CN": "周日浇一次就好，下雨就不用。",
+          "ja": "日曜に一度だけ、雨なら不要です。"
+        },
+        {
+          "en": "When will you be back?",
+          "zh-CN": "你什么时候回来？",
+          "ja": "いつ戻りますか？"
+        },
+        {
+          "en": "Monday night. Thanks, I owe you one.",
+          "zh-CN": "周一晚上。谢谢，欠你个人情。",
+          "ja": "月曜の夜です。ありがとう、今度お返ししますね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "What can I do while you're away?",
+          "zh-CN": "你不在的时候我能帮什么忙？",
+          "ja": "留守中に何をすればいいですか？"
+        },
+        "cue": {
+          "en": "Ask your neighbor to collect your mail on Friday and say when you return.",
+          "zh-CN": "请邻居周五帮忙收信，并说明何时回来。",
+          "ja": "金曜に郵便物を取っておいてほしいと頼み、戻る日も伝えましょう。"
+        },
+        "model": {
+          "en": "Could you pick up my mail on Friday? I'll be back on Saturday.",
+          "zh-CN": "周五能帮我收一下信吗？我周六就回来。",
+          "ja": "金曜に郵便物を取ってもらえますか？土曜に戻ります。"
+        }
+      }
+    }
+  ]
+}

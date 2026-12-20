@@ -9,6 +9,7 @@ from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
                                resource_files, safe_path, sha256, transaction_directory)
 from manifest_io import finish_manifest, load_manifest
 import learning_series as courses
+import course_catalog
 
 SERIES = 'typebook-first-readers-v1'
 SOURCE = 'tools/first_readers.json'
@@ -126,6 +127,9 @@ def make_plan(root):
     books = readers + series + originals
     previous_dicts = read('catalogs/dictionaries.json')
     dictionaries = courses.align_revisions(study, previous_dicts) + study
+    index, sessions = course_catalog.build(root, series, study)
+    generated[course_catalog.CATALOG] = json_bytes(index)
+    support |= course_catalog.SUPPORT | {course_catalog.CATALOG} | sessions
     dict_titles = read('tools/dictionary_titles.json')
     for dictionary in study:
         dict_titles['dictionaries'][dictionary['id']] = dictionary['title_i18n']
@@ -137,7 +141,8 @@ def make_plan(root):
     for book in readers + series:
         titles['books'][book['id']] = book['title_i18n']
     summary = read('catalogs/summary.json')
-    summary.update(books=len(books), dictionaries=len(dictionaries),
+    summary.update(courses=len(index), speaking_lessons=sum(c['lesson_count'] for c in index if c['mode'] == 'speaking'),
+                   books=len(books), dictionaries=len(dictionaries),
                    dictionary_entries=sum(d['word_count'] for d in dictionaries),
                    chapters=sum(b['chapter_count'] for b in books),
                    stored_chapter_payloads=len({c['body']['path'] for c in chapters}))
@@ -148,7 +153,8 @@ def make_plan(root):
     profile = read('profiles/default.json')
     profile['books'] = [b['id'] for b in books]
     profile['dictionaries'] = [d['id'] for d in dictionaries]
-    profile['files'] = sorted(set(profile['files']) | payloads | paired)
+    profile['courses'] = [c['id'] for c in index]
+    profile['files'] = sorted(set(profile['files']) | payloads | paired | sessions)
     profile['payload_bytes'] = sum(len(outputs[p]) if p in outputs else safe_path(root, p).stat().st_size
                                    for p in profile['files'])
     outputs['profiles/default.json'] = json_bytes(profile)
@@ -173,6 +179,11 @@ def make_plan(root):
             item['content_type'] = {'.txt': 'text/plain', '.svg': 'image/svg+xml', '.json': 'application/json',
                                     '.py': 'text/x-python', '.md': 'text/markdown'}[disk.suffix]
         item.setdefault('category', 'documentation' if path.startswith('docs/') else 'tooling')
+        if path == course_catalog.CATALOG:
+            item.update(category='catalog')
+        if path in sessions:
+            item.update(category='course', source={'kind': 'typebook-original', 'import_id': 'everyday-speaking-v1',
+                                                   'provenance': course_catalog.SPEAKING + 'about.json'})
         if path in payloads:
             item.update(category='book', source={'kind': 'typebook-original', 'import_id': SERIES, 'provenance': SOURCE})
         if path in paired:
@@ -180,8 +191,10 @@ def make_plan(root):
                         source={'kind': 'typebook-original', 'import_id': courses.SERIES,
                                 'provenance': courses.SOURCE})
         files.append(item)
-    if books != previous or dictionaries != previous_dicts:
+    if (books != previous or dictionaries != previous_dicts or
+            recorded.get(course_catalog.CATALOG, {}).get('sha256') != sha256(generated[course_catalog.CATALOG])):
         manifest['revision'] = revision
+    manifest['catalogs']['courses'] = {'path': course_catalog.CATALOG}
     manifest.update(counts=summary, files=files)
     finish_manifest(manifest, outputs)
     return outputs

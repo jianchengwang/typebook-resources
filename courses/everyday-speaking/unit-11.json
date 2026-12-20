@@ -1,0 +1,418 @@
+{
+  "unit": 11,
+  "title": {
+    "en": "Conversations at work",
+    "zh-CN": "与同事沟通",
+    "ja": "職場での会話"
+  },
+  "lessons": [
+    {
+      "number": 61,
+      "title": {
+        "en": "A first day at work",
+        "zh-CN": "第一天上班",
+        "ja": "初出勤の日"
+      },
+      "phrase": "just joined",
+      "dialogue": [
+        {
+          "en": "Hi, I don't think we've met.",
+          "zh-CN": "你好，我们好像还没见过。",
+          "ja": "こんにちは。初めてお会いしますね。"
+        },
+        {
+          "en": "I'm Jo. I just joined the design team.",
+          "zh-CN": "我是乔，刚加入设计组。",
+          "ja": "ジョーです。デザインチームに入ったばかりです。"
+        },
+        {
+          "en": "Welcome! I'm Alex from sales.",
+          "zh-CN": "欢迎！我是销售部的亚历克斯。",
+          "ja": "ようこそ！営業のアレックスです。"
+        },
+        {
+          "en": "Nice to meet you. Is this seat taken?",
+          "zh-CN": "很高兴认识你。这里有人坐吗？",
+          "ja": "よろしくお願いします。この席は空いていますか？"
+        },
+        {
+          "en": "It's free. Have you found your desk yet?",
+          "zh-CN": "没人坐。你找到自己的工位了吗？",
+          "ja": "空いています。自分の席はもう分かりましたか？"
+        },
+        {
+          "en": "Yes, but I'm still looking for the meeting room.",
+          "zh-CN": "找到了，不过我还在找会议室。",
+          "ja": "はい、でもまだ会議室を探しています。"
+        },
+        {
+          "en": "I'm heading there now. Come with me.",
+          "zh-CN": "我正要去那儿。跟我来吧。",
+          "ja": "今そこに向かうところです。一緒に行きましょう。"
+        },
+        {
+          "en": "Thanks. I was worried I'd be late.",
+          "zh-CN": "谢谢，我还担心会迟到呢。",
+          "ja": "ありがとう。遅れるかと心配していました。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Are you our new teammate?",
+          "zh-CN": "你是我们新来的同事吗？",
+          "ja": "新しく入った方ですか？"
+        },
+        "cue": {
+          "en": "Introduce yourself as a new member of the sales team and ask for the kitchen.",
+          "zh-CN": "介绍自己刚加入销售部，并问茶水间在哪儿。",
+          "ja": "営業チームの新メンバーとして名乗り、給湯室の場所を聞きましょう。"
+        },
+        "model": {
+          "en": "Yes, I'm Sam. I just joined the sales team. Where's the kitchen?",
+          "zh-CN": "是的，我叫萨姆，刚加入销售部。茶水间在哪儿？",
+          "ja": "はい、サムです。営業チームに入ったばかりです。給湯室はどこですか？"
+        }
+      }
+    },
+    {
+      "number": 62,
+      "title": {
+        "en": "Clarify a request",
+        "zh-CN": "弄清具体要求",
+        "ja": "依頼内容を確かめる"
+      },
+      "phrase": "do you mean",
+      "dialogue": [
+        {
+          "en": "Can you send me the report today?",
+          "zh-CN": "今天能把报告发给我吗？",
+          "ja": "今日中に報告書を送ってもらえますか？"
+        },
+        {
+          "en": "Sure. Do you mean the weekly sales report?",
+          "zh-CN": "可以。你指的是每周销售报告吗？",
+          "ja": "はい。売上の週報のことですか？"
+        },
+        {
+          "en": "Yes, the one with the new chart.",
+          "zh-CN": "对，带新图表的那份。",
+          "ja": "そうです。新しいグラフが入ったものです。"
+        },
+        {
+          "en": "Do you need the whole report or just the chart?",
+          "zh-CN": "你需要整份报告还是只要图表？",
+          "ja": "報告書全体ですか、それともグラフだけですか？"
+        },
+        {
+          "en": "Just the chart is enough.",
+          "zh-CN": "只要图表就够了。",
+          "ja": "グラフだけで十分です。"
+        },
+        {
+          "en": "When do you need it by?",
+          "zh-CN": "你最迟什么时候需要？",
+          "ja": "いつまでに必要ですか？"
+        },
+        {
+          "en": "Before the meeting at three.",
+          "zh-CN": "三点开会之前。",
+          "ja": "三時の会議の前までにお願いします。"
+        },
+        {
+          "en": "I'll send it by two so you have time to check it.",
+          "zh-CN": "我会在两点前发给你，留点时间让你检查。",
+          "ja": "確認する時間が取れるように二時までに送ります。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Could you print the notes for me?",
+          "zh-CN": "能帮我把笔记打印出来吗？",
+          "ja": "メモを印刷してもらえますか？"
+        },
+        "cue": {
+          "en": "Check whether they mean yesterday's notes and ask how many copies.",
+          "zh-CN": "确认是不是昨天的笔记，并问需要几份。",
+          "ja": "昨日のメモか確認し、何部必要か聞きましょう。"
+        },
+        "model": {
+          "en": "Do you mean yesterday's notes? How many copies do you need?",
+          "zh-CN": "你说的是昨天的笔记吗？要几份？",
+          "ja": "昨日のメモですか？何部必要ですか？"
+        }
+      }
+    },
+    {
+      "number": 63,
+      "title": {
+        "en": "Ask for help with equipment",
+        "zh-CN": "请同事教你使用设备",
+        "ja": "機器の使い方を教わる"
+      },
+      "phrase": "show me how to",
+      "dialogue": [
+        {
+          "en": "You look stuck. Can I help?",
+          "zh-CN": "看起来你卡住了。我能帮忙吗？",
+          "ja": "困っているようですね。手伝いましょうか？"
+        },
+        {
+          "en": "Could you show me how to use this printer?",
+          "zh-CN": "能教我怎么用这台打印机吗？",
+          "ja": "このプリンターの使い方を教えてもらえますか？"
+        },
+        {
+          "en": "Sure. What are you trying to print?",
+          "zh-CN": "当然。你想打印什么？",
+          "ja": "はい。何を印刷しますか？"
+        },
+        {
+          "en": "A two-page handout, on both sides of one sheet.",
+          "zh-CN": "一份两页的讲义，想印在一张纸的正反面。",
+          "ja": "二ページの資料を一枚の紙に両面で印刷したいです。"
+        },
+        {
+          "en": "Open this menu and choose two-sided printing.",
+          "zh-CN": "打开这个菜单，选择双面打印。",
+          "ja": "このメニューで両面印刷を選びます。"
+        },
+        {
+          "en": "Like this? Should I change anything else?",
+          "zh-CN": "这样吗？还要改别的吗？",
+          "ja": "こうですか？ほかに変更は必要ですか？"
+        },
+        {
+          "en": "No, just try one copy first.",
+          "zh-CN": "不用了，先试印一份。",
+          "ja": "いいえ、まず一部だけ試しましょう。"
+        },
+        {
+          "en": "That worked. Thanks for showing me.",
+          "zh-CN": "成功了。谢谢你教我。",
+          "ja": "できました。教えてくれてありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Have you used this screen before?",
+          "zh-CN": "你用过这个屏幕吗？",
+          "ja": "この画面を使ったことはありますか？"
+        },
+        "cue": {
+          "en": "Say this is your first time and ask how to connect a laptop.",
+          "zh-CN": "说明是第一次用，请对方教你连接笔记本电脑。",
+          "ja": "初めてだと伝え、ノートパソコンの接続方法を聞きましょう。"
+        },
+        "model": {
+          "en": "It's my first time. Could you show me how to connect my laptop?",
+          "zh-CN": "我第一次用。能教我怎么连接笔记本电脑吗？",
+          "ja": "初めてです。ノートパソコンのつなぎ方を教えてもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 64,
+      "title": {
+        "en": "Give a short update",
+        "zh-CN": "简短汇报进度",
+        "ja": "手短に進捗を伝える"
+      },
+      "phrase": "so far",
+      "dialogue": [
+        {
+          "en": "How's the customer survey going?",
+          "zh-CN": "客户问卷进展如何？",
+          "ja": "顧客アンケートはどうですか？"
+        },
+        {
+          "en": "We've had thirty replies so far.",
+          "zh-CN": "到目前为止收到了三十份回复。",
+          "ja": "今のところ三十件の回答がありました。"
+        },
+        {
+          "en": "Is that enough to get started?",
+          "zh-CN": "这些够开始整理了吗？",
+          "ja": "もう作業を始められますか？"
+        },
+        {
+          "en": "Yes. I've put the answers in a table.",
+          "zh-CN": "够了。我把答案整理进了表格。",
+          "ja": "はい。回答を表にまとめました。"
+        },
+        {
+          "en": "What's left to do?",
+          "zh-CN": "还有什么没做？",
+          "ja": "残りの作業は何ですか？"
+        },
+        {
+          "en": "I still need to read the comments.",
+          "zh-CN": "我还得读一下留言。",
+          "ja": "まだコメントを読む必要があります。"
+        },
+        {
+          "en": "When can we look at the results together?",
+          "zh-CN": "我们什么时候能一起看结果？",
+          "ja": "いつ一緒に結果を見られますか？"
+        },
+        {
+          "en": "I'll be ready after lunch. Does two work for you?",
+          "zh-CN": "午饭后就可以。你两点方便吗？",
+          "ja": "昼食後なら大丈夫です。二時でどうですか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "How many orders have you packed today?",
+          "zh-CN": "你今天已经打包了多少单？",
+          "ja": "今日は何件の注文を梱包しましたか？"
+        },
+        "cue": {
+          "en": "Report twelve finished, three left and a finish time.",
+          "zh-CN": "说已经打包十二单，还剩三单，并给出完成时间。",
+          "ja": "十二件完了、残り三件と伝え、終了予定も言いましょう。"
+        },
+        "model": {
+          "en": "I've packed twelve so far. I'll finish the last three by four.",
+          "zh-CN": "到现在打包了十二单。四点前会完成剩下三单。",
+          "ja": "今のところ十二件です。残り三件は四時までに終えます。"
+        }
+      }
+    },
+    {
+      "number": 65,
+      "title": {
+        "en": "Ask for more time",
+        "zh-CN": "协商多一点时间",
+        "ja": "時間の延長を相談する"
+      },
+      "phrase": "a little more time",
+      "dialogue": [
+        {
+          "en": "Can I see the draft before lunch?",
+          "zh-CN": "午饭前我能看到草稿吗？",
+          "ja": "お昼までに下書きを見られますか？"
+        },
+        {
+          "en": "I might need a little more time.",
+          "zh-CN": "我可能还需要一点时间。",
+          "ja": "もう少し時間が必要かもしれません。"
+        },
+        {
+          "en": "Is anything holding you up?",
+          "zh-CN": "是哪里耽搁了吗？",
+          "ja": "何か作業が止まる原因がありますか？"
+        },
+        {
+          "en": "I'm waiting for two photos from Lee.",
+          "zh-CN": "我在等李发来两张照片。",
+          "ja": "リーさんからの写真二枚を待っています。"
+        },
+        {
+          "en": "Could you send the text first?",
+          "zh-CN": "能先把文字发过来吗？",
+          "ja": "先に文章を送ってもらえますか？"
+        },
+        {
+          "en": "Yes, I can send that now.",
+          "zh-CN": "可以，文字现在就能发。",
+          "ja": "はい、それなら今送れます。"
+        },
+        {
+          "en": "And the full draft by three?",
+          "zh-CN": "那三点前能给完整的草稿吗？",
+          "ja": "では三時までに全体版をもらえますか？"
+        },
+        {
+          "en": "That should work. I'll let you know if anything changes.",
+          "zh-CN": "应该可以。有变化我会告诉你。",
+          "ja": "大丈夫だと思います。変更があれば連絡します。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Will the full list be ready by ten?",
+          "zh-CN": "十点前完整清单能准备好吗？",
+          "ja": "十時までにリスト全体ができますか？"
+        },
+        "cue": {
+          "en": "Ask for another hour and offer to send the first page now.",
+          "zh-CN": "请求延后一小时，表示现在可以先发第一页。",
+          "ja": "あと一時間ほしいと伝え、最初のページは今送れると申し出ましょう。"
+        },
+        "model": {
+          "en": "Could I have one more hour? I can send the first page now.",
+          "zh-CN": "能再给我一个小时吗？我可以先发第一页。",
+          "ja": "あと一時間いただけますか？最初のページは今送れます。"
+        }
+      }
+    },
+    {
+      "number": 66,
+      "title": {
+        "en": "Hand over a task",
+        "zh-CN": "交接未完成的工作",
+        "ja": "仕事を引き継ぐ"
+      },
+      "phrase": "take over",
+      "dialogue": [
+        {
+          "en": "I'm here for the evening shift. Anything I should know?",
+          "zh-CN": "我来上晚班了。有什么要注意的吗？",
+          "ja": "夜のシフトに入りました。何か連絡事項はありますか？"
+        },
+        {
+          "en": "Could you take over the front desk at six?",
+          "zh-CN": "你能六点接手前台吗？",
+          "ja": "六時に受付を交代してもらえますか？"
+        },
+        {
+          "en": "Sure. Are we expecting anyone?",
+          "zh-CN": "可以。还有人要来吗？",
+          "ja": "はい。どなたか来る予定ですか？"
+        },
+        {
+          "en": "A guest is coming to pick up a blue bag.",
+          "zh-CN": "有位客人要来取一个蓝包。",
+          "ja": "青いかばんを取りにお客様が来ます。"
+        },
+        {
+          "en": "Where did you put it?",
+          "zh-CN": "你把包放哪儿了？",
+          "ja": "かばんはどこに置きましたか？"
+        },
+        {
+          "en": "It's on the shelf behind the desk.",
+          "zh-CN": "在前台后面的架子上。",
+          "ja": "受付の後ろの棚にあります。"
+        },
+        {
+          "en": "What if they don't come tonight?",
+          "zh-CN": "如果今晚没来呢？",
+          "ja": "今夜いらっしゃらなかったらどうしますか？"
+        },
+        {
+          "en": "Leave a note for the morning team and let me know.",
+          "zh-CN": "给早班同事留张便条，再告诉我一声。",
+          "ja": "朝の担当にメモを残して、私にも知らせてください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "What still needs to be done before we close?",
+          "zh-CN": "关门前还有什么事没做？",
+          "ja": "閉店前にまだ何が残っていますか？"
+        },
+        "cue": {
+          "en": "Ask a colleague to call a customer and leave a note if no one answers.",
+          "zh-CN": "请同事致电顾客，若无人接听就留个记录。",
+          "ja": "同僚にお客様への電話を頼み、不在ならメモを残すよう伝えましょう。"
+        },
+        "model": {
+          "en": "Could you call the customer? If no one answers, please leave a note.",
+          "zh-CN": "你能给顾客打个电话吗？没人接的话请留张便条。",
+          "ja": "お客様に電話してもらえますか？出なければメモを残してください。"
+        }
+      }
+    }
+  ]
+}

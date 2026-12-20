@@ -1,0 +1,418 @@
+{
+  "unit": 2,
+  "title": {
+    "en": "Make yourself understood",
+    "zh-CN": "听不清时怎么说",
+    "ja": "聞き返しと確認"
+  },
+  "lessons": [
+    {
+      "number": 7,
+      "title": {
+        "en": "Ask someone to slow down",
+        "zh-CN": "请对方放慢语速",
+        "ja": "ゆっくり話してもらう"
+      },
+      "phrase": "a bit more slowly",
+      "dialogue": [
+        {
+          "en": "We meet by the fountain at a quarter to nine.",
+          "zh-CN": "我们八点四十五在喷泉旁集合。",
+          "ja": "八時四十五分に噴水のそばで集合です。"
+        },
+        {
+          "en": "Sorry, could you say that a bit more slowly?",
+          "zh-CN": "抱歉，能说慢一点吗？",
+          "ja": "すみません、もう少しゆっくり言ってもらえますか？"
+        },
+        {
+          "en": "Of course. We meet by the fountain.",
+          "zh-CN": "当然，在喷泉旁集合。",
+          "ja": "もちろんです。噴水のそばで集合です。"
+        },
+        {
+          "en": "Got it. What time was that?",
+          "zh-CN": "明白了。刚才说几点来着？",
+          "ja": "分かりました。時間は何時でしたか？"
+        },
+        {
+          "en": "A quarter to nine.",
+          "zh-CN": "差一刻九点。",
+          "ja": "九時十五分前です。"
+        },
+        {
+          "en": "So that's eight forty-five, right?",
+          "zh-CN": "也就是八点四十五，对吗？",
+          "ja": "八時四十五分ですね？"
+        },
+        {
+          "en": "That's right. Bring a jacket.",
+          "zh-CN": "对。带件外套。",
+          "ja": "はい。上着を持ってきてください。"
+        },
+        {
+          "en": "Okay, thanks for going over that.",
+          "zh-CN": "好的，谢谢你再讲一遍。",
+          "ja": "分かりました。もう一度説明してくれてありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The tour leaves at a quarter past six.",
+          "zh-CN": "参观团六点一刻出发。",
+          "ja": "ツアーは六時十五分に出発します。"
+        },
+        "cue": {
+          "en": "Confirm the time in minutes and ask where to meet.",
+          "zh-CN": "用具体的小时和分钟确认时间，再问在哪里集合。",
+          "ja": "時刻を何時何分かで確認し、集合場所を聞きましょう。"
+        },
+        "model": {
+          "en": "That's six fifteen, right? Where do we meet?",
+          "zh-CN": "是六点十五分，对吧？在哪儿集合？",
+          "ja": "六時十五分ですね？どこに集合しますか？"
+        }
+      }
+    },
+    {
+      "number": 8,
+      "title": {
+        "en": "Spell a name",
+        "zh-CN": "拼出姓名",
+        "ja": "名前のつづりを伝える"
+      },
+      "phrase": "as in",
+      "dialogue": [
+        {
+          "en": "Can I have your last name, please?",
+          "zh-CN": "请问您贵姓？",
+          "ja": "名字を教えていただけますか？"
+        },
+        {
+          "en": "It's Park.",
+          "zh-CN": "我姓朴。",
+          "ja": "パクです。"
+        },
+        {
+          "en": "Did you say Clark?",
+          "zh-CN": "您说的是克拉克吗？",
+          "ja": "クラークさんですか？"
+        },
+        {
+          "en": "No, Park. P as in piano.",
+          "zh-CN": "不，是朴。P，钢琴那个词的首字母。",
+          "ja": "いいえ、パクです。ピアノのPです。"
+        },
+        {
+          "en": "Could you spell the whole name?",
+          "zh-CN": "能把姓氏完整拼一下吗？",
+          "ja": "全部つづってもらえますか？"
+        },
+        {
+          "en": "Sure. P, A, R, K.",
+          "zh-CN": "当然。P、A、R、K。",
+          "ja": "はい。P、A、R、Kです。"
+        },
+        {
+          "en": "And what name do you go by?",
+          "zh-CN": "平时大家怎么称呼您？",
+          "ja": "普段は何とお呼びすればいいですか？"
+        },
+        {
+          "en": "Please call me Mina.",
+          "zh-CN": "叫我米娜就好。",
+          "ja": "ミナと呼んでください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Is that Ben with a V?",
+          "zh-CN": "本这个名字是V开头吗？",
+          "ja": "ベンはVで始まりますか？"
+        },
+        "cue": {
+          "en": "Correct the first letter using a familiar word, then spell Ben.",
+          "zh-CN": "用一个熟悉的词解释首字母，再拼出 Ben。",
+          "ja": "身近な単語で頭文字を訂正し、Benのつづりを言いましょう。"
+        },
+        "model": {
+          "en": "It's B as in book. B, E, N.",
+          "zh-CN": "是B，书那个词的首字母。B、E、N。",
+          "ja": "本を表すbookのBです。B、E、Nです。"
+        }
+      }
+    },
+    {
+      "number": 9,
+      "title": {
+        "en": "Check a phone number",
+        "zh-CN": "核对电话号码",
+        "ja": "電話番号を確認する"
+      },
+      "phrase": "last four digits",
+      "dialogue": [
+        {
+          "en": "You can reach me on five five five, zero one eight two.",
+          "zh-CN": "可以打五五五、零一八二找我。",
+          "ja": "連絡先は五五五、ゼロ一八二です。"
+        },
+        {
+          "en": "Could you repeat the last four digits?",
+          "zh-CN": "请再说一遍最后四位好吗？",
+          "ja": "下四桁をもう一度お願いします。"
+        },
+        {
+          "en": "Zero, one, eight, two.",
+          "zh-CN": "零、一、八、二。",
+          "ja": "ゼロ、一、八、二です。"
+        },
+        {
+          "en": "Let me read it back to you.",
+          "zh-CN": "我给你念一遍确认一下。",
+          "ja": "復唱しますね。"
+        },
+        {
+          "en": "Go ahead.",
+          "zh-CN": "请说。",
+          "ja": "どうぞ。"
+        },
+        {
+          "en": "Five five five, zero one eight two.",
+          "zh-CN": "五五五、零一八二。",
+          "ja": "五五五、ゼロ一八二ですね。"
+        },
+        {
+          "en": "Perfect. Text me when you arrive.",
+          "zh-CN": "没错。到了给我发信息。",
+          "ja": "合っています。着いたらメッセージをください。"
+        },
+        {
+          "en": "Will do. Thanks!",
+          "zh-CN": "好的，谢谢！",
+          "ja": "そうします。ありがとう！"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The last four digits are zero, one, six, nine.",
+          "zh-CN": "最后四位是零、一、六、九。",
+          "ja": "下四桁はゼロ、一、六、九です。"
+        },
+        "cue": {
+          "en": "Read the four digits back and ask if you can text.",
+          "zh-CN": "复述这四位数字，并问能不能发短信。",
+          "ja": "四桁を復唱して、ショートメッセージを送れるか聞きましょう。"
+        },
+        "model": {
+          "en": "Zero one six nine, right? Can I text you?",
+          "zh-CN": "零一六九，对吧？能给你发短信吗？",
+          "ja": "ゼロ一六九ですね。メッセージを送ってもいいですか？"
+        }
+      }
+    },
+    {
+      "number": 10,
+      "title": {
+        "en": "Fifteen or fifty?",
+        "zh-CN": "分清十五和五十",
+        "ja": "十五と五十を聞き分ける"
+      },
+      "phrase": "did you say",
+      "dialogue": [
+        {
+          "en": "That comes to fifteen dollars.",
+          "zh-CN": "一共十五美元。",
+          "ja": "合計十五ドルです。"
+        },
+        {
+          "en": "Sorry, did you say fifteen or fifty?",
+          "zh-CN": "请问您说的是十五还是五十？",
+          "ja": "すみません、十五ですか、五十ですか？"
+        },
+        {
+          "en": "Fifteen. One, five.",
+          "zh-CN": "十五。一、五。",
+          "ja": "十五です。一、五です。"
+        },
+        {
+          "en": "Is that for both tickets?",
+          "zh-CN": "这是两张票的价钱吗？",
+          "ja": "二枚分の料金ですか？"
+        },
+        {
+          "en": "Yes, seven fifty each.",
+          "zh-CN": "对，一张七美元五角。",
+          "ja": "はい、一枚七ドル五十セントです。"
+        },
+        {
+          "en": "Can I pay in cash?",
+          "zh-CN": "我能付现金吗？",
+          "ja": "現金で払えますか？"
+        },
+        {
+          "en": "Of course. Do you need a receipt?",
+          "zh-CN": "当然。需要收据吗？",
+          "ja": "はい。レシートは必要ですか？"
+        },
+        {
+          "en": "Yes, please. Thanks for explaining.",
+          "zh-CN": "需要，谢谢您解释。",
+          "ja": "お願いします。説明してくださってありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Delivery takes thirteen days.",
+          "zh-CN": "送货需要十三天。",
+          "ja": "配達には十三日かかります。"
+        },
+        "cue": {
+          "en": "Ask whether the wait is thirteen days or thirty days.",
+          "zh-CN": "问清楚要等十三天还是三十天。",
+          "ja": "十三日待つのか三十日待つのか確認しましょう。"
+        },
+        "model": {
+          "en": "Did you say thirteen days or thirty days?",
+          "zh-CN": "您说的是十三天还是三十天？",
+          "ja": "十三日とおっしゃいましたか、それとも三十日ですか？"
+        }
+      }
+    },
+    {
+      "number": 11,
+      "title": {
+        "en": "When a word is new",
+        "zh-CN": "没听懂一个词",
+        "ja": "知らない言葉を聞き返す"
+      },
+      "phrase": "what does",
+      "dialogue": [
+        {
+          "en": "You'll need a deposit for the bike.",
+          "zh-CN": "租自行车需要押金。",
+          "ja": "自転車を借りるには保証金が必要です。"
+        },
+        {
+          "en": "Sorry, what does deposit mean here?",
+          "zh-CN": "抱歉，这里的 deposit 是什么意思？",
+          "ja": "すみません、ここでのdepositとは何ですか？"
+        },
+        {
+          "en": "It's money we hold until you return the bike.",
+          "zh-CN": "是我们保管到您还车时的一笔钱。",
+          "ja": "自転車が戻るまでお預かりするお金です。"
+        },
+        {
+          "en": "So I get it back when I bring the bike back?",
+          "zh-CN": "也就是说还车时会退给我？",
+          "ja": "では、自転車を返せばお金も戻りますか？"
+        },
+        {
+          "en": "Yes, if the bike is in good condition.",
+          "zh-CN": "对，只要车况完好。",
+          "ja": "はい、自転車に損傷がなければお返しします。"
+        },
+        {
+          "en": "How much is the deposit?",
+          "zh-CN": "押金多少钱？",
+          "ja": "保証金はいくらですか？"
+        },
+        {
+          "en": "Twenty dollars. The rental is five.",
+          "zh-CN": "二十美元。租金五美元。",
+          "ja": "二十ドルです。レンタル料は五ドルです。"
+        },
+        {
+          "en": "Okay, so I pay twenty-five now.",
+          "zh-CN": "好的，所以我现在要付二十五美元。",
+          "ja": "では今は二十五ドル払うんですね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "There's a small service fee.",
+          "zh-CN": "有一小笔服务费。",
+          "ja": "少額のサービス料がかかります。"
+        },
+        "cue": {
+          "en": "Ask what a service fee is and whether it is included in the price.",
+          "zh-CN": "问服务费是什么，报价中是否已包含。",
+          "ja": "サービス料の意味と、料金に含まれているかを聞きましょう。"
+        },
+        "model": {
+          "en": "What does service fee mean? Is it included in the price?",
+          "zh-CN": "服务费是什么意思？已经包含在价格里了吗？",
+          "ja": "サービス料とは何ですか？料金に含まれていますか？"
+        }
+      }
+    },
+    {
+      "number": 12,
+      "title": {
+        "en": "Correct a mix-up",
+        "zh-CN": "发现听错后重新确认",
+        "ja": "聞き間違いを訂正する"
+      },
+      "phrase": "just to make sure",
+      "dialogue": [
+        {
+          "en": "Your pickup is on Thursday at four.",
+          "zh-CN": "您周四四点来取。",
+          "ja": "お受け取りは木曜の四時です。"
+        },
+        {
+          "en": "I thought it was Tuesday.",
+          "zh-CN": "我以为是周二。",
+          "ja": "火曜だと思っていました。"
+        },
+        {
+          "en": "Let me check. Is your name Mina Park?",
+          "zh-CN": "我查一下。您是米娜·朴吗？",
+          "ja": "確認します。ミナ・パクさんですか？"
+        },
+        {
+          "en": "Yes. The order ends in sixteen.",
+          "zh-CN": "对，订单尾号是十六。",
+          "ja": "はい。注文番号の末尾は十六です。"
+        },
+        {
+          "en": "You're right. It's Tuesday at four, at the back desk.",
+          "zh-CN": "您说得对。周二四点去后面的柜台。",
+          "ja": "おっしゃるとおりです。火曜の四時に奥の窓口です。"
+        },
+        {
+          "en": "Just to make sure, that's the desk by the stairs?",
+          "zh-CN": "确认一下，是楼梯旁的柜台吗？",
+          "ja": "念のため、階段のそばの窓口ですか？"
+        },
+        {
+          "en": "Exactly. Please bring your receipt.",
+          "zh-CN": "对，请带上收据。",
+          "ja": "はい。レシートをお持ちください。"
+        },
+        {
+          "en": "Tuesday at four, by the stairs, with my receipt. Thanks!",
+          "zh-CN": "周二四点，楼梯旁，带收据。谢谢！",
+          "ja": "火曜の四時、階段のそば、レシートですね。ありがとう！"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We'll meet at gate thirteen on Friday at five.",
+          "zh-CN": "周五五点在十三号门见。",
+          "ja": "金曜の五時に十三番ゲートで会いましょう。"
+        },
+        "cue": {
+          "en": "Confirm the day and time, then check which gate you heard.",
+          "zh-CN": "确认日期和时间，再核对是十三号门还是三十号门。",
+          "ja": "曜日と時刻を確認し、十三番か三十番か聞きましょう。"
+        },
+        "model": {
+          "en": "Friday at five, right? Was that gate thirteen or thirty?",
+          "zh-CN": "周五五点，对吧？是十三号门还是三十号门？",
+          "ja": "金曜の五時ですね。十三番ゲートですか、三十番ですか？"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "unit": 5,
+  "title": {
+    "en": "Finding your way",
+    "zh-CN": "问路与出行",
+    "ja": "道案内と交通"
+  },
+  "lessons": [
+    {
+      "number": 25,
+      "title": {
+        "en": "Ask the way",
+        "zh-CN": "在街头问路",
+        "ja": "道を尋ねる"
+      },
+      "phrase": "get to",
+      "dialogue": [
+        {
+          "en": "Do you need directions?",
+          "zh-CN": "你需要问路吗？",
+          "ja": "道をお探しですか？"
+        },
+        {
+          "en": "Yes, how do I get to the museum?",
+          "zh-CN": "是的，去博物馆怎么走？",
+          "ja": "はい、博物館へはどう行けばいいですか？"
+        },
+        {
+          "en": "Go straight for two blocks and turn left.",
+          "zh-CN": "直走两个街区然后左转。",
+          "ja": "二区画まっすぐ進んで左折してください。"
+        },
+        {
+          "en": "Do I turn at the bank?",
+          "zh-CN": "是在银行那儿转弯吗？",
+          "ja": "銀行の所で曲がるんですか？"
+        },
+        {
+          "en": "Just past it, at the lights.",
+          "zh-CN": "过了银行，在红绿灯那里转。",
+          "ja": "銀行を過ぎた先の信号です。"
+        },
+        {
+          "en": "Which side is the museum on?",
+          "zh-CN": "博物馆在哪一侧？",
+          "ja": "博物館はどちら側ですか？"
+        },
+        {
+          "en": "On your right, across from the library.",
+          "zh-CN": "在右边，图书馆对面。",
+          "ja": "右側、図書館の向かいです。"
+        },
+        {
+          "en": "Two blocks, then left at the lights. Thanks!",
+          "zh-CN": "两个街区，然后在红绿灯处左转。谢谢！",
+          "ja": "二区画進んで信号を左ですね。ありがとう！"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Are you trying to find the library?",
+          "zh-CN": "你在找图书馆吗？",
+          "ja": "図書館をお探しですか？"
+        },
+        "cue": {
+          "en": "Ask how to reach the station and whether you can walk there.",
+          "zh-CN": "问去车站的路以及能不能走过去。",
+          "ja": "駅への行き方と歩いて行けるかを聞きましょう。"
+        },
+        "model": {
+          "en": "Actually, how do I get to the station? Can I walk there?",
+          "zh-CN": "其实我想去车站，怎么走？走路能到吗？",
+          "ja": "実は駅に行きたいんです。どう行けばいいですか？歩けますか？"
+        }
+      }
+    },
+    {
+      "number": 26,
+      "title": {
+        "en": "Choose the right bus",
+        "zh-CN": "确认公交线路",
+        "ja": "バスの行き先を確かめる"
+      },
+      "phrase": "go to",
+      "dialogue": [
+        {
+          "en": "Are you waiting for the number ten?",
+          "zh-CN": "您在等十路车吗？",
+          "ja": "十番のバスを待っていますか？"
+        },
+        {
+          "en": "Does it go to the art center?",
+          "zh-CN": "这趟车到艺术中心吗？",
+          "ja": "美術センターに行きますか？"
+        },
+        {
+          "en": "It does, but you need the other side of the street.",
+          "zh-CN": "到，不过您得去马路对面。",
+          "ja": "行きますが、反対側の乗り場です。"
+        },
+        {
+          "en": "Oh, am I going the wrong way?",
+          "zh-CN": "啊，我坐反方向了吗？",
+          "ja": "あれ、方向が逆ですか？"
+        },
+        {
+          "en": "This side goes downtown.",
+          "zh-CN": "这一侧是往市中心去的。",
+          "ja": "こちらは中心街行きです。"
+        },
+        {
+          "en": "How often does the bus come?",
+          "zh-CN": "车多久来一趟？",
+          "ja": "バスはどのくらいの間隔で来ますか？"
+        },
+        {
+          "en": "Every fifteen minutes or so.",
+          "zh-CN": "大约十五分钟一趟。",
+          "ja": "十五分に一本くらいです。"
+        },
+        {
+          "en": "I'll cross at the lights. Thank you.",
+          "zh-CN": "我去红绿灯那边过马路。谢谢。",
+          "ja": "信号で渡ります。ありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Where are you headed?",
+          "zh-CN": "您要去哪儿？",
+          "ja": "どちらまでですか？"
+        },
+        "cue": {
+          "en": "Ask whether bus eight reaches the library and where to board.",
+          "zh-CN": "问八路车到不到图书馆，在哪里上车。",
+          "ja": "八番のバスが図書館に行くかと乗り場を聞きましょう。"
+        },
+        "model": {
+          "en": "Does the number eight go to the library? Where do I catch it?",
+          "zh-CN": "八路车到图书馆吗？我在哪儿坐？",
+          "ja": "八番は図書館に行きますか？どこで乗れますか？"
+        }
+      }
+    },
+    {
+      "number": 27,
+      "title": {
+        "en": "Buy train tickets",
+        "zh-CN": "买火车票",
+        "ja": "列車の切符を買う"
+      },
+      "phrase": "one-way ticket",
+      "dialogue": [
+        {
+          "en": "Where would you like to go?",
+          "zh-CN": "您要去哪里？",
+          "ja": "行き先はどちらですか？"
+        },
+        {
+          "en": "A one-way ticket to Brighton, please.",
+          "zh-CN": "请给我一张到布莱顿的单程票。",
+          "ja": "ブライトンまで片道一枚お願いします。"
+        },
+        {
+          "en": "Would you like the next train?",
+          "zh-CN": "您想坐下一班吗？",
+          "ja": "次の列車にしますか？"
+        },
+        {
+          "en": "Yes. When does it leave?",
+          "zh-CN": "是的。几点出发？",
+          "ja": "はい。何時発ですか？"
+        },
+        {
+          "en": "At ten twenty, from platform three.",
+          "zh-CN": "十点二十从三号站台出发。",
+          "ja": "十時二十分に三番ホームから出ます。"
+        },
+        {
+          "en": "Do I need to change trains?",
+          "zh-CN": "我需要换车吗？",
+          "ja": "乗り換えが必要ですか？"
+        },
+        {
+          "en": "No, it's a direct train.",
+          "zh-CN": "不用，是直达车。",
+          "ja": "いいえ、直通です。"
+        },
+        {
+          "en": "Great. Where's platform three?",
+          "zh-CN": "太好了，三号站台在哪儿？",
+          "ja": "よかった。三番ホームはどこですか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "How many tickets would you like?",
+          "zh-CN": "您需要几张票？",
+          "ja": "切符は何枚ですか？"
+        },
+        "cue": {
+          "en": "Buy two one-way tickets to York and check the departure time.",
+          "zh-CN": "买两张去约克的单程票，确认发车时间。",
+          "ja": "ヨーク行きの片道切符を二枚頼み、発車時刻を確認しましょう。"
+        },
+        "model": {
+          "en": "Two one-way tickets to York, please. What time does the train leave?",
+          "zh-CN": "请给我两张去约克的单程票。几点发车？",
+          "ja": "ヨークまで片道二枚お願いします。何時発ですか？"
+        }
+      }
+    },
+    {
+      "number": 28,
+      "title": {
+        "en": "Change lines",
+        "zh-CN": "换乘地铁",
+        "ja": "地下鉄を乗り換える"
+      },
+      "phrase": "get off at",
+      "dialogue": [
+        {
+          "en": "Where are you trying to get to?",
+          "zh-CN": "你想去哪儿？",
+          "ja": "どこへ行きたいんですか？"
+        },
+        {
+          "en": "The stadium. Which stop should I get off at?",
+          "zh-CN": "体育场。该在哪一站下？",
+          "ja": "競技場です。どの駅で降りたらいいですか？"
+        },
+        {
+          "en": "Change at Central for the green line.",
+          "zh-CN": "在中央站换乘绿线。",
+          "ja": "中央駅で緑の路線に乗り換えてください。"
+        },
+        {
+          "en": "Which direction do I want?",
+          "zh-CN": "应该坐哪个方向？",
+          "ja": "どちら方面に乗ればいいですか？"
+        },
+        {
+          "en": "Take the train toward West Park.",
+          "zh-CN": "坐开往西公园的车。",
+          "ja": "西公園方面の電車です。"
+        },
+        {
+          "en": "How many stops is it from Central?",
+          "zh-CN": "从中央站过去有几站？",
+          "ja": "中央駅から何駅ですか？"
+        },
+        {
+          "en": "Three stops. Use exit two.",
+          "zh-CN": "三站。走二号出口。",
+          "ja": "三駅です。二番出口を使ってください。"
+        },
+        {
+          "en": "The green line toward West Park, then exit two. Got it.",
+          "zh-CN": "绿线往西公园，再走二号出口。知道了。",
+          "ja": "緑の路線で西公園方面、二番出口ですね。分かりました。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Take the blue line at City Hall.",
+          "zh-CN": "在市政厅站换乘蓝线。",
+          "ja": "市役所駅で青い路線に乗ってください。"
+        },
+        "cue": {
+          "en": "Ask which way to go and where to get off for the zoo.",
+          "zh-CN": "问坐哪个方向，以及去动物园在哪站下。",
+          "ja": "どちら方面に乗るか、動物園へ行くにはどこで降りるか聞きましょう。"
+        },
+        "model": {
+          "en": "Which direction should I take? Where do I get off for the zoo?",
+          "zh-CN": "我该坐哪个方向？去动物园在哪站下车？",
+          "ja": "どちら方面ですか？動物園へはどこで降りますか？"
+        }
+      }
+    },
+    {
+      "number": 29,
+      "title": {
+        "en": "Meet a driver",
+        "zh-CN": "和司机确认上车地点",
+        "ja": "運転手と待ち合わせる"
+      },
+      "phrase": "standing outside",
+      "dialogue": [
+        {
+          "en": "Hi, I'm here to pick you up. Where are you?",
+          "zh-CN": "您好，我来接您了。您在哪儿？",
+          "ja": "お迎えに来ました。今どちらですか？"
+        },
+        {
+          "en": "I'm standing outside the main entrance.",
+          "zh-CN": "我站在正门外。",
+          "ja": "正面玄関の外に立っています。"
+        },
+        {
+          "en": "There are two entrances. Can you see a clock?",
+          "zh-CN": "有两个入口。您能看到钟吗？",
+          "ja": "入口は二つあります。時計は見えますか？"
+        },
+        {
+          "en": "No, I'm beside a flower shop.",
+          "zh-CN": "看不到，我在花店旁边。",
+          "ja": "いいえ、花屋の隣です。"
+        },
+        {
+          "en": "I see it. I'm in a white car.",
+          "zh-CN": "看到了。我开的是白色的车。",
+          "ja": "見えました。白い車です。"
+        },
+        {
+          "en": "Where can you stop?",
+          "zh-CN": "您能在哪儿停车？",
+          "ja": "どこに停められますか？"
+        },
+        {
+          "en": "By the blue sign, just ahead of you.",
+          "zh-CN": "您前面不远处的蓝色标牌旁。",
+          "ja": "少し先の青い標識の所です。"
+        },
+        {
+          "en": "I'll meet you there in a minute.",
+          "zh-CN": "我马上过去和您会合。",
+          "ja": "すぐにそちらへ行きます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I can't see you. What's near you?",
+          "zh-CN": "我没看到您。您旁边有什么？",
+          "ja": "見当たりませんね。近くに何がありますか？"
+        },
+        "cue": {
+          "en": "Describe your location outside a cafe opposite a hotel.",
+          "zh-CN": "告诉对方你在酒店对面的咖啡馆外。",
+          "ja": "ホテルの向かいのカフェの外にいると伝えましょう。"
+        },
+        "model": {
+          "en": "I'm standing outside the cafe across from the hotel.",
+          "zh-CN": "我站在酒店对面的咖啡馆外。",
+          "ja": "ホテルの向かいのカフェの外に立っています。"
+        }
+      }
+    },
+    {
+      "number": 30,
+      "title": {
+        "en": "When the train is delayed",
+        "zh-CN": "遇到列车晚点",
+        "ja": "列車が遅れたら"
+      },
+      "phrase": "in time for",
+      "dialogue": [
+        {
+          "en": "The next train is running twenty minutes late.",
+          "zh-CN": "下一班列车晚点二十分钟。",
+          "ja": "次の列車は二十分遅れています。"
+        },
+        {
+          "en": "Will I get there in time for my connection?",
+          "zh-CN": "我还来得及换车吗？",
+          "ja": "乗り継ぎに間に合いますか？"
+        },
+        {
+          "en": "What time is your next train?",
+          "zh-CN": "您下一趟车是几点？",
+          "ja": "乗り換え先の列車は何時ですか？"
+        },
+        {
+          "en": "It leaves at eleven ten.",
+          "zh-CN": "十一点十分出发。",
+          "ja": "十一時十分発です。"
+        },
+        {
+          "en": "That's tight. There's a faster train at ten thirty.",
+          "zh-CN": "时间很紧。十点半有一班快车。",
+          "ja": "ぎりぎりですね。十時半発の速い列車があります。"
+        },
+        {
+          "en": "Can I use this ticket on that train?",
+          "zh-CN": "这张票能坐那趟车吗？",
+          "ja": "この切符でその列車に乗れますか？"
+        },
+        {
+          "en": "Yes, we've arranged that. It leaves from platform six.",
+          "zh-CN": "可以，已经安排好了。六号站台发车。",
+          "ja": "はい、振替ができます。六番ホームから出ます。"
+        },
+        {
+          "en": "Just to check, ten thirty on platform six?",
+          "zh-CN": "再确认一下，十点半，六号站台？",
+          "ja": "確認ですが、十時半に六番ホームですね？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The next bus leaves in forty minutes.",
+          "zh-CN": "下一班公交四十分钟后发车。",
+          "ja": "次のバスは四十分後です。"
+        },
+        "cue": {
+          "en": "You have a meeting at nine. Ask if there is a quicker way.",
+          "zh-CN": "你九点有个会，问有没有更快的走法。",
+          "ja": "九時から会議があります。もっと早い行き方がないか聞きましょう。"
+        },
+        "model": {
+          "en": "I have a meeting at nine. Is there a faster way to get there?",
+          "zh-CN": "我九点有个会。有没有更快的办法到那儿？",
+          "ja": "九時に会議があります。もっと早く着く方法はありますか？"
+        }
+      }
+    }
+  ]
+}

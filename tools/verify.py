@@ -98,6 +98,17 @@ def main():
         ids = [item["id"] for item in catalogs[name]]
         require(len(ids) == len(set(ids)), "Duplicate resource ID in " + name)
 
+    import course_catalog
+    course_rows, _ = course_catalog.build(ROOT,
+        [book for book in catalogs['books'] if book.get('practice', {}).get('series')],
+        [d for d in catalogs['dictionaries'] if d.get('practice', {}).get('series') or d.get('practice', {}).get('dialogue')])
+    require(course_rows == catalogs['courses'], 'Course index differs from the curriculum')
+    require(catalogs['summary']['courses'] == len(course_rows), 'Course count mismatch')
+    for row in course_rows:
+        verify_body(row['cover'])
+        for unit in row.get('units', []):
+            verify_body(unit['body'])
+
     chapter_count = 0
     translations = read_json("tools/book_titles.json")
     anthology = read_config(ROOT, read_json("tools/hf_readers.json"))
@@ -168,6 +179,7 @@ def main():
             require(safe_path(model["thumbnail"]).is_file(), "Missing model thumbnail")
 
     profile = read_json("profiles/default.json")
+    require(profile["courses"] == [c["id"] for c in catalogs["courses"]], "Default profile course mismatch")
     if anthology:
         require(profile["books"] == [b["id"] for b in catalogs["books"]], "Default profile must use public books only")
     require(len(profile["files"]) == len(set(profile["files"])), "Duplicate default-profile file")

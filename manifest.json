@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-20-dialogues",
+  "revision": "2026-12-20-courses",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -37,15 +37,20 @@
     },
     "summary": {
       "path": "catalogs/summary.json",
-      "bytes": 380,
-      "sha256": "7f713158a35e4c4e4509dae27929256507d45e9881fa2d27907edc83eda4df40"
+      "bytes": 423,
+      "sha256": "bcfd3c62c186edf088f9e0e4c61adc0a55eb02fbdf7c2cbbc12733dc72b72307"
+    },
+    "courses": {
+      "path": "catalogs/courses.json",
+      "bytes": 74225,
+      "sha256": "7e4009e75565f4617c3eaaa3638997f476149346ada3e0d31e80281ff7712840"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 204940,
-      "sha256": "87eabb9d3db4dbf1b312e1a684bbbd8cccc77d16363129b43bf0573fca7563d4"
+      "bytes": 206155,
+      "sha256": "7a3bb0db108eefa0d20b9681f4934f19e812fcccf3a23850d3887f5f658739b5"
     }
   },
   "counts": {
@@ -62,9 +67,11 @@
     "cloudflare_objects_verified": 218,
     "archived_standalone_books": 100,
     "archived_standalone_chapters": 100,
-    "stored_chapter_payloads": 2651
+    "stored_chapter_payloads": 2651,
+    "courses": 22,
+    "speaking_lessons": 72
   },
-  "total_bytes": 362052623,
+  "total_bytes": 362340557,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -79,12 +86,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 283431,
-    "sha256": "694b5854ca24463d2190aeee9a4edca2cef744f23e79a254984ca43de18061b7"
+    "bytes": 284129,
+    "sha256": "6b088d9f3404f1c464efb34c4fd11e174373138deeb50a8b64e49a8314629a62"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 789454,
-    "sha256": "9da3d2c59a69a5c944134dc593099201a2a226475366198eaf652420698a5957"
+    "bytes": 792780,
+    "sha256": "a54a3a704da91725dc80db4ae04e1d6cd7850141a96cf6db7ea143bec9fb03a1"
   }
 }

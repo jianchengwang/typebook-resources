@@ -1,0 +1,418 @@
+{
+  "unit": 12,
+  "title": {
+    "en": "Everyday challenges",
+    "zh-CN": "综合情景挑战",
+    "ja": "実践チャレンジ"
+  },
+  "lessons": [
+    {
+      "number": 67,
+      "title": {
+        "en": "Meet a delayed visitor",
+        "zh-CN": "接晚点的客人",
+        "ja": "遅れて着くお客さんを迎える"
+      },
+      "phrase": "instead of",
+      "dialogue": [
+        {
+          "en": "My train is running late. Don't wait outside for me.",
+          "zh-CN": "我的火车晚点了，别在外面等我。",
+          "ja": "電車が遅れています。外で待たないでください。"
+        },
+        {
+          "en": "No problem. What time will you get in?",
+          "zh-CN": "没关系。你几点到？",
+          "ja": "大丈夫ですよ。何時に着きますか？"
+        },
+        {
+          "en": "Around six, but I don't know which exit to take.",
+          "zh-CN": "大约六点，但我不知道该走哪个出口。",
+          "ja": "六時ごろですが、どの出口から出ればいいかわかりません。"
+        },
+        {
+          "en": "Take the west exit instead of the main one.",
+          "zh-CN": "走西出口，别走正门。",
+          "ja": "正面出口ではなく西口を使ってください。"
+        },
+        {
+          "en": "Is that the one near the bus stops?",
+          "zh-CN": "就是公交站附近那个吗？",
+          "ja": "バス停の近くの出口ですか？"
+        },
+        {
+          "en": "Yes. I'll be inside the bakery across the street.",
+          "zh-CN": "对，我会在街对面的面包店里。",
+          "ja": "はい。向かいのパン屋の中にいますよ。"
+        },
+        {
+          "en": "What if the bakery closes before I get there?",
+          "zh-CN": "要是我到的时候面包店关门了呢？",
+          "ja": "着く前にパン屋が閉まったらどうしましょう？"
+        },
+        {
+          "en": "I'll meet you by the ticket machines. Just text me when you arrive.",
+          "zh-CN": "我就到售票机旁接你。到了给我发个消息。",
+          "ja": "そのときは券売機のそばで会いましょう。着いたらメッセージをください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The west exit is closed. Where should I go now?",
+          "zh-CN": "西出口关了。我现在往哪走？",
+          "ja": "西口が閉まっています。どこに行けばいいですか？"
+        },
+        "cue": {
+          "en": "Ask them to use the north exit and wait inside by the information desk.",
+          "zh-CN": "请对方走北出口，在里面的问讯处旁等你。",
+          "ja": "北口に向かい、中の案内所のそばで待つよう頼みましょう。"
+        },
+        "model": {
+          "en": "Could you go to the north exit and wait inside by the information desk?",
+          "zh-CN": "你能去北出口，在里面的问讯处旁等我吗？",
+          "ja": "北口に行って、中の案内所のそばで待ってもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 68,
+      "title": {
+        "en": "Dinner for unexpected guests",
+        "zh-CN": "给临时来客备晚餐",
+        "ja": "急な来客の夕食"
+      },
+      "phrase": "enough for",
+      "dialogue": [
+        {
+          "en": "Can my sister and her friend join us for dinner?",
+          "zh-CN": "我姐姐和她的朋友能一起来吃晚饭吗？",
+          "ja": "姉とその友達も夕食に来ていいですか？"
+        },
+        {
+          "en": "Of course. Is there anything they don't eat?",
+          "zh-CN": "当然。她们有什么不吃的吗？",
+          "ja": "もちろん。何か食べられないものはありますか？"
+        },
+        {
+          "en": "Her friend doesn't eat meat. I'm at the store now.",
+          "zh-CN": "她朋友不吃肉。我现在在超市。",
+          "ja": "友達は肉を食べません。今スーパーにいます。"
+        },
+        {
+          "en": "Could you get some mushrooms? We have enough rice for everyone.",
+          "zh-CN": "你能买点蘑菇吗？米饭够大家吃。",
+          "ja": "きのこを買ってきてくれますか？ご飯は全員分あります。"
+        },
+        {
+          "en": "They only have small packs. How many should I get?",
+          "zh-CN": "这里只有小包装，买几包？",
+          "ja": "小さいパックしかありません。いくつ買いますか？"
+        },
+        {
+          "en": "Two should be enough for four people. Can you pick up some fruit too?",
+          "zh-CN": "两包应该够四个人吃了。还能顺便买点水果吗？",
+          "ja": "二つあれば四人分に足りそうです。果物も買ってきてくれますか？"
+        },
+        {
+          "en": "Sure. I'll be home in twenty minutes.",
+          "zh-CN": "好。我二十分钟后到家。",
+          "ja": "はい。二十分で帰ります。"
+        },
+        {
+          "en": "Great. I'll start the rice while you're on your way.",
+          "zh-CN": "好，你回来的路上我先把饭煮上。",
+          "ja": "では、帰ってくる間にご飯を炊き始めますね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We've got two more guests. Is there enough food?",
+          "zh-CN": "又来了两位客人，吃的够吗？",
+          "ja": "お客さんがあと二人増えました。食べ物は足りますか？"
+        },
+        "cue": {
+          "en": "Say there is enough soup for six but ask for another loaf of bread.",
+          "zh-CN": "说汤够六个人喝，请再买一条面包。",
+          "ja": "スープは六人分あると伝え、パンをもう一斤頼みましょう。"
+        },
+        "model": {
+          "en": "We have enough soup for six. Could you pick up another loaf of bread?",
+          "zh-CN": "汤够六人份。能再买一条面包吗？",
+          "ja": "スープは六人分あります。パンをもう一斤買ってきてくれますか？"
+        }
+      }
+    },
+    {
+      "number": 69,
+      "title": {
+        "en": "Find a missing delivery",
+        "zh-CN": "找回送错的外卖",
+        "ja": "届かない出前を探す"
+      },
+      "phrase": "must be",
+      "dialogue": [
+        {
+          "en": "Hi, I'm downstairs with your order. The door code isn't working.",
+          "zh-CN": "你好，外卖到了。楼下门禁密码不对。",
+          "ja": "こんにちは。配達で下まで来ましたが、暗証番号が使えません。"
+        },
+        {
+          "en": "Sorry about that. Can you see a blue sign above the door?",
+          "zh-CN": "不好意思，门上方有块蓝色招牌吗？",
+          "ja": "すみません。入口の上に青い看板が見えますか？"
+        },
+        {
+          "en": "No, there's a red sign for a dentist.",
+          "zh-CN": "没有，有块红色的牙科诊所招牌。",
+          "ja": "いいえ、歯医者の赤い看板があります。"
+        },
+        {
+          "en": "You must be at number fifteen. I'm at fifty, near the bridge.",
+          "zh-CN": "你应该是在十五号。我在五十号，靠近桥。",
+          "ja": "十五番地にいるようですね。私は橋の近くの五十番地です。"
+        },
+        {
+          "en": "Fifty, as in five zero? My screen says fifteen.",
+          "zh-CN": "是五零，五十吗？我这边显示的是十五。",
+          "ja": "五、ゼロの五十ですか？画面には十五と出ています。"
+        },
+        {
+          "en": "Yes, five zero. I must have typed it wrong. I'm sorry.",
+          "zh-CN": "对，五零。应该是我打错了，真抱歉。",
+          "ja": "はい、五、ゼロです。私の入力ミスですね。すみません。"
+        },
+        {
+          "en": "I can be there in five minutes. Could you meet me outside?",
+          "zh-CN": "我五分钟能到。你能出来接一下吗？",
+          "ja": "五分で行けます。外に出てきてもらえますか？"
+        },
+        {
+          "en": "Sure. I'll wait under the blue sign in a green jacket.",
+          "zh-CN": "可以。我穿绿色外套，在蓝色招牌下等你。",
+          "ja": "はい。緑の上着を着て青い看板の下で待ちます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "I'm at the front gate, but it's locked. Where can I leave the order?",
+          "zh-CN": "我在正门，门锁了。餐放哪儿呢？",
+          "ja": "正門にいますが、鍵がかかっています。どこに置けばいいですか？"
+        },
+        "cue": {
+          "en": "Direct the driver to the side entrance on Pine Street and offer to come down.",
+          "zh-CN": "告诉骑手去松树街的侧门，表示你会下楼。",
+          "ja": "パイン通りの通用口を案内し、自分が下りると伝えましょう。"
+        },
+        "model": {
+          "en": "Please come to the side entrance on Pine Street. I'll come down and meet you.",
+          "zh-CN": "请到松树街的侧门，我下楼接你。",
+          "ja": "パイン通りの通用口までお願いします。私が下りていきます。"
+        }
+      }
+    },
+    {
+      "number": 70,
+      "title": {
+        "en": "A bag left on the airport bus",
+        "zh-CN": "去机场时把包落在车上",
+        "ja": "空港バスに置き忘れたかばん"
+      },
+      "phrase": "is there any way",
+      "dialogue": [
+        {
+          "en": "Airport bus office. How can I help you?",
+          "zh-CN": "这里是机场巴士服务处，有什么可以帮你？",
+          "ja": "空港バスの営業所です。どうされましたか？"
+        },
+        {
+          "en": "I left a gray bag on the bus. My flight leaves in two hours.",
+          "zh-CN": "我把一个灰色包落在车上了。我的航班两小时后起飞。",
+          "ja": "バスに灰色のかばんを忘れました。飛行機があと二時間で出ます。"
+        },
+        {
+          "en": "Which bus were you on, and where were you sitting?",
+          "zh-CN": "你坐的哪班车？坐在哪儿？",
+          "ja": "どの便のどの席に座っていましたか？"
+        },
+        {
+          "en": "The eight o'clock bus from Central Station. I sat right behind the driver.",
+          "zh-CN": "从中央车站出发的八点班车，我就坐在司机后面。",
+          "ja": "中央駅を八時に出た便で、運転席のすぐ後ろに座りました。"
+        },
+        {
+          "en": "The driver found a bag with a yellow ribbon. Is that yours?",
+          "zh-CN": "司机找到了一个系着黄丝带的包。是你的吗？",
+          "ja": "運転手が黄色いリボンのついたかばんを見つけました。お客様のですか？"
+        },
+        {
+          "en": "Yes! Is there any way I can get it back before my flight?",
+          "zh-CN": "对！有什么办法能让我在起飞前拿回来吗？",
+          "ja": "はい！出発までに受け取る方法はありますか？"
+        },
+        {
+          "en": "The bus is still outside. Go to stop three and show the driver your ticket.",
+          "zh-CN": "车还在外面。去三号站台，给司机看车票。",
+          "ja": "バスはまだ外にいます。三番乗り場で運転手に乗車券を見せてください。"
+        },
+        {
+          "en": "Stop three, with my ticket. Thank you. I'm on my way.",
+          "zh-CN": "带着车票去三号站台。谢谢，我马上去。",
+          "ja": "乗車券を持って三番乗り場ですね。ありがとうございます。すぐ行きます。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The bus has already left. Can you collect your bag tomorrow?",
+          "zh-CN": "车已经开走了。你明天能来取包吗？",
+          "ja": "バスはもう出ました。明日かばんを取りに来られますか？"
+        },
+        "cue": {
+          "en": "Explain that you are flying home tonight and ask if a friend can collect it.",
+          "zh-CN": "说明你今晚飞回家，问能否让朋友代取。",
+          "ja": "今夜飛行機で帰ると伝え、友達が代わりに受け取れるか聞きましょう。"
+        },
+        "model": {
+          "en": "I'm flying home tonight. Is there any way a friend could pick it up for me?",
+          "zh-CN": "我今晚就飞回家。能让朋友帮我取一下吗？",
+          "ja": "今夜飛行機で帰ります。友達に代わりに受け取ってもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 71,
+      "title": {
+        "en": "Book a room on a budget",
+        "zh-CN": "在预算内订活动室",
+        "ja": "予算内で会場を予約する"
+      },
+      "phrase": "would that include",
+      "dialogue": [
+        {
+          "en": "How many people are coming to your book club?",
+          "zh-CN": "你们读书会有多少人来？",
+          "ja": "読書会には何人いらっしゃいますか？"
+        },
+        {
+          "en": "About twelve. We'd like a room for two hours on Saturday afternoon.",
+          "zh-CN": "大约十二人。我们想周六下午用两小时。",
+          "ja": "十二人ほどです。土曜の午後、二時間部屋を借りたいです。"
+        },
+        {
+          "en": "The large room is free from two to four. It costs sixty dollars.",
+          "zh-CN": "大活动室两点到四点有空，费用是六十美元。",
+          "ja": "大きい部屋は二時から四時まで空いています。料金は六十ドルです。"
+        },
+        {
+          "en": "We can only spend forty. Do you have a smaller room?",
+          "zh-CN": "我们最多能花四十美元。有小一点的房间吗？",
+          "ja": "予算は四十ドルまでです。もう少し小さい部屋はありますか？"
+        },
+        {
+          "en": "Room B seats twelve. It's eighteen dollars an hour after three.",
+          "zh-CN": "B 室能坐十二人，三点以后每小时十八美元。",
+          "ja": "B室は十二人座れます。三時以降は一時間十八ドルです。"
+        },
+        {
+          "en": "Would that include chairs and a table?",
+          "zh-CN": "这个价格包括椅子和桌子吗？",
+          "ja": "それには椅子とテーブルも含まれますか？"
+        },
+        {
+          "en": "Yes. Shall I put you down for three to five?",
+          "zh-CN": "包括。那我给你订三点到五点吗？",
+          "ja": "はい。三時から五時でお取りしましょうか？"
+        },
+        {
+          "en": "Yes, please. That's thirty-six dollars in total, right?",
+          "zh-CN": "好的，麻烦你。总共三十六美元，对吗？",
+          "ja": "はい、お願いします。合計三十六ドルですよね？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The room is twenty-five dollars an hour. How long do you need it?",
+          "zh-CN": "房间每小时二十五美元，你们要用多久？",
+          "ja": "一時間二十五ドルです。どのくらい使いますか？"
+        },
+        "cue": {
+          "en": "Book two hours from six and check whether the fifty dollars includes a projector.",
+          "zh-CN": "从六点起订两小时，确认五十美元是否包含投影仪。",
+          "ja": "六時から二時間予約し、五十ドルにプロジェクター代が含まれるか確認しましょう。"
+        },
+        "model": {
+          "en": "Could we book it from six to eight? Would the fifty dollars include a projector?",
+          "zh-CN": "能订六点到八点吗？五十美元包括投影仪吗？",
+          "ja": "六時から八時まで予約できますか？五十ドルにプロジェクター代も含まれますか？"
+        }
+      }
+    },
+    {
+      "number": 72,
+      "title": {
+        "en": "A new plan for the whole group",
+        "zh-CN": "和大家敲定新安排",
+        "ja": "みんなの予定を組み直す"
+      },
+      "phrase": "let me make sure",
+      "dialogue": [
+        {
+          "en": "It's going to rain all weekend. Should we cancel the picnic?",
+          "zh-CN": "整个周末都要下雨。野餐要取消吗？",
+          "ja": "週末はずっと雨のようです。ピクニックは中止にしますか？"
+        },
+        {
+          "en": "Let's move it indoors. How about lunch at my place on Sunday?",
+          "zh-CN": "我们改到室内吧。周日来我家吃午饭怎么样？",
+          "ja": "屋内にしましょう。日曜にうちでお昼を食べませんか？"
+        },
+        {
+          "en": "That could work, but Sam has a class until noon.",
+          "zh-CN": "可以，不过萨姆要上课到中午。",
+          "ja": "よさそうですね。でもサムは正午まで授業です。"
+        },
+        {
+          "en": "Could we start at one instead? I'll make sandwiches.",
+          "zh-CN": "那改到一点开始可以吗？我来做三明治。",
+          "ja": "では一時からにしませんか？私がサンドイッチを作ります。"
+        },
+        {
+          "en": "Perfect. I'll bring drinks. Does everyone know how to get there?",
+          "zh-CN": "正好。我带饮料。大家都知道怎么去吗？",
+          "ja": "いいですね。飲み物は私が持っていきます。みんな道はわかりますか？"
+        },
+        {
+          "en": "Sam doesn't. Could you meet him at the station and walk over together?",
+          "zh-CN": "萨姆不知道。你能在车站接他，一起走过来吗？",
+          "ja": "サムが知りません。駅で待ち合わせて一緒に歩いてきてもらえますか？"
+        },
+        {
+          "en": "Sure. Shall I tell the others about the change?",
+          "zh-CN": "可以。要我通知其他人计划有变吗？",
+          "ja": "はい。ほかのみんなに変更を伝えましょうか？"
+        },
+        {
+          "en": "Thanks. Let me make sure we're all set. Sunday at one, at my place, and you're bringing drinks.",
+          "zh-CN": "谢谢。咱们再确认一下。周日一点，在我家，你带饮料。",
+          "ja": "ありがとう。確認しますね。日曜の一時にうちで、飲み物はお願いするということですね。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "The cafe is closed for repairs. What should I tell the group?",
+          "zh-CN": "咖啡馆停业装修了。我怎么跟大家说？",
+          "ja": "カフェは改装で休みです。みんなに何と伝えますか？"
+        },
+        "cue": {
+          "en": "Suggest the library cafe at ten on Saturday, give a reason and ask everyone to confirm.",
+          "zh-CN": "说明原因，建议周六十点改去图书馆咖啡厅，请大家确认。",
+          "ja": "理由を説明し、土曜の十時に図書館のカフェを提案して、全員に返事を頼みましょう。"
+        },
+        "model": {
+          "en": "Our cafe is closed for repairs. Let's meet at the library cafe on Saturday at ten. Can everyone let me know if that works?",
+          "zh-CN": "常去的咖啡馆装修了。周六十点去图书馆咖啡厅见吧。大家能回复一下是否方便吗？",
+          "ja": "いつものカフェは改装中です。土曜の十時に図書館のカフェで会いましょう。都合がいいかみんな返事をくれますか？"
+        }
+      }
+    }
+  ]
+}

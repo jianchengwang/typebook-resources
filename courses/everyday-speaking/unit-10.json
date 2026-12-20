@@ -1,0 +1,418 @@
+{
+  "unit": 10,
+  "title": {
+    "en": "Community services",
+    "zh-CN": "办事与求助",
+    "ja": "身近なサービス"
+  },
+  "lessons": [
+    {
+      "number": 55,
+      "title": {
+        "en": "Send a parcel",
+        "zh-CN": "寄包裹",
+        "ja": "小包を送る"
+      },
+      "phrase": "how much would it cost",
+      "dialogue": [
+        {
+          "en": "Where is this package going?",
+          "zh-CN": "包裹寄到哪里？",
+          "ja": "小包のお届け先はどちらですか？"
+        },
+        {
+          "en": "To Boston. How much would it cost to send it today?",
+          "zh-CN": "寄到波士顿。今天寄要多少钱？",
+          "ja": "ボストンです。今日送るといくらですか？"
+        },
+        {
+          "en": "Standard shipping is eight dollars.",
+          "zh-CN": "普通寄送是八美元。",
+          "ja": "通常便は八ドルです。"
+        },
+        {
+          "en": "When would it get there?",
+          "zh-CN": "什么时候能到？",
+          "ja": "いつ届きますか？"
+        },
+        {
+          "en": "By Friday. Express delivery gets there tomorrow.",
+          "zh-CN": "周五前能到。快递明天到。",
+          "ja": "金曜までです。速達なら明日届きます。"
+        },
+        {
+          "en": "Standard is fine. Can I track it?",
+          "zh-CN": "普通的就行。可以追踪包裹吗？",
+          "ja": "通常便で大丈夫です。追跡できますか？"
+        },
+        {
+          "en": "Yes, the number is on your receipt.",
+          "zh-CN": "可以，单号在收据上。",
+          "ja": "はい、番号はレシートにあります。"
+        },
+        {
+          "en": "Thanks. I'll send the number to my friend.",
+          "zh-CN": "谢谢，我把单号发给朋友。",
+          "ja": "ありがとう。番号を友達に送ります。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "How soon does it need to arrive?",
+          "zh-CN": "最迟什么时候要到？",
+          "ja": "いつまでに届ける必要がありますか？"
+        },
+        "cue": {
+          "en": "Say it must arrive by Tuesday and ask the price for express delivery.",
+          "zh-CN": "说明最迟周二要到，询问快递价格。",
+          "ja": "火曜までに届く必要があると伝え、速達の料金を聞きましょう。"
+        },
+        "model": {
+          "en": "It needs to arrive by Tuesday. How much would express delivery cost?",
+          "zh-CN": "最迟周二要到。加急寄送多少钱？",
+          "ja": "火曜までに届けたいです。速達はいくらですか？"
+        }
+      }
+    },
+    {
+      "number": 56,
+      "title": {
+        "en": "Apply for a library card",
+        "zh-CN": "申请借书证",
+        "ja": "図書館のカードを作る"
+      },
+      "phrase": "sign up for",
+      "dialogue": [
+        {
+          "en": "Is this your first time at our library?",
+          "zh-CN": "您是第一次来我们图书馆吗？",
+          "ja": "当館は初めてですか？"
+        },
+        {
+          "en": "Yes. How do I sign up for a library card?",
+          "zh-CN": "是的。怎么办借书证？",
+          "ja": "はい。図書館のカードはどうやって作りますか？"
+        },
+        {
+          "en": "Please fill out this form.",
+          "zh-CN": "请填一下这张表。",
+          "ja": "この用紙に記入してください。"
+        },
+        {
+          "en": "Do I need to show any ID?",
+          "zh-CN": "需要出示身份证件吗？",
+          "ja": "身分証明書が必要ですか？"
+        },
+        {
+          "en": "Yes, and something with your address on it.",
+          "zh-CN": "是的，还需要一份写着您地址的材料。",
+          "ja": "はい、それと住所が分かるものもお願いします。"
+        },
+        {
+          "en": "Would a recent bill work?",
+          "zh-CN": "最近的账单可以吗？",
+          "ja": "最近の請求書でもいいですか？"
+        },
+        {
+          "en": "That's fine. You can borrow books today.",
+          "zh-CN": "可以。您今天就能借书。",
+          "ja": "大丈夫です。今日から本を借りられます。"
+        },
+        {
+          "en": "Great. How long can I keep them?",
+          "zh-CN": "太好了。可以借多久？",
+          "ja": "よかった。どのくらい借りられますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Are you interested in our evening classes?",
+          "zh-CN": "您对我们的晚课感兴趣吗？",
+          "ja": "夜の講座に興味がありますか？"
+        },
+        "cue": {
+          "en": "Ask how to join a class and what you need to bring.",
+          "zh-CN": "问怎么报名课程，需要带什么。",
+          "ja": "申し込み方法と持ち物を聞きましょう。"
+        },
+        "model": {
+          "en": "How do I sign up for a class? What should I bring?",
+          "zh-CN": "怎么报名上课？我需要带什么？",
+          "ja": "講座にはどう申し込みますか？何を持っていけばいいですか？"
+        }
+      }
+    },
+    {
+      "number": 57,
+      "title": {
+        "en": "Get help with a form",
+        "zh-CN": "请人解释表格",
+        "ja": "用紙の書き方を聞く"
+      },
+      "phrase": "fill this in",
+      "dialogue": [
+        {
+          "en": "Do you need help with the form?",
+          "zh-CN": "填表需要帮助吗？",
+          "ja": "記入でお困りですか？"
+        },
+        {
+          "en": "Yes. Do I have to fill this in?",
+          "zh-CN": "是的，这一栏必须填吗？",
+          "ja": "はい。ここは記入が必要ですか？"
+        },
+        {
+          "en": "Only if you have a second address.",
+          "zh-CN": "只有另有一个地址才填。",
+          "ja": "住所がもう一つある場合だけです。"
+        },
+        {
+          "en": "I don't. Can I leave it blank?",
+          "zh-CN": "我没有。能留空吗？",
+          "ja": "ありません。空欄でいいですか？"
+        },
+        {
+          "en": "Yes. Please sign at the bottom.",
+          "zh-CN": "可以。请在底部签名。",
+          "ja": "はい。下に署名してください。"
+        },
+        {
+          "en": "Where should I put today's date?",
+          "zh-CN": "今天的日期写在哪儿？",
+          "ja": "今日の日付はどこに書きますか？"
+        },
+        {
+          "en": "Right next to your signature.",
+          "zh-CN": "就在签名旁边。",
+          "ja": "署名のすぐ隣です。"
+        },
+        {
+          "en": "Could you check that I haven't missed anything?",
+          "zh-CN": "可以帮我看看有没有漏填吗？",
+          "ja": "記入漏れがないか見てもらえますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Are you ready to hand in the form?",
+          "zh-CN": "您准备好交表了吗？",
+          "ja": "用紙を提出できますか？"
+        },
+        "cue": {
+          "en": "Say one field is unclear and ask what to write there.",
+          "zh-CN": "说有一栏不明白，问这里该填什么。",
+          "ja": "分からない欄が一つあると伝え、何を書くか聞きましょう。"
+        },
+        "model": {
+          "en": "I'm not sure about this box. What should I write here?",
+          "zh-CN": "我不太明白这一栏。这里应该填什么？",
+          "ja": "この欄がよく分かりません。ここには何を書けばいいですか？"
+        }
+      }
+    },
+    {
+      "number": 58,
+      "title": {
+        "en": "Talk to a receptionist",
+        "zh-CN": "在前台签到",
+        "ja": "受付で手続きをする"
+      },
+      "phrase": "here for",
+      "dialogue": [
+        {
+          "en": "Good morning. Do you have an appointment?",
+          "zh-CN": "早上好。您有预约吗？",
+          "ja": "おはようございます。ご予約はありますか？"
+        },
+        {
+          "en": "Yes, I'm here for my ten o'clock appointment.",
+          "zh-CN": "有，我约的是十点。",
+          "ja": "はい、十時に予約しています。"
+        },
+        {
+          "en": "May I have your name, please?",
+          "zh-CN": "请问您的姓名？",
+          "ja": "お名前をお願いします。"
+        },
+        {
+          "en": "I'm Jamie Lee. I called yesterday.",
+          "zh-CN": "我是杰米·李。昨天打过电话。",
+          "ja": "ジェイミー・リーです。昨日電話しました。"
+        },
+        {
+          "en": "Thank you. Please have a seat.",
+          "zh-CN": "谢谢。请坐。",
+          "ja": "ありがとうございます。お掛けください。"
+        },
+        {
+          "en": "How will I know when it's my turn?",
+          "zh-CN": "怎么知道什么时候轮到我？",
+          "ja": "自分の番だとどうやって分かりますか？"
+        },
+        {
+          "en": "Your number will appear on that screen.",
+          "zh-CN": "您的号码会显示在那块屏幕上。",
+          "ja": "あの画面に番号が出ます。"
+        },
+        {
+          "en": "I see. Do I need to take a number first?",
+          "zh-CN": "知道了。那我要先取号吗？",
+          "ja": "分かりました。先に番号札を取る必要がありますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "What brings you here today?",
+          "zh-CN": "您今天来办什么事？",
+          "ja": "本日はどのようなご用件ですか？"
+        },
+        "cue": {
+          "en": "Say you are here for a two o'clock interview and ask where to wait.",
+          "zh-CN": "说明是来参加两点面试的，并询问在哪儿等。",
+          "ja": "二時の面接に来たと伝え、待つ場所を聞きましょう。"
+        },
+        "model": {
+          "en": "I'm here for a two o'clock interview. Where should I wait?",
+          "zh-CN": "我是来参加两点的面试的。在哪儿等呢？",
+          "ja": "二時の面接に来ました。どこで待てばいいですか？"
+        }
+      }
+    },
+    {
+      "number": 59,
+      "title": {
+        "en": "Describe a lost item",
+        "zh-CN": "描述遗失物品",
+        "ja": "落とし物を説明する"
+      },
+      "phrase": "I may have left",
+      "dialogue": [
+        {
+          "en": "Lost and found. What are you missing?",
+          "zh-CN": "失物招领处。您丢了什么？",
+          "ja": "遺失物係です。何をお探しですか？"
+        },
+        {
+          "en": "I may have left my wallet on the bus.",
+          "zh-CN": "我的钱包可能落在公交车上了。",
+          "ja": "バスに財布を置き忘れたかもしれません。"
+        },
+        {
+          "en": "Can you describe it?",
+          "zh-CN": "能描述一下吗？",
+          "ja": "特徴を教えていただけますか？"
+        },
+        {
+          "en": "It's small and brown, with a silver button.",
+          "zh-CN": "棕色的小钱包，有一颗银色的扣子。",
+          "ja": "小さな茶色の財布で、銀色のボタンがあります。"
+        },
+        {
+          "en": "Which bus were you on?",
+          "zh-CN": "您坐的是哪趟车？",
+          "ja": "どのバスに乗りましたか？"
+        },
+        {
+          "en": "The number five, around noon.",
+          "zh-CN": "五路车，中午十二点左右。",
+          "ja": "正午ごろの五番のバスです。"
+        },
+        {
+          "en": "Nothing like that has come in yet.",
+          "zh-CN": "目前还没有收到这样的物品。",
+          "ja": "まだそのような物は届いていません。"
+        },
+        {
+          "en": "Could I leave my number in case it turns up?",
+          "zh-CN": "能留下我的号码吗？万一找到了方便联系。",
+          "ja": "見つかったときのために電話番号を残してもいいですか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "What did you lose, and when did you last see it?",
+          "zh-CN": "您丢了什么？最后一次看到它是什么时候？",
+          "ja": "何をなくしましたか？最後に見たのはいつですか？"
+        },
+        "cue": {
+          "en": "Describe a red umbrella left in the cafe this morning.",
+          "zh-CN": "描述今天上午落在咖啡馆的红伞。",
+          "ja": "今朝カフェに置き忘れた赤い傘について説明しましょう。"
+        },
+        "model": {
+          "en": "I may have left my red umbrella in the cafe this morning.",
+          "zh-CN": "我今天上午可能把红伞落在咖啡馆了。",
+          "ja": "今朝カフェに赤い傘を置き忘れたかもしれません。"
+        }
+      }
+    },
+    {
+      "number": 60,
+      "title": {
+        "en": "Follow up on a repair",
+        "zh-CN": "跟进维修进度",
+        "ja": "修理の進み具合を確認する"
+      },
+      "phrase": "calling to check",
+      "dialogue": [
+        {
+          "en": "City Bike Repair. Can I help?",
+          "zh-CN": "这里是城市自行车维修店。需要什么帮助？",
+          "ja": "シティ自転車修理店です。ご用件は？"
+        },
+        {
+          "en": "I'm calling to check on my bike.",
+          "zh-CN": "我打电话来问问自行车修得怎么样了。",
+          "ja": "自転車の修理状況を確認したくて電話しました。"
+        },
+        {
+          "en": "When did you drop it off?",
+          "zh-CN": "您什么时候送来的？",
+          "ja": "いつお持ちになりましたか？"
+        },
+        {
+          "en": "On Monday. The job number is forty-six.",
+          "zh-CN": "周一，维修单号是四十六。",
+          "ja": "月曜です。受付番号は四十六です。"
+        },
+        {
+          "en": "We're still waiting for a part.",
+          "zh-CN": "我们还在等一个零件。",
+          "ja": "まだ部品の到着を待っています。"
+        },
+        {
+          "en": "Do you know when it'll be ready?",
+          "zh-CN": "大概什么时候能修好？",
+          "ja": "いつごろ仕上がるか分かりますか？"
+        },
+        {
+          "en": "Thursday afternoon at the earliest.",
+          "zh-CN": "最早周四下午。",
+          "ja": "早くても木曜の午後です。"
+        },
+        {
+          "en": "Please text me when it's ready so I don't make a wasted trip.",
+          "zh-CN": "修好后请发短信告诉我，免得我白跑一趟。",
+          "ja": "無駄足にならないように、仕上がったらメッセージをください。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Do you have your repair number handy?",
+          "zh-CN": "您手边有维修单号吗？",
+          "ja": "修理の受付番号はお手元にありますか？"
+        },
+        "cue": {
+          "en": "Give number sixty-four, ask when the watch will be ready and request a call.",
+          "zh-CN": "报出六十四号，询问手表何时修好，并请对方来电。",
+          "ja": "六十四番と伝え、時計の仕上がり予定を聞き、電話を頼みましょう。"
+        },
+        "model": {
+          "en": "It's sixty-four. When will my watch be ready? Could you call me then?",
+          "zh-CN": "是六十四号。手表什么时候能修好？届时能打电话给我吗？",
+          "ja": "六十四番です。時計はいつ直りますか？そのときに電話をもらえますか？"
+        }
+      }
+    }
+  ]
+}

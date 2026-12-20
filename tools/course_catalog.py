@@ -1,0 +1,97 @@
+"""Publish a course index independently of the original reading and dictionary catalogs."""
+import json
+import re
+from xml.etree import ElementTree
+
+from import_hf_readers import body_ref, require, safe_path
+from learning_series import localized, clean, SCENES, AUDIENCES, BANDS
+
+CATALOG = 'catalogs/courses.json'
+SPEAKING = 'courses/everyday-speaking/'
+SUPPORT = {'tools/course_catalog.py', 'tests/test_course_catalog.py', SPEAKING + 'about.json'}
+
+
+def validate_unit(unit, number):
+    lessons = unit.get('lessons')
+    require(unit.get('unit') == number and localized(unit.get('title')) and
+            isinstance(lessons, list) and len(lessons) == 6, f'Invalid speaking unit {number}')
+    for i, lesson in enumerate(lessons, 1):
+        context = f'unit {number} lesson {i}'
+        require(lesson.get('number') == (number-1)*6+i and localized(lesson.get('title')),
+                'Invalid title or order in ' + context)
+        lines, phrase, task = lesson.get('dialogue'), lesson.get('phrase'), lesson.get('task')
+        require(isinstance(lines, list) and len(lines) == 8 and isinstance(task, dict)
+                and set(task) == {'prompt', 'cue', 'model'}, 'Incomplete conversation in ' + context)
+        for row in [*lines, *task.values()]:
+            require(localized(row) and row['en'].isascii() and row['en'][0].isupper()
+                    and row['en'][-1] in '.!?' and len(row['en'].split()) <= 26,
+                    'Invalid line or translation in ' + context + ': ' + str(row))
+        require(clean(phrase, 64) and phrase.isascii() and ' ' in phrase and any(
+            re.search(r'\b' + re.escape(phrase) + r'\b', line['en'], re.I) for line in lines[1::2]),
+            'Target phrase must occur in a learner line in ' + context)
+        require(task['prompt']['en'] not in {line['en'] for line in lines[::2]}
+                and task['model']['en'] not in {line['en'] for line in lines[1::2]},
+                'Transfer task must differ from the script in ' + context)
+
+
+def speaking_course(root):
+    about = json.loads(safe_path(root, SPEAKING + 'about.json').read_text())
+    require(about['slug'] == 'everyday-speaking' and localized(about['title_i18n']) and
+            localized(about['description_i18n']) and set(about['scenes']) <= set(SCENES)
+            and about['audiences'] == ['adults'] and about['difficulty'] in BANDS, 'Invalid speaking course')
+    path = SPEAKING + 'cover.svg'
+    cover = safe_path(root, path).read_bytes()
+    require(ElementTree.fromstring(cover).tag == '{http://www.w3.org/2000/svg}svg', 'Missing speaking cover')
+    files, units, titles, prompts, conversations = {path}, [], [], set(), set()
+    for i in range(1, 13):
+        source = f'{SPEAKING}unit-{i:02}.json'
+        data = safe_path(root, source).read_bytes()
+        unit = json.loads(data)
+        validate_unit(unit, i)
+        files.add(source)
+        units.append({'unit': i, 'title': unit['title'], 'body': body_ref(source, data)})
+        for lesson in unit['lessons']:
+            titles.append(lesson['title'])
+            prompts.add(lesson['task']['prompt']['en'].lower())
+            conversations.add(tuple(line['en'].lower() for line in lesson['dialogue']))
+    require(len(prompts) == len(conversations) == len(titles)
+            and all(len({t[lang] for t in titles}) == len(titles) for lang in titles[0]),
+            'Duplicate scenario, title or transfer prompt')
+    return {
+        'id': 'course:' + about['slug'], **about, 'mode': 'speaking', 'stages': {'adults': 1},
+        'lesson_count': len(titles), 'titles': titles, 'units': units, 'cover': body_ref(path, cover),
+    }, files
+
+
+def build(root, books, dictionaries):
+    spoken, files = speaking_course(root)
+    result = [spoken]
+    lookup = {row['id']: row for row in dictionaries}
+    for row in [*books, *(d for d in dictionaries if d['practice'].get('dialogue'))]:
+        guide = row['practice']
+        slug = row['source']['path'].split('/')[-1].split('.')[0]
+        if guide.get('series'):
+            companion = lookup.get(guide['paired_id'])
+            require(companion and companion['practice']['paired_id'] == row['id']
+                    and companion['word_count'] == 3 * len(row['chapters']), 'Invalid course pair ' + slug)
+            links = {'book_id': row['id'], 'dictionary_id': companion['id']}
+            titles = [ch['title_i18n'] for ch in row['chapters']]
+            mode = 'paired'
+        else:
+            links = {'dictionary_id': row['id']}
+            titles = [lesson['title'] for lesson in json.loads(safe_path(root, row['source']['path']).read_text())]
+            mode = 'dialogue'
+        stages = {a: step + int(a == 'adults') for a, step in guide.get('stages', {}).items()}
+        result.append({
+            'id': 'course:' + slug, 'slug': slug, 'mode': mode, **links,
+            'title_i18n': row['title_i18n'], 'description_i18n': row['description_i18n'],
+            'audiences': guide['audiences'], 'scenes': guide['scenes'], 'difficulty': guide['difficulty'],
+            'stages': stages, 'lesson_count': len(titles), 'titles': titles, 'cover': row['cover'],
+            'revision': row['revision'], 'license_status': row['license_status'],
+        })
+    require(len({c['id'] for c in result}) == len(result), 'Duplicate course slug')
+    require({c['dictionary_id'] for c in result if 'dictionary_id' in c} == set(lookup), 'Unlisted dictionary')
+    for age in AUDIENCES:
+        steps = [c['stages'][age] for c in result if age in c['stages']]
+        require(sorted(steps) == list(range(1, len(steps)+1)), 'Gap in course path for ' + age)
+    return result, files

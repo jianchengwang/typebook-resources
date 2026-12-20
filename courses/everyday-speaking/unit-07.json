@@ -1,0 +1,418 @@
+{
+  "unit": 7,
+  "title": {
+    "en": "Calls and appointments",
+    "zh-CN": "电话与预约",
+    "ja": "電話と予約"
+  },
+  "lessons": [
+    {
+      "number": 37,
+      "title": {
+        "en": "Leave a phone message",
+        "zh-CN": "电话留言",
+        "ja": "伝言を頼む"
+      },
+      "phrase": "leave a message",
+      "dialogue": [
+        {
+          "en": "Good afternoon, West Street Studio.",
+          "zh-CN": "下午好，这里是西街工作室。",
+          "ja": "こんにちは。ウエスト通りスタジオです。"
+        },
+        {
+          "en": "Hi, could I speak to Maya, please?",
+          "zh-CN": "您好，请问玛雅在吗？",
+          "ja": "もしもし、マヤさんをお願いします。"
+        },
+        {
+          "en": "She's out until two.",
+          "zh-CN": "她外出了，两点才回来。",
+          "ja": "二時まで外出しています。"
+        },
+        {
+          "en": "Could I leave a message?",
+          "zh-CN": "我能留个口信吗？",
+          "ja": "伝言をお願いできますか？"
+        },
+        {
+          "en": "Of course. Who's calling?",
+          "zh-CN": "当然。请问您是哪位？",
+          "ja": "もちろんです。お名前をお願いします。"
+        },
+        {
+          "en": "This is Lin from the book club.",
+          "zh-CN": "我是读书会的林。",
+          "ja": "読書会のリンです。"
+        },
+        {
+          "en": "What would you like me to tell her?",
+          "zh-CN": "需要我转告她什么？",
+          "ja": "何とお伝えしましょうか？"
+        },
+        {
+          "en": "Please ask her to call me back about Saturday.",
+          "zh-CN": "麻烦请她给我回个电话，聊聊周六的事。",
+          "ja": "土曜の件で折り返し電話をいただきたいです。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Alex is in a meeting. Can I take a message?",
+          "zh-CN": "亚历克斯在开会。需要我帮忙转达吗？",
+          "ja": "アレックスは会議中です。伝言を承りましょうか？"
+        },
+        "cue": {
+          "en": "Give your name and ask Alex to email you the new address.",
+          "zh-CN": "说出你的名字，请亚历克斯把新地址发到你的邮箱。",
+          "ja": "名乗って、新しい住所をメールで送るよう頼みましょう。"
+        },
+        "model": {
+          "en": "This is Mei. Could you ask Alex to email me the new address?",
+          "zh-CN": "我是梅。能请亚历克斯把新地址发邮件给我吗？",
+          "ja": "メイです。新しい住所をメールで送るようアレックスに伝えてもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 38,
+      "title": {
+        "en": "A poor connection",
+        "zh-CN": "电话信号不佳",
+        "ja": "電話が途切れるとき"
+      },
+      "phrase": "breaking up",
+      "dialogue": [
+        {
+          "en": "Can you hear me now?",
+          "zh-CN": "现在能听见我说话吗？",
+          "ja": "今は聞こえますか？"
+        },
+        {
+          "en": "You're breaking up a little.",
+          "zh-CN": "你的声音有点断断续续。",
+          "ja": "少し声が途切れています。"
+        },
+        {
+          "en": "I'll step outside. Is that better?",
+          "zh-CN": "我到外面去。好点了吗？",
+          "ja": "外に出ますね。よくなりましたか？"
+        },
+        {
+          "en": "Much better. I missed the last part.",
+          "zh-CN": "好多了。最后那部分我没听清。",
+          "ja": "ずっとよくなりました。最後の部分が聞こえませんでした。"
+        },
+        {
+          "en": "I said the meeting room has changed.",
+          "zh-CN": "我刚才说会议室换了。",
+          "ja": "会議室が変わったと言いました。"
+        },
+        {
+          "en": "Could you text me the room number?",
+          "zh-CN": "能把房间号发短信给我吗？",
+          "ja": "部屋番号をメッセージで送ってもらえますか？"
+        },
+        {
+          "en": "Sure. It's room fourteen.",
+          "zh-CN": "可以，是十四号房。",
+          "ja": "はい、十四号室です。"
+        },
+        {
+          "en": "Fourteen. Got it now, thanks.",
+          "zh-CN": "十四号，听清了，谢谢。",
+          "ja": "十四号室ですね。今度は聞こえました。ありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Did you catch the address?",
+          "zh-CN": "地址听清了吗？",
+          "ja": "住所は聞き取れましたか？"
+        },
+        "cue": {
+          "en": "Say the sound cut out and request the address by text.",
+          "zh-CN": "说声音中断了，请对方短信发地址。",
+          "ja": "音声が途切れたと伝え、住所をメッセージで送るよう頼みましょう。"
+        },
+        "model": {
+          "en": "Sorry, the sound cut out. Could you text me the address?",
+          "zh-CN": "抱歉，刚才声音断了。能把地址发短信给我吗？",
+          "ja": "すみません、音が途切れました。住所をメッセージで送ってもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 39,
+      "title": {
+        "en": "Book a haircut",
+        "zh-CN": "预约理发",
+        "ja": "美容院を予約する"
+      },
+      "phrase": "an appointment for",
+      "dialogue": [
+        {
+          "en": "Hello, Oak Street Salon. How can I help?",
+          "zh-CN": "您好，这里是橡树街发廊。需要什么服务？",
+          "ja": "オーク通り美容室です。ご用件をどうぞ。"
+        },
+        {
+          "en": "I'd like to make an appointment for a haircut.",
+          "zh-CN": "我想预约理发。",
+          "ja": "カットの予約をしたいです。"
+        },
+        {
+          "en": "What day would suit you?",
+          "zh-CN": "您哪天方便？",
+          "ja": "何曜日がよろしいですか？"
+        },
+        {
+          "en": "Do you have anything on Saturday morning?",
+          "zh-CN": "周六上午有空位吗？",
+          "ja": "土曜の午前中に空きはありますか？"
+        },
+        {
+          "en": "We have nine or eleven thirty.",
+          "zh-CN": "九点和十一点半都可以。",
+          "ja": "九時か十一時半なら空いています。"
+        },
+        {
+          "en": "I'll take eleven thirty, please.",
+          "zh-CN": "请给我约十一点半。",
+          "ja": "十一時半でお願いします。"
+        },
+        {
+          "en": "Can I get your name?",
+          "zh-CN": "请问您怎么称呼？",
+          "ja": "お名前をお願いします。"
+        },
+        {
+          "en": "It's Lin Wang. That's Wang with a W.",
+          "zh-CN": "我叫林·王。王是W开头的Wang。",
+          "ja": "リン・ワンです。名字はWで始まるWangです。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We have openings on Tuesday and Thursday.",
+          "zh-CN": "周二和周四都有空位。",
+          "ja": "火曜と木曜に空きがあります。"
+        },
+        "cue": {
+          "en": "Book a haircut on Thursday and ask about times after four.",
+          "zh-CN": "预约周四理发，问四点后有哪些时间可选。",
+          "ja": "木曜のカットを希望し、四時以降の空きを聞きましょう。"
+        },
+        "model": {
+          "en": "Thursday for a haircut, please. What times do you have after four?",
+          "zh-CN": "我想约周四理发。四点后有哪些时间？",
+          "ja": "木曜のカットでお願いします。四時以降は何時が空いていますか？"
+        }
+      }
+    },
+    {
+      "number": 40,
+      "title": {
+        "en": "Move an appointment",
+        "zh-CN": "改预约时间",
+        "ja": "予約を変更する"
+      },
+      "phrase": "move my appointment",
+      "dialogue": [
+        {
+          "en": "Hi, are you calling about a booking?",
+          "zh-CN": "您好，您是来咨询预约的吗？",
+          "ja": "こんにちは。ご予約の件ですか？"
+        },
+        {
+          "en": "Yes. Could I move my appointment to next week?",
+          "zh-CN": "是的。能把我的预约改到下周吗？",
+          "ja": "はい。予約を来週に変更できますか？"
+        },
+        {
+          "en": "When were you due to come in?",
+          "zh-CN": "您原来约的什么时候？",
+          "ja": "元のご予約はいつですか？"
+        },
+        {
+          "en": "This Friday at three, under the name Kim.",
+          "zh-CN": "本周五三点，预约人姓金。",
+          "ja": "今週金曜の三時、キムで予約しています。"
+        },
+        {
+          "en": "I can offer Monday morning.",
+          "zh-CN": "可以安排在周一上午。",
+          "ja": "月曜の午前ならご案内できます。"
+        },
+        {
+          "en": "Is there anything later in the day?",
+          "zh-CN": "当天晚点还有空位吗？",
+          "ja": "その日のもっと遅い時間に空きはありますか？"
+        },
+        {
+          "en": "How does five thirty sound?",
+          "zh-CN": "五点半怎么样？",
+          "ja": "五時半はいかがですか？"
+        },
+        {
+          "en": "Monday at five thirty is perfect. Thank you.",
+          "zh-CN": "周一五点半正好，谢谢。",
+          "ja": "月曜の五時半がぴったりです。ありがとう。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "You're booked for tomorrow at ten. Is that still okay?",
+          "zh-CN": "您约了明天十点。还方便吗？",
+          "ja": "明日十時のご予約ですが、ご都合は大丈夫ですか？"
+        },
+        "cue": {
+          "en": "Explain that you have to work and ask to move it to Friday afternoon.",
+          "zh-CN": "解释明天要上班，问能否改到周五下午。",
+          "ja": "明日は仕事だと伝え、金曜の午後に変えられるか聞きましょう。"
+        },
+        "model": {
+          "en": "I have to work tomorrow. Could I move it to Friday afternoon?",
+          "zh-CN": "我明天要上班。能改到周五下午吗？",
+          "ja": "明日は仕事です。金曜の午後に変更できますか？"
+        }
+      }
+    },
+    {
+      "number": 41,
+      "title": {
+        "en": "Cancel a reservation",
+        "zh-CN": "取消预订",
+        "ja": "予約を取り消す"
+      },
+      "phrase": "need to cancel",
+      "dialogue": [
+        {
+          "en": "Riverside Cafe. Are you calling to book a table?",
+          "zh-CN": "河畔咖啡馆。您要订位吗？",
+          "ja": "リバーサイドカフェです。お席のご予約ですか？"
+        },
+        {
+          "en": "Actually, I need to cancel a reservation.",
+          "zh-CN": "其实我想取消预订。",
+          "ja": "実は予約をキャンセルしたいんです。"
+        },
+        {
+          "en": "What name is it under?",
+          "zh-CN": "用谁的名字订的？",
+          "ja": "どのお名前でご予約ですか？"
+        },
+        {
+          "en": "Lee, for four people tonight at seven.",
+          "zh-CN": "李，今天晚上七点，四位。",
+          "ja": "リーです。今夜七時に四人で予約しています。"
+        },
+        {
+          "en": "I found it. Would you like a different date?",
+          "zh-CN": "查到了。要改个日期吗？",
+          "ja": "確認できました。日程を変えますか？"
+        },
+        {
+          "en": "Not yet. I'll call back when I know our plans.",
+          "zh-CN": "暂时不用，等确定安排我再来电。",
+          "ja": "今は結構です。予定が決まったらまた電話します。"
+        },
+        {
+          "en": "All canceled. Thanks for letting us know.",
+          "zh-CN": "已取消，谢谢您通知我们。",
+          "ja": "キャンセルしました。ご連絡ありがとうございます。"
+        },
+        {
+          "en": "Thank you. Sorry for the short notice.",
+          "zh-CN": "谢谢。抱歉这么晚才通知您。",
+          "ja": "ありがとう。急な連絡ですみません。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Can you confirm the booking details?",
+          "zh-CN": "请您确认一下预订信息好吗？",
+          "ja": "ご予約の詳細を確認できますか？"
+        },
+        "cue": {
+          "en": "Cancel a table for two at eight tonight under the name Chen.",
+          "zh-CN": "取消陈姓预订的今晚八点两人桌。",
+          "ja": "チェンの名前で予約した今夜八時の二人席をキャンセルしましょう。"
+        },
+        "model": {
+          "en": "I need to cancel a table for two at eight tonight. It's under Chen.",
+          "zh-CN": "我想取消今晚八点的两人桌。预订人姓陈。",
+          "ja": "今夜八時の二人席をキャンセルしたいです。チェンです。"
+        }
+      }
+    },
+    {
+      "number": 42,
+      "title": {
+        "en": "Confirm a delivery slot",
+        "zh-CN": "确认配送时间",
+        "ja": "配達時間を調整する"
+      },
+      "phrase": "could we make it",
+      "dialogue": [
+        {
+          "en": "I'm calling about your desk delivery tomorrow.",
+          "zh-CN": "我打电话来是想确认您明天的书桌配送。",
+          "ja": "明日の机の配達の件でお電話しました。"
+        },
+        {
+          "en": "Thanks for calling. What time should I expect you?",
+          "zh-CN": "谢谢来电。大概几点能到？",
+          "ja": "お電話ありがとうございます。何時ごろ届きますか？"
+        },
+        {
+          "en": "Between eight and eleven in the morning.",
+          "zh-CN": "上午八到十一点。",
+          "ja": "午前八時から十一時の間です。"
+        },
+        {
+          "en": "I'll be at work. Could we make it after four?",
+          "zh-CN": "那时我在上班。能改到四点以后吗？",
+          "ja": "仕事中なので、四時以降にできますか？"
+        },
+        {
+          "en": "We can do five to seven on Wednesday.",
+          "zh-CN": "可以安排周三五点到七点。",
+          "ja": "水曜の五時から七時なら可能です。"
+        },
+        {
+          "en": "Wednesday is fine. Do you have my apartment number?",
+          "zh-CN": "周三可以。你们有我的房号吗？",
+          "ja": "水曜で大丈夫です。部屋番号は分かりますか？"
+        },
+        {
+          "en": "I have twelve B. Is that correct?",
+          "zh-CN": "我这里是12B，对吗？",
+          "ja": "十二のBと伺っています。合っていますか？"
+        },
+        {
+          "en": "It's twenty B. Could you update that and text me the details?",
+          "zh-CN": "是20B。请更正一下，再发短信给我确认细节好吗？",
+          "ja": "二十のBです。訂正して詳細をメッセージで送っていただけますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "We can deliver to number thirty this afternoon.",
+          "zh-CN": "今天下午可以送到三十号。",
+          "ja": "今日の午後に三十番地へお届けできます。"
+        },
+        "cue": {
+          "en": "Correct the address to thirteen and request tomorrow morning instead.",
+          "zh-CN": "把门牌号更正为十三号，并要求改到明天上午。",
+          "ja": "番地を十三に訂正し、明日の午前に変更を頼みましょう。"
+        },
+        "model": {
+          "en": "It's number thirteen, not thirty. Could we make it tomorrow morning?",
+          "zh-CN": "是十三号，不是三十号。能改到明早吗？",
+          "ja": "三十番地ではなく十三番地です。明日の午前にできますか？"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "unit": 9,
+  "title": {
+    "en": "Out of town",
+    "zh-CN": "旅行与住宿",
+    "ja": "旅行と宿泊"
+  },
+  "lessons": [
+    {
+      "number": 49,
+      "title": {
+        "en": "Check in at a hotel",
+        "zh-CN": "办理入住",
+        "ja": "チェックインする"
+      },
+      "phrase": "a reservation under",
+      "dialogue": [
+        {
+          "en": "Welcome to the Bay Hotel. Are you checking in?",
+          "zh-CN": "欢迎来到海湾酒店，您要办理入住吗？",
+          "ja": "ベイホテルへようこそ。チェックインですか？"
+        },
+        {
+          "en": "Yes, I have a reservation under Kim.",
+          "zh-CN": "是的，我用金这个姓预订了。",
+          "ja": "はい、キムの名前で予約しています。"
+        },
+        {
+          "en": "A double room for two nights, correct?",
+          "zh-CN": "一间大床房，住两晚，对吗？",
+          "ja": "ダブルのお部屋で二泊ですね？"
+        },
+        {
+          "en": "That's right. Is breakfast included?",
+          "zh-CN": "对，包含早餐吗？",
+          "ja": "はい。朝食は含まれていますか？"
+        },
+        {
+          "en": "Yes, from seven to ten on the ground floor.",
+          "zh-CN": "含早餐，早上七点到十点，在一楼。",
+          "ja": "はい、朝七時から十時まで一階です。"
+        },
+        {
+          "en": "What time is checkout?",
+          "zh-CN": "几点退房？",
+          "ja": "チェックアウトは何時ですか？"
+        },
+        {
+          "en": "By eleven. Here's your key card.",
+          "zh-CN": "十一点前。这是您的房卡。",
+          "ja": "十一時までです。カードキーをどうぞ。"
+        },
+        {
+          "en": "Thanks. Which way is the elevator?",
+          "zh-CN": "谢谢。电梯往哪边走？",
+          "ja": "ありがとう。エレベーターはどちらですか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Do you have a booking with us?",
+          "zh-CN": "您在我们这里预订过吗？",
+          "ja": "ご予約はありますか？"
+        },
+        "cue": {
+          "en": "Give the booking name Lee, the length of three nights and ask about breakfast.",
+          "zh-CN": "说预订人姓李，住三晚，询问早餐。",
+          "ja": "リー名義の三泊の予約と伝え、朝食について聞きましょう。"
+        },
+        "model": {
+          "en": "I have a reservation under Lee for three nights. Is breakfast included?",
+          "zh-CN": "我用李这个姓订了三晚。含早餐吗？",
+          "ja": "リーで三泊予約しています。朝食は含まれていますか？"
+        }
+      }
+    },
+    {
+      "number": 50,
+      "title": {
+        "en": "Drop off luggage",
+        "zh-CN": "寄存行李",
+        "ja": "荷物を預ける"
+      },
+      "phrase": "leave my bags",
+      "dialogue": [
+        {
+          "en": "Your room won't be ready until three.",
+          "zh-CN": "房间三点才能准备好。",
+          "ja": "お部屋の準備は三時に整います。"
+        },
+        {
+          "en": "Could I leave my bags here until then?",
+          "zh-CN": "那之前我能把行李放在这儿吗？",
+          "ja": "それまでここに荷物を預けられますか？"
+        },
+        {
+          "en": "Of course. How many bags do you have?",
+          "zh-CN": "当然，您有几件行李？",
+          "ja": "もちろんです。お荷物はいくつですか？"
+        },
+        {
+          "en": "One suitcase and a backpack.",
+          "zh-CN": "一个行李箱和一个双肩包。",
+          "ja": "スーツケース一つとリュック一つです。"
+        },
+        {
+          "en": "Here's a ticket for both bags.",
+          "zh-CN": "这张寄存票对应两件行李。",
+          "ja": "こちらが二点分の引換券です。"
+        },
+        {
+          "en": "Do I need to show it when I come back?",
+          "zh-CN": "回来时需要出示吗？",
+          "ja": "戻ったらこれを見せればいいですか？"
+        },
+        {
+          "en": "Yes, just hand it to anyone at the desk.",
+          "zh-CN": "对，交给前台任何一位同事就行。",
+          "ja": "はい、フロントの者に渡してください。"
+        },
+        {
+          "en": "Thanks. I'll be back around four.",
+          "zh-CN": "谢谢，我四点左右回来。",
+          "ja": "ありがとう。四時ごろ戻ります。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "Is there anything else before you check out?",
+          "zh-CN": "退房前还有其他需要吗？",
+          "ja": "チェックアウトの前にほかにご用はありますか？"
+        },
+        "cue": {
+          "en": "Your flight is late. Ask to leave two suitcases until six.",
+          "zh-CN": "航班很晚，想把两个箱子寄存到六点。",
+          "ja": "飛行機が遅い時間なので、スーツケース二つを六時まで預けたいと伝えましょう。"
+        },
+        "model": {
+          "en": "My flight is late tonight. Could I leave two suitcases here until six?",
+          "zh-CN": "我今晚的航班很晚。能把两个箱子寄存到六点吗？",
+          "ja": "今夜の便が遅いので、スーツケース二つを六時まで預けられますか？"
+        }
+      }
+    },
+    {
+      "number": 51,
+      "title": {
+        "en": "Something in the room is broken",
+        "zh-CN": "房间设施有问题",
+        "ja": "部屋の不具合を伝える"
+      },
+      "phrase": "doesn't seem to",
+      "dialogue": [
+        {
+          "en": "Front desk. How may I help you?",
+          "zh-CN": "这里是前台。有什么能帮您的？",
+          "ja": "フロントです。いかがなさいましたか？"
+        },
+        {
+          "en": "The air conditioner doesn't seem to work.",
+          "zh-CN": "空调好像坏了。",
+          "ja": "エアコンが動かないようです。"
+        },
+        {
+          "en": "I'm sorry about that. What's your room number?",
+          "zh-CN": "非常抱歉。您的房间号是多少？",
+          "ja": "申し訳ありません。お部屋番号をお願いします。"
+        },
+        {
+          "en": "Room three oh six. It's very warm in here.",
+          "zh-CN": "306房，屋里很热。",
+          "ja": "三〇六号室です。とても暑いです。"
+        },
+        {
+          "en": "We can send someone up in twenty minutes.",
+          "zh-CN": "二十分钟后可以派人上去。",
+          "ja": "二十分後に担当者が伺えます。"
+        },
+        {
+          "en": "Could we switch rooms if it can't be fixed?",
+          "zh-CN": "如果修不好能换房吗？",
+          "ja": "直らなければ部屋を替えてもらえますか？"
+        },
+        {
+          "en": "Yes, we have another room on the same floor.",
+          "zh-CN": "可以，同一层还有一间房。",
+          "ja": "はい、同じ階にもう一部屋あります。"
+        },
+        {
+          "en": "Thank you. We'll wait here for now.",
+          "zh-CN": "谢谢。我们先在这儿等。",
+          "ja": "ありがとう。ひとまずここで待っています。"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "What's wrong with the room?",
+          "zh-CN": "房间出了什么问题？",
+          "ja": "お部屋にどんな問題がありますか？"
+        },
+        "cue": {
+          "en": "Explain that the shower has no hot water and request another room.",
+          "zh-CN": "说明淋浴没有热水，请求换房。",
+          "ja": "シャワーのお湯が出ないことを伝え、別の部屋を頼みましょう。"
+        },
+        "model": {
+          "en": "There's no hot water in the shower. Could I move to another room?",
+          "zh-CN": "淋浴没有热水。能给我换个房间吗？",
+          "ja": "シャワーのお湯が出ません。部屋を替えてもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 52,
+      "title": {
+        "en": "Ask a local for advice",
+        "zh-CN": "请当地人推荐",
+        "ja": "地元の人にお勧めを聞く"
+      },
+      "phrase": "within walking distance",
+      "dialogue": [
+        {
+          "en": "Do you have any plans for the afternoon?",
+          "zh-CN": "您下午有什么打算？",
+          "ja": "午後の予定はありますか？"
+        },
+        {
+          "en": "I'd like to see the old town. Is it within walking distance?",
+          "zh-CN": "想去看看老城区。走路能到吗？",
+          "ja": "旧市街を見たいです。歩いて行けますか？"
+        },
+        {
+          "en": "Yes, it takes about twenty minutes.",
+          "zh-CN": "可以，大约二十分钟。",
+          "ja": "はい、二十分ほどです。"
+        },
+        {
+          "en": "What would you recommend seeing first?",
+          "zh-CN": "您建议先看什么？",
+          "ja": "最初はどこがお勧めですか？"
+        },
+        {
+          "en": "Start with the market. It closes at four.",
+          "zh-CN": "先去市场，四点关门。",
+          "ja": "市場からがいいですよ。四時に閉まります。"
+        },
+        {
+          "en": "Is there a good place for lunch nearby?",
+          "zh-CN": "附近有适合吃午饭的地方吗？",
+          "ja": "近くにランチのお勧めはありますか？"
+        },
+        {
+          "en": "Try the little cafe behind the clock tower.",
+          "zh-CN": "试试钟楼后面的那家小咖啡馆。",
+          "ja": "時計台の裏の小さなカフェがいいですよ。"
+        },
+        {
+          "en": "Could you point it out on this map?",
+          "zh-CN": "您能在这张地图上指给我看吗？",
+          "ja": "この地図で場所を教えてもらえますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "What would you like to do this morning?",
+          "zh-CN": "您今天上午想做些什么？",
+          "ja": "今朝は何をしたいですか？"
+        },
+        "cue": {
+          "en": "Ask for a quiet park you can walk to and find out how far it is.",
+          "zh-CN": "请推荐一个可以步行前往的安静公园，并问距离。",
+          "ja": "歩いて行ける静かな公園と、そこまでの距離を聞きましょう。"
+        },
+        "model": {
+          "en": "Is there a quiet park within walking distance? How far is it?",
+          "zh-CN": "附近有能走过去的安静公园吗？有多远？",
+          "ja": "歩いて行ける静かな公園はありますか？どのくらいの距離ですか？"
+        }
+      }
+    },
+    {
+      "number": 53,
+      "title": {
+        "en": "An unexpected charge",
+        "zh-CN": "核对酒店账单",
+        "ja": "ホテルの明細を確認する"
+      },
+      "phrase": "what this charge is for",
+      "dialogue": [
+        {
+          "en": "Here's your bill. How was your stay?",
+          "zh-CN": "这是账单。您住得怎么样？",
+          "ja": "こちらが明細です。滞在はいかがでしたか？"
+        },
+        {
+          "en": "It was lovely. Could you tell me what this charge is for?",
+          "zh-CN": "住得很好。能告诉我这笔费用是什么吗？",
+          "ja": "快適でした。この料金は何の分ですか？"
+        },
+        {
+          "en": "That's for parking on Saturday.",
+          "zh-CN": "那是周六的停车费。",
+          "ja": "土曜の駐車料金です。"
+        },
+        {
+          "en": "We came by train. We didn't have a car.",
+          "zh-CN": "我们坐火车来的，没有开车。",
+          "ja": "電車で来たので、車はありませんでした。"
+        },
+        {
+          "en": "Let me check the room number on the receipt.",
+          "zh-CN": "我核对一下收据上的房间号。",
+          "ja": "領収書の部屋番号を確認します。"
+        },
+        {
+          "en": "Thank you. We were in room two twelve.",
+          "zh-CN": "谢谢，我们住在212房。",
+          "ja": "ありがとう。二一二号室に泊まりました。"
+        },
+        {
+          "en": "I'm sorry, that was for a different room. I've taken it off.",
+          "zh-CN": "抱歉，那是另一间房的。已经扣掉了。",
+          "ja": "失礼しました。別の部屋の分でした。削除しました。"
+        },
+        {
+          "en": "Could I have a copy of the updated bill?",
+          "zh-CN": "能给我一份更新后的账单吗？",
+          "ja": "修正後の明細を一部いただけますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "This amount is for breakfast on Monday.",
+          "zh-CN": "这笔钱是周一的早餐费。",
+          "ja": "こちらは月曜の朝食代です。"
+        },
+        "cue": {
+          "en": "Explain that breakfast was included and ask them to check.",
+          "zh-CN": "说明房费已含早餐，请对方核实。",
+          "ja": "朝食込みの予約だったと伝え、確認をお願いしましょう。"
+        },
+        "model": {
+          "en": "My booking included breakfast. Could you check that for me?",
+          "zh-CN": "我订的房间含早餐。您能帮忙查一下吗？",
+          "ja": "朝食付きで予約しました。確認してもらえますか？"
+        }
+      }
+    },
+    {
+      "number": 54,
+      "title": {
+        "en": "A change of travel plans",
+        "zh-CN": "临时延长住宿",
+        "ja": "宿泊を延長する"
+      },
+      "phrase": "one more night",
+      "dialogue": [
+        {
+          "en": "Are you ready to check out?",
+          "zh-CN": "您准备退房了吗？",
+          "ja": "チェックアウトですか？"
+        },
+        {
+          "en": "My flight was canceled. Can I stay one more night?",
+          "zh-CN": "我的航班取消了。可以再住一晚吗？",
+          "ja": "飛行機が欠航になりました。もう一泊できますか？"
+        },
+        {
+          "en": "We have a room, but you'd have to move.",
+          "zh-CN": "还有一间房，不过您得换房。",
+          "ja": "空室はありますが、お部屋の移動が必要です。"
+        },
+        {
+          "en": "That's okay. Is the price the same?",
+          "zh-CN": "没关系。价格一样吗？",
+          "ja": "大丈夫です。料金は同じですか？"
+        },
+        {
+          "en": "It's ten dollars more, including breakfast.",
+          "zh-CN": "贵十美元，含早餐。",
+          "ja": "朝食込みで十ドル高くなります。"
+        },
+        {
+          "en": "I'll take it. When can I move in?",
+          "zh-CN": "那我要了。什么时候能搬过去？",
+          "ja": "お願いします。いつ移れますか？"
+        },
+        {
+          "en": "After two. We can hold your bags until then.",
+          "zh-CN": "两点以后。之前可以替您保管行李。",
+          "ja": "二時以降です。それまでお荷物をお預かりします。"
+        },
+        {
+          "en": "Thanks. Could you also book a taxi for tomorrow morning?",
+          "zh-CN": "谢谢。还能帮我预约明早的出租车吗？",
+          "ja": "ありがとう。明朝のタクシーも手配してもらえますか？"
+        }
+      ],
+      "task": {
+        "prompt": {
+          "en": "How can I help with your new travel plans?",
+          "zh-CN": "行程变了，有什么需要我帮忙的？",
+          "ja": "ご予定の変更について何をお手伝いしましょうか？"
+        },
+        "cue": {
+          "en": "Extend your stay by two nights and ask if you can keep the same room.",
+          "zh-CN": "希望多住两晚，并询问能否继续住原房间。",
+          "ja": "二泊延長し、同じ部屋に泊まれるか聞きましょう。"
+        },
+        "model": {
+          "en": "I'd like to stay two more nights. Can I keep the same room?",
+          "zh-CN": "我想再住两晚。可以不换房吗？",
+          "ja": "あと二泊したいです。同じ部屋で大丈夫ですか？"
+        }
+      }
+    }
+  ]
+}
