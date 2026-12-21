@@ -201,13 +201,13 @@ def make_plan(root, remove_ids=()):
             if "source" not in entry:
                 entry["source"] = {"kind": "original-typebook-prompt"}
             elif entry["source"].get("kind") == "frontend-builtin":
-                entry["source"] = {**entry["source"], "metadata_note": "Additive display and usage metadata authored in this resource repository; original prompt fields preserved."}
+                entry["source"] = {**entry["source"], "metadata_note": "TypeBook revised the localized teaching instructions here. Original identifiers and routing are preserved, with previous text hashes for upgrades."}
         files.append(entry)
     manifest.update(counts=summary, files=files, total_bytes=sum(p["bytes"] for p in files))
     # This descriptive revision is supplied only on an intentional catalog update.
     # Later book-only imports preserve it when their generated book data is unchanged.
     if outputs["catalogs/prompts.json"] != (root / "catalogs/prompts.json").read_bytes():
-        manifest["revision"] = "2026-11-15-scenario-dialogues"
+        manifest["revision"] = "2026-12-21-study-skills"
     finish_manifest(manifest, outputs)
     return outputs
 

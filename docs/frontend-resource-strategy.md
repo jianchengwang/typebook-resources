@@ -1,6 +1,8 @@
 # Frontend resource assessment
 
-Assessment date: November 2, 2026.
+This assessment dates from November 2, 2026. The December 21 default
+profile now includes Lafei and three study skills. References to the original
+Yuki fallback below describe the application at the time of the assessment.
 
 Publication decision: the user selected the public resource repository as the
 application's default official source. The bundling recommendation below is
@@ -24,7 +26,7 @@ profile's total, and are already part of the application today.
 
 | Approach | Benefits | Costs | Proposed role |
 | --- | --- | --- | --- |
-| Frontend static directory | Same-origin access, reproducible deployment, works without a content API | Updating content requires rebuilding or copying static files | Default texts, dictionaries, prompts and Yuki |
+| Frontend static directory | Same-origin access, reproducible deployment, works without a content API | Updating content requires rebuilding or copying static files | Default texts, dictionaries, prompts, study skills and Lafei |
 | Public GitHub resource repository | Separate history, configurable source, optional updates | Network availability, cross-origin delivery, changing branch contents | Optional models and resource updates |
 | Arbitrary HTTPS directory | Flexible storage and mirrors | Host must support direct file reads and browser CORS | Advanced user-selected source |
 | Existing Cloudflare objects | Already operational | Current object routes still use the business Worker | Retained existing source during migration |

@@ -1,0 +1,83 @@
+[
+  {
+    "schema_version": 1,
+    "id": "english-coach",
+    "revision": 1,
+    "command": "english",
+    "title_i18n": {
+      "en": "English coach",
+      "zh-CN": "英语精练",
+      "ja": "英語トレーニング"
+    },
+    "description_i18n": {
+      "en": "Turn a real situation or a short passage into vocabulary cards, a correction, a sentence breakdown or a quiz.",
+      "zh-CN": "用一个场景或一段英文做词汇卡、逐句纠错、拆句或小测。",
+      "ja": "場面や英文から単語カード、添削、文の分解、ミニテストを作ります。"
+    },
+    "count": 4,
+    "body": {
+      "path": "skills/english-coach/skill.json",
+      "sha256": "5db564bccc2d809da86a1309bcb5d297026a42e9ec63864bd784addae6773ebe",
+      "bytes": 2159
+    },
+    "guide": {
+      "path": "skills/english-coach/SKILL.md",
+      "sha256": "f97c3deaf32853f4d301df8a67fa7707b28100bfa4772755bf385fbd29c712a1",
+      "bytes": 1852
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "typing-coach",
+    "revision": 1,
+    "command": "typing",
+    "title_i18n": {
+      "en": "Typing studio",
+      "zh-CN": "打字训练",
+      "ja": "タイピング練習"
+    },
+    "description_i18n": {
+      "en": "Write levelled English passages, targeted drills and dialogues for typing practice.",
+      "zh-CN": "按难度和篇幅生成英文短文、难词专项或情景对话，直接跟打。",
+      "ja": "レベルと長さを選び、短文、苦手な単語の反復、会話でタイピングを練習します。"
+    },
+    "count": 3,
+    "body": {
+      "path": "skills/typing-coach/skill.json",
+      "sha256": "732c870b20fc58868f23d8cdef24ee28aa5d03f7915b589d63ff042d799e1401",
+      "bytes": 1840
+    },
+    "guide": {
+      "path": "skills/typing-coach/SKILL.md",
+      "sha256": "b86e4c0145c98dbfdf049f12183769126b3d5efc3f0cd71d4cbf545e245380c8",
+      "bytes": 1596
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "creative-studio",
+    "revision": 1,
+    "command": "create",
+    "title_i18n": {
+      "en": "Creative studio",
+      "zh-CN": "学习创作",
+      "ja": "クリエイティブ工房"
+    },
+    "description_i18n": {
+      "en": "Develop a topic into a paged storybook, a presentation, an editable whiteboard or a static HTML lesson.",
+      "zh-CN": "把主题做成分镜故事书、PPT、可编辑白板或 HTML 学习页。",
+      "ja": "テーマを絵本、スライド、編集できるホワイトボード、HTML 教材に仕上げます。"
+    },
+    "count": 4,
+    "body": {
+      "path": "skills/creative-studio/skill.json",
+      "sha256": "fdda326f775872b7b1ed52fcb5f2279fae083d36c4183a8472dfc923a7616a79",
+      "bytes": 2134
+    },
+    "guide": {
+      "path": "skills/creative-studio/SKILL.md",
+      "sha256": "b161e58fddbe13a5aed0550cfa929a1bef5913abf35db1689690a2a28724ac50",
+      "bytes": 1923
+    }
+  }
+]

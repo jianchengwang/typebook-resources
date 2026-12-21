@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "typing-coach",
+  "revision": 1,
+  "command": "typing",
+  "title_i18n": {
+    "en": "Typing studio",
+    "zh-CN": "打字训练",
+    "ja": "タイピング練習"
+  },
+  "description_i18n": {
+    "en": "Write levelled English passages, targeted drills and dialogues for typing practice.",
+    "zh-CN": "按难度和篇幅生成英文短文、难词专项或情景对话，直接跟打。",
+    "ja": "レベルと長さを選び、短文、苦手な単語の反復、会話でタイピングを練習します。"
+  },
+  "example_i18n": {
+    "en": "A busy morning at a bakery",
+    "zh-CN": "面包店忙碌的早晨",
+    "ja": "パン屋の忙しい朝"
+  },
+  "activities": [
+    {
+      "id": "passage",
+      "title_i18n": {
+        "en": "Short passage",
+        "zh-CN": "主题短文",
+        "ja": "テーマ別の短文"
+      },
+      "output": "typing",
+      "instruction": "Write a coherent passage with a beginning, a choice and a small ending.",
+      "sizes": [
+        60,
+        120,
+        240
+      ]
+    },
+    {
+      "id": "repeat",
+      "title_i18n": {
+        "en": "Focus drill",
+        "zh-CN": "难词专项",
+        "ja": "苦手な単語"
+      },
+      "output": "typing",
+      "instruction": "Build spaced repetitions of the supplied tricky words or patterns into a meaningful mini-story. If given only a topic, choose three useful terms.",
+      "sizes": [
+        50,
+        100,
+        180
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title_i18n": {
+        "en": "Dialogue",
+        "zh-CN": "情景对话",
+        "ja": "会話"
+      },
+      "output": "typing",
+      "instruction": "Write a natural two-person exchange with each turn on a new line and no speaker labels.",
+      "sizes": [
+        60,
+        100,
+        160
+      ]
+    }
+  ]
+}

@@ -1,17 +1,31 @@
 # Learning and typing prompts
 
-This catalog contains **21 prompts: 3 preserved built-ins and 18 task-specific
-prompts**. Every entry has English, Simplified Chinese, and Japanese display
-titles **and full prompt instructions**. Original English `name` and `prompt`
-fields remain the English fallbacks. The three built-ins are unchanged; the
-vocabulary-card body intentionally incorporates the former spelling-tile layout.
-Instruction language and practice language are separate: choosing Chinese or
-Japanese instructions still produces the English exercise, story, labels, or
-conversation specified by that task. Variable defaults and descriptive metadata
-remain in English.
+The catalog includes **21 prompts** across three built-in modes and 18 optional
+tasks. Every entry has a title, description and complete instructions in English,
+Simplified Chinese and Japanese. English remains the fallback. The language
+of the instructions is independent of the language being practised.
+
+## December 2026 teaching update
+
+The English companion can respond to a learner’s actual sentence with a natural
+recast. For example, a learner says “I go there yesterday.” The companion can
+respond with “Oh, you went there yesterday! What did you see?” A learner can
+also turn corrections off. English-only mode explains unfamiliar words through
+examples in English. Both conversation modes can use a supplied companion name.
+
+Vocabulary practice distinguishes spelling from word choice. The reading tasks
+ask for evidence and separate a source’s claims from the learner’s inferences.
+Writing practice waits for a revision before offering a model answer. In a
+role-play, an earlier choice changes the next turn. The storybook manuscript
+provides exact bilingual captions for the single-page image template.
+
+The host can supply its own interactive format when a learner starts a
+[study skill](../catalogs/skills.json). The prompts carry no app-specific response
+schema. The copy-typing mode outputs only the passage, and the five image
+templates go directly to an image generator.
 
 The three existing modes already cover ordinary English conversation,
-English-only conversation, and general level-targeted typing passages. Four new
+English-only conversation, and general level-targeted typing passages. Four
 scenario templates complement the configurable Everyday Role-play with specific
 roles, goals and situations for learners who prefer a ready-made starting point.
 Across the catalog, categories total **15 English learning, 1 typing practice,
@@ -94,8 +108,9 @@ learning actions and compatibility contracts in the remaining nearby choices:
 | `builtin-english-companion` | Natural English conversation with optional gentle correction. |
 | `builtin-english-only` | Concise conversation entirely in English. |
 
-Their original `id`, `name`, `source_type`, `display_type`, `prompt`, and
-`legacy_id` values are unchanged. No new record is assigned a legacy numeric ID.
+The original identities, names, routing and negative legacy IDs are unchanged.
+All three instruction bodies have been revised. Existing imports can be
+identified by the previous text hashes described below.
 
 ### English learning tasks (13)
 
@@ -106,7 +121,7 @@ Their original `id`, `name`, `source_type`, `display_type`, `prompt`, and
 | `learn-directions-dialogue` | A suggested destination. | Ask a fictional local for a route, clarify a landmark or turn, and check walking time. |
 | `learn-hotel-dialogue` | A fictional stay. | Check in, make a room or arrival request, and ask about breakfast or checkout. |
 | `learn-interview-dialogue` | A fictional job role. | Introduce yourself, describe a skill, and ask the interviewer a question. |
-| `learn-vocabulary-recall` | Three to eight target words. | Meaning-to-word retrieval, a sentence attempt, hints, and later retries of missed words. |
+| `learn-vocabulary-recall` | One to eight target words. | Meaning-to-word retrieval, a sentence attempt, hints, and later retries of missed words. |
 | `learn-collocation-lab` | One word or phrase. | Natural word partners and contextual gap fills, followed by a short learner-written story. |
 | `learn-grammar-repair` | One grammar point. | One explicitly labeled erroneous sentence at a time, a corrected retry, and a rule recap. Not copy-typing material. |
 | `learn-reading-check` | A topic and target level. | A short passage followed by separate detail, inference, and explanation questions without answer spoilers. |
@@ -258,45 +273,24 @@ the localized maps and template metadata during that later import.
 
 ### Application import and updates
 
-The TypeBook importer preserves prompt titles, instruction translations, output
-kind and variables. It renders image template defaults, substitutes the learner's
-subject, and sends the English instruction directly to the configured image model.
-For the four official scenario conversations, the current chat flow replaces
-declared placeholders with their defaults in one literal pass. Learners can ask
-to change those choices in conversation; there is no separate variable editor.
-Other ordinary text templates do not all substitute their placeholders. The app
-installs the selected prompt as a system instruction rather than using the
-catalog's `prompt_role`, and adds conversation, speech and native-language
-instructions, so its configured native language can affect explanations. The
-app sends at most the most recent 12 chat messages and can trim more, so long
-conversations may lose earlier details.
+For each prompt, keep the title, localized instructions, output kind and
+variables. Substitute the defaults in one literal pass and apply any learner
+overrides. Image requests use the English image template with the subject
+provided by the learner. Match the conversation language and help language to
+the selected task. Keep only context that is available to the model.
 
-After a resource revision is published, existing users can open **Import resources**
-from the header, load the default source, choose **Prompts**, select the new
-scenarios, and import them. The default import source follows `main` when available;
-the app may fall back to its pinned older revision, which will not contain these
-new records until its pin is updated. A published immutable manifest URL can be
-entered instead. Select an imported prompt in the companion's prompt settings and
-send a first message to begin. Import does not select it automatically.
+Each revision appends one entry to `previous_prompt_versions`. That entry records
+the SHA-256 of the exact unrendered UTF-8 English body in `prompt_sha256` and
+the corresponding hashes for `en`, `zh-CN` and `ja` in `prompt_i18n_sha256`. For
+an automatic upgrade, match the official ID, English body and all stored
+translations to a single recorded version. Keep custom edits and the learner’s
+model and display preferences intact. Never infer a match from the title alone.
 
-To set other text-template variables deterministically, render a localized
-template with the command below and paste the result into a new custom prompt.
-Editing an imported prompt's text also works, but turns the edited body into custom
-text for all languages. Existing imports can be re-imported from the official source: a
-previous unedited prompt is upgraded when its English and stored translated
-bodies match a recorded `previous_prompt_versions` hash; edited content remains
-personal. Model and display settings are retained. The four scenario IDs are new,
-so existing users must import them; re-importing the older general role-play does
-not add them automatically.
+The new revision is available through the official source after publication.
+A pinned older commit continues to serve its previous contents until the
+application changes its pin. The rendering command below also works offline.
 
-Further integration could render defaults for other ordinary text templates,
-provide a way to set their values, and reconcile message-role, conversation
-wrapper and feedback-language behavior with the template contract. Such a change
-should test import, locale selection, overrides, multi-turn prompts and bounded
-conversation history in the application repository.
-
-A consumer integration can keep its current English flow, then add locale
-selection in this order:
+### Selecting and rendering a prompt
 
 1. Display `title_i18n[locale]` with `name` fallback and `description_i18n[locale]`
    with `description` fallback when browsing. Optionally group entries using
@@ -455,8 +449,8 @@ present, unknown or duplicate IDs, built-in removals, and unrelated removed file
 A successful retirement updates the catalog, profile, manifest, and counts
 without erasing history or touching unrelated resources.
 
-Tests cover preserved built-in fields, localized titles and bodies,
-all 16 pre-grouping records and their unchanged fields, localized descriptions,
+Tests cover stable identifiers, metadata and previous localized body hashes for
+all 21 records, task examples, localized descriptions,
 the six selection groups and core/optional recommendations,
 source/catalog consistency, image/text routing metadata, placeholder parity across
 languages, localized rendering and fallback, scenario controls and goals, story task contracts, vocabulary-card

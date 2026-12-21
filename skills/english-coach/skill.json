@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "english-coach",
+  "revision": 1,
+  "command": "english",
+  "title_i18n": {
+    "en": "English coach",
+    "zh-CN": "英语精练",
+    "ja": "英語トレーニング"
+  },
+  "description_i18n": {
+    "en": "Turn a real situation or a short passage into vocabulary cards, a correction, a sentence breakdown or a quiz.",
+    "zh-CN": "用一个场景或一段英文做词汇卡、逐句纠错、拆句或小测。",
+    "ja": "場面や英文から単語カード、添削、文の分解、ミニテストを作ります。"
+  },
+  "example_i18n": {
+    "en": "Checking in at a hotel after a long flight",
+    "zh-CN": "长途飞行后在酒店办理入住",
+    "ja": "長いフライトの後、ホテルでチェックインする"
+  },
+  "activities": [
+    {
+      "id": "words",
+      "title_i18n": {
+        "en": "Vocabulary cards",
+        "zh-CN": "词汇卡",
+        "ja": "単語カード"
+      },
+      "output": "flashcards",
+      "instruction": "Choose practical expressions. Make one self-check card for each, with a short meaning and a natural English example.",
+      "sizes": [
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "revise",
+      "title_i18n": {
+        "en": "Sentence correction",
+        "zh-CN": "逐句纠错",
+        "ja": "英文添削"
+      },
+      "output": "correction",
+      "instruction": "Correct the supplied English. Use one card per useful edit, up to four. If there is no sentence, ask the learner for one in plain prose."
+    },
+    {
+      "id": "parse",
+      "title_i18n": {
+        "en": "Sentence breakdown",
+        "zh-CN": "句子拆解",
+        "ja": "文を分解"
+      },
+      "output": "sentence",
+      "instruction": "Break down one sentence into meaningful chunks in source order."
+    },
+    {
+      "id": "test",
+      "title_i18n": {
+        "en": "Quick quiz",
+        "zh-CN": "互动小测",
+        "ja": "ミニテスト"
+      },
+      "output": "practice",
+      "instruction": "Mix choice, gap-fill and word order, with hints and specific explanations.",
+      "sizes": [
+        3,
+        4,
+        6
+      ]
+    }
+  ]
+}

@@ -14,43 +14,34 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import rebuild_prompts as prompts
 import import_hf_readers as readers
 
-LEGACY_FIELDS = {'id', 'name', 'source_type', 'display_type', 'prompt', 'legacy_id'}
-LEGACY_DIGESTS = {'builtin-english-companion': 'fecc3ec6ef6b5c6b7a0cd0c5cf5449c756a09dfd596c77b341caf636720455a8', 'builtin-english-only': '090cd14e2441f79b632257f6df664994c508a8a9d3f995a6b8be4df9b304b0f6', 'builtin-typing-article': 'fd0865b94cc14fb29ac659174d2133f4cd4ef21c8b9eaf8a79a2c675bf48098d'}
+LEGACY_IDS = {'builtin-english-companion': -2, 'builtin-english-only': -3, 'builtin-typing-article': -1}
 
-
-# Baseline fields for unchanged records from the earlier catalog. Revised image
-# prompts and the storybook have explicit behavioral contract checks below.
-PRIOR_FIELDS = {'category',
- 'cefr_levels',
- 'description',
- 'display_type',
- 'id',
- 'legacy_id',
- 'name',
- 'output_type',
- 'prompt',
- 'prompt_role',
- 'source_type',
- 'tags',
- 'title_i18n',
- 'variables'}
-PRIOR_DIGESTS = {
- 'builtin-english-companion': '7461e5659ee1aee95dfb8daefe33354d5c0a1e270fff634a4a9509013b861479',
- 'builtin-english-only': 'b4753fd0df9aba9eb87ce952d9fd83cd0060ddd969ceb911150e2b55c97777b3',
- 'builtin-typing-article': '5f5d918c70ffb5dc6f5923391f4c6d2fb6dcee4f8c0fceb4c34d13f107e56397',
- 'learn-collocation-lab': '8d081e620e998019ca0cc088a0f82f65cc60b51d85c038ac838f65e509ae6793',
- 'learn-email-practice': 'c887061ff4f08264c35c7a360153044edebc1dc3a1a5c086ddb712833f71e027',
- 'learn-everyday-roleplay': 'e7ca57a2f03729ba0e019c14bfb8af31f5506a4cdcbd28e698d839b5a003de3e',
- 'learn-grammar-repair': '6a65a871de5ff0f1bb8b11b6a0c28ca42d0f617f4938eddc51c70bb1d505fe8f',
- 'learn-reading-check': '4cb3fef30f935aa67b2baf38455618b6fc82cb897e7d6a8169a70434abc57cad',
- 'learn-summary-paraphrase': '157527b0d6b4f2a49a1a08ca49ac39ac0f20f8fd1d619fb7b4ef06c69e40dab2',
- 'learn-vocabulary-recall': '99c386c735e82f3f489aec94301a5c3c661a940a0e23d6345e25e0e999400e77'}
-
-
-# Unchanged task bodies remain pinned; bilingual tasks have explicit tests.
-REVISED_PROMPTS = {'image-preposition-cards', 'image-scene-vocabulary', 'image-story-sequence',
-                   'image-vocabulary-card', 'learn-childrens-storybook'}
-NEW_PROMPTS = {'image-storybook-page'}
+# For each prompt in 195db3e, preserve every non-body field, including routing,
+# variables and all earlier revisions. Replace its old bodies with their exact
+# UTF-8 hashes, in the form expected by the app for upgrades of unedited text.
+MIGRATION_BASELINE = {
+    'builtin-english-companion': 'f16d269d33b3a2521741a6d3509ae9fc72a358a3fb8884babbd627aac398f0c9',
+    'builtin-english-only': 'f99b854fad2a05687e76c8ac594c2f78f5c1f712872c73a61e925cc17a6ff9ef',
+    'builtin-typing-article': '30b68f84400a4c0b05e2b8c287986fcf2fde2396c4ae812dbd4cb1b5eaa8a3b7',
+    'image-preposition-cards': '14c80dde5c69fc403585598fb9c41b1beeaa15e5ddfa1a1e7778c160daa0d5d7',
+    'image-scene-vocabulary': '728f1157a41b7cc15bd6ed1e4cee32c1af0ae180f2bf22688be3ac102b7bfba8',
+    'image-story-sequence': 'c1e868798a8b389698d56ba8c404fd7b6b41752165228b552e8ac84cbc4ab633',
+    'image-storybook-page': '5137673996eb7bb0d08a8943b36e15ea0f8580c4ef320f6bb6993f759803d6ed',
+    'image-vocabulary-card': 'd6d36e339fe7bb7ac62fa3c464efd0edad3557458063df6356b42c77b1f2a3d0',
+    'learn-cafe-dialogue': 'be879d59c66b0da2bbc10790f7184afb1802133afba41d572b96467ec50d89de',
+    'learn-childrens-storybook': '6ec485e9aff126d33b7ae0afcd3425871ac583a6bb0ba626454f20fec52f874d',
+    'learn-choose-your-story': '4e03214b43652e1adc938968f9a24a93f6877d5fb7a62d8e7f8e1d356d47ab4f',
+    'learn-collocation-lab': 'f1257924321cb6fbccc9f39db319a9aee1819472a7c7f7ce8cf5afcd3881d6ba',
+    'learn-directions-dialogue': 'f800524188b53fe02394e511bb7d29a93081a32843fba54beb310b74bd54e754',
+    'learn-email-practice': '45bd2cb4ef7f1b53dbe481cbf04e0ab853de2b55334a2cf990742358218dbee9',
+    'learn-everyday-roleplay': '15bb0176c912a73dadaf7fa0495201d64694a4466a2c99d32fae42abdb7cf86c',
+    'learn-grammar-repair': '45b056d22c8bc2eb6e3fbd502e2fa270ed850a9f64d74b73c2cec0eb7c354627',
+    'learn-hotel-dialogue': '0c03ef2a803670f526fa5ee38f9ba6bdd16ce40d83bb4ab1489fe22ae0206974',
+    'learn-interview-dialogue': 'e4acda895f1eea982fa659a5efe0a6ca7b9d76d2c2617caa91c49721c74fe284',
+    'learn-reading-check': '0fe1819d2d21a632c16aa26f5392a6556f31b3d8c1dbcb2d718db3edbbde5f5f',
+    'learn-summary-paraphrase': 'ac78c35ac91785590638460d8baa9f27ea949b4d54df344c414bad47f41058b0',
+    'learn-vocabulary-recall': '95c9356bfe63e38c15d73913528b54f6f496be0ce8bbb8191ed5094df2a0c3f7',
+}
 SCENARIO_PROMPTS = {
     'learn-cafe-dialogue': ('order', 'a latte', 'A2'),
     'learn-directions-dialogue': ('destination', 'the train station', 'A2'),
@@ -58,18 +49,6 @@ SCENARIO_PROMPTS = {
     'learn-interview-dialogue': ('job_role', 'a customer service assistant', 'B1'),
 }
 SELECTION_FIELDS = {'description_i18n', 'selection_group', 'selection_group_i18n', 'selection_tier'}
-SELECTION_BASELINE_DIGESTS = {
- 'builtin-english-companion': 'cc777972a104c943aa2a4fbdaaaa7756f14c47e422cc909c8578b3cb00f1d442',
- 'builtin-english-only': '0630c81292eae482236d9978a77e6cb85e6c05200db3376fe612d62bc2f41eab',
- 'builtin-typing-article': 'e77b6c0672a15ac896265efb1337e65cfc78619edc3de7de52326f3fcaae63bd',
- 'learn-choose-your-story': 'd9cb440e6c638992bb7408e5eab38f031454de86a15946b062f07cc0d33feefa',
- 'learn-collocation-lab': '76b89d6d6514158fa2daf2397d5d0820c5624b43e15cafebced82a42bff7ffe0',
- 'learn-email-practice': 'cf3db96500d84c93aed6f96c91f4e564fb2961a75e5435b49dd515b3d371c58e',
- 'learn-everyday-roleplay': 'bf3e88ff35a5acf649692f11082a508424951e87b6424ba5a1f08b282c84b05a',
- 'learn-grammar-repair': 'f59d0a470f5cc92a876c5ca75be60c27a883fa0fd728873f9863cb0ea78bc168',
- 'learn-reading-check': 'd9a678ff0c5275a2b03fc616fe123d62905ed8c3a742ad926651e1cb5532c63b',
- 'learn-summary-paraphrase': 'c593418f61f1460d7578e62664b82dabb05f712534c8e92a480feb222548f555',
- 'learn-vocabulary-recall': '0b3334cb28bf42072349a41f2e1387aa4fde9fc459a67cb0170511322059ad34'}
 
 
 class PromptTests(unittest.TestCase):
@@ -108,16 +87,18 @@ class PromptTests(unittest.TestCase):
             self.assertNotEqual(p['name'], p['title_i18n']['zh-CN'])
             self.assertNotEqual(p['name'], p['title_i18n']['ja'])
 
-    def test_unmodified_prompt_fields_remain_unchanged(self):
-        self.assertEqual({p['id'] for p in self.sources},
-                         set(SELECTION_BASELINE_DIGESTS) | REVISED_PROMPTS | NEW_PROMPTS | set(SCENARIO_PROMPTS))
+    def test_migration_keeps_all_metadata_and_previous_localized_bodies(self):
+        self.assertEqual({p['id'] for p in self.sources}, set(MIGRATION_BASELINE))
         for p in self.sources:
-            if p['id'] not in SELECTION_BASELINE_DIGESTS:
-                continue
             with self.subTest(pid=p['id']):
-                original = {key: value for key, value in p.items() if key not in SELECTION_FIELDS}
-                digest = hashlib.sha256(json.dumps(original, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
-                self.assertEqual(digest, SELECTION_BASELINE_DIGESTS[p['id']])
+                preserved = {k: v for k, v in p.items() if k not in {'prompt', 'prompt_i18n'}}
+                digest = hashlib.sha256(json.dumps(preserved, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+                self.assertEqual(digest, MIGRATION_BASELINE[p['id']])
+                for locale, body in p['prompt_i18n'].items():
+                    old = {v['prompt_i18n_sha256'][locale] for v in p['previous_prompt_versions']}
+                    self.assertNotIn(hashlib.sha256(body.encode()).hexdigest(), old)
+                    self.assertNotIn('typebook-ui', body)
+                    self.assertNotIn('typebook-artifact', body)
 
     def test_six_selection_groups_keep_every_independent_task(self):
         expected = {
@@ -131,7 +112,7 @@ class PromptTests(unittest.TestCase):
         self.assertEqual(set(expected), set(prompts.SELECTION_GROUPS))
         for group, ids in expected.items():
             self.assertEqual({p['id'] for p in self.sources if p['selection_group'] == group}, ids)
-        self.assertEqual({p['id'] for p in self.sources if p['selection_tier'] == 'core'}, set(LEGACY_DIGESTS))
+        self.assertEqual({p['id'] for p in self.sources if p['selection_tier'] == 'core'}, set(LEGACY_IDS))
         self.assertEqual(sum(p['selection_tier'] == 'optional' for p in self.sources), 18)
         for p in self.sources:
             self.assertEqual(set(p['description_i18n']), prompts.LOCALES)
@@ -270,7 +251,7 @@ class PromptTests(unittest.TestCase):
         self.assertNotIn('apple', card['variables'][1]['default'])
 
     def test_previous_version_hashes_are_validated(self):
-        self.assertEqual({p['id'] for p in self.sources if p.get('previous_prompt_versions')}, REVISED_PROMPTS)
+        self.assertTrue(all(p.get('previous_prompt_versions') for p in self.sources))
         bad = copy.deepcopy(self.prompt)
         bad['previous_prompt_versions'][0]['prompt_i18n_sha256']['zh-CN'] = 'invalid'
         with self.assertRaisesRegex(ValueError, 'Invalid previous prompt locale hashes'):
@@ -342,26 +323,60 @@ class PromptTests(unittest.TestCase):
             self.assertEqual(p['output_type'], 'text')
             self.assertNotIn('{{', prompts.render_prompt(p))
 
-    def test_legacy_values_unchanged(self):
+    def test_builtins_keep_identity_and_routing(self):
+        self.assertEqual({p['id']: p['legacy_id'] for p in self.sources if 'legacy_id' in p}, LEGACY_IDS)
         for p in self.sources:
-            if p['id'] in LEGACY_DIGESTS:
-                original = {key: p[key] for key in LEGACY_FIELDS}
-                digest = hashlib.sha256(json.dumps(original, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
-                self.assertEqual(digest, LEGACY_DIGESTS[p['id']])
-        self.assertEqual(len(LEGACY_DIGESTS), 3)
+            if p['id'] in LEGACY_IDS:
+                self.assertEqual((p['prompt_role'], p['variables']), ('system', []))
+                for body in p['prompt_i18n'].values():
+                    self.assertNotIn('Yuki', body)
+                    self.assertNotIn('Lafei', body)
 
-    def test_retained_pre_localization_fields_unchanged(self):
+    def test_learning_prompts_include_concrete_support_in_all_languages(self):
+        anchors = {
+            'builtin-english-companion': 'you went there yesterday',
+            'builtin-english-only': 'We postponed it',
+            'builtin-typing-article': '180',
+            'learn-cafe-dialogue': 'What can I get for you?',
+            'learn-directions-dialogue': 'can I help you?',
+            'learn-hotel-dialogue': 'Are you checking in?',
+            'learn-interview-dialogue': 'What drew you to this role?',
+            'learn-grammar-repair': ('time period', '时间段', '期間'),
+            'learn-reading-check': ('inference', '推断', '推論'),
+            'learn-summary-paraphrase': 'may help',
+            'learn-email-practice': ('subject line', '邮件主题', '件名'),
+            'learn-vocabulary-recall': ('spelling', '拼写', 'つづり'),
+            'learn-collocation-lab': ('reversing', 'reverse a decision', 'reverse a decision'),
+            'learn-everyday-roleplay': ('last bus', '末班公交', '最終バス'),
+        }
         by_id = {p['id']: p for p in self.sources}
-        self.assertEqual(len(PRIOR_DIGESTS), 10)
-        self.assertTrue(set(PRIOR_DIGESTS) <= set(by_id))
-        for pid, expected in PRIOR_DIGESTS.items():
-            with self.subTest(pid=pid):
-                original = {key: value for key, value in by_id[pid].items() if key in PRIOR_FIELDS}
-                digest = hashlib.sha256(json.dumps(original, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
-                self.assertEqual(digest, expected)
+        for pid, examples in anchors.items():
+            for i, locale in enumerate(('en', 'zh-CN', 'ja')):
+                with self.subTest(pid=pid, locale=locale):
+                    text = by_id[pid]['prompt_i18n'][locale]
+                    self.assertIn(examples if isinstance(examples, str) else examples[i], text)
 
-    def test_new_ids_do_not_invent_legacy_ids(self):
-        self.assertEqual({p['id'] for p in self.sources if 'legacy_id' in p}, set(LEGACY_DIGESTS))
+    def test_english_only_remains_monolingual_without_forced_questions(self):
+        prompt = next(p for p in self.sources if p['id'] == 'builtin-english-only')
+        expectations = {
+            'en': ['Do not switch languages', 'bilingual translations', 'emoji', 'CJK', 'at most one', 'Never force'],
+            'zh-CN': ['不切换语言', '不做双语', '表情符号', '中日韩', '最多一个', '无需每次'],
+            'ja': ['言語を変え', '対訳', '絵文字', '中国語・日本語・韓国語', '一つまで', '無理に質問'],
+        }
+        for locale, phrases in expectations.items():
+            for phrase in phrases:
+                self.assertIn(phrase, prompt['prompt_i18n'][locale])
+
+    def test_typing_text_and_image_handoff_are_separate(self):
+        by_id = {p['id']: p for p in self.sources}
+        typing = by_id['builtin-typing-article']['prompt']
+        for phrase in ('B1', '180 words', 'only the passage as plain text', 'keyboard punctuation', 'Omit titles'):
+            self.assertIn(phrase, typing)
+        self.assertIn('reproduce them verbatim', by_id['image-storybook-page']['prompt'])
+        for body in by_id['image-preposition-cards']['prompt_i18n'].values():
+            pairs = ['in / 在里面', 'on / 在上面', 'under / 在下面', 'next to / 在旁边',
+                     'behind / 在后面', 'in front of / 在前面']
+            self.assertIn('\n'.join(pairs), body)
 
     def test_defaults_render_every_prompt(self):
         for p in self.sources:

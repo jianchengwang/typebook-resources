@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "creative-studio",
+  "revision": 1,
+  "command": "create",
+  "title_i18n": {
+    "en": "Creative studio",
+    "zh-CN": "学习创作",
+    "ja": "クリエイティブ工房"
+  },
+  "description_i18n": {
+    "en": "Develop a topic into a paged storybook, a presentation, an editable whiteboard or a static HTML lesson.",
+    "zh-CN": "把主题做成分镜故事书、PPT、可编辑白板或 HTML 学习页。",
+    "ja": "テーマを絵本、スライド、編集できるホワイトボード、HTML 教材に仕上げます。"
+  },
+  "example_i18n": {
+    "en": "How a single raindrop travels through a city",
+    "zh-CN": "一滴雨在城市里的旅行",
+    "ja": "街を旅する一粒の雨"
+  },
+  "activities": [
+    {
+      "id": "book",
+      "title_i18n": {
+        "en": "Storybook",
+        "zh-CN": "故事书",
+        "ja": "絵本"
+      },
+      "output": "storybook",
+      "instruction": "Give every page one scene and a consistent illustration prompt. Include a Chinese translation for each page when requested.",
+      "sizes": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "deck",
+      "title_i18n": {
+        "en": "Slides",
+        "zh-CN": "演示文稿",
+        "ja": "スライド"
+      },
+      "output": "slides",
+      "instruction": "Build a clear teaching presentation with concise slide text and useful presenter notes.",
+      "sizes": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "id": "diagram",
+      "title_i18n": {
+        "en": "Whiteboard",
+        "zh-CN": "教学图解",
+        "ja": "ホワイトボード"
+      },
+      "output": "whiteboard",
+      "instruction": "Lay out an editable concept diagram with examples and relationships. Keep generous spacing."
+    },
+    {
+      "id": "page",
+      "title_i18n": {
+        "en": "HTML lesson",
+        "zh-CN": "HTML 学习页",
+        "ja": "HTML 教材"
+      },
+      "output": "html",
+      "instruction": "Create a complete offline mini-lesson in a single HTML document. Include a worked example and a self-check with details and summary."
+    }
+  ]
+}

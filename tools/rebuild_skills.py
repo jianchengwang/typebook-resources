@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""Check declarative study skills and refresh their verified v2 catalog."""
+import argparse
+import json
+import re
+from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
+                               resource_files, safe_path, transaction_directory)
+from manifest_io import finish_manifest, load_manifest
+
+CATALOG = 'catalogs/skills.json'
+SUPPORT = {'tools/rebuild_skills.py', 'tests/test_skills.py', 'tools/verify.py', 'README.md'}
+SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
+OUTPUTS = {'flashcards': 10, 'correction': 0, 'sentence': 0, 'practice': 6,
+           'typing': 1000, 'storybook': 20, 'slides': 40, 'whiteboard': 0, 'html': 0}
+HEAD = {'schema_version', 'id', 'command', 'revision', 'title_i18n', 'description_i18n'}
+RESERVED = {'story', 'type', 'board', 'ppt', 'html', 'open', 'voice', 'file', 'image', 'read',
+            'draw', 'quiz', 'grammar', 'passage', 'correct', 'tale', 'include', 'skills'}
+
+
+def line(value, limit):
+    return isinstance(value, str) and 0 < len(value) <= limit and value.isprintable() and value == value.strip()
+
+
+def label(value, limit):
+    require(isinstance(value, dict) and set(value) == {'en', 'zh-CN', 'ja'}
+            and all(line(text, limit) for text in value.values()), 'Invalid skill translation')
+
+
+def validate(spec, guide, slug):
+    require(isinstance(spec, dict) and set(spec) == HEAD | {'activities', 'example_i18n'}, 'Unknown skill field')
+    require(type(spec['schema_version']) is int and spec['schema_version'] == 1
+            and type(spec['revision']) is int and 1 <= spec['revision'] <= 999999,
+            'Invalid skill version')
+    require(spec['id'] == slug and SLUG.fullmatch(slug) and len(slug) <= 64, 'Invalid skill name')
+    require(line(spec['command'], 24) and SLUG.fullmatch(spec['command'])
+            and spec['command'] not in RESERVED, 'Invalid skill command')
+    label(spec['title_i18n'], 60)
+    label(spec['example_i18n'], 180)
+    label(spec['description_i18n'], 240)
+    header = f"---\nname: {slug}\ndescription: {spec['description_i18n']['en']}\n---\n"
+    require(guide.startswith(header) and guide[len(header):].strip() and len(guide.encode()) <= 16384
+            and '\0' not in guide, 'Missing or invalid SKILL.md')
+    items = spec['activities']
+    require(isinstance(items, list) and 1 <= len(items) <= 8, 'Invalid skill activity count')
+    ids = set()
+    for activity in items:
+        require(isinstance(activity, dict) and isinstance(activity.get('output'), str)
+                and activity['output'] in OUTPUTS, 'Unknown activity output')
+        limit = OUTPUTS[activity['output']]
+        fields = {'id', 'title_i18n', 'output', 'instruction'} | ({'sizes'} if limit else set())
+        require(set(activity) == fields and line(activity['id'], 32) and SLUG.fullmatch(activity['id'])
+                and activity['id'] not in ids, 'Invalid activity')
+        ids.add(activity['id'])
+        label(activity['title_i18n'], 60)
+        require(line(activity['instruction'], 600), 'Invalid activity instructions')
+        if limit:
+            choices = activity['sizes']
+            require(isinstance(choices, list) and 1 <= len(choices) <= 5
+                    and all(type(n) is int and 1 <= n <= limit for n in choices)
+                    and choices == sorted(set(choices)), 'Invalid activity sizes')
+
+
+def build_catalog(root):
+    rows = []
+    base = root / 'skills'
+    require(not base.is_symlink(), 'Invalid skills directory')
+    for folder in sorted(base.iterdir()):
+        require(folder.is_dir() and not folder.is_symlink() and SLUG.fullmatch(folder.name), 'Invalid skill directory')
+        require({p.name for p in folder.iterdir()} == {'skill.json', 'SKILL.md'}, 'Unexpected package contents')
+        def payload(name):
+            path = folder / name
+            require(path.is_file() and not path.is_symlink() and path.stat().st_size <= 16384, 'Invalid skill file')
+            return path.read_bytes()
+        body, guide = payload('skill.json'), payload('SKILL.md')
+        spec = json.loads(body)
+        validate(spec, guide.decode(), folder.name)
+        prefix = 'skills/' + folder.name + '/'
+        rows.append({**{k: v for k, v in spec.items() if k in HEAD},
+                     'count': len(spec['activities']), 'body': body_ref(prefix + 'skill.json', body),
+                     'guide': body_ref(prefix + 'SKILL.md', guide)})
+    require(rows and len(set(r['command'] for r in rows)) == len(rows), 'Empty catalog or duplicate command')
+    return sorted(rows, key=lambda r: (['english', 'typing', 'create'].index(r['command'])
+                                      if r['command'] in ('english', 'typing', 'create') else 3, r['id']))
+
+
+def make_plan(root):
+    rows = build_catalog(root)
+    manifest = load_manifest(root)
+    recorded = {item['path']: item for item in manifest['files']}
+    payloads = {row[key]['path'] for row in rows for key in ('body', 'guide')}
+    outputs = {CATALOG: json_bytes(rows)}
+    summary = json.loads((root / 'catalogs/summary.json').read_text())
+    summary['skills'] = len(rows)
+    outputs['catalogs/summary.json'] = json_bytes(summary)
+    profile = json.loads((root / 'profiles/default.json').read_text())
+    profile['skills'] = [row['id'] for row in rows]
+    profile['files'] = sorted(set(profile['files']) | payloads | {CATALOG})
+    profile['payload_bytes'] = sum(len(outputs[p]) if p in outputs else safe_path(root, p).stat().st_size
+                                   for p in profile['files'])
+    outputs['profiles/default.json'] = json_bytes(profile)
+    actual = {p.relative_to(root).as_posix() for p in resource_files(root)}
+    require(not set(recorded) - actual, 'Missing recorded files')
+    require(not actual - set(recorded) - set(outputs) - SUPPORT - payloads, 'Unexpected resource files')
+    for path in sorted(set(outputs) | payloads | SUPPORT):
+        file = safe_path(root, path)
+        require(not file.is_symlink(), 'Symlinked file')
+        entry = recorded.setdefault(path, {})
+        entry.update(body_ref(path, outputs[path] if path in outputs else file.read_bytes()))
+        entry.setdefault('content_type', {'.json': 'application/json', '.py': 'text/x-python', '.md': 'text/markdown'}[file.suffix])
+        if path in payloads:
+            entry.update(category='skill', source={'kind': 'original-typebook-skill'})
+        entry.setdefault('category', 'catalog' if path == CATALOG else 'tooling')
+    if not (root / CATALOG).exists() or (root / CATALOG).read_bytes() != outputs[CATALOG]:
+        manifest['revision'] = '2026-12-21-study-skills'
+    manifest['catalogs']['skills'] = {'path': CATALOG}
+    manifest.update(counts=summary, files=list(recorded.values()))
+    finish_manifest(manifest, outputs)
+    return outputs
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--write', action='store_true')
+    modes.add_argument('--check', action='store_true')
+    args = parser.parse_args()
+    require(not transaction_directory(ROOT).exists(), 'Resolve the unfinished resource transaction first')
+    plan = make_plan(ROOT)
+    changed = [path for path, data in plan.items() if not (ROOT / path).exists() or (ROOT / path).read_bytes() != data]
+    if args.check:
+        require(not changed, 'Rebuild differs: ' + str(changed))
+    if args.write:
+        apply_plan(ROOT, plan, changed)
+    print(json.dumps({'changed_files': changed}))

@@ -5,6 +5,7 @@ import json
 import pathlib
 import sys
 from manifest_io import load_manifest
+from rebuild_skills import build_catalog
 from rebuild_metadata import localized_dictionaries
 from urllib.parse import unquote
 from import_hf_readers import apply_title_translations
@@ -165,6 +166,9 @@ def main():
     for collection in catalogs["collections"]:
         require(collection["item_count"] == len(collection["items"]), "Collection size mismatch")
         require(all(item in article_ids for item in collection["items"]), "Unknown collection article")
+    skills = build_catalog(ROOT)
+    require(skills == catalogs.get('skills'), 'Skill package or checksum differs from the index')
+    require(len(skills) == catalogs['summary']['skills'] == manifest['counts']['skills'], 'Skill count mismatch')
     prompt_sources = {p["id"]: p for p in load_prompts(ROOT)}
     require(set(prompt_sources) == {p["id"] for p in catalogs["prompts"]}, "Prompt source/catalog IDs differ")
     for prompt in catalogs["prompts"]:
@@ -188,15 +192,20 @@ def main():
     require(all(path in recorded for path in profile["files"]), "Unknown default-profile file")
     require(sum(recorded[path]["bytes"] for path in profile["files"]) == profile["payload_bytes"], "Default-profile size mismatch")
     default_paths = set(profile["files"])
+    require(profile['skills'] == [row['id'] for row in skills], 'Default profile skill mismatch')
+    require('catalogs/skills.json' in default_paths
+            and all(row[key]['path'] in default_paths for row in skills for key in ('body', 'guide')),
+            'Missing default-profile skill payload')
     require(set(profile["prompts"]) == set(prompt_sources), "Default profile must include all prompts")
     require(all(p["path"] in default_paths for p in catalogs["prompts"]), "Default profile missing prompt payload")
     for name, key in (("books", "books"), ("dictionaries", "dictionaries"), ("articles", "articles"),
                       ("collections", "collections"), ("prompts", "prompts"), ("live2d", "models")):
         require(set(profile[key]) <= {item["id"] for item in catalogs[name]}, "Unknown default-profile ID: " + key)
-    for model in catalogs["live2d"]:
-        if model["id"] in profile["models"]:
-            require(all(path in default_paths for path in recorded if path.startswith(model["directory"])),
-                    "Default profile has incomplete model: " + model["id"])
+    selected = [model for model in catalogs["live2d"] if model["included_in_default_profile"]]
+    require(profile["models"] == [model["id"] for model in selected], "Default profile model flags differ")
+    included = {path for path in default_paths if path.startswith("live2d/models/")}
+    expected = {path for model in selected for path in recorded if path.startswith(model["directory"])}
+    require(included == expected, "Default profile model files differ")
     require(manifest["total_bytes"] == total_bytes, "Manifest total byte count differs")
     print(json.dumps({
         "status": "ok", "files_verified": len(recorded), "bytes_verified": total_bytes,
@@ -205,6 +214,7 @@ def main():
         "books_with_localized_titles": len(localized), "title_locales": ["en", "zh-CN", "ja"],
         "dictionaries": len(catalogs["dictionaries"]), "dictionary_entries": dictionary_entries,
         "articles": len(catalogs["articles"]), "collections": len(catalogs["collections"]),
+        "skills": len(skills), "skill_activities": sum(row["count"] for row in skills),
         "prompts": len(catalogs["prompts"]),
         "prompts_with_localized_titles": len(prompt_sources),
         "prompts_with_localized_bodies": len(prompt_sources),

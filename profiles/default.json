@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "default",
-  "description": "All texts, dictionaries and prompts; Yuki only; existing browser runtimes.",
+  "description": "All texts, dictionaries, prompts and study skills with Lafei and the browser runtimes.",
   "collections": [
     "public:demo-anthology"
   ],
@@ -207,7 +207,7 @@
     "learn-interview-dialogue"
   ],
   "models": [
-    "live2d:1"
+    "live2d:7"
   ],
   "files": [
     "articles/starter/a-small-plan-for-the-morning.txt",
@@ -4134,6 +4134,7 @@
     "catalogs/live2d.json",
     "catalogs/prompts.json",
     "catalogs/reader-migrations.json",
+    "catalogs/skills.json",
     "catalogs/standalone-readers.json",
     "collections/demo-anthology/morning-route.txt",
     "collections/demo-anthology/one-crooked-chair.txt",
@@ -4259,23 +4260,30 @@
     "dictionaries/z8.json",
     "live2d-assets-sw.js",
     "live2d/live2dcubismcore.min.js",
-    "live2d/models/6xb/1.exp3.json",
-    "live2d/models/6xb/2.exp3.json",
-    "live2d/models/6xb/3.exp3.json",
-    "live2d/models/6xb/4.exp3.json",
-    "live2d/models/6xb/5.exp3.json",
-    "live2d/models/6xb/6.exp3.json",
-    "live2d/models/6xb/6xb.4096/texture_00.png",
-    "live2d/models/6xb/6xb.4096/texture_01.png",
-    "live2d/models/6xb/6xb.cdi3.json",
-    "live2d/models/6xb/6xb.moc3",
-    "live2d/models/6xb/6xb.model3.json",
-    "live2d/models/6xb/6xb.physics3.json",
-    "live2d/models/6xb/6xb.prprl2d.json",
-    "live2d/models/6xb/7.exp3.json",
-    "live2d/models/6xb/8.exp3.json",
-    "live2d/models/6xb/ARKitFaceTrackerSettingBeta.json",
-    "live2d/models/6xb/avatar.png",
+    "live2d/models/lafei/avatar.png",
+    "live2d/models/lafei/lafei.moc3",
+    "live2d/models/lafei/lafei.model3.json",
+    "live2d/models/lafei/lafei.physics3.json",
+    "live2d/models/lafei/motions/complete.motion3.json",
+    "live2d/models/lafei/motions/home.motion3.json",
+    "live2d/models/lafei/motions/idle.motion3.json",
+    "live2d/models/lafei/motions/login.motion3.json",
+    "live2d/models/lafei/motions/mail.motion3.json",
+    "live2d/models/lafei/motions/main_1.motion3.json",
+    "live2d/models/lafei/motions/main_2.motion3.json",
+    "live2d/models/lafei/motions/main_3.motion3.json",
+    "live2d/models/lafei/motions/mission.motion3.json",
+    "live2d/models/lafei/motions/mission_complete.motion3.json",
+    "live2d/models/lafei/motions/touch_body.motion3.json",
+    "live2d/models/lafei/motions/touch_head.motion3.json",
+    "live2d/models/lafei/motions/touch_special.motion3.json",
+    "live2d/models/lafei/motions/wedding.motion3.json",
+    "live2d/models/lafei/textures/texture_00.png",
+    "live2d/models/lafei/textures/texture_01.png",
+    "live2d/models/lafei/textures/texture_02.png",
+    "live2d/models/lafei/textures/texture_03.png",
+    "live2d/models/lafei/textures/texture_04.png",
+    "live2d/models/lafei/textures/texture_05.png",
     "onnx-runtime/ort-wasm-simd-threaded.jsep.mjs",
     "onnx-runtime/ort-wasm-simd-threaded.jsep.wasm",
     "onnx-runtime/ort.bundle.min.mjs",
@@ -4310,11 +4318,17 @@
     "qwerty/sounds/beep.wav",
     "qwerty/sounds/click.wav",
     "qwerty/sounds/correct.wav",
+    "skills/creative-studio/SKILL.md",
+    "skills/creative-studio/skill.json",
+    "skills/english-coach/SKILL.md",
+    "skills/english-coach/skill.json",
+    "skills/typing-coach/SKILL.md",
+    "skills/typing-coach/skill.json",
     "typewriter.svg",
     "xlsx.mjs",
     "yuki-avatar.png"
   ],
-  "payload_bytes": 111962246,
+  "payload_bytes": 101576992,
   "courses": [
     "course:everyday-speaking",
     "course:first-readers",
@@ -4338,5 +4352,10 @@
     "course:after-class",
     "course:campus-talk",
     "course:lets-talk"
+  ],
+  "skills": [
+    "english-coach",
+    "typing-coach",
+    "creative-studio"
   ]
 }
