@@ -48,12 +48,12 @@ class StudySkillsTest(unittest.TestCase):
 
     def test_complete_and_reproducible(self):
         catalog = build_catalog(ROOT)
-        self.assertEqual([r['command'] for r in catalog], ['english', 'typing', 'create', 'play'])
-        self.assertEqual([row['count'] for row in catalog], [5, 3, 5, 8])
-        revisions = {'english': 4, 'typing': 3, 'create': 4, 'play': 3}
+        self.assertEqual([r['command'] for r in catalog], ['english', 'typing', 'create', 'app'])
+        self.assertEqual([row['count'] for row in catalog], [5, 3, 5, 10])
+        revisions = {'english': 4, 'typing': 3, 'create': 5, 'app': 4}
         for row in catalog:
             self.assertGreaterEqual(row['revision'], revisions[row['command']])
-            self.assertLessEqual(row['body']['bytes'], 90000)
+            self.assertLessEqual(row['body']['bytes'], 100000)
             guide = (ROOT / row['guide']['path']).read_text()
             self.assertIn('first language', guide)
             self.assertIn('A1', guide)
@@ -62,7 +62,7 @@ class StudySkillsTest(unittest.TestCase):
             self.assertEqual((ROOT / path).read_bytes(), data, path)
 
     def test_each_activity_has_three_independent_usable_examples(self):
-        self.assertEqual(len(self.examples), 21)
+        self.assertEqual(len(self.examples), 23)
         for key, activity in self.examples.items():
             with self.subTest(activity=key):
                 validate_examples(activity)
@@ -232,7 +232,7 @@ class StudySkillsTest(unittest.TestCase):
         for locale, title in [('en', 'Garden defense · Everyday objects'), ('zh-CN', '花园保卫战 · 日常用品'),
                               ('ja', '庭を守ろう・日用品')]:
             for mode in ('defend', 'spell', 'listen'):
-                demo = self.examples['play', mode]['demo_i18n'][locale]
+                demo = self.examples['app', mode]['demo_i18n'][locale]
                 self.assertEqual((demo['mode'], demo['theme'], demo['title']), (mode, 'garden', title))
                 self.assertEqual([w['word'] for w in demo['words']], targets)
                 self.assertEqual(len({w['clue'] for w in demo['words']}), len(targets))
@@ -241,7 +241,7 @@ class StudySkillsTest(unittest.TestCase):
     def test_bad_game_clues_hints_and_repeated_words_rejected(self):
         for patch in [{'word': 'TOWEL'}, {'clue': 'It is a PILLOW.'}, {'hint': 'p · 7'},
                       {'hint': 't · 6'}, {'example': 'A bed.'}]:
-            activity = copy.deepcopy(self.examples['play', 'spell'])
+            activity = copy.deepcopy(self.examples['app', 'spell'])
             activity['demo_i18n']['en']['words'][0].update(patch)
             with self.subTest(change=patch), self.assertRaises(ValueError):
                 validate_examples(activity)

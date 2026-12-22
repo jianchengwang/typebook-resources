@@ -11,7 +11,7 @@ Check each file's relative path, byte length and SHA-256 before loading it.
   of `en`, `zh-CN` and `ja`. The object's `type` matches the activity's `output`.
   Open it directly with the matching widget or artifact renderer.
 
-Once installed, all 21 activities can open an example without a model or
+Once installed, all 23 activities can open an example without a model or
 network request. The host supplies the controls, grading, game engine and
 speech. Listening needs an available voice. Generating new content or sending
 an optional follow-up to a model is a separate action.
@@ -31,11 +31,13 @@ in English.
 | `/create` | Turn the storybook pages, present the puddle slides and swap the names on the umbrella whiteboard. | Follow Mia's paper boat from launch to rescue in five pages. Translations appear only in Chinese and Japanese editions. The slides distinguish observation from prediction. The board opens on its own and shows who lends to whom. |
 | `/create` | On the umbrella page, offer a pen, then ask to borrow it. | The first choice explains the mistake. The retry succeeds. Both verbs are available as game cards. Listen, type and save target the selected English sentence. The question and image controls prepare editable prompts for confirmation. |
 | `/create` | In the reading journal, write a prediction, check off reading and keep a draft. Edit it and restore the draft. | The earlier version, checkmark, counter and quiz answer return. Add to materials and reopen to resume. |
-| `/play` | In Beacon Bay, try the left pair and set a checkpoint. Try a different choice, restore, then flip all and the right pair. | The count returns to one on restore and all three lamps light in three moves. |
-| `/play` | Open the space hunt. Plan a route for the rocket before moving. | The station is the finish. Collect all four stars first. From the start, take the top star, bottom-left star, bottom star and right star in that order for a 25-move route. |
-| `/play` | Help the moon whale twice, once from each viewpoint. | The tower and glass-bottom boat give different clues for three flashes. Choose the western reply, gold, gold, blue, to reunite the family. A wrong count and a wrong reply give distinct hints for the next attempt. |
-| `/play` | Try the shadow theater quiz and the solar system matching game. | Moving the paper star toward the lamp enlarges its shadow. Moving the lamp left shifts the shadow right. Each of four space objects fits just one clue. |
-| `/play` | Use the eight garden words in defense, spelling and listening. | The clue “You rest your head on it” points to `pillow`. The spelling hint gives `p` and six letters. Clues never name the answer. Check the audio without displaying the answer first. |
+| `/app` | Set a goal in Seven small steps. Check each day and review your week. | The last check unlocks a reflection. Restore a draft to try a different plan. |
+| `/app` | Listen to the café server. Choose a reply and type it. | Each of three choices has feedback. Order a different drink at the end. |
+| `/app` | In Beacon Bay, try the left pair and set a checkpoint. Try a different choice, restore, then flip all and the right pair. | The count returns to one on restore and all three lamps light in three moves. |
+| `/app` | Open the space hunt. Plan a route for the rocket before moving. | The station is the finish. Collect all four stars first. From the start, take the top star, bottom-left star, bottom star and right star in that order for a 25-move route. |
+| `/app` | Help the moon whale twice, once from each viewpoint. | The tower and glass-bottom boat give different clues for three flashes. Choose the western reply, gold, gold, blue, to reunite the family. A wrong count and a wrong reply give distinct hints for the next attempt. |
+| `/app` | Try the shadow theater quiz and the solar system matching game. | Moving the paper star toward the lamp enlarges its shadow. Moving the lamp left shifts the shadow right. Each of four space objects fits just one clue. |
+| `/app` | Use the eight garden words in defense, spelling and listening. | The clue “You rest your head on it” points to `pillow`. The spelling hint gives `p` and six letters. Clues never name the answer. Check the audio without displaying the answer first. |
 
 When reviewing a new lesson, check that only one quiz option fits, every
 hint leaves the learner a decision, and feedback names the useful difference.
@@ -46,7 +48,7 @@ not supplied, request a short sample before correcting it.
 
 ## Design a game
 
-Use `/play` for a topic the player cares about. Free creation selects the
+Use `/app` to build an app or choose a game format. Custom game selects the
 mechanic. For example, “Help a rover collect rocks and get home” calls for a
 grid, while “Investigate a missing museum exhibit” invites a choice of clues.
 Adapt difficulty through routes, decisions and evidence. Use language levels

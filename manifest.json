@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-22-page-storage",
+  "revision": "2026-12-22-app-studio",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -47,15 +47,15 @@
     },
     "skills": {
       "path": "catalogs/skills.json",
-      "bytes": 4009,
-      "sha256": "a9bb43c733ae6e27480ee17328eb7d8db3f2c3f6519bee4ae0e14e6b0cf48400"
+      "bytes": 3968,
+      "sha256": "55c5d406a3d4823dd69fd790aa533d3245d4845634a42a41a131c4f64eefdf17"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 239783,
-      "sha256": "e5dc33471ed8264c4c1a4536348f3cb2a0e8cd98032508c1ac059a61ba762ff9"
+      "bytes": 239780,
+      "sha256": "9b11701d592ed2962adbd506361840a8bda037b4f91436a670fffb736a60321f"
     }
   },
   "counts": {
@@ -77,7 +77,7 @@
     "speaking_lessons": 288,
     "skills": 4
   },
-  "total_bytes": 368162530,
+  "total_bytes": 368189689,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 317484,
-    "sha256": "053af69ba79b0c943e10b943730ab69af809236ef62ababc98b9801493a384f6"
+    "bytes": 317482,
+    "sha256": "f6ea76c3854e7e1cc7388a9b52461beda2703256d3bd27a83f998b4531db4949"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 911100,
-    "sha256": "7b40fcc1bf7edcfbaf3b5ea002bbfc1ed5acb1fb97af5125b0ab008963520111"
+    "bytes": 911098,
+    "sha256": "a26acd3288efc3aaae06d580c57e9b889adf9a79296bd83594eee487c44c7424"
   }
 }

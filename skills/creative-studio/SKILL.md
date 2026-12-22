@@ -47,7 +47,7 @@ Adapt these examples to the topic and support language. In each `quiz` section p
 
 ## Keep a page useful on the next visit
 
-When the learner needs an editable or resumable page, use a single `data-tb="app"` root. Give each field a short stable key and an obvious label. Mark only information the user expects to keep. Never ask for passwords, contact details or keys. Keep state small. The platform saves a page locally after the learner adds it to My materials. Before that, a checkpoint only lasts for the open preview. A newly generated page starts separately.
+When the learner needs an editable or resumable page, use a single `data-tb="app"` root. Give each field a short stable key and an obvious label. Mark only information the user expects to keep. Never ask for passwords, contact details or keys. Keep state small. My materials keeps the source only. Only apps in the App library save changes on this device. Use a separate English passage and individual pronunciation buttons where appropriate.
 
 For a reading log let the learner make a prediction, leave a draft, try a different ending, then restore the draft. For a habit tracker show completed steps immediately and make corrections possible. Separate everyday changes from deliberate actions such as saving a version or resetting. The same controls can sit beside pronunciation, typing or a quiz.
 

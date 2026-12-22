@@ -14,7 +14,7 @@ SUPPORT = {'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_ski
 SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
 OUTPUTS = {'flashcards': 8, 'correction': 0, 'sentence': 0, 'practice': 6, 'explore': 0, 'game': 0,
            'typing': 900, 'storybook': 12, 'slides': 12, 'whiteboard': 0, 'html': 0}
-ORDER = ('english', 'typing', 'create', 'play')
+ORDER = ('english', 'typing', 'create', 'app')
 HEAD = {'schema_version', 'id', 'command', 'revision', 'title_i18n', 'description_i18n'}
 RESERVED = {'story', 'type', 'board', 'ppt', 'html', 'open', 'voice', 'file', 'image', 'read',
             'draw', 'quiz', 'grammar', 'passage', 'correct', 'tale', 'include', 'skills', 'skill'}
@@ -44,7 +44,7 @@ def validate(spec, guide, slug):
     require(guide.startswith(header) and guide[len(header):].strip() and len(guide.encode()) <= 16384
             and '\0' not in guide, 'Missing or invalid SKILL.md')
     items = spec['activities']
-    require(isinstance(items, list) and 1 <= len(items) <= 8, 'Invalid skill activity count')
+    require(isinstance(items, list) and 1 <= len(items) <= 12, 'Invalid skill activity count')
     ids = set()
     for activity in items:
         require(isinstance(activity, dict) and isinstance(activity.get('output'), str)
@@ -76,7 +76,7 @@ def build_catalog(root):
         require({p.name for p in folder.iterdir()} == {'skill.json', 'SKILL.md'}, 'Unexpected package contents')
         def payload(name):
             path = folder / name
-            limit = 90000 if name == 'skill.json' else 12000
+            limit = 100000 if name == 'skill.json' else 12000
             require(path.is_file() and not path.is_symlink() and path.stat().st_size <= limit, 'Invalid skill file')
             return path.read_bytes()
         body, guide = payload('skill.json'), payload('SKILL.md')
@@ -136,7 +136,7 @@ def make_plan(root):
             entry.update(category='skill', source={'kind': 'original-typebook-skill'})
         entry.setdefault('category', 'catalog' if path == CATALOG else 'tooling')
     if not (root / CATALOG).exists() or (root / CATALOG).read_bytes() != outputs[CATALOG]:
-        manifest['revision'] = '2026-12-22-page-storage'
+        manifest['revision'] = '2026-12-22-app-studio'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))
     finish_manifest(manifest, outputs)

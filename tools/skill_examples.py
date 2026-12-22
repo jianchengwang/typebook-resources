@@ -392,12 +392,22 @@ def validate_demo(activity, locale, demo):
             shape(item)
     elif output == "html":
         require(text(content, 220000) and not re.search(r"@import|url\s*\(", content, re.I), "Remote page assets")
-        if activity['id'] in {'notebook', 'web'}:
+        if activity['id'] in {'notebook', 'web', 'build', 'cafe'}:
             page = SavedPage()
             page.feed(content)
             page.close()
             require(page.state and {"update", "checkpoint", "restore"} <= page.actions, "Missing storage action")
-            if activity['id'] == 'notebook':
+            if activity['id'] == 'build':
+                require(page.inputs == {"goal", "note", *(f"d{i}" for i in range(1, 8))}
+                        and page.transitions.get(None) == [({"review": True}, {}), ({"review": False}, {})],
+                        "Incomplete seven-day plan")
+            elif activity['id'] == 'cafe':
+                require(page.inputs == {"order"} and {"right", "wrong", "speak", "type"} <= page.actions
+                        and page.state.get("turn") == 1 and page.transitions.get(None) ==
+                        [({"turn": n}, {}) for n in (2, 3, 4, 1)], "Incomplete conversation")
+                for action, count in (("speak", 6), ("type", 3), ("right", 3), ("wrong", 3), ("quiz", 3)):
+                    require(content.count(f'data-tb="{action}"') == count, "Incomplete conversation controls")
+            elif activity['id'] == 'notebook':
                 require(page.inputs == {"read", "note"} and {"right", "wrong", "speak", "type"} <= page.actions
                         and page.transitions.get(None) == [({}, {"rounds": 1})], "Incomplete reading journal")
             else:

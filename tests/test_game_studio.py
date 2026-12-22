@@ -36,19 +36,19 @@ def shortest_route(board):
 class GameStudioTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        folder = ROOT / 'skills/game-studio'
+        folder = ROOT / 'skills/app-studio'
         cls.spec = json.loads((folder / 'skill.json').read_text())
         cls.guide = (folder / 'SKILL.md').read_text()
         cls.activities = {a['id']: a for a in cls.spec['activities']}
 
     def test_seven_localized_data_only_games(self):
-        self.assertEqual((self.spec['id'], self.spec['command']), ('game-studio', 'play'))
-        self.assertEqual(self.spec['title_i18n'], {'en': 'Game studio', 'zh-CN': '游戏工坊', 'ja': 'ゲーム工房'})
-        self.assertEqual(list(self.activities), ['free', 'quest', 'quiz', 'match', 'defend', 'spell', 'listen', 'web'])
+        self.assertEqual((self.spec['id'], self.spec['command']), ('app-studio', 'app'))
+        self.assertEqual(self.spec['title_i18n'], {'en': 'App studio', 'zh-CN': '应用工坊', 'ja': 'アプリ工房'})
+        self.assertEqual(list(self.activities), ['build', 'cafe', 'free', 'quest', 'quiz', 'match', 'defend', 'spell', 'listen', 'web'])
         self.assertEqual([a.get('sizes') for a in self.activities.values()],
-                         [None, None, [3, 5, 8], [3, 4, 6], [5, 8, 12], [5, 8, 12], [5, 8, 12], None])
+                         [None, None, None, None, [3, 5, 8], [3, 4, 6], [5, 8, 12], [5, 8, 12], [5, 8, 12], None])
         for key, activity in self.activities.items():
-            if key == 'web':
+            if key in {'build','cafe','web'}:
                 continue
             self.assertEqual(activity['output'], 'game')
             self.assertEqual({*activity['demo_i18n']}, {'en', 'zh-CN', 'ja'})
@@ -82,10 +82,18 @@ class GameStudioTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validate_demo(activity, lang, broken)
 
+    def test_tracker_and_coach_require_the_full_workflow(self):
+        for key, token in [('build', 'data-bind="d7"'), ('cafe', 'data-tb="type"')]:
+            item = self.activities[key]
+            for locale, demo in item['demo_i18n'].items():
+                validate_demo(item, locale, demo)
+                with self.assertRaises(ValueError):
+                    validate_demo(item, locale, dict(demo, html=demo['html'].replace(token, 'disabled', 1)))
+
     def test_activity_specific_size_controls(self):
         for index, sizes in [(0, [3]), (1, [4]), (2, [1]), (2, [21]), (3, [2]), (3, [9]), (4, [41])]:
             spec = copy.deepcopy(self.spec)
-            spec['activities'][index]['sizes'] = sizes
+            spec['activities'][index+2]['sizes'] = sizes
             with self.subTest(index=index, sizes=sizes), self.assertRaises(ValueError):
                 validate(spec, self.guide, spec['id'])
 

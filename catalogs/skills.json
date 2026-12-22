@@ -56,7 +56,7 @@
   {
     "schema_version": 1,
     "id": "creative-studio",
-    "revision": 4,
+    "revision": 5,
     "command": "create",
     "title_i18n": {
       "en": "Creative studio",
@@ -71,40 +71,40 @@
     "count": 5,
     "body": {
       "path": "skills/creative-studio/skill.json",
-      "sha256": "d825ccbe80718244a2cc7205edbde58e66c0d2a9ca57ddd2350169e702def7b3",
+      "sha256": "99d0372daab110ad159c06d55ecb4f81403c4d28ebb2b6af1bdb59ee39943daa",
       "bytes": 55618
     },
     "guide": {
       "path": "skills/creative-studio/SKILL.md",
-      "sha256": "de410f9b50d97642f523cb41a443e121eaa86a99b68507b798324105a12ecb6b",
-      "bytes": 6742
+      "sha256": "29e76427f919d0e69dd1d6df8c4e995bdf7f4820c85f97590a8105b027fa833d",
+      "bytes": 6745
     }
   },
   {
     "schema_version": 1,
-    "id": "game-studio",
-    "revision": 3,
-    "command": "play",
+    "id": "app-studio",
+    "revision": 4,
+    "command": "app",
     "title_i18n": {
-      "en": "Game studio",
-      "zh-CN": "游戏工坊",
-      "ja": "ゲーム工房"
+      "en": "App studio",
+      "zh-CN": "应用工坊",
+      "ja": "アプリ工房"
     },
     "description_i18n": {
-      "en": "Design a custom web game with saves, a maze, a story adventure, a quiz, a matching puzzle or a word challenge.",
-      "zh-CN": "自由设计能存档的网页游戏，或玩迷宫寻宝、剧情冒险、知识挑战、配对和单词游戏。",
-      "ja": "保存できるウェブゲームや、迷路、物語の冒険、クイズ、ペア合わせ、英単語のゲームを作ります。"
+      "en": "Build a personal tool, a speaking coach or an original game. Try a working example, then adapt it for your routine.",
+      "zh-CN": "从一个能用的示例开始，做自己的记录工具、口语陪练或互动游戏。",
+      "ja": "記録ツール、会話練習、ゲームを実際に試して、自分の目的に合わせて作り変えます。"
     },
-    "count": 8,
+    "count": 10,
     "body": {
-      "path": "skills/game-studio/skill.json",
-      "sha256": "cc0fd4162e46789a03395796fcdccdc77ad384b6af447ebb152a3f09748e711b",
-      "bytes": 73809
+      "path": "skills/app-studio/skill.json",
+      "sha256": "efd3ac444dd0d384bae2750008d2df9ac7df3a0831c0ce0414c5774472e30261",
+      "bytes": 96969
     },
     "guide": {
-      "path": "skills/game-studio/SKILL.md",
-      "sha256": "a857c06fed4dbfe496f705755c901c7cae6ed4fd7e811eb3b7b1e128f8930980",
-      "bytes": 5956
+      "path": "skills/app-studio/SKILL.md",
+      "sha256": "e7e105a05528d5ffbc9dc8dc36ed7aa71aa11a0c8fa57f6a48ec2c8342ccd342",
+      "bytes": 8350
     }
   }
 ]

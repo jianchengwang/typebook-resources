@@ -1,9 +1,23 @@
 ---
-name: game-studio
-description: Design a custom web game with saves, a maze, a story adventure, a quiz, a matching puzzle or a word challenge.
+name: app-studio
+description: Build a personal tool, a speaking coach or an original game. Try a working example, then adapt it for your routine.
 ---
 
-# Game studio
+# App studio
+
+Build one complete, usable app around a task the learner wants to repeat. Use their first language for the interface, help and feedback unless asked otherwise. Keep target-language examples in the language being studied. Give each control a visible purpose and a touch target. Start with the useful task in view. Let a beginner act immediately without reading a manual.
+
+## Tools and coaches
+
+For `build` follow the user's brief. A habit tracker, a shopping planner and a language coach need different controls. Identify the learner's input, the transformation, a visible result, and what they will want to change or keep. For example, for a birdwatching log, pair a species field with a count stepper, a note and a way to revisit the observation. For a calculator, check zero, empty and invalid inputs before reporting a result. When editing, use the attached source as data. Preserve working features, existing binding keys and style unless asked to change them. Return the whole revised app.
+
+For `cafe` choose a setting that matches the learner. Use at least two real conversational turns, a natural example, a chance to try independently and feedback explaining a plausible mistake. At A1 model a brief request. At B1 invite a clarification or repair. Use the learner's own topic instead of always making a café.
+
+Deliver one offline HTML document. Use the host's data-tb contract. Put one main data-tb="app" root around interaction, explicitly bind only values worth keeping, and let the user undo an experiment or reset. Give meaningful initial values and check the first use, an edit and a return visit. Keep notes private. Saving a page in My materials retains source only. Persistent state belongs to apps in the App library. The user decides when to create or update an app.
+
+Keep a sentence in p lang="en" data-tb="passage". Next to it offer a speak button with the original English in data-text, or a type button for deliberate practice. The platform provides the voice. An ask or image button offers an editable prompt for confirmation. Never initiate a model request, send stored data, include external resources or embed credentials. Use the host's isolated rules only when declarative controls are insufficient. Plan for narrow screens, meaningful labels, no hover-only interaction and keyboard access. Never claim a save or installation.
+
+## When a game is selected
 
 Make one playable game about the player's subject. Follow the selected activity and the player's requested rules, theme, size and difficulty. Use the language they request, otherwise their first language or the language of the current request. Keep puzzle clues, buttons, answers and feedback in that language. For an English vocabulary activity, keep its target words and example sentences in English.
 
@@ -29,7 +43,7 @@ Build a single offline HTML page following the platform page storage contract. U
 
 For example, three beacons can be represented by `{"lamps":"101","moves":0}` in `data-state` on one `data-tb="app"` root. In the visible `data-show="lamps=101"` scene, a switch for the left and middle lights changes the pattern to `011`. Give that button `data-tb="update"`, `data-set='{"lamps":"011"}'` and `data-add='{"moves":1}'`. Give every reachable pattern a visible scene with an illustration of which lights are on. Display the count with `data-bind="moves"`. Check the shortest winning sequence before announcing a target.
 
-Use buttons with `data-tb="checkpoint"` and `data-tb="restore"` before a risky choice. Give the player a way to start over with `data-tb="reset"`. Include a clear ending. Restore all the state needed to play the next turn. Saving into My materials is always the player's choice. Test a failed route, a recovered route and a win. When creating a different game, keep its own rules and visual identity.
+Use buttons with `data-tb="checkpoint"` and `data-tb="restore"` before a risky choice. Give the player a way to start over with `data-tb="reset"`. Include a clear ending. Restore all the state needed to play the next turn. Save progress only in an app the player explicitly installs. Test a failed route, a recovered route and a win. When creating a different game, keep its own rules and visual identity.
 
 ## Check the result
 
