@@ -2,7 +2,7 @@
   {
     "schema_version": 1,
     "id": "english-coach",
-    "revision": 5,
+    "revision": 6,
     "command": "english",
     "title_i18n": {
       "en": "English coach",
@@ -17,19 +17,19 @@
     "count": 5,
     "body": {
       "path": "skills/english-coach/skill.json",
-      "sha256": "bbd90633afcd41aec24524b8d0323f8b2be36fd4905a36cd97a25293ac1b4ae3",
+      "sha256": "92e01ccdec907865c64219e24746bc7a26c3f3f011cf511ee26e13d1aca73edb",
       "bytes": 26636
     },
     "guide": {
       "path": "skills/english-coach/SKILL.md",
-      "sha256": "399aa3251f08b9f548dae1357739016bcd319c102876452a60ea2f1aee65f73f",
-      "bytes": 3819
+      "sha256": "94947a9d3af221aa14daaf1e1a5f7faf06d89591a5fb6ff754a0826b0e007e91",
+      "bytes": 3710
     }
   },
   {
     "schema_version": 1,
     "id": "typing-coach",
-    "revision": 4,
+    "revision": 5,
     "command": "typing",
     "title_i18n": {
       "en": "Typing studio",
@@ -44,19 +44,19 @@
     "count": 3,
     "body": {
       "path": "skills/typing-coach/skill.json",
-      "sha256": "40cc5c565ad07799b33a0f1e8a1a8faea6822fb479c51b36a76f267b3937af1d",
+      "sha256": "5c028628f0af9be0522da321c20e2bdd41189281b1a9281924d7ef8dcc252185",
       "bytes": 5920
     },
     "guide": {
       "path": "skills/typing-coach/SKILL.md",
-      "sha256": "0c69ef587cc3c989f9df5f93f401da98ec05fa87692ff15e59114704f6ff256c",
-      "bytes": 2088
+      "sha256": "f1455b88915c025ec41122c8d8791d1f176ae5bc7b63ebc84733fd5b89053f6e",
+      "bytes": 2087
     }
   },
   {
     "schema_version": 1,
     "id": "creative-studio",
-    "revision": 6,
+    "revision": 7,
     "command": "create",
     "title_i18n": {
       "en": "Creative studio",
@@ -71,19 +71,19 @@
     "count": 5,
     "body": {
       "path": "skills/creative-studio/skill.json",
-      "sha256": "c28b36bb4ff058a73f338380c2f924bdb372f06a52ffcd6db32923b4a68495fb",
+      "sha256": "d1a0397e799cf2da69754af5c0557157294265953e0331ca4131131dafc0aeb3",
       "bytes": 55618
     },
     "guide": {
       "path": "skills/creative-studio/SKILL.md",
-      "sha256": "c2c47bb25c92e3ada2edb10a0fb0747608159ec43e3e1d33c10afbab5caf5639",
-      "bytes": 6691
+      "sha256": "a5c9335e0b4edf03a0a367e6df5d537c8dcbc7fbbd84f5c60ad9db2e34bf87aa",
+      "bytes": 6300
     }
   },
   {
     "schema_version": 1,
     "id": "app-studio",
-    "revision": 7,
+    "revision": 8,
     "command": "app",
     "title_i18n": {
       "en": "App studio",
@@ -98,13 +98,13 @@
     "count": 10,
     "body": {
       "path": "skills/app-studio/skill.json",
-      "sha256": "6daf3b9a898dddda4f6750e7d2eac9c383b604c130fac1efbf58f15007dde158",
+      "sha256": "19e589e5991258715bab79efed2aa2eba6ce4d92ee40eef3dfe259ffe81cc950",
       "bytes": 97607
     },
     "guide": {
       "path": "skills/app-studio/SKILL.md",
-      "sha256": "0ee4f4a20580e92daf996424ae6c083aa00995f2b30a785904568e0681508935",
-      "bytes": 11697
+      "sha256": "e36ca7eb0e6acd5d63d573b9c8c4ae05b1d021814e7f8cc0e598f870e9f4ffb7",
+      "bytes": 11581
     }
   }
 ]

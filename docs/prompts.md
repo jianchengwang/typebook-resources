@@ -96,6 +96,21 @@ bindings, content and the package inventory.
 
 The learner selects one activity for the next turn. Treat a brief topic as material for that activity. Include earlier turns only on request. Application source, example content and learner data have separate lifetimes. See the [web app guide](../apps/README.md) for the creation and revision loop.
 
+## Including guidance for a single activity
+
+Use second-level Markdown headings to separate activities inside an official
+guide. Put one or more activity IDs in backticks at the start of the heading.
+For example, ``## `deck` Slides`` belongs to slide creation. A heading like
+``## `build` `cafe` Model help`` shares instructions between two activities.
+Use IDs from the package's `skill.json`. Include at least one section for
+each activity. Write a heading on its own line, outside code examples.
+
+The introduction and sections with plain headings apply to the whole package.
+The companion selects sections for the current activity before adding the
+output requirements. Keep output-specific rules and examples in those
+sections. For example, a whiteboard request should receive the layout checks
+without any HTML sample or slide instructions.
+
 ## Publish checks
 
 Increment the revision of each changed package. Keep `skill.json` within

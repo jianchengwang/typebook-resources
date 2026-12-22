@@ -303,6 +303,14 @@ class StudySkillsTest(unittest.TestCase):
                          {p.relative_to(ROOT).as_posix() for p in (ROOT / 'live2d/models/lafei').rglob('*')
                           if p.is_file()})
 
+    def test_guide_sections_must_match_the_declared_activities(self):
+        folder = ROOT / 'skills/english-coach'
+        spec = json.loads((folder / 'skill.json').read_text())
+        guide = (folder / 'SKILL.md').read_text()
+        for heading in ['## `unknown` ', '## `words` `words` ', '## `words ', '## ']:
+            with self.subTest(heading=heading), self.assertRaises(ValueError):
+                validate(spec, guide.replace('## `words` ', heading), folder.name)
+
     def test_invalid_activity_or_guide_is_rejected(self):
         folder = ROOT / 'skills/english-coach'
         source = json.loads((folder / 'skill.json').read_text())

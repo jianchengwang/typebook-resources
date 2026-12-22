@@ -45,7 +45,7 @@ def validate(spec, guide, slug):
     label(spec['example_i18n'], 180)
     label(spec['description_i18n'], 240)
     header = f"---\nname: {slug}\ndescription: {spec['description_i18n']['en']}\n---\n"
-    require(guide.startswith(header) and guide[len(header):].strip() and len(guide.encode()) <= 16384
+    require(guide.startswith(header) and guide[len(header):].strip() and len(guide.encode()) <= 12000
             and '\0' not in guide, 'Missing or invalid SKILL.md')
     items = spec['activities']
     require(isinstance(items, list) and 1 <= len(items) <= 12, 'Invalid skill activity count')
@@ -69,6 +69,24 @@ def validate(spec, guide, slug):
                     and all(type(n) is int and minimum <= n <= limit for n in choices)
                     and choices == sorted(set(choices)), 'Invalid activity sizes')
         validate_examples(activity)
+
+    # Activity IDs at the start of a Markdown heading scope its examples.
+    # Never silently send a mistyped section to every activity.
+    covered = set()
+    for section in re.split(r'^## ', guide, flags=re.M)[1:]:
+        title, _, body = section.partition('\n')
+        if not title.startswith('`'):
+            continue
+        keys = set()
+        while title.startswith('`'):
+            match = re.match(r'`([a-z][a-z0-9-]*)` +', title)
+            require(match and match[1] in ids and match[1] not in keys,
+                    'Unknown or duplicate activity in the guide')
+            keys.add(match[1])
+            title = title[match.end():]
+        require(title.strip() and body.strip(), 'Missing activity heading or guide text')
+        covered.update(keys)
+    require(covered == ids, 'Every activity needs a guide section')
 
 
 def build_catalog(root, generated=None):
@@ -162,7 +180,7 @@ def make_plan(root):
             entry.setdefault('category', 'documentation')
         entry.setdefault('category', 'catalog' if path in (CATALOG, featured_apps.CATALOG) else 'tooling')
     if any(not (root / p).exists() or (root / p).read_bytes() != outputs[p] for p in (CATALOG, featured_apps.CATALOG)):
-        manifest['revision'] = '2026-12-22-web-studios'
+        manifest['revision'] = '2026-12-22-activity-guides'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest['catalogs']['apps'] = {'path': featured_apps.CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))
