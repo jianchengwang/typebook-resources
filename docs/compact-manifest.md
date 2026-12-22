@@ -41,8 +41,8 @@ input, but all new output is v2.
 
 ## What this does not change
 
-All original resource files, IDs and metadata remain. No chapter files are
-combined or removed. `catalogs/books.json` remains the existing full book catalog
+The compact manifest keeps the IDs and metadata of the resources it indexes.
+Chapter files remain separate. `catalogs/books.json` remains the full book catalog
 (about 2.8 MB raw), including all chapter metadata. A truly minimal book-list
 view would additionally need a book-summary catalog and per-book chapter indexes;
 that separate restructuring is not implemented here. Thus the tiny root manifest
@@ -55,10 +55,11 @@ previous Git commit remains an option during migration.
 
 ## Dictionary display titles
 
-All 28 dictionary records now include `title_i18n` with `en`, `zh-CN` and `ja`,
-matching book and prompt title metadata. Existing `name`, IDs, payload bytes,
-word counts and licenses are preserved. Prefer `title_i18n[locale]`, then
-`title_i18n.en`, then `name`; the website importer is not changed here.
+The catalog contains 27 standalone dictionaries, 17 reading companions and
+4 dialogue dictionaries. Together they contain 82,295 entries. Each record
+includes `title_i18n` with `en`, `zh-CN` and `ja`. Prefer `title_i18n[locale]`,
+then `title_i18n.en`, then `name`. Display titles leave resource identifiers,
+payloads and licenses unchanged.
 
 `tools/dictionary_titles.json` is the editorial source. Unclear source labels
 such as WSCD remain labels rather than guessed expansions. NEW-series labels

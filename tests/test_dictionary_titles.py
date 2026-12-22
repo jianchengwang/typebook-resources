@@ -9,6 +9,7 @@ ROOT=pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
 import rebuild_metadata as metadata
 from rebuild_metadata import localized_dictionaries
+from verify import verify_dictionary_inventory
 
 class DictionaryTitleTests(unittest.TestCase):
     def setUp(self):
@@ -34,12 +35,31 @@ class DictionaryTitleTests(unittest.TestCase):
     def test_real_catalog(self):
         rows=json.loads((ROOT/'catalogs/dictionaries.json').read_text());titles=json.loads((ROOT/'tools/dictionary_titles.json').read_text())
         guides = [r.get('practice', {}) for r in rows]
-        self.assertEqual(sum(not (g.get('series') or g.get('dialogue')) for g in guides), 28)
+        self.assertEqual(sum(not (g.get('series') or g.get('dialogue')) for g in guides), 27)
         self.assertEqual(sum(bool(g.get('series')) for g in guides), 17)
         self.assertEqual(sum(bool(g.get('dialogue')) for g in guides), 4)
-        self.assertEqual(len(rows), 49)
+        self.assertEqual(len(rows), 48)
+        self.assertEqual(sum(r['word_count'] for r in rows), 82295)
         self.assertEqual(localized_dictionaries(rows,titles),rows)
         for row in rows:self.assertEqual(set(row['title_i18n']),{'en','zh-CN','ja'})
+
+    def test_dictionary_inventory_must_agree_with_profile_and_summary(self):
+        name = 'dictionaries/demo.json'
+        rows = [{'id': 'dict:1', 'word_count': 2, 'body': {'path': name}}]
+        inventory = {name, 'dictionaries/dialogues/demo.svg'}
+        profile = {'dictionaries': ['dict:1'], 'files': [name]}
+        summary = {'dictionaries': 1, 'dictionary_entries': 2}
+        verify_dictionary_inventory(rows, inventory, profile, summary)
+        for files, selection, counts in [
+            (inventory | {'dictionaries/orphan.json'}, profile, summary),
+            (set(), profile, summary),
+            (inventory, {**profile, 'dictionaries': []}, summary),
+            (inventory, {**profile, 'files': []}, summary),
+            (inventory, profile, {**summary, 'dictionaries': 2}),
+            (inventory, profile, {**summary, 'dictionary_entries': 3}),
+        ]:
+            with self.subTest(files=files, selection=selection, counts=counts), self.assertRaises(ValueError):
+                verify_dictionary_inventory(rows, files, selection, counts)
 
     def test_recover_runs_before_manifest_read(self):
         with patch.object(sys, 'argv', ['rebuild_metadata.py', '--recover']), \

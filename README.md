@@ -11,7 +11,7 @@ the application source remains in its existing repository.
 | Demo anthology | 3 original articles |
 | Additional starter articles | 3 original articles retained in the official catalog |
 | Books | 117 entries, including 17 course books and 100 library books (96 English originals for young readers, 3 retained books and one 64-story anthology). 3,167 public reading sections. 100 standalone records retained for compatibility |
-| Dictionaries | 49 dictionaries, 85,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
+| Dictionaries | 48 dictionaries, 82,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 4 packages, 19 activities and 57 ready-to-use examples in English, simplified Chinese and Japanese |
 | Built-in modes | 3 source definitions for the application build |
@@ -160,8 +160,8 @@ the default profile. Application integration needs a separate test.
 
 ## Recommended distribution
 
-The full resource set is approximately 352 MiB. Live2D files account for about
-211 MiB. The suggested default profile is about 97 MiB. It includes the
+The full resource set is approximately 351 MiB. Live2D files account for about
+211 MiB. The suggested default profile is about 96 MiB. It includes the
 browser runtimes, books, dictionaries, study packages, demo and starter
 texts, and Lafei (`live2d:7`). Original Gutenberg HTML audit sources are retained in the full
 repository but excluded from the default practice bundle. The other seven models can be loaded on demand.

@@ -53,6 +53,18 @@ def verify_body(body):
     require(digest(path) == body["sha256"], "Body checksum mismatch: " + body["path"])
 
 
+def verify_dictionary_inventory(rows, recorded, profile, summary):
+    paths = {row["body"]["path"] for row in rows}
+    ids = [row["id"] for row in rows]
+    require(len(paths) == len(ids) == summary["dictionaries"]
+            and sum(row["word_count"] for row in rows) == summary["dictionary_entries"],
+            "Dictionary summary or body count mismatch")
+    indexed = {name for name in recorded if name.startswith("dictionaries/") and name.endswith(".json")}
+    require(indexed == paths, "Dictionary inventory differs from the catalog")
+    require(profile["dictionaries"] == ids and paths <= set(profile["files"]),
+            "Default profile dictionary mismatch")
+
+
 def model_dependencies(entrypoint):
     model = read_json(entrypoint)
     refs = model.get("FileReferences", {})
@@ -176,6 +188,8 @@ def main():
         verify_body(prompt["skill"])
     require(catalogs["summary"]["prompts"] == len(prompt_sources), "Prompt summary count mismatch")
     require(manifest["counts"] == catalogs["summary"], "Manifest summary counts differ")
+    require(sum(r.get("source", {}).get("kind") == "cloudflare-public-object" for r in recorded.values())
+            == catalogs["summary"]["cloudflare_objects_verified"], "Source object count mismatch")
     dependencies = 0
     for model in catalogs["live2d"]:
         files = [item for name, item in recorded.items() if name.startswith(model["directory"])]
@@ -186,6 +200,7 @@ def main():
             require(safe_path(model["thumbnail"]).is_file(), "Missing model thumbnail")
 
     profile = read_json("profiles/default.json")
+    verify_dictionary_inventory(catalogs["dictionaries"], recorded, profile, catalogs["summary"])
     require(profile["courses"] == [c["id"] for c in catalogs["courses"]], "Default profile course mismatch")
     if anthology:
         require(profile["books"] == [b["id"] for b in catalogs["books"]], "Default profile must use public books only")
@@ -200,7 +215,7 @@ def main():
             'Default profile skill files differ')
     require(profile["prompts"] == [] and "catalogs/prompts.json" not in default_paths
             and not any(name.startswith("prompts/") for name in default_paths), "Build-only modes in runtime profile")
-    for name, key in (("books", "books"), ("dictionaries", "dictionaries"), ("articles", "articles"),
+    for name, key in (("books", "books"), ("articles", "articles"),
                       ("collections", "collections"), ("live2d", "models")):
         require(set(profile[key]) <= {item["id"] for item in catalogs[name]}, "Unknown default-profile ID: " + key)
     selected = [model for model in catalogs["live2d"] if model["included_in_default_profile"]]
