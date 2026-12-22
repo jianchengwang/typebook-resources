@@ -153,7 +153,7 @@ def make_plan(root):
             entry.update(body_ref(path, outputs[path] if path in outputs else file.read_bytes()))
         entry.setdefault('content_type', {'.json': 'application/json', '.py': 'text/x-python',
                                           '.md': 'text/markdown', '.html': 'text/html',
-                                          '.in': 'text/html'}[file.suffix])
+                                          '.svg': 'image/svg+xml', '.in': 'text/html'}[file.suffix])
         if path in payloads:
             entry.update(category='skill', source={'kind': 'original-typebook-skill'})
         if path in app_sources or path in templates:

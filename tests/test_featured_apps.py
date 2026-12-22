@@ -133,9 +133,12 @@ class FeaturedCatalogTest(unittest.TestCase):
         profile = read('profiles/default.json')
         self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves'])
         inventory = {f['path']: f for f in load_manifest(ROOT)['files']}
-        self.assertEqual(len(list(apps.source_refs(catalog))), 12)
+        self.assertEqual(len(list(apps.source_refs(catalog))), 16)
+        self.assertEqual(len({app['cover']['sha256'] for app in catalog}), len(catalog))
         for app in catalog:
             self.assertEqual(app['kind'], 'web')
+            self.assertEqual(app['cover'], apps.read_cover(ROOT,app['slug']))
+            self.assertEqual(profile['files'].count(app['cover']['path']), 1)
             self.assertEqual(set(app['sources']), set(apps.LOCALES))
             for locale, ref in app['sources'].items():
                 path = ref['path']
@@ -185,6 +188,13 @@ class FeaturedCatalogTest(unittest.TestCase):
             spec = [a for a in read(apps.FEATURED) if a['slug']=='casebook']
             (root/apps.FEATURED).write_text(json.dumps(spec))
             (page/'app.html.in').write_text((ROOT/'apps/casebook/app.html.in').read_text())
+            cover=page/'cover.svg'
+            with self.assertRaises(ValueError):
+                apps.build(root,write=True)
+            cover.write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 162"><script/></svg>')
+            with self.assertRaises(ValueError):
+                apps.build(root,write=True)
+            cover.write_bytes((ROOT/'apps/casebook/cover.svg').read_bytes())
             apps.build(root,write=True)
             (page/'en.html').write_text('edited output')
             with self.assertRaises(ValueError):

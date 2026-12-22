@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 from html.parser import HTMLParser
+import xml.etree.ElementTree as ET
 from import_hf_readers import ROOT, body_ref, require, safe_path
 
 CATALOG = 'catalogs/apps.json'
@@ -110,9 +111,28 @@ def read_page(root, relative, locale):
     return {'type':'html', 'title':page.title, 'html':html}, body_ref(relative, data)
 
 
+def read_cover(root, slug):
+    relative = f'apps/{slug}/cover.svg'
+    path = safe_path(root, relative)
+    require(path.is_file() and not path.is_symlink() and path.stat().st_size <= 24000,
+            'Invalid cover ' + relative)
+    data = path.read_bytes()
+    require(b'<!' not in data and b'<?' not in data, 'Unsupported XML in ' + relative)
+    svg = ET.fromstring(data)
+    ns = '{http://www.w3.org/2000/svg}'
+    shapes = {ns + tag for tag in ('g', 'rect', 'path', 'circle', 'ellipse', 'line', 'polygon')}
+    require(svg.tag == ns + 'svg' and svg.get('viewBox') == '0 0 320 162', 'Unexpected cover size')
+    for node in svg.iter():
+        require(node is svg or node.tag in shapes, 'Only vector shapes allowed in covers')
+        require(all(not k.lower().startswith('on') and k not in ('style','href') and '}' not in k
+                    and 'url' not in v.lower() for k,v in node.attrib.items()), 'Unsupported cover attribute')
+    return body_ref(relative, data)
+
+
 def source_refs(apps):
     for app in apps:
         yield from app['sources'].values()
+        yield app['cover']
 
 
 def localize(template, locale):
@@ -140,7 +160,8 @@ def build(root, write=False):
         require(template.is_file() and not template.is_symlink() and not template.parent.is_symlink()
                 and not template.parent.parent.is_symlink(), 'Invalid template')
         source = template.read_text(encoding='utf-8')
-        expected = {'app.html.in'} | {locale+'.html' for locale in LOCALES}
+        row['cover'] = read_cover(root,slug)
+        expected = {'app.html.in','cover.svg'} | {locale+'.html' for locale in LOCALES}
         if slug=='storybooks':
             expected.add('README.md')
         require(all(p.is_file() and not p.is_symlink() and p.name in expected
