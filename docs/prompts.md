@@ -1,94 +1,75 @@
-# TypeBook learning skills
+# Study packages and built-in modes
 
-The [catalog](../catalogs/prompts.json) contains 21 skills in six groups.
-Each task has a stable slug. The three core skills offer everyday conversation,
-English-only practice and copy typing. All 18 other tasks are individually selectable.
+[The study catalog](../catalogs/skills.json) lists four installable packages.
+Each record identifies a command, a revision, an activity count and two files.
+Check each file's relative path, byte length and SHA-256 before loading it.
 
-| Group | What to practise |
-| --- | --- |
-| Conversation | Talk naturally, use only English, choose a role-play or rehearse a café order, directions, hotel check-in or interview. |
-| Vocabulary | Recall words with delayed retries or learn collocations in context. |
-| Reading and writing | Generate an English typing passage, read for evidence, paraphrase a claim, or revise an email. |
-| Grammar | Repair a deliberate error, explain the change and retry in a new context. |
-| Children’s stories | Write a complete manuscript or make one story decision at a time. |
-| Image prompts | Illustrate a word, a scene, six prepositions, a four-panel sequence or one storybook page. |
+- `skills/<id>/SKILL.md` describes the teaching workflow, how to adjust the
+  level, when to ask for missing material and how to check the result.
+- `skills/<id>/skill.json` defines localized controls, selectable activities
+  and complete examples. Each activity's `demo_i18n` holds an object for each
+  of `en`, `zh-CN` and `ja`. The object's `type` matches the activity's `output`.
+  Open it directly with the matching widget or artifact renderer.
 
-The [activity packages](../catalogs/skills.json) have a separate catalog.
-Each package groups several activities behind a slash command. Individual
-learning skills do not add commands or install executable code.
+Once installed, all 14 activities can open an example without a model or
+network request. The host supplies the controls, grading, game engine and
+speech. Listening needs an available voice. Generating new content or sending
+an optional follow-up to a model is a separate action.
 
-## Read a skill
+## Check the examples
 
-Use [Cafe Conversation](../prompts/learn-cafe-dialogue/SKILL.md) and its
-[metadata](../prompts/learn-cafe-dialogue.json) as a working pair.
+Try each exercise in each language. Use the controls in the host app with
+the network disabled after installation. Instructions, clues and feedback
+follow the selected language. Keep the English being practised intact.
 
-1. Resolve the manifest against a pinned resource commit. Verify the size and
-   SHA-256 of `manifest.catalogs.prompts` before reading its entries.
-2. For each selected `id`, fetch the JSON at `path` and the Markdown at
-   `skill.path`. Paths are relative to the manifest and must equal
-   `prompts/<id>.json` and `prompts/<id>/SKILL.md`. Check the JSON against
-   the verified file inventory. Check the raw Markdown bytes against
-   `skill.bytes` and `skill.sha256`. A missing or invalid file fails the import.
-3. Read the UTF-8 Markdown with LF line endings. Its two-field YAML header
-   gives the slug as `name` and the English `description`. Match both with
-   the JSON metadata. A blank line separates the header and instructions.
-   The body is the only English source. The files use a final newline.
-4. For Chinese or Japanese instructions, use `prompt_i18n["zh-CN"]` or
-   `prompt_i18n.ja` from JSON. For other languages use the English body.
-   Use `title_i18n`, `description_i18n` and `selection_group_i18n` for
-   display. The JSON `name` is the English display title.
-5. Substitute `{{variable_name}}` once with the selected value or declared
-   default. Substitutions are literal. All three languages have the same
-   variables and occurrence counts. Never evaluate expressions in a value.
+| Package | Try this | Pass condition |
+| --- | --- | --- |
+| `/english` | Open the hotel cards and corrections. Compare “two night” with “two nights”. Rebuild the request from the sentence chunks. | The four-question quiz distinguishes leaving bags from picking them up. Enter `nights`, arrange “Could I leave my bags here until three?” and choose “I'll pick them up at three.” Check each explanation. |
+| `/typing` | Type the bakery story, focus drill and dialogue. | The title stays outside the typing area. The three bodies contain 60, 51 and 62 English words. The drill revisits `bake`, `wait` and `share`. Dialogue turns start on separate lines. |
+| `/create` | Turn the storybook pages, present the puddle slides and swap the names on the umbrella whiteboard. | Follow Mia's paper boat from launch to rescue in five pages. Translations appear only in Chinese and Japanese editions. The slides distinguish observation from prediction. The board opens on its own and shows who lends to whom. |
+| `/create` | On the umbrella page, offer a pen, then ask to borrow it. | The first choice explains the mistake. The retry succeeds. Both verbs are available as game cards. Listen, type and save target the selected English sentence. The question and image controls prepare editable prompts for confirmation. |
+| `/play` | Use the eight garden words in defense, spelling and listening. | The clue “You rest your head on it” points to `pillow`. The spelling hint gives `p` and six letters. Clues never name the answer. Check the audio without displaying the answer first. |
 
-The catalog includes the metadata needed to browse without fetching all the
-bodies. `selection_group` and `selection_tier` organize the picker. `tags`
-and `cefr_levels` describe the task. `output_type` selects text or image
-generation. `display_type` distinguishes a chat response from a reading passage.
+When reviewing a new lesson, check that only one quiz option fits, every
+hint leaves the learner a decision, and feedback names the useful difference.
+For listening, remove sound-alike pairs such as `sea` and `see`. For an A1
+request, prefer a concrete choice. At B1, ask for a reason or test the same
+idea in a new situation. If the learner wants feedback on work they have
+not supplied, request a short sample before correcting it.
 
-## Language and interaction
+## Build inputs
 
-Instruction language and learner support language are independent. A Japanese
-interface can serve an English exercise with French hints. Respect an explicit
-language choice first. For `feedback_language=auto`, use the configured first
-language or the language of the learner’s request. Provide this context to the
-selected model, including the image model where a translation is requested.
-English-only practice and copy-typing text stay in English.
+[The mode catalog](../catalogs/prompts.json) indexes three source pairs for
+the application build. English lives in each mode's `SKILL.md` and the paired
+JSON carries translations and metadata. The default profile omits this
+catalog and its source files. The application can compile the modes into its
+own bundle independently of installing the four packages.
 
-The four guided conversations understand `hint`, `feedback`, `pause`, `resume`
-and `finish`. The learner makes each decision. Corrections are grounded in the
-learner’s own words. When a host provides interactive tasks, a practice skill
-can present one question at a time and wait for an attempt.
+| Mode | Test input | Expected response |
+| --- | --- | --- |
+| `builtin-english-companion` | “A1. You work at a café. I want to order.” | Play the server, offer one short choice and wait. Use the requested first language for any guidance. |
+| `builtin-english-only` | “请用中文解释 postpone。” | Explain with an English example. Keep all output in English, with at most one optional follow-up. |
+| `builtin-typing-article` | “Write 60 A1 words about missing a bus.” | Supply only a short, coherent English passage with keyboard punctuation. |
 
-The manuscript skill returns text, a character sheet, numbered pages,
-illustration prompts and a clean reading copy. Use individual page prompts
-with an image model. Check spelling, translations and continuity before
-sharing the images. For vocabulary cards, choose `word` or `letter-tiles`.
-Tiles work best for a single short word.
-
-## Preview and maintain
-
-Render locally with Python 3. These commands do not contact a model.
+The following prints the selected instructions locally. Checking how a
+model follows them requires a separate run in the application.
 
 ```sh
-python3 tools/rebuild_prompts.py --render learn-cafe-dialogue --locale ja --values '{"order":"an iced tea","level":"A2","feedback_language":"French"}'
-python3 tools/rebuild_prompts.py --render image-vocabulary-card --values '{"word":"bell","label_layout":"letter-tiles"}'
+python3 tools/rebuild_prompts.py --render builtin-english-companion --locale ja
 ```
 
-Edit the Markdown body directly. Edit the two translated bodies, variables
-and labels in its paired JSON. Keep the front matter description synchronized.
-Use a JSON-style double-quoted YAML value for punctuation such as `: ` or `#`.
-The guide must fit in 16 KiB. Run the following checks before publishing.
+## Publish checks
+
+Increment the revision of each changed package. Keep `skill.json` within
+90,000 bytes and its guide within 12,000 bytes. Run the checks from the
+repository root. A clean rebuild has four packages, 42 localized examples
+and three built-in modes.
 
 ```sh
+python3 tools/rebuild_skills.py --write
 python3 tools/rebuild_prompts.py --write
-python3 tools/rebuild_prompts.py --check
 python3 tools/rebuild_skills.py --check
+python3 tools/rebuild_prompts.py --check
 python3 tools/verify.py
 python3 -m unittest discover -s tests -v
 ```
-
-For an authorized retirement, remove the matching JSON and Markdown together
-and pass `--remove-prompt <id>` to the write command. Core skills are protected.
-The builder updates metadata, inventory, hashes and the default profile.
-It leaves authored Markdown and translations intact.

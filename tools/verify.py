@@ -194,15 +194,14 @@ def main():
     require(sum(recorded[path]["bytes"] for path in profile["files"]) == profile["payload_bytes"], "Default-profile size mismatch")
     default_paths = set(profile["files"])
     require(profile['skills'] == [row['id'] for row in skills], 'Default profile skill mismatch')
-    require('catalogs/skills.json' in default_paths
-            and all(row[key]['path'] in default_paths for row in skills for key in ('body', 'guide')),
-            'Missing default-profile skill payload')
-    require(set(profile["prompts"]) == set(prompt_sources), "Default profile must include all prompts")
-    require(all(p["path"] in default_paths for p in catalogs["prompts"]), "Default profile missing prompt payload")
-    require(all(p["skill"]["path"] in default_paths for p in catalogs["prompts"]),
-            "Default profile missing prompt SKILL.md")
+    installed_packages = {path for path in default_paths if path.startswith('skills/')}
+    expected_packages = {row[key]['path'] for row in skills for key in ('body', 'guide')}
+    require('catalogs/skills.json' in default_paths and installed_packages == expected_packages,
+            'Default profile skill files differ')
+    require(profile["prompts"] == [] and "catalogs/prompts.json" not in default_paths
+            and not any(name.startswith("prompts/") for name in default_paths), "Build-only modes in runtime profile")
     for name, key in (("books", "books"), ("dictionaries", "dictionaries"), ("articles", "articles"),
-                      ("collections", "collections"), ("prompts", "prompts"), ("live2d", "models")):
+                      ("collections", "collections"), ("live2d", "models")):
         require(set(profile[key]) <= {item["id"] for item in catalogs[name]}, "Unknown default-profile ID: " + key)
     selected = [model for model in catalogs["live2d"] if model["included_in_default_profile"]]
     require(profile["models"] == [model["id"] for model in selected], "Default profile model flags differ")
@@ -219,17 +218,12 @@ def main():
         "articles": len(catalogs["articles"]), "collections": len(catalogs["collections"]),
         "skills": len(skills), "skill_activities": sum(row["count"] for row in skills),
         "prompts": len(catalogs["prompts"]),
-        "prompt_skills_verified": len(catalogs["prompts"]),
+        "built_in_modes_verified": len(catalogs["prompts"]),
+        "offline_skill_examples": sum(row["count"] for row in skills) * 3,
         "prompts_with_localized_titles": len(prompt_sources),
         "prompts_with_localized_bodies": len(prompt_sources),
         "prompts_with_localized_descriptions": len(prompt_sources),
-        "prompt_selection_groups": {group: sum(p["selection_group"] == group for p in prompt_sources.values())
-                                    for group in sorted({p["selection_group"] for p in prompt_sources.values()})},
-        "prompt_selection_tiers": {tier: sum(p["selection_tier"] == tier for p in prompt_sources.values())
-                                   for tier in ("core", "optional")},
         "prompt_body_locales": ["en", "zh-CN", "ja"],
-        "prompt_categories": {category: sum(p["category"] == category for p in prompt_sources.values())
-                              for category in ("english-learning", "typing-practice", "image-generation")},
         "models": len(catalogs["live2d"]),
         "model_dependencies_verified": dependencies, "default_profile_bytes": profile["payload_bytes"]
     }, indent=2))

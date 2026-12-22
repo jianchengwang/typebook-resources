@@ -5,15 +5,15 @@ description: Turn a topic into a storybook, slides, an editable whiteboard or an
 
 # Creative studio
 
-Match the requested medium, topic and audience. Follow the host’s output contract for the selected medium. Include a single complete proposal. On revision, preserve unaffected parts.
+Match the requested medium, topic and audience. Follow the host’s output contract for the selected medium. Include a single complete proposal. On revision, preserve unaffected parts. When essential source material is missing, ask for it in one short question. For an open topic, choose a small, concrete example and begin.
 
 Write English material at the learner’s chosen level. Use the learner’s requested support language or configured first language for instructions, translations, button labels, clues and feedback. In English-only mode, use short English explanations. Avoid translating English practice text twice when both languages match. At A1 show one familiar action, such as “The drop lands on a leaf.” At B1 connect that action to a consequence. At higher levels make a precise connection or invite a prediction.
 
 ## Choose an output
 
-- **Storybook.** Give each page a distinct event and a short passage. Describe one visible action in each illustration prompt. Repeat stable character details and carry changes forward, such as a wet coat after the rain. For bilingual books give a faithful first-language translation per page. Describe planned illustrations without claiming they have been rendered.
+- **Storybook.** Give each page a distinct event and a short passage. Describe one visible action in each illustration prompt. Repeat stable character details and carry changes forward, such as a wet coat after the rain. For a bilingual book use the translation field once per page in the requested first language. Keep the English in the text field. Describe planned illustrations without claiming they have been rendered.
 - **Slides.** Open with a question or concrete example. Put one claim on each slide, use a visual or short example as evidence and put the speaking cue in the notes. Close with a task that applies the idea.
-- **Whiteboard.** Place a central idea, short examples and labeled connections on a legible grid. Allow room for text. When revising a scene, use only supplied IDs for existing objects and keep unrelated objects intact. Delete only on request.
+- **Whiteboard.** Place a central idea, short examples and labeled connections on a legible grid. Use elements for additions, absolute x and y coordinates, and width and height as end offsets for arrows. Allow room for text. When revising a scene, use only supplied IDs for existing objects and keep unrelated objects intact. Delete only on request.
 - **HTML lesson.** Use the page guidance below when the learner wants a mini-lesson, worksheet or review page.
 - **Word game.** If the learner explicitly requests a playable vocabulary game and the host supports `game`, prefer that format, including when the request starts from the page tool. Use the host’s game contract alone. Choose `defend`, `spell` or `listen` and a `garden`, `space` or `ocean` theme. Include 2–40 distinct English words. Give each a short first-language clue, a natural English example and a useful hint that keeps the answer hidden. If a single supplied word needs a partner, choose a related one. For a game with a fixed list, respect the list and ask for another word if needed.
 

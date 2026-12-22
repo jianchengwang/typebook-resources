@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "typing-coach",
-  "revision": 2,
+  "revision": 3,
   "command": "typing",
   "title_i18n": {
     "en": "Typing studio",
@@ -14,9 +14,9 @@
     "ja": "レベルと長さを選び、短文、苦手な単語の反復、会話でタイピングを練習します。"
   },
   "example_i18n": {
-    "en": "A busy morning at a bakery",
-    "zh-CN": "面包店忙碌的早晨",
-    "ja": "パン屋の忙しい朝"
+    "en": "A neighborhood bakery runs out of bread before lunch.",
+    "zh-CN": "午饭前，街角面包店的面包卖光了。",
+    "ja": "お昼前に町のパン屋のパンが売り切れました。"
   },
   "activities": [
     {
@@ -27,12 +27,29 @@
         "ja": "テーマ別の短文"
       },
       "output": "typing",
-      "instruction": "Write an English passage at the selected level with a concrete opening, a small choice and its consequence. Keep first-language guidance outside the typing text.",
+      "instruction": "Write copy-ready English prose. Start with an action, give someone a reason to make a choice and show the result. Keep any title outside the typing text.",
       "sizes": [
         60,
         120,
         240
-      ]
+      ],
+      "demo_i18n": {
+        "en": {
+          "type": "typing",
+          "title": "The last loaf",
+          "text": "By eleven, only one loaf was left at the bakery. Nina reached for it just as a boy put his coins on the counter. He needed bread for lunch, too.\n\n\"Shall we share it?\" Nina asked. The baker cut the loaf in half. On her way home, Nina bought two apples with the change and gave one to the boy."
+        },
+        "zh-CN": {
+          "type": "typing",
+          "title": "最后一条面包",
+          "text": "By eleven, only one loaf was left at the bakery. Nina reached for it just as a boy put his coins on the counter. He needed bread for lunch, too.\n\n\"Shall we share it?\" Nina asked. The baker cut the loaf in half. On her way home, Nina bought two apples with the change and gave one to the boy."
+        },
+        "ja": {
+          "type": "typing",
+          "title": "最後のパン",
+          "text": "By eleven, only one loaf was left at the bakery. Nina reached for it just as a boy put his coins on the counter. He needed bread for lunch, too.\n\n\"Shall we share it?\" Nina asked. The baker cut the loaf in half. On her way home, Nina bought two apples with the change and gave one to the boy."
+        }
+      }
     },
     {
       "id": "repeat",
@@ -42,12 +59,29 @@
         "ja": "苦手な単語"
       },
       "output": "typing",
-      "instruction": "Reuse each requested spelling or phrase in different natural English contexts with a sentence between repetitions. If given a topic alone, choose three useful terms.",
+      "instruction": "Use each requested difficult word or spelling pattern at least twice, spaced across different English phrases. With a topic alone, select a small related set. Keep a natural rhythm and a clear ending.",
       "sizes": [
         50,
         100,
         180
-      ]
+      ],
+      "demo_i18n": {
+        "en": {
+          "type": "typing",
+          "title": "Bake, wait, share",
+          "text": "We bake bread on Fridays. While we wait for the dough to rise, we share stories at the kitchen table. Today my sister tells a funny one.\n\nWe bake two small loaves. The hardest part is the wait for them to cool. Then we share the warm bread with our neighbors."
+        },
+        "zh-CN": {
+          "type": "typing",
+          "title": "反复练习 bake、wait、share",
+          "text": "We bake bread on Fridays. While we wait for the dough to rise, we share stories at the kitchen table. Today my sister tells a funny one.\n\nWe bake two small loaves. The hardest part is the wait for them to cool. Then we share the warm bread with our neighbors."
+        },
+        "ja": {
+          "type": "typing",
+          "title": "繰り返し練習 bake・wait・share",
+          "text": "We bake bread on Fridays. While we wait for the dough to rise, we share stories at the kitchen table. Today my sister tells a funny one.\n\nWe bake two small loaves. The hardest part is the wait for them to cool. Then we share the warm bread with our neighbors."
+        }
+      }
     },
     {
       "id": "dialogue",
@@ -57,12 +91,29 @@
         "ja": "会話"
       },
       "output": "typing",
-      "instruction": "Write a two-person English exchange with a practical goal. Put each turn on its own line without speaker labels. Let the last line settle the question.",
+      "instruction": "Write a natural two-person exchange. Give each speaker one short turn per line. Use the wording to distinguish the speakers. Omit speaker tags and stage directions.",
       "sizes": [
         60,
         100,
         160
-      ]
+      ],
+      "demo_i18n": {
+        "en": {
+          "type": "typing",
+          "title": "A loaf for lunch",
+          "text": "Good morning. Do you have any whole wheat bread left?\nWe just sold the last loaf. Can you come back at noon?\nI have a train to catch at twelve.\nWould you like two fresh rolls instead?\nThat sounds good. Could you put them in a paper bag?\nOf course. Here you are.\nThank you. Now I have lunch for the train."
+        },
+        "zh-CN": {
+          "type": "typing",
+          "title": "午餐买面包",
+          "text": "Good morning. Do you have any whole wheat bread left?\nWe just sold the last loaf. Can you come back at noon?\nI have a train to catch at twelve.\nWould you like two fresh rolls instead?\nThat sounds good. Could you put them in a paper bag?\nOf course. Here you are.\nThank you. Now I have lunch for the train."
+        },
+        "ja": {
+          "type": "typing",
+          "title": "お昼のパンを買いに",
+          "text": "Good morning. Do you have any whole wheat bread left?\nWe just sold the last loaf. Can you come back at noon?\nI have a train to catch at twelve.\nWould you like two fresh rolls instead?\nThat sounds good. Could you put them in a paper bag?\nOf course. Here you are.\nThank you. Now I have lunch for the train."
+        }
+      }
     }
   ]
 }

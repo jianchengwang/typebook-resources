@@ -2,7 +2,7 @@
   {
     "schema_version": 1,
     "id": "english-coach",
-    "revision": 2,
+    "revision": 3,
     "command": "english",
     "title_i18n": {
       "en": "English coach",
@@ -17,19 +17,19 @@
     "count": 4,
     "body": {
       "path": "skills/english-coach/skill.json",
-      "sha256": "7ef411dee63250f5174b7da76420b305b0b50cba985ff70320c2ac895bae68d9",
-      "bytes": 2487
+      "sha256": "bb7ac676396086015f068c5d1603f49bf52504f837516f9097c26b340a659d17",
+      "bytes": 17756
     },
     "guide": {
       "path": "skills/english-coach/SKILL.md",
-      "sha256": "74b84aa8eb1917075c94dbdd6d4cd663a609d4693815dc93659dc439b01d5072",
-      "bytes": 2514
+      "sha256": "2a3f6dde4f3382d1793c30a11b669c21ac82fbc3e96eb883f8c971a702fbb651",
+      "bytes": 2507
     }
   },
   {
     "schema_version": 1,
     "id": "typing-coach",
-    "revision": 2,
+    "revision": 3,
     "command": "typing",
     "title_i18n": {
       "en": "Typing studio",
@@ -44,19 +44,19 @@
     "count": 3,
     "body": {
       "path": "skills/typing-coach/skill.json",
-      "sha256": "98eedfd3ef6ba11a54eaf3f4ddf186e2155bf5579846a74d7f4168c47fe81c04",
-      "bytes": 2014
+      "sha256": "74c5171515ddd53e3f44a09543decc79f331a25d78a44e8d400387a3ed556edc",
+      "bytes": 5920
     },
     "guide": {
       "path": "skills/typing-coach/SKILL.md",
-      "sha256": "8bf5d3f7126db4de223c625e13f7ce01f160ef8c344052c3ce5d6c75ee0e9861",
-      "bytes": 1941
+      "sha256": "b8466330282dd4c3a9edec93e5070437b400f60272d9d45baacf62be6b659476",
+      "bytes": 2135
     }
   },
   {
     "schema_version": 1,
     "id": "creative-studio",
-    "revision": 2,
+    "revision": 3,
     "command": "create",
     "title_i18n": {
       "en": "Creative studio",
@@ -71,13 +71,40 @@
     "count": 4,
     "body": {
       "path": "skills/creative-studio/skill.json",
-      "sha256": "8e6ef56a37c82ba37fa4127d757279414a039a60fb50ff40219fb0a122cdf373",
-      "bytes": 2646
+      "sha256": "62ed61cdbcce9d3a284fef0fac8db2a4c762343614db8d8ec14db6059ff4e1dd",
+      "bytes": 38689
     },
     "guide": {
       "path": "skills/creative-studio/SKILL.md",
-      "sha256": "d4d355ab6db19cd019c599ed1afd2516169d47897235c4fea309567f1c5eeb05",
-      "bytes": 4742
+      "sha256": "ac5ee7a0fdd0b9ad3e2b3643769e38b0fd450054d0207a744b4e145f1d2977e9",
+      "bytes": 5045
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "word-arcade",
+    "revision": 1,
+    "command": "play",
+    "title_i18n": {
+      "en": "Word games",
+      "zh-CN": "单词游戏",
+      "ja": "単語ゲーム"
+    },
+    "description_i18n": {
+      "en": "Pick a topic and a game. Answer with a word, spelling or sound. Save your game to resume later.",
+      "zh-CN": "自选主题，闯关练习选词、拼写或听音。加入资料库后可以继续上次的进度。",
+      "ja": "テーマを決めて、単語選択、つづり、聞き取りに挑戦。マイ教材に保存して再開できます。"
+    },
+    "count": 3,
+    "body": {
+      "path": "skills/word-arcade/skill.json",
+      "sha256": "7a609a531dbe1183577aa7ce00f7b635be416266410650179617df53355a5739",
+      "bytes": 19038
+    },
+    "guide": {
+      "path": "skills/word-arcade/SKILL.md",
+      "sha256": "6f9a82cb3b8171e4a2df0fb3f5336ba6782529c3f1ce8e1e5d1d7f670a20c62b",
+      "bytes": 2346
     }
   }
 ]

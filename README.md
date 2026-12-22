@@ -13,8 +13,8 @@ the application source remains in its existing repository.
 | Books | 117 entries, including 17 course books and 100 library books (96 English originals for young readers, 3 retained books and one 64-story anthology). 3,167 public reading sections. 100 standalone records retained for compatibility |
 | Dictionaries | 49 dictionaries, 85,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
-| Study skills | 3 packages with 11 activities for English, typing and creative work, with English, Chinese and Japanese controls |
-| Learning prompts | 21 individual skills with English instructions and Chinese and Japanese translations |
+| Study skills | 4 packages, 14 activities and 42 ready-to-use examples in English, simplified Chinese and Japanese |
+| Built-in modes | 3 source definitions for the application build |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 
@@ -77,41 +77,28 @@ The existing English `title`, chapter text and original credits are unchanged.
 See [the field contract and reproducible editing workflow](docs/book-titles.md).
 Application integration is separate; this resource update does not deploy the site.
 
-## Learning skills
-
-The [prompt catalog](catalogs/prompts.json) lists 21 individual skills. Each
-has a required `prompts/<id>/SKILL.md` containing its English instructions.
-The paired JSON supplies Chinese and Japanese translations, localized labels,
-input variables and output settings. The catalog records a path, byte count
-and SHA-256 for each Markdown file. See [the skill format and rendering
-examples](docs/prompts.md).
-
-Pick a conversation partner, rehearse a specific situation, practise vocabulary
-or grammar, revise a text, or build a story. The five image skills produce
-illustration instructions for an image model. The typing skill supplies clean
-English prose. The learner’s first language guides hints and translations.
-English-only mode keeps every visible response in English.
-
 ## Activity packages
 
-The [package catalog](catalogs/skills.json) offers three guided workflows with
-11 activities. Each package has a portable `SKILL.md` and a `skill.json`
-containing labels, examples, a slash command and a choice of activities.
+Choose a package from the [study catalog](catalogs/skills.json), open an
+activity, then try its built-in example. Once installed, every activity
+has an example that opens without a model request. To make a new exercise,
+choose a topic and level, or supply your own material.
 
-| Package | Command | Activities |
+| Package | Command | Try it |
 | --- | --- | --- |
-| [English coach](skills/english-coach/SKILL.md) | `/english` | Vocabulary cards, sentence correction, sentence analysis and quizzes |
-| [Typing studio](skills/typing-coach/SKILL.md) | `/typing` | Passages, focused drills and dialogues |
-| [Creative studio](skills/creative-studio/SKILL.md) | `/create` | Storybooks, slides, editable whiteboards and interactive HTML lessons |
+| [English coach](skills/english-coach/SKILL.md) | `/english` | Learn hotel phrases, fix a request and rebuild it from chunks in a graded quiz |
+| [Typing studio](skills/typing-coach/SKILL.md) | `/typing` | Type a bakery story, practise three recurring words or play out a dialogue |
+| [Creative studio](skills/creative-studio/SKILL.md) | `/create` | Read a storybook, present a science lesson, edit a diagram or try an interactive page |
+| [Word games](skills/word-arcade/SKILL.md) | `/play` | Identify everyday objects from clues, spell words or practise listening |
 
-TypeBook supplies the renderers. A page can offer pronunciation, typing,
-saving, follow-up prompts, illustration prompts and immediate quiz feedback.
-The learner confirms model requests. For a playable word game, the host
-provides `/play`. These packages contain only instructions and metadata.
+Each package pairs a `SKILL.md` guide with a `skill.json` file for the
+controls and exercises. The host renders the activities and provides speech
+and game controls. The [three built-in modes](catalogs/prompts.json) are
+build inputs. The default installation includes only the four activity
+packages in its skill list.
 
-After changing a package, increment its revision and run
-`python3 tools/rebuild_skills.py --write`. The catalog records separate
-byte lengths and hashes for its guide and activity definitions.
+See [example checks and authoring notes](docs/prompts.md) for what to
+test before publishing.
 
 ## Layout
 
@@ -125,8 +112,8 @@ books/                       Chapter text and covers
 collections/demo-anthology/  Original demo articles
 articles/starter/            Existing additional starter articles
 dictionaries/                Complete official dictionary JSON
-prompts/                     Individual SKILL.md files, translations and metadata
-skills/                      SKILL.md instructions and declarative activity metadata
+prompts/                     Three built-in mode sources and translations for the app build
+skills/                      Package guides, activity controls and localized offline examples
 live2d/models/               All eight model directories and their dependencies
 paradee/, onnx-runtime/      Existing browser speech assets
 tools/verify.py              Offline integrity and dependency checks
@@ -137,8 +124,9 @@ tools/hf_readers.json        Curated reading list and upstream checksums
 tools/book_titles.json       English, Chinese and Japanese book display titles
 tools/story_anthology.py     Shared-body anthology and reversible old/new ID mapping
 catalogs/standalone-readers.json  Preserved short-reader records, not public listings
-tools/rebuild_prompts.py     Validate individual skills, render instructions and rebuild the catalog
-tools/rebuild_skills.py      Offline skill and activity checks and catalog generation
+tools/rebuild_prompts.py     Check and index built-in mode sources
+tools/rebuild_skills.py      Validate and index activity packages
+tools/skill_examples.py      Check exercise content, grading and offline interactions
 tests/                       Offline importer, prompt and skill regression tests
 docs/                       Hosting, frontend integration and rights notes
 ```
@@ -167,21 +155,21 @@ python3 -m unittest discover -s tests -v
 
 The validator checks every recorded file's size and SHA-256, dictionary entry
 counts, anthology/archive mappings, per-story credits, chapter references,
-prompt files, skills, model dependencies and the default profile. This validates a resource repository, not a running TypeBook application.
+built-in modes, activity packages, offline examples, model dependencies and
+the default profile. Application integration needs a separate test.
 
 ## Recommended distribution
 
 The full resource set is approximately 352 MiB. Live2D files account for about
 211 MiB. The suggested default profile is about 97 MiB. It includes the
-browser runtimes, books, dictionaries, prompts, study skills, demo and starter
+browser runtimes, books, dictionaries, study packages, demo and starter
 texts, and Lafei (`live2d:7`). Original Gutenberg HTML audit sources are retained in the full
 repository but excluded from the default practice bundle. The other seven models can be loaded on demand.
 
 TypeBook's resource import dialog follows this public repository's `main` by
 default, with a pinned commit as a fallback, and verifies downloaded catalogs and
-text payloads. A published commit URL provides a reproducible snapshot. New
-prompts must be published and explicitly imported before existing users can
-select them. The default profile also describes a possible smaller bundled distribution.
+text payloads. A published commit URL provides a reproducible snapshot. The
+default profile defines a smaller distribution for bundled installations.
 Load individual dictionaries, chapters and models only when opened;
 shipping static files does not require downloading all of them at startup.
 

@@ -1,7 +1,7 @@
 # Frontend resource assessment
 
-This assessment dates from November 2, 2026. The December 21 default
-profile now includes Lafei and three study skills. References to the original
+This assessment dates from November 2, 2026. The December 22 default
+profile includes Lafei and four study packages with offline examples. References to the original
 Yuki fallback below describe the application at the time of the assessment.
 
 Publication decision: the user selected the public resource repository as the
@@ -34,7 +34,7 @@ profile's total, and are already part of the application today.
 ## Migration sequence
 
 1. Add a resource-source interface that provides collection, book, article,
-   dictionary, prompt and model catalogs from a versioned manifest.
+   dictionary, study package and model catalogs from a versioned manifest.
 2. Implement bundled-static and remote-manifest adapters. Preserve the current
    API adapter until local reading and import flows work.
 3. Resolve and validate relative paths, IDs, counts, checksums, payload types

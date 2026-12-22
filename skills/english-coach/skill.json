@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "english-coach",
-  "revision": 2,
+  "revision": 3,
   "command": "english",
   "title_i18n": {
     "en": "English coach",
@@ -14,9 +14,9 @@
     "ja": "場面や英文から単語カード、添削、文の分解、ミニテストを作ります。"
   },
   "example_i18n": {
-    "en": "Checking in at a hotel after a long flight",
-    "zh-CN": "长途飞行后在酒店办理入住",
-    "ja": "長いフライトの後、ホテルでチェックインする"
+    "en": "Arrive before check-in and ask to leave two bags until three.",
+    "zh-CN": "比入住时间早到了，想把两个包寄存到三点。",
+    "ja": "チェックインまで時間があるので、3時まで荷物を二つ預けたい。"
   },
   "activities": [
     {
@@ -27,12 +27,92 @@
         "ja": "単語カード"
       },
       "output": "flashcards",
-      "instruction": "Choose reusable English expressions or words for the supplied context. Give each a short first-language meaning and one natural English example. For an explicit word game, use the host game format.",
+      "instruction": "Create useful English flashcards for a single practical goal. Pick one reusable expression per card. Add a context-specific first-language meaning and a natural English example that uses the expression.",
       "sizes": [
         4,
         6,
         8
-      ]
+      ],
+      "demo_i18n": {
+        "en": {
+          "type": "flashcards",
+          "title": "Before check-in",
+          "items": [
+            {
+              "term": "check in",
+              "meaning": "Tell the front desk you have arrived for your stay.",
+              "example": "I'd like to check in, please."
+            },
+            {
+              "term": "a reservation under",
+              "meaning": "A booking listed under the name that follows.",
+              "example": "I have a reservation under Kim."
+            },
+            {
+              "term": "leave my bags",
+              "meaning": "Ask someone to keep your bags while you are away.",
+              "example": "Could I leave my bags here until three?"
+            },
+            {
+              "term": "pick them up",
+              "meaning": "Return to collect the bags you mentioned.",
+              "example": "I'll pick them up at three."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "flashcards",
+          "title": "入住前先寄存行李",
+          "items": [
+            {
+              "term": "check in",
+              "meaning": "在酒店前台办理入住。",
+              "example": "I'd like to check in, please."
+            },
+            {
+              "term": "a reservation under",
+              "meaning": "以某个姓名登记的预订，后面接预订人姓名。",
+              "example": "I have a reservation under Kim."
+            },
+            {
+              "term": "leave my bags",
+              "meaning": "把行李暂时留给对方保管。",
+              "example": "Could I leave my bags here until three?"
+            },
+            {
+              "term": "pick them up",
+              "meaning": "回来取之前提到的行李。代词 them 放在 pick 和 up 之间。",
+              "example": "I'll pick them up at three."
+            }
+          ]
+        },
+        "ja": {
+          "type": "flashcards",
+          "title": "チェックイン前に荷物を預ける",
+          "items": [
+            {
+              "term": "check in",
+              "meaning": "ホテルのフロントで宿泊の手続きをする。",
+              "example": "I'd like to check in, please."
+            },
+            {
+              "term": "a reservation under",
+              "meaning": "後ろに続く名前で入っている予約。",
+              "example": "I have a reservation under Kim."
+            },
+            {
+              "term": "leave my bags",
+              "meaning": "荷物を一時的に預ける。",
+              "example": "Could I leave my bags here until three?"
+            },
+            {
+              "term": "pick them up",
+              "meaning": "先ほどの荷物を受け取りに戻る。them は pick と up の間に置きます。",
+              "example": "I'll pick them up at three."
+            }
+          ]
+        }
+      }
     },
     {
       "id": "revise",
@@ -42,7 +122,72 @@
         "ja": "英文添削"
       },
       "output": "correction",
-      "instruction": "Preserve the intended meaning and register. Pair each useful correction with a brief first-language reason, up to four. If the wording works, say so. Ask for the sentence when it is missing."
+      "instruction": "Use one correction card per change, up to four. Keep the learner’s meaning and register. Quote the original, give the smallest useful English revision and explain the change in the first language. If the sentence is missing, ask for it.",
+      "demo_i18n": {
+        "en": {
+          "type": "correction",
+          "title": "Three small fixes at the front desk",
+          "items": [
+            {
+              "original": "I booked a room for two night.",
+              "revised": "I booked a room for two nights.",
+              "why": "Two means more than one. Use the plural nights. Try changing two to three."
+            },
+            {
+              "original": "Could I to leave my bags here?",
+              "revised": "Could I leave my bags here?",
+              "why": "After could I, use the base verb leave. The same pattern works in “Could I pay now?”"
+            },
+            {
+              "original": "I'll pick up them at three.",
+              "revised": "I'll pick them up at three.",
+              "why": "With a pronoun, put it between pick and up. For one bag, say “pick it up”."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "correction",
+          "title": "前台英语，改好这三处",
+          "items": [
+            {
+              "original": "I booked a room for two night.",
+              "revised": "I booked a room for two nights.",
+              "why": "两晚超过一晚，night 要用复数 nights。换成三晚，词尾也要保留 s。"
+            },
+            {
+              "original": "Could I to leave my bags here?",
+              "revised": "Could I leave my bags here?",
+              "why": "Could I 后面直接接动词原形 leave。换成付款也一样，可以说 “Could I pay now?”"
+            },
+            {
+              "original": "I'll pick up them at three.",
+              "revised": "I'll pick them up at three.",
+              "why": "用代词指行李时，把 them 放在 pick 和 up 之间。只有一个包就说 “pick it up”。"
+            }
+          ]
+        },
+        "ja": {
+          "type": "correction",
+          "title": "フロントで使う英語を3か所直す",
+          "items": [
+            {
+              "original": "I booked a room for two night.",
+              "revised": "I booked a room for two nights.",
+              "why": "2泊なので night を複数形の nights にします。3泊に変えても s が必要です。"
+            },
+            {
+              "original": "Could I to leave my bags here?",
+              "revised": "Could I leave my bags here?",
+              "why": "Could I の後には原形の leave を置きます。支払いなら “Could I pay now?” と言えます。"
+            },
+            {
+              "original": "I'll pick up them at three.",
+              "revised": "I'll pick them up at three.",
+              "why": "代名詞の them は pick と up の間です。荷物が一つなら “pick it up” になります。"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "parse",
@@ -52,7 +197,84 @@
         "ja": "文を分解"
       },
       "output": "sentence",
-      "instruction": "Break one English sentence into meaningful chunks in source order, explaining each role in the first language. If given only a topic, write a natural sentence first."
+      "instruction": "Split one English sentence into meaningful chunks in source order. Keep every word and punctuation mark. Use short first-language labels and notes. For a topic alone, first compose a natural sentence.",
+      "demo_i18n": {
+        "en": {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Could I",
+              "label": "Polite request",
+              "note": "Ask for permission. Use the base verb next."
+            },
+            {
+              "text": "leave my bags",
+              "label": "Action and object",
+              "note": "Leave means to let the bags stay while you go elsewhere."
+            },
+            {
+              "text": "here",
+              "label": "Place",
+              "note": "Here refers to the place where you are speaking."
+            },
+            {
+              "text": "until three?",
+              "label": "End time",
+              "note": "Until marks when the storage ends. Replace three with noon to change the time."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Could I",
+              "label": "礼貌请求",
+              "note": "礼貌地询问自己能否做某事，接下来放动词原形。"
+            },
+            {
+              "text": "leave my bags",
+              "label": "动作和物品",
+              "note": "这里的 leave 是让行李留在原处，自己暂时离开。"
+            },
+            {
+              "text": "here",
+              "label": "地点",
+              "note": "here 指说话人所在的地方，在这个情境里就是酒店前台。"
+            },
+            {
+              "text": "until three?",
+              "label": "截止时间",
+              "note": "until 表示一直到某个时间。试着把 three 换成 noon，说成寄存到中午。"
+            }
+          ]
+        },
+        "ja": {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Could I",
+              "label": "丁寧な依頼",
+              "note": "自分が何かをしてよいか尋ねます。後ろに動詞の原形を置きます。"
+            },
+            {
+              "text": "leave my bags",
+              "label": "動作と対象",
+              "note": "ここでの leave は、自分が出かける間、荷物を置いておくことです。"
+            },
+            {
+              "text": "here",
+              "label": "場所",
+              "note": "here は今話している場所、この場面ではホテルのフロントを指します。"
+            },
+            {
+              "text": "until three?",
+              "label": "終了時刻",
+              "note": "until は預ける時間の終わりを示します。正午までなら three を noon に替えます。"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "test",
@@ -62,12 +284,170 @@
         "ja": "ミニテスト"
       },
       "output": "practice",
-      "instruction": "Use a mix of choice, gap-fill and word order. Supply a single defensible answer per item, a first-language hint that keeps it hidden, and a reason after the attempt.",
+      "instruction": "Mix choice, fill and ordering tasks. For each, include a first-language hint that leaves the answer hidden and an explanation for review. Check for one defensible solution and accept equivalent spellings where relevant.",
       "sizes": [
         3,
         4,
         6
-      ]
+      ],
+      "demo_i18n": {
+        "en": {
+          "type": "practice",
+          "title": "Check in at a hotel",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "Your room is not ready. You want the hotel to keep your bags. What do you ask?",
+              "options": [
+                "Could I pick up my bags?",
+                "Could I leave my bags here?",
+                "Could I change my room?"
+              ],
+              "answer": "Could I leave my bags here?",
+              "hint": "You will come back for the bags later.",
+              "why": "Leave means the bags stay here. Pick up means you have come to collect them."
+            },
+            {
+              "kind": "fill",
+              "prompt": "Use the correct form of night. “I booked a room for two ___.”",
+              "answers": [
+                "nights"
+              ],
+              "hint": "Does two mean one or more than one?",
+              "why": "Two calls for the plural. Say “one night” and “two nights”."
+            },
+            {
+              "kind": "order",
+              "prompt": "Make a polite request to keep your bags here until three.",
+              "order": [
+                "Could I",
+                "leave",
+                "my bags",
+                "here",
+                "until three?"
+              ],
+              "hint": "Start with a request. Put the end time last.",
+              "why": "After “Could I”, put the action and the bags together. Place comes before time here."
+            },
+            {
+              "kind": "choice",
+              "prompt": "Which sentence is correct when you will collect the bags at three?",
+              "options": [
+                "I'll pick up them at three.",
+                "I'll pick at three them up.",
+                "I'll pick them up at three."
+              ],
+              "answer": "I'll pick them up at three.",
+              "hint": "Watch the position of the pronoun.",
+              "why": "Put a pronoun between pick and up. With one bag, say “I’ll pick it up at three.”"
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "practice",
+          "title": "酒店入住小测",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "房间还没准备好。你想让酒店代管行李，应该怎么问？",
+              "options": [
+                "Could I pick up my bags?",
+                "Could I leave my bags here?",
+                "Could I change my room?"
+              ],
+              "answer": "Could I leave my bags here?",
+              "hint": "你要过一会儿才回来拿行李。",
+              "why": "leave 表示把行李留下。pick up 用在回来取行李时。"
+            },
+            {
+              "kind": "fill",
+              "prompt": "填入 night 的正确形式。“I booked a room for two ___.”",
+              "answers": [
+                "nights"
+              ],
+              "hint": "看看 two 表示的数量。",
+              "why": "two 后用复数。对比 one night 和 two nights。"
+            },
+            {
+              "kind": "order",
+              "prompt": "把词组排成一句礼貌请求，想把行李寄存到三点。",
+              "order": [
+                "Could I",
+                "leave",
+                "my bags",
+                "here",
+                "until three?"
+              ],
+              "hint": "先提出请求，把截止时间放到最后。",
+              "why": "Could I 后面先放动作和物品，再说地点和截止时间。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "你会在三点回来取包，哪句说法正确？",
+              "options": [
+                "I'll pick up them at three.",
+                "I'll pick at three them up.",
+                "I'll pick them up at three."
+              ],
+              "answer": "I'll pick them up at three.",
+              "hint": "留意代词 them 的位置。",
+              "why": "把代词放在 pick 和 up 中间。只有一个包时说 “I’ll pick it up at three.”"
+            }
+          ]
+        },
+        "ja": {
+          "type": "practice",
+          "title": "ホテルのチェックインに挑戦",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "まだ部屋に入れません。荷物を預けたいとき、どう尋ねますか。",
+              "options": [
+                "Could I pick up my bags?",
+                "Could I leave my bags here?",
+                "Could I change my room?"
+              ],
+              "answer": "Could I leave my bags here?",
+              "hint": "荷物は後で取りに戻ります。",
+              "why": "leave は荷物を預けるとき、pick up は受け取りに来たときに使います。"
+            },
+            {
+              "kind": "fill",
+              "prompt": "night を適切な形にしてください。“I booked a room for two ___.”",
+              "answers": [
+                "nights"
+              ],
+              "hint": "two が表す数に注目しましょう。",
+              "why": "two の後では複数形です。one night と two nights を比べましょう。"
+            },
+            {
+              "kind": "order",
+              "prompt": "3時まで荷物を預けたいと丁寧に頼む文に並べます。",
+              "order": [
+                "Could I",
+                "leave",
+                "my bags",
+                "here",
+                "until three?"
+              ],
+              "hint": "依頼の表現で始め、時刻を最後に置きます。",
+              "why": "Could I の後に動作と荷物を続け、場所、時刻の順に並べます。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "3時に荷物を受け取ると伝える正しい文はどれですか。",
+              "options": [
+                "I'll pick up them at three.",
+                "I'll pick at three them up.",
+                "I'll pick them up at three."
+              ],
+              "answer": "I'll pick them up at three.",
+              "hint": "代名詞 them の位置に注目します。",
+              "why": "代名詞は pick と up の間に置きます。一つなら “I’ll pick it up at three.” です。"
+            }
+          ]
+        }
+      }
     }
   ]
 }

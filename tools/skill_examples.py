@@ -1,0 +1,185 @@
+"""Offline checks for official, ready-to-play examples. Keep unsupported fields out of published demos."""
+from html.parser import HTMLParser
+import json
+import re
+
+from import_hf_readers import require
+
+
+def text(value, limit):
+    return (isinstance(value, str) and 0 < len(value) <= limit and value.strip() == value
+            and not re.search(r"[\x00-\x09\x0b-\x1f\u202a-\u202e\u2066-\u2069]", value))
+
+
+def row(item, **fields):
+    require(isinstance(item, dict) and set(item) == set(fields)
+            and all(text(item[k], limit) for k, limit in fields.items()), "Invalid example text fields")
+
+
+def items(values, low, high):
+    require(isinstance(values, list) and low <= len(values) <= high, "Invalid example item count")
+    return values
+
+
+def question(item):
+    require(isinstance(item, dict), "Missing question")
+    data = dict(item)
+    kind = data.pop("kind", "")
+    if kind == "choice":
+        options = items(data.pop("options", None), 2, 5)
+        require(all(text(s, 200) for s in options) and len(set(options)) == len(options)
+                and data.pop("answer", None) in options, "Choice must have one matching answer")
+    elif kind == "fill":
+        answers = items(data.pop("answers", None), 1, 5)
+        require(all(text(s, 160) and any(c.isalnum() for c in s) for s in answers), "Missing fill answer")
+    elif kind == "order":
+        tokens = items(data.pop("order", None), 2, 14)
+        require(all(text(s, 80) for s in tokens) and len(set(tokens)) >= 2, "Invalid ordering task")
+    else:
+        raise ValueError("Unknown practice type")
+    row(data, prompt=360, hint=200, why=480)
+
+
+def game(example, activity):
+    require(set(example) == {"type", "title", "mode", "theme", "words"}
+            and example["mode"] == activity["id"] in {"defend", "spell", "listen"}
+            and example["theme"] in {"garden", "space", "ocean"}, "Game mode or theme mismatch")
+    seen = set()
+    for item in items(example["words"], 2, 40):
+        row(item, word=56, clue=220, hint=120, example=220)
+        target = item["word"].lower()
+        key = " ".join(target.replace("’", "'").rstrip("!?.,").split())
+        require(re.fullmatch(r"[a-z][a-z .,'’?!-]*", target) and key not in seen, "Invalid or duplicate game word")
+        seen.add(key)
+        exact = re.compile(r"(?<![a-z])" + re.escape(key) + r"(?![a-z])", re.I)
+        require(not exact.search(item["clue"]) and not exact.search(item["hint"]), "Game clue reveals answer")
+        require(exact.search(item["example"]), "Game example must demonstrate the target")
+        if example["mode"] == "spell":
+            require(re.search(r"(?<![a-z])" + key[0] + r"(?![a-z])", item["hint"], re.I)
+                    and str(sum(c.isalpha() for c in key)) in re.findall(r"\d+", item["hint"]),
+                    "Spelling hint needs the first letter and letter count")
+
+
+def shape(item):
+    allowed = {"type", "x", "y", "width", "height", "text", "strokeColor", "backgroundColor", "fontSize"}
+    require(isinstance(item, dict) and set(item) <= allowed, "Unknown example board field")
+    for k in ("x", "y", "width", "height"):
+        n = item.get(k)
+        limit = 50000 if k in ("x", "y") else 5000
+        require(type(n) in (int, float) and -limit <= n <= limit, "Invalid example coordinate")
+    if item.get("type") in ("arrow", "line"):
+        require(item["width"] or item["height"], "Empty connector")
+    else:
+        require(item.get("type") in ("rectangle", "text", "ellipse", "diamond")
+                and item["width"] > 0 and item["height"] > 0 and text(item.get("text"), 600), "Invalid board label")
+    if "fontSize" in item:
+        require(type(item["fontSize"]) is int and 12 <= item["fontSize"] <= 96, "Invalid font size")
+    for k in ("strokeColor", "backgroundColor"):
+        if k in item:
+            require(isinstance(item[k], str) and re.fullmatch(r"#[0-9a-fA-F]{3}(?:[0-9a-fA-F]{3})?|transparent",
+                                                           item[k]), "Invalid example board color")
+
+
+class Lesson(HTMLParser):
+    """Check that the bundled page's controls are operable by TypeBook offline."""
+    def __init__(self):
+        super().__init__()
+        self.words = set()
+        self.actions = set()
+        self.answers = None
+        self.quizzes = 0
+
+    def handle_starttag(self, tag, attrs):
+        props = dict(attrs)
+        require(tag in {"html", "head", "meta", "style", "title", "body", "main", "article", "footer", "header",
+                        "h1", "h2", "h3", "p", "b", "small", "div", "span", "button", "section", "strong", "em", "br"}
+                and not any(key.startswith("on") or key in {"http-equiv", "href", "src"} for key in props),
+                "Unsupported offline page markup")
+        if "data-word" in props:
+            row({k[5:]: props[k] for k in ("data-word", "data-clue", "data-example") if k in props},
+                word=56, clue=220, example=220)
+            self.words.add(props["data-word"].lower())
+        action = props.get("data-tb")
+        if action == "quiz":
+            require(tag == "section" and self.answers is None, "Invalid quiz section")
+            self.answers = []
+        elif tag == "button":
+            require(action in {"speak", "type", "save", "ask", "image", "right", "wrong"}
+                    and text(props.get("data-text"), 2000) and "disabled" not in props, "Unsupported page button")
+            if action in {"right", "wrong"}:
+                require(self.answers is not None, "Answer outside quiz")
+                self.answers.append(action)
+            self.actions.add(action)
+        else:
+            require(action is None, "Invalid page action")
+
+    def handle_endtag(self, tag):
+        if tag == "section" and self.answers is not None:
+            require(self.answers.count("right") == 1 and "wrong" in self.answers, "Unanswerable page quiz")
+            self.answers = None
+            self.quizzes += 1
+
+
+def validate_demo(activity, locale, demo):
+    output = activity["output"]
+    require(isinstance(demo, dict) and demo.get("type") == output, "Activity and example types differ")
+    if output != "sentence":
+        require(text(demo.get("title"), 100), "Missing example title")
+    if output == "game":
+        game(demo, activity)
+        return
+    field = {"flashcards": "items", "correction": "items", "sentence": "parts", "practice": "questions",
+             "typing": "text", "storybook": "pages", "slides": "slides", "whiteboard": "elements", "html": "html"}[output]
+    keys = {"type", field} | ({"title"} if output != "sentence" else set())
+    if output == "storybook":
+        keys.add("visualStyle")
+    require(set(demo) == keys, "Unexpected demo fields")
+    content = demo[field]
+    if output in ("flashcards", "correction", "sentence", "practice"):
+        require(len(json.dumps(demo, ensure_ascii=False)) <= 12000, "Oversized study example")
+    if output == "flashcards":
+        for card in items(content, 2, 8):
+            row(card, term=120, meaning=360, example=360)
+    elif output == "correction":
+        for correction in items(content, 1, 4):
+            row(correction, original=480, revised=480, why=480)
+            require(correction["original"] != correction["revised"], "Correction must change the original")
+    elif output == "sentence":
+        for part in items(content, 2, 10):
+            row(part, text=100, label=60, note=360)
+    elif output == "practice":
+        for item in items(content, 1, 6):
+            question(item)
+    elif output == "typing":
+        require(text(content, 50000) and content.isascii(), "Typing text must be keyboard-ready English")
+        require(any(abs(len(content.split()) - n) <= 0.1 * n for n in activity["sizes"]), "Typing length drift")
+    elif output == "storybook":
+        require(text(demo["visualStyle"], 2000), "Missing illustration style")
+        for page in items(content, 2, 12):
+            row(page, text=1200, illustrationPrompt=2000, **({"translation": 1200} if locale != "en" else {}))
+    elif output == "slides":
+        for slide in items(content, 2, 12):
+            require(isinstance(slide, dict), "Invalid slide")
+            fields = dict(slide)
+            require(all(text(s, 280) for s in items(fields.pop("bullets", None), 1, 6)), "Invalid slide bullet")
+            row(fields, title=140, notes=2000)
+    elif output == "whiteboard":
+        for item in items(content, 1, 100):
+            shape(item)
+    elif output == "html":
+        require(text(content, 220000) and not re.search(r"@import|url\s*\(", content, re.I), "Remote page assets")
+        page = Lesson()
+        page.feed(content)
+        page.close()
+        require(page.answers is None and page.quizzes and len(page.words) >= 2
+                and {"type", "speak", "save", "ask", "image"} <= page.actions, "Incomplete interactive page")
+
+
+def validate_examples(activity):
+    demos = activity["demo_i18n"]
+    require(isinstance(demos, dict) and set(demos) == {"en", "zh-CN", "ja"}, "Missing localized activity example")
+    for locale, demo in demos.items():
+        try:
+            validate_demo(activity, locale, demo)
+        except (ValueError, TypeError, KeyError) as exc:
+            raise ValueError(f"{activity['id']} / {locale}: {exc}") from exc

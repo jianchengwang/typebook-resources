@@ -8,6 +8,7 @@ import unittest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 from rebuild_skills import build_catalog, make_plan, validate
+from skill_examples import validate_examples
 
 
 class LessonExample(HTMLParser):
@@ -35,18 +36,149 @@ class LessonExample(HTMLParser):
 
 
 class StudySkillsTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.examples = {}
+        for folder in (ROOT / 'skills').iterdir():
+            package = json.loads((folder / 'skill.json').read_text())
+            for activity in package['activities']:
+                cls.examples[package['command'], activity['id']] = activity
+
     def test_complete_and_reproducible(self):
         catalog = build_catalog(ROOT)
-        self.assertEqual([r['command'] for r in catalog], ['english', 'typing', 'create'])
-        self.assertEqual(sum(row['count'] for row in catalog), 11)
+        self.assertEqual([r['command'] for r in catalog], ['english', 'typing', 'create', 'play'])
+        self.assertEqual(sum(row['count'] for row in catalog), 14)
         for row in catalog:
-            self.assertGreaterEqual(row['revision'], 2)
+            self.assertGreaterEqual(row['revision'], 1 if row['command'] == 'play' else 3)
+            self.assertLessEqual(row['body']['bytes'], 90000)
             guide = (ROOT / row['guide']['path']).read_text()
             self.assertIn('first language', guide)
             self.assertIn('A1', guide)
             self.assertIn('B1', guide)
         for path, data in make_plan(ROOT).items():
             self.assertEqual((ROOT / path).read_bytes(), data, path)
+
+    def test_each_activity_has_three_independent_usable_examples(self):
+        self.assertEqual(len(self.examples), 14)
+        for key, activity in self.examples.items():
+            with self.subTest(activity=key):
+                validate_examples(activity)
+                demos = activity['demo_i18n']
+                self.assertEqual(set(demos), {'en', 'zh-CN', 'ja'})
+                self.assertEqual(len({json.dumps(item, sort_keys=True) for item in demos.values()}), 3)
+                for language in demos:
+                    partial = copy.deepcopy(activity)
+                    partial['demo_i18n'].pop(language)
+                    with self.assertRaises(ValueError):
+                        validate_examples(partial)
+
+    def test_all_examples_reject_wrong_format_and_missing_required_data(self):
+        for key, original in self.examples.items():
+            for error in ('wrong-type', 'missing-body'):
+                with self.subTest(activity=key, error=error), self.assertRaises(ValueError):
+                    activity = copy.deepcopy(original)
+                    if error == 'wrong-type':
+                        activity['demo_i18n']['en']['type'] = 'other'
+                    else:
+                        activity['demo_i18n']['ja'] = {'type': activity['output'], 'title': 'Incomplete'}
+                    validate_examples(activity)
+
+    def test_hotel_examples_cover_the_same_request_and_quiz_can_be_graded(self):
+        for locale in ('en', 'zh-CN', 'ja'):
+            def example(name):
+                return self.examples['english', name]['demo_i18n'][locale]
+            line = ' '.join(part['text'] for part in example('parse')['parts'])
+            self.assertIn(line, [card['example'] for card in example('words')['items']])
+            questions = example('test')['questions']
+            self.assertEqual({q['kind'] for q in questions}, {'choice', 'fill', 'order'})
+            self.assertEqual(' '.join(next(q['order'] for q in questions if q['kind'] == 'order')), line)
+            for q in questions:
+                if q['kind'] == 'choice':
+                    self.assertEqual(q['options'].count(q['answer']), 1)
+                if q['kind'] == 'fill':
+                    self.assertTrue(all(answer not in q['hint'].lower() for answer in q['answers']))
+
+    def test_invalid_quiz_grading_data_is_rejected(self):
+        for index, change in [(0, {'answer': 'not an option'}), (0, {'options': ['same', 'same']}),
+                              (1, {'answers': []}), (1, {'answers': ['?']}), (2, {'order': ['one']})]:
+            activity = copy.deepcopy(self.examples['english', 'test'])
+            activity['demo_i18n']['zh-CN']['questions'][index].update(change)
+            with self.assertRaises(ValueError):
+                validate_examples(activity)
+
+    def test_typing_exercises_retain_plain_english(self):
+        for activity in ('passage', 'repeat', 'dialogue'):
+            samples = self.examples['typing', activity]['demo_i18n']
+            self.assertEqual(len({demo['text'] for demo in samples.values()}), 1)
+            body = samples['en']['text']
+            self.assertNotIn(samples['en']['title'], body)
+            if activity == 'repeat':
+                for word in ('bake', 'wait', 'share'):
+                    self.assertGreaterEqual(body.lower().split().count(word), 2)
+            if activity == 'dialogue':
+                self.assertGreaterEqual(len(body.splitlines()), 4)
+                self.assertNotIn(':', body)
+
+    def test_story_localization_and_character_continuity(self):
+        demos = self.examples['create', 'book']['demo_i18n']
+        for locale, demo in demos.items():
+            self.assertEqual(len(demo['pages']), 5)
+            for index, page in enumerate(demo['pages']):
+                self.assertEqual(page['text'], demos['en']['pages'][index]['text'])
+                self.assertIn('red paper', page['illustrationPrompt'])
+                self.assertEqual('translation' in page, locale != 'en')
+
+    def test_whiteboard_is_self_contained_and_labels_do_not_overlap(self):
+        for demo in self.examples['create', 'diagram']['demo_i18n'].values():
+            self.assertEqual(set(demo), {'title', 'type', 'elements'})
+            boxes = [element for element in demo['elements'] if element.get('text')]
+            for i, first in enumerate(boxes):
+                for second in boxes[i + 1:]:
+                    self.assertTrue(any(a[axis] + a[size] <= b[axis]
+                                        for a, b in ((first, second), (second, first))
+                                        for axis, size in (('x', 'width'), ('y', 'height'))))
+
+    def test_invalid_geometry_and_partial_board_edits_rejected(self):
+        for field, value in [('x', 10**350), ('y', float('nan')), ('height', 0), ('fontSize', 9)]:
+            activity = copy.deepcopy(self.examples['create', 'diagram'])
+            activity['demo_i18n']['en']['elements'][0][field] = value
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                validate_examples(activity)
+        for field in ('base', 'changes', 'remove', 'add'):
+            activity = copy.deepcopy(self.examples['create', 'diagram'])
+            activity['demo_i18n']['ja'][field] = []
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                validate_examples(activity)
+
+    def test_word_game_modes_preserve_a_playable_localized_vocabulary_set(self):
+        targets = ['pillow', 'towel', 'wallet', 'backpack', 'toothbrush', 'umbrella', 'mirror', 'spoon']
+        for locale, title in [('en', 'Garden defense · Everyday objects'), ('zh-CN', '花园保卫战 · 日常用品'),
+                              ('ja', '庭を守ろう・日用品')]:
+            for mode in ('defend', 'spell', 'listen'):
+                demo = self.examples['play', mode]['demo_i18n'][locale]
+                self.assertEqual((demo['mode'], demo['theme'], demo['title']), (mode, 'garden', title))
+                self.assertEqual([w['word'] for w in demo['words']], targets)
+                self.assertEqual(len({w['clue'] for w in demo['words']}), len(targets))
+                self.assertTrue(all(w['hint'] != w['clue'] for w in demo['words']))
+
+    def test_bad_game_clues_hints_and_repeated_words_rejected(self):
+        for patch in [{'word': 'TOWEL'}, {'clue': 'It is a PILLOW.'}, {'hint': 'p · 7'},
+                      {'hint': 't · 6'}, {'example': 'A bed.'}]:
+            activity = copy.deepcopy(self.examples['play', 'spell'])
+            activity['demo_i18n']['en']['words'][0].update(patch)
+            with self.subTest(change=patch), self.assertRaises(ValueError):
+                validate_examples(activity)
+
+    def test_broken_or_network_dependent_html_examples_rejected(self):
+        for before, after in [('data-tb="right"', 'data-tb="wrong"'), ('data-tb="ask"', 'data-tb="run"'),
+                              ('data-tb="ask"', 'data-tb="save"'), ('data-tb="image"', 'data-tb="speak"'),
+                              ('data-word="lend"', ''), ('<main>', '<main><script>test</script>'),
+                              ('<style>', '<style>@import "other.css";')]:
+            activity = copy.deepcopy(self.examples['create', 'page'])
+            page = activity['demo_i18n']['ja']
+            page['html'] = page['html'].replace(before, after)
+            with self.subTest(before=before), self.assertRaises(ValueError):
+                validate_examples(activity)
 
     def test_typing_lesson_actions_and_game_cards(self):
         guide = (ROOT / 'skills/creative-studio/SKILL.md').read_text()
@@ -73,7 +205,11 @@ class StudySkillsTest(unittest.TestCase):
         paths = set(profile['files'])
         self.assertIn('catalogs/skills.json', paths)
         self.assertEqual(profile['skills'], [r['id'] for r in catalog])
-        self.assertTrue(all(r[key]['path'] in paths for r in catalog for key in ('body', 'guide')))
+        self.assertEqual({path for path in paths if path.startswith('skills/')},
+                         {r[key]['path'] for r in catalog for key in ('body', 'guide')})
+        self.assertEqual(profile['prompts'], [])
+        self.assertNotIn('catalogs/prompts.json', paths)
+        self.assertFalse(any(path.startswith('prompts/') for path in paths))
         models = json.loads((ROOT / 'catalogs/live2d.json').read_text())
         self.assertEqual(profile['models'], ['live2d:7'])
         self.assertEqual([m['name'] for m in models if m['included_in_default_profile']], ['Lafei'])
@@ -89,7 +225,8 @@ class StudySkillsTest(unittest.TestCase):
             lambda s: s.update(schema_version=True),
             lambda s: s.update(revision=True),
             lambda s: s.update(command='image'),
-            lambda s: s.update(command='play'),
+            lambda s: s.update(command='skill'),
+            lambda s: s['activities'][0].pop('demo_i18n'),
             lambda s: s['activities'][0].update(output=[]),
             lambda s: s['title_i18n'].pop('ja'),
             lambda s: s['activities'].append(s['activities'][0]),

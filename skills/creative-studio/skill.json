@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "creative-studio",
-  "revision": 2,
+  "revision": 3,
   "command": "create",
   "title_i18n": {
     "en": "Creative studio",
@@ -14,9 +14,9 @@
     "ja": "テーマに合わせて絵本、スライド、編集できるホワイトボード、音読・タイピング・小テスト付きの HTML 教材を作ります。"
   },
   "example_i18n": {
-    "en": "How a single raindrop travels through a city",
-    "zh-CN": "一滴雨在城市里的旅行",
-    "ja": "街を旅する一粒の雨"
+    "en": "A puddle after the rain and the tiny things you can discover there.",
+    "zh-CN": "雨后的小水洼里藏着哪些有趣的发现？",
+    "ja": "雨上がりの水たまりで見つかる小さな発見。"
   },
   "activities": [
     {
@@ -27,12 +27,105 @@
         "ja": "絵本"
       },
       "output": "storybook",
-      "instruction": "Plan one visible action per page. Keep characters and illustrations consistent. If bilingual, translate each page into the chosen first language.",
+      "instruction": "Give each page one event, short English reading text and a self-contained illustration prompt. For translated editions use the translation field in the chosen first language. Preserve the same names, scale and visual details throughout.",
       "sizes": [
         3,
         5,
         8
-      ]
+      ],
+      "demo_i18n": {
+        "en": {
+          "type": "storybook",
+          "title": "The First Passenger",
+          "visualStyle": "A watercolor picture book with soft daylight, a shallow garden puddle and small, expressive gestures. Keep the boat the size of a hand and the ladybug much smaller. Leave the illustration free of lettering.",
+          "pages": [
+            {
+              "text": "Mia has a red paper boat. After the rain, she puts it in a little puddle.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Wide view. Mia crouches on the left bank of a shallow puddle. She sets the boat on the water. A small stone rises in the middle."
+            },
+            {
+              "text": "On a stone in the middle, a ladybug is trying to fly. Its wings are wet.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Close view at water level. A red ladybug with black spots opens its wet wings on the stone. The boat floats near the left bank."
+            },
+            {
+              "text": "\"Need a ride?\" Mia uses a long twig to push the boat over to the stone.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Side view. Mia reaches from the left bank with a long twig. The tip pushes the boat up to the stone. The spotted ladybug faces the boat."
+            },
+            {
+              "text": "The ladybug climbs in. A little wind carries the boat to a green leaf at the edge.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Overhead view. The spotted ladybug rides inside the boat. Small ripples trail from the stone to a broad green leaf on the right bank."
+            },
+            {
+              "text": "The ladybug steps onto the leaf. Mia smiles. Her boat has carried its first passenger home.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Close view from the right bank. The spotted ladybug rests on the green leaf. The empty boat touches its edge. Mia smiles behind it."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "storybook",
+          "title": "第一位乘客",
+          "visualStyle": "A watercolor picture book with soft daylight, a shallow garden puddle and small, expressive gestures. Keep the boat the size of a hand and the ladybug much smaller. Leave the illustration free of lettering.",
+          "pages": [
+            {
+              "text": "Mia has a red paper boat. After the rain, she puts it in a little puddle.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Wide view. Mia crouches on the left bank of a shallow puddle. She sets the boat on the water. A small stone rises in the middle.",
+              "translation": "米娅有一只红色的纸船。雨停了，她把纸船放进一个小水洼里。"
+            },
+            {
+              "text": "On a stone in the middle, a ladybug is trying to fly. Its wings are wet.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Close view at water level. A red ladybug with black spots opens its wet wings on the stone. The boat floats near the left bank.",
+              "translation": "水洼中央有一块石头，石头上一只瓢虫正想飞起来。它的翅膀湿了。"
+            },
+            {
+              "text": "\"Need a ride?\" Mia uses a long twig to push the boat over to the stone.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Side view. Mia reaches from the left bank with a long twig. The tip pushes the boat up to the stone. The spotted ladybug faces the boat.",
+              "translation": "“要搭船吗？”米娅用一根长树枝把纸船推到石头边。"
+            },
+            {
+              "text": "The ladybug climbs in. A little wind carries the boat to a green leaf at the edge.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Overhead view. The spotted ladybug rides inside the boat. Small ripples trail from the stone to a broad green leaf on the right bank.",
+              "translation": "瓢虫爬进了船里。一阵微风把纸船送到水边的一片绿叶旁。"
+            },
+            {
+              "text": "The ladybug steps onto the leaf. Mia smiles. Her boat has carried its first passenger home.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Close view from the right bank. The spotted ladybug rests on the green leaf. The empty boat touches its edge. Mia smiles behind it.",
+              "translation": "瓢虫爬上了绿叶。米娅笑了。她的小船把第一位乘客送回了家。"
+            }
+          ]
+        },
+        "ja": {
+          "type": "storybook",
+          "title": "はじめてのお客さん",
+          "visualStyle": "A watercolor picture book with soft daylight, a shallow garden puddle and small, expressive gestures. Keep the boat the size of a hand and the ladybug much smaller. Leave the illustration free of lettering.",
+          "pages": [
+            {
+              "text": "Mia has a red paper boat. After the rain, she puts it in a little puddle.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Wide view. Mia crouches on the left bank of a shallow puddle. She sets the boat on the water. A small stone rises in the middle.",
+              "translation": "ミアは赤い紙の船を持っています。雨上がりに、小さな水たまりに船を浮かべます。"
+            },
+            {
+              "text": "On a stone in the middle, a ladybug is trying to fly. Its wings are wet.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Close view at water level. A red ladybug with black spots opens its wet wings on the stone. The boat floats near the left bank.",
+              "translation": "真ん中の石の上で、テントウムシが飛ぼうとしています。羽がぬれています。"
+            },
+            {
+              "text": "\"Need a ride?\" Mia uses a long twig to push the boat over to the stone.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Side view. Mia reaches from the left bank with a long twig. The tip pushes the boat up to the stone. The spotted ladybug faces the boat.",
+              "translation": "「乗っていく？」ミアは長い小枝で船を石のそばまで押します。"
+            },
+            {
+              "text": "The ladybug climbs in. A little wind carries the boat to a green leaf at the edge.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Overhead view. The spotted ladybug rides inside the boat. Small ripples trail from the stone to a broad green leaf on the right bank.",
+              "translation": "テントウムシが乗り込みます。そよ風で船は水ぎわの緑の葉まで進みます。"
+            },
+            {
+              "text": "The ladybug steps onto the leaf. Mia smiles. Her boat has carried its first passenger home.",
+              "illustrationPrompt": "Soft watercolor. Mia has short dark curls, a mustard raincoat and yellow boots. The boat is folded from red paper. Close view from the right bank. The spotted ladybug rests on the green leaf. The empty boat touches its edge. Mia smiles behind it.",
+              "translation": "テントウムシが葉の上に降ります。ミアはにっこり。小さな船は初めてのお客さんを家まで送りました。"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "deck",
@@ -42,12 +135,110 @@
         "ja": "スライド"
       },
       "output": "slides",
-      "instruction": "Show one point and one concrete example per slide. Use the first language for useful presenter cues and English for practice lines.",
+      "instruction": "Open with a concrete question. Use one point per slide and short bullets. Put a speaking cue or likely misconception in the notes. End with a task the audience can try.",
       "sizes": [
         3,
         5,
         8
-      ]
+      ],
+      "demo_i18n": {
+        "en": {
+          "type": "slides",
+          "title": "A shrinking puddle",
+          "slides": [
+            {
+              "title": "Where did the puddle go?",
+              "bullets": [
+                "At nine, a puddle covers three paving stones.",
+                "At noon, it covers just one."
+              ],
+              "notes": "Ask learners to sketch the two outlines. Which fact did they observe, and what would they still need to explain?"
+            },
+            {
+              "title": "Water can enter the air",
+              "bullets": [
+                "Liquid water can turn into an invisible gas called water vapor.",
+                "This change is called evaporation.",
+                "Some water may also run off or soak into the ground."
+              ],
+              "notes": "Have the class say “Some water evaporates.” Ask what the word “some” leaves open. The smaller outline alone cannot tell us how much water took each route."
+            },
+            {
+              "title": "Try a fair comparison",
+              "bullets": [
+                "Add equal amounts of water to two identical shallow dishes.",
+                "Put one in sunlight and one in shade, with similar airflow.",
+                "Predict, then compare the water left after one hour."
+              ],
+              "notes": "Ask for a prediction with “I think … because …”. Measure at the same time. If the results look alike, repeat over a longer period and record what actually happens."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "slides",
+          "title": "越变越小的水洼",
+          "slides": [
+            {
+              "title": "水洼去哪儿了？",
+              "bullets": [
+                "九点，积水覆盖了三块地砖。",
+                "中午，只剩一块砖上还有水。"
+              ],
+              "notes": "请画出两次看到的水洼轮廓。哪些是观察到的事实？还有什么需要解释？"
+            },
+            {
+              "title": "水可以进入空气",
+              "bullets": [
+                "液态水可以变成看不见的水蒸气。",
+                "这种变化叫蒸发。",
+                "还有些水可能流走，或渗进地面。"
+              ],
+              "notes": "带读 “Some water evaporates.”，再问 some 给哪些可能性留了余地。只看轮廓变小，无法判断各种途径分别带走了多少水。"
+            },
+            {
+              "title": "做一次公平的比较",
+              "bullets": [
+                "在两个相同的浅碟中放入等量的水。",
+                "一个放在阳光下，一个放在阴凉处，尽量保持通风条件一致。",
+                "先预测，一小时后比较两碟剩下的水量。"
+              ],
+              "notes": "请用 “I think … because …” 作预测。两个碟子同时测量。如果差别不明显，可延长观察时间，记录实际结果。"
+            }
+          ]
+        },
+        "ja": {
+          "type": "slides",
+          "title": "小さくなる水たまり",
+          "slides": [
+            {
+              "title": "水たまりはどこへ？",
+              "bullets": [
+                "9時、水たまりは敷石3枚分の広さでした。",
+                "正午には敷石1枚分になりました。"
+              ],
+              "notes": "二つの時刻の水たまりの輪郭を描いてもらいます。何を観察できて、何をこれから説明する必要がありますか。"
+            },
+            {
+              "title": "水は空気中へ移る",
+              "bullets": [
+                "液体の水は目に見えない水蒸気に変わります。",
+                "この変化が蒸発です。",
+                "水が流れたり、地面にしみ込んだりすることもあります。"
+              ],
+              "notes": "“Some water evaporates.” と声に出しましょう。some と言うと他にどんな可能性が残りますか。輪郭だけでは各経路の水量まで分かりません。"
+            },
+            {
+              "title": "条件をそろえて比べよう",
+              "bullets": [
+                "同じ浅い皿を二つ用意して、同じ量の水を入れます。",
+                "風の当たり方をそろえ、一つは日なた、もう一つは日陰に置きます。",
+                "先に予想して、1時間後に残った水の量を比べます。"
+              ],
+              "notes": "“I think … because …” で予想を話してもらい、同じ時刻に測ります。差が小さければ時間を延ばして、実際の結果を記録します。"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "diagram",
@@ -57,7 +248,330 @@
         "ja": "ホワイトボード"
       },
       "output": "whiteboard",
-      "instruction": "Lay out an editable concept diagram with generous spacing. Pair English examples with short first-language explanations. Preserve unrelated objects during revisions."
+      "instruction": "Lay out a small editable diagram. Use absolute numeric x and y, generous gaps and short labels. For an existing whiteboard keep unrelated elements intact and use only supplied IDs for changes.",
+      "demo_i18n": {
+        "en": {
+          "type": "whiteboard",
+          "title": "One umbrella, two points of view",
+          "elements": [
+            {
+              "type": "text",
+              "x": 24,
+              "y": 12,
+              "width": 804,
+              "height": 40,
+              "text": "One umbrella, two points of view",
+              "backgroundColor": "transparent",
+              "strokeColor": "#17324d",
+              "fontSize": 26
+            },
+            {
+              "type": "rectangle",
+              "x": 24,
+              "y": 84,
+              "width": 240,
+              "height": 104,
+              "text": "Mia\nhas the umbrella",
+              "backgroundColor": "#dbeafe",
+              "strokeColor": "#164e63",
+              "fontSize": 21
+            },
+            {
+              "type": "rectangle",
+              "x": 564,
+              "y": 84,
+              "width": 240,
+              "height": 104,
+              "text": "Sam\nneeds the umbrella",
+              "backgroundColor": "#dcfce7",
+              "strokeColor": "#166534",
+              "fontSize": 21
+            },
+            {
+              "type": "text",
+              "x": 330,
+              "y": 91,
+              "width": 190,
+              "height": 38,
+              "text": "umbrella",
+              "backgroundColor": "transparent",
+              "strokeColor": "#475569",
+              "fontSize": 19
+            },
+            {
+              "type": "arrow",
+              "x": 282,
+              "y": 144,
+              "width": 264,
+              "height": 0,
+              "strokeColor": "#64748b"
+            },
+            {
+              "type": "arrow",
+              "x": 144,
+              "y": 204,
+              "width": 0,
+              "height": 42,
+              "strokeColor": "#64748b"
+            },
+            {
+              "type": "arrow",
+              "x": 684,
+              "y": 204,
+              "width": 0,
+              "height": 42,
+              "strokeColor": "#64748b"
+            },
+            {
+              "type": "rectangle",
+              "x": 24,
+              "y": 264,
+              "width": 370,
+              "height": 120,
+              "text": "lend to\nMia lends the umbrella\nto Sam.",
+              "backgroundColor": "#eff6ff",
+              "strokeColor": "#164e63",
+              "fontSize": 21
+            },
+            {
+              "type": "rectangle",
+              "x": 434,
+              "y": 264,
+              "width": 370,
+              "height": 120,
+              "text": "borrow from\nSam borrows the umbrella\nfrom Mia.",
+              "backgroundColor": "#f0fdf4",
+              "strokeColor": "#166534",
+              "fontSize": 21
+            },
+            {
+              "type": "text",
+              "x": 24,
+              "y": 418,
+              "width": 780,
+              "height": 44,
+              "text": "Swap the names. Who lends it now?",
+              "backgroundColor": "transparent",
+              "strokeColor": "#334155",
+              "fontSize": 20
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "whiteboard",
+          "title": "同一把伞，两个视角",
+          "elements": [
+            {
+              "type": "text",
+              "x": 24,
+              "y": 12,
+              "width": 804,
+              "height": 40,
+              "text": "同一把伞，两个视角",
+              "backgroundColor": "transparent",
+              "strokeColor": "#17324d",
+              "fontSize": 26
+            },
+            {
+              "type": "rectangle",
+              "x": 24,
+              "y": 84,
+              "width": 240,
+              "height": 104,
+              "text": "Mia\n有一把伞",
+              "backgroundColor": "#dbeafe",
+              "strokeColor": "#164e63",
+              "fontSize": 21
+            },
+            {
+              "type": "rectangle",
+              "x": 564,
+              "y": 84,
+              "width": 240,
+              "height": 104,
+              "text": "Sam\n需要借伞",
+              "backgroundColor": "#dcfce7",
+              "strokeColor": "#166534",
+              "fontSize": 21
+            },
+            {
+              "type": "text",
+              "x": 330,
+              "y": 91,
+              "width": 190,
+              "height": 38,
+              "text": "伞",
+              "backgroundColor": "transparent",
+              "strokeColor": "#475569",
+              "fontSize": 19
+            },
+            {
+              "type": "arrow",
+              "x": 282,
+              "y": 144,
+              "width": 264,
+              "height": 0,
+              "strokeColor": "#64748b"
+            },
+            {
+              "type": "arrow",
+              "x": 144,
+              "y": 204,
+              "width": 0,
+              "height": 42,
+              "strokeColor": "#64748b"
+            },
+            {
+              "type": "arrow",
+              "x": 684,
+              "y": 204,
+              "width": 0,
+              "height": 42,
+              "strokeColor": "#64748b"
+            },
+            {
+              "type": "rectangle",
+              "x": 24,
+              "y": 264,
+              "width": 370,
+              "height": 120,
+              "text": "借给\nMia lends the umbrella\nto Sam.",
+              "backgroundColor": "#eff6ff",
+              "strokeColor": "#164e63",
+              "fontSize": 21
+            },
+            {
+              "type": "rectangle",
+              "x": 434,
+              "y": 264,
+              "width": 370,
+              "height": 120,
+              "text": "向别人借\nSam borrows the umbrella\nfrom Mia.",
+              "backgroundColor": "#f0fdf4",
+              "strokeColor": "#166534",
+              "fontSize": 21
+            },
+            {
+              "type": "text",
+              "x": 24,
+              "y": 418,
+              "width": 780,
+              "height": 44,
+              "text": "交换两人的身份。现在谁把伞借给谁？",
+              "backgroundColor": "transparent",
+              "strokeColor": "#334155",
+              "fontSize": 20
+            }
+          ]
+        },
+        "ja": {
+          "type": "whiteboard",
+          "title": "一本の傘、二つの視点",
+          "elements": [
+            {
+              "type": "text",
+              "x": 24,
+              "y": 12,
+              "width": 804,
+              "height": 40,
+              "text": "一本の傘、二つの視点",
+              "backgroundColor": "transparent",
+              "strokeColor": "#17324d",
+              "fontSize": 26
+            },
+            {
+              "type": "rectangle",
+              "x": 24,
+              "y": 84,
+              "width": 240,
+              "height": 104,
+              "text": "Mia\n傘を持っている",
+              "backgroundColor": "#dbeafe",
+              "strokeColor": "#164e63",
+              "fontSize": 21
+            },
+            {
+              "type": "rectangle",
+              "x": 564,
+              "y": 84,
+              "width": 240,
+              "height": 104,
+              "text": "Sam\n傘を借りたい",
+              "backgroundColor": "#dcfce7",
+              "strokeColor": "#166534",
+              "fontSize": 21
+            },
+            {
+              "type": "text",
+              "x": 330,
+              "y": 91,
+              "width": 190,
+              "height": 38,
+              "text": "傘",
+              "backgroundColor": "transparent",
+              "strokeColor": "#475569",
+              "fontSize": 19
+            },
+            {
+              "type": "arrow",
+              "x": 282,
+              "y": 144,
+              "width": 264,
+              "height": 0,
+              "strokeColor": "#64748b"
+            },
+            {
+              "type": "arrow",
+              "x": 144,
+              "y": 204,
+              "width": 0,
+              "height": 42,
+              "strokeColor": "#64748b"
+            },
+            {
+              "type": "arrow",
+              "x": 684,
+              "y": 204,
+              "width": 0,
+              "height": 42,
+              "strokeColor": "#64748b"
+            },
+            {
+              "type": "rectangle",
+              "x": 24,
+              "y": 264,
+              "width": 370,
+              "height": 120,
+              "text": "貸す\nMia lends the umbrella\nto Sam.",
+              "backgroundColor": "#eff6ff",
+              "strokeColor": "#164e63",
+              "fontSize": 21
+            },
+            {
+              "type": "rectangle",
+              "x": 434,
+              "y": 264,
+              "width": 370,
+              "height": 120,
+              "text": "借りる\nSam borrows the umbrella\nfrom Mia.",
+              "backgroundColor": "#f0fdf4",
+              "strokeColor": "#166534",
+              "fontSize": 21
+            },
+            {
+              "type": "text",
+              "x": 24,
+              "y": 418,
+              "width": 780,
+              "height": 44,
+              "text": "二人の役を交代。今度は誰が傘を貸しますか。",
+              "backgroundColor": "transparent",
+              "strokeColor": "#334155",
+              "fontSize": 20
+            }
+          ]
+        }
+      }
     },
     {
       "id": "page",
@@ -67,7 +581,24 @@
         "ja": "対話型 HTML 教材"
       },
       "output": "html",
-      "instruction": "For an explicit word game, prefer the host game format. For a page, create a self-contained responsive HTML lesson with English examples, first-language guidance and working data-tb actions. Include a self-check using a quiz section with right and wrong buttons. Use data-word, data-clue and data-example on two or more vocabulary cards when relevant. Use no scripts, forms, links or remote assets."
+      "instruction": "Build a responsive offline HTML lesson with first-language guidance, one worked example and a quiz with right and wrong buttons. Connect useful data-tb actions. Add data-word and data-clue to vocabulary cards. For an explicit word game, use the host game format. Omit scripts, external assets, forms and links.",
+      "demo_i18n": {
+        "en": {
+          "type": "html",
+          "title": "One umbrella, two verbs",
+          "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>One umbrella, two verbs</title><style>*{box-sizing:border-box}\nbody{margin:0;background:#f6f8f9;color:#17334a;font:16px/1.55 system-ui,sans-serif}\nmain{max-width:760px;margin:auto;padding:clamp(14px,4vw,32px)}\nheader{border-left:4px solid #107662;padding-left:16px;margin-bottom:20px}\nh1,h2,p{margin:0}h1{font-size:clamp(23px,4.8vw,33px);line-height:1.2;letter-spacing:-.02em;margin:5px 0 10px}\nh2{font-size:19px;line-height:1.35}small{font-weight:700;letter-spacing:.065em;color:#126451}\n.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:12px}\narticle,section{padding:18px;background:white;border:1px solid #d9e4e9;border-radius:15px}\narticle{display:flex;flex-direction:column}\narticle h2{font-size:26px;color:#195391}article+article h2{color:#10705f}\narticle p{font-size:15px}.example{margin:12px 0 15px;font-size:18px;line-height:1.4;font-weight:600}\n.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}section{margin-top:14px}\nsection p{margin:8px 0 12px}button{font:inherit;font-size:14px;font-weight:600;cursor:pointer;border:1px solid #b5cad6;border-radius:9px;padding:9px 12px;color:#163e54;background:#f8fbfc;min-height:40px}\nbutton:hover{background:#e2f2ee;border-color:#167360}button:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}\narticle button:first-child{background:#156b5a;color:#fff;border-color:#156b5a}\nsection button{display:block;width:100%;text-align:left;margin-top:8px;font-size:16px}\nfooter{margin:20px 2px 0}footer p{font-size:14px;margin-bottom:10px;color:#466070}</style></head>\n<body><main>\n<header><small>EVERYDAY ENGLISH  /  A2</small><h1>One umbrella, two verbs</h1><p>It starts to rain. Mia has an umbrella. Sam needs it for the walk home.</p></header>\n<div class=\"cards\"><article data-word=\"lend\" data-clue=\"Let someone use something you own for a while.\" data-example=\"Mia can lend her umbrella to Sam.\"><h2 lang=\"en\">lend</h2><p>Let someone use something you own for a while.</p><p class=\"example\" lang=\"en\">Mia can lend her umbrella to Sam.</p><div class=\"actions\"><button data-tb=\"speak\" data-text=\"Mia can lend her umbrella to Sam.\">Listen</button><button data-tb=\"type\" data-text=\"Mia can lend her umbrella to Sam.\">Type</button><button data-tb=\"save\" data-text=\"Mia can lend her umbrella to Sam.\">Save</button></div></article><article data-word=\"borrow\" data-clue=\"Use something that belongs to someone else, then give it back.\" data-example=\"Sam can borrow an umbrella from Mia.\"><h2 lang=\"en\">borrow</h2><p>Use something that belongs to someone else, then give it back.</p><p class=\"example\" lang=\"en\">Sam can borrow an umbrella from Mia.</p><div class=\"actions\"><button data-tb=\"speak\" data-text=\"Sam can borrow an umbrella from Mia.\">Listen</button><button data-tb=\"type\" data-text=\"Sam can borrow an umbrella from Mia.\">Type</button><button data-tb=\"save\" data-text=\"Sam can borrow an umbrella from Mia.\">Save</button></div></article></div>\n<section data-tb=\"quiz\"><h2>Now change places</h2><p>You need a pen. Your friend has a spare one. What do you ask?</p><button data-tb=\"wrong\" data-text=\"That offers your own pen. You need your friend’s pen. Try again.\">Can I lend you my pen?</button><button data-tb=\"right\" data-text=\"Yes. You receive the pen for a while, so you borrow it. Your friend lends it to you.\">Can I borrow your pen?</button></section>\n<footer><p>Optional · Review the prompt before sending it to a model.</p><div class=\"actions\"><button data-tb=\"ask\" data-text=\"Give me a different situation to practise lend and borrow. Wait for my sentence before correcting it.\">Try a new situation</button><button data-tb=\"image\" data-text=\"Draw a cozy street in the rain. A girl hands a blue umbrella to a boy at the library door. Show the direction of the handover clearly. No lettering.\">Illustrate the scene</button></div></footer>\n</main></body></html>"
+        },
+        "zh-CN": {
+          "type": "html",
+          "title": "一把伞，两个“借”",
+          "html": "<!doctype html>\n<html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>一把伞，两个“借”</title><style>*{box-sizing:border-box}\nbody{margin:0;background:#f6f8f9;color:#17334a;font:16px/1.55 system-ui,sans-serif}\nmain{max-width:760px;margin:auto;padding:clamp(14px,4vw,32px)}\nheader{border-left:4px solid #107662;padding-left:16px;margin-bottom:20px}\nh1,h2,p{margin:0}h1{font-size:clamp(23px,4.8vw,33px);line-height:1.2;letter-spacing:-.02em;margin:5px 0 10px}\nh2{font-size:19px;line-height:1.35}small{font-weight:700;letter-spacing:.065em;color:#126451}\n.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:12px}\narticle,section{padding:18px;background:white;border:1px solid #d9e4e9;border-radius:15px}\narticle{display:flex;flex-direction:column}\narticle h2{font-size:26px;color:#195391}article+article h2{color:#10705f}\narticle p{font-size:15px}.example{margin:12px 0 15px;font-size:18px;line-height:1.4;font-weight:600}\n.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}section{margin-top:14px}\nsection p{margin:8px 0 12px}button{font:inherit;font-size:14px;font-weight:600;cursor:pointer;border:1px solid #b5cad6;border-radius:9px;padding:9px 12px;color:#163e54;background:#f8fbfc;min-height:40px}\nbutton:hover{background:#e2f2ee;border-color:#167360}button:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}\narticle button:first-child{background:#156b5a;color:#fff;border-color:#156b5a}\nsection button{display:block;width:100%;text-align:left;margin-top:8px;font-size:16px}\nfooter{margin:20px 2px 0}footer p{font-size:14px;margin-bottom:10px;color:#466070}</style></head>\n<body><main>\n<header><small>生活英语  /  A2</small><h1>一把伞，两个“借”</h1><p>下雨了。米娅有一把伞，萨姆想借来撑着走回家。</p></header>\n<div class=\"cards\"><article data-word=\"lend\" data-clue=\"把自己的东西暂时借给别人。\" data-example=\"Mia can lend her umbrella to Sam.\"><h2 lang=\"en\">lend</h2><p>把自己的东西暂时借给别人。</p><p class=\"example\" lang=\"en\">Mia can lend her umbrella to Sam.</p><div class=\"actions\"><button data-tb=\"speak\" data-text=\"Mia can lend her umbrella to Sam.\">听一听</button><button data-tb=\"type\" data-text=\"Mia can lend her umbrella to Sam.\">跟打</button><button data-tb=\"save\" data-text=\"Mia can lend her umbrella to Sam.\">收藏</button></div></article><article data-word=\"borrow\" data-clue=\"暂时借用别人的东西，用完归还。\" data-example=\"Sam can borrow an umbrella from Mia.\"><h2 lang=\"en\">borrow</h2><p>暂时借用别人的东西，用完归还。</p><p class=\"example\" lang=\"en\">Sam can borrow an umbrella from Mia.</p><div class=\"actions\"><button data-tb=\"speak\" data-text=\"Sam can borrow an umbrella from Mia.\">听一听</button><button data-tb=\"type\" data-text=\"Sam can borrow an umbrella from Mia.\">跟打</button><button data-tb=\"save\" data-text=\"Sam can borrow an umbrella from Mia.\">收藏</button></div></article></div>\n<section data-tb=\"quiz\"><h2>换个情境试一试</h2><p>你需要一支笔，朋友正好多带了一支。你会怎么开口？</p><button data-tb=\"wrong\" data-text=\"这句表示把你自己的笔借出去。现在你需要朋友的笔，再试一次。\">Can I lend you my pen?</button><button data-tb=\"right\" data-text=\"答对了！你暂时拿来用，所以用 borrow。朋友把笔借给你，用 lend。\">Can I borrow your pen?</button></section>\n<footer><p>可选拓展 · 先查看提示，确认后再发给模型。</p><div class=\"actions\"><button data-tb=\"ask\" data-text=\"请换个场景让我练习 lend 和 borrow。先等我造句，再给反馈。\">换个场景</button><button data-tb=\"image\" data-text=\"画一个下雨天的街角。图书馆门口，一位女孩把蓝伞递给男孩。清楚画出伞从谁手里交到谁手里，不加文字。\">给场景配图</button></div></footer>\n</main></body></html>"
+        },
+        "ja": {
+          "type": "html",
+          "title": "一本の傘と二つの動詞",
+          "html": "<!doctype html>\n<html lang=\"ja\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>一本の傘と二つの動詞</title><style>*{box-sizing:border-box}\nbody{margin:0;background:#f6f8f9;color:#17334a;font:16px/1.55 system-ui,sans-serif}\nmain{max-width:760px;margin:auto;padding:clamp(14px,4vw,32px)}\nheader{border-left:4px solid #107662;padding-left:16px;margin-bottom:20px}\nh1,h2,p{margin:0}h1{font-size:clamp(23px,4.8vw,33px);line-height:1.2;letter-spacing:-.02em;margin:5px 0 10px}\nh2{font-size:19px;line-height:1.35}small{font-weight:700;letter-spacing:.065em;color:#126451}\n.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:12px}\narticle,section{padding:18px;background:white;border:1px solid #d9e4e9;border-radius:15px}\narticle{display:flex;flex-direction:column}\narticle h2{font-size:26px;color:#195391}article+article h2{color:#10705f}\narticle p{font-size:15px}.example{margin:12px 0 15px;font-size:18px;line-height:1.4;font-weight:600}\n.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}section{margin-top:14px}\nsection p{margin:8px 0 12px}button{font:inherit;font-size:14px;font-weight:600;cursor:pointer;border:1px solid #b5cad6;border-radius:9px;padding:9px 12px;color:#163e54;background:#f8fbfc;min-height:40px}\nbutton:hover{background:#e2f2ee;border-color:#167360}button:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}\narticle button:first-child{background:#156b5a;color:#fff;border-color:#156b5a}\nsection button{display:block;width:100%;text-align:left;margin-top:8px;font-size:16px}\nfooter{margin:20px 2px 0}footer p{font-size:14px;margin-bottom:10px;color:#466070}</style></head>\n<body><main>\n<header><small>日常英語  /  A2</small><h1>一本の傘と二つの動詞</h1><p>雨が降り始めました。ミアは傘を持っています。サムは歩いて帰るために傘を借りたいと思っています。</p></header>\n<div class=\"cards\"><article data-word=\"lend\" data-clue=\"自分の物を一時的に人に貸す。\" data-example=\"Mia can lend her umbrella to Sam.\"><h2 lang=\"en\">lend</h2><p>自分の物を一時的に人に貸す。</p><p class=\"example\" lang=\"en\">Mia can lend her umbrella to Sam.</p><div class=\"actions\"><button data-tb=\"speak\" data-text=\"Mia can lend her umbrella to Sam.\">聞く</button><button data-tb=\"type\" data-text=\"Mia can lend her umbrella to Sam.\">入力</button><button data-tb=\"save\" data-text=\"Mia can lend her umbrella to Sam.\">保存</button></div></article><article data-word=\"borrow\" data-clue=\"人の物を一時的に借りて、後で返す。\" data-example=\"Sam can borrow an umbrella from Mia.\"><h2 lang=\"en\">borrow</h2><p>人の物を一時的に借りて、後で返す。</p><p class=\"example\" lang=\"en\">Sam can borrow an umbrella from Mia.</p><div class=\"actions\"><button data-tb=\"speak\" data-text=\"Sam can borrow an umbrella from Mia.\">聞く</button><button data-tb=\"type\" data-text=\"Sam can borrow an umbrella from Mia.\">入力</button><button data-tb=\"save\" data-text=\"Sam can borrow an umbrella from Mia.\">保存</button></div></article></div>\n<section data-tb=\"quiz\"><h2>別の場面で考えよう</h2><p>あなたはペンが必要です。友達が予備のペンを持っています。どう頼みますか。</p><button data-tb=\"wrong\" data-text=\"それは自分のペンを貸す申し出です。今は友達のペンが必要です。もう一度選びましょう。\">Can I lend you my pen?</button><button data-tb=\"right\" data-text=\"正解です。受け取るあなたは borrow、貸す友達は lend を使います。\">Can I borrow your pen?</button></section>\n<footer><p>発展練習（任意）· 内容を確認してからモデルに送信できます。</p><div class=\"actions\"><button data-tb=\"ask\" data-text=\"別の場面で lend と borrow を練習したいです。私が文を作ってから添削してください。\">別の場面で練習</button><button data-tb=\"image\" data-text=\"雨の日の街角を描いてください。図書館の入口で女の子が男の子に青い傘を渡します。受け渡しの向きをはっきり描き、文字は入れません。\">場面を絵にする</button></div></footer>\n</main></body></html>"
+        }
+      }
     }
   ]
 }

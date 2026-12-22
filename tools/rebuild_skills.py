@@ -6,15 +6,17 @@ import re
 from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
                                resource_files, safe_path, transaction_directory)
 from manifest_io import finish_manifest, load_manifest
+from skill_examples import validate_examples
 
 CATALOG = 'catalogs/skills.json'
-SUPPORT = {'tools/rebuild_skills.py', 'tests/test_skills.py', 'tools/verify.py', 'README.md'}
+SUPPORT = {'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py', 'tools/verify.py', 'README.md'}
 SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
-OUTPUTS = {'flashcards': 10, 'correction': 0, 'sentence': 0, 'practice': 6,
-           'typing': 1000, 'storybook': 20, 'slides': 40, 'whiteboard': 0, 'html': 0}
+OUTPUTS = {'flashcards': 8, 'correction': 0, 'sentence': 0, 'practice': 6, 'game': 40,
+           'typing': 900, 'storybook': 12, 'slides': 12, 'whiteboard': 0, 'html': 0}
+ORDER = ('english', 'typing', 'create', 'play')
 HEAD = {'schema_version', 'id', 'command', 'revision', 'title_i18n', 'description_i18n'}
 RESERVED = {'story', 'type', 'board', 'ppt', 'html', 'open', 'voice', 'file', 'image', 'read',
-            'draw', 'quiz', 'grammar', 'passage', 'correct', 'tale', 'include', 'skills', 'play'}
+            'draw', 'quiz', 'grammar', 'passage', 'correct', 'tale', 'include', 'skills', 'skill'}
 
 
 def line(value, limit):
@@ -31,7 +33,7 @@ def validate(spec, guide, slug):
     require(type(spec['schema_version']) is int and spec['schema_version'] == 1
             and type(spec['revision']) is int and 1 <= spec['revision'] <= 999999,
             'Invalid skill version')
-    require(spec['id'] == slug and SLUG.fullmatch(slug) and len(slug) <= 64, 'Invalid skill name')
+    require(spec['id'] == slug and SLUG.fullmatch(slug) and len(slug) <= 48, 'Invalid skill name')
     require(line(spec['command'], 24) and SLUG.fullmatch(spec['command'])
             and spec['command'] not in RESERVED, 'Invalid skill command')
     label(spec['title_i18n'], 60)
@@ -47,7 +49,7 @@ def validate(spec, guide, slug):
         require(isinstance(activity, dict) and isinstance(activity.get('output'), str)
                 and activity['output'] in OUTPUTS, 'Unknown activity output')
         limit = OUTPUTS[activity['output']]
-        fields = {'id', 'title_i18n', 'output', 'instruction'} | ({'sizes'} if limit else set())
+        fields = {'id', 'title_i18n', 'output', 'instruction', 'demo_i18n'} | ({'sizes'} if limit else set())
         require(set(activity) == fields and line(activity['id'], 32) and SLUG.fullmatch(activity['id'])
                 and activity['id'] not in ids, 'Invalid activity')
         ids.add(activity['id'])
@@ -58,6 +60,7 @@ def validate(spec, guide, slug):
             require(isinstance(choices, list) and 1 <= len(choices) <= 5
                     and all(type(n) is int and 1 <= n <= limit for n in choices)
                     and choices == sorted(set(choices)), 'Invalid activity sizes')
+        validate_examples(activity)
 
 
 def build_catalog(root):
@@ -69,7 +72,8 @@ def build_catalog(root):
         require({p.name for p in folder.iterdir()} == {'skill.json', 'SKILL.md'}, 'Unexpected package contents')
         def payload(name):
             path = folder / name
-            require(path.is_file() and not path.is_symlink() and path.stat().st_size <= 16384, 'Invalid skill file')
+            limit = 90000 if name == 'skill.json' else 12000
+            require(path.is_file() and not path.is_symlink() and path.stat().st_size <= limit, 'Invalid skill file')
             return path.read_bytes()
         body, guide = payload('skill.json'), payload('SKILL.md')
         spec = json.loads(body)
@@ -79,8 +83,7 @@ def build_catalog(root):
                      'count': len(spec['activities']), 'body': body_ref(prefix + 'skill.json', body),
                      'guide': body_ref(prefix + 'SKILL.md', guide)})
     require(rows and len(set(r['command'] for r in rows)) == len(rows), 'Empty catalog or duplicate command')
-    return sorted(rows, key=lambda r: (['english', 'typing', 'create'].index(r['command'])
-                                      if r['command'] in ('english', 'typing', 'create') else 3, r['id']))
+    return sorted(rows, key=lambda r: (ORDER.index(r['command']) if r['command'] in ORDER else len(ORDER), r['id']))
 
 
 def make_plan(root):
@@ -111,7 +114,7 @@ def make_plan(root):
             entry.update(category='skill', source={'kind': 'original-typebook-skill'})
         entry.setdefault('category', 'catalog' if path == CATALOG else 'tooling')
     if not (root / CATALOG).exists() or (root / CATALOG).read_bytes() != outputs[CATALOG]:
-        manifest['revision'] = '2026-12-22-prompt-skills'
+        manifest['revision'] = '2026-12-22-offline-activities'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))
     finish_manifest(manifest, outputs)

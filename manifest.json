@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-22-prompt-skills",
+  "revision": "2026-12-22-offline-activities",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -32,13 +32,13 @@
     },
     "prompts": {
       "path": "catalogs/prompts.json",
-      "bytes": 40228,
-      "sha256": "cde9330b1c6e5d8f3150086c0f1f730f69a74a25d20e65c634c1428a53fcae8b"
+      "bytes": 4315,
+      "sha256": "60d7ac7479e812e01fd95c1137bc2eb2f86b448454e4b8189ed2a07e33e849a9"
     },
     "summary": {
       "path": "catalogs/summary.json",
-      "bytes": 439,
-      "sha256": "a32778000509cc2360d4c9b1f8f871a0ed244fb6ab3d1c942a5bd8b4825ab544"
+      "bytes": 438,
+      "sha256": "6cc55279892d4b8e5763f97419a8c05a4e8d660765153ca1af3a919a72cfe46e"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -47,15 +47,15 @@
     },
     "skills": {
       "path": "catalogs/skills.json",
-      "bytes": 2960,
-      "sha256": "aec159c0380858e9cb03c897011989447660009a8562c5372cb684bd8671205f"
+      "bytes": 3939,
+      "sha256": "5c72c0d1700eb0923b1f830caf6afd637ee308f991b1eb587edd1410863effb2"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 242287,
-      "sha256": "d6fe289f1f98c4518cb34c4dc933c668bcf4892b32d992487dd907ec3ba3e6e8"
+      "bytes": 239841,
+      "sha256": "7586753e1de57221afdbe6c9e47316e1b96817181b99f315bea36de4842756e5"
     }
   },
   "counts": {
@@ -66,7 +66,7 @@
     "chapters": 3167,
     "dictionaries": 49,
     "dictionary_entries": 85295,
-    "prompts": 21,
+    "prompts": 3,
     "live2d_models": 8,
     "live2d_files": 158,
     "cloudflare_objects_verified": 218,
@@ -75,9 +75,9 @@
     "stored_chapter_payloads": 3203,
     "courses": 22,
     "speaking_lessons": 288,
-    "skills": 3
+    "skills": 4
   },
-  "total_bytes": 368693470,
+  "total_bytes": 368592923,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 319227,
-    "sha256": "d1e2a8c196429fc015c2baa1222230381c79ab2b72c2392c154bad79b2f78ffd"
+    "bytes": 317721,
+    "sha256": "f4136517edafff3fb99511a84fe0aa11a06b54fb3b9c42b6995de2b84183cfb5"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 917593,
-    "sha256": "0a8fa4d657c230f15be3cf34ffcb6311d461b4e3a17af72f8fc9becce4d6bb4b"
+    "bytes": 911117,
+    "sha256": "3392f51620c0e79467ae072de1829db4262836a2f4db4de451989aafff4a6167"
   }
 }
