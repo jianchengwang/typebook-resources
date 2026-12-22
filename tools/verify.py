@@ -10,7 +10,6 @@ from rebuild_skills import build_catalog
 from rebuild_metadata import localized_dictionaries
 from urllib.parse import unquote
 from import_hf_readers import apply_title_translations
-from rebuild_prompts import catalog_entry, load_prompts
 from story_anthology import read_config, preserved_books, build as build_anthology
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -108,7 +107,7 @@ def main():
     for name, reference in manifest["catalogs"].items():
         require(reference["path"] in recorded, "Untracked catalog: " + name)
         catalogs[name] = read_json(reference["path"])
-    for name in ("books", "dictionaries", "articles", "collections", "prompts", "live2d"):
+    for name in ("books", "dictionaries", "articles", "collections", "live2d"):
         ids = [item["id"] for item in catalogs[name]]
         require(len(ids) == len(set(ids)), "Duplicate resource ID in " + name)
 
@@ -182,18 +181,11 @@ def main():
     skills = build_catalog(ROOT)
     require(skills == catalogs.get('skills'), 'Skill package or checksum differs from the index')
     require(len(skills) == catalogs['summary']['skills'] == manifest['counts']['skills'], 'Skill count mismatch')
-    apps, pack = featured_apps.build(ROOT)
+    apps = featured_apps.build(ROOT)
     require(apps == catalogs.get('apps') and len(apps) == catalogs['summary']['apps'], 'App catalog mismatch')
-    require(pack == safe_path(featured_apps.PACKAGE).read_bytes(), 'App studio differs from the public sources')
     app_sources = list(featured_apps.source_refs(apps))
     for ref in app_sources:
         verify_body(ref)
-    prompt_sources = {p["id"]: p for p in load_prompts(ROOT)}
-    require(set(prompt_sources) == {p["id"] for p in catalogs["prompts"]}, "Prompt source/catalog IDs differ")
-    for prompt in catalogs["prompts"]:
-        require(prompt == catalog_entry(prompt_sources[prompt["id"]]), "Prompt metadata differs: " + prompt["id"])
-        verify_body(prompt["skill"])
-    require(catalogs["summary"]["prompts"] == len(prompt_sources), "Prompt summary count mismatch")
     require(manifest["counts"] == catalogs["summary"], "Manifest summary counts differ")
     require(sum(r.get("source", {}).get("kind") == "cloudflare-public-object" for r in recorded.values())
             == catalogs["summary"]["cloudflare_objects_verified"], "Source object count mismatch")
@@ -217,13 +209,11 @@ def main():
     default_paths = set(profile["files"])
     require(profile['skills'] == [row['id'] for row in skills], 'Default profile skill mismatch')
     require(profile['apps'] == [app['slug'] for app in apps] and featured_apps.CATALOG in default_paths
-            and not any(ref['path'] in default_paths for ref in app_sources), 'Default profile app mismatch')
+            and all(ref['path'] in default_paths for ref in app_sources), 'Default profile app mismatch')
     installed_packages = {path for path in default_paths if path.startswith('skills/')}
     expected_packages = {row[key]['path'] for row in skills for key in ('body', 'guide')}
     require('catalogs/skills.json' in default_paths and installed_packages == expected_packages,
             'Default profile skill files differ')
-    require(profile["prompts"] == [] and "catalogs/prompts.json" not in default_paths
-            and not any(name.startswith("prompts/") for name in default_paths), "Build-only modes in runtime profile")
     for name, key in (("books", "books"), ("articles", "articles"),
                       ("collections", "collections"), ("live2d", "models")):
         require(set(profile[key]) <= {item["id"] for item in catalogs[name]}, "Unknown default-profile ID: " + key)
@@ -242,13 +232,7 @@ def main():
         "articles": len(catalogs["articles"]), "collections": len(catalogs["collections"]),
         "skills": len(skills), "skill_activities": sum(row["count"] for row in skills),
         "featured_apps": len(apps), "app_sources_verified": len(app_sources),
-        "prompts": len(catalogs["prompts"]),
-        "built_in_modes_verified": len(catalogs["prompts"]),
         "offline_skill_examples": sum(row["count"] for row in skills) * 3,
-        "prompts_with_localized_titles": len(prompt_sources),
-        "prompts_with_localized_bodies": len(prompt_sources),
-        "prompts_with_localized_descriptions": len(prompt_sources),
-        "prompt_body_locales": ["en", "zh-CN", "ja"],
         "models": len(catalogs["live2d"]),
         "model_dependencies_verified": dependencies, "default_profile_bytes": profile["payload_bytes"]
     }, indent=2))

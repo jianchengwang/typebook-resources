@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="@lang@">
+<head>
+<meta charset="utf-8">
+<title>⟦Storybooks|故事书|絵本工房⟧</title>
+<style>
+:root{--ink:#233d38;--bg:#f5f1e7;--focus:#da793a;--edge:#cdc9ba;--paper:#fffdf6;--green:#185e50}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:var(--ink);background:var(--bg);overflow-wrap:anywhere}button,input,select,textarea{font:inherit;color:inherit;max-width:100%}button{cursor:pointer;font-size:14px;font-weight:600;transition:background .16s,transform .16s}button:active{transform:translateY(1px)}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}button,input,select,textarea{min-height:40px;border:1px solid var(--edge);border-radius:10px;padding:8px 14px;background:transparent}input,select,textarea{background:#fff;color:#222;min-width:0}textarea{resize:vertical;width:100%;display:block}h1,h2,p{margin:0}main{width:min(100%,1040px);margin:auto;padding:clamp(14px,3vw,36px)}header,.row,.bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.bar{justify-content:space-between}header{margin-bottom:24px}.plain{border-color:transparent;background:none;padding-inline:8px}svg{display:block;max-width:100%}[hidden]{display:none!important}label{display:grid;gap:5px;font-size:13px;font-weight:600}label input,label textarea{font-size:16px;font-weight:400}.fields{display:flex;align-items:end;flex-wrap:wrap;gap:12px}.fields label:first-child{flex:1 1 220px}.fields label{min-width:0}.fields button{min-height:42px}summary{cursor:pointer}p:empty{display:none}@media(max-width:560px){header{gap:8px;margin-bottom:14px}.row,.bar{gap:6px}button{font-size:13px;padding:7px 10px}.fields{gap:8px}.fields label:first-child{flex-basis:100%}.fields button{flex:1}}@media(prefers-reduced-motion:reduce){button{transition:none}}
+body{background:radial-gradient(ellipse at 50% 40%,#fffaf2,var(--bg) 76%)}
+main{max-width:1120px;padding-top:clamp(18px,4vh,42px)}
+.brand{display:flex;align-items:center;gap:11px;font:600 22px/1.2 Georgia,"Songti SC",serif;letter-spacing:-.4px}
+.logo{width:36px;height:36px;color:var(--green)}
+header button,footer button{border:0}
+button:hover{background:#224d4010}
+.solid{background:var(--green);color:white;border-color:var(--green);padding-inline:21px}
+.solid:hover{background:#12493c}
+.work{padding:clamp(16px,3vw,32px);border-radius:20px;background:var(--paper);box-shadow:0 4px 18px #463b2011;margin-bottom:24px;border:1px solid #e3dccb}
+.work h2{font:600 clamp(22px,3vw,30px)/1.2 Georgia,"Songti SC",serif}
+.work p{color:#6d7063;font-size:14px;margin-block:10px 20px}
+.work .bar:last-child{border-top:1px solid #e7e2d5;margin-top:18px;padding-top:14px;font-size:13px;color:#64675d}
+.spread{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--paper);border-radius:9px 19px 19px 9px;border:1px solid #d7cfb8;box-shadow:0 3px 0 #fffbed,0 4px 0 #d6cebc,0 6px 0 #f9f5e9,0 8px 0 #b2ae9d,0 10px 0 #245245,0 17px 30px #5a462023;position:relative}
+.plate{position:relative;align-self:stretch;margin:clamp(8px,1.5vw,18px);margin-right:0;min-height:345px;overflow:hidden;border-radius:4px 0 0 4px;background:#f3ebd9;isolation:isolate}
+.plate svg,.plate img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+.plate img{z-index:2}
+.plate:after{content:"";position:absolute;inset:0 0 0 auto;width:6%;background:linear-gradient(to right,transparent,#372b1b23);z-index:3;pointer-events:none}
+.plate:has([data-show="page=2"]:not([hidden])) .sky{fill:#20365a}
+.plate:has([data-show="page=3"]:not([hidden])) .sky{fill:#336171}
+.plate:has([data-show="page=4"]:not([hidden])) .sky{fill:#bb7664}
+.plate:has([data-show="page=2"]:not([hidden])) .moon{transform:translate(-55px,12px)}
+.plate:has([data-show="page=3"]:not([hidden])) .moon{transform:translate(-108px,20px)}
+.plate:has([data-show="page=4"]:not([hidden])) .moon{transform:translate(-124px,36px)}
+.plate:has(img[src]) .create-art{display:none}
+.sketch{padding:28px;text-align:center;min-height:330px;display:grid;place-content:center;gap:16px;color:#756644;font:italic 18px/1.45 Georgia,serif}
+.sketch b{font-size:44px;color:#bc7949}.create-art{position:absolute;bottom:18px;left:0;right:0;text-align:center;z-index:4}
+.create-art button{background:#fffaf0;color:#26483f;border:0;box-shadow:0 2px 12px #28321d33}
+.sheet{display:flex;flex-direction:column;justify-content:space-between;gap:18px;position:relative;background:linear-gradient(to right,#79633723,#785a2510 2%,transparent 7%);padding:clamp(23px,4vw,48px);min-height:clamp(375px,51vh,530px)}
+.folio{font:small-caps 600 16px/1.3 Georgia,serif;letter-spacing:.07em;color:#926339}
+.reading{font:clamp(23px,2.55vw,31px)/1.49 Georgia,"Times New Roman",serif;color:#203934;text-wrap:pretty;white-space:pre-line}
+.gloss{color:#6c6b5d;font-size:15px;margin-top:18px;border-left:2px solid #d5b36a;padding-left:14px}
+.sheet button{border-radius:24px;font-size:13px}
+.controls{justify-content:center;margin:30px 0 20px;gap:18px;color:#5a6556;font:15px Georgia,serif;font-variant-numeric:tabular-nums}
+.controls button{min-width:88px}.controls span{text-align:center;min-width:58px}
+footer{padding-top:12px;border-top:1px solid #ddd7c8}footer button{font-weight:500;font-size:13px}
+.edit{display:grid;gap:12px}.edit input{width:100%}.edit textarea{font-size:15px}
+.note{color:#a0462d;text-align:center;font-size:14px;margin:18px 0}
+@media(max-width:700px){.spread{grid-template-columns:1fr}.plate{margin:10px 10px 0;min-height:clamp(190px,60vw,310px);border-radius:5px}.plate:after{display:none}.sheet{background:none;padding:22px;min-height:auto}.sketch{min-height:180px;font-size:15px;padding-bottom:68px}.brand{font-size:19px}.brand svg{width:30px}.controls{gap:10px}.reading{font-size:22px}footer{justify-content:center!important}.work .fields label:first-child{flex-basis:100%}.sheet button{padding-inline:9px}}
+</style>
+</head>
+<body>
+<main data-tb="app" data-state='{"mode":"read","page":1,"total":4,"title":"The Little Light","style":"Gouache on warm paper. Ink-blue skies, warm apricot lights, a pale moon and gentle sea greens.","book":{"title":"The Little Light","visualStyle":"Gouache on warm paper. Ink-blue skies, warm apricot lights, a pale moon and gentle sea greens.","pages":[{"text":"Every night, Pip lit the lamp on the hill. Every night, a little boat blinked back.","translationZh":"⟦Pip looked after a lamp. A boat always answered with a light.|每晚，皮普都会点亮山上的灯。小船也总会闪一闪灯，回应他。|毎晩、ピップは丘のランプを灯しました。小舟も必ず光を返しました。⟧","illustrationPrompt":"A small cream cat in a red scarf watches a distant boat from a lighthouse hill.","imageKey":"art1"},{"text":"But tonight the sea was quiet. Pip held his lamp high. Where was his friend?","translationZh":"⟦This time, no light came back.|可是今晚，海面一片寂静。皮普高高举起灯。朋友去哪儿了？|でも今夜は海が静かです。ピップはランプを高く掲げました。友だちはどこ？⟧","illustrationPrompt":"A small cream cat in a red scarf holds a lantern up to the empty sea under a rising moon.","imageKey":"art2"},{"text":"Then he heard a soft tap, tap, tap. A tiny paper boat had washed up on the rocks.","translationZh":"⟦A sound led Pip to a paper boat.|这时，他听到轻轻的嗒、嗒、嗒。一只小纸船被冲到了礁石上。|その時、小さなコツコツという音が。岩場に小さな紙の舟が流れ着きました。⟧","illustrationPrompt":"A small cream cat with a red scarf leans down to see a folded yellow paper boat in shallow waves.","imageKey":"art3"},{"text":"Inside was a note. “Look behind you!” There stood the captain, with two cups of hot chocolate.","translationZh":"⟦The captain had come to visit Pip in person.|里面有张纸条，写着“往后看！”船长就站在身后，端着两杯热巧克力。|中の手紙には「後ろを見て！」。そこにはココアを二杯持った船長が立っていました。⟧","illustrationPrompt":"A small cream cat with a red scarf and a round gray seal in a sailor hat share two cups of cocoa by the lighthouse.","imageKey":"art4"}]},"line":"Every night, Pip lit the lamp on the hill. Every night, a little boat blinked back.","gloss":"⟦Pip looked after a lamp. A boat always answered with a light.|每晚，皮普都会点亮山上的灯。小船也总会闪一闪灯，回应他。|毎晩、ピップは丘のランプを灯しました。小舟も必ず光を返しました。⟧","sketch":"A small cream cat in a red scarf watches a distant boat from a lighthouse hill.","level":"A2","length":"4","sample":true,"next":true,"back":false,"more":true,"help":false}'>
+<header>
+<h1 class="brand"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><path d="M2 9q10-3 17 4v22Q10 29 2 32M38 9q-10-3-17 4v22q9-6 17-3" fill="currentColor"/><path fill="#cc773e" d="m20 0 1.7 5.4L27 7l-5.3 1.6L20 14l-1.7-5.4L13 7l5.3-1.6Z"/></svg>⟦Storybooks|故事书|絵本工房⟧</h1>
+<div class="row"><button data-tb="works">⟦My shelf|我的书架|本棚⟧</button><button class="solid" data-tb="update" data-action="start">＋ ⟦New book|写新书|絵本を作る⟧</button></div>
+</header>
+<section data-show="mode=create" class="work">
+<div class="bar"><h2>⟦What if…?|故事从哪儿开始？|こんなお話はどう？⟧</h2><button class="plain" data-tb="update" data-action="cancel">⟦Keep reading|继续读这本|読書に戻る⟧</button></div>
+<p>⟦Start with a character, a place and a little surprise. You can edit every line and illustrate each page.|给一个角色、一个地方，再加一点意外。生成后可以逐页改写和配图。|登場人物と場所に、ちょっとした驚きを添えましょう。生成後に文章を直し、挿絵を付けられます。⟧</p>
+<div class="fields">
+<label>⟦Story idea|故事点子|物語のアイデア⟧<input data-bind="topic" maxlength="600" placeholder="⟦A mail carrier finds a letter from the moon|小邮差收到一封来自月亮的信|郵便屋さんに月から手紙が届いた⟧"></label>
+<label>⟦English|英语难度|英語レベル⟧<select data-bind="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></label>
+<label>⟦Pages|页数|ページ⟧<select data-bind="length"><option>4</option><option>6</option><option>8</option></select></label>
+<button class="solid" data-tb="ask" data-then="generate" data-fields="topic,level,length" data-text='Create an original English picture book on the topic (choose a fresh whimsical topic if empty). Return only a JSON object {"title":"English title","visualStyle":"shared art direction and recurring character descriptions in English","pages":[{"text":"English prose","translation":"natural translation in the learner support language","illustrationPrompt":"English visual scene"}]}. Exactly length pages. Each page has one vivid moment in 1-3 short sentences appropriate to the chosen CEFR level, a continuous plot, a repeated phrase with a twist and a satisfying last page. Use a consistent character and palette in every prompt. No lettering. Use at most 80 characters for title, 480 for style, 400 for each page text, 400 for translation, 400 for prompt. When the support language is English use a simpler paraphrase.'>✦ ⟦Write my story|生成故事|物語を生成⟧</button>
+</div>
+<div class="bar"><button data-tb="update" data-action="blank">⟦Start with a blank page|从空白页写起|白紙から書く⟧</button><span>⟦Save this book to your shelf before starting another one.|要留住当前这本书，先将它存入书架。|今の絵本を残すには、先に本棚に保存してください。⟧</span><button data-tb="keep" data-from="title">⟦Save current book|保存当前书|今の絵本を保存⟧</button></div>
+</section>
+<article class="spread">
+<section class="plate">
+<svg data-show="sample" viewBox="0 0 480 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="⟦Pip and the lighthouse|皮普和灯塔|ピップと灯台⟧">
+<rect width="480" height="440" class="sky" fill="#19435b"/>
+<circle class="moon" cx="365" cy="101" r="69" fill="#ffdc8e" opacity=".11"/>
+<circle class="moon" cx="365" cy="101" r="53" fill="#ffe7a2"/>
+<path fill="#fff3c3" d="M207 68l3 8 8 3-8 3-3 8-3-8-8-3 8-3ZM263 139l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM70 46l2 6 5 2-5 2-2 6-2-6-6-2 6-2ZM424 180l2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+<g fill="#ffefbf"><circle cx="9" cy="7" r="1.7"/><circle cx="118" cy="38" r="1"/><circle cx="227" cy="69" r="1"/><circle cx="336" cy="100" r="1"/><circle cx="445" cy="131" r="1.7"/><circle cx="89" cy="162" r="1"/><circle cx="198" cy="8" r="1"/><circle cx="307" cy="39" r="1"/><circle cx="416" cy="70" r="1.7"/><circle cx="60" cy="101" r="1"/><circle cx="169" cy="132" r="1"/><circle cx="278" cy="163" r="1"/><circle cx="387" cy="9" r="1.7"/><circle cx="31" cy="40" r="1"/><circle cx="140" cy="71" r="1"/><circle cx="249" cy="102" r="1"/><circle cx="358" cy="133" r="1.7"/><circle cx="467" cy="164" r="1"/><circle cx="111" cy="10" r="1"/><circle cx="220" cy="41" r="1"/><circle cx="329" cy="72" r="1.7"/><circle cx="438" cy="103" r="1"/><circle cx="82" cy="134" r="1"/><circle cx="191" cy="165" r="1"/><circle cx="300" cy="11" r="1.7"/><circle cx="409" cy="42" r="1"/><circle cx="53" cy="73" r="1"/><circle cx="162" cy="104" r="1"/><circle cx="271" cy="135" r="1.7"/><circle cx="380" cy="166" r="1"/><circle cx="24" cy="12" r="1"/><circle cx="133" cy="43" r="1"/><circle cx="242" cy="74" r="1.7"/><circle cx="351" cy="105" r="1"/><circle cx="460" cy="136" r="1"/><circle cx="104" cy="167" r="1"/><circle cx="213" cy="13" r="1.7"/><circle cx="322" cy="44" r="1"/><circle cx="431" cy="75" r="1"/><circle cx="75" cy="106" r="1"/><circle cx="184" cy="137" r="1.7"/><circle cx="293" cy="168" r="1"/><circle cx="402" cy="14" r="1"/></g>
+<path d="M0 194q77-37 176 23t205 9l99-36v168H0" fill="#486e75"/>
+<path fill="#7eada5" d="M0 226q89-25 192 9t288-8v213H0"/>
+<path fill="#418185" d="M0 259q168-28 287 11t193-6v176H0"/>
+<path fill="#205967" d="M0 292q172-23 262 14t218-3v137H0"/>
+<path stroke="#fee4a7" stroke-linecap="round" stroke-width="3" opacity=".85" d="M321 235h65m-50 9h73m-93 16h54m-13 10h27m-58 26h39m-70 21h43m40 8h19m-180-74h38m-2 14h14m18 18h27"/>
+<path d="M-10 237q105-63 191-3l32 89 129 117H0" fill="#142f3c"/>
+<path d="M0 226q98-53 180 7L73 263 0 308" fill="#2e5851"/>
+<path d="M94 217l13-104h27l17 104q-28 10-57 0" fill="#fae9c8"/>
+<path d="M103 147l36-12 4 24-44 16m-3 21 51-16 3 21-38 20-18-4" fill="#dc7557"/>
+<path fill="#172f38" d="M102 80h36v34h-36Zm-5 2 23-19 23 19zm-1 31h49v7H96m18 99v-16q6-9 12 0v16"/>
+<path fill="#fbd270" opacity=".22" d="M124 93l356-58v157L124 106Z"/>
+<path fill="#ffe7a2" d="M107 87h11v20h-11zm16 0h10v20h-10z"/>
+<g data-show="page=1"><path d="M363 279h69l-14 16h-43Z" fill="#113a46"/><path d="M391 275v-33l-26 33m31 0v-43l28 43" fill="#ffedcb"/><circle cx="394" cy="235" r="12" fill="#ffe6a1" opacity=".36"/><circle cx="394" cy="235" r="4" fill="#ffe6a1"/></g>
+<path d="M0 373q111 12 164-5t148 7l82 65H0" fill="#112e36"/>
+<g data-show="page=3"><path d="M320 335l81-8-20 18-40 4Z" fill="#e69f53"/><path d="M338 334l18-26 26 21Z" fill="#ffecaa"/><path d="M356 308l11 23 15-2" fill="#edb564"/></g>
+<g data-show="page=4"><path fill="#91b4b5" d="M65 385q13-101 51-102t55 93Z"/><circle cx="118" cy="298" r="32" fill="#b2cbca"/><circle cx="133" cy="298" r="3.5" fill="#102e34"/><path fill="#fdedc5" d="M87 272l-7-21q32 8 65-8l-4 27Z"/><path d="M91 271l49-5" stroke="#16485d" stroke-width="7"/><path fill="#c26444" d="M133 338h23v21h-23Zm28 0h23v21h-23Z"/><path d="M144 332q-12-6 0-16m26 16q-12-6 0-16" stroke="#fff3c1" stroke-width="3" fill="none"/></g>
+<path d="M226 371q-54 12-32 27t55-15" stroke-width="14" stroke="#f4d7b1" fill="none" stroke-linecap="round"/>
+<path fill="#ffe5bb" d="M211 376q2-66 32-70 29 4 38 70Z"/>
+<path fill="#ffe9bf" d="M207 303l6-46 19 17 27-3 17-21 7 40q10 38-41 34-32-2-35-21"/>
+<path fill="#e38164" d="M215 275l1-11 10 11m39-2 9-14 2 15"/>
+<circle cx="270" cy="295" r="3.5" fill="#173435"/>
+<path d="M219 322q27 10 52-3m-43 7q-30 22-48 3" stroke="#e06549" stroke-width="12" stroke-linecap="round" fill="none"/>
+<path d="M282 330q13-20 25 0v30h-25Z" fill="#e89042"/><path fill="#ffeb91" d="M287 332h15v22h-15z"/><circle cx="294" cy="343" r="31" fill="#ffdd72" opacity=".13"/>
+<path d="M16 440q54-88 155-5l42 5m110 0q55-80 161-74v74Z" fill="#315848"/>
+</svg>
+<div data-show="sample=false" class="sketch"><b>✧</b><p data-bind="sketch"></p><small data-show="mode=edit">⟦Describe the scene in the illustration field.|在右侧写下这一页的画面。|挿絵の欄にこの場面を描写しましょう。⟧</small></div>
+<div data-show="page=1"><img data-bind="art1" alt="⟦Page illustration|本页插图|挿絵⟧"><div class="create-art" data-show="sample=false"><button data-tb="image" data-fields="style,sketch,line" data-result="art1" data-text="Create a single full-bleed picture book illustration. Use the shared style and scene, with the story line only as context. No lettering or border.">✦ ⟦Illustrate|生成本页插图|挿絵を作る⟧</button></div></div>
+<div data-show="page=2"><img data-bind="art2" alt="⟦Page illustration|本页插图|挿絵⟧"><div class="create-art" data-show="sample=false"><button data-tb="image" data-fields="style,sketch,line" data-result="art2" data-text="Create a single full-bleed picture book illustration. Use the shared style and scene, with the story line only as context. No lettering or border.">✦ ⟦Illustrate|生成本页插图|挿絵を作る⟧</button></div></div>
+<div data-show="page=3"><img data-bind="art3" alt="⟦Page illustration|本页插图|挿絵⟧"><div class="create-art" data-show="sample=false"><button data-tb="image" data-fields="style,sketch,line" data-result="art3" data-text="Create a single full-bleed picture book illustration. Use the shared style and scene, with the story line only as context. No lettering or border.">✦ ⟦Illustrate|生成本页插图|挿絵を作る⟧</button></div></div>
+<div data-show="page=4"><img data-bind="art4" alt="⟦Page illustration|本页插图|挿絵⟧"><div class="create-art" data-show="sample=false"><button data-tb="image" data-fields="style,sketch,line" data-result="art4" data-text="Create a single full-bleed picture book illustration. Use the shared style and scene, with the story line only as context. No lettering or border.">✦ ⟦Illustrate|生成本页插图|挿絵を作る⟧</button></div></div>
+<div data-show="page=5"><img data-bind="art5" alt="⟦Page illustration|本页插图|挿絵⟧"><div class="create-art" data-show="sample=false"><button data-tb="image" data-fields="style,sketch,line" data-result="art5" data-text="Create a single full-bleed picture book illustration. Use the shared style and scene, with the story line only as context. No lettering or border.">✦ ⟦Illustrate|生成本页插图|挿絵を作る⟧</button></div></div>
+<div data-show="page=6"><img data-bind="art6" alt="⟦Page illustration|本页插图|挿絵⟧"><div class="create-art" data-show="sample=false"><button data-tb="image" data-fields="style,sketch,line" data-result="art6" data-text="Create a single full-bleed picture book illustration. Use the shared style and scene, with the story line only as context. No lettering or border.">✦ ⟦Illustrate|生成本页插图|挿絵を作る⟧</button></div></div>
+<div data-show="page=7"><img data-bind="art7" alt="⟦Page illustration|本页插图|挿絵⟧"><div class="create-art" data-show="sample=false"><button data-tb="image" data-fields="style,sketch,line" data-result="art7" data-text="Create a single full-bleed picture book illustration. Use the shared style and scene, with the story line only as context. No lettering or border.">✦ ⟦Illustrate|生成本页插图|挿絵を作る⟧</button></div></div>
+<div data-show="page=8"><img data-bind="art8" alt="⟦Page illustration|本页插图|挿絵⟧"><div class="create-art" data-show="sample=false"><button data-tb="image" data-fields="style,sketch,line" data-result="art8" data-text="Create a single full-bleed picture book illustration. Use the shared style and scene, with the story line only as context. No lettering or border.">✦ ⟦Illustrate|生成本页插图|挿絵を作る⟧</button></div></div>
+</section>
+<section class="sheet" data-show="mode=read">
+<div class="bar"><h2 class="folio" data-bind="title"></h2><button class="plain" data-tb="update" data-action="edit">⟦Edit page|编辑本页|編集⟧</button></div>
+<div aria-live="polite"><p class="reading" lang="en" data-bind="line"></p><p class="gloss" data-show="help" data-bind="gloss"></p></div>
+<div class="row">
+<button data-tb="speak" data-from="line">▷ ⟦Listen|朗读|聴く⟧</button>
+<button data-tb="type" data-from="line">⟦Type along|跟打|タイピング⟧</button>
+<span data-show="gloss"><button data-tb="update" data-action="help" class="plain"><span data-show="help=false">⟦Hint|看译文|訳を見る⟧</span><span data-show="help">⟦Hide hint|收起译文|訳を隠す⟧</span></button></span>
+</div>
+</section>
+<section class="sheet" data-show="mode=create"><h2 class="folio" data-bind="title"></h2><p class="reading" lang="en" data-bind="line"></p><small>⟦Current book|当前故事|今の絵本⟧</small></section>
+<section class="sheet edit" data-show="mode=edit">
+<label>⟦Book title|书名|タイトル⟧<input data-bind="title" maxlength="100"></label>
+<label>⟦English text|英文正文|英語の本文⟧<textarea data-bind="line" rows="3" maxlength="540"></textarea></label>
+<label>⟦Reading hint|译文或提示|訳またはヒント⟧<textarea data-bind="gloss" rows="2" maxlength="500"></textarea></label>
+<label>⟦Illustration for this page|本页画面|このページの挿絵⟧<textarea data-bind="sketch" rows="2" maxlength="540"></textarea></label>
+<label>⟦Art direction for all pages|全书画风与角色特征|全体の画風・人物設定⟧<input data-bind="style" maxlength="500"></label>
+<div class="row">
+<span data-show="page=1"><button data-tb="image" data-fields="style,sketch,line" data-result="art1" data-text="Create one full-bleed illustration in the shared picture book style. Use the scene and story line as context. No text, letters, or borders.">✦ ⟦Draw this page|绘制本页|挿絵を描く⟧</button></span>
+<span data-show="page=2"><button data-tb="image" data-fields="style,sketch,line" data-result="art2" data-text="Create one full-bleed illustration in the shared picture book style. Use the scene and story line as context. No text, letters, or borders.">✦ ⟦Draw this page|绘制本页|挿絵を描く⟧</button></span>
+<span data-show="page=3"><button data-tb="image" data-fields="style,sketch,line" data-result="art3" data-text="Create one full-bleed illustration in the shared picture book style. Use the scene and story line as context. No text, letters, or borders.">✦ ⟦Draw this page|绘制本页|挿絵を描く⟧</button></span>
+<span data-show="page=4"><button data-tb="image" data-fields="style,sketch,line" data-result="art4" data-text="Create one full-bleed illustration in the shared picture book style. Use the scene and story line as context. No text, letters, or borders.">✦ ⟦Draw this page|绘制本页|挿絵を描く⟧</button></span>
+<span data-show="page=5"><button data-tb="image" data-fields="style,sketch,line" data-result="art5" data-text="Create one full-bleed illustration in the shared picture book style. Use the scene and story line as context. No text, letters, or borders.">✦ ⟦Draw this page|绘制本页|挿絵を描く⟧</button></span>
+<span data-show="page=6"><button data-tb="image" data-fields="style,sketch,line" data-result="art6" data-text="Create one full-bleed illustration in the shared picture book style. Use the scene and story line as context. No text, letters, or borders.">✦ ⟦Draw this page|绘制本页|挿絵を描く⟧</button></span>
+<span data-show="page=7"><button data-tb="image" data-fields="style,sketch,line" data-result="art7" data-text="Create one full-bleed illustration in the shared picture book style. Use the scene and story line as context. No text, letters, or borders.">✦ ⟦Draw this page|绘制本页|挿絵を描く⟧</button></span>
+<span data-show="page=8"><button data-tb="image" data-fields="style,sketch,line" data-result="art8" data-text="Create one full-bleed illustration in the shared picture book style. Use the scene and story line as context. No text, letters, or borders.">✦ ⟦Draw this page|绘制本页|挿絵を描く⟧</button></span>
+<button class="solid" data-tb="update" data-action="read">⟦Done|完成编辑|完了⟧</button>
+<button class="plain" data-show="more" data-tb="update" data-action="add">＋ ⟦Page|加一页|ページ追加⟧</button>
+<button class="plain" data-show="multiple" data-tb="update" data-action="remove">⟦Remove…|删页…|削除…⟧</button>
+</div>
+<div class="row" data-show="confirm"><span>⟦Delete this page and its picture?|删除此页和插图？|このページと挿絵を削除しますか？⟧</span><button data-tb="update" data-action="drop">⟦Delete|删除|削除⟧</button><button data-tb="update" data-set='{"confirm":false}'>⟦Cancel|取消|キャンセル⟧</button></div>
+</section>
+</article>
+<p role="status" class="note" data-show="missing">⟦Give the book a title and add some English to this page.|请填好书名和本页英文。|タイトルとこのページの英文を入力してください。⟧</p>
+<nav class="row controls">
+<button data-show="back" data-tb="update" data-action="prev">← ⟦Back|上一页|前へ⟧</button>
+<span><b data-bind="page"></b> / <b data-bind="total"></b></span>
+<button data-show="next" class="solid" data-tb="update" data-action="next">⟦Next|下一页|次へ⟧ →</button>
+<button data-show="next=false" data-tb="update" data-action="again">↺ ⟦Read again|从头读|最初から⟧</button>
+</nav>
+<footer class="bar">
+<button data-tb="keep" data-from="title">＋ ⟦Save a copy to shelf|存一份到书架|本棚に保存⟧</button>
+<div class="row"><button data-tb="books">⟦My layouts|我的排版稿|レイアウト一覧⟧</button><button data-tb="publish-book" data-show="mode=read" data-from="book">⟦Layout &amp; video|排版与视频导出|レイアウトと動画⟧ ↗</button></div>
+</footer>
+</main>
+<script type="text/typebook">
+const s = TypeBook.storage.load(), a = TypeBook.action
+const valid = (x,n,optional=false) => {
+  if(typeof x!=="string" || x.length>n || (!optional && !x.trim())) throw Error()
+  return x.trim()
+}
+function display(i) {
+  s.page=i
+  s.total=s.book.pages.length
+  s.back=i>1
+  s.next=i<s.total
+  s.more=s.total<8
+  s.multiple=s.total>1
+  s.missing=false
+  s.confirm=false
+  const current=s.book.pages[i-1]
+  s.line=current.text
+  s.gloss=current.translationZh
+  s.sketch=current.illustrationPrompt
+}
+function page(text,gloss,sketch,n) {
+  return {text,translationZh:gloss,illustrationPrompt:sketch,imageKey:"art"+n}
+}
+function loadBook(title,style,pages,mode) {
+  for(let i=1;i<=8;i++) delete s["art"+i]
+  s.sample=false
+  s.title=title
+  s.style=style
+  s.book={title,visualStyle:style,pages}
+  s.mode=mode
+  s.help=false
+  display(1)
+}
+function flush(){
+  s.missing=!s.line.trim() || !s.title.trim()
+  if(s.missing) return false
+  s.book.title=s.title.trim()
+  s.book.visualStyle=s.style.trim()
+  s.book.pages[s.page-1]=page(s.line.trim(),s.gloss.trim(),s.sketch.trim(),s.page)
+  return true
+}
+if(a==="generate"){
+  const b=TypeBook.result
+  if(!Array.isArray(b.pages) || b.pages.length!==Number(s.length)) throw Error()
+  const pages=b.pages.map((p,i)=>page(valid(p.text,540),valid(p.translation,500),valid(p.illustrationPrompt,540),i+1))
+  loadBook(valid(b.title,100),valid(b.visualStyle,500),pages,"read")
+}else if(a==="blank"){
+  loadBook(s.topic.slice(0,100) || "⟦My new story|我的新故事|新しい物語⟧","", [page("","","",1)],"edit")
+}else if(a==="start"){
+  if(s.mode!=="create") s.previous=s.mode
+  s.mode="create"
+}else if(a==="cancel"){
+  s.mode=s.previous || "read"
+}else if(a==="edit"){
+  s.mode="edit"
+  s.multiple=s.total>1
+}else if(a==="help"){
+  s.help=!s.help
+}else if(a==="remove"){
+  s.confirm=true
+}else if(a==="drop" && s.confirm && s.total>1){
+  s.book.pages.splice(s.page-1,1)
+  for(let i=s.page;i<s.total;i++){
+    s.book.pages[i-1].imageKey="art"+i
+    if(s["art"+(i+1)]) s["art"+i]=s["art"+(i+1)]
+    else delete s["art"+i]
+  }
+  delete s["art"+s.total]
+  display(Math.min(s.page,s.total-1))
+}else if(flush()){
+  if(a==="add" && s.total<8){
+    s.book.pages.push(page("","","",s.total+1))
+    display(s.total+1)
+  }else if(a==="read"){
+    s.mode="read"
+    display(s.page)
+  }else if(a==="prev" && s.back) display(s.page-1)
+  else if(a==="next" && s.next) display(s.page+1)
+  else if(a==="again") display(1)
+}
+TypeBook.storage.save(s)
+</script>
+</body>
+</html>

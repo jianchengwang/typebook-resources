@@ -1,22 +1,14 @@
-# TypeBook Storybooks · 故事书
+# 故事书 · Storybooks
 
-[打开故事书](https://app.typebook.fun/apps/storybooks) · [书架](src/views/StorybookShelf.vue) · [编辑器](src/components/StorybookEditor.vue) · [练习](src/components/StorybookPractice.vue)
+[中文](zh-CN.html) · [English](en.html) · [日本語](ja.html) · [多语言模板](app.html.in)
 
-从空白页写故事，或把学习伙伴生成的故事带进编辑器。逐页调整正文、译文、插画和人物，试读后排版、跟打或导出。没有配置模型时也能手写故事、上传插图和翻页阅读。
+《The Little Light》是一本能立即翻阅的四页绘本。每页的插画用内联 SVG 绘制。尝试翻到第三页，找出之前没有出现过的纸船，再点朗读或跟打。
 
-## Read the source
+点击“写新书”可以从空白页开始，也能给出故事点子、难度和页数，让文本模型一次写完整本。画面描述和全书画风都可以改。点本页的绘图按钮，确认发送内容后再生成插图。书架保存命名副本，当前工作稿能继续改写。
 
-| Start here | What to look for |
-| --- | --- |
-| [Shelf](src/views/StorybookShelf.vue) and [workspace](src/components/StorybookWorkspace.vue) | Open a saved book, finish outstanding writes before switching and return to the last page. |
-| [Editor](src/components/StorybookEditor.vue) and [story format](src/utils/storybook.ts) | Plan scenes, review model output and keep successful illustrations when retrying a batch. |
-| [Translation](src/composables/useStoryTranslation.ts) | Review a proposed translation and discard a result if its source changed. |
-| [Reading view](src/components/StorybookSpread.vue), [copying](src/components/StoryCopy.vue) and [practice](src/components/StorybookPractice.vue) | Reuse a page for listening, sentence practice or typing. |
-| [Document storage](src/utils/storybookStorage.ts) and [app namespace](src/utils/records.ts) | Keep books, characters, art styles and the current reading position in this app's private workspace. |
-| [Captions](src/utils/storybookCaptions.ts) and [video](src/utils/storybookVideo.ts) | Arrange narration, images and captions before local export. |
+## 把自己的应用接到排版编辑器
 
-## How it runs
-
-This is a reviewed first-party Vue application. TypeBook pins a release of the public resource repository, checks the manifest, package files and their combined digest, then compiles this source under `src/apps/storybooks`. The application host provides its layout, model requests, image picker, reading engine, storage and media services. `@/` resolves to the host's source root. No API keys or personal books belong here.
-
-For a project you can copy and edit in the browser, start with [a web app template](../README.md). Web apps use approved `data-tb` controls and isolated rules. Importing a web page never installs Vue code, enables external scripts or gives it access to this workspace.
+1. 在当前状态里保留一个 `book` 对象，包含 `title`、`visualStyle` 和 `pages`。每页有英文 `text`，可以附上 `translationZh`、`illustrationPrompt` 和 `imageKey`。译文沿用平台的字段名，实际语言随学习者设置。
+2. 让 `imageKey` 指向本应用的顶层插图字段，例如 `art1`。图片由平台管理，无需将图像编码或密钥交给模型。
+3. 用 `data-tb="publish-book" data-from="book"` 请求创建独立排版副本，再用 `data-tb="books"` 返回这个应用的排版稿列表。用户确认后才能创建副本。进阶编辑器可以调整页面、管理配图和导出视频。
+4. 应用和排版稿各自保存。示例书在网页中绘制的 SVG 属于界面，导入排版稿的是英文、译文、画面提示和已生成的插图。

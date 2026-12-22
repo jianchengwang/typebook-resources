@@ -1,7 +1,7 @@
 {
 "schema_version":1,
 "id":"app-studio",
-"revision":6,
+"revision":7,
 "command":"app",
 "title_i18n":{
 "en":"App studio",
@@ -54,7 +54,7 @@
 "ja":"会話練習"
 },
 "output":"html",
-"instruction":"Build a dialogue rehearsal app for the requested setting. Offer three linked turns with pronunciation, plausible responses, specific feedback, reply typing and a final transfer task. Bind notes and choices so the session can resume. Let the learner edit and practise a sample response without a model. If useful, offer optional polishing or illustration with explicit confirmation and separate draft and result fields.",
+"instruction":"Return a complete interactive HTML rehearsal app, even for a topic fragment. Pick roles and a goal that fit the setting. Offer three linked turns with pronunciation, plausible responses, specific feedback, reply typing and a final transfer task. Bind notes and choices so the session can resume. Let the learner edit and practise a sample response without a model. If useful, offer optional polishing or illustration with explicit confirmation and separate draft and result fields.",
 "demo_i18n":{
 "en":{
 "type":"html",

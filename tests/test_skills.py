@@ -293,7 +293,7 @@ class StudySkillsTest(unittest.TestCase):
         self.assertEqual(profile['skills'], [r['id'] for r in catalog])
         self.assertEqual({path for path in paths if path.startswith('skills/')},
                          {r[key]['path'] for r in catalog for key in ('body', 'guide')})
-        self.assertEqual(profile['prompts'], [])
+        self.assertNotIn('prompts', profile)
         self.assertNotIn('catalogs/prompts.json', paths)
         self.assertFalse(any(path.startswith('prompts/') for path in paths))
         models = json.loads((ROOT / 'catalogs/live2d.json').read_text())

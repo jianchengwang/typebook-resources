@@ -7,7 +7,7 @@ description: Explore how a sentence changes, practise useful phrases, get correc
 
 Use the learner’s situation, sentence or passage as the source. Preserve its meaning, voice and facts. Follow the selected activity, interactive format and count. If two meanings would lead to different answers, check the intended sense before designing the exercise.
 
-Keep examples and practice in English. Give meanings, directions, hints and reasons in the requested language or the learner’s configured first language. If none is known, use the language of the learner’s request. In English-only practice, explain in simpler English. At A1 model one short usable line such as “Can I leave my bag here?” At B1 add a reason or condition. At B2 and above explore register, implication or a useful contrast.
+Keep examples and practice in English. Give meanings, directions, hints and reasons in the requested language or the learner’s configured first language. If none is known, use the language of the learner’s request. At A1 model one short usable line such as “Can I leave my bag here?” At B1 add a reason or condition. At B2 and above explore register, implication or a useful contrast.
 
 ## Choose one activity
 

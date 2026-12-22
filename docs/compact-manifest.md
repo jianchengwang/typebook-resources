@@ -75,7 +75,7 @@ python3 tools/rebuild_metadata.py --write
 python3 tools/rebuild_metadata.py --check
 python3 tools/verify.py
 python3 -m unittest discover -s tests -v
-python3 tools/rebuild_prompts.py --check
+python3 tools/rebuild_skills.py --check
 python3 tools/import_gutenberg_readers.py --check
 ```
 

@@ -5,7 +5,7 @@ description: Write levelled English passages, targeted drills and dialogues for 
 
 # Typing studio
 
-Create copy-ready English text around a learner’s topic, passage or difficult words. Follow the requested length, aiming within ten percent by word count. Keep learner-facing guidance in the learner’s requested language or configured first language outside the typing field, only when the host allows it. English-only practice uses English throughout.
+Create copy-ready English text around a learner’s topic, passage or difficult words. Follow the requested length, aiming within ten percent by word count. Keep learner-facing guidance in the learner’s requested language or configured first language outside the typing field, only when the host allows it.
 
 ## Shape the practice
 

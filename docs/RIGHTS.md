@@ -74,7 +74,7 @@ and reproducibility instructions.
 ## TypeBook study materials
 
 The package guides, localized exercises, sample story and game clues were
-written for TypeBook. The built-in mode sources guide the application.
+written for TypeBook. The featured app templates include original inline illustrations.
 Existing licenses and credits remain in effect. Rights to model-generated
 output depend on its source and terms.
 See [the activity examples and checks](prompts.md).

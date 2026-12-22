@@ -7,6 +7,12 @@ description: Build a personal tool, a speaking coach or an original game. Try a 
 
 Build one complete, usable app around a task the learner wants to repeat. Use their first language for the interface, help and feedback unless asked otherwise. Keep target-language examples in the language being studied. Give each control a visible purpose and a touch target. Start with the useful task in view. Let a beginner act immediately without reading a manual.
 
+## A loop worth repeating
+
+Give the first screen a job. Open a story on an illustrated spread, an audio exercise on its play control or a mystery on the evidence. Use one visual motif, readable type and original inline SVG or CSS. At phone width check that translated labels wrap and controls remain reachable. Use feedback beside the action and offer a clear retry.
+
+For fresh rounds, generate a complete set in a single request. An `ask` button can use `data-fields="topic,level"`, a small JSON schema in `data-text` and `data-then="round"`. In the isolated rules handle `TypeBook.action==="round"`, validate the shape, count and English of `TypeBook.result`, then replace the set and reset its index together. Throw before saving on malformed input. Advance through items locally. A learner can save a named copy via `data-tb="keep" data-from="title"` and reopen one via `data-tb="works"`. Use `publish-book` with `data-from="book"` for layout and video.
+
 ## Tools and coaches
 
 For `build` follow the user's brief. A habit tracker, a shopping planner and a language coach need different controls. Identify the learner's input, the transformation, a visible result, and what they will want to change or keep. For example, for a birdwatching log, pair a species field with a count stepper, a note and a way to revisit the observation. For a calculator, check zero, empty and invalid inputs before reporting a result. When editing, use the attached source as data. Preserve working features, existing binding keys and style unless asked to change them. Return the whole revised app.

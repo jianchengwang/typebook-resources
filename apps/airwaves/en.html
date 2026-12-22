@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Airwaves</title>
+<style>
+:root{--ink:#292345;--bg:#f4f2fc;--edge:#dcd5eb;--focus:#fa7248;--violet:#5b47bb;--lime:#d9fda1}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:var(--ink);background:var(--bg);overflow-wrap:anywhere}button,input,select,textarea{font:inherit;color:inherit;max-width:100%}button{cursor:pointer;font-size:14px;font-weight:600;transition:background .16s,transform .16s}button:active{transform:translateY(1px)}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}button,input,select,textarea{min-height:40px;border:1px solid var(--edge);border-radius:10px;padding:8px 14px;background:transparent}input,select,textarea{background:#fff;color:#222;min-width:0}textarea{resize:vertical;width:100%;display:block}h1,h2,p{margin:0}main{width:min(100%,1040px);margin:auto;padding:clamp(14px,3vw,36px)}header,.row,.bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.bar{justify-content:space-between}header{margin-bottom:24px}.plain{border-color:transparent;background:none;padding-inline:8px}svg{display:block;max-width:100%}[hidden]{display:none!important}label{display:grid;gap:5px;font-size:13px;font-weight:600}label input,label textarea{font-size:16px;font-weight:400}.fields{display:flex;align-items:end;flex-wrap:wrap;gap:12px}.fields label:first-child{flex:1 1 220px}.fields label{min-width:0}.fields button{min-height:42px}summary{cursor:pointer}p:empty{display:none}@media(max-width:560px){header{gap:8px;margin-bottom:14px}.row,.bar{gap:6px}button{font-size:13px;padding:7px 10px}.fields{gap:8px}.fields label:first-child{flex-basis:100%}.fields button{flex:1}}@media(prefers-reduced-motion:reduce){button{transition:none}}
+body{background:radial-gradient(ellipse at 45% 20%,#fdfaff 20%,transparent 80%),var(--bg)}
+main{max-width:945px}
+h1{display:flex;align-items:center;gap:10px;font-size:23px;letter-spacing:-.6px}
+.brand{width:36px;aspect-ratio:1;background:var(--violet);border-radius:12px;display:grid;place-items:center}
+button{border-radius:12px}
+button:hover{background:#e8e2ff}
+.action{background:var(--violet);border-color:var(--violet);color:white}
+.action:hover{background:#423193}
+.program{padding:18px;background:#fff;border:1px solid var(--edge);border-radius:18px;margin-bottom:20px}
+.tuner{position:relative;overflow:hidden;background:#28234b;color:#fff;border-radius:26px;padding:clamp(20px,3.5vw,36px);box-shadow:0 6px 0 #161431,0 10px 24px #27195722;isolation:isolate}
+.tuner:before{content:"";position:absolute;border-radius:50%;width:420px;height:420px;top:-194px;right:-132px;background:repeating-radial-gradient(circle,#3f356c 0 2px,transparent 2px 8px);z-index:-1;opacity:.7}
+.station{font:600 12px ui-monospace,monospace;letter-spacing:.15em;color:var(--lime)}
+.station i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--lime);margin-right:8px}
+h2{font-size:clamp(24px,3.3vw,36px);letter-spacing:-1px;line-height:1.15;margin:12px 0 0}
+.frequency{font:600 14px ui-monospace,monospace;color:#fff}
+.listen{flex-wrap:nowrap;gap:22px;margin-top:26px}
+.play{display:flex;align-items:center;justify-content:center;gap:8px;flex:none;background:var(--lime);color:#1f2440;min-height:56px;font-weight:750;font-size:17px;border-radius:36px;padding:12px 24px;border:0}
+.play:hover{background:#e8ffd2}
+.wave{width:100%;min-width:0;height:72px;color:#c4baff}
+.preview{color:#e9e6ff;margin-top:14px;font-size:17px}
+.machine{margin-top:24px;background:#fff;border:1px solid #e2ddef;border-radius:21px;padding:clamp(17px,3vw,28px)}
+.instruction{font-size:15px;font-weight:600}
+.track{padding:18px 0;border-bottom:2px dashed #ded8ee;display:flex;gap:6px;align-items:center;min-height:76px;font-weight:600;font-size:21px;line-height:1.4}
+.empty{font-size:15px;font-weight:400;color:#79738c}
+.pool{margin:22px 0 16px;gap:10px}
+.pool button{font-weight:600;padding:12px 18px;border-radius:13px;background:#f6f3ff;box-shadow:0 3px 0 #ddd5f4;color:#49388b;font-size:17px;text-align:left}
+.pool button:hover{background:#eae3ff;border-color:#9981ec}
+.undo{color:#6a5d8a}
+.feedback{font-size:15px;color:#6b4c2a;background:#fff6db;padding:13px;border-radius:12px;margin-bottom:14px}
+.success{font-size:13px;color:#236a4d;font-weight:700}
+.sentence{font-size:clamp(21px,2.4vw,29px);margin:12px 0;font-weight:650;line-height:1.4}
+.note{font-size:15px;color:#534a6c;margin:8px 0 20px}
+.score{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:16px;margin-bottom:22px}
+.score strong{background:#e9f9d5;color:#273e2a;padding:16px 21px;border-radius:16px;font-size:28px}
+.score p{font-weight:600;font-size:18px}
+footer{font-size:14px;margin-top:13px;color:#595174}
+@media(max-width:560px){h1{font-size:19px}.brand{width:32px}.tuner{border-radius:19px}.play{padding:9px 14px;min-height:48px;font-size:15px}.wave{height:50px}.listen{gap:14px;margin-top:18px}.pool button{font-size:15px;padding:10px 12px}.station,.frequency{font-size:11px}.score strong{font-size:20px;padding:10px}.score p{font-size:15px}.machine .bar{gap:10px}.track{font-size:18px}.fields label:first-child{flex-basis:100%}}
+</style>
+</head>
+<body>
+<main data-tb="app" data-state='{"listening":true,"last":false,"hint":"The market wakes up very early.","note":"Comes to life means becomes busy or exciting.","pack":{"title":"Morning on the pier","lines":[{"chunks":["A little before sunrise,","the market","comes to life."],"hint":"The market wakes up very early.","note":"Comes to life means becomes busy or exciting."},{"chunks":["By seven,","the air","smells of","coffee and bread."],"hint":"By seven the pier smells like breakfast.","note":"Listen to the soft vowel in of, joined to smells."},{"chunks":["If you listen closely,","you can hear","the first boat","coming in."],"hint":"You can hear a boat reaching the pier.","note":"Hear something doing describes an action in progress."}]},"title":"Morning on the pier","sample":0,"queue":[0,1,2],"at":0,"n":1,"total":3,"level":"A2","actual":"A2","amount":"3","mode":"play","line":"A little before sunrise, the market comes to life.","parts":["comes to life.","A little before sunrise,","the market"],"can0":true,"can1":true,"can2":true,"help":false,"script":false,"selected":[],"marked":[],"perfect":0,"clean":true,"count":0,"size":3,"round":0,"blank":true}'>
+<header>
+<h1><span class="brand"><svg width="22" height="22" viewBox="0 0 24 24" stroke="#fff" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg></span>Airwaves</h1>
+<div class="row"><button class="plain" data-tb="works">Recordings</button><button class="action" data-tb="update" data-action="new">＋ New show</button></div>
+</header>
+<section class="program" data-show="make">
+<div class="fields">
+<label>Topic or a short passage<input data-bind="topic" maxlength="900" placeholder="A local weather report"></label>
+<label>English<select data-bind="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></label>
+<label>Lines<select data-bind="amount"><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<button data-tb="ask" data-fields="topic,level,amount,title" data-then="generate" class="action" data-text='Write a new short spoken English broadcast using the topic or passage. If empty pick a fresh everyday topic different from the previous title. Return only JSON {"title":"short English title","lines":[{"chunks":["At the station,","one little dog","is waiting."],"hint":"short translation or paraphrase","note":"one useful listening or expression tip tied to this line"}]}. Exactly amount lines. Each line is one complete natural CEFR level English sentence in 3 to 6 distinct chunks of 1 to 5 words each, in CORRECT order. Preserve punctuation on words, no speaker labels. Joining with single spaces must give the exact spoken sentence. Use the learner support language for hint and note. Include a small development or payoff and a concrete detail.'>✦ Generate</button></div>
+</section>
+<section class="tuner">
+<div class="bar"><span class="station"><i></i>AIRWAVES　/　<span data-bind="actual"></span></span><span class="frequency"><span data-bind="n"></span> / <span data-bind="total"></span></span></div>
+<h2 data-bind="title" lang="en"></h2>
+<div class="row listen" data-show="listening">
+<button class="play" data-tb="speak" data-from="line"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2L18 10 4 18Z" fill="currentColor"/></svg>Listen</button>
+<svg viewBox="0 0 624 80" preserveAspectRatio="none" class="wave" aria-hidden="true">
+<rect x="0" y="37.5" width="4.4" height="5" rx="2.2" fill="#d9fda1"/>
+<rect x="8" y="31.5" width="4.4" height="17" rx="2.2" fill="#d9fda1"/>
+<rect x="16" y="30.5" width="4.4" height="19" rx="2.2" fill="#d9fda1"/>
+<rect x="24" y="28" width="4.4" height="24" rx="2.2" fill="#d9fda1"/>
+<rect x="32" y="27" width="4.4" height="26" rx="2.2" fill="#d9fda1"/>
+<rect x="40" y="21" width="4.4" height="38" rx="2.2" fill="#d9fda1"/>
+<rect x="48" y="21.5" width="4.4" height="37" rx="2.2" fill="#d9fda1"/>
+<rect x="56" y="25.5" width="4.4" height="29" rx="2.2" fill="#d9fda1"/>
+<rect x="64" y="9.5" width="4.4" height="61" rx="2.2" fill="#d9fda1"/>
+<rect x="72" y="34" width="4.4" height="12" rx="2.2" fill="#d9fda1"/>
+<rect x="80" y="8" width="4.4" height="64" rx="2.2" fill="#d9fda1"/>
+<rect x="88" y="27.5" width="4.4" height="25" rx="2.2" fill="#d9fda1"/>
+<rect x="96" y="10.5" width="4.4" height="59" rx="2.2" fill="#d9fda1"/>
+<rect x="104" y="21.5" width="4.4" height="37" rx="2.2" fill="#d9fda1"/>
+<rect x="112" y="10.5" width="4.4" height="59" rx="2.2" fill="#d9fda1"/>
+<rect x="120" y="17.5" width="4.4" height="45" rx="2.2" fill="#d9fda1"/>
+<rect x="128" y="20.5" width="4.4" height="39" rx="2.2" fill="#d9fda1"/>
+<rect x="136" y="10.5" width="4.4" height="59" rx="2.2" fill="#d9fda1"/>
+<rect x="144" y="31.5" width="4.4" height="17" rx="2.2" fill="#d9fda1"/>
+<rect x="152" y="15.5" width="4.4" height="49" rx="2.2" fill="#d9fda1"/>
+<rect x="160" y="32" width="4.4" height="16" rx="2.2" fill="#d9fda1"/>
+<rect x="168" y="23.5" width="4.4" height="33" rx="2.2" fill="#d9fda1"/>
+<rect x="176" y="31" width="4.4" height="18" rx="2.2" fill="#d9fda1"/>
+<rect x="184" y="26" width="4.4" height="28" rx="2.2" fill="#d9fda1"/>
+<rect x="192" y="35" width="4.4" height="10" rx="2.2" fill="#d9fda1"/>
+<rect x="200" y="34.5" width="4.4" height="11" rx="2.2" fill="#d9fda1"/>
+<rect x="208" y="30" width="4.4" height="20" rx="2.2" fill="currentColor"/>
+<rect x="216" y="35" width="4.4" height="10" rx="2.2" fill="currentColor"/>
+<rect x="224" y="25.5" width="4.4" height="29" rx="2.2" fill="currentColor"/>
+<rect x="232" y="31" width="4.4" height="18" rx="2.2" fill="currentColor"/>
+<rect x="240" y="21" width="4.4" height="38" rx="2.2" fill="currentColor"/>
+<rect x="248" y="31" width="4.4" height="18" rx="2.2" fill="currentColor"/>
+<rect x="256" y="12.5" width="4.4" height="55" rx="2.2" fill="currentColor"/>
+<rect x="264" y="25.5" width="4.4" height="29" rx="2.2" fill="currentColor"/>
+<rect x="272" y="15.5" width="4.4" height="49" rx="2.2" fill="currentColor"/>
+<rect x="280" y="12" width="4.4" height="56" rx="2.2" fill="currentColor"/>
+<rect x="288" y="23" width="4.4" height="34" rx="2.2" fill="currentColor"/>
+<rect x="296" y="9" width="4.4" height="62" rx="2.2" fill="currentColor"/>
+<rect x="304" y="26" width="4.4" height="28" rx="2.2" fill="currentColor"/>
+<rect x="312" y="9.5" width="4.4" height="61" rx="2.2" fill="currentColor"/>
+<rect x="320" y="32.5" width="4.4" height="15" rx="2.2" fill="currentColor"/>
+<rect x="328" y="7" width="4.4" height="66" rx="2.2" fill="currentColor"/>
+<rect x="336" y="28" width="4.4" height="24" rx="2.2" fill="currentColor"/>
+<rect x="344" y="16" width="4.4" height="48" rx="2.2" fill="currentColor"/>
+<rect x="352" y="19" width="4.4" height="42" rx="2.2" fill="currentColor"/>
+<rect x="360" y="26.5" width="4.4" height="27" rx="2.2" fill="currentColor"/>
+<rect x="368" y="22.5" width="4.4" height="35" rx="2.2" fill="currentColor"/>
+<rect x="376" y="28.5" width="4.4" height="23" rx="2.2" fill="currentColor"/>
+<rect x="384" y="29.5" width="4.4" height="21" rx="2.2" fill="currentColor"/>
+<rect x="392" y="35" width="4.4" height="10" rx="2.2" fill="currentColor"/>
+<rect x="400" y="31.5" width="4.4" height="17" rx="2.2" fill="currentColor"/>
+<rect x="408" y="37" width="4.4" height="6" rx="2.2" fill="currentColor"/>
+<rect x="416" y="29.5" width="4.4" height="21" rx="2.2" fill="currentColor"/>
+<rect x="424" y="27" width="4.4" height="26" rx="2.2" fill="currentColor"/>
+<rect x="432" y="28" width="4.4" height="24" rx="2.2" fill="currentColor"/>
+<rect x="440" y="22.5" width="4.4" height="35" rx="2.2" fill="currentColor"/>
+<rect x="448" y="23.5" width="4.4" height="33" rx="2.2" fill="currentColor"/>
+<rect x="456" y="17.5" width="4.4" height="45" rx="2.2" fill="currentColor"/>
+<rect x="464" y="30.5" width="4.4" height="19" rx="2.2" fill="currentColor"/>
+<rect x="472" y="7" width="4.4" height="66" rx="2.2" fill="currentColor"/>
+<rect x="480" y="34" width="4.4" height="12" rx="2.2" fill="currentColor"/>
+<rect x="488" y="8.5" width="4.4" height="63" rx="2.2" fill="currentColor"/>
+<rect x="496" y="20.5" width="4.4" height="39" rx="2.2" fill="currentColor"/>
+<rect x="504" y="14" width="4.4" height="52" rx="2.2" fill="currentColor"/>
+<rect x="512" y="15.5" width="4.4" height="49" rx="2.2" fill="currentColor"/>
+<rect x="520" y="16" width="4.4" height="48" rx="2.2" fill="currentColor"/>
+<rect x="528" y="14.5" width="4.4" height="51" rx="2.2" fill="currentColor"/>
+<rect x="536" y="27" width="4.4" height="26" rx="2.2" fill="currentColor"/>
+<rect x="544" y="10" width="4.4" height="60" rx="2.2" fill="currentColor"/>
+<rect x="552" y="37.5" width="4.4" height="5" rx="2.2" fill="currentColor"/>
+<rect x="560" y="17.5" width="4.4" height="45" rx="2.2" fill="currentColor"/>
+<rect x="568" y="28" width="4.4" height="24" rx="2.2" fill="currentColor"/>
+<rect x="576" y="27" width="4.4" height="26" rx="2.2" fill="currentColor"/>
+<rect x="584" y="30" width="4.4" height="20" rx="2.2" fill="currentColor"/>
+<rect x="592" y="29" width="4.4" height="22" rx="2.2" fill="currentColor"/>
+<rect x="600" y="36.5" width="4.4" height="7" rx="2.2" fill="currentColor"/>
+<rect x="608" y="34" width="4.4" height="12" rx="2.2" fill="currentColor"/>
+<rect x="616" y="27" width="4.4" height="26" rx="2.2" fill="currentColor"/>
+</svg></div>
+<div class="preview" data-show="mode=play">
+<p data-show="help" data-bind="hint"></p>
+<p data-show="script" data-bind="line" lang="en"></p>
+</div>
+</section>
+<section class="machine" data-show="mode=play">
+<div class="bar"><div class="instruction">Tap the phrases in the order you hear.</div><span><b data-bind="count"></b> / <span data-bind="size"></span></span></div>
+<div class="track" aria-live="polite"><span class="empty" data-show="blank">Your sentence will appear here</span><span lang="en" data-bind="assembled"></span></div>
+<div class="pool row">
+<button data-tb="update" data-action="part0" lang="en" data-bind="parts.0" data-show="can0"></button>
+<button data-tb="update" data-action="part1" lang="en" data-bind="parts.1" data-show="can1"></button>
+<button data-tb="update" data-action="part2" lang="en" data-bind="parts.2" data-show="can2"></button>
+<button data-tb="update" data-action="part3" lang="en" data-bind="parts.3" data-show="can3"></button>
+<button data-tb="update" data-action="part4" lang="en" data-bind="parts.4" data-show="can4"></button>
+<button data-tb="update" data-action="part5" lang="en" data-bind="parts.5" data-show="can5"></button>
+</div>
+<p class="feedback" role="status" data-show="wrong">The first mismatch is at chunk <b data-bind="wrong"></b>. Listen again. Your correct beginning is still there.</p>
+<div class="bar">
+<div class="row"><button data-tb="update" data-action="hint"><span data-show="help=false">Meaning</span><span data-show="help">Hide hint</span></button><button class="plain" data-tb="update" data-action="script"><span data-show="script=false">Show text</span><span data-show="script">Hide text</span></button></div>
+<button class="undo" data-tb="update" data-action="undo" data-show="count">↶ Undo</button>
+</div>
+</section>
+<section class="machine" data-show="mode=answer" aria-live="polite">
+<span class="success">✓ That sounds right</span>
+<p class="sentence" data-bind="line" lang="en"></p>
+<p data-bind="hint"></p><p class="note" data-bind="note"></p>
+<div class="bar"><button data-tb="type" data-from="line">Type this line</button><button class="action" data-tb="update" data-action="next"><span data-show="last=false">Next line</span><span data-show="last">Results</span> →</button></div>
+</section>
+<section class="machine" data-show="mode=end">
+<div class="score"><strong><span data-bind="perfect"></span> / <span data-bind="total"></span></strong><div><p>First try, without the transcript</p><span data-show="review">Go back over the lines you opened or missed.</span></div></div>
+<div class="row">
+<button class="action" data-tb="update" data-action="review" data-show="review">Replay tricky lines · <span data-bind="review"></span></button>
+<button data-tb="update" data-action="again">↺ Play from start</button>
+<button data-tb="update" data-action="another">Next show →</button>
+</div>
+</section>
+<footer class="bar"><button class="plain" data-tb="keep" data-from="title">＋ Save show</button><button data-tb="update" data-action="another">Switch station ↻</button></footer>
+</main>
+<script type="text/typebook">
+const s=TypeBook.storage.load(),a=TypeBook.action
+const samples=[
+  {
+    "title": "Morning on the pier",
+    "lines": [
+      {
+        "chunks": [
+          "A little before sunrise,",
+          "the market",
+          "comes to life."
+        ],
+        "hint": "The market wakes up very early.",
+        "note": "Comes to life means becomes busy or exciting."
+      },
+      {
+        "chunks": [
+          "By seven,",
+          "the air",
+          "smells of",
+          "coffee and bread."
+        ],
+        "hint": "By seven the pier smells like breakfast.",
+        "note": "Listen to the soft vowel in of, joined to smells."
+      },
+      {
+        "chunks": [
+          "If you listen closely,",
+          "you can hear",
+          "the first boat",
+          "coming in."
+        ],
+        "hint": "You can hear a boat reaching the pier.",
+        "note": "Hear something doing describes an action in progress."
+      }
+    ]
+  },
+  {
+    "title": "Lost and found",
+    "lines": [
+      {
+        "chunks": [
+          "Has anyone",
+          "seen a blue scarf",
+          "near the door?"
+        ],
+        "hint": "A blue scarf is missing.",
+        "note": "Has anyone seen…? is a useful way to ask about a lost item."
+      },
+      {
+        "chunks": [
+          "I left it",
+          "on a chair",
+          "about an hour ago."
+        ],
+        "hint": "It was on a chair an hour earlier.",
+        "note": "Notice the silent h in hour. That is why we say an hour."
+      },
+      {
+        "chunks": [
+          "If you find it,",
+          "please bring it",
+          "to the front desk."
+        ],
+        "hint": "Take the scarf to reception.",
+        "note": "Bring it often sounds like one word. Listen for the link."
+      }
+    ]
+  },
+  {
+    "title": "An extra stop",
+    "lines": [
+      {
+        "chunks": [
+          "This evening,",
+          "our bus",
+          "will make",
+          "one extra stop."
+        ],
+        "hint": "The bus stops one more time today.",
+        "note": "Make a stop means stop briefly during a trip."
+      },
+      {
+        "chunks": [
+          "We will pick up",
+          "the visiting team",
+          "outside the stadium."
+        ],
+        "hint": "The team will get on at the stadium.",
+        "note": "Pick up here means collect passengers."
+      },
+      {
+        "chunks": [
+          "Even with the detour,",
+          "we should arrive",
+          "just in time",
+          "for dinner."
+        ],
+        "hint": "There should still be time for dinner.",
+        "note": "Just in time means not a minute too late."
+      }
+    ]
+  }
+]
+function text(v,max){
+  if(typeof v!=="string" || !v.trim() || v.length>max) throw Error()
+  return v.trim().replace(/\s+/g," ")
+}
+function read(v){
+  if(!Array.isArray(v.lines) || v.lines.length!==Number(s.amount)) throw Error()
+  const lines=v.lines.map(x=>{
+    if(!Array.isArray(x.chunks) || x.chunks.length<3 || x.chunks.length>6) throw Error()
+    const chunks=x.chunks.map(c=>text(c,65))
+    if(new Set(chunks.map(c=>c.toLowerCase())).size!==chunks.length || chunks.some(c=>!/[a-z]/i.test(c))) throw Error()
+    return {chunks,hint:text(x.hint,320),note:text(x.note,360)}
+  })
+  return {title:text(v.title,90),lines}
+}
+function update(){
+  s.assembled=s.selected.map(i=>s.parts[i]).join(" ")
+  s.count=s.selected.length
+  s.blank=!s.count
+  for(let i=0;i<6;i++) s["can"+i]=i<s.size && !s.selected.includes(i)
+}
+function turn(at){
+  const index=s.queue[at],v=s.pack.lines[index]
+  const parts=[...v.chunks]
+  for(let i=parts.length-1;i>0;i--){
+    const j=((s.round+at)*13+i*7+index)%(i+1)
+    const temp=parts[j]
+    parts[j]=parts[i]
+    parts[i]=temp
+  }
+  const line=v.chunks.join(" ")
+  if(parts.join(" ")===line) parts.push(parts.shift())
+  Object.assign(s,{at,n:at+1,size:parts.length,parts,line,hint:v.hint,note:v.note,selected:[],help:false,script:false,
+    mode:"play",wrong:0,last:at===s.queue.length-1,clean:true,listening:true})
+  update()
+}
+function tune(pack,actual,queue=pack.lines.map((_,i)=>i)){
+  Object.assign(s,{pack,actual,queue,marked:[],total:queue.length,perfect:0,title:pack.title,make:false,round:s.round+1})
+  turn(0)
+}
+if(a==="new") s.make=!s.make
+else if(a==="generate") tune(read(TypeBook.result),s.level)
+else if(a==="another"){
+  s.sample=(s.sample+1)%samples.length
+  tune(samples[s.sample],["A2","A2","B1"][s.sample])
+}else if(a==="again") tune(s.pack,s.actual)
+else if(a==="review" && s.marked.length) tune(s.pack,s.actual,[...s.marked])
+else if(a==="next" && s.mode==="answer"){
+  if(s.last){
+    s.mode="end"
+    s.review=s.marked.length
+    s.listening=false
+  }else turn(s.at+1)
+}else if(s.mode==="play"){
+  if(a==="hint") s.help=!s.help
+  if(a==="script"){
+    s.script=!s.script
+    s.clean=false
+  }
+  if(a==="undo"){
+    s.selected.pop()
+    s.wrong=0
+  }
+  if(/^part[0-5]$/.test(a)){
+    const choice=Number(a.slice(-1))
+    if(s["can"+choice]){
+      s.wrong=0
+      s.selected.push(choice)
+      if(s.selected.length===s.size){
+        const answer=s.pack.lines[s.queue[s.at]].chunks
+        const error=s.selected.findIndex((index,i)=>s.parts[index]!==answer[i])
+        if(error>=0){
+          s.wrong=error+1
+          s.clean=false
+          s.selected=s.selected.slice(0,error)
+        }else{
+          s.mode="answer"
+          if(s.clean) s.perfect++
+          else s.marked.push(s.queue[s.at])
+        }
+      }
+    }
+  }
+  update()
+}
+TypeBook.storage.save(s)
+</script>
+</body>
+</html>

@@ -1,47 +1,34 @@
 [
   {
-    "slug": "storybooks",
-    "kind": "package",
-    "entry": "storybooks",
-    "name_i18n": {
-      "en": "Storybooks",
-      "zh-CN": "故事书",
-      "ja": "絵本"
-    },
+    "slug": "storybooks", "kind": "web", "revision": 1,
     "description_i18n": {
-      "en": "Write and illustrate a story, save it on your shelf and practise typing a favorite page.",
-      "zh-CN": "写故事、配插画，放进自己的书架。翻到喜欢的一页，还可以听读和跟打。",
-      "ja": "お話に絵を添えて自分の本棚へ。好きなページを開いて、音読やタイピングの練習もできます。"
+      "en": "Turn an idea into a picture book. Rewrite a page, illustrate it and listen to your story.",
+      "zh-CN": "把一个点子写成英语绘本。逐页改写、配图，听一听自己写的故事。",
+      "ja": "アイデアを英語の絵本に。ページごとに書き直して絵を添え、音声で楽しもう。"
     }
   },
   {
-    "slug": "seven-steps",
-    "kind": "template",
-    "template": {"skill": "app-studio", "activity": "build"},
+    "slug": "casebook", "kind": "web", "revision": 1,
     "description_i18n": {
-      "en": "Choose one small goal for seven days. Check off each attempt and review what helped.",
-      "zh-CN": "选一个小目标试七天，每天打卡，回顾哪些做法帮你坚持了下来。",
-      "ja": "小さな目標を一つ決め、試した日にチェック。7日後に、続けるのに役立ったことを振り返ろう。"
+      "en": "Read three witness accounts. Find the detail that gives one away and prove your case.",
+      "zh-CN": "三份英文证词，一个说不通的细节。找出矛盾，用证据破案。",
+      "ja": "英語の証言を読み比べ、矛盾する一言を発見。証拠と組み合わせて謎を解こう。"
     }
   },
   {
-    "slug": "cafe",
-    "kind": "template",
-    "template": {"skill": "app-studio", "activity": "cafe"},
+    "slug": "field-trip", "kind": "web", "revision": 1,
     "description_i18n": {
-      "en": "Try three replies at the counter, then practise your own order. Optional tools can polish the English or illustrate your drink.",
-      "zh-CN": "练习三轮咖啡馆对话，在小票上改写英文点单句。还可以选择润色或为饮品配图。",
-      "ja": "店員と3回やりとりしたら、注文伝票で自分の英文を練習。英文を整えたり、飲み物の絵を添えたりもできます。"
+      "en": "Step into a real-life conversation. Handle a surprise in English and collect a stamp for each trip.",
+      "zh-CN": "走进真实场景，用英语接住突发状况。试试自己的说法，再收一枚旅行印章。",
+      "ja": "日常の場面で英語を使い、思いがけない展開に対応。自分の言葉でも挑戦してスタンプを集めよう。"
     }
   },
   {
-    "slug": "beacon-bay",
-    "kind": "template",
-    "template": {"skill": "app-studio", "activity": "web"},
+    "slug": "airwaves", "kind": "web", "revision": 1,
     "description_i18n": {
-      "en": "Each switch flips several lights. Can you light all three beacons in three moves and guide the mail boat home?",
-      "zh-CN": "每个开关会同时切换几盏灯。你能用三步点亮三座灯塔，带邮船回家吗？",
-      "ja": "一つのスイッチで複数の灯りが切り替わる。3手で灯台を全部ともして、郵便船を港に導けるかな？"
+      "en": "Tune in to a short English broadcast. Piece it back together by ear, then replay the tricky lines.",
+      "zh-CN": "收听一段迷你英语广播，按听到的顺序拼回句子。没听清的地方可以单独重练。",
+      "ja": "英語のミニ放送を聴き、音の順にフレーズを並べよう。苦手な一文は繰り返し練習できる。"
     }
   }
 ]

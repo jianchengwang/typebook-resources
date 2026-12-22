@@ -7,7 +7,7 @@ description: Create a storybook, slides, a whiteboard or an HTML page that remem
 
 Match the requested medium, topic and audience. Follow the host’s output contract for the selected medium. Include a single complete proposal. On revision, preserve unaffected parts. When essential source material is missing, ask for it in one short question. For an open topic, choose a small, concrete example and begin.
 
-Write English material at the learner’s chosen level. Use the learner’s requested support language or configured first language for instructions, translations, button labels, clues and feedback. In English-only mode, use short English explanations. Avoid translating English practice text twice when both languages match. At A1 show one familiar action, such as “The drop lands on a leaf.” At B1 connect that action to a consequence. At higher levels make a precise connection or invite a prediction.
+Write English material at the learner’s chosen level. Use the learner’s requested support language or configured first language for instructions, translations, button labels, clues and feedback. Avoid translating English practice text twice when both languages match. At A1 show one familiar action, such as “The drop lands on a leaf.” At B1 connect that action to a consequence. At higher levels make a precise connection or invite a prediction.
 
 ## Choose an output
 

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Casebook</title>
+<style>
+:root{--ink:#fff7dd;--bg:#102f32;--edge:#ffffff46;--focus:#f5ae53;--gold:#ffca75;--paper:#fcf5e4;--dark:#163332}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:var(--ink);background:var(--bg);overflow-wrap:anywhere}button,input,select,textarea{font:inherit;color:inherit;max-width:100%}button{cursor:pointer;font-size:14px;font-weight:600;transition:background .16s,transform .16s}button:active{transform:translateY(1px)}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}button,input,select,textarea{min-height:40px;border:1px solid var(--edge);border-radius:10px;padding:8px 14px;background:transparent}input,select,textarea{background:#fff;color:#222;min-width:0}textarea{resize:vertical;width:100%;display:block}h1,h2,p{margin:0}main{width:min(100%,1040px);margin:auto;padding:clamp(14px,3vw,36px)}header,.row,.bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header,.bar{justify-content:space-between}header{margin-bottom:24px}.plain{border-color:transparent;background:none;padding-inline:8px}svg{display:block;max-width:100%}[hidden]{display:none!important}label{display:grid;gap:5px;font-size:13px;font-weight:600}label input,label textarea{font-size:16px;font-weight:400}.fields{display:flex;align-items:end;flex-wrap:wrap;gap:12px}.fields label:first-child{flex:1 1 220px}.fields label{min-width:0}.fields button{min-height:42px}summary{cursor:pointer}p:empty{display:none}@media(max-width:560px){header{gap:8px;margin-bottom:14px}.row,.bar{gap:6px}button{font-size:13px;padding:7px 10px}.fields{gap:8px}.fields label:first-child{flex-basis:100%}.fields button{flex:1}}@media(prefers-reduced-motion:reduce){button{transition:none}}
+body{background:radial-gradient(ellipse at 28% 18%,#28504d,transparent 60%),var(--bg)}
+main{max-width:1060px}
+h1{font:600 23px Georgia,"Songti SC",serif;display:flex;align-items:center;gap:10px}
+.brand{height:37px;width:37px;border:1px solid var(--gold);color:var(--gold);border-radius:50%;display:grid;place-items:center}
+header{margin-bottom:20px}
+button:hover{background:#ffffff12}
+.gold{background:var(--gold);border-color:var(--gold);color:#1f3835}
+.gold:hover{background:#ffdd9d}
+.new{background:#163e41;border:1px solid #51706e;border-radius:13px;padding:18px;margin-bottom:22px}
+.new p{font-size:14px;margin-bottom:13px;color:#c7d4cf}
+.brief{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}
+.tag{color:var(--gold);font:bold 12px ui-monospace,monospace;letter-spacing:.14em}
+h2{font:normal clamp(30px,4vw,48px)/1.12 Georgia,serif;letter-spacing:-.02em;margin:9px 0}
+.brief p{max-width:610px;color:#d6e1db;font:17px/1.5 Georgia,serif}
+.motif{width:225px;flex:none}
+.files{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}
+.files article{min-width:0;color:var(--dark);background:var(--paper);position:relative;padding:clamp(15px,2vw,23px);border-radius:3px 13px 4px 4px;box-shadow:0 3px 0 #d4cbb6,0 8px 14px #0002}
+.files article:nth-child(2){background:#f1efe1}
+h3{font-size:15px;margin:0 0 13px;display:flex;align-items:center;gap:10px}
+h3 i{font:700 12px ui-monospace,monospace;color:#aa4a2b;border:1px solid #bc715b;border-radius:3px;padding:2px 6px}
+.option{border:1px solid #d8d5c5;border-radius:8px;color:#233633;display:flex;gap:13px;padding:12px;align-items:flex-start;background:#fff9;margin-top:9px;min-height:76px}
+.option:has(.tick:not([hidden])){border-color:#317269;background:#e6eee5;box-shadow:0 0 0 1px #317269}
+.option button{border:0;padding:0;text-align:left;min-height:0;line-height:1.42}
+.option button:first-child{flex:1;display:flex;align-items:start;gap:12px}
+.option button:first-child:hover .line{text-decoration:underline;text-decoration-color:#789c94;text-underline-offset:4px}
+.initial,.number{display:grid;place-items:center;position:relative;width:34px;height:34px;flex:none;background:#cdded3;color:#204843;font:bold 14px Georgia;border-radius:50%}
+.number{background:#f2ded0;border-radius:6px;color:#a13f21}
+.tick{position:absolute;inset:0;display:grid;place-items:center;background:#205850;color:white;border-radius:inherit}
+.name{display:block;font-size:12px;color:#636458;margin-bottom:3px}
+.line{display:block;font:normal 16px/1.4 Georgia,serif}
+.option .listen{font-size:19px;line-height:28px;min-width:28px;text-align:center;color:#3d5f5b;border-radius:50%}
+.option .listen:hover{background:#dce4dc}
+.tray{margin-top:25px}
+.hint{padding:14px 0 0;font-size:14px;color:#f8dba5}
+.outcome{margin-top:25px;background:#e4f0d8;border-radius:10px;padding:20px;color:var(--dark)}
+.outcome h3{font:600 23px Georgia,"Songti SC",serif;margin-bottom:6px}
+.outcome p{margin:8px 0 17px}
+.outcome .row button{border-color:#acc2ad}
+.stamp{font:bold 14px ui-monospace,monospace;letter-spacing:.12em;color:#257460;border:3px double;border-radius:5px;padding:6px 11px;transform:rotate(-6deg)}
+footer{border-top:1px solid #ffffff24;margin-top:20px;padding-top:13px;color:#d2ddd6;font-size:13px}
+@media(max-width:720px){.files{grid-template-columns:1fr}.motif{display:none}.brief p{font-size:16px}.option{min-height:0;padding:10px}.line{font-size:15px}.initial,.number{width:27px;height:27px}.option button:first-child{gap:8px}.tag{font-size:11px}.tray{gap:10px}.tray>.row{width:100%}.tray .gold{flex:1}header button{padding-inline:9px}h1{font-size:19px}.brand{height:30px;width:30px}}
+</style>
+</head>
+<body>
+<main data-tb="app" data-state='{"file":{"title":"The Last Train","scene":"A suitcase was left on platform six. One account cannot be true.","witnesses":[{"name":"Nora","line":"I bought a ticket at six and waited inside."},{"name":"Eli","line":"I crossed the footbridge at a quarter past six."},{"name":"Bea","line":"I saw the suitcase before the train arrived."}],"clues":["The train arrived at 6:30. The suitcase was already there.","The footbridge was shut from 6:05 to 6:25. Nobody crossed it.","The ticket office closed at 6:10."],"answer":2,"evidence":2,"hint":"How many minutes is a quarter of an hour?","why":"A quarter past six means 6:15. That falls inside the closure, so Eli could not cross."},"title":"The Last Train","scene":"A suitcase was left on platform six. One account cannot be true.","serial":1,"sample":0,"choice":0,"clue":0,"tries":0,"wins":0,"open":true,"solved":false,"tip":false,"stage":"play","level":"A2","line":"A suitcase was left on platform six. One account cannot be true.","levelPlayed":"A2","voice1":"I bought a ticket at six and waited inside.","voice2":"I crossed the footbridge at a quarter past six.","voice3":"I saw the suitcase before the train arrived.","fact1":"The train arrived at 6:30. The suitcase was already there.","fact2":"The footbridge was shut from 6:05 to 6:25. Nobody crossed it.","fact3":"The ticket office closed at 6:10."}'>
+<header>
+<h1><span class="brand"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l6 6M7 10q0-3 3-3" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg></span>Casebook</h1>
+<div class="row"><button class="plain" data-tb="works">My files</button><button class="gold" data-tb="update" data-action="create">＋ New case</button></div>
+</header>
+<section class="new" data-show="create">
+<p>Pick a setting or a language point. File this case first if you want to come back.</p>
+<div class="fields"><label>Setting or expression<input maxlength="400" data-bind="topic" placeholder="A campsite · before and after"></label>
+<label>English<select data-bind="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></label>
+<button data-tb="ask" class="gold" data-then="generate" data-fields="topic,level,title" data-text='Design a fresh, fair English contradiction puzzle about topic (or choose a novel setting). Avoid the previous title. Return exactly one JSON object {"title":"short English title","scene":"a curious nonviolent mystery in one sentence","witnesses":[{"name":"first name","line":"one first-person account"}],"clues":["one recorded fact"],"answer":2,"evidence":3,"hint":"small language hint without answer","why":"explain the contradiction and teach a key phrase"}. Exactly 3 witnesses and 3 facts. Only one fact directly contradicts one statement, through a verifiable detail in English such as a time, location or preposition. All other pairs are compatible. Check all 9 pairs before replying. Vary the 1-based answer (witness number) and evidence (fact number). Title, scene, statements, facts in CEFR level English. Hint and why in learner support language, quoting the critical English. Lines under 120 characters.'>✦ Generate case</button></div>
+</section>
+<section class="brief">
+<div><span class="tag">CASE № <span data-bind="serial"></span>　/　<span data-bind="levelPlayed">A2</span></span><h2 data-bind="title" lang="en"></h2><p data-bind="scene" lang="en"></p></div>
+<svg viewBox="0 0 230 132" class="motif" aria-hidden="true">
+<g transform="rotate(-10 108 64)"><path d="M16 15h52l12 12h99v86H16Z" fill="#cc8552"/><path d="M22 31h143v80H22z" fill="#f0dab5"/><path d="M32 42h83m-83 10h48m-48 10h103m-103 10h52m-52 10h65m-65 10h35" stroke="#926e51" stroke-width="4"/><path d="M92 62h44" stroke="#bc593c" stroke-width="5"/></g>
+<circle cx="143" cy="55" r="41" fill="#122e30" opacity=".22"/>
+<path d="M164 79l40 36" stroke="#d59658" stroke-width="16" stroke-linecap="round"/>
+<path d="M164 79l15 13" stroke="#865138" stroke-width="12"/>
+<circle cx="137" cy="54" r="39" fill="#5d928d" stroke="#ffd38c" stroke-width="7"/>
+<path d="M110 46q5-17 21-19" stroke="#b6dacc" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M137 31v23l18 9" stroke="#fff0ce" stroke-width="3.5" fill="none" stroke-linecap="round"/><circle cx="137" cy="54" r="4" fill="#fff1cd"/>
+</svg>
+</section>
+<div class="files">
+<article><h3><i>01</i>Whose story does not add up?</h3>
+<div class="option"><button data-tb="update" data-action="choose1">
+<span class="initial">A<span class="tick" data-show="choice=1">✓</span></span>
+<span><span class="name" data-bind="file.witnesses.0.name"></span><span class="line" lang="en" data-bind="file.witnesses.0.line"></span></span>
+</button><button class="listen" data-tb="speak" data-from="voice1" aria-label="Listen to A">▷</button></div>
+<div class="option"><button data-tb="update" data-action="choose2">
+<span class="initial">B<span class="tick" data-show="choice=2">✓</span></span>
+<span><span class="name" data-bind="file.witnesses.1.name"></span><span class="line" lang="en" data-bind="file.witnesses.1.line"></span></span>
+</button><button class="listen" data-tb="speak" data-from="voice2" aria-label="Listen to B">▷</button></div>
+<div class="option"><button data-tb="update" data-action="choose3">
+<span class="initial">C<span class="tick" data-show="choice=3">✓</span></span>
+<span><span class="name" data-bind="file.witnesses.2.name"></span><span class="line" lang="en" data-bind="file.witnesses.2.line"></span></span>
+</button><button class="listen" data-tb="speak" data-from="voice3" aria-label="Listen to C">▷</button></div>
+</article>
+<article><h3><i>02</i>Pick the fact that proves it</h3>
+<div class="option"><button data-tb="update" data-action="clue1">
+<span class="number">01<span class="tick" data-show="clue=1">✓</span></span>
+<span><span class="line" lang="en" data-bind="file.clues.0"></span></span>
+</button><button class="listen" data-tb="speak" data-from="fact1" aria-label="Listen to 01">▷</button></div>
+<div class="option"><button data-tb="update" data-action="clue2">
+<span class="number">02<span class="tick" data-show="clue=2">✓</span></span>
+<span><span class="line" lang="en" data-bind="file.clues.1"></span></span>
+</button><button class="listen" data-tb="speak" data-from="fact2" aria-label="Listen to 02">▷</button></div>
+<div class="option"><button data-tb="update" data-action="clue3">
+<span class="number">03<span class="tick" data-show="clue=3">✓</span></span>
+<span><span class="line" lang="en" data-bind="file.clues.2"></span></span>
+</button><button class="listen" data-tb="speak" data-from="fact3" aria-label="Listen to 03">▷</button></div>
+</article>
+</div>
+<section data-show="open">
+<div class="bar tray"><span>Pair one account with one fact.</span><div class="row"><button data-tb="update" data-action="tip">Hint</button><button data-tb="update" class="gold" data-action="check">Check my theory →</button></div></div>
+<div role="status"><p class="hint" data-show="notice" data-bind="notice"></p><p class="hint" data-show="tip" data-bind="file.hint"></p></div>
+</section>
+<section class="outcome" data-show="solved" aria-live="polite">
+<div class="bar"><h3>Case closed · <span data-bind="culprit"></span></h3><span class="stamp">SOLVED</span></div>
+<p data-bind="file.why"></p>
+<div class="bar"><div class="row"><button data-tb="speak" data-from="line">▷ Listen again</button><button data-tb="type" data-from="line">Type the line</button></div><button class="gold" data-tb="update" data-action="another">Next case →</button></div>
+</section>
+<footer class="bar"><span>Solved <b data-bind="wins"></b>　·　Guesses <b data-bind="tries"></b></span><div class="row"><button class="plain" data-tb="keep" data-from="title">＋ File this case</button><button data-tb="update" data-action="another" data-show="open">Try another ↻</button></div></footer>
+</main>
+<script type="text/typebook">
+const s=TypeBook.storage.load(), a=TypeBook.action
+const samples=[
+  {
+    "title": "The Last Train",
+    "scene": "A suitcase was left on platform six. One account cannot be true.",
+    "witnesses": [
+      {
+        "name": "Nora",
+        "line": "I bought a ticket at six and waited inside."
+      },
+      {
+        "name": "Eli",
+        "line": "I crossed the footbridge at a quarter past six."
+      },
+      {
+        "name": "Bea",
+        "line": "I saw the suitcase before the train arrived."
+      }
+    ],
+    "clues": [
+      "The train arrived at 6:30. The suitcase was already there.",
+      "The footbridge was shut from 6:05 to 6:25. Nobody crossed it.",
+      "The ticket office closed at 6:10."
+    ],
+    "answer": 2,
+    "evidence": 2,
+    "hint": "How many minutes is a quarter of an hour?",
+    "why": "A quarter past six means 6:15. That falls inside the closure, so Eli could not cross."
+  },
+  {
+    "title": "The Quiet Bell",
+    "scene": "A birthday parcel disappeared. Someone remembers an impossible sound.",
+    "witnesses": [
+      {
+        "name": "Kit",
+        "line": "I heard the doorbell twice while I was in the kitchen at noon."
+      },
+      {
+        "name": "Zoe",
+        "line": "I saw a parcel by the door just before lunch."
+      },
+      {
+        "name": "Sam",
+        "line": "I knocked three times, but no one answered."
+      }
+    ],
+    "clues": [
+      "A photo taken at 11:55 shows a small box on the doorstep.",
+      "The family ate lunch at one in the afternoon.",
+      "The doorbell had no battery all morning. It first worked at 2 pm."
+    ],
+    "answer": 1,
+    "evidence": 3,
+    "hint": "Is knocking the same as ringing?",
+    "why": "At noon means 12 pm. The bell was silent until 2 pm. Sam knocked, so his story is still possible."
+  },
+  {
+    "title": "The Missing Map",
+    "scene": "A map vanished during a museum tour. Check how each visitor got upstairs.",
+    "witnesses": [
+      {
+        "name": "Rue",
+        "line": "I walked up the east stairs and took a photo at the top."
+      },
+      {
+        "name": "Leo",
+        "line": "I stayed downstairs until the tour ended."
+      },
+      {
+        "name": "Mo",
+        "line": "I took the lift upstairs halfway through the tour."
+      }
+    ],
+    "clues": [
+      "The lift was out of order for the entire tour.",
+      "The east stairs were open to visitors.",
+      "A camera shows Leo near the entrance at the end."
+    ],
+    "answer": 3,
+    "evidence": 1,
+    "hint": "Look for the words that cover the whole time.",
+    "why": "For the entire tour leaves no gap. Out of order means the lift did not work, even halfway through."
+  }
+]
+function text(v,n=160){
+  if(typeof v!=="string" || !v.trim() || v.length>n) throw Error()
+  return v.trim()
+}
+function array(v){
+  if(!Array.isArray(v)||v.length!==3) throw Error()
+  return v
+}
+function index(v){
+  if(![1,2,3].includes(v)) throw Error()
+  return v
+}
+function start(raw,level){
+  const file={
+    title:text(raw.title,90),scene:text(raw.scene,270),
+    witnesses:array(raw.witnesses).map(w=>({name:text(w.name,40),line:text(w.line,210)})),
+    clues:array(raw.clues).map(c=>text(c,210)),answer:index(raw.answer),evidence:index(raw.evidence),
+    hint:text(raw.hint,250),why:text(raw.why,650)
+  }
+  for(const list of [file.clues,file.witnesses.map(w=>w.name),file.witnesses.map(w=>w.line)]){
+    if(new Set(list.map(v=>v.toLowerCase())).size!==3) throw Error()
+  }
+  Object.assign(s,{file,title:file.title,scene:file.scene,levelPlayed:level,serial:s.serial+1,tries:0,choice:0,clue:0,tip:false,solved:false,open:true,create:false,notice:"",line:file.scene})
+  for(let i=0;i<3;i++){
+    s["voice"+(i+1)]=file.witnesses[i].line
+    s["fact"+(i+1)]=file.clues[i]
+  }
+}
+if(a==="create") s.create=!s.create
+else if(a==="generate") start(TypeBook.result,s.level)
+else if(a==="another"){
+  s.sample=(s.sample+1)%samples.length
+  start(samples[s.sample],["A2","A2","B1"][s.sample])
+}else if(s.open){
+  if(a==="tip") s.tip=!s.tip
+  else if(a==="check"){
+    if(!s.choice || !s.clue) s.notice="Choose one witness and one fact first."
+    else{
+      s.tries++
+      if(s.choice===s.file.answer && s.clue===s.file.evidence){
+        s.open=false
+        s.solved=true
+        s.wins++
+        const witness=s.file.witnesses[s.choice-1]
+        s.line=witness.line
+        s.culprit=witness.name
+      }else{
+        s.notice="These two details can both be true. Check times, places and small words."
+        if(s.tries>1) s.tip=true
+      }
+    }
+  }else if(/^(choose|clue)[123]$/.test(a)){
+    s[a.startsWith("choose")?"choice":"clue"]=Number(a.slice(-1))
+    s.notice=""
+  }
+}
+TypeBook.storage.save(s)
+</script>
+</body>
+</html>

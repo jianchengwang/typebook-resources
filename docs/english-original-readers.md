@@ -60,7 +60,7 @@ collection without network access:
 
 ```sh
 python3 tools/import_gutenberg_readers.py --check
-python3 tools/rebuild_prompts.py --check
+python3 tools/rebuild_skills.py --check
 python3 tools/verify.py
 python3 -m unittest discover -s tests -v
 ```

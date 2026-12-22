@@ -1,4 +1,4 @@
-# Study packages and built-in modes
+# Study skill packages
 
 [The study catalog](../catalogs/skills.json) lists four installable packages.
 Each record identifies a command, a revision, an activity count and two files.
@@ -92,39 +92,21 @@ Keep the compact JSON within 12,000 characters. Count children toward the
 Run `python3 -m unittest discover -s tests -p 'test_skills.py'` to check
 bindings, content and the package inventory.
 
-## Build inputs
+## Working with applications
 
-[The mode catalog](../catalogs/prompts.json) indexes three source pairs for
-the application build. English lives in each mode's `SKILL.md` and the paired
-JSON carries translations and metadata. The default profile omits this
-catalog and its source files. The application can compile the modes into its
-own bundle independently of installing the four packages.
-
-| Mode | Test input | Expected response |
-| --- | --- | --- |
-| `builtin-english-companion` | “A1. You work at a café. I want to order.” | Play the server, offer one short choice and wait. Use the requested first language for any guidance. |
-| `builtin-english-only` | “请用中文解释 postpone。” | Explain with an English example. Keep all output in English, with at most one optional follow-up. |
-| `builtin-typing-article` | “Write 60 A1 words about missing a bus.” | Supply only a short, coherent English passage with keyboard punctuation. |
-
-The following prints the selected instructions locally. Checking how a
-model follows them requires a separate run in the application.
-
-```sh
-python3 tools/rebuild_prompts.py --render builtin-english-companion --locale ja
-```
+The learner selects one activity for the next turn. Treat a brief topic as material for that activity. Include earlier turns only on request. Application source, example content and learner data have separate lifetimes. See the [web app guide](../apps/README.md) for the creation and revision loop.
 
 ## Publish checks
 
 Increment the revision of each changed package. Keep `skill.json` within
 100,000 bytes and its guide within 12,000 bytes. Run the checks from the
 repository root. A clean rebuild has four skill packages, 69 localized
-examples, four featured apps and three built-in modes.
+examples and four editable web apps in three languages.
 
 ```sh
 python3 tools/rebuild_skills.py --write
-python3 tools/rebuild_prompts.py --write
 python3 tools/rebuild_skills.py --check
-python3 tools/rebuild_prompts.py --check
+python3 tools/featured_apps.py
 python3 tools/verify.py
 python3 -m unittest discover -s tests -v
 ```

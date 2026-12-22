@@ -1,50 +1,98 @@
-"""Build the featured app catalog and embed each public HTML source in App studio."""
+"""Render standalone localized TypeBook apps and check their complete source files."""
+import argparse
 import json
 import re
-
-from import_hf_readers import body_ref, require, safe_path
-from skill_examples import SavedPage
+from html.parser import HTMLParser
+from import_hf_readers import ROOT, body_ref, require, safe_path
 
 CATALOG = 'catalogs/apps.json'
 FEATURED = 'apps/featured.json'
-PACKAGE = 'skills/app-studio/skill.json'
-STORY_SOURCE = 'apps/storybooks/src'
 LOCALES = ('en', 'zh-CN', 'ja')
 SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
+LABEL = re.compile(r'⟦([^⟦⟧\n]+)⟧')
+FIELD = re.compile(r'[A-Za-z][\w-]{0,95}', re.ASCII)
+ACTIONS = {'update', 'speak', 'type', 'ask', 'image', 'save', 'works', 'keep', 'publish-book', 'books',
+           'checkpoint', 'restore', 'reset'}
+TAGS = set('''html head meta body title style main header section article aside footer nav div
+    h1 h2 h3 h4 span b strong i small output p em sub sup br mark time blockquote dl dd dt
+    ul li ol button label input select option textarea details summary img script
+    svg g rect circle ellipse path line polygon polyline defs lineargradient stop clippath'''.split())
 
 
-def labels(values, maximum):
-    require(isinstance(values, dict) and set(values) == set(LOCALES)
-            and all(isinstance(s, str) and 0 < len(s) <= maximum and s.strip() == s and s.isprintable()
-                    for s in values.values()), 'Invalid app translations')
-
-
-class Page(SavedPage):
-    """Read the page title and check the standalone document around the app controls."""
+class Page(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.stack = []
-        self.title = ''
-        self.language = None
-        self.tags = []
+        self.stack, self.tags = [], []
+        self.title = self.script = ''
+        self.language = self.state = None
+        self.controls, self.bindings, self.inputs = [], set(), set()
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
-        require(len(values) == len(attrs), 'Duplicate HTML attribute')
-        super().handle_starttag(tag, attrs)
+        require(tag in TAGS and len(values) == len(attrs) and
+                all(not k.startswith('on') and k not in {'src', 'srcset', 'href', 'xlink:href', 'http-equiv',
+                    'formaction', 'autofocus', 'srcdoc'} for k in values), 'Unsupported app markup: ' + tag)
         if tag == 'html':
             self.language = values.get('lang')
+        if tag == 'script':
+            require(values == {'type': 'text/typebook'}, 'Expected isolated rules')
+        if tag == 'main':
+            require(values.get('data-tb') == 'app', 'Missing application')
+            self.state = json.loads(values['data-state'])
+            require(isinstance(self.state, dict) and len(values['data-state'].encode()) <= 32768, 'Invalid state')
+        if tag == 'button':
+            require(values.get('data-tb') in ACTIONS, 'Unknown action')
+            self.controls.append(values)
+        if tag in {'textarea','select','input','img'}:
+            require(FIELD.fullmatch(values.get('data-bind','')), 'Unbound field')
+        if tag in {'input','select','textarea'}:
+            self.inputs.add(values['data-bind'])
+        if 'data-bind' in values:
+            self.bindings.add(values['data-bind'])
         self.tags.append(tag)
-        if tag not in ('meta', 'input', 'img'):
+        if tag not in ('meta','input','br','img'):
             self.stack.append(tag)
 
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in ('meta','input','br','img'):
+            self.handle_endtag(tag)
+
     def handle_endtag(self, tag):
-        super().handle_endtag(tag)
         require(self.stack and self.stack.pop() == tag, 'Mismatched closing tag for ' + tag)
 
     def handle_data(self, data):
         if self.stack and self.stack[-1] == 'title':
             self.title += data
+        if self.stack and self.stack[-1] == 'script':
+            self.script += data
+
+    def verify(self, locale):
+        require(not self.stack and self.language == locale and self.state and
+                0 < len(self.title.strip()) <= 80 and self.title.strip() == self.title and
+                all(self.tags.count(tag) == 1 for tag in ('html','head','title','body','main','script')),
+                'Incomplete app')
+        require(0 < len(self.script) <= 32000 and 'TypeBook.storage' in self.script, 'Incomplete rules')
+        require(any(c.get('data-then') for c in self.controls), 'Missing model workflow')
+        require({'keep','works','ask','speak','type'} <= {c['data-tb'] for c in self.controls},
+                'Featured apps must support saving, generation and English practice')
+        for c in self.controls:
+            kind = c['data-tb']
+            if kind in ('ask','image'):
+                require(0 < len(c.get('data-text','')) <= 2000, 'Invalid model instruction')
+            if 'data-then' in c:
+                require(kind == 'ask' and FIELD.fullmatch(c['data-then']) and 'data-result' not in c,
+                        'Unexpected model callback')
+            if 'data-result' in c:
+                require(c['data-result'] in self.bindings, 'Unknown result field')
+            if 'data-fields' in c:
+                keys = c['data-fields'].split(',')
+                require(0 < len(keys) <= 8 and len(set(keys))==len(keys)
+                        and all(FIELD.fullmatch(k) and k in (set(self.state) | self.inputs) for k in keys)
+                        and 'data-from' not in c and kind in ('ask','image'), 'Invalid model fields')
+            if kind=='update':
+                require(bool(c.get('data-action')) != bool(c.get('data-set') or c.get('data-add')),
+                        'Unbound update button')
 
 
 def read_page(root, relative, locale):
@@ -53,80 +101,68 @@ def read_page(root, relative, locale):
             and path.stat().st_size <= 100000, 'Invalid app source ' + relative)
     data = path.read_bytes()
     html = data.decode('utf-8')
-    require(html.startswith('<!doctype html>') and html.endswith('</html>') and '\r' not in html,
-            'Use a complete UTF-8 document with LF and no trailing whitespace in ' + relative)
+    require(html.startswith('<!doctype html>') and html.endswith('</html>') and '\r' not in html and
+            not re.search(r'https?://|@import|javascript:|⟦|⟧|@lang@', html, re.I), 'Invalid document ' + relative)
     page = Page()
     page.feed(html)
     page.close()
-    require(not page.stack and page.language == locale and page.state and
-            all(page.tags.count(tag) == 1 for tag in ('html', 'head', 'title', 'body', 'main')),
-            'Incomplete or incorrectly localized page ' + relative)
-    return {'type': 'html', 'title': page.title, 'html': html}, body_ref(relative, data)
-
-
-def story_sources(root):
-    """Only the official storybook package is compiled, at application build time."""
-    src = safe_path(root, STORY_SOURCE)
-    require(src.is_dir() and not src.is_symlink() and not src.parent.is_symlink(), 'Missing storybook source tree')
-    refs = []
-    for file in sorted(src.rglob('*'), key=lambda p: p.as_posix()):
-        require(not file.is_symlink(), 'Symlink in storybook package')
-        if file.is_dir():
-            continue
-        require(file.is_file() and file.suffix in ('.vue', '.ts'), 'Unexpected storybook file ' + file.name)
-        relative = file.relative_to(root).as_posix()
-        data = file.read_bytes()
-        require(data.decode('utf-8').strip() and b'\x00' not in data, 'Invalid source text ' + relative)
-        refs.append(body_ref(relative, data))
-    require(refs and any(ref['path'].endswith('.vue') for ref in refs), 'Missing storybook component')
-    return refs
+    page.verify(locale)
+    return {'type':'html', 'title':page.title, 'html':html}, body_ref(relative, data)
 
 
 def source_refs(apps):
     for app in apps:
-        sources = app['sources']
-        yield from sources if app['kind'] == 'package' else sources.values()
+        yield from app['sources'].values()
 
 
-def build(root):
-    """HTML is authored once under apps/. Other activities stay in the package."""
-    for relative in ('apps', FEATURED, 'skills', 'skills/app-studio', PACKAGE):
-        require(not safe_path(root, relative).is_symlink(), 'Symlinked app input')
-    rows = json.loads((root / FEATURED).read_text(encoding='utf-8'))
-    require((root / PACKAGE).stat().st_size <= 100000, 'Oversized App studio input')
-    package = json.loads((root / PACKAGE).read_text(encoding='utf-8'))
-    require(package['id'] == 'app-studio' and package['command'] == 'app', 'Invalid app package')
-    templates = {a['id']: a for a in package['activities'] if a['output'] == 'html'}
-    slugs = set()
-    paths = set()
-    require(isinstance(rows, list) and rows, 'Empty app catalog')
+def localize(template, locale):
+    def translate(match):
+        parts = match[1].split('|')
+        require(len(parts)==3 and all(v.strip() for v in parts), 'Missing translation ' + match[1])
+        return parts[LOCALES.index(locale)]
+    return LABEL.sub(translate,template).replace('@lang@',locale).strip()
+
+
+def build(root, write=False):
+    rows = json.loads(safe_path(root,FEATURED).read_text(encoding='utf-8'))
+    paths, slugs = set(), set()
     for row in rows:
+        require(set(row)=={'slug','description_i18n','kind','revision'} and row['kind']=='web' and
+                type(row['revision']) is int and row['revision']>0, 'Invalid app metadata')
         slug = row['slug']
-        require(isinstance(slug, str) and SLUG.fullmatch(slug) and slug not in slugs, 'Invalid app slug')
+        require(SLUG.fullmatch(slug) and len(slug)<=48 and slug not in slugs, 'Invalid slug')
         slugs.add(slug)
-        labels(row['description_i18n'], 240)
-        common = {'slug', 'kind', 'description_i18n'}
-        if row['kind'] == 'package':
-            require(set(row) == common | {'entry', 'name_i18n'} and row['entry'] == slug == 'storybooks',
-                    'Unknown build-time app')
-            row['sources'] = story_sources(root)
-        else:
-            require(row['kind'] == 'template' and set(row) == common | {'template'}, 'Invalid app metadata')
-            ref = row['template']
-            require(set(ref) == {'skill', 'activity'} and ref['skill'] == package['id']
-                    and ref['activity'] in templates, 'Unknown or repeated template')
-            activity = templates.pop(ref['activity'])
-            demos = activity['demo_i18n'] = {}
-            row['name_i18n'], row['sources'] = {}, {}
-            for locale in LOCALES:
-                path = f'apps/{slug}/{locale}.html'
-                demos[locale], row['sources'][locale] = read_page(root, path, locale)
-                row['name_i18n'][locale] = demos[locale]['title']
-                paths.add(path)
-        labels(row['name_i18n'], 100)
-    require('storybooks' in slugs and not templates, 'Missing featured app')
-    require(paths == {p.relative_to(root).as_posix() for p in (root / 'apps').rglob('*.html')},
-            'Unlisted app source')
-    # Trim only JSON whitespace. Public HTML remains readable and byte-identical.
-    data = (json.dumps(package, ensure_ascii=False, indent=0, separators=(',', ':')) + '\n').encode('utf-8')
-    return rows, data
+        labels = row['description_i18n']
+        require(set(labels)==set(LOCALES) and all(0<len(v)<=240 and v.isprintable() for v in labels.values()),
+                'Invalid description')
+        row['name_i18n'], row['sources'] = {}, {}
+        template = safe_path(root,f'apps/{slug}/app.html.in')
+        require(template.is_file() and not template.is_symlink() and not template.parent.is_symlink()
+                and not template.parent.parent.is_symlink(), 'Invalid template')
+        source = template.read_text(encoding='utf-8')
+        expected = {'app.html.in'} | {locale+'.html' for locale in LOCALES}
+        if slug=='storybooks':
+            expected.add('README.md')
+        require(all(p.is_file() and not p.is_symlink() and p.name in expected
+                    for p in template.parent.iterdir()), 'Unexpected file in app directory')
+        for locale in LOCALES:
+            relative = f'apps/{slug}/{locale}.html'
+            file = safe_path(root,relative)
+            require(not file.is_symlink(), 'Invalid output')
+            rendered = localize(source,locale)
+            if write and (not file.exists() or file.read_bytes()!=rendered.encode()):
+                file.write_bytes(rendered.encode())
+            page, row['sources'][locale] = read_page(root,relative,locale)
+            require(page['html']==rendered, 'Regenerate '+relative+' with tools/featured_apps.py --write')
+            row['name_i18n'][locale] = page['title']
+            paths.add(relative)
+    require(paths and paths=={p.relative_to(root).as_posix() for p in (root/'apps').rglob('*.html')},
+            'Unlisted app file')
+    return rows
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--write',action='store_true')
+    args=parser.parse_args()
+    print('Verified web apps:',', '.join(row['slug'] for row in build(ROOT,args.write)))

@@ -1,228 +1,129 @@
 [
   {
     "slug": "storybooks",
-    "kind": "package",
-    "entry": "storybooks",
+    "kind": "web",
+    "revision": 1,
+    "description_i18n": {
+      "en": "Turn an idea into a picture book. Rewrite a page, illustrate it and listen to your story.",
+      "zh-CN": "把一个点子写成英语绘本。逐页改写、配图，听一听自己写的故事。",
+      "ja": "アイデアを英語の絵本に。ページごとに書き直して絵を添え、音声で楽しもう。"
+    },
     "name_i18n": {
       "en": "Storybooks",
       "zh-CN": "故事书",
-      "ja": "絵本"
-    },
-    "description_i18n": {
-      "en": "Write and illustrate a story, save it on your shelf and practise typing a favorite page.",
-      "zh-CN": "写故事、配插画，放进自己的书架。翻到喜欢的一页，还可以听读和跟打。",
-      "ja": "お話に絵を添えて自分の本棚へ。好きなページを開いて、音読やタイピングの練習もできます。"
-    },
-    "sources": [
-      {
-        "path": "apps/storybooks/src/components/StoryCopy.vue",
-        "sha256": "10b4d2bf0a899a33255495c1f1d85219524887e381146a453e44761fb3c9312f",
-        "bytes": 9972
-      },
-      {
-        "path": "apps/storybooks/src/components/StoryLanguageChoice.vue",
-        "sha256": "46136076a106d3a4cfd59c3faec4c855e303afbca1c34bd0a2fe577342847780",
-        "bytes": 1634
-      },
-      {
-        "path": "apps/storybooks/src/components/StorybookEditor.vue",
-        "sha256": "6f7e3b7c2a07ceec695b8ab24fce32b33ed41696190af88d32b3d26b1c4c42c7",
-        "bytes": 66620
-      },
-      {
-        "path": "apps/storybooks/src/components/StorybookPractice.vue",
-        "sha256": "686cc5b6243c6356544657dcd69d4bb3c9d93cc53ba5756c32dc197efe5f8b48",
-        "bytes": 15127
-      },
-      {
-        "path": "apps/storybooks/src/components/StorybookSpread.vue",
-        "sha256": "63671bd4a5d0510e929e826a644b53595aea897661d76b7e9f49460d5881511a",
-        "bytes": 5731
-      },
-      {
-        "path": "apps/storybooks/src/components/StorybookSubtitlePreview.vue",
-        "sha256": "4b338e47d5c1d525750511ab6b052d582e9e4e3e30c9065ba11c4b3f315af807",
-        "bytes": 6052
-      },
-      {
-        "path": "apps/storybooks/src/components/StorybookVideoExport.vue",
-        "sha256": "0d6b4028a55ee190c0d2900b33d7de77720b8a9d2843be9fec0f6b688df92f7d",
-        "bytes": 3792
-      },
-      {
-        "path": "apps/storybooks/src/components/StorybookWorkspace.vue",
-        "sha256": "4e050f1ab2d2856e80eb76735ec8ee80684b4c12355a400a916af98d60d86b68",
-        "bytes": 11543
-      },
-      {
-        "path": "apps/storybooks/src/composables/useStoryTranslation.ts",
-        "sha256": "f0987108e943a7ae156ed7e9cd51d25bf5b0d1e23c40bc2e3a1522e7af219d8a",
-        "bytes": 5399
-      },
-      {
-        "path": "apps/storybooks/src/i18n/storybookMessages.ts",
-        "sha256": "8d31bc243bc2792b0543d9830a17145025196aba40dd079c1c0d82a0016b6891",
-        "bytes": 32599
-      },
-      {
-        "path": "apps/storybooks/src/utils/records.ts",
-        "sha256": "2c0a92e77163e8b5b52892b1df5b5319edefdc66cf932ea4d5547f1a3b379f4b",
-        "bytes": 118
-      },
-      {
-        "path": "apps/storybooks/src/utils/storyArt.ts",
-        "sha256": "a26c9750d06d544dac19530f182967b6e0ac502a03c322c8394b26888930a731",
-        "bytes": 1829
-      },
-      {
-        "path": "apps/storybooks/src/utils/storyCopy.ts",
-        "sha256": "ba82720bd75454a3837c0a9922cc67486769117d64e366b24398c2367b4f165e",
-        "bytes": 2914
-      },
-      {
-        "path": "apps/storybooks/src/utils/storyTranslation.ts",
-        "sha256": "39b578b3847cf19dafcd5b77a9e4d587c6da18181bf9ed4ec70fdf5826dbd915",
-        "bytes": 2261
-      },
-      {
-        "path": "apps/storybooks/src/utils/storybook.ts",
-        "sha256": "50946af6f90cbcdcefc73166a141b789d1f9a13ed1bf78c763bf70e4f13e72e1",
-        "bytes": 10510
-      },
-      {
-        "path": "apps/storybooks/src/utils/storybookCaptions.ts",
-        "sha256": "47f1bec994d3301a7bb9fdfa0e56cac1e659a09e08c3c5a1d61cdb33badbcda8",
-        "bytes": 7080
-      },
-      {
-        "path": "apps/storybooks/src/utils/storybookStorage.ts",
-        "sha256": "ab64a81fa892b7794005e1d477272cadf8ef77f3e34370789b08714730b6d28b",
-        "bytes": 10413
-      },
-      {
-        "path": "apps/storybooks/src/utils/storybookStudy.ts",
-        "sha256": "fe5d72906ae8bcf9facfbc0c55d7e17a114a0a6075aa68afdbca18e913fff4dc",
-        "bytes": 2644
-      },
-      {
-        "path": "apps/storybooks/src/utils/storybookVideo.ts",
-        "sha256": "2d774599a9ec4be8e4cafc76e0247ec8cd3a595e6eb46e55854212474675d3d6",
-        "bytes": 5407
-      },
-      {
-        "path": "apps/storybooks/src/views/StorybookShelf.vue",
-        "sha256": "767946fb37225f1869c94fdb137cc1b00a9c11cea40d33a757dbc497107af049",
-        "bytes": 4423
-      },
-      {
-        "path": "apps/storybooks/src/views/Storybooks.vue",
-        "sha256": "86b98d9b8f39267c42e24712f14492313624dd53f94026835258a440f68d9581",
-        "bytes": 1003
-      }
-    ]
-  },
-  {
-    "slug": "seven-steps",
-    "kind": "template",
-    "template": {
-      "skill": "app-studio",
-      "activity": "build"
-    },
-    "description_i18n": {
-      "en": "Choose one small goal for seven days. Check off each attempt and review what helped.",
-      "zh-CN": "选一个小目标试七天，每天打卡，回顾哪些做法帮你坚持了下来。",
-      "ja": "小さな目標を一つ決め、試した日にチェック。7日後に、続けるのに役立ったことを振り返ろう。"
-    },
-    "name_i18n": {
-      "en": "Seven small steps",
-      "zh-CN": "七日小实验",
-      "ja": "７日間の小さな実験"
+      "ja": "絵本工房"
     },
     "sources": {
       "en": {
-        "path": "apps/seven-steps/en.html",
-        "sha256": "644e013fad599753ef305c9e166fba431b7ef7d88e81bba96398d3b21816fd50",
-        "bytes": 3714
+        "path": "apps/storybooks/en.html",
+        "sha256": "b91663c4776663787386ce69192992ba9b12f8466c3e87676d0c5c766f352f9f",
+        "bytes": 25388
       },
       "zh-CN": {
-        "path": "apps/seven-steps/zh-CN.html",
-        "sha256": "34f6977b20b70cb01b3207258854dbe60915830c7d6eefb4d44bc002fd9fbaf3",
-        "bytes": 3750
+        "path": "apps/storybooks/zh-CN.html",
+        "sha256": "04449fc395b98dae0b4466fdfc5a53190ecc3ddc0a13a5cac973ceb910152a46",
+        "bytes": 25572
       },
       "ja": {
-        "path": "apps/seven-steps/ja.html",
-        "sha256": "bb099b0c33934bf931ea9283291354d76573bfd2fa21da6c25e7a51643d926fa",
-        "bytes": 3796
+        "path": "apps/storybooks/ja.html",
+        "sha256": "57243ce5e5c30373c952fc08e58564ff52b38cbec810aeba0cbc532f656fa097",
+        "bytes": 25842
       }
     }
   },
   {
-    "slug": "cafe",
-    "kind": "template",
-    "template": {
-      "skill": "app-studio",
-      "activity": "cafe"
-    },
+    "slug": "casebook",
+    "kind": "web",
+    "revision": 1,
     "description_i18n": {
-      "en": "Try three replies at the counter, then practise your own order. Optional tools can polish the English or illustrate your drink.",
-      "zh-CN": "练习三轮咖啡馆对话，在小票上改写英文点单句。还可以选择润色或为饮品配图。",
-      "ja": "店員と3回やりとりしたら、注文伝票で自分の英文を練習。英文を整えたり、飲み物の絵を添えたりもできます。"
+      "en": "Read three witness accounts. Find the detail that gives one away and prove your case.",
+      "zh-CN": "三份英文证词，一个说不通的细节。找出矛盾，用证据破案。",
+      "ja": "英語の証言を読み比べ、矛盾する一言を発見。証拠と組み合わせて謎を解こう。"
     },
     "name_i18n": {
-      "en": "Café conversations",
-      "zh-CN": "街角咖啡馆",
-      "ja": "街角のカフェ"
+      "en": "Casebook",
+      "zh-CN": "英语侦探社",
+      "ja": "英語探偵手帳"
     },
     "sources": {
       "en": {
-        "path": "apps/cafe/en.html",
-        "sha256": "d4ba08494d82715c03e2cfe49f65e05c081b2f6f474a115a704835a1d5659437",
-        "bytes": 7005
+        "path": "apps/casebook/en.html",
+        "sha256": "cc824f2010a408cebbe79d6a3a9bd0a932eda5f554447996f118515191a3b640",
+        "bytes": 18374
       },
       "zh-CN": {
-        "path": "apps/cafe/zh-CN.html",
-        "sha256": "6bbaefa3804777b8cb79141cd6555225bf1862e03d35f34503c89509b445a856",
-        "bytes": 7049
+        "path": "apps/casebook/zh-CN.html",
+        "sha256": "aae3d1af1e7d5af3e8d44724a234c851cb7b622af7d3d2e13425a81c39d74f31",
+        "bytes": 18486
       },
       "ja": {
-        "path": "apps/cafe/ja.html",
-        "sha256": "08e2561627545f0dd59a3bcfb06375fd5be9fb3badfc8fd33d9608e9341cc830",
-        "bytes": 7392
+        "path": "apps/casebook/ja.html",
+        "sha256": "22a2a1e99802ddc030ecffc270dc1c00e11f29ec23711eb36c0a68c1850eecb4",
+        "bytes": 18595
       }
     }
   },
   {
-    "slug": "beacon-bay",
-    "kind": "template",
-    "template": {
-      "skill": "app-studio",
-      "activity": "web"
-    },
+    "slug": "field-trip",
+    "kind": "web",
+    "revision": 1,
     "description_i18n": {
-      "en": "Each switch flips several lights. Can you light all three beacons in three moves and guide the mail boat home?",
-      "zh-CN": "每个开关会同时切换几盏灯。你能用三步点亮三座灯塔，带邮船回家吗？",
-      "ja": "一つのスイッチで複数の灯りが切り替わる。3手で灯台を全部ともして、郵便船を港に導けるかな？"
+      "en": "Step into a real-life conversation. Handle a surprise in English and collect a stamp for each trip.",
+      "zh-CN": "走进真实场景，用英语接住突发状况。试试自己的说法，再收一枚旅行印章。",
+      "ja": "日常の場面で英語を使い、思いがけない展開に対応。自分の言葉でも挑戦してスタンプを集めよう。"
     },
     "name_i18n": {
-      "en": "Beacon Bay",
-      "zh-CN": "三灯海湾",
-      "ja": "灯台の入り江"
+      "en": "Field Trip",
+      "zh-CN": "英语出发站",
+      "ja": "旅する英会話"
     },
     "sources": {
       "en": {
-        "path": "apps/beacon-bay/en.html",
-        "sha256": "4870e310b75ea0f39dadfdccfba76d076be1fddf5fae39c63eda30209c1648a3",
-        "bytes": 10304
+        "path": "apps/field-trip/en.html",
+        "sha256": "d81f811218182af8d969a278d839be33a712d2989f6fc3c40c6aa84c907e781a",
+        "bytes": 21082
       },
       "zh-CN": {
-        "path": "apps/beacon-bay/zh-CN.html",
-        "sha256": "c91661cf85f34639843e1d4bb9532bc99dcca78a53bb29f3f13c4d09d63bbf49",
-        "bytes": 10402
+        "path": "apps/field-trip/zh-CN.html",
+        "sha256": "4e92a17d75e75e628491c15a0836b1b2ce9c01446a38283e61cd8885257e4a2a",
+        "bytes": 21046
       },
       "ja": {
-        "path": "apps/beacon-bay/ja.html",
-        "sha256": "c99c854375247eb1b8ac3f091f92eab8358645fab5f71d9fb34d6a0474a3e80c",
-        "bytes": 10538
+        "path": "apps/field-trip/ja.html",
+        "sha256": "942e85f8917300b111a0e0aaeccc4fc19feae4208093686026957066723ebe51",
+        "bytes": 21661
+      }
+    }
+  },
+  {
+    "slug": "airwaves",
+    "kind": "web",
+    "revision": 1,
+    "description_i18n": {
+      "en": "Tune in to a short English broadcast. Piece it back together by ear, then replay the tricky lines.",
+      "zh-CN": "收听一段迷你英语广播，按听到的顺序拼回句子。没听清的地方可以单独重练。",
+      "ja": "英語のミニ放送を聴き、音の順にフレーズを並べよう。苦手な一文は繰り返し練習できる。"
+    },
+    "name_i18n": {
+      "en": "Airwaves",
+      "zh-CN": "英语随听台",
+      "ja": "英語ラジオ"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/airwaves/en.html",
+        "sha256": "45f0f864965df6cf143f1724c62bd0d349c9ee2c9ee6a68c3a3aa4b086ce769b",
+        "bytes": 23220
+      },
+      "zh-CN": {
+        "path": "apps/airwaves/zh-CN.html",
+        "sha256": "15796b1c76a314d5c9cc38738eb7db5d61136d6dd42673f6f578cb5ccc292b09",
+        "bytes": 23419
+      },
+      "ja": {
+        "path": "apps/airwaves/ja.html",
+        "sha256": "df0b0ffd2b68b726ffda5f7145e4505a21b6b54fa632fac429284fb4512b2a8b",
+        "bytes": 23785
       }
     }
   }
