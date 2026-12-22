@@ -40,6 +40,80 @@ def question(item):
     row(data, prompt=360, hint=200, why=480)
 
 
+NAME = r"[a-z][a-zA-Z0-9_]{0,23}"
+SLOT = re.compile(r"\{(" + NAME + r")(?:\.(" + NAME + r"))?\}")
+
+
+def literal(value, limit):
+    return text(value, limit) and not re.search(r"[{}]", value)
+
+
+def identifier(name):
+    return re.fullmatch(NAME, name) and name not in ("constructor", "prototype")
+
+
+def control_fields(options):
+    """Every option must supply the same fields to the text below it."""
+    items(options, 2, 8)
+    plain = isinstance(options[0], str)
+    fields = None
+    widths = {}
+    labels = set()
+    for option in options:
+        require(isinstance(option, str) if plain else isinstance(option, dict), "Mixed option formats")
+        option = {"label": option} if plain else option
+        require(literal(option.get("label"), 60) and len(option) <= 6 and option["label"] not in labels,
+                "Invalid or repeated option label")
+        require(all(identifier(name) and literal(value, 240) for name, value in option.items()),
+                "Expected short, flat string fields")
+        require(fields is None or fields == set(option), "Inconsistent option fields")
+        labels.add(option["label"])
+        fields = set(option)
+        for key, value in option.items():
+            widths[key] = max(widths.get(key, 0), len(value.encode("utf-16-le")) // 2)
+    return widths
+
+
+def explore(example):
+    require(set(example) == {"type", "title", "blocks"} and literal(example["title"], 80), "Invalid explore lesson")
+    size = len(json.dumps(example, ensure_ascii=False, separators=(",", ":")).encode("utf-16-le")) // 2
+    require(size <= 12000, "Oversized explore lesson")
+    controls, used = {}, set()
+
+    def leaf(block):
+        require(isinstance(block, dict) and block.get("type") in ("text", "example", "reveal"),
+                "Expected a text, example or reveal block")
+        row(block, type=7, text=400, **({"label": 80} if block["type"] == "reveal" else {}))
+        def longest(match):
+            key, field = match[1], match[2] or "label"
+            require(key in controls and field in controls[key], "Unknown control or option field")
+            used.add(key)
+            return "x" * controls[key][field]
+
+        for source in (block["text"], block.get("label", "")):
+            expanded = SLOT.sub(longest, source)
+            require(not re.search(r"[{}]", expanded), "Malformed lesson placeholder")
+            require(len(expanded.encode("utf-16-le")) <= 2000, "Oversized lesson text")
+
+    blocks = items(example["blocks"], 1, 16)
+    count = len(blocks)
+    for block in blocks:
+        require(isinstance(block, dict), "Invalid lesson block")
+        if block.get("type") in ("slider", "tabs"):
+            require(set(block) == {"type", "id", "label", "options"} and literal(block["label"], 80)
+                    and text(block["id"], 24) and identifier(block["id"])
+                    and block["id"] not in controls and len(controls) < 4, "Invalid lesson control")
+            controls[block["id"]] = control_fields(block["options"])
+        elif block.get("type") == "columns":
+            require(set(block) == {"type", "items"}, "Unexpected columns field")
+            for item in items(block["items"], 2, 3):
+                count += 1
+                leaf(item)
+        else:
+            leaf(block)
+    require(count <= 16 and controls and used == set(controls), "Too many blocks or unused control")
+
+
 def game(example, activity):
     require(set(example) == {"type", "title", "mode", "theme", "words"}
             and example["mode"] == activity["id"] in {"defend", "spell", "listen"}
@@ -123,6 +197,9 @@ class Lesson(HTMLParser):
 def validate_demo(activity, locale, demo):
     output = activity["output"]
     require(isinstance(demo, dict) and demo.get("type") == output, "Activity and example types differ")
+    if output == "explore":
+        explore(demo)
+        return
     if output != "sentence":
         require(text(demo.get("title"), 100), "Missing example title")
     if output == "game":

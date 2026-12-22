@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "english-coach",
-  "revision": 3,
+  "revision": 4,
   "command": "english",
   "title_i18n": {
     "en": "English coach",
@@ -9,9 +9,9 @@
     "ja": "英語トレーニング"
   },
   "description_i18n": {
-    "en": "Turn a real situation or a short passage into vocabulary cards, a correction, a sentence breakdown or a quiz.",
-    "zh-CN": "用一个场景或一段英文做词汇卡、逐句纠错、拆句或小测。",
-    "ja": "場面や英文から単語カード、添削、文の分解、ミニテストを作ります。"
+    "en": "Explore how a sentence changes, practise useful phrases, get corrections or test yourself on a real situation.",
+    "zh-CN": "换个时间看句子怎么变，也可以用真实场景学短语、改句子、拆句或做小测。",
+    "ja": "時を変えて英文の変化を確かめたり、身近な場面で単語カード、添削、文の分解、ミニテストに取り組んだりできます。"
   },
   "example_i18n": {
     "en": "Arrive before check-in and ask to leave two bags until three.",
@@ -444,6 +444,237 @@
               "answer": "I'll pick them up at three.",
               "hint": "代名詞 them の位置に注目します。",
               "why": "代名詞は pick と up の間に置きます。一つなら “I’ll pick it up at three.” です。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "explore",
+      "title_i18n": {
+        "en": "Explore verb tenses",
+        "zh-CN": "时态实验",
+        "ja": "時制を試そう"
+      },
+      "output": "explore",
+      "instruction": "Build one interactive explore task about the learner's current topic. Use a timeline slider for two or three contrasting situations and tabs for a place or object that fits them all. Ask the learner to predict the verb before switching. Show one complete English example for listening and typing, a short reason in the learner's first language and a new subject to try before revealing the answer. Follow any explicit language choice. Check every combination for agreement, meaning and natural time expressions.",
+      "demo_i18n": {
+        "en": {
+          "type": "explore",
+          "title": "One photo, three moments",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Predict the verb before you change the time. Then listen and type the new sentence."
+            },
+            {
+              "type": "slider",
+              "id": "time",
+              "label": "When?",
+              "options": [
+                {
+                  "label": "Yesterday",
+                  "start": "Yesterday",
+                  "verb": "took",
+                  "mia": "took",
+                  "why": "The photo is already on your phone. The action is over, so take becomes took.",
+                  "note": "The past form took stays the same with Mia."
+                },
+                {
+                  "label": "Right now",
+                  "start": "Right now",
+                  "verb": "am taking",
+                  "mia": "is taking",
+                  "why": "Your finger is on the shutter. Describe the action in progress with am taking.",
+                  "note": "With Mia, change am to is. Keep taking."
+                },
+                {
+                  "label": "Tomorrow",
+                  "start": "Tomorrow",
+                  "verb": "will take",
+                  "mia": "will take",
+                  "why": "You promise a friend you will take a new photo. Use will take for this promise.",
+                  "note": "After will, use take with either I or Mia."
+                }
+              ]
+            },
+            {
+              "type": "tabs",
+              "id": "place",
+              "label": "Where?",
+              "options": [
+                {
+                  "label": "Outside the hotel",
+                  "phrase": "outside the hotel"
+                },
+                {
+                  "label": "By the river",
+                  "phrase": "by the river"
+                },
+                {
+                  "label": "In the park",
+                  "phrase": "in the park"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{time.start}, I {time.verb} a photo {place.phrase}."
+            },
+            {
+              "type": "text",
+              "text": "{time.why}"
+            },
+            {
+              "type": "reveal",
+              "label": "Replace I with Mia. Say it first, then check.",
+              "text": "{time.start}, Mia {time.mia} a photo {place.phrase}.\n{time.note}"
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "explore",
+          "title": "拍张照，换个时间怎么说？",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "切换时间前，先猜猜动词会怎么变。再听一遍，跟打新句子。"
+            },
+            {
+              "type": "slider",
+              "id": "time",
+              "label": "什么时候拍？",
+              "options": [
+                {
+                  "label": "昨天",
+                  "start": "Yesterday",
+                  "verb": "took",
+                  "mia": "took",
+                  "why": "照片已经在手机里了。昨天拍照的动作已经结束，take 的过去式是 took。",
+                  "note": "主语换成 Mia，过去式仍然用 took。"
+                },
+                {
+                  "label": "现在",
+                  "start": "Right now",
+                  "verb": "am taking",
+                  "mia": "is taking",
+                  "why": "你正在按快门。说此刻正在做的事，I 后面用 am taking。",
+                  "note": "主语换成 Mia，am 要换成 is，taking 保持不变。"
+                },
+                {
+                  "label": "明天",
+                  "start": "Tomorrow",
+                  "verb": "will take",
+                  "mia": "will take",
+                  "why": "你答应朋友明天拍张新照片。这里用 will take 表达承诺。",
+                  "note": "主语是 I 或 Mia 都一样，will 后面用动词原形 take。"
+                }
+              ]
+            },
+            {
+              "type": "tabs",
+              "id": "place",
+              "label": "在哪里拍？",
+              "options": [
+                {
+                  "label": "酒店门外",
+                  "phrase": "outside the hotel"
+                },
+                {
+                  "label": "河边",
+                  "phrase": "by the river"
+                },
+                {
+                  "label": "公园里",
+                  "phrase": "in the park"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{time.start}, I {time.verb} a photo {place.phrase}."
+            },
+            {
+              "type": "text",
+              "text": "{time.why}"
+            },
+            {
+              "type": "reveal",
+              "label": "把 I 换成 Mia，先说一遍，再核对。",
+              "text": "{time.start}, Mia {time.mia} a photo {place.phrase}.\n{time.note}"
+            }
+          ]
+        },
+        "ja": {
+          "type": "explore",
+          "title": "写真を撮るのはいつ？",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "時間を変える前に、動詞の形を予想しよう。次に、例文を聞いて打ってみよう。"
+            },
+            {
+              "type": "slider",
+              "id": "time",
+              "label": "いつ撮る？",
+              "options": [
+                {
+                  "label": "昨日",
+                  "start": "Yesterday",
+                  "verb": "took",
+                  "mia": "took",
+                  "why": "写真はもうスマホの中。昨日の撮影は終わっているので、take の過去形 took を使います。",
+                  "note": "主語が Mia に変わっても、過去形は took のままです。"
+                },
+                {
+                  "label": "今",
+                  "start": "Right now",
+                  "verb": "am taking",
+                  "mia": "is taking",
+                  "why": "ちょうどシャッターを押しているところ。今している動作を I am taking で表します。",
+                  "note": "主語が Mia なら am を is に変えます。taking はそのままです。"
+                },
+                {
+                  "label": "明日",
+                  "start": "Tomorrow",
+                  "verb": "will take",
+                  "mia": "will take",
+                  "why": "明日、新しい写真を撮ると友達に約束します。ここでは will take で約束を表します。",
+                  "note": "主語が I でも Mia でも、will の後は原形の take です。"
+                }
+              ]
+            },
+            {
+              "type": "tabs",
+              "id": "place",
+              "label": "どこで撮る？",
+              "options": [
+                {
+                  "label": "ホテルの外",
+                  "phrase": "outside the hotel"
+                },
+                {
+                  "label": "川のそば",
+                  "phrase": "by the river"
+                },
+                {
+                  "label": "公園の中",
+                  "phrase": "in the park"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{time.start}, I {time.verb} a photo {place.phrase}."
+            },
+            {
+              "type": "text",
+              "text": "{time.why}"
+            },
+            {
+              "type": "reveal",
+              "label": "I を Mia に変えて、声に出してから答えを見よう。",
+              "text": "{time.start}, Mia {time.mia} a photo {place.phrase}.\n{time.note}"
             }
           ]
         }

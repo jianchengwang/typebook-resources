@@ -11,7 +11,7 @@ Check each file's relative path, byte length and SHA-256 before loading it.
   of `en`, `zh-CN` and `ja`. The object's `type` matches the activity's `output`.
   Open it directly with the matching widget or artifact renderer.
 
-Once installed, all 14 activities can open an example without a model or
+Once installed, all 15 activities can open an example without a model or
 network request. The host supplies the controls, grading, game engine and
 speech. Listening needs an available voice. Generating new content or sending
 an optional follow-up to a model is a separate action.
@@ -25,6 +25,7 @@ follow the selected language. Keep the English being practised intact.
 | Package | Try this | Pass condition |
 | --- | --- | --- |
 | `/english` | Open the hotel cards and corrections. Compare “two night” with “two nights”. Rebuild the request from the sentence chunks. | The four-question quiz distinguishes leaving bags from picking them up. Enter `nights`, arrange “Could I leave my bags here until three?” and choose “I'll pick them up at three.” Check each explanation. |
+| `/english` | Open the verb timeline. Predict the verb for an action in progress, move to “Right now”, then choose the river. Listen and type the sentence. | See “Right now, I am taking a photo by the river.” Replace `I` with `Mia` before revealing “Right now, Mia is taking a photo by the river.” Changing place alone preserves the verb. |
 | `/typing` | Type the bakery story, focus drill and dialogue. | The title stays outside the typing area. The three bodies contain 60, 51 and 62 English words. The drill revisits `bake`, `wait` and `share`. Dialogue turns start on separate lines. |
 | `/create` | Turn the storybook pages, present the puddle slides and swap the names on the umbrella whiteboard. | Follow Mia's paper boat from launch to rescue in five pages. Translations appear only in Chinese and Japanese editions. The slides distinguish observation from prediction. The board opens on its own and shows who lends to whom. |
 | `/create` | On the umbrella page, offer a pen, then ask to borrow it. | The first choice explains the mistake. The retry succeeds. Both verbs are available as game cards. Listen, type and save target the selected English sentence. The question and image controls prepare editable prompts for confirmation. |
@@ -36,6 +37,26 @@ For listening, remove sound-alike pairs such as `sea` and `see`. For an A1
 request, prefer a concrete choice. At B1, ask for a reason or test the same
 idea in a new situation. If the learner wants feedback on work they have
 not supplied, request a short sample before correcting it.
+
+## Author a timeline
+
+The `explore` activity returns a title and a list of `blocks`. A `slider`
+groups each time with its full verb forms and explanation. A `tabs` control
+changes the location independently. In later text, `{time}` reads the chosen
+label and `{time.verb}` reads the selected option's `verb` field. Give all
+options in one control the same fields and distinct labels.
+
+Use `example` for a complete English sentence that can be spoken and typed.
+Use `text` for a short explanation and `reveal` for a transfer task with a
+hidden answer. A `columns` block can group two or three of these leaves.
+Keep the task usable on a narrow screen. Check each combination for sense
+and grammar. The photo exercise tests three times, three places and two
+subjects in each language. The promise supplies a reason to use `will`.
+
+Keep the compact JSON within 12,000 characters. Count children toward the
+16-block limit. Use up to four controls with two to eight options each.
+Run `python3 -m unittest discover -s tests -p 'test_skills.py'` to check
+bindings, content and the package inventory.
 
 ## Build inputs
 
@@ -62,7 +83,7 @@ python3 tools/rebuild_prompts.py --render builtin-english-companion --locale ja
 
 Increment the revision of each changed package. Keep `skill.json` within
 90,000 bytes and its guide within 12,000 bytes. Run the checks from the
-repository root. A clean rebuild has four packages, 42 localized examples
+repository root. A clean rebuild has four packages, 45 localized examples
 and three built-in modes.
 
 ```sh

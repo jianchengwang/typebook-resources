@@ -13,7 +13,7 @@ the application source remains in its existing repository.
 | Books | 117 entries, including 17 course books and 100 library books (96 English originals for young readers, 3 retained books and one 64-story anthology). 3,167 public reading sections. 100 standalone records retained for compatibility |
 | Dictionaries | 49 dictionaries, 85,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
-| Study skills | 4 packages, 14 activities and 42 ready-to-use examples in English, simplified Chinese and Japanese |
+| Study skills | 4 packages, 15 activities and 45 ready-to-use examples in English, simplified Chinese and Japanese |
 | Built-in modes | 3 source definitions for the application build |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
@@ -86,7 +86,7 @@ choose a topic and level, or supply your own material.
 
 | Package | Command | Try it |
 | --- | --- | --- |
-| [English coach](skills/english-coach/SKILL.md) | `/english` | Learn hotel phrases, fix a request and rebuild it from chunks in a graded quiz |
+| [English coach](skills/english-coach/SKILL.md) | `/english` | Explore tenses on a timeline, learn hotel phrases, correct a request, unpack a sentence or try a quiz |
 | [Typing studio](skills/typing-coach/SKILL.md) | `/typing` | Type a bakery story, practise three recurring words or play out a dialogue |
 | [Creative studio](skills/creative-studio/SKILL.md) | `/create` | Read a storybook, present a science lesson, edit a diagram or try an interactive page |
 | [Word games](skills/word-arcade/SKILL.md) | `/play` | Identify everyday objects from clues, spell words or practise listening |

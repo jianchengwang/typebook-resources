@@ -2,7 +2,7 @@
   {
     "schema_version": 1,
     "id": "english-coach",
-    "revision": 3,
+    "revision": 4,
     "command": "english",
     "title_i18n": {
       "en": "English coach",
@@ -10,20 +10,20 @@
       "ja": "英語トレーニング"
     },
     "description_i18n": {
-      "en": "Turn a real situation or a short passage into vocabulary cards, a correction, a sentence breakdown or a quiz.",
-      "zh-CN": "用一个场景或一段英文做词汇卡、逐句纠错、拆句或小测。",
-      "ja": "場面や英文から単語カード、添削、文の分解、ミニテストを作ります。"
+      "en": "Explore how a sentence changes, practise useful phrases, get corrections or test yourself on a real situation.",
+      "zh-CN": "换个时间看句子怎么变，也可以用真实场景学短语、改句子、拆句或做小测。",
+      "ja": "時を変えて英文の変化を確かめたり、身近な場面で単語カード、添削、文の分解、ミニテストに取り組んだりできます。"
     },
-    "count": 4,
+    "count": 5,
     "body": {
       "path": "skills/english-coach/skill.json",
-      "sha256": "bb7ac676396086015f068c5d1603f49bf52504f837516f9097c26b340a659d17",
-      "bytes": 17756
+      "sha256": "98e046fc3d7a75f99fa969505f0b2a161020e33d9537aeb1d29b9b8f86a616d8",
+      "bytes": 26636
     },
     "guide": {
       "path": "skills/english-coach/SKILL.md",
-      "sha256": "2a3f6dde4f3382d1793c30a11b669c21ac82fbc3e96eb883f8c971a702fbb651",
-      "bytes": 2507
+      "sha256": "9e8c21fdf4edbce811a7ed80db6d7f4ae3c3e3c6217d6f41aa1ad9028af82b5b",
+      "bytes": 3873
     }
   },
   {

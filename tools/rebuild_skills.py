@@ -9,9 +9,10 @@ from manifest_io import finish_manifest, load_manifest
 from skill_examples import validate_examples
 
 CATALOG = 'catalogs/skills.json'
-SUPPORT = {'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py', 'tools/verify.py', 'README.md'}
+SUPPORT = {'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py',
+           'tools/verify.py', 'README.md', 'docs/prompts.md'}
 SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
-OUTPUTS = {'flashcards': 8, 'correction': 0, 'sentence': 0, 'practice': 6, 'game': 40,
+OUTPUTS = {'flashcards': 8, 'correction': 0, 'sentence': 0, 'practice': 6, 'explore': 0, 'game': 40,
            'typing': 900, 'storybook': 12, 'slides': 12, 'whiteboard': 0, 'html': 0}
 ORDER = ('english', 'typing', 'create', 'play')
 HEAD = {'schema_version', 'id', 'command', 'revision', 'title_i18n', 'description_i18n'}
@@ -114,7 +115,7 @@ def make_plan(root):
             entry.update(category='skill', source={'kind': 'original-typebook-skill'})
         entry.setdefault('category', 'catalog' if path == CATALOG else 'tooling')
     if not (root / CATALOG).exists() or (root / CATALOG).read_bytes() != outputs[CATALOG]:
-        manifest['revision'] = '2026-12-22-offline-activities'
+        manifest['revision'] = '2026-12-22-explore'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))
     finish_manifest(manifest, outputs)

@@ -1,14 +1,16 @@
 import copy
 from html.parser import HTMLParser
+from itertools import product
 import json
 from pathlib import Path
 import sys
+from types import SimpleNamespace
 import unittest
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 from rebuild_skills import build_catalog, make_plan, validate
-from skill_examples import validate_examples
+from skill_examples import validate_demo, validate_examples
 
 
 class LessonExample(HTMLParser):
@@ -47,9 +49,10 @@ class StudySkillsTest(unittest.TestCase):
     def test_complete_and_reproducible(self):
         catalog = build_catalog(ROOT)
         self.assertEqual([r['command'] for r in catalog], ['english', 'typing', 'create', 'play'])
-        self.assertEqual(sum(row['count'] for row in catalog), 14)
+        self.assertEqual([row['count'] for row in catalog], [5, 3, 4, 3])
+        revisions = {'english': 4, 'typing': 3, 'create': 3, 'play': 1}
         for row in catalog:
-            self.assertGreaterEqual(row['revision'], 1 if row['command'] == 'play' else 3)
+            self.assertGreaterEqual(row['revision'], revisions[row['command']])
             self.assertLessEqual(row['body']['bytes'], 90000)
             guide = (ROOT / row['guide']['path']).read_text()
             self.assertIn('first language', guide)
@@ -59,7 +62,7 @@ class StudySkillsTest(unittest.TestCase):
             self.assertEqual((ROOT / path).read_bytes(), data, path)
 
     def test_each_activity_has_three_independent_usable_examples(self):
-        self.assertEqual(len(self.examples), 14)
+        self.assertEqual(len(self.examples), 15)
         for key, activity in self.examples.items():
             with self.subTest(activity=key):
                 validate_examples(activity)
@@ -105,6 +108,80 @@ class StudySkillsTest(unittest.TestCase):
             activity['demo_i18n']['zh-CN']['questions'][index].update(change)
             with self.assertRaises(ValueError):
                 validate_examples(activity)
+
+    def test_photo_timeline_all_times_places_and_subjects(self):
+        activity = self.examples['english', 'explore']
+        self.assertEqual(activity['output'], 'explore')
+        times = [('Yesterday', 'took', 'took'), ('Right now', 'am taking', 'is taking'),
+                 ('Tomorrow', 'will take', 'will take')]
+        places = ['outside the hotel', 'by the river', 'in the park']
+        for locale, demo in activity['demo_i18n'].items():
+            self.assertEqual([b['type'] for b in demo['blocks']],
+                             ['text', 'slider', 'tabs', 'example', 'text', 'reveal'])
+            task, slider, tabs, model, reason, check = demo['blocks']
+            self.assertIn({'en': 'Predict', 'zh-CN': '先猜', 'ja': '予想'}[locale], task['text'])
+            self.assertIn('Mia', check['label'])
+            self.assertEqual((len(slider['options']), len(tabs['options'])), (3, 3))
+            for i, j in product(range(3), range(3)):
+                with self.subTest(locale=locale, time=i, place=j):
+                    time = SimpleNamespace(**slider['options'][i])
+                    place = SimpleNamespace(**tabs['options'][j])
+                    fields = {slider['id']: time, tabs['id']: place}
+                    start, first, third = times[i]
+                    self.assertEqual(model['text'].format_map(fields), f'{start}, I {first} a photo {places[j]}.')
+                    self.assertEqual(reason['text'].format_map(fields), time.why)
+                    self.assertIn(first, time.why)
+                    self.assertEqual(check['text'].format_map(fields).splitlines(),
+                                     [f'{start}, Mia {third} a photo {places[j]}.', time.note])
+
+    def test_explore_supports_plain_labels_and_grouped_leaves(self):
+        activity = self.examples['english', 'explore']
+        sample = {'type': 'explore', 'title': 'Choose a place', 'blocks': [
+            {'type': 'tabs', 'id': 'place', 'label': 'Where?', 'options': ['at home', 'outside']},
+            {'type': 'columns', 'items': [{'type': 'example', 'text': 'I stayed {place}.'},
+                                          {'type': 'reveal', 'label': 'Ask a question',
+                                           'text': 'Did you stay {place.label}?'}]}]}
+        validate_demo(activity, 'en', sample)
+        for item in [sample['blocks'][0], sample['blocks'][1], {'type': 'script', 'text': 'run()'}]:
+            broken = copy.deepcopy(sample)
+            broken['blocks'][1]['items'].append(item)
+            with self.assertRaises(ValueError):
+                validate_demo(activity, 'en', broken)
+        sample['blocks'].extend([{'type': 'text', 'text': 'Try a different place.'}] * 12)
+        validate_demo(activity, 'en', sample)
+        sample['blocks'].append({'type': 'text', 'text': 'One too many.'})
+        with self.assertRaises(ValueError):
+            validate_demo(activity, 'en', sample)
+
+    def test_explore_rejects_broken_bindings_and_invalid_controls(self):
+        activity = self.examples['english', 'explore']
+        for invalid in ('{time.past}', '{where}', '{time.verb', 'time.verb}', '{time.verb.length}', '{}'):
+            demo = copy.deepcopy(activity['demo_i18n']['en'])
+            demo['blocks'][3]['text'] = invalid
+            with self.subTest(template=invalid), self.assertRaises(ValueError):
+                validate_demo(activity, 'en', demo)
+        for mutate in [
+            lambda b: b.insert(0, b.pop(3)),
+            lambda b: b[1].update(id='Time'),
+            lambda b: b[1]['options'][0].update(label='{time}'),
+            lambda b: b[-1].update(label='{missing}'),
+            lambda b: b[-1].update(text='{time.why}' * 30),
+            lambda b: [option.update(constructor='bad') for option in b[2]['options']],
+            lambda b: b[2].update(id='time'),
+            lambda b: b[1].update(options=b[1]['options'][:1]),
+            lambda b: b[2]['options'].extend(['other']),
+            lambda b: b[1]['options'][1].pop('verb'),
+            lambda b: b[1]['options'][0].update(label='Tomorrow'),
+            lambda b: b[1]['options'][0].update(extra='new'),
+            lambda b: b[1]['options'][0].update(note={'text': 'nested'}),
+            lambda b: b[1]['options'][0].update(note='x' * 241),
+            lambda b: b[5].update(label='x' * 81),
+            lambda b: b[0].update(text='x' * 401),
+        ]:
+            demo = copy.deepcopy(activity['demo_i18n']['en'])
+            with self.subTest(line=mutate.__code__.co_firstlineno), self.assertRaises(ValueError):
+                mutate(demo['blocks'])
+                validate_demo(activity, 'en', demo)
 
     def test_typing_exercises_retain_plain_english(self):
         for activity in ('passage', 'repeat', 'dialogue'):
