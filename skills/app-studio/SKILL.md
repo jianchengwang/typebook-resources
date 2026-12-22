@@ -17,7 +17,27 @@ When adapting an existing example, make one change at a time. In a seven-day exp
 
 Deliver one offline HTML document. Use the host's data-tb contract. Put one main data-tb="app" root around interaction, explicitly bind only values worth keeping, and let the user undo an experiment or reset. Give meaningful initial values and check the first use, an edit and a return visit. Keep notes private. Saving a page in My materials retains source only. Persistent state belongs to apps in the App library. The user decides when to create or update an app.
 
-Keep a sentence in p lang="en" data-tb="passage". Next to it offer a speak button with the original English in data-text, or a type button for deliberate practice. The platform provides the voice. An ask or image button offers an editable prompt for confirmation. Never initiate a model request, send stored data, include external resources or embed credentials. Use the host's isolated rules only when declarative controls are insufficient. Plan for narrow screens, meaningful labels, no hover-only interaction and keyboard access. Never claim a save or installation.
+Keep a fixed sentence in `<p lang="en" data-tb="passage">`. Put its exact English text in `data-text` on the adjacent speak or type button. For learner edits, read the current field with `data-from` instead. The host supplies the voice and typing controls. Plan for narrow screens, meaningful labels and keyboard access. Never embed credentials, load external resources, send hidden state or claim a save or installation.
+
+## Optional model help
+
+Offer a useful exercise before adding model controls. A learner can edit the example on a café order slip and practise it without a model. If they want help, let them choose the action. The host previews the request and asks before sending it. After seeing the result the learner chooses whether to apply it. A cancellation leaves the draft and the last accepted result intact.
+
+Use a single `main` app root. Give every field a simple top-level name. An `ask` or `image` button sends only its short instruction in `data-text` followed by a newline and the current text of one field in `data-from`. Name a different destination in `data-result`. Use an editable text area for a reply and an `img` with descriptive alt text and no `src` for an illustration. Keep all controls inside the same app.
+
+```html
+<main data-tb="app" data-state='{"order":"","reply":"Could I have an iced tea to go, please?","art":""}'>
+  <label>Your draft<textarea data-bind="order"></textarea></label>
+  <button data-tb="ask" data-from="order" data-text="Preserve the order details. Return only one polite English café request." data-result="reply">Polish my draft</button>
+  <label>Your English order<textarea data-bind="reply" lang="en">Could I have an iced tea to go, please?</textarea></label>
+  <button data-tb="speak" data-from="reply">Listen</button>
+  <button data-tb="type" data-from="reply">Type it</button>
+  <button data-tb="image" data-from="reply" data-text="Paint the drink below as a small watercolor without text or logos." data-result="art">Illustrate</button>
+  <img data-bind="art" alt="Illustration of the ordered drink">
+</main>
+```
+
+Translate labels and instructions for the learner. Adapt these field roles to their task. Try editing the example, cancelling a request and applying a result. Check that listening and typing always use the latest text. Keep the illustration in the app.
 
 ## When a game is selected
 

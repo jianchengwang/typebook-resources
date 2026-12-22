@@ -29,10 +29,19 @@
   section button{display:block;width:100%;text-align:left}
   details p[lang]{font-size:20px}
   article>button:last-child{margin-top:12px}
+  .slip{margin-top:16px;padding:18px;background:radial-gradient(circle at 6px 0,#fcfaf5 3px,transparent 4px) top/12px 8px repeat-x,#fff;box-shadow:0 3px 14px #74451f19;border-bottom:3px double #cba98a}
+  .slip h2{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed #cba98a;padding-bottom:10px;margin:0 0 8px;font:700 21px Georgia,serif}
+  .slip small{font:13px monospace;color:#875032}
+  .slip p{font-size:14px;color:#57554b}
+  .slip button{padding-inline:10px;font-size:15px}
+  .slip label{display:block;margin-top:10px;font-weight:600}
+  .slip textarea{font:18px/1.4 Georgia,serif;background:#fffcf5}
+  .slip img{max-width:100%;max-height:250px;border-radius:10px}
+  .slip img:not([src]){display:none}
 </style>
 </head>
 <body>
-<main data-tb="app" data-state='{"turn":1,"order":""}'>
+<main data-tb="app" data-state='{"turn":1,"order":"","reply":"Could I have an iced tea to go, please?","art":""}'>
   <header>
     <small>CAFÉ　/　A1</small>
     <h1>街角咖啡馆</h1>
@@ -89,10 +98,21 @@
     <button data-tb="update" data-set='{"turn":4}'>下一步</button>
   </article>
   <article data-show="turn=4">
-    <h2>换你来点单</h2>
-    <label>试着换种饮料，再说明堂食还是外带。
-      <textarea lang="en" rows="3" data-bind="order"></textarea>
+    <label>换一种饮料，写下你想怎么点，记得说堂食还是外带。
+      <textarea data-bind="order" rows="2" placeholder="比如，一杯热茶，在店里喝。"></textarea>
     </label>
+    <div class="slip">
+      <h2>点单小票<small>№ 004</small></h2>
+      <p>直接改写例句就能练习。AI 功能可选，发送前和采用结果前都会请你确认。</p>
+      <button data-tb="ask" data-from="order" data-text="把下方草稿改写成一句自然、简短、礼貌的英文点单请求。保留原意和已写明的饮品、杯型、数量及堂食或外带选择，不补充细节。只输出英文点单句，不加引号或解释。" data-result="reply">润色我的草稿</button>
+      <label>我的英文点单句
+        <textarea data-bind="reply" lang="en" rows="2">Could I have an iced tea to go, please?</textarea>
+      </label>
+      <button data-tb="speak" data-from="reply">听一听</button>
+      <button data-tb="type" data-from="reply">跟打</button>
+      <button data-tb="image" data-from="reply" data-text="按照下方点单内容，在米白色纸面上画一幅简洁的饮品水彩小插画，保留饮品特点，背景留白。不要文字、数字、商标、菜单或人物。" data-result="art">画杯饮品</button>
+      <img data-bind="art" alt="根据点单句绘制的饮品插画">
+    </div>
     <button data-tb="update" data-set='{"turn":1}'>回看回答</button>
   </article>
   <footer>

@@ -7,7 +7,7 @@
 | --- | --- | --- |
 | [故事书](storybooks/README.md) | 从书架打开一本书，跟着编辑器看创作流程 | [官方应用包](storybooks/src/) |
 | [七日小实验](seven-steps/) | 设一个目标，勾选七天，展开回顾 | [中文](seven-steps/zh-CN.html) · [English](seven-steps/en.html) · [日本語](seven-steps/ja.html) |
-| [街角咖啡馆](cafe/) | 听一句、选一句、跟打一遍，再独立点单 | [中文](cafe/zh-CN.html) · [English](cafe/en.html) · [日本語](cafe/ja.html) |
+| [街角咖啡馆](cafe/) | 练习三轮点单，改写小票上的英文，还可选择润色或画饮品 | [中文](cafe/zh-CN.html) · [English](cafe/en.html) · [日本語](cafe/ja.html) |
 | [三灯海湾](beacon-bay/) | 拨动开关，观察三盏灯和步数怎样变化 | [中文](beacon-bay/zh-CN.html) · [English](beacon-bay/en.html) · [日本語](beacon-bay/ja.html) |
 
 ## 试着改一处
@@ -23,6 +23,21 @@
 **三灯海湾**　`101` 表示左右亮、中间灭。点“左灯＋中灯”会变成 `011`，
 步数加一。此时存一个检查点，试一条新路线，再恢复。接着按“全部三盏”和
 “中灯＋右灯”，检查三盏灯是否都亮了、步数是否为三。
+
+## 从点单小票学会复用平台功能
+
+打开[小票源码](cafe/zh-CN.html)，找到 `data-show="turn=4"`。试着把冰茶改成热牛奶。
+即使没有配置模型，也可以直接修改示例句、跟打、回看前三轮回答。朗读需要可用的语音。
+
+| 操作 | 读取 | 输出 |
+| --- | --- | --- |
+| 润色我的草稿 | `data-from="order"` 只取点单草稿 | 采用后写进 `data-result="reply"`，保留原草稿 |
+| 听一听、跟打 | `data-from="reply"` 取当前英文句 | 使用刚改过的文字 |
+| 画杯饮品 | `data-from="reply"` 只取当前英文句 | 采用后显示在 `<img data-bind="art">` 里，不需要外部图片地址 |
+
+润色和插画均可跳过。点击后先检查要发送的内容。模型请求只组合按钮的 `data-text`、
+一个换行和 `data-from` 指定的单个字段。看到结果后，再决定是否放到小票里。
+应用控件放在同一个 `main data-tb="app"` 内，字段名只用顶层键。
 
 ## 运行与保存
 
@@ -56,6 +71,13 @@ Each language link above opens a complete source document. Follow `data-bind`
 in Seven small steps, `data-show` in Café conversations and `data-set` with
 `data-add` in Beacon Bay. TypeBook supplies the page controls. Install an app
 in the app library to retain its state across visits.
+
+On the [café order slip](cafe/en.html), edit the sample and use the listen
+and typing buttons. Both read the current `reply`. Optional model controls
+read one field at a time. `ask` reads the `order` draft and offers a revised
+`reply`. `image` reads that reply and offers an illustration for `art`.
+The learner confirms each request before sending and chooses whether to
+apply the result.
 
 The [catalog](../catalogs/apps.json) lists each app by slug. A template points
 to an App studio activity and has a source record for each language. Each

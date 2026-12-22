@@ -29,10 +29,19 @@
   section button{display:block;width:100%;text-align:left}
   details p[lang]{font-size:20px}
   article>button:last-child{margin-top:12px}
+  .slip{margin-top:16px;padding:18px;background:radial-gradient(circle at 6px 0,#fcfaf5 3px,transparent 4px) top/12px 8px repeat-x,#fff;box-shadow:0 3px 14px #74451f19;border-bottom:3px double #cba98a}
+  .slip h2{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed #cba98a;padding-bottom:10px;margin:0 0 8px;font:700 21px Georgia,serif}
+  .slip small{font:13px monospace;color:#875032}
+  .slip p{font-size:14px;color:#57554b}
+  .slip button{padding-inline:10px;font-size:15px}
+  .slip label{display:block;margin-top:10px;font-weight:600}
+  .slip textarea{font:18px/1.4 Georgia,serif;background:#fffcf5}
+  .slip img{max-width:100%;max-height:250px;border-radius:10px}
+  .slip img:not([src]){display:none}
 </style>
 </head>
 <body>
-<main data-tb="app" data-state='{"turn":1,"order":""}'>
+<main data-tb="app" data-state='{"turn":1,"order":"","reply":"Could I have an iced tea to go, please?","art":""}'>
   <header>
     <small>CAFÉ　/　A1</small>
     <h1>街角のカフェ</h1>
@@ -89,10 +98,21 @@
     <button data-tb="update" data-set='{"turn":4}'>次へ</button>
   </article>
   <article data-show="turn=4">
-    <h2>自分で注文</h2>
-    <label>別の飲み物を注文し、店内か持ち帰りかを伝えよう。
-      <textarea lang="en" rows="3" data-bind="order"></textarea>
+    <label>別の飲み物を選び、店内か持ち帰りかも書いてみよう。
+      <textarea data-bind="order" rows="2" placeholder="例：温かい紅茶を一杯、店内で。"></textarea>
     </label>
+    <div class="slip">
+      <h2>注文伝票<small>№ 004</small></h2>
+      <p>例文を書き換えるだけでも練習できます。AI の利用は任意です。送信前と結果を使う前に確認できます。</p>
+      <button data-tb="ask" data-from="order" data-text="下の下書きを、カフェで使える自然で丁寧な英語の注文文にしてください。飲み物、サイズ、数量、店内か持ち帰りかなど、書かれた内容だけを反映し、意味を変えないでください。短い英文を一文だけ返し、引用符や解説は付けないでください。" data-result="reply">注文を英語で整える</button>
+      <label>英語の注文文
+        <textarea data-bind="reply" lang="en" rows="2">Could I have an iced tea to go, please?</textarea>
+      </label>
+      <button data-tb="speak" data-from="reply">聞く</button>
+      <button data-tb="type" data-from="reply">タイピング</button>
+      <button data-tb="image" data-from="reply" data-text="下の注文に合う飲み物を、アイボリーの紙に小さな水彩画として描いてください。特徴を生かし、背景はシンプルに。文字、数字、ロゴ、メニュー、人物は描かないでください。" data-result="art">飲み物を描く</button>
+      <img data-bind="art" alt="注文した飲み物のイラスト">
+    </div>
     <button data-tb="update" data-set='{"turn":1}'>答えを確認</button>
   </article>
   <footer>

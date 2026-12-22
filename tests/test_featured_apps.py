@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import featured_apps as apps
 from manifest_io import load_manifest
 from rebuild_skills import make_plan
-from skill_examples import validate_demo
+from skill_examples import SavedPage, validate_demo
 
 
 def read(path):
@@ -68,6 +68,60 @@ class AppSourcesTest(unittest.TestCase):
             for state, scene in scenes:
                 lamps = re.findall(r'<div class="tower( on)?">', scene)
                 self.assertEqual(''.join('1' if lamp else '0' for lamp in lamps), state)
+
+    def test_cafe_order_slip_has_an_editable_offline_example_and_separate_results(self):
+        for page in self.pages('cafe'):
+            rounds, slip = page.split('<article data-show="turn=4">')
+            self.assertNotRegex(rounds, 'data-from=|data-result=|data-tb="(?:ask|image)"')
+            self.assertEqual(rounds.count('data-tb="quiz"'), 3)
+            self.assertEqual(rounds.count('data-tb="speak"'), 6)
+            self.assertEqual(rounds.count('data-tb="type"'), 3)
+            parsed = SavedPage()
+            parsed.feed(page)
+            parsed.close()
+            self.assertEqual(parsed.connections, [('ask', 'order', 'reply'), ('speak', 'reply', None),
+                                                  ('type', 'reply', None), ('image', 'reply', 'art')])
+            self.assertEqual(parsed.inputs, {'order', 'reply'})
+            self.assertEqual(parsed.images, {'art'})
+            self.assertEqual(parsed.state['art'], '')
+            self.assertEqual(parsed.state['order'], '')
+            self.assertEqual(parsed.state['reply'], 'Could I have an iced tea to go, please?')
+            self.assertIn('lang="en" rows="2">' + parsed.state['reply'] + '</textarea>', slip)
+            self.assertEqual(slip.count('data-tb="update"'), 1)
+            self.assertNotIn('data-tb="save"', slip)
+            self.assertNotIn('src=', slip)
+
+    def test_invalid_order_slip_field_connections_and_remote_images_fail(self):
+        page = next(self.pages('cafe'))
+        for original, replacement in [
+            ('data-from="order"', 'data-from="order.secret"'),
+            ('data-from="order"', 'data-from="turn"'),
+            ('data-result="reply"', 'data-result="art"'),
+            ('data-result="reply"', 'data-result="order"'),
+            ('data-result="art"', 'data-result="unknown"'),
+            ('data-from="reply"', 'data-from="order"'),
+            ('data-tb="image"', 'data-tb="save"'),
+            ('data-tb="ask"', 'data-tb="send"'),
+            ('<img data-bind="art"', '<img src="https://example.invalid/" data-bind="art"'),
+            ('<img data-bind="art"', '<img srcset="local" data-bind="art"'),
+            ('<img data-bind="art"', '<img onerror="run()" data-bind="art"'),
+            ('<img data-bind="art"', '<img data-bind="reply"'),
+        ]:
+            self.assertIn(original, page)
+            broken = {'type': 'html', 'title': 'Café', 'html': page.replace(original, replacement, 1)}
+            with self.subTest(change=replacement), self.assertRaises(ValueError):
+                validate_demo({'id': 'cafe', 'output': 'html'}, 'en', broken)
+
+    def test_app_guide_example_uses_the_published_field_contract(self):
+        guide = (ROOT / 'skills/app-studio/SKILL.md').read_text()
+        html = guide.split('```html\n', 1)[1].split('```', 1)[0]
+        samples = []
+        for source in (html, next(self.pages('cafe'))):
+            parsed = SavedPage()
+            parsed.feed(source)
+            parsed.close()
+            samples.append((parsed.inputs, parsed.images, parsed.connections))
+        self.assertEqual(samples[0], samples[1])
 
     def test_malformed_or_active_page_is_rejected(self):
         sample = next(self.pages('cafe'))

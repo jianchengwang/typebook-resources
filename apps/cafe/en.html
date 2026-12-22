@@ -29,10 +29,19 @@
   section button{display:block;width:100%;text-align:left}
   details p[lang]{font-size:20px}
   article>button:last-child{margin-top:12px}
+  .slip{margin-top:16px;padding:18px;background:radial-gradient(circle at 6px 0,#fcfaf5 3px,transparent 4px) top/12px 8px repeat-x,#fff;box-shadow:0 3px 14px #74451f19;border-bottom:3px double #cba98a}
+  .slip h2{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed #cba98a;padding-bottom:10px;margin:0 0 8px;font:700 21px Georgia,serif}
+  .slip small{font:13px monospace;color:#875032}
+  .slip p{font-size:14px;color:#57554b}
+  .slip button{padding-inline:10px;font-size:15px}
+  .slip label{display:block;margin-top:10px;font-weight:600}
+  .slip textarea{font:18px/1.4 Georgia,serif;background:#fffcf5}
+  .slip img{max-width:100%;max-height:250px;border-radius:10px}
+  .slip img:not([src]){display:none}
 </style>
 </head>
 <body>
-<main data-tb="app" data-state='{"turn":1,"order":""}'>
+<main data-tb="app" data-state='{"turn":1,"order":"","reply":"Could I have an iced tea to go, please?","art":""}'>
   <header>
     <small>CAFÉ　/　A1</small>
     <h1>Café conversations</h1>
@@ -89,10 +98,21 @@
     <button data-tb="update" data-set='{"turn":4}'>Next</button>
   </article>
   <article data-show="turn=4">
-    <h2>Your turn at the counter</h2>
-    <label>Order another drink and say where you want to drink it.
-      <textarea lang="en" rows="3" data-bind="order"></textarea>
+    <label>Write your order. Say if it’s for here or to go.
+      <textarea data-bind="order" rows="2" placeholder="A cup of tea for here, please."></textarea>
     </label>
+    <div class="slip">
+      <h2>Order slip<small>№ 004</small></h2>
+      <p>Edit the sample to practise offline. AI is optional. You choose what to send and which results to keep.</p>
+      <button data-tb="ask" data-from="order" data-text="Turn the draft below into one short, natural, polite café order in English. Keep the meaning, drink, size, quantity and any stated choice of for here or to go. Add no details. Return only the English order, without quotes or explanations." data-result="reply">Polish my draft</button>
+      <label>Your English order
+        <textarea data-bind="reply" lang="en" rows="2">Could I have an iced tea to go, please?</textarea>
+      </label>
+      <button data-tb="speak" data-from="reply">Listen</button>
+      <button data-tb="type" data-from="reply">Type it</button>
+      <button data-tb="image" data-from="reply" data-text="Paint the drink in the order below as a small watercolor on ivory paper. Keep the requested details and a simple background. No text, numbers, logos, menus or people." data-result="art">Illustrate</button>
+      <img data-bind="art" alt="Illustration of the drink you ordered">
+    </div>
     <button data-tb="update" data-set='{"turn":1}'>Review answers</button>
   </article>
   <footer>

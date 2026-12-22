@@ -1,1275 +1,1275 @@
 {
- "schema_version": 1,
- "id": "app-studio",
- "revision": 5,
- "command": "app",
- "title_i18n": {
-  "en": "App studio",
-  "zh-CN": "应用工坊",
-  "ja": "アプリ工房"
- },
- "description_i18n": {
-  "en": "Build a personal tool, a speaking coach or an original game. Try a working example, then adapt it for your routine.",
-  "zh-CN": "从一个能用的示例开始，做自己的记录工具、口语陪练或互动游戏。",
-  "ja": "記録ツール、会話練習、ゲームを実際に試して、自分の目的に合わせて作り変えます。"
- },
- "example_i18n": {
-  "en": "Build a week of tiny experiments. Let me set a goal, mark the days and review my notes.",
-  "zh-CN": "做一张七天小实验记录表，能修改目标、每天打卡，最后复盘。",
-  "ja": "目標を決めて毎日チェックし、メモを見ながら振り返る一週間の実験ノート。"
- },
- "activities": [
-  {
-   "id": "build",
-   "title_i18n": {
-    "en": "Custom app",
-    "zh-CN": "自由应用",
-    "ja": "自由アプリ"
-   },
-   "output": "html",
-   "instruction": "Build the requested tool around one useful repeatable workflow. Provide an original visual layout, labelled inputs, a meaningful computed or visible result, an edit path and a reset. Use the host storage and learning controls that fit the task.",
-   "demo_i18n": {
-    "en": {
-     "type": "html",
-     "title": "Seven small steps",
-     "html": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Seven small steps</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#174b43;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#e3ece4;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  section{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(3px,1vw,7px);margin:14px 0}\n  section label{display:grid;justify-items:center;border:1px solid #c9d9cc;background:white;border-radius:13px;padding:12px 0;cursor:pointer}\n  input{margin:4px 0;height:23px;width:23px;accent-color:#296247}\n  section label:has(:checked){background:#e3f0d3;border-color:#296247}\n  article:has(section input:not(:checked)) strong{display:none}\n  strong{display:block;padding:10px;background:#fff1cd;border-radius:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  [data-show] p[data-bind]{white-space:pre-wrap}\n  button[data-tb=update]{background:#174b43;color:white}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"goal\":\"\",\"note\":\"\",\"review\":false,\"d1\":false,\"d2\":false,\"d3\":false,\"d4\":false,\"d5\":false,\"d6\":false,\"d7\":false}'>\n  <header>\n    <small>01　—　07</small>\n    <h1>Seven small steps</h1>\n  </header>\n  <article>\n    <label>One tiny goal for the week\n      <textarea rows=\"2\" data-bind=\"goal\" placeholder=\"Read aloud for five minutes after breakfast\"></textarea>\n    </label>\n    <p>Check off each day you try. Miss a day? Just come back tomorrow.</p>\n    <section>\n      <label>01<input type=\"checkbox\" data-bind=\"d1\" aria-label=\"Day 1\"></label>\n      <label>02<input type=\"checkbox\" data-bind=\"d2\" aria-label=\"Day 2\"></label>\n      <label>03<input type=\"checkbox\" data-bind=\"d3\" aria-label=\"Day 3\"></label>\n      <label>04<input type=\"checkbox\" data-bind=\"d4\" aria-label=\"Day 4\"></label>\n      <label>05<input type=\"checkbox\" data-bind=\"d5\" aria-label=\"Day 5\"></label>\n      <label>06<input type=\"checkbox\" data-bind=\"d6\" aria-label=\"Day 6\"></label>\n      <label>07<input type=\"checkbox\" data-bind=\"d7\" aria-label=\"Day 7\"></label>\n    </section>\n    <strong>Seven days! What will you keep doing?</strong>\n    <label>What helped? What got in the way?\n      <textarea rows=\"3\" data-bind=\"note\"></textarea>\n    </label>\n    <button data-tb=\"update\" data-set='{\"review\":true}'>Review the week</button>\n    <div data-show=\"review\" aria-live=\"polite\">\n      <h2 data-bind=\"goal\"></h2>\n      <p data-bind=\"note\"></p>\n      <p>Try one small change next week. Keep a draft before changing your plan.</p>\n      <button data-tb=\"update\" data-set='{\"review\":false}'>Close review</button>\n    </div>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">Keep a draft</button>\n    <button data-tb=\"restore\">Restore draft</button>\n    <button data-tb=\"reset\">Start over</button>\n  </footer>\n</main>\n</body>\n</html>"
-    },
-    "zh-CN": {
-     "type": "html",
-     "title": "七日小实验",
-     "html": "<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>七日小实验</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#174b43;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#e3ece4;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  section{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(3px,1vw,7px);margin:14px 0}\n  section label{display:grid;justify-items:center;border:1px solid #c9d9cc;background:white;border-radius:13px;padding:12px 0;cursor:pointer}\n  input{margin:4px 0;height:23px;width:23px;accent-color:#296247}\n  section label:has(:checked){background:#e3f0d3;border-color:#296247}\n  article:has(section input:not(:checked)) strong{display:none}\n  strong{display:block;padding:10px;background:#fff1cd;border-radius:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  [data-show] p[data-bind]{white-space:pre-wrap}\n  button[data-tb=update]{background:#174b43;color:white}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"goal\":\"\",\"note\":\"\",\"review\":false,\"d1\":false,\"d2\":false,\"d3\":false,\"d4\":false,\"d5\":false,\"d6\":false,\"d7\":false}'>\n  <header>\n    <small>01　—　07</small>\n    <h1>七日小实验</h1>\n  </header>\n  <article>\n    <label>这周，只做一件小事\n      <textarea rows=\"2\" data-bind=\"goal\" placeholder=\"比如，早餐后大声朗读五分钟\"></textarea>\n    </label>\n    <p>完成一天就勾一天。偶尔漏一天，明天继续就好。</p>\n    <section>\n      <label>01<input type=\"checkbox\" data-bind=\"d1\" aria-label=\"第 1 天\"></label>\n      <label>02<input type=\"checkbox\" data-bind=\"d2\" aria-label=\"第 2 天\"></label>\n      <label>03<input type=\"checkbox\" data-bind=\"d3\" aria-label=\"第 3 天\"></label>\n      <label>04<input type=\"checkbox\" data-bind=\"d4\" aria-label=\"第 4 天\"></label>\n      <label>05<input type=\"checkbox\" data-bind=\"d5\" aria-label=\"第 5 天\"></label>\n      <label>06<input type=\"checkbox\" data-bind=\"d6\" aria-label=\"第 6 天\"></label>\n      <label>07<input type=\"checkbox\" data-bind=\"d7\" aria-label=\"第 7 天\"></label>\n    </section>\n    <strong>满七天啦！哪件事值得继续？</strong>\n    <label>什么帮到了你？哪里有些难？\n      <textarea rows=\"3\" data-bind=\"note\"></textarea>\n    </label>\n    <button data-tb=\"update\" data-set='{\"review\":true}'>回顾这一周</button>\n    <div data-show=\"review\" aria-live=\"polite\">\n      <h2 data-bind=\"goal\"></h2>\n      <p data-bind=\"note\"></p>\n      <p>先留份草稿。下周试着只改一处，看看会有什么变化。</p>\n      <button data-tb=\"update\" data-set='{\"review\":false}'>收起回顾</button>\n    </div>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">留份草稿</button>\n    <button data-tb=\"restore\">恢复草稿</button>\n    <button data-tb=\"reset\">重新开始</button>\n  </footer>\n</main>\n</body>\n</html>"
-    },
-    "ja": {
-     "type": "html",
-     "title": "７日間の小さな実験",
-     "html": "<!doctype html>\n<html lang=\"ja\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>７日間の小さな実験</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#174b43;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#e3ece4;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  section{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(3px,1vw,7px);margin:14px 0}\n  section label{display:grid;justify-items:center;border:1px solid #c9d9cc;background:white;border-radius:13px;padding:12px 0;cursor:pointer}\n  input{margin:4px 0;height:23px;width:23px;accent-color:#296247}\n  section label:has(:checked){background:#e3f0d3;border-color:#296247}\n  article:has(section input:not(:checked)) strong{display:none}\n  strong{display:block;padding:10px;background:#fff1cd;border-radius:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  [data-show] p[data-bind]{white-space:pre-wrap}\n  button[data-tb=update]{background:#174b43;color:white}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"goal\":\"\",\"note\":\"\",\"review\":false,\"d1\":false,\"d2\":false,\"d3\":false,\"d4\":false,\"d5\":false,\"d6\":false,\"d7\":false}'>\n  <header>\n    <small>01　—　07</small>\n    <h1>７日間の小さな実験</h1>\n  </header>\n  <article>\n    <label>今週の小さな目標\n      <textarea rows=\"2\" data-bind=\"goal\" placeholder=\"朝食のあとで５分間音読する\"></textarea>\n    </label>\n    <p>取り組んだ日にチェック。一日休んでも、また明日。</p>\n    <section>\n      <label>01<input type=\"checkbox\" data-bind=\"d1\" aria-label=\"1日目\"></label>\n      <label>02<input type=\"checkbox\" data-bind=\"d2\" aria-label=\"2日目\"></label>\n      <label>03<input type=\"checkbox\" data-bind=\"d3\" aria-label=\"3日目\"></label>\n      <label>04<input type=\"checkbox\" data-bind=\"d4\" aria-label=\"4日目\"></label>\n      <label>05<input type=\"checkbox\" data-bind=\"d5\" aria-label=\"5日目\"></label>\n      <label>06<input type=\"checkbox\" data-bind=\"d6\" aria-label=\"6日目\"></label>\n      <label>07<input type=\"checkbox\" data-bind=\"d7\" aria-label=\"7日目\"></label>\n    </section>\n    <strong>７日間達成！続けたいことは？</strong>\n    <label>役立ったこと、難しかったこと\n      <textarea rows=\"3\" data-bind=\"note\"></textarea>\n    </label>\n    <button data-tb=\"update\" data-set='{\"review\":true}'>一週間を振り返る</button>\n    <div data-show=\"review\" aria-live=\"polite\">\n      <h2 data-bind=\"goal\"></h2>\n      <p data-bind=\"note\"></p>\n      <p>下書きを残して、来週は一つだけやり方を変えてみましょう。</p>\n      <button data-tb=\"update\" data-set='{\"review\":false}'>閉じる</button>\n    </div>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">下書きを残す</button>\n    <button data-tb=\"restore\">下書きに戻す</button>\n    <button data-tb=\"reset\">やり直す</button>\n  </footer>\n</main>\n</body>\n</html>"
-    }
-   }
-  },
-  {
-   "id": "cafe",
-   "title_i18n": {
-    "en": "Conversation lab",
-    "zh-CN": "情景陪练",
-    "ja": "会話練習"
-   },
-   "output": "html",
-   "instruction": "Build a dialogue rehearsal app for the requested setting. Offer three linked turns with pronunciation, plausible responses, specific feedback, reply typing and a final transfer task. Bind notes and choices so the session can resume.",
-   "demo_i18n": {
-    "en": {
-     "type": "html",
-     "title": "Café conversations",
-     "html": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Café conversations</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#78432f;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#f2e7d9;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  p[lang]{font:26px/1.33 Georgia,serif;margin-top:12px}\n  article{min-height:250px}\n  article button[data-tb=update]{background:#78432f;color:white}\n  section{padding-top:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  summary{cursor:pointer;font-weight:600;padding:10px 0}\n  section button{display:block;width:100%;text-align:left}\n  details p[lang]{font-size:20px}\n  article>button:last-child{margin-top:12px}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"turn\":1,\"order\":\"\"}'>\n  <header>\n    <small>CAFÉ　/　A1</small>\n    <h1>Café conversations</h1>\n  </header>\n  <article data-show=\"turn=1\">\n    <b>01 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">What can I get you?</p>\n    <button data-tb=\"speak\" data-text=\"What can I get you?\">Listen</button>\n    <section data-tb=\"quiz\" data-bind=\"q1\">\n      <p>Ask for a hot chocolate.</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"Could I have…? is a polite request.\">Could I have a hot chocolate, please?</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"You are placing a new order. “Where” asks about a drink you already ordered.\">Where is my hot chocolate?</button>\n    </section>\n    <details>\n      <summary>Practise the reply</summary>\n      <p data-tb=\"passage\" lang=\"en\">Could I have a hot chocolate, please?</p>\n      <button data-tb=\"speak\" data-text=\"Could I have a hot chocolate, please?\">Listen</button>\n      <button data-tb=\"type\" data-text=\"Could I have a hot chocolate, please?\">Type it</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":2}'>Next</button>\n  </article>\n  <article data-show=\"turn=2\">\n    <b>02 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">For here or to go?</p>\n    <button data-tb=\"speak\" data-text=\"For here or to go?\">Listen</button>\n    <section data-tb=\"quiz\" data-bind=\"q2\">\n      <p>You want to stay.</p>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"To go means you are taking it away.\">To go, please.</button>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"For here means you are staying.\">For here, please.</button>\n    </section>\n    <details>\n      <summary>Practise the reply</summary>\n      <p data-tb=\"passage\" lang=\"en\">For here, please.</p>\n      <button data-tb=\"speak\" data-text=\"For here, please.\">Listen</button>\n      <button data-tb=\"type\" data-text=\"For here, please.\">Type it</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":3}'>Next</button>\n  </article>\n  <article data-show=\"turn=3\">\n    <b>03 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">Would you like a cookie, too?</p>\n    <button data-tb=\"speak\" data-text=\"Would you like a cookie, too?\">Listen</button>\n    <section data-tb=\"quiz\" data-bind=\"q3\">\n      <p>Decline politely.</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"You thanked the server and finished your order.\">No, thank you. That's all.</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"That accepts the offer.\">Yes, please.</button>\n    </section>\n    <details>\n      <summary>Practise the reply</summary>\n      <p data-tb=\"passage\" lang=\"en\">No, thank you. That's all.</p>\n      <button data-tb=\"speak\" data-text=\"No, thank you. That's all.\">Listen</button>\n      <button data-tb=\"type\" data-text=\"No, thank you. That's all.\">Type it</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":4}'>Next</button>\n  </article>\n  <article data-show=\"turn=4\">\n    <h2>Your turn at the counter</h2>\n    <label>Order another drink and say where you want to drink it.\n      <textarea lang=\"en\" rows=\"3\" data-bind=\"order\"></textarea>\n    </label>\n    <button data-tb=\"update\" data-set='{\"turn\":1}'>Review answers</button>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">Keep a draft</button>\n    <button data-tb=\"restore\">Restore draft</button>\n    <button data-tb=\"reset\">Start over</button>\n  </footer>\n</main>\n</body>\n</html>"
-    },
-    "zh-CN": {
-     "type": "html",
-     "title": "街角咖啡馆",
-     "html": "<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>街角咖啡馆</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#78432f;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#f2e7d9;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  p[lang]{font:26px/1.33 Georgia,serif;margin-top:12px}\n  article{min-height:250px}\n  article button[data-tb=update]{background:#78432f;color:white}\n  section{padding-top:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  summary{cursor:pointer;font-weight:600;padding:10px 0}\n  section button{display:block;width:100%;text-align:left}\n  details p[lang]{font-size:20px}\n  article>button:last-child{margin-top:12px}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"turn\":1,\"order\":\"\"}'>\n  <header>\n    <small>CAFÉ　/　A1</small>\n    <h1>街角咖啡馆</h1>\n  </header>\n  <article data-show=\"turn=1\">\n    <b>01 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">What can I get you?</p>\n    <button data-tb=\"speak\" data-text=\"What can I get you?\">听一听</button>\n    <section data-tb=\"quiz\" data-bind=\"q1\">\n      <p>想点一杯热巧克力。</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"Could I have…? 是礼貌的点单方式。\">Could I have a hot chocolate, please?</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"你刚开始点单，这句话在问已经点好的饮料在哪。\">Where is my hot chocolate?</button>\n    </section>\n    <details>\n      <summary>练习回答</summary>\n      <p data-tb=\"passage\" lang=\"en\">Could I have a hot chocolate, please?</p>\n      <button data-tb=\"speak\" data-text=\"Could I have a hot chocolate, please?\">听一听</button>\n      <button data-tb=\"type\" data-text=\"Could I have a hot chocolate, please?\">跟打</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":2}'>下一步</button>\n  </article>\n  <article data-show=\"turn=2\">\n    <b>02 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">For here or to go?</p>\n    <button data-tb=\"speak\" data-text=\"For here or to go?\">听一听</button>\n    <section data-tb=\"quiz\" data-bind=\"q2\">\n      <p>想留在店里喝。</p>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"To go 是打包带走。\">To go, please.</button>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"For here 表示在店里享用。\">For here, please.</button>\n    </section>\n    <details>\n      <summary>练习回答</summary>\n      <p data-tb=\"passage\" lang=\"en\">For here, please.</p>\n      <button data-tb=\"speak\" data-text=\"For here, please.\">听一听</button>\n      <button data-tb=\"type\" data-text=\"For here, please.\">跟打</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":3}'>下一步</button>\n  </article>\n  <article data-show=\"turn=3\">\n    <b>03 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">Would you like a cookie, too?</p>\n    <button data-tb=\"speak\" data-text=\"Would you like a cookie, too?\">听一听</button>\n    <section data-tb=\"quiz\" data-bind=\"q3\">\n      <p>礼貌地谢绝饼干。</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"既表达了感谢，又说明点好了。\">No, thank you. That's all.</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"这句话表示你想要饼干。\">Yes, please.</button>\n    </section>\n    <details>\n      <summary>练习回答</summary>\n      <p data-tb=\"passage\" lang=\"en\">No, thank you. That's all.</p>\n      <button data-tb=\"speak\" data-text=\"No, thank you. That's all.\">听一听</button>\n      <button data-tb=\"type\" data-text=\"No, thank you. That's all.\">跟打</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":4}'>下一步</button>\n  </article>\n  <article data-show=\"turn=4\">\n    <h2>换你来点单</h2>\n    <label>试着换种饮料，再说明堂食还是外带。\n      <textarea lang=\"en\" rows=\"3\" data-bind=\"order\"></textarea>\n    </label>\n    <button data-tb=\"update\" data-set='{\"turn\":1}'>回看回答</button>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">留份草稿</button>\n    <button data-tb=\"restore\">恢复草稿</button>\n    <button data-tb=\"reset\">重新开始</button>\n  </footer>\n</main>\n</body>\n</html>"
-    },
-    "ja": {
-     "type": "html",
-     "title": "街角のカフェ",
-     "html": "<!doctype html>\n<html lang=\"ja\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>街角のカフェ</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#78432f;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#f2e7d9;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  p[lang]{font:26px/1.33 Georgia,serif;margin-top:12px}\n  article{min-height:250px}\n  article button[data-tb=update]{background:#78432f;color:white}\n  section{padding-top:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  summary{cursor:pointer;font-weight:600;padding:10px 0}\n  section button{display:block;width:100%;text-align:left}\n  details p[lang]{font-size:20px}\n  article>button:last-child{margin-top:12px}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"turn\":1,\"order\":\"\"}'>\n  <header>\n    <small>CAFÉ　/　A1</small>\n    <h1>街角のカフェ</h1>\n  </header>\n  <article data-show=\"turn=1\">\n    <b>01 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">What can I get you?</p>\n    <button data-tb=\"speak\" data-text=\"What can I get you?\">聞く</button>\n    <section data-tb=\"quiz\" data-bind=\"q1\">\n      <p>ホットチョコレートを頼もう。</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"Could I have…? は丁寧な注文です。\">Could I have a hot chocolate, please?</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"注文した品の場所を聞く表現です。\">Where is my hot chocolate?</button>\n    </section>\n    <details>\n      <summary>答えを練習</summary>\n      <p data-tb=\"passage\" lang=\"en\">Could I have a hot chocolate, please?</p>\n      <button data-tb=\"speak\" data-text=\"Could I have a hot chocolate, please?\">聞く</button>\n      <button data-tb=\"type\" data-text=\"Could I have a hot chocolate, please?\">タイピング</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":2}'>次へ</button>\n  </article>\n  <article data-show=\"turn=2\">\n    <b>02 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">For here or to go?</p>\n    <button data-tb=\"speak\" data-text=\"For here or to go?\">聞く</button>\n    <section data-tb=\"quiz\" data-bind=\"q2\">\n      <p>店内で飲みたいです。</p>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"To go は持ち帰りのことです。\">To go, please.</button>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"For here は「店内で」という意味です。\">For here, please.</button>\n    </section>\n    <details>\n      <summary>答えを練習</summary>\n      <p data-tb=\"passage\" lang=\"en\">For here, please.</p>\n      <button data-tb=\"speak\" data-text=\"For here, please.\">聞く</button>\n      <button data-tb=\"type\" data-text=\"For here, please.\">タイピング</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":3}'>次へ</button>\n  </article>\n  <article data-show=\"turn=3\">\n    <b>03 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">Would you like a cookie, too?</p>\n    <button data-tb=\"speak\" data-text=\"Would you like a cookie, too?\">聞く</button>\n    <section data-tb=\"quiz\" data-bind=\"q3\">\n      <p>丁寧に断りましょう。</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"お礼を言い、注文を終えました。\">No, thank you. That's all.</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"Yes, please. はクッキーをお願いする返事です。\">Yes, please.</button>\n    </section>\n    <details>\n      <summary>答えを練習</summary>\n      <p data-tb=\"passage\" lang=\"en\">No, thank you. That's all.</p>\n      <button data-tb=\"speak\" data-text=\"No, thank you. That's all.\">聞く</button>\n      <button data-tb=\"type\" data-text=\"No, thank you. That's all.\">タイピング</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":4}'>次へ</button>\n  </article>\n  <article data-show=\"turn=4\">\n    <h2>自分で注文</h2>\n    <label>別の飲み物を注文し、店内か持ち帰りかを伝えよう。\n      <textarea lang=\"en\" rows=\"3\" data-bind=\"order\"></textarea>\n    </label>\n    <button data-tb=\"update\" data-set='{\"turn\":1}'>答えを確認</button>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">下書きを残す</button>\n    <button data-tb=\"restore\">下書きに戻す</button>\n    <button data-tb=\"reset\">やり直す</button>\n  </footer>\n</main>\n</body>\n</html>"
-    }
-   }
-  },
-  {
-   "id": "free",
-   "output": "game",
-   "title_i18n": {
-    "en": "Custom game",
-    "zh-CN": "自由游戏",
-    "ja": "自由ゲーム"
-   },
-   "instruction": "Make a complete playable game about the requested subject. Choose grid for movement and collecting, quest for story choices, quiz for reasoning or match for associations. Use defend, spell or listen when the learner asks for vocabulary practice. Honor an explicit supported mode. If another mechanic is requested, preserve the goal in the closest supported mode and explain the objective in the game. Return one data-only game in the player's language. Test that it can be won.",
-   "demo_i18n": {
-    "en": {
-     "type": "game",
-     "title": "Star run · Back to base",
-     "mode": "grid",
-     "theme": "space",
-     "goal": "Fly your little rocket one square at a time. Collect all four stars, then dock at the space station. Can you find a route in 25 moves?",
-     "board": [
-      "..*#..G",
-      ".#...#.",
-      ".#.##.*",
-      "S..#...",
-      "##...#.",
-      "*..#.#.",
-      ".#..*.."
-     ]
-    },
-    "zh-CN": {
-     "type": "game",
-     "title": "太空寻宝 · 小火箭返航",
-     "mode": "grid",
-     "theme": "space",
-     "goal": "驾驶小火箭上下左右移动，每次一格。集齐四颗星星，再回到空间站。你能在 25 步内完成吗？",
-     "board": [
-      "..*#..G",
-      ".#...#.",
-      ".#.##.*",
-      "S..#...",
-      "##...#.",
-      "*..#.#.",
-      ".#..*.."
-     ]
-    },
-    "ja": {
-     "type": "game",
-     "title": "星集めの旅・宇宙ステーションへ",
-     "mode": "grid",
-     "theme": "space",
-     "goal": "小さなロケットを上下左右に1マスずつ動かそう。星を4つ集めてから宇宙ステーションに戻ろう。25手で帰れるかな？",
-     "board": [
-      "..*#..G",
-      ".#...#.",
-      ".#.##.*",
-      "S..#...",
-      "##...#.",
-      "*..#.#.",
-      ".#..*.."
-     ]
-    }
-   }
-  },
-  {
-   "id": "quest",
-   "output": "game",
-   "title_i18n": {
-    "en": "Story adventure",
-    "zh-CN": "剧情冒险",
-    "ja": "物語アドベンチャー"
-   },
-   "instruction": "Use mode \"quest\". Build an original short adventure with a clear goal, an early choice that changes what the player learns and a decision that uses that evidence. Show the needed clue before each puzzle. Write distinct button labels, a satisfying win and a retry ending that helps the player reason differently. Keep all branches playable from the first scene. Use the player's preferred language.",
-   "demo_i18n": {
-    "en": {
-     "type": "game",
-     "title": "The moon whale’s signal",
-     "mode": "quest",
-     "theme": "ocean",
-     "goal": "Help a lost moon whale find its family. Count the right spots, then work out which lights to follow.",
-     "scenes": [
-      {
-       "id": "start",
-       "text": "A baby moon whale circles the pier alone. An old shell lantern bears a message. “To call the family, flash once for each silver spot on the tail.” Where will you watch from?",
-       "choices": [
-        {
-         "label": "Climb the lookout tower",
-         "to": "tower"
-        },
-        {
-         "label": "Take the glass-bottom boat",
-         "to": "boat"
-        }
-       ]
-      },
-      {
-       "id": "tower",
-       "text": "The calf leaps. You see one silver spot on the left half of its tail and two on the right. A fourth shines on its back. How many flashes for the tail?",
-       "choices": [
-        {
-         "label": "Two flashes",
-         "to": "count-again"
-        },
-        {
-         "label": "Three flashes",
-         "to": "reply"
-        },
-        {
-         "label": "Four flashes",
-         "to": "count-again"
-        }
-       ]
-      },
-      {
-       "id": "boat",
-       "text": "Through the glass you count four spots on the tail. As the calf rolls, one shines gold. The rest are silver. How many flashes for the silver spots?",
-       "choices": [
-        {
-         "label": "Four flashes",
-         "to": "count-again"
-        },
-        {
-         "label": "One flash",
-         "to": "count-again"
-        },
-        {
-         "label": "Three flashes",
-         "to": "reply"
-        }
-       ]
-      },
-      {
-       "id": "reply",
-       "text": "The shell flashes blue, gold, gold. Two groups of whales answer. New words appear on the shell. “Family sends your colors back in reverse order.” Which lights will you follow?",
-       "choices": [
-        {
-         "label": "East · blue, gold, gold",
-         "to": "wrong-way"
-        },
-        {
-         "label": "West · gold, gold, blue",
-         "to": "home"
-        }
-       ]
-      },
-      {
-       "id": "count-again",
-       "text": "The lantern gives a faint blink and goes dark. Check both clues next time. A spot must be silver and on the tail.",
-       "ending": "retry"
-      },
-      {
-       "id": "wrong-way",
-       "text": "The eastern whales repeat your signal in the same order. The calf stays beside you. Read the three colors from last to first and try again.",
-       "ending": "retry"
-      },
-      {
-       "id": "home",
-       "text": "Two golden lights and a blue one ripple across the water. A great moon whale rolls beside the calf. Their spotted tails rise together, then slip beneath the waves.",
-       "ending": "win"
-      }
-     ]
-    },
-    "zh-CN": {
-     "type": "game",
-     "title": "月鲸的回信",
-     "mode": "quest",
-     "theme": "ocean",
-     "goal": "帮迷路的小月鲸找到家人。先数对斑点，再从两组回应中找出家人的信号。",
-     "scenes": [
-      {
-       "id": "start",
-       "text": "小月鲸独自在码头边打转。你读了读岸边贝壳灯上的刻字，“想呼唤它的家人，就数一数尾巴上的银斑。有几颗，灯就闪几下。”你想从哪儿观察？",
-       "choices": [
-        {
-         "label": "登上瞭望塔",
-         "to": "tower"
-        },
-        {
-         "label": "坐上玻璃底小船",
-         "to": "boat"
-        }
-       ]
-      },
-      {
-       "id": "tower",
-       "text": "小月鲸跃出水面。尾巴左半边有一颗银斑，右半边有两颗，背上还亮着一颗。按尾巴上的银斑数，灯要闪几下？",
-       "choices": [
-        {
-         "label": "闪两下",
-         "to": "count-again"
-        },
-        {
-         "label": "闪三下",
-         "to": "reply"
-        },
-        {
-         "label": "闪四下",
-         "to": "count-again"
-        }
-       ]
-      },
-      {
-       "id": "boat",
-       "text": "隔着玻璃，你数到尾巴上有四颗斑点。小月鲸一翻身，你看清了，其中一颗是金色的，剩下的才是银色的。按银斑数，灯要闪几下？",
-       "choices": [
-        {
-         "label": "闪四下",
-         "to": "count-again"
-        },
-        {
-         "label": "闪一下",
-         "to": "count-again"
-        },
-        {
-         "label": "闪三下",
-         "to": "reply"
-        }
-       ]
-      },
-      {
-       "id": "reply",
-       "text": "贝壳灯依次闪出蓝、金、金三道光。两群月鲸都回应了。灯上浮现的文字提醒你，家人会把颜色的顺序倒过来。该往哪边游？",
-       "choices": [
-        {
-         "label": "东边 · 蓝、金、金",
-         "to": "wrong-way"
-        },
-        {
-         "label": "西边 · 金、金、蓝",
-         "to": "home"
-        }
-       ]
-      },
-      {
-       "id": "count-again",
-       "text": "贝壳灯微微一亮，又熄灭了。再试一次。要同时满足两个条件，斑点长在尾巴上，而且是银色的。",
-       "ending": "retry"
-      },
-      {
-       "id": "wrong-way",
-       "text": "东边的鲸群原样重复了信号，小月鲸却留在你身边。把三道光的颜色从后往前读一遍，再试试。",
-       "ending": "retry"
-      },
-      {
-       "id": "home",
-       "text": "两道金光之后，蓝光在海面荡开。一头大月鲸翻身游到小月鲸身旁。两条缀着银斑的尾巴一同扬起，又悄悄没入海里。",
-       "ending": "win"
-      }
-     ]
-    },
-    "ja": {
-     "type": "game",
-     "title": "月クジラの返事",
-     "mode": "quest",
-     "theme": "ocean",
-     "goal": "迷子の月クジラを家族のもとへ帰そう。模様を数えて合図を送り、二つの返事から家族の合図を見つけよう。",
-     "scenes": [
-      {
-       "id": "start",
-       "text": "月クジラの子が一頭で桟橋のそばを泳いでいる。古い貝のランプには「家族を呼ぶには、尾びれの銀色の点と同じ数だけ光らせよ」と刻まれていた。どこから観察する？",
-       "choices": [
-        {
-         "label": "見張り台に登る",
-         "to": "tower"
-        },
-        {
-         "label": "底がガラスの船に乗る",
-         "to": "boat"
-        }
-       ]
-      },
-      {
-       "id": "tower",
-       "text": "子クジラが跳ねた。尾びれの左側に銀色の点が一つ、右側に二つ。背中にも一つ光っている。尾びれの分だけ光らせるなら何回？",
-       "choices": [
-        {
-         "label": "2回",
-         "to": "count-again"
-        },
-        {
-         "label": "3回",
-         "to": "reply"
-        },
-        {
-         "label": "4回",
-         "to": "count-again"
-        }
-       ]
-      },
-      {
-       "id": "boat",
-       "text": "船底のガラス越しに、尾びれの点が四つ見えた。子クジラが身をひるがえすと、一つは金色で、残りは銀色だとわかった。銀色の点に合わせるなら何回光らせる？",
-       "choices": [
-        {
-         "label": "4回",
-         "to": "count-again"
-        },
-        {
-         "label": "1回",
-         "to": "count-again"
-        },
-        {
-         "label": "3回",
-         "to": "reply"
-        }
-       ]
-      },
-      {
-       "id": "reply",
-       "text": "ランプが青、金、金の順に光ると、二つの群れから返事が来た。貝に文字が浮かぶ。「家族は色の順番を逆にして返す」どちらへ向かう？",
-       "choices": [
-        {
-         "label": "東へ・青、金、金",
-         "to": "wrong-way"
-        },
-        {
-         "label": "西へ・金、金、青",
-         "to": "home"
-        }
-       ]
-      },
-      {
-       "id": "count-again",
-       "text": "ランプがかすかに光って消えた。次は「尾びれにあること」と「銀色であること」の両方に当てはまる点を数えよう。",
-       "ending": "retry"
-      },
-      {
-       "id": "wrong-way",
-       "text": "東の群れは同じ順番で光を返してきた。子クジラはまだそばにいる。三つの色を最後から順に読み直してみよう。",
-       "ending": "retry"
-      },
-      {
-       "id": "home",
-       "text": "金色の光が二つ、続いて青い光が海に広がった。大きな月クジラが子クジラに寄り添う。銀色の点が並ぶ二枚の尾びれが、そろって波の下に消えた。",
-       "ending": "win"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "id": "quiz",
-   "output": "game",
-   "title_i18n": {
-    "en": "Knowledge challenge",
-    "zh-CN": "知识挑战",
-    "ja": "知識クイズ"
-   },
-   "instruction": "Use mode \"quiz\". Build the selected number of short questions about the requested subject. Begin with something the player can observe, then ask what would change in a new situation. Each question has one defensible answer matching an option exactly, distinct plausible alternatives and a brief reason after the attempt. Check the facts, vary the correct option's position and use the player's language.",
-   "sizes": [
-    3,
-    5,
-    8
-   ],
-   "demo_i18n": {
-    "en": {
-     "type": "game",
-     "title": "A little shadow theater",
-     "mode": "quiz",
-     "theme": "garden",
-     "questions": [
-      {
-       "prompt": "Three stars have the same shape and size. Which material makes the darkest shadow in front of a lamp?",
-       "options": [
-        "Clear glass",
-        "Thick cardboard",
-        "Tracing paper"
-       ],
-       "answer": "Thick cardboard",
-       "why": "Thick cardboard blocks the light. Clear glass and tracing paper let at least some light through."
-      },
-      {
-       "prompt": "A star sits between a tiny light and a screen. Move the star closer to the light. What happens to its shadow on the screen?",
-       "options": [
-        "It gets larger",
-        "It gets smaller",
-        "It stays the same size"
-       ],
-       "answer": "It gets larger",
-       "why": "Light spreads out from the source. Close to the light, the star blocks a wider fan of rays."
-      },
-      {
-       "prompt": "You face the screen. Keep the star still and slide the lamp to your left. Which way does the shadow move?",
-       "options": [
-        "Left",
-        "It stays still",
-        "Right"
-       ],
-       "answer": "Right",
-       "why": "The light now comes from farther left. Trace a straight line from the lamp past the star to the screen on the right."
-      },
-      {
-       "prompt": "The lamp goes out in a room with no other light. Can a mirror light up the screen?",
-       "options": [
-        "Yes, if it faces the screen",
-        "No, it needs light to reflect",
-        "Yes, if it is close enough"
-       ],
-       "answer": "No, it needs light to reflect",
-       "why": "A mirror redirects light that reaches it. It cannot light the screen when there is no light to reflect."
-      },
-      {
-       "prompt": "Outside, the full Moon looks bright. Where does most of the visible light reaching us from the Moon come from?",
-       "options": [
-        "The Sun",
-        "The Moon’s hot interior",
-        "City lights on Earth"
-       ],
-       "answer": "The Sun",
-       "why": "Sunlight hits the Moon. Its surface reflects some of that light toward Earth."
-      }
-     ]
-    },
-    "zh-CN": {
-     "type": "game",
-     "title": "小小皮影戏",
-     "mode": "quiz",
-     "theme": "garden",
-     "questions": [
-      {
-       "prompt": "用三种材料做出一样大的五角星。放在同一盏灯前，哪种材料投下的影子最深？",
-       "options": [
-        "透明玻璃",
-        "厚纸板",
-        "半透明描图纸"
-       ],
-       "answer": "厚纸板",
-       "why": "厚纸板能挡住光。透明玻璃和半透明描图纸都会让一些光透过去。"
-      },
-      {
-       "prompt": "一颗纸星夹在小灯和幕布之间。灯和幕布都不动，只把纸星移近小灯。幕布上的影子会怎样？",
-       "options": [
-        "变大",
-        "变小",
-        "大小不变"
-       ],
-       "answer": "变大",
-       "why": "光从小灯向四周散开。纸星靠近灯时，能挡住更大角度范围内的光，幕布上的影子就变大了。"
-      },
-      {
-       "prompt": "你面对幕布，让纸星保持不动，把小灯往自己的左边移。影子往哪边移动？",
-       "options": [
-        "往左",
-        "留在原地",
-        "往右"
-       ],
-       "answer": "往右",
-       "why": "想象一条从灯出发、经过纸星中心的直线。灯往左移，这条线就会落在幕布上更靠右的位置。"
-      },
-      {
-       "prompt": "灯灭了，屋里也没有别的光。这时用镜子能照亮幕布吗？",
-       "options": [
-        "能，只要镜子正对幕布",
-        "不能，镜子需要有光才能反射",
-        "能，只要镜子离得够近"
-       ],
-       "answer": "不能，镜子需要有光才能反射",
-       "why": "镜子能改变光前进的方向。没有光照到镜子上，就没有光能反射到幕布上。"
-      },
-      {
-       "prompt": "走出门，满月亮晃晃的。我们看到的月光主要来自哪里？",
-       "options": [
-        "太阳",
-        "月球内部的热量",
-        "地球上的城市灯光"
-       ],
-       "answer": "太阳",
-       "why": "阳光照到月球表面，其中一部分被反射到地球上，就成了我们看到的月光。"
-      }
-     ]
-    },
-    "ja": {
-     "type": "game",
-     "title": "小さな影絵劇場",
-     "mode": "quiz",
-     "theme": "garden",
-     "questions": [
-      {
-       "prompt": "同じ形、同じ大きさの星を三つ用意したよ。ライトの前に置くと、いちばん濃い影ができるのはどれ？",
-       "options": [
-        "透明なガラス",
-        "厚紙",
-        "トレーシングペーパー"
-       ],
-       "answer": "厚紙",
-       "why": "厚紙は光をさえぎります。透明なガラスやトレーシングペーパーは、光をいくらか通します。"
-      },
-      {
-       "prompt": "小さなライトとスクリーンの間に紙の星があるよ。星だけをライトに近づけると、影はどうなる？",
-       "options": [
-        "大きくなる",
-        "小さくなる",
-        "大きさは変わらない"
-       ],
-       "answer": "大きくなる",
-       "why": "光はライトから広がります。星をライトに近づけると、より広い角度の光をさえぎるので、影が大きくなります。"
-      },
-      {
-       "prompt": "スクリーンの正面に立ち、星は動かさずにライトを自分から見て左へ動かすよ。影はどこへ動く？",
-       "options": [
-        "左",
-        "動かない",
-        "右"
-       ],
-       "answer": "右",
-       "why": "ライトから星の中心を通る直線を想像してみましょう。ライトが左へ動くと、その線はスクリーンの右寄りに届きます。"
-      },
-      {
-       "prompt": "ライトを消すと部屋は真っ暗。ほかに光がないとき、鏡でスクリーンを照らせる？",
-       "options": [
-        "正面に向ければ照らせる",
-        "光が当たらないので照らせない",
-        "近づければ照らせる"
-       ],
-       "answer": "光が当たらないので照らせない",
-       "why": "鏡は当たった光の向きを変えます。光が当たらなければ、スクリーンに返す光もありません。"
-      },
-      {
-       "prompt": "外に出ると満月が輝いていたよ。私たちに届く月の光は、もともとどこから来たもの？",
-       "options": [
-        "太陽",
-        "月の内部の熱",
-        "地球の街明かり"
-       ],
-       "answer": "太陽",
-       "why": "太陽の光が月の表面に当たり、その一部が反射して地球に届きます。"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "id": "match",
-   "output": "game",
-   "title_i18n": {
-    "en": "Match the pairs",
-    "zh-CN": "配对游戏",
-    "ja": "ペア合わせ"
-   },
-   "instruction": "Use mode \"match\". Turn the chosen topic into short, one-to-one pairs, such as an object and its identifying feature or an event and its consequence. Use the selected pair count and the player's preferred language. Test each item against the full opposite column. Remove ambiguous matches and clues that simply repeat the item.",
-   "sizes": [
-    3,
-    4,
-    6
-   ],
-   "demo_i18n": {
-    "en": {
-     "type": "game",
-     "title": "Solar system · Who am I?",
-     "mode": "match",
-     "theme": "space",
-     "pairs": [
-      {
-       "left": "Sun",
-       "right": "The star Earth orbits"
-      },
-      {
-       "left": "Earth",
-       "right": "Our home planet"
-      },
-      {
-       "left": "Moon",
-       "right": "Earth’s natural satellite"
-      },
-      {
-       "left": "Jupiter",
-       "right": "The largest planet in our solar system"
-      }
-     ]
-    },
-    "zh-CN": {
-     "type": "game",
-     "title": "太阳系 · 猜猜我是谁",
-     "mode": "match",
-     "theme": "space",
-     "pairs": [
-      {
-       "left": "太阳",
-       "right": "地球绕着它公转的恒星"
-      },
-      {
-       "left": "地球",
-       "right": "人类居住的行星"
-      },
-      {
-       "left": "月球",
-       "right": "地球的天然卫星"
-      },
-      {
-       "left": "木星",
-       "right": "太阳系中最大的行星"
-      }
-     ]
-    },
-    "ja": {
-     "type": "game",
-     "title": "太陽系・わたしはだれ？",
-     "mode": "match",
-     "theme": "space",
-     "pairs": [
-      {
-       "left": "太陽",
-       "right": "地球がその周りを回る恒星"
-      },
-      {
-       "left": "地球",
-       "right": "私たちが暮らす惑星"
-      },
-      {
-       "left": "月",
-       "right": "地球の衛星"
-      },
-      {
-       "left": "木星",
-       "right": "太陽系でいちばん大きな惑星"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "id": "defend",
-   "output": "game",
-   "title_i18n": {
-    "en": "Pick a word",
-    "zh-CN": "选词防守",
-    "ja": "単語を選ぼう"
-   },
-   "sizes": [
-    5,
-    8,
-    12
-   ],
-   "instruction": "Use mode \"defend\". Give each word a clue that rules out every other target in the same round. Use a second contextual clue as the hint.",
-   "demo_i18n": {
-    "en": {
-     "type": "game",
-     "mode": "defend",
-     "theme": "garden",
-     "title": "Garden defense · Everyday objects",
-     "words": [
-      {
-       "word": "pillow",
-       "clue": "You rest your head on it.",
-       "example": "I sleep on a soft pillow.",
-       "hint": "Find it on the bed."
-      },
-      {
-       "word": "towel",
-       "clue": "Use it to dry wet hands.",
-       "example": "I dry my hands with a towel.",
-       "hint": "Look beside the sink."
-      },
-      {
-       "word": "wallet",
-       "clue": "You keep cash in it.",
-       "example": "My wallet holds my cards.",
-       "hint": "It also holds your cards."
-      },
-      {
-       "word": "backpack",
-       "clue": "You carry it on your back.",
-       "example": "I put my books in my backpack.",
-       "hint": "It has two shoulder straps."
-      },
-      {
-       "word": "toothbrush",
-       "clue": "Use it to clean your teeth.",
-       "example": "I use my toothbrush every morning.",
-       "hint": "Put a little paste on the bristles."
-      },
-      {
-       "word": "umbrella",
-       "clue": "It keeps the rain off your head.",
-       "example": "Please take an umbrella.",
-       "hint": "It opens above you."
-      },
-      {
-       "word": "mirror",
-       "clue": "Look in it to see your face.",
-       "example": "I smile in the mirror.",
-       "hint": "Your reflection looks back."
-      },
-      {
-       "word": "spoon",
-       "clue": "Use it to eat soup.",
-       "example": "I eat soup with a spoon.",
-       "hint": "It can scoop up liquid."
-      }
-     ]
-    },
-    "zh-CN": {
-     "type": "game",
-     "mode": "defend",
-     "theme": "garden",
-     "title": "花园保卫战 · 日常用品",
-     "words": [
-      {
-       "word": "pillow",
-       "clue": "枕头",
-       "example": "I sleep on a soft pillow.",
-       "hint": "睡觉时它垫在头下面。"
-      },
-      {
-       "word": "towel",
-       "clue": "毛巾",
-       "example": "I dry my hands with a towel.",
-       "hint": "洗完手后用它擦干。"
-      },
-      {
-       "word": "wallet",
-       "clue": "钱包",
-       "example": "My wallet holds my cards.",
-       "hint": "它也能装银行卡。"
-      },
-      {
-       "word": "backpack",
-       "clue": "双肩包",
-       "example": "I put my books in my backpack.",
-       "hint": "它有两条肩带。"
-      },
-      {
-       "word": "toothbrush",
-       "clue": "牙刷",
-       "example": "I use my toothbrush every morning.",
-       "hint": "刷头上要挤一点牙膏。"
-      },
-      {
-       "word": "umbrella",
-       "clue": "雨伞",
-       "example": "Please take an umbrella.",
-       "hint": "下雨时在头顶撑开它。"
-      },
-      {
-       "word": "mirror",
-       "clue": "镜子",
-       "example": "I smile in the mirror.",
-       "hint": "里面的人也会跟着你笑。"
-      },
-      {
-       "word": "spoon",
-       "clue": "勺子",
-       "example": "I eat soup with a spoon.",
-       "hint": "可以用它舀汤。"
-      }
-     ]
-    },
-    "ja": {
-     "type": "game",
-     "mode": "defend",
-     "theme": "garden",
-     "title": "庭を守ろう・日用品",
-     "words": [
-      {
-       "word": "pillow",
-       "clue": "枕",
-       "example": "I sleep on a soft pillow.",
-       "hint": "寝るときに頭をのせます。"
-      },
-      {
-       "word": "towel",
-       "clue": "タオル",
-       "example": "I dry my hands with a towel.",
-       "hint": "手を洗った後に使います。"
-      },
-      {
-       "word": "wallet",
-       "clue": "財布",
-       "example": "My wallet holds my cards.",
-       "hint": "カードやお金を入れます。"
-      },
-      {
-       "word": "backpack",
-       "clue": "リュック",
-       "example": "I put my books in my backpack.",
-       "hint": "両肩にかけるひもがあります。"
-      },
-      {
-       "word": "toothbrush",
-       "clue": "歯ブラシ",
-       "example": "I use my toothbrush every morning.",
-       "hint": "先にペーストを少しのせます。"
-      },
-      {
-       "word": "umbrella",
-       "clue": "傘",
-       "example": "Please take an umbrella.",
-       "hint": "雨の日に頭の上で開きます。"
-      },
-      {
-       "word": "mirror",
-       "clue": "鏡",
-       "example": "I smile in the mirror.",
-       "hint": "笑うと中の顔も笑います。"
-      },
-      {
-       "word": "spoon",
-       "clue": "スプーン",
-       "example": "I eat soup with a spoon.",
-       "hint": "スープをすくう道具です。"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "id": "spell",
-   "output": "game",
-   "title_i18n": {
-    "en": "Spelling",
-    "zh-CN": "拼写闯关",
-    "ja": "スペルに挑戦"
-   },
-   "sizes": [
-    5,
-    8,
-    12
-   ],
-   "instruction": "Use mode \"spell\". Choose unambiguous everyday spellings. Give the first letter and the letter count as the hint, keeping the rest hidden.",
-   "demo_i18n": {
-    "en": {
-     "type": "game",
-     "mode": "spell",
-     "theme": "garden",
-     "title": "Garden defense · Everyday objects",
-     "words": [
-      {
-       "word": "pillow",
-       "clue": "You rest your head on it.",
-       "example": "I sleep on a soft pillow.",
-       "hint": "Starts with p · 6 letters"
-      },
-      {
-       "word": "towel",
-       "clue": "Use it to dry wet hands.",
-       "example": "I dry my hands with a towel.",
-       "hint": "Starts with t · 5 letters"
-      },
-      {
-       "word": "wallet",
-       "clue": "You keep cash in it.",
-       "example": "My wallet holds my cards.",
-       "hint": "Starts with w · 6 letters"
-      },
-      {
-       "word": "backpack",
-       "clue": "You carry it on your back.",
-       "example": "I put my books in my backpack.",
-       "hint": "Starts with b · 8 letters"
-      },
-      {
-       "word": "toothbrush",
-       "clue": "Use it to clean your teeth.",
-       "example": "I use my toothbrush every morning.",
-       "hint": "Starts with t · 10 letters"
-      },
-      {
-       "word": "umbrella",
-       "clue": "It keeps the rain off your head.",
-       "example": "Please take an umbrella.",
-       "hint": "Starts with u · 8 letters"
-      },
-      {
-       "word": "mirror",
-       "clue": "Look in it to see your face.",
-       "example": "I smile in the mirror.",
-       "hint": "Starts with m · 6 letters"
-      },
-      {
-       "word": "spoon",
-       "clue": "Use it to eat soup.",
-       "example": "I eat soup with a spoon.",
-       "hint": "Starts with s · 5 letters"
-      }
-     ]
-    },
-    "zh-CN": {
-     "type": "game",
-     "mode": "spell",
-     "theme": "garden",
-     "title": "花园保卫战 · 日常用品",
-     "words": [
-      {
-       "word": "pillow",
-       "clue": "枕头",
-       "example": "I sleep on a soft pillow.",
-       "hint": "首字母 p，共 6 个字母"
-      },
-      {
-       "word": "towel",
-       "clue": "毛巾",
-       "example": "I dry my hands with a towel.",
-       "hint": "首字母 t，共 5 个字母"
-      },
-      {
-       "word": "wallet",
-       "clue": "钱包",
-       "example": "My wallet holds my cards.",
-       "hint": "首字母 w，共 6 个字母"
-      },
-      {
-       "word": "backpack",
-       "clue": "双肩包",
-       "example": "I put my books in my backpack.",
-       "hint": "首字母 b，共 8 个字母"
-      },
-      {
-       "word": "toothbrush",
-       "clue": "牙刷",
-       "example": "I use my toothbrush every morning.",
-       "hint": "首字母 t，共 10 个字母"
-      },
-      {
-       "word": "umbrella",
-       "clue": "雨伞",
-       "example": "Please take an umbrella.",
-       "hint": "首字母 u，共 8 个字母"
-      },
-      {
-       "word": "mirror",
-       "clue": "镜子",
-       "example": "I smile in the mirror.",
-       "hint": "首字母 m，共 6 个字母"
-      },
-      {
-       "word": "spoon",
-       "clue": "勺子",
-       "example": "I eat soup with a spoon.",
-       "hint": "首字母 s，共 5 个字母"
-      }
-     ]
-    },
-    "ja": {
-     "type": "game",
-     "mode": "spell",
-     "theme": "garden",
-     "title": "庭を守ろう・日用品",
-     "words": [
-      {
-       "word": "pillow",
-       "clue": "枕",
-       "example": "I sleep on a soft pillow.",
-       "hint": "最初は p、全部で6文字"
-      },
-      {
-       "word": "towel",
-       "clue": "タオル",
-       "example": "I dry my hands with a towel.",
-       "hint": "最初は t、全部で5文字"
-      },
-      {
-       "word": "wallet",
-       "clue": "財布",
-       "example": "My wallet holds my cards.",
-       "hint": "最初は w、全部で6文字"
-      },
-      {
-       "word": "backpack",
-       "clue": "リュック",
-       "example": "I put my books in my backpack.",
-       "hint": "最初は b、全部で8文字"
-      },
-      {
-       "word": "toothbrush",
-       "clue": "歯ブラシ",
-       "example": "I use my toothbrush every morning.",
-       "hint": "最初は t、全部で10文字"
-      },
-      {
-       "word": "umbrella",
-       "clue": "傘",
-       "example": "Please take an umbrella.",
-       "hint": "最初は u、全部で8文字"
-      },
-      {
-       "word": "mirror",
-       "clue": "鏡",
-       "example": "I smile in the mirror.",
-       "hint": "最初は m、全部で6文字"
-      },
-      {
-       "word": "spoon",
-       "clue": "スプーン",
-       "example": "I eat soup with a spoon.",
-       "hint": "最初は s、全部で5文字"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "id": "listen",
-   "output": "game",
-   "title_i18n": {
-    "en": "Listen and pick",
-    "zh-CN": "听音选词",
-    "ja": "聞いて選ぼう"
-   },
-   "sizes": [
-    5,
-    8,
-    12
-   ],
-   "instruction": "Use mode \"listen\". Choose words distinct in sound, excluding homophones. Give a short meaning as the visual clue and a separate contextual hint.",
-   "demo_i18n": {
-    "en": {
-     "type": "game",
-     "mode": "listen",
-     "theme": "garden",
-     "title": "Garden defense · Everyday objects",
-     "words": [
-      {
-       "word": "pillow",
-       "clue": "You rest your head on it.",
-       "example": "I sleep on a soft pillow.",
-       "hint": "Find it on the bed."
-      },
-      {
-       "word": "towel",
-       "clue": "Use it to dry wet hands.",
-       "example": "I dry my hands with a towel.",
-       "hint": "Look beside the sink."
-      },
-      {
-       "word": "wallet",
-       "clue": "You keep cash in it.",
-       "example": "My wallet holds my cards.",
-       "hint": "It also holds your cards."
-      },
-      {
-       "word": "backpack",
-       "clue": "You carry it on your back.",
-       "example": "I put my books in my backpack.",
-       "hint": "It has two shoulder straps."
-      },
-      {
-       "word": "toothbrush",
-       "clue": "Use it to clean your teeth.",
-       "example": "I use my toothbrush every morning.",
-       "hint": "Put a little paste on the bristles."
-      },
-      {
-       "word": "umbrella",
-       "clue": "It keeps the rain off your head.",
-       "example": "Please take an umbrella.",
-       "hint": "It opens above you."
-      },
-      {
-       "word": "mirror",
-       "clue": "Look in it to see your face.",
-       "example": "I smile in the mirror.",
-       "hint": "Your reflection looks back."
-      },
-      {
-       "word": "spoon",
-       "clue": "Use it to eat soup.",
-       "example": "I eat soup with a spoon.",
-       "hint": "It can scoop up liquid."
-      }
-     ]
-    },
-    "zh-CN": {
-     "type": "game",
-     "mode": "listen",
-     "theme": "garden",
-     "title": "花园保卫战 · 日常用品",
-     "words": [
-      {
-       "word": "pillow",
-       "clue": "枕头",
-       "example": "I sleep on a soft pillow.",
-       "hint": "睡觉时它垫在头下面。"
-      },
-      {
-       "word": "towel",
-       "clue": "毛巾",
-       "example": "I dry my hands with a towel.",
-       "hint": "洗完手后用它擦干。"
-      },
-      {
-       "word": "wallet",
-       "clue": "钱包",
-       "example": "My wallet holds my cards.",
-       "hint": "它也能装银行卡。"
-      },
-      {
-       "word": "backpack",
-       "clue": "双肩包",
-       "example": "I put my books in my backpack.",
-       "hint": "它有两条肩带。"
-      },
-      {
-       "word": "toothbrush",
-       "clue": "牙刷",
-       "example": "I use my toothbrush every morning.",
-       "hint": "刷头上要挤一点牙膏。"
-      },
-      {
-       "word": "umbrella",
-       "clue": "雨伞",
-       "example": "Please take an umbrella.",
-       "hint": "下雨时在头顶撑开它。"
-      },
-      {
-       "word": "mirror",
-       "clue": "镜子",
-       "example": "I smile in the mirror.",
-       "hint": "里面的人也会跟着你笑。"
-      },
-      {
-       "word": "spoon",
-       "clue": "勺子",
-       "example": "I eat soup with a spoon.",
-       "hint": "可以用它舀汤。"
-      }
-     ]
-    },
-    "ja": {
-     "type": "game",
-     "mode": "listen",
-     "theme": "garden",
-     "title": "庭を守ろう・日用品",
-     "words": [
-      {
-       "word": "pillow",
-       "clue": "枕",
-       "example": "I sleep on a soft pillow.",
-       "hint": "寝るときに頭をのせます。"
-      },
-      {
-       "word": "towel",
-       "clue": "タオル",
-       "example": "I dry my hands with a towel.",
-       "hint": "手を洗った後に使います。"
-      },
-      {
-       "word": "wallet",
-       "clue": "財布",
-       "example": "My wallet holds my cards.",
-       "hint": "カードやお金を入れます。"
-      },
-      {
-       "word": "backpack",
-       "clue": "リュック",
-       "example": "I put my books in my backpack.",
-       "hint": "両肩にかけるひもがあります。"
-      },
-      {
-       "word": "toothbrush",
-       "clue": "歯ブラシ",
-       "example": "I use my toothbrush every morning.",
-       "hint": "先にペーストを少しのせます。"
-      },
-      {
-       "word": "umbrella",
-       "clue": "傘",
-       "example": "Please take an umbrella.",
-       "hint": "雨の日に頭の上で開きます。"
-      },
-      {
-       "word": "mirror",
-       "clue": "鏡",
-       "example": "I smile in the mirror.",
-       "hint": "笑うと中の顔も笑います。"
-      },
-      {
-       "word": "spoon",
-       "clue": "スプーン",
-       "example": "I eat soup with a spoon.",
-       "hint": "スープをすくう道具です。"
-      }
-     ]
-    }
-   }
-  },
-  {
-   "id": "web",
-   "title_i18n": {
-    "en": "Custom web game",
-    "zh-CN": "网页游戏",
-    "ja": "ウェブゲーム"
-   },
-   "output": "html",
-   "instruction": "Make one original playable HTML game with the host page storage controls. Create an illustrated board or scene that responds visibly to choices. A first move should be obvious. Include a clear goal, meaningful alternatives, feedback, a reachable ending, restart and checkpoint/restore. Give each field a small JSON value. Test the route to victory and the restored view. This is a custom page, so return an html fence.",
-   "demo_i18n": {
-    "en": {
-     "type": "html",
-     "title": "Beacon Bay",
-     "html": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Beacon Bay</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;font:16px/1.55 system-ui,sans-serif}\n  h1,h2,p{margin:0}\n  button,textarea,input{font:inherit;color:inherit}\n  button{border:0;background:none;font-size:.88rem;cursor:pointer;border-radius:12px;padding:.65rem .95rem;font-weight:630;min-height:44px;line-height:1.35;transition:filter .14s}\n  button:enabled:hover{filter:brightness(1.09)}\n  button:active{transform:translateY(1px)}\n  button:disabled{opacity:.45;cursor:default}\n  button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #ee9f47;outline-offset:3px}\n  .row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}\n  h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.28;letter-spacing:-.03em}\n  small{font-size:.8rem}\n  body{background:#eaf0f5;color:#102945;padding:clamp(6px,2.4vw,24px)}\n  main{max-width:780px;margin:auto;border-radius:22px;overflow:hidden;background:white;box-shadow:0 12px 28px #30506e13}\n  header,footer{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:1rem clamp(.85rem,3.6vw,1.85rem)}\n  header p{font-size:.95rem;max-width:37rem;color:#475f75;margin-top:6px}\n  .count{display:flex;align-items:center;gap:.55rem;border-radius:30px;background:#e6f2fc;color:#144575;font-size:.9rem;padding:4px 14px}\n  .count b{font-size:1.28rem;font-variant-numeric:tabular-nums}\n  .sky{position:relative;isolation:isolate;background:radial-gradient(circle at 80% 18%,#fff2c3 0 18px,#ffd28016 19px 34px,transparent 35px),linear-gradient(160deg,#112641,#27568a 56%,#d58583);overflow:hidden;color:white}\n  .sky:before{content:\"\";position:absolute;inset:0;z-index:-2;background:radial-gradient(circle at 25% 14%,#fff 1px,transparent 1.6px) 0 0/96px 82px,radial-gradient(circle at 62% 31%,#fff8 1px,transparent 1.5px) 0 0/61px 56px}\n  .sky:after{content:\"\";position:absolute;z-index:-1;inset:145px 0 0;background:repeating-linear-gradient(170deg,#559fc735 0 3px,transparent 4px 10px),linear-gradient(#276589,#153a60 52%,#142f4f)}\n  .lamps,.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:8px}\n  .lamps{height:200px;align-items:end;padding:0 4% 14px}\n  .tower{position:relative;display:grid;justify-items:center}\n  .tower:before{content:\"\";width:46px;height:62px;clip-path:polygon(22% 0,78% 0,100% 100%,0 100%);background:linear-gradient(100deg,transparent 55%,#0b233443 55%),repeating-linear-gradient(-20deg,#eee8d6 0 16px,#d26348 16px 32px);border-bottom:5px solid #081e35;box-sizing:border-box}\n  .tower:after{content:\"\";position:absolute;background:#0a2036;border-radius:50%;width:84%;max-width:124px;height:15px;top:54px;z-index:-1}\n  .tower:nth-child(2):before{height:88px}\n  .tower:nth-child(2):after{top:80px}\n  .tower i{position:absolute;bottom:calc(100% - 2px);height:25px;width:36px;background:#233e54;border:4px solid #0c253d;border-radius:4px}\n  .tower i:before{content:\"\";position:absolute;left:-8px;top:-20px;width:44px;height:17px;background:#ea7952;clip-path:polygon(50% 0,100% 100%,0 100%)}\n  .tower.on i{background:#ffe799;box-shadow:0 0 24px 7px #ffcb5969}\n  .on i:after{content:\"\";position:absolute;z-index:-1;inset:-16px -8vw;background:linear-gradient(90deg,transparent,#ffde75b0,transparent);clip-path:polygon(0 0,50% 40%,100% 0,100% 100%,50% 60%,0 100%)}\n  .tower small{margin-top:11px;letter-spacing:.06em;color:#d7e8f8}\n  .on small{color:#ffe794;font-weight:750}\n  .keys{padding:6px clamp(8px,3vw,26px) 21px}\n  .keys button,.win button{background:#ffda86;color:#222836;box-shadow:inset 0 -3px #e3aa4b;min-height:48px;padding:.55rem .35rem;font-weight:750}\n  .keys button:active{transform:translateY(2px)}\n  .win{text-align:center;padding:0 12px 18px}\n  .win strong{font-size:1.2rem;color:#ffda86}\n  .win button{margin:8px auto 0}\n  footer{gap:.7rem}\n  footer button{background:#e7f1fa;color:#204971}\n  footer small{color:#54677c}\n  details{margin:0 clamp(.85rem,3.6vw,1.85rem) 1rem;font-size:.9rem;color:#425c72}\n  summary{cursor:pointer;font-weight:660}\n  .keys button:focus-visible{outline-color:white}\n  @media(max-width:520px){\n    h1{font-size:1.25rem}\n    .count{font-size:.8rem;padding:3px 10px}\n    .count b{font-size:1rem}\n    header{padding-block:.7rem}\n    header p{font-size:.84rem}\n    .keys button{font-size:.77rem}\n    .tower small{font-size:.72rem}\n    .row{gap:5px}\n    button{font-size:.8rem;padding:.55rem .72rem}\n  }\n  summary{min-height:44px;padding-top:8px}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"lamps\":\"101\",\"moves\":0}'>\n  <header>\n    <div class=\"row\" style=\"justify-content:space-between;width:100%\">\n      <h1>Beacon Bay</h1>\n      <span class=\"count\">Moves <b data-bind=\"moves\">0</b></span>\n    </div>\n    <p>Light all three beacons to guide the mail boat home. Each switch flips every light named on it. Can you do it in three moves?</p>\n  </header>\n  <div class=\"sky\" aria-live=\"polite\">\n    <section data-show=\"lamps=000\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=001\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=010\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=011\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=100\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=101\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=110\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=111\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n      </div>\n      <div class=\"win\">\n        <strong>The mail boat is home!</strong>\n        <p>All three beams now point the way.</p>\n        <button data-tb=\"reset\">Play again</button>\n      </div>\n    </section>\n  </div>\n  <footer>\n    <small>Save your position before trying a route.</small>\n    <div class=\"row\">\n      <button data-tb=\"checkpoint\">Set checkpoint</button>\n      <button data-tb=\"restore\">Go back</button>\n    </div>\n  </footer>\n  <details>\n    <summary>Show a hint</summary>\n    <p>From the starting pattern, each outer lamp must change twice. The middle one needs an odd number of changes.</p>\n  </details>\n</main>\n</body>\n</html>"
-    },
-    "zh-CN": {
-     "type": "html",
-     "title": "三灯海湾",
-     "html": "<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>三灯海湾</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;font:16px/1.55 system-ui,sans-serif}\n  h1,h2,p{margin:0}\n  button,textarea,input{font:inherit;color:inherit}\n  button{border:0;background:none;font-size:.88rem;cursor:pointer;border-radius:12px;padding:.65rem .95rem;font-weight:630;min-height:44px;line-height:1.35;transition:filter .14s}\n  button:enabled:hover{filter:brightness(1.09)}\n  button:active{transform:translateY(1px)}\n  button:disabled{opacity:.45;cursor:default}\n  button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #ee9f47;outline-offset:3px}\n  .row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}\n  h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.28;letter-spacing:-.03em}\n  small{font-size:.8rem}\n  body{background:#eaf0f5;color:#102945;padding:clamp(6px,2.4vw,24px)}\n  main{max-width:780px;margin:auto;border-radius:22px;overflow:hidden;background:white;box-shadow:0 12px 28px #30506e13}\n  header,footer{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:1rem clamp(.85rem,3.6vw,1.85rem)}\n  header p{font-size:.95rem;max-width:37rem;color:#475f75;margin-top:6px}\n  .count{display:flex;align-items:center;gap:.55rem;border-radius:30px;background:#e6f2fc;color:#144575;font-size:.9rem;padding:4px 14px}\n  .count b{font-size:1.28rem;font-variant-numeric:tabular-nums}\n  .sky{position:relative;isolation:isolate;background:radial-gradient(circle at 80% 18%,#fff2c3 0 18px,#ffd28016 19px 34px,transparent 35px),linear-gradient(160deg,#112641,#27568a 56%,#d58583);overflow:hidden;color:white}\n  .sky:before{content:\"\";position:absolute;inset:0;z-index:-2;background:radial-gradient(circle at 25% 14%,#fff 1px,transparent 1.6px) 0 0/96px 82px,radial-gradient(circle at 62% 31%,#fff8 1px,transparent 1.5px) 0 0/61px 56px}\n  .sky:after{content:\"\";position:absolute;z-index:-1;inset:145px 0 0;background:repeating-linear-gradient(170deg,#559fc735 0 3px,transparent 4px 10px),linear-gradient(#276589,#153a60 52%,#142f4f)}\n  .lamps,.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:8px}\n  .lamps{height:200px;align-items:end;padding:0 4% 14px}\n  .tower{position:relative;display:grid;justify-items:center}\n  .tower:before{content:\"\";width:46px;height:62px;clip-path:polygon(22% 0,78% 0,100% 100%,0 100%);background:linear-gradient(100deg,transparent 55%,#0b233443 55%),repeating-linear-gradient(-20deg,#eee8d6 0 16px,#d26348 16px 32px);border-bottom:5px solid #081e35;box-sizing:border-box}\n  .tower:after{content:\"\";position:absolute;background:#0a2036;border-radius:50%;width:84%;max-width:124px;height:15px;top:54px;z-index:-1}\n  .tower:nth-child(2):before{height:88px}\n  .tower:nth-child(2):after{top:80px}\n  .tower i{position:absolute;bottom:calc(100% - 2px);height:25px;width:36px;background:#233e54;border:4px solid #0c253d;border-radius:4px}\n  .tower i:before{content:\"\";position:absolute;left:-8px;top:-20px;width:44px;height:17px;background:#ea7952;clip-path:polygon(50% 0,100% 100%,0 100%)}\n  .tower.on i{background:#ffe799;box-shadow:0 0 24px 7px #ffcb5969}\n  .on i:after{content:\"\";position:absolute;z-index:-1;inset:-16px -8vw;background:linear-gradient(90deg,transparent,#ffde75b0,transparent);clip-path:polygon(0 0,50% 40%,100% 0,100% 100%,50% 60%,0 100%)}\n  .tower small{margin-top:11px;letter-spacing:.06em;color:#d7e8f8}\n  .on small{color:#ffe794;font-weight:750}\n  .keys{padding:6px clamp(8px,3vw,26px) 21px}\n  .keys button,.win button{background:#ffda86;color:#222836;box-shadow:inset 0 -3px #e3aa4b;min-height:48px;padding:.55rem .35rem;font-weight:750}\n  .keys button:active{transform:translateY(2px)}\n  .win{text-align:center;padding:0 12px 18px}\n  .win strong{font-size:1.2rem;color:#ffda86}\n  .win button{margin:8px auto 0}\n  footer{gap:.7rem}\n  footer button{background:#e7f1fa;color:#204971}\n  footer small{color:#54677c}\n  details{margin:0 clamp(.85rem,3.6vw,1.85rem) 1rem;font-size:.9rem;color:#425c72}\n  summary{cursor:pointer;font-weight:660}\n  .keys button:focus-visible{outline-color:white}\n  @media(max-width:520px){\n    h1{font-size:1.25rem}\n    .count{font-size:.8rem;padding:3px 10px}\n    .count b{font-size:1rem}\n    header{padding-block:.7rem}\n    header p{font-size:.84rem}\n    .keys button{font-size:.77rem}\n    .tower small{font-size:.72rem}\n    .row{gap:5px}\n    button{font-size:.8rem;padding:.55rem .72rem}\n  }\n  summary{min-height:44px;padding-top:8px}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"lamps\":\"101\",\"moves\":0}'>\n  <header>\n    <div class=\"row\" style=\"justify-content:space-between;width:100%\">\n      <h1>三灯海湾</h1>\n      <span class=\"count\">步数 <b data-bind=\"moves\">0</b></span>\n    </div>\n    <p>点亮三座灯塔，带邮船回家。每个开关会反转标出的灯，亮的熄灭，灭的点亮。能用三步完成吗？</p>\n  </header>\n  <div class=\"sky\" aria-live=\"polite\">\n    <section data-show=\"lamps=000\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=001\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=010\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=011\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=100\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=101\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=110\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=111\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n      </div>\n      <div class=\"win\">\n        <strong>邮船到港了！</strong>\n        <p>三道光连成航线，照亮了回家的路。</p>\n        <button data-tb=\"reset\">再玩一局</button>\n      </div>\n    </section>\n  </div>\n  <footer>\n    <small>试新路线之前，可以先在这里存档。</small>\n    <div class=\"row\">\n      <button data-tb=\"checkpoint\">设为存档点</button>\n      <button data-tb=\"restore\">回到存档点</button>\n    </div>\n  </footer>\n  <details>\n    <summary>看一条提示</summary>\n    <p>从初始状态出发，两边的灯各切换两次就能重新亮起。中间的灯需要切换奇数次。</p>\n  </details>\n</main>\n</body>\n</html>"
-    },
-    "ja": {
-     "type": "html",
-     "title": "灯台の入り江",
-     "html": "<!doctype html>\n<html lang=\"ja\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>灯台の入り江</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;font:16px/1.55 system-ui,sans-serif}\n  h1,h2,p{margin:0}\n  button,textarea,input{font:inherit;color:inherit}\n  button{border:0;background:none;font-size:.88rem;cursor:pointer;border-radius:12px;padding:.65rem .95rem;font-weight:630;min-height:44px;line-height:1.35;transition:filter .14s}\n  button:enabled:hover{filter:brightness(1.09)}\n  button:active{transform:translateY(1px)}\n  button:disabled{opacity:.45;cursor:default}\n  button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #ee9f47;outline-offset:3px}\n  .row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}\n  h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.28;letter-spacing:-.03em}\n  small{font-size:.8rem}\n  body{background:#eaf0f5;color:#102945;padding:clamp(6px,2.4vw,24px)}\n  main{max-width:780px;margin:auto;border-radius:22px;overflow:hidden;background:white;box-shadow:0 12px 28px #30506e13}\n  header,footer{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:1rem clamp(.85rem,3.6vw,1.85rem)}\n  header p{font-size:.95rem;max-width:37rem;color:#475f75;margin-top:6px}\n  .count{display:flex;align-items:center;gap:.55rem;border-radius:30px;background:#e6f2fc;color:#144575;font-size:.9rem;padding:4px 14px}\n  .count b{font-size:1.28rem;font-variant-numeric:tabular-nums}\n  .sky{position:relative;isolation:isolate;background:radial-gradient(circle at 80% 18%,#fff2c3 0 18px,#ffd28016 19px 34px,transparent 35px),linear-gradient(160deg,#112641,#27568a 56%,#d58583);overflow:hidden;color:white}\n  .sky:before{content:\"\";position:absolute;inset:0;z-index:-2;background:radial-gradient(circle at 25% 14%,#fff 1px,transparent 1.6px) 0 0/96px 82px,radial-gradient(circle at 62% 31%,#fff8 1px,transparent 1.5px) 0 0/61px 56px}\n  .sky:after{content:\"\";position:absolute;z-index:-1;inset:145px 0 0;background:repeating-linear-gradient(170deg,#559fc735 0 3px,transparent 4px 10px),linear-gradient(#276589,#153a60 52%,#142f4f)}\n  .lamps,.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:8px}\n  .lamps{height:200px;align-items:end;padding:0 4% 14px}\n  .tower{position:relative;display:grid;justify-items:center}\n  .tower:before{content:\"\";width:46px;height:62px;clip-path:polygon(22% 0,78% 0,100% 100%,0 100%);background:linear-gradient(100deg,transparent 55%,#0b233443 55%),repeating-linear-gradient(-20deg,#eee8d6 0 16px,#d26348 16px 32px);border-bottom:5px solid #081e35;box-sizing:border-box}\n  .tower:after{content:\"\";position:absolute;background:#0a2036;border-radius:50%;width:84%;max-width:124px;height:15px;top:54px;z-index:-1}\n  .tower:nth-child(2):before{height:88px}\n  .tower:nth-child(2):after{top:80px}\n  .tower i{position:absolute;bottom:calc(100% - 2px);height:25px;width:36px;background:#233e54;border:4px solid #0c253d;border-radius:4px}\n  .tower i:before{content:\"\";position:absolute;left:-8px;top:-20px;width:44px;height:17px;background:#ea7952;clip-path:polygon(50% 0,100% 100%,0 100%)}\n  .tower.on i{background:#ffe799;box-shadow:0 0 24px 7px #ffcb5969}\n  .on i:after{content:\"\";position:absolute;z-index:-1;inset:-16px -8vw;background:linear-gradient(90deg,transparent,#ffde75b0,transparent);clip-path:polygon(0 0,50% 40%,100% 0,100% 100%,50% 60%,0 100%)}\n  .tower small{margin-top:11px;letter-spacing:.06em;color:#d7e8f8}\n  .on small{color:#ffe794;font-weight:750}\n  .keys{padding:6px clamp(8px,3vw,26px) 21px}\n  .keys button,.win button{background:#ffda86;color:#222836;box-shadow:inset 0 -3px #e3aa4b;min-height:48px;padding:.55rem .35rem;font-weight:750}\n  .keys button:active{transform:translateY(2px)}\n  .win{text-align:center;padding:0 12px 18px}\n  .win strong{font-size:1.2rem;color:#ffda86}\n  .win button{margin:8px auto 0}\n  footer{gap:.7rem}\n  footer button{background:#e7f1fa;color:#204971}\n  footer small{color:#54677c}\n  details{margin:0 clamp(.85rem,3.6vw,1.85rem) 1rem;font-size:.9rem;color:#425c72}\n  summary{cursor:pointer;font-weight:660}\n  .keys button:focus-visible{outline-color:white}\n  @media(max-width:520px){\n    h1{font-size:1.25rem}\n    .count{font-size:.8rem;padding:3px 10px}\n    .count b{font-size:1rem}\n    header{padding-block:.7rem}\n    header p{font-size:.84rem}\n    .keys button{font-size:.77rem}\n    .tower small{font-size:.72rem}\n    .row{gap:5px}\n    button{font-size:.8rem;padding:.55rem .72rem}\n  }\n  summary{min-height:44px;padding-top:8px}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"lamps\":\"101\",\"moves\":0}'>\n  <header>\n    <div class=\"row\" style=\"justify-content:space-between;width:100%\">\n      <h1>灯台の入り江</h1>\n      <span class=\"count\">手数 <b data-bind=\"moves\">0</b></span>\n    </div>\n    <p>灯台を3つとも点灯して、郵便船を港に導こう。スイッチを押すと、書いてある灯りのオンとオフが入れ替わります。3手でできるかな？</p>\n  </header>\n  <div class=\"sky\" aria-live=\"polite\">\n    <section data-show=\"lamps=000\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=001\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=010\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=011\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=100\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=101\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=110\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=111\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n      </div>\n      <div class=\"win\">\n        <strong>郵便船が港に着いた！</strong>\n        <p>3つの灯りが帰り道を照らしました。</p>\n        <button data-tb=\"reset\">もう一度</button>\n      </div>\n    </section>\n  </div>\n  <footer>\n    <small>新しい作戦を試す前に、今の位置を残せます。</small>\n    <div class=\"row\">\n      <button data-tb=\"checkpoint\">ここで保存</button>\n      <button data-tb=\"restore\">保存地点に戻る</button>\n    </div>\n  </footer>\n  <details>\n    <summary>ヒントを見る</summary>\n    <p>最初の状態から考えよう。両端は2回ずつ切り替えると元どおり。中央は奇数回切り替えると点くよ。</p>\n  </details>\n</main>\n</body>\n</html>"
-    }
-   }
-  }
- ]
+"schema_version":1,
+"id":"app-studio",
+"revision":6,
+"command":"app",
+"title_i18n":{
+"en":"App studio",
+"zh-CN":"应用工坊",
+"ja":"アプリ工房"
+},
+"description_i18n":{
+"en":"Build a personal tool, a speaking coach or an original game. Try a working example, then adapt it for your routine.",
+"zh-CN":"从一个能用的示例开始，做自己的记录工具、口语陪练或互动游戏。",
+"ja":"記録ツール、会話練習、ゲームを実際に試して、自分の目的に合わせて作り変えます。"
+},
+"example_i18n":{
+"en":"Build a week of tiny experiments. Let me set a goal, mark the days and review my notes.",
+"zh-CN":"做一张七天小实验记录表，能修改目标、每天打卡，最后复盘。",
+"ja":"目標を決めて毎日チェックし、メモを見ながら振り返る一週間の実験ノート。"
+},
+"activities":[
+{
+"id":"build",
+"title_i18n":{
+"en":"Custom app",
+"zh-CN":"自由应用",
+"ja":"自由アプリ"
+},
+"output":"html",
+"instruction":"Build the requested tool around one useful repeatable workflow. Provide an original visual layout, labelled inputs, a meaningful computed or visible result, an edit path and a reset. Use the host storage and learning controls that fit the task.",
+"demo_i18n":{
+"en":{
+"type":"html",
+"title":"Seven small steps",
+"html":"<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Seven small steps</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#174b43;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#e3ece4;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  section{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(3px,1vw,7px);margin:14px 0}\n  section label{display:grid;justify-items:center;border:1px solid #c9d9cc;background:white;border-radius:13px;padding:12px 0;cursor:pointer}\n  input{margin:4px 0;height:23px;width:23px;accent-color:#296247}\n  section label:has(:checked){background:#e3f0d3;border-color:#296247}\n  article:has(section input:not(:checked)) strong{display:none}\n  strong{display:block;padding:10px;background:#fff1cd;border-radius:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  [data-show] p[data-bind]{white-space:pre-wrap}\n  button[data-tb=update]{background:#174b43;color:white}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"goal\":\"\",\"note\":\"\",\"review\":false,\"d1\":false,\"d2\":false,\"d3\":false,\"d4\":false,\"d5\":false,\"d6\":false,\"d7\":false}'>\n  <header>\n    <small>01　—　07</small>\n    <h1>Seven small steps</h1>\n  </header>\n  <article>\n    <label>One tiny goal for the week\n      <textarea rows=\"2\" data-bind=\"goal\" placeholder=\"Read aloud for five minutes after breakfast\"></textarea>\n    </label>\n    <p>Check off each day you try. Miss a day? Just come back tomorrow.</p>\n    <section>\n      <label>01<input type=\"checkbox\" data-bind=\"d1\" aria-label=\"Day 1\"></label>\n      <label>02<input type=\"checkbox\" data-bind=\"d2\" aria-label=\"Day 2\"></label>\n      <label>03<input type=\"checkbox\" data-bind=\"d3\" aria-label=\"Day 3\"></label>\n      <label>04<input type=\"checkbox\" data-bind=\"d4\" aria-label=\"Day 4\"></label>\n      <label>05<input type=\"checkbox\" data-bind=\"d5\" aria-label=\"Day 5\"></label>\n      <label>06<input type=\"checkbox\" data-bind=\"d6\" aria-label=\"Day 6\"></label>\n      <label>07<input type=\"checkbox\" data-bind=\"d7\" aria-label=\"Day 7\"></label>\n    </section>\n    <strong>Seven days! What will you keep doing?</strong>\n    <label>What helped? What got in the way?\n      <textarea rows=\"3\" data-bind=\"note\"></textarea>\n    </label>\n    <button data-tb=\"update\" data-set='{\"review\":true}'>Review the week</button>\n    <div data-show=\"review\" aria-live=\"polite\">\n      <h2 data-bind=\"goal\"></h2>\n      <p data-bind=\"note\"></p>\n      <p>Try one small change next week. Keep a draft before changing your plan.</p>\n      <button data-tb=\"update\" data-set='{\"review\":false}'>Close review</button>\n    </div>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">Keep a draft</button>\n    <button data-tb=\"restore\">Restore draft</button>\n    <button data-tb=\"reset\">Start over</button>\n  </footer>\n</main>\n</body>\n</html>"
+},
+"zh-CN":{
+"type":"html",
+"title":"七日小实验",
+"html":"<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>七日小实验</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#174b43;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#e3ece4;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  section{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(3px,1vw,7px);margin:14px 0}\n  section label{display:grid;justify-items:center;border:1px solid #c9d9cc;background:white;border-radius:13px;padding:12px 0;cursor:pointer}\n  input{margin:4px 0;height:23px;width:23px;accent-color:#296247}\n  section label:has(:checked){background:#e3f0d3;border-color:#296247}\n  article:has(section input:not(:checked)) strong{display:none}\n  strong{display:block;padding:10px;background:#fff1cd;border-radius:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  [data-show] p[data-bind]{white-space:pre-wrap}\n  button[data-tb=update]{background:#174b43;color:white}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"goal\":\"\",\"note\":\"\",\"review\":false,\"d1\":false,\"d2\":false,\"d3\":false,\"d4\":false,\"d5\":false,\"d6\":false,\"d7\":false}'>\n  <header>\n    <small>01　—　07</small>\n    <h1>七日小实验</h1>\n  </header>\n  <article>\n    <label>这周，只做一件小事\n      <textarea rows=\"2\" data-bind=\"goal\" placeholder=\"比如，早餐后大声朗读五分钟\"></textarea>\n    </label>\n    <p>完成一天就勾一天。偶尔漏一天，明天继续就好。</p>\n    <section>\n      <label>01<input type=\"checkbox\" data-bind=\"d1\" aria-label=\"第 1 天\"></label>\n      <label>02<input type=\"checkbox\" data-bind=\"d2\" aria-label=\"第 2 天\"></label>\n      <label>03<input type=\"checkbox\" data-bind=\"d3\" aria-label=\"第 3 天\"></label>\n      <label>04<input type=\"checkbox\" data-bind=\"d4\" aria-label=\"第 4 天\"></label>\n      <label>05<input type=\"checkbox\" data-bind=\"d5\" aria-label=\"第 5 天\"></label>\n      <label>06<input type=\"checkbox\" data-bind=\"d6\" aria-label=\"第 6 天\"></label>\n      <label>07<input type=\"checkbox\" data-bind=\"d7\" aria-label=\"第 7 天\"></label>\n    </section>\n    <strong>满七天啦！哪件事值得继续？</strong>\n    <label>什么帮到了你？哪里有些难？\n      <textarea rows=\"3\" data-bind=\"note\"></textarea>\n    </label>\n    <button data-tb=\"update\" data-set='{\"review\":true}'>回顾这一周</button>\n    <div data-show=\"review\" aria-live=\"polite\">\n      <h2 data-bind=\"goal\"></h2>\n      <p data-bind=\"note\"></p>\n      <p>先留份草稿。下周试着只改一处，看看会有什么变化。</p>\n      <button data-tb=\"update\" data-set='{\"review\":false}'>收起回顾</button>\n    </div>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">留份草稿</button>\n    <button data-tb=\"restore\">恢复草稿</button>\n    <button data-tb=\"reset\">重新开始</button>\n  </footer>\n</main>\n</body>\n</html>"
+},
+"ja":{
+"type":"html",
+"title":"７日間の小さな実験",
+"html":"<!doctype html>\n<html lang=\"ja\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>７日間の小さな実験</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#174b43;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#e3ece4;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  section{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(3px,1vw,7px);margin:14px 0}\n  section label{display:grid;justify-items:center;border:1px solid #c9d9cc;background:white;border-radius:13px;padding:12px 0;cursor:pointer}\n  input{margin:4px 0;height:23px;width:23px;accent-color:#296247}\n  section label:has(:checked){background:#e3f0d3;border-color:#296247}\n  article:has(section input:not(:checked)) strong{display:none}\n  strong{display:block;padding:10px;background:#fff1cd;border-radius:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  [data-show] p[data-bind]{white-space:pre-wrap}\n  button[data-tb=update]{background:#174b43;color:white}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"goal\":\"\",\"note\":\"\",\"review\":false,\"d1\":false,\"d2\":false,\"d3\":false,\"d4\":false,\"d5\":false,\"d6\":false,\"d7\":false}'>\n  <header>\n    <small>01　—　07</small>\n    <h1>７日間の小さな実験</h1>\n  </header>\n  <article>\n    <label>今週の小さな目標\n      <textarea rows=\"2\" data-bind=\"goal\" placeholder=\"朝食のあとで５分間音読する\"></textarea>\n    </label>\n    <p>取り組んだ日にチェック。一日休んでも、また明日。</p>\n    <section>\n      <label>01<input type=\"checkbox\" data-bind=\"d1\" aria-label=\"1日目\"></label>\n      <label>02<input type=\"checkbox\" data-bind=\"d2\" aria-label=\"2日目\"></label>\n      <label>03<input type=\"checkbox\" data-bind=\"d3\" aria-label=\"3日目\"></label>\n      <label>04<input type=\"checkbox\" data-bind=\"d4\" aria-label=\"4日目\"></label>\n      <label>05<input type=\"checkbox\" data-bind=\"d5\" aria-label=\"5日目\"></label>\n      <label>06<input type=\"checkbox\" data-bind=\"d6\" aria-label=\"6日目\"></label>\n      <label>07<input type=\"checkbox\" data-bind=\"d7\" aria-label=\"7日目\"></label>\n    </section>\n    <strong>７日間達成！続けたいことは？</strong>\n    <label>役立ったこと、難しかったこと\n      <textarea rows=\"3\" data-bind=\"note\"></textarea>\n    </label>\n    <button data-tb=\"update\" data-set='{\"review\":true}'>一週間を振り返る</button>\n    <div data-show=\"review\" aria-live=\"polite\">\n      <h2 data-bind=\"goal\"></h2>\n      <p data-bind=\"note\"></p>\n      <p>下書きを残して、来週は一つだけやり方を変えてみましょう。</p>\n      <button data-tb=\"update\" data-set='{\"review\":false}'>閉じる</button>\n    </div>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">下書きを残す</button>\n    <button data-tb=\"restore\">下書きに戻す</button>\n    <button data-tb=\"reset\">やり直す</button>\n  </footer>\n</main>\n</body>\n</html>"
+}
+}
+},
+{
+"id":"cafe",
+"title_i18n":{
+"en":"Conversation lab",
+"zh-CN":"情景陪练",
+"ja":"会話練習"
+},
+"output":"html",
+"instruction":"Build a dialogue rehearsal app for the requested setting. Offer three linked turns with pronunciation, plausible responses, specific feedback, reply typing and a final transfer task. Bind notes and choices so the session can resume. Let the learner edit and practise a sample response without a model. If useful, offer optional polishing or illustration with explicit confirmation and separate draft and result fields.",
+"demo_i18n":{
+"en":{
+"type":"html",
+"title":"Café conversations",
+"html":"<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Café conversations</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#78432f;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#f2e7d9;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  p[lang]{font:26px/1.33 Georgia,serif;margin-top:12px}\n  article{min-height:250px}\n  article button[data-tb=update]{background:#78432f;color:white}\n  section{padding-top:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  summary{cursor:pointer;font-weight:600;padding:10px 0}\n  section button{display:block;width:100%;text-align:left}\n  details p[lang]{font-size:20px}\n  article>button:last-child{margin-top:12px}\n  .slip{margin-top:16px;padding:18px;background:radial-gradient(circle at 6px 0,#fcfaf5 3px,transparent 4px) top/12px 8px repeat-x,#fff;box-shadow:0 3px 14px #74451f19;border-bottom:3px double #cba98a}\n  .slip h2{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed #cba98a;padding-bottom:10px;margin:0 0 8px;font:700 21px Georgia,serif}\n  .slip small{font:13px monospace;color:#875032}\n  .slip p{font-size:14px;color:#57554b}\n  .slip button{padding-inline:10px;font-size:15px}\n  .slip label{display:block;margin-top:10px;font-weight:600}\n  .slip textarea{font:18px/1.4 Georgia,serif;background:#fffcf5}\n  .slip img{max-width:100%;max-height:250px;border-radius:10px}\n  .slip img:not([src]){display:none}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"turn\":1,\"order\":\"\",\"reply\":\"Could I have an iced tea to go, please?\",\"art\":\"\"}'>\n  <header>\n    <small>CAFÉ　/　A1</small>\n    <h1>Café conversations</h1>\n  </header>\n  <article data-show=\"turn=1\">\n    <b>01 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">What can I get you?</p>\n    <button data-tb=\"speak\" data-text=\"What can I get you?\">Listen</button>\n    <section data-tb=\"quiz\" data-bind=\"q1\">\n      <p>Ask for a hot chocolate.</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"Could I have…? is a polite request.\">Could I have a hot chocolate, please?</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"You are placing a new order. “Where” asks about a drink you already ordered.\">Where is my hot chocolate?</button>\n    </section>\n    <details>\n      <summary>Practise the reply</summary>\n      <p data-tb=\"passage\" lang=\"en\">Could I have a hot chocolate, please?</p>\n      <button data-tb=\"speak\" data-text=\"Could I have a hot chocolate, please?\">Listen</button>\n      <button data-tb=\"type\" data-text=\"Could I have a hot chocolate, please?\">Type it</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":2}'>Next</button>\n  </article>\n  <article data-show=\"turn=2\">\n    <b>02 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">For here or to go?</p>\n    <button data-tb=\"speak\" data-text=\"For here or to go?\">Listen</button>\n    <section data-tb=\"quiz\" data-bind=\"q2\">\n      <p>You want to stay.</p>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"To go means you are taking it away.\">To go, please.</button>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"For here means you are staying.\">For here, please.</button>\n    </section>\n    <details>\n      <summary>Practise the reply</summary>\n      <p data-tb=\"passage\" lang=\"en\">For here, please.</p>\n      <button data-tb=\"speak\" data-text=\"For here, please.\">Listen</button>\n      <button data-tb=\"type\" data-text=\"For here, please.\">Type it</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":3}'>Next</button>\n  </article>\n  <article data-show=\"turn=3\">\n    <b>03 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">Would you like a cookie, too?</p>\n    <button data-tb=\"speak\" data-text=\"Would you like a cookie, too?\">Listen</button>\n    <section data-tb=\"quiz\" data-bind=\"q3\">\n      <p>Decline politely.</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"You thanked the server and finished your order.\">No, thank you. That's all.</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"That accepts the offer.\">Yes, please.</button>\n    </section>\n    <details>\n      <summary>Practise the reply</summary>\n      <p data-tb=\"passage\" lang=\"en\">No, thank you. That's all.</p>\n      <button data-tb=\"speak\" data-text=\"No, thank you. That's all.\">Listen</button>\n      <button data-tb=\"type\" data-text=\"No, thank you. That's all.\">Type it</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":4}'>Next</button>\n  </article>\n  <article data-show=\"turn=4\">\n    <label>Write your order. Say if it’s for here or to go.\n      <textarea data-bind=\"order\" rows=\"2\" placeholder=\"A cup of tea for here, please.\"></textarea>\n    </label>\n    <div class=\"slip\">\n      <h2>Order slip<small>№ 004</small></h2>\n      <p>Edit the sample to practise offline. AI is optional. You choose what to send and which results to keep.</p>\n      <button data-tb=\"ask\" data-from=\"order\" data-text=\"Turn the draft below into one short, natural, polite café order in English. Keep the meaning, drink, size, quantity and any stated choice of for here or to go. Add no details. Return only the English order, without quotes or explanations.\" data-result=\"reply\">Polish my draft</button>\n      <label>Your English order\n        <textarea data-bind=\"reply\" lang=\"en\" rows=\"2\">Could I have an iced tea to go, please?</textarea>\n      </label>\n      <button data-tb=\"speak\" data-from=\"reply\">Listen</button>\n      <button data-tb=\"type\" data-from=\"reply\">Type it</button>\n      <button data-tb=\"image\" data-from=\"reply\" data-text=\"Paint the drink in the order below as a small watercolor on ivory paper. Keep the requested details and a simple background. No text, numbers, logos, menus or people.\" data-result=\"art\">Illustrate</button>\n      <img data-bind=\"art\" alt=\"Illustration of the drink you ordered\">\n    </div>\n    <button data-tb=\"update\" data-set='{\"turn\":1}'>Review answers</button>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">Keep a draft</button>\n    <button data-tb=\"restore\">Restore draft</button>\n    <button data-tb=\"reset\">Start over</button>\n  </footer>\n</main>\n</body>\n</html>"
+},
+"zh-CN":{
+"type":"html",
+"title":"街角咖啡馆",
+"html":"<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>街角咖啡馆</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#78432f;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#f2e7d9;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  p[lang]{font:26px/1.33 Georgia,serif;margin-top:12px}\n  article{min-height:250px}\n  article button[data-tb=update]{background:#78432f;color:white}\n  section{padding-top:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  summary{cursor:pointer;font-weight:600;padding:10px 0}\n  section button{display:block;width:100%;text-align:left}\n  details p[lang]{font-size:20px}\n  article>button:last-child{margin-top:12px}\n  .slip{margin-top:16px;padding:18px;background:radial-gradient(circle at 6px 0,#fcfaf5 3px,transparent 4px) top/12px 8px repeat-x,#fff;box-shadow:0 3px 14px #74451f19;border-bottom:3px double #cba98a}\n  .slip h2{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed #cba98a;padding-bottom:10px;margin:0 0 8px;font:700 21px Georgia,serif}\n  .slip small{font:13px monospace;color:#875032}\n  .slip p{font-size:14px;color:#57554b}\n  .slip button{padding-inline:10px;font-size:15px}\n  .slip label{display:block;margin-top:10px;font-weight:600}\n  .slip textarea{font:18px/1.4 Georgia,serif;background:#fffcf5}\n  .slip img{max-width:100%;max-height:250px;border-radius:10px}\n  .slip img:not([src]){display:none}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"turn\":1,\"order\":\"\",\"reply\":\"Could I have an iced tea to go, please?\",\"art\":\"\"}'>\n  <header>\n    <small>CAFÉ　/　A1</small>\n    <h1>街角咖啡馆</h1>\n  </header>\n  <article data-show=\"turn=1\">\n    <b>01 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">What can I get you?</p>\n    <button data-tb=\"speak\" data-text=\"What can I get you?\">听一听</button>\n    <section data-tb=\"quiz\" data-bind=\"q1\">\n      <p>想点一杯热巧克力。</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"Could I have…? 是礼貌的点单方式。\">Could I have a hot chocolate, please?</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"你刚开始点单，这句话在问已经点好的饮料在哪。\">Where is my hot chocolate?</button>\n    </section>\n    <details>\n      <summary>练习回答</summary>\n      <p data-tb=\"passage\" lang=\"en\">Could I have a hot chocolate, please?</p>\n      <button data-tb=\"speak\" data-text=\"Could I have a hot chocolate, please?\">听一听</button>\n      <button data-tb=\"type\" data-text=\"Could I have a hot chocolate, please?\">跟打</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":2}'>下一步</button>\n  </article>\n  <article data-show=\"turn=2\">\n    <b>02 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">For here or to go?</p>\n    <button data-tb=\"speak\" data-text=\"For here or to go?\">听一听</button>\n    <section data-tb=\"quiz\" data-bind=\"q2\">\n      <p>想留在店里喝。</p>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"To go 是打包带走。\">To go, please.</button>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"For here 表示在店里享用。\">For here, please.</button>\n    </section>\n    <details>\n      <summary>练习回答</summary>\n      <p data-tb=\"passage\" lang=\"en\">For here, please.</p>\n      <button data-tb=\"speak\" data-text=\"For here, please.\">听一听</button>\n      <button data-tb=\"type\" data-text=\"For here, please.\">跟打</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":3}'>下一步</button>\n  </article>\n  <article data-show=\"turn=3\">\n    <b>03 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">Would you like a cookie, too?</p>\n    <button data-tb=\"speak\" data-text=\"Would you like a cookie, too?\">听一听</button>\n    <section data-tb=\"quiz\" data-bind=\"q3\">\n      <p>礼貌地谢绝饼干。</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"既表达了感谢，又说明点好了。\">No, thank you. That's all.</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"这句话表示你想要饼干。\">Yes, please.</button>\n    </section>\n    <details>\n      <summary>练习回答</summary>\n      <p data-tb=\"passage\" lang=\"en\">No, thank you. That's all.</p>\n      <button data-tb=\"speak\" data-text=\"No, thank you. That's all.\">听一听</button>\n      <button data-tb=\"type\" data-text=\"No, thank you. That's all.\">跟打</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":4}'>下一步</button>\n  </article>\n  <article data-show=\"turn=4\">\n    <label>换一种饮料，写下你想怎么点，记得说堂食还是外带。\n      <textarea data-bind=\"order\" rows=\"2\" placeholder=\"比如，一杯热茶，在店里喝。\"></textarea>\n    </label>\n    <div class=\"slip\">\n      <h2>点单小票<small>№ 004</small></h2>\n      <p>直接改写例句就能练习。AI 功能可选，发送前和采用结果前都会请你确认。</p>\n      <button data-tb=\"ask\" data-from=\"order\" data-text=\"把下方草稿改写成一句自然、简短、礼貌的英文点单请求。保留原意和已写明的饮品、杯型、数量及堂食或外带选择，不补充细节。只输出英文点单句，不加引号或解释。\" data-result=\"reply\">润色我的草稿</button>\n      <label>我的英文点单句\n        <textarea data-bind=\"reply\" lang=\"en\" rows=\"2\">Could I have an iced tea to go, please?</textarea>\n      </label>\n      <button data-tb=\"speak\" data-from=\"reply\">听一听</button>\n      <button data-tb=\"type\" data-from=\"reply\">跟打</button>\n      <button data-tb=\"image\" data-from=\"reply\" data-text=\"按照下方点单内容，在米白色纸面上画一幅简洁的饮品水彩小插画，保留饮品特点，背景留白。不要文字、数字、商标、菜单或人物。\" data-result=\"art\">画杯饮品</button>\n      <img data-bind=\"art\" alt=\"根据点单句绘制的饮品插画\">\n    </div>\n    <button data-tb=\"update\" data-set='{\"turn\":1}'>回看回答</button>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">留份草稿</button>\n    <button data-tb=\"restore\">恢复草稿</button>\n    <button data-tb=\"reset\">重新开始</button>\n  </footer>\n</main>\n</body>\n</html>"
+},
+"ja":{
+"type":"html",
+"title":"街角のカフェ",
+"html":"<!doctype html>\n<html lang=\"ja\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>街角のカフェ</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}\n  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}\n  header{border-radius:22px;padding:24px;background:#78432f;color:#fff}\n  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}\n  small{letter-spacing:2px;color:#f7db96}\n  article{padding:18px 0}\n  p{margin:6px 0 12px}\n  button,label,textarea{font:inherit}\n  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}\n  button{min-height:44px;padding:9px 14px;max-width:100%;background:#f2e7d9;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}\n  button:disabled{opacity:.45}\n  button:hover{background:#f5dfac}\n  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}\n  p[lang]{font:26px/1.33 Georgia,serif;margin-top:12px}\n  article{min-height:250px}\n  article button[data-tb=update]{background:#78432f;color:white}\n  section{padding-top:12px}\n  :focus-visible{outline:3px solid #176688;outline-offset:2px}\n  footer button:last-child{background:transparent;text-decoration:underline}\n  summary{cursor:pointer;font-weight:600;padding:10px 0}\n  section button{display:block;width:100%;text-align:left}\n  details p[lang]{font-size:20px}\n  article>button:last-child{margin-top:12px}\n  .slip{margin-top:16px;padding:18px;background:radial-gradient(circle at 6px 0,#fcfaf5 3px,transparent 4px) top/12px 8px repeat-x,#fff;box-shadow:0 3px 14px #74451f19;border-bottom:3px double #cba98a}\n  .slip h2{display:flex;align-items:center;justify-content:space-between;border-bottom:1px dashed #cba98a;padding-bottom:10px;margin:0 0 8px;font:700 21px Georgia,serif}\n  .slip small{font:13px monospace;color:#875032}\n  .slip p{font-size:14px;color:#57554b}\n  .slip button{padding-inline:10px;font-size:15px}\n  .slip label{display:block;margin-top:10px;font-weight:600}\n  .slip textarea{font:18px/1.4 Georgia,serif;background:#fffcf5}\n  .slip img{max-width:100%;max-height:250px;border-radius:10px}\n  .slip img:not([src]){display:none}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"turn\":1,\"order\":\"\",\"reply\":\"Could I have an iced tea to go, please?\",\"art\":\"\"}'>\n  <header>\n    <small>CAFÉ　/　A1</small>\n    <h1>街角のカフェ</h1>\n  </header>\n  <article data-show=\"turn=1\">\n    <b>01 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">What can I get you?</p>\n    <button data-tb=\"speak\" data-text=\"What can I get you?\">聞く</button>\n    <section data-tb=\"quiz\" data-bind=\"q1\">\n      <p>ホットチョコレートを頼もう。</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"Could I have…? は丁寧な注文です。\">Could I have a hot chocolate, please?</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"注文した品の場所を聞く表現です。\">Where is my hot chocolate?</button>\n    </section>\n    <details>\n      <summary>答えを練習</summary>\n      <p data-tb=\"passage\" lang=\"en\">Could I have a hot chocolate, please?</p>\n      <button data-tb=\"speak\" data-text=\"Could I have a hot chocolate, please?\">聞く</button>\n      <button data-tb=\"type\" data-text=\"Could I have a hot chocolate, please?\">タイピング</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":2}'>次へ</button>\n  </article>\n  <article data-show=\"turn=2\">\n    <b>02 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">For here or to go?</p>\n    <button data-tb=\"speak\" data-text=\"For here or to go?\">聞く</button>\n    <section data-tb=\"quiz\" data-bind=\"q2\">\n      <p>店内で飲みたいです。</p>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"To go は持ち帰りのことです。\">To go, please.</button>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"For here は「店内で」という意味です。\">For here, please.</button>\n    </section>\n    <details>\n      <summary>答えを練習</summary>\n      <p data-tb=\"passage\" lang=\"en\">For here, please.</p>\n      <button data-tb=\"speak\" data-text=\"For here, please.\">聞く</button>\n      <button data-tb=\"type\" data-text=\"For here, please.\">タイピング</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":3}'>次へ</button>\n  </article>\n  <article data-show=\"turn=3\">\n    <b>03 / 03</b>\n    <p lang=\"en\" data-tb=\"passage\">Would you like a cookie, too?</p>\n    <button data-tb=\"speak\" data-text=\"Would you like a cookie, too?\">聞く</button>\n    <section data-tb=\"quiz\" data-bind=\"q3\">\n      <p>丁寧に断りましょう。</p>\n      <button lang=\"en\" data-tb=\"right\" data-text=\"お礼を言い、注文を終えました。\">No, thank you. That's all.</button>\n      <button lang=\"en\" data-tb=\"wrong\" data-text=\"Yes, please. はクッキーをお願いする返事です。\">Yes, please.</button>\n    </section>\n    <details>\n      <summary>答えを練習</summary>\n      <p data-tb=\"passage\" lang=\"en\">No, thank you. That's all.</p>\n      <button data-tb=\"speak\" data-text=\"No, thank you. That's all.\">聞く</button>\n      <button data-tb=\"type\" data-text=\"No, thank you. That's all.\">タイピング</button>\n    </details>\n    <button data-tb=\"update\" data-set='{\"turn\":4}'>次へ</button>\n  </article>\n  <article data-show=\"turn=4\">\n    <label>別の飲み物を選び、店内か持ち帰りかも書いてみよう。\n      <textarea data-bind=\"order\" rows=\"2\" placeholder=\"例：温かい紅茶を一杯、店内で。\"></textarea>\n    </label>\n    <div class=\"slip\">\n      <h2>注文伝票<small>№ 004</small></h2>\n      <p>例文を書き換えるだけでも練習できます。AI の利用は任意です。送信前と結果を使う前に確認できます。</p>\n      <button data-tb=\"ask\" data-from=\"order\" data-text=\"下の下書きを、カフェで使える自然で丁寧な英語の注文文にしてください。飲み物、サイズ、数量、店内か持ち帰りかなど、書かれた内容だけを反映し、意味を変えないでください。短い英文を一文だけ返し、引用符や解説は付けないでください。\" data-result=\"reply\">注文を英語で整える</button>\n      <label>英語の注文文\n        <textarea data-bind=\"reply\" lang=\"en\" rows=\"2\">Could I have an iced tea to go, please?</textarea>\n      </label>\n      <button data-tb=\"speak\" data-from=\"reply\">聞く</button>\n      <button data-tb=\"type\" data-from=\"reply\">タイピング</button>\n      <button data-tb=\"image\" data-from=\"reply\" data-text=\"下の注文に合う飲み物を、アイボリーの紙に小さな水彩画として描いてください。特徴を生かし、背景はシンプルに。文字、数字、ロゴ、メニュー、人物は描かないでください。\" data-result=\"art\">飲み物を描く</button>\n      <img data-bind=\"art\" alt=\"注文した飲み物のイラスト\">\n    </div>\n    <button data-tb=\"update\" data-set='{\"turn\":1}'>答えを確認</button>\n  </article>\n  <footer>\n    <button data-tb=\"checkpoint\">下書きを残す</button>\n    <button data-tb=\"restore\">下書きに戻す</button>\n    <button data-tb=\"reset\">やり直す</button>\n  </footer>\n</main>\n</body>\n</html>"
+}
+}
+},
+{
+"id":"free",
+"output":"game",
+"title_i18n":{
+"en":"Custom game",
+"zh-CN":"自由游戏",
+"ja":"自由ゲーム"
+},
+"instruction":"Make a complete playable game about the requested subject. Choose grid for movement and collecting, quest for story choices, quiz for reasoning or match for associations. Use defend, spell or listen when the learner asks for vocabulary practice. Honor an explicit supported mode. If another mechanic is requested, preserve the goal in the closest supported mode and explain the objective in the game. Return one data-only game in the player's language. Test that it can be won.",
+"demo_i18n":{
+"en":{
+"type":"game",
+"title":"Star run · Back to base",
+"mode":"grid",
+"theme":"space",
+"goal":"Fly your little rocket one square at a time. Collect all four stars, then dock at the space station. Can you find a route in 25 moves?",
+"board":[
+"..*#..G",
+".#...#.",
+".#.##.*",
+"S..#...",
+"##...#.",
+"*..#.#.",
+".#..*.."
+]
+},
+"zh-CN":{
+"type":"game",
+"title":"太空寻宝 · 小火箭返航",
+"mode":"grid",
+"theme":"space",
+"goal":"驾驶小火箭上下左右移动，每次一格。集齐四颗星星，再回到空间站。你能在 25 步内完成吗？",
+"board":[
+"..*#..G",
+".#...#.",
+".#.##.*",
+"S..#...",
+"##...#.",
+"*..#.#.",
+".#..*.."
+]
+},
+"ja":{
+"type":"game",
+"title":"星集めの旅・宇宙ステーションへ",
+"mode":"grid",
+"theme":"space",
+"goal":"小さなロケットを上下左右に1マスずつ動かそう。星を4つ集めてから宇宙ステーションに戻ろう。25手で帰れるかな？",
+"board":[
+"..*#..G",
+".#...#.",
+".#.##.*",
+"S..#...",
+"##...#.",
+"*..#.#.",
+".#..*.."
+]
+}
+}
+},
+{
+"id":"quest",
+"output":"game",
+"title_i18n":{
+"en":"Story adventure",
+"zh-CN":"剧情冒险",
+"ja":"物語アドベンチャー"
+},
+"instruction":"Use mode \"quest\". Build an original short adventure with a clear goal, an early choice that changes what the player learns and a decision that uses that evidence. Show the needed clue before each puzzle. Write distinct button labels, a satisfying win and a retry ending that helps the player reason differently. Keep all branches playable from the first scene. Use the player's preferred language.",
+"demo_i18n":{
+"en":{
+"type":"game",
+"title":"The moon whale’s signal",
+"mode":"quest",
+"theme":"ocean",
+"goal":"Help a lost moon whale find its family. Count the right spots, then work out which lights to follow.",
+"scenes":[
+{
+"id":"start",
+"text":"A baby moon whale circles the pier alone. An old shell lantern bears a message. “To call the family, flash once for each silver spot on the tail.” Where will you watch from?",
+"choices":[
+{
+"label":"Climb the lookout tower",
+"to":"tower"
+},
+{
+"label":"Take the glass-bottom boat",
+"to":"boat"
+}
+]
+},
+{
+"id":"tower",
+"text":"The calf leaps. You see one silver spot on the left half of its tail and two on the right. A fourth shines on its back. How many flashes for the tail?",
+"choices":[
+{
+"label":"Two flashes",
+"to":"count-again"
+},
+{
+"label":"Three flashes",
+"to":"reply"
+},
+{
+"label":"Four flashes",
+"to":"count-again"
+}
+]
+},
+{
+"id":"boat",
+"text":"Through the glass you count four spots on the tail. As the calf rolls, one shines gold. The rest are silver. How many flashes for the silver spots?",
+"choices":[
+{
+"label":"Four flashes",
+"to":"count-again"
+},
+{
+"label":"One flash",
+"to":"count-again"
+},
+{
+"label":"Three flashes",
+"to":"reply"
+}
+]
+},
+{
+"id":"reply",
+"text":"The shell flashes blue, gold, gold. Two groups of whales answer. New words appear on the shell. “Family sends your colors back in reverse order.” Which lights will you follow?",
+"choices":[
+{
+"label":"East · blue, gold, gold",
+"to":"wrong-way"
+},
+{
+"label":"West · gold, gold, blue",
+"to":"home"
+}
+]
+},
+{
+"id":"count-again",
+"text":"The lantern gives a faint blink and goes dark. Check both clues next time. A spot must be silver and on the tail.",
+"ending":"retry"
+},
+{
+"id":"wrong-way",
+"text":"The eastern whales repeat your signal in the same order. The calf stays beside you. Read the three colors from last to first and try again.",
+"ending":"retry"
+},
+{
+"id":"home",
+"text":"Two golden lights and a blue one ripple across the water. A great moon whale rolls beside the calf. Their spotted tails rise together, then slip beneath the waves.",
+"ending":"win"
+}
+]
+},
+"zh-CN":{
+"type":"game",
+"title":"月鲸的回信",
+"mode":"quest",
+"theme":"ocean",
+"goal":"帮迷路的小月鲸找到家人。先数对斑点，再从两组回应中找出家人的信号。",
+"scenes":[
+{
+"id":"start",
+"text":"小月鲸独自在码头边打转。你读了读岸边贝壳灯上的刻字，“想呼唤它的家人，就数一数尾巴上的银斑。有几颗，灯就闪几下。”你想从哪儿观察？",
+"choices":[
+{
+"label":"登上瞭望塔",
+"to":"tower"
+},
+{
+"label":"坐上玻璃底小船",
+"to":"boat"
+}
+]
+},
+{
+"id":"tower",
+"text":"小月鲸跃出水面。尾巴左半边有一颗银斑，右半边有两颗，背上还亮着一颗。按尾巴上的银斑数，灯要闪几下？",
+"choices":[
+{
+"label":"闪两下",
+"to":"count-again"
+},
+{
+"label":"闪三下",
+"to":"reply"
+},
+{
+"label":"闪四下",
+"to":"count-again"
+}
+]
+},
+{
+"id":"boat",
+"text":"隔着玻璃，你数到尾巴上有四颗斑点。小月鲸一翻身，你看清了，其中一颗是金色的，剩下的才是银色的。按银斑数，灯要闪几下？",
+"choices":[
+{
+"label":"闪四下",
+"to":"count-again"
+},
+{
+"label":"闪一下",
+"to":"count-again"
+},
+{
+"label":"闪三下",
+"to":"reply"
+}
+]
+},
+{
+"id":"reply",
+"text":"贝壳灯依次闪出蓝、金、金三道光。两群月鲸都回应了。灯上浮现的文字提醒你，家人会把颜色的顺序倒过来。该往哪边游？",
+"choices":[
+{
+"label":"东边 · 蓝、金、金",
+"to":"wrong-way"
+},
+{
+"label":"西边 · 金、金、蓝",
+"to":"home"
+}
+]
+},
+{
+"id":"count-again",
+"text":"贝壳灯微微一亮，又熄灭了。再试一次。要同时满足两个条件，斑点长在尾巴上，而且是银色的。",
+"ending":"retry"
+},
+{
+"id":"wrong-way",
+"text":"东边的鲸群原样重复了信号，小月鲸却留在你身边。把三道光的颜色从后往前读一遍，再试试。",
+"ending":"retry"
+},
+{
+"id":"home",
+"text":"两道金光之后，蓝光在海面荡开。一头大月鲸翻身游到小月鲸身旁。两条缀着银斑的尾巴一同扬起，又悄悄没入海里。",
+"ending":"win"
+}
+]
+},
+"ja":{
+"type":"game",
+"title":"月クジラの返事",
+"mode":"quest",
+"theme":"ocean",
+"goal":"迷子の月クジラを家族のもとへ帰そう。模様を数えて合図を送り、二つの返事から家族の合図を見つけよう。",
+"scenes":[
+{
+"id":"start",
+"text":"月クジラの子が一頭で桟橋のそばを泳いでいる。古い貝のランプには「家族を呼ぶには、尾びれの銀色の点と同じ数だけ光らせよ」と刻まれていた。どこから観察する？",
+"choices":[
+{
+"label":"見張り台に登る",
+"to":"tower"
+},
+{
+"label":"底がガラスの船に乗る",
+"to":"boat"
+}
+]
+},
+{
+"id":"tower",
+"text":"子クジラが跳ねた。尾びれの左側に銀色の点が一つ、右側に二つ。背中にも一つ光っている。尾びれの分だけ光らせるなら何回？",
+"choices":[
+{
+"label":"2回",
+"to":"count-again"
+},
+{
+"label":"3回",
+"to":"reply"
+},
+{
+"label":"4回",
+"to":"count-again"
+}
+]
+},
+{
+"id":"boat",
+"text":"船底のガラス越しに、尾びれの点が四つ見えた。子クジラが身をひるがえすと、一つは金色で、残りは銀色だとわかった。銀色の点に合わせるなら何回光らせる？",
+"choices":[
+{
+"label":"4回",
+"to":"count-again"
+},
+{
+"label":"1回",
+"to":"count-again"
+},
+{
+"label":"3回",
+"to":"reply"
+}
+]
+},
+{
+"id":"reply",
+"text":"ランプが青、金、金の順に光ると、二つの群れから返事が来た。貝に文字が浮かぶ。「家族は色の順番を逆にして返す」どちらへ向かう？",
+"choices":[
+{
+"label":"東へ・青、金、金",
+"to":"wrong-way"
+},
+{
+"label":"西へ・金、金、青",
+"to":"home"
+}
+]
+},
+{
+"id":"count-again",
+"text":"ランプがかすかに光って消えた。次は「尾びれにあること」と「銀色であること」の両方に当てはまる点を数えよう。",
+"ending":"retry"
+},
+{
+"id":"wrong-way",
+"text":"東の群れは同じ順番で光を返してきた。子クジラはまだそばにいる。三つの色を最後から順に読み直してみよう。",
+"ending":"retry"
+},
+{
+"id":"home",
+"text":"金色の光が二つ、続いて青い光が海に広がった。大きな月クジラが子クジラに寄り添う。銀色の点が並ぶ二枚の尾びれが、そろって波の下に消えた。",
+"ending":"win"
+}
+]
+}
+}
+},
+{
+"id":"quiz",
+"output":"game",
+"title_i18n":{
+"en":"Knowledge challenge",
+"zh-CN":"知识挑战",
+"ja":"知識クイズ"
+},
+"instruction":"Use mode \"quiz\". Build the selected number of short questions about the requested subject. Begin with something the player can observe, then ask what would change in a new situation. Each question has one defensible answer matching an option exactly, distinct plausible alternatives and a brief reason after the attempt. Check the facts, vary the correct option's position and use the player's language.",
+"sizes":[
+3,
+5,
+8
+],
+"demo_i18n":{
+"en":{
+"type":"game",
+"title":"A little shadow theater",
+"mode":"quiz",
+"theme":"garden",
+"questions":[
+{
+"prompt":"Three stars have the same shape and size. Which material makes the darkest shadow in front of a lamp?",
+"options":[
+"Clear glass",
+"Thick cardboard",
+"Tracing paper"
+],
+"answer":"Thick cardboard",
+"why":"Thick cardboard blocks the light. Clear glass and tracing paper let at least some light through."
+},
+{
+"prompt":"A star sits between a tiny light and a screen. Move the star closer to the light. What happens to its shadow on the screen?",
+"options":[
+"It gets larger",
+"It gets smaller",
+"It stays the same size"
+],
+"answer":"It gets larger",
+"why":"Light spreads out from the source. Close to the light, the star blocks a wider fan of rays."
+},
+{
+"prompt":"You face the screen. Keep the star still and slide the lamp to your left. Which way does the shadow move?",
+"options":[
+"Left",
+"It stays still",
+"Right"
+],
+"answer":"Right",
+"why":"The light now comes from farther left. Trace a straight line from the lamp past the star to the screen on the right."
+},
+{
+"prompt":"The lamp goes out in a room with no other light. Can a mirror light up the screen?",
+"options":[
+"Yes, if it faces the screen",
+"No, it needs light to reflect",
+"Yes, if it is close enough"
+],
+"answer":"No, it needs light to reflect",
+"why":"A mirror redirects light that reaches it. It cannot light the screen when there is no light to reflect."
+},
+{
+"prompt":"Outside, the full Moon looks bright. Where does most of the visible light reaching us from the Moon come from?",
+"options":[
+"The Sun",
+"The Moon’s hot interior",
+"City lights on Earth"
+],
+"answer":"The Sun",
+"why":"Sunlight hits the Moon. Its surface reflects some of that light toward Earth."
+}
+]
+},
+"zh-CN":{
+"type":"game",
+"title":"小小皮影戏",
+"mode":"quiz",
+"theme":"garden",
+"questions":[
+{
+"prompt":"用三种材料做出一样大的五角星。放在同一盏灯前，哪种材料投下的影子最深？",
+"options":[
+"透明玻璃",
+"厚纸板",
+"半透明描图纸"
+],
+"answer":"厚纸板",
+"why":"厚纸板能挡住光。透明玻璃和半透明描图纸都会让一些光透过去。"
+},
+{
+"prompt":"一颗纸星夹在小灯和幕布之间。灯和幕布都不动，只把纸星移近小灯。幕布上的影子会怎样？",
+"options":[
+"变大",
+"变小",
+"大小不变"
+],
+"answer":"变大",
+"why":"光从小灯向四周散开。纸星靠近灯时，能挡住更大角度范围内的光，幕布上的影子就变大了。"
+},
+{
+"prompt":"你面对幕布，让纸星保持不动，把小灯往自己的左边移。影子往哪边移动？",
+"options":[
+"往左",
+"留在原地",
+"往右"
+],
+"answer":"往右",
+"why":"想象一条从灯出发、经过纸星中心的直线。灯往左移，这条线就会落在幕布上更靠右的位置。"
+},
+{
+"prompt":"灯灭了，屋里也没有别的光。这时用镜子能照亮幕布吗？",
+"options":[
+"能，只要镜子正对幕布",
+"不能，镜子需要有光才能反射",
+"能，只要镜子离得够近"
+],
+"answer":"不能，镜子需要有光才能反射",
+"why":"镜子能改变光前进的方向。没有光照到镜子上，就没有光能反射到幕布上。"
+},
+{
+"prompt":"走出门，满月亮晃晃的。我们看到的月光主要来自哪里？",
+"options":[
+"太阳",
+"月球内部的热量",
+"地球上的城市灯光"
+],
+"answer":"太阳",
+"why":"阳光照到月球表面，其中一部分被反射到地球上，就成了我们看到的月光。"
+}
+]
+},
+"ja":{
+"type":"game",
+"title":"小さな影絵劇場",
+"mode":"quiz",
+"theme":"garden",
+"questions":[
+{
+"prompt":"同じ形、同じ大きさの星を三つ用意したよ。ライトの前に置くと、いちばん濃い影ができるのはどれ？",
+"options":[
+"透明なガラス",
+"厚紙",
+"トレーシングペーパー"
+],
+"answer":"厚紙",
+"why":"厚紙は光をさえぎります。透明なガラスやトレーシングペーパーは、光をいくらか通します。"
+},
+{
+"prompt":"小さなライトとスクリーンの間に紙の星があるよ。星だけをライトに近づけると、影はどうなる？",
+"options":[
+"大きくなる",
+"小さくなる",
+"大きさは変わらない"
+],
+"answer":"大きくなる",
+"why":"光はライトから広がります。星をライトに近づけると、より広い角度の光をさえぎるので、影が大きくなります。"
+},
+{
+"prompt":"スクリーンの正面に立ち、星は動かさずにライトを自分から見て左へ動かすよ。影はどこへ動く？",
+"options":[
+"左",
+"動かない",
+"右"
+],
+"answer":"右",
+"why":"ライトから星の中心を通る直線を想像してみましょう。ライトが左へ動くと、その線はスクリーンの右寄りに届きます。"
+},
+{
+"prompt":"ライトを消すと部屋は真っ暗。ほかに光がないとき、鏡でスクリーンを照らせる？",
+"options":[
+"正面に向ければ照らせる",
+"光が当たらないので照らせない",
+"近づければ照らせる"
+],
+"answer":"光が当たらないので照らせない",
+"why":"鏡は当たった光の向きを変えます。光が当たらなければ、スクリーンに返す光もありません。"
+},
+{
+"prompt":"外に出ると満月が輝いていたよ。私たちに届く月の光は、もともとどこから来たもの？",
+"options":[
+"太陽",
+"月の内部の熱",
+"地球の街明かり"
+],
+"answer":"太陽",
+"why":"太陽の光が月の表面に当たり、その一部が反射して地球に届きます。"
+}
+]
+}
+}
+},
+{
+"id":"match",
+"output":"game",
+"title_i18n":{
+"en":"Match the pairs",
+"zh-CN":"配对游戏",
+"ja":"ペア合わせ"
+},
+"instruction":"Use mode \"match\". Turn the chosen topic into short, one-to-one pairs, such as an object and its identifying feature or an event and its consequence. Use the selected pair count and the player's preferred language. Test each item against the full opposite column. Remove ambiguous matches and clues that simply repeat the item.",
+"sizes":[
+3,
+4,
+6
+],
+"demo_i18n":{
+"en":{
+"type":"game",
+"title":"Solar system · Who am I?",
+"mode":"match",
+"theme":"space",
+"pairs":[
+{
+"left":"Sun",
+"right":"The star Earth orbits"
+},
+{
+"left":"Earth",
+"right":"Our home planet"
+},
+{
+"left":"Moon",
+"right":"Earth’s natural satellite"
+},
+{
+"left":"Jupiter",
+"right":"The largest planet in our solar system"
+}
+]
+},
+"zh-CN":{
+"type":"game",
+"title":"太阳系 · 猜猜我是谁",
+"mode":"match",
+"theme":"space",
+"pairs":[
+{
+"left":"太阳",
+"right":"地球绕着它公转的恒星"
+},
+{
+"left":"地球",
+"right":"人类居住的行星"
+},
+{
+"left":"月球",
+"right":"地球的天然卫星"
+},
+{
+"left":"木星",
+"right":"太阳系中最大的行星"
+}
+]
+},
+"ja":{
+"type":"game",
+"title":"太陽系・わたしはだれ？",
+"mode":"match",
+"theme":"space",
+"pairs":[
+{
+"left":"太陽",
+"right":"地球がその周りを回る恒星"
+},
+{
+"left":"地球",
+"right":"私たちが暮らす惑星"
+},
+{
+"left":"月",
+"right":"地球の衛星"
+},
+{
+"left":"木星",
+"right":"太陽系でいちばん大きな惑星"
+}
+]
+}
+}
+},
+{
+"id":"defend",
+"output":"game",
+"title_i18n":{
+"en":"Pick a word",
+"zh-CN":"选词防守",
+"ja":"単語を選ぼう"
+},
+"sizes":[
+5,
+8,
+12
+],
+"instruction":"Use mode \"defend\". Give each word a clue that rules out every other target in the same round. Use a second contextual clue as the hint.",
+"demo_i18n":{
+"en":{
+"type":"game",
+"mode":"defend",
+"theme":"garden",
+"title":"Garden defense · Everyday objects",
+"words":[
+{
+"word":"pillow",
+"clue":"You rest your head on it.",
+"example":"I sleep on a soft pillow.",
+"hint":"Find it on the bed."
+},
+{
+"word":"towel",
+"clue":"Use it to dry wet hands.",
+"example":"I dry my hands with a towel.",
+"hint":"Look beside the sink."
+},
+{
+"word":"wallet",
+"clue":"You keep cash in it.",
+"example":"My wallet holds my cards.",
+"hint":"It also holds your cards."
+},
+{
+"word":"backpack",
+"clue":"You carry it on your back.",
+"example":"I put my books in my backpack.",
+"hint":"It has two shoulder straps."
+},
+{
+"word":"toothbrush",
+"clue":"Use it to clean your teeth.",
+"example":"I use my toothbrush every morning.",
+"hint":"Put a little paste on the bristles."
+},
+{
+"word":"umbrella",
+"clue":"It keeps the rain off your head.",
+"example":"Please take an umbrella.",
+"hint":"It opens above you."
+},
+{
+"word":"mirror",
+"clue":"Look in it to see your face.",
+"example":"I smile in the mirror.",
+"hint":"Your reflection looks back."
+},
+{
+"word":"spoon",
+"clue":"Use it to eat soup.",
+"example":"I eat soup with a spoon.",
+"hint":"It can scoop up liquid."
+}
+]
+},
+"zh-CN":{
+"type":"game",
+"mode":"defend",
+"theme":"garden",
+"title":"花园保卫战 · 日常用品",
+"words":[
+{
+"word":"pillow",
+"clue":"枕头",
+"example":"I sleep on a soft pillow.",
+"hint":"睡觉时它垫在头下面。"
+},
+{
+"word":"towel",
+"clue":"毛巾",
+"example":"I dry my hands with a towel.",
+"hint":"洗完手后用它擦干。"
+},
+{
+"word":"wallet",
+"clue":"钱包",
+"example":"My wallet holds my cards.",
+"hint":"它也能装银行卡。"
+},
+{
+"word":"backpack",
+"clue":"双肩包",
+"example":"I put my books in my backpack.",
+"hint":"它有两条肩带。"
+},
+{
+"word":"toothbrush",
+"clue":"牙刷",
+"example":"I use my toothbrush every morning.",
+"hint":"刷头上要挤一点牙膏。"
+},
+{
+"word":"umbrella",
+"clue":"雨伞",
+"example":"Please take an umbrella.",
+"hint":"下雨时在头顶撑开它。"
+},
+{
+"word":"mirror",
+"clue":"镜子",
+"example":"I smile in the mirror.",
+"hint":"里面的人也会跟着你笑。"
+},
+{
+"word":"spoon",
+"clue":"勺子",
+"example":"I eat soup with a spoon.",
+"hint":"可以用它舀汤。"
+}
+]
+},
+"ja":{
+"type":"game",
+"mode":"defend",
+"theme":"garden",
+"title":"庭を守ろう・日用品",
+"words":[
+{
+"word":"pillow",
+"clue":"枕",
+"example":"I sleep on a soft pillow.",
+"hint":"寝るときに頭をのせます。"
+},
+{
+"word":"towel",
+"clue":"タオル",
+"example":"I dry my hands with a towel.",
+"hint":"手を洗った後に使います。"
+},
+{
+"word":"wallet",
+"clue":"財布",
+"example":"My wallet holds my cards.",
+"hint":"カードやお金を入れます。"
+},
+{
+"word":"backpack",
+"clue":"リュック",
+"example":"I put my books in my backpack.",
+"hint":"両肩にかけるひもがあります。"
+},
+{
+"word":"toothbrush",
+"clue":"歯ブラシ",
+"example":"I use my toothbrush every morning.",
+"hint":"先にペーストを少しのせます。"
+},
+{
+"word":"umbrella",
+"clue":"傘",
+"example":"Please take an umbrella.",
+"hint":"雨の日に頭の上で開きます。"
+},
+{
+"word":"mirror",
+"clue":"鏡",
+"example":"I smile in the mirror.",
+"hint":"笑うと中の顔も笑います。"
+},
+{
+"word":"spoon",
+"clue":"スプーン",
+"example":"I eat soup with a spoon.",
+"hint":"スープをすくう道具です。"
+}
+]
+}
+}
+},
+{
+"id":"spell",
+"output":"game",
+"title_i18n":{
+"en":"Spelling",
+"zh-CN":"拼写闯关",
+"ja":"スペルに挑戦"
+},
+"sizes":[
+5,
+8,
+12
+],
+"instruction":"Use mode \"spell\". Choose unambiguous everyday spellings. Give the first letter and the letter count as the hint, keeping the rest hidden.",
+"demo_i18n":{
+"en":{
+"type":"game",
+"mode":"spell",
+"theme":"garden",
+"title":"Garden defense · Everyday objects",
+"words":[
+{
+"word":"pillow",
+"clue":"You rest your head on it.",
+"example":"I sleep on a soft pillow.",
+"hint":"Starts with p · 6 letters"
+},
+{
+"word":"towel",
+"clue":"Use it to dry wet hands.",
+"example":"I dry my hands with a towel.",
+"hint":"Starts with t · 5 letters"
+},
+{
+"word":"wallet",
+"clue":"You keep cash in it.",
+"example":"My wallet holds my cards.",
+"hint":"Starts with w · 6 letters"
+},
+{
+"word":"backpack",
+"clue":"You carry it on your back.",
+"example":"I put my books in my backpack.",
+"hint":"Starts with b · 8 letters"
+},
+{
+"word":"toothbrush",
+"clue":"Use it to clean your teeth.",
+"example":"I use my toothbrush every morning.",
+"hint":"Starts with t · 10 letters"
+},
+{
+"word":"umbrella",
+"clue":"It keeps the rain off your head.",
+"example":"Please take an umbrella.",
+"hint":"Starts with u · 8 letters"
+},
+{
+"word":"mirror",
+"clue":"Look in it to see your face.",
+"example":"I smile in the mirror.",
+"hint":"Starts with m · 6 letters"
+},
+{
+"word":"spoon",
+"clue":"Use it to eat soup.",
+"example":"I eat soup with a spoon.",
+"hint":"Starts with s · 5 letters"
+}
+]
+},
+"zh-CN":{
+"type":"game",
+"mode":"spell",
+"theme":"garden",
+"title":"花园保卫战 · 日常用品",
+"words":[
+{
+"word":"pillow",
+"clue":"枕头",
+"example":"I sleep on a soft pillow.",
+"hint":"首字母 p，共 6 个字母"
+},
+{
+"word":"towel",
+"clue":"毛巾",
+"example":"I dry my hands with a towel.",
+"hint":"首字母 t，共 5 个字母"
+},
+{
+"word":"wallet",
+"clue":"钱包",
+"example":"My wallet holds my cards.",
+"hint":"首字母 w，共 6 个字母"
+},
+{
+"word":"backpack",
+"clue":"双肩包",
+"example":"I put my books in my backpack.",
+"hint":"首字母 b，共 8 个字母"
+},
+{
+"word":"toothbrush",
+"clue":"牙刷",
+"example":"I use my toothbrush every morning.",
+"hint":"首字母 t，共 10 个字母"
+},
+{
+"word":"umbrella",
+"clue":"雨伞",
+"example":"Please take an umbrella.",
+"hint":"首字母 u，共 8 个字母"
+},
+{
+"word":"mirror",
+"clue":"镜子",
+"example":"I smile in the mirror.",
+"hint":"首字母 m，共 6 个字母"
+},
+{
+"word":"spoon",
+"clue":"勺子",
+"example":"I eat soup with a spoon.",
+"hint":"首字母 s，共 5 个字母"
+}
+]
+},
+"ja":{
+"type":"game",
+"mode":"spell",
+"theme":"garden",
+"title":"庭を守ろう・日用品",
+"words":[
+{
+"word":"pillow",
+"clue":"枕",
+"example":"I sleep on a soft pillow.",
+"hint":"最初は p、全部で6文字"
+},
+{
+"word":"towel",
+"clue":"タオル",
+"example":"I dry my hands with a towel.",
+"hint":"最初は t、全部で5文字"
+},
+{
+"word":"wallet",
+"clue":"財布",
+"example":"My wallet holds my cards.",
+"hint":"最初は w、全部で6文字"
+},
+{
+"word":"backpack",
+"clue":"リュック",
+"example":"I put my books in my backpack.",
+"hint":"最初は b、全部で8文字"
+},
+{
+"word":"toothbrush",
+"clue":"歯ブラシ",
+"example":"I use my toothbrush every morning.",
+"hint":"最初は t、全部で10文字"
+},
+{
+"word":"umbrella",
+"clue":"傘",
+"example":"Please take an umbrella.",
+"hint":"最初は u、全部で8文字"
+},
+{
+"word":"mirror",
+"clue":"鏡",
+"example":"I smile in the mirror.",
+"hint":"最初は m、全部で6文字"
+},
+{
+"word":"spoon",
+"clue":"スプーン",
+"example":"I eat soup with a spoon.",
+"hint":"最初は s、全部で5文字"
+}
+]
+}
+}
+},
+{
+"id":"listen",
+"output":"game",
+"title_i18n":{
+"en":"Listen and pick",
+"zh-CN":"听音选词",
+"ja":"聞いて選ぼう"
+},
+"sizes":[
+5,
+8,
+12
+],
+"instruction":"Use mode \"listen\". Choose words distinct in sound, excluding homophones. Give a short meaning as the visual clue and a separate contextual hint.",
+"demo_i18n":{
+"en":{
+"type":"game",
+"mode":"listen",
+"theme":"garden",
+"title":"Garden defense · Everyday objects",
+"words":[
+{
+"word":"pillow",
+"clue":"You rest your head on it.",
+"example":"I sleep on a soft pillow.",
+"hint":"Find it on the bed."
+},
+{
+"word":"towel",
+"clue":"Use it to dry wet hands.",
+"example":"I dry my hands with a towel.",
+"hint":"Look beside the sink."
+},
+{
+"word":"wallet",
+"clue":"You keep cash in it.",
+"example":"My wallet holds my cards.",
+"hint":"It also holds your cards."
+},
+{
+"word":"backpack",
+"clue":"You carry it on your back.",
+"example":"I put my books in my backpack.",
+"hint":"It has two shoulder straps."
+},
+{
+"word":"toothbrush",
+"clue":"Use it to clean your teeth.",
+"example":"I use my toothbrush every morning.",
+"hint":"Put a little paste on the bristles."
+},
+{
+"word":"umbrella",
+"clue":"It keeps the rain off your head.",
+"example":"Please take an umbrella.",
+"hint":"It opens above you."
+},
+{
+"word":"mirror",
+"clue":"Look in it to see your face.",
+"example":"I smile in the mirror.",
+"hint":"Your reflection looks back."
+},
+{
+"word":"spoon",
+"clue":"Use it to eat soup.",
+"example":"I eat soup with a spoon.",
+"hint":"It can scoop up liquid."
+}
+]
+},
+"zh-CN":{
+"type":"game",
+"mode":"listen",
+"theme":"garden",
+"title":"花园保卫战 · 日常用品",
+"words":[
+{
+"word":"pillow",
+"clue":"枕头",
+"example":"I sleep on a soft pillow.",
+"hint":"睡觉时它垫在头下面。"
+},
+{
+"word":"towel",
+"clue":"毛巾",
+"example":"I dry my hands with a towel.",
+"hint":"洗完手后用它擦干。"
+},
+{
+"word":"wallet",
+"clue":"钱包",
+"example":"My wallet holds my cards.",
+"hint":"它也能装银行卡。"
+},
+{
+"word":"backpack",
+"clue":"双肩包",
+"example":"I put my books in my backpack.",
+"hint":"它有两条肩带。"
+},
+{
+"word":"toothbrush",
+"clue":"牙刷",
+"example":"I use my toothbrush every morning.",
+"hint":"刷头上要挤一点牙膏。"
+},
+{
+"word":"umbrella",
+"clue":"雨伞",
+"example":"Please take an umbrella.",
+"hint":"下雨时在头顶撑开它。"
+},
+{
+"word":"mirror",
+"clue":"镜子",
+"example":"I smile in the mirror.",
+"hint":"里面的人也会跟着你笑。"
+},
+{
+"word":"spoon",
+"clue":"勺子",
+"example":"I eat soup with a spoon.",
+"hint":"可以用它舀汤。"
+}
+]
+},
+"ja":{
+"type":"game",
+"mode":"listen",
+"theme":"garden",
+"title":"庭を守ろう・日用品",
+"words":[
+{
+"word":"pillow",
+"clue":"枕",
+"example":"I sleep on a soft pillow.",
+"hint":"寝るときに頭をのせます。"
+},
+{
+"word":"towel",
+"clue":"タオル",
+"example":"I dry my hands with a towel.",
+"hint":"手を洗った後に使います。"
+},
+{
+"word":"wallet",
+"clue":"財布",
+"example":"My wallet holds my cards.",
+"hint":"カードやお金を入れます。"
+},
+{
+"word":"backpack",
+"clue":"リュック",
+"example":"I put my books in my backpack.",
+"hint":"両肩にかけるひもがあります。"
+},
+{
+"word":"toothbrush",
+"clue":"歯ブラシ",
+"example":"I use my toothbrush every morning.",
+"hint":"先にペーストを少しのせます。"
+},
+{
+"word":"umbrella",
+"clue":"傘",
+"example":"Please take an umbrella.",
+"hint":"雨の日に頭の上で開きます。"
+},
+{
+"word":"mirror",
+"clue":"鏡",
+"example":"I smile in the mirror.",
+"hint":"笑うと中の顔も笑います。"
+},
+{
+"word":"spoon",
+"clue":"スプーン",
+"example":"I eat soup with a spoon.",
+"hint":"スープをすくう道具です。"
+}
+]
+}
+}
+},
+{
+"id":"web",
+"title_i18n":{
+"en":"Custom web game",
+"zh-CN":"网页游戏",
+"ja":"ウェブゲーム"
+},
+"output":"html",
+"instruction":"Make one original playable HTML game with the host page storage controls. Create an illustrated board or scene that responds visibly to choices. A first move should be obvious. Include a clear goal, meaningful alternatives, feedback, a reachable ending, restart and checkpoint/restore. Give each field a small JSON value. Test the route to victory and the restored view. This is a custom page, so return an html fence.",
+"demo_i18n":{
+"en":{
+"type":"html",
+"title":"Beacon Bay",
+"html":"<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Beacon Bay</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;font:16px/1.55 system-ui,sans-serif}\n  h1,h2,p{margin:0}\n  button,textarea,input{font:inherit;color:inherit}\n  button{border:0;background:none;font-size:.88rem;cursor:pointer;border-radius:12px;padding:.65rem .95rem;font-weight:630;min-height:44px;line-height:1.35;transition:filter .14s}\n  button:enabled:hover{filter:brightness(1.09)}\n  button:active{transform:translateY(1px)}\n  button:disabled{opacity:.45;cursor:default}\n  button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #ee9f47;outline-offset:3px}\n  .row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}\n  h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.28;letter-spacing:-.03em}\n  small{font-size:.8rem}\n  body{background:#eaf0f5;color:#102945;padding:clamp(6px,2.4vw,24px)}\n  main{max-width:780px;margin:auto;border-radius:22px;overflow:hidden;background:white;box-shadow:0 12px 28px #30506e13}\n  header,footer{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:1rem clamp(.85rem,3.6vw,1.85rem)}\n  header p{font-size:.95rem;max-width:37rem;color:#475f75;margin-top:6px}\n  .count{display:flex;align-items:center;gap:.55rem;border-radius:30px;background:#e6f2fc;color:#144575;font-size:.9rem;padding:4px 14px}\n  .count b{font-size:1.28rem;font-variant-numeric:tabular-nums}\n  .sky{position:relative;isolation:isolate;background:radial-gradient(circle at 80% 18%,#fff2c3 0 18px,#ffd28016 19px 34px,transparent 35px),linear-gradient(160deg,#112641,#27568a 56%,#d58583);overflow:hidden;color:white}\n  .sky:before{content:\"\";position:absolute;inset:0;z-index:-2;background:radial-gradient(circle at 25% 14%,#fff 1px,transparent 1.6px) 0 0/96px 82px,radial-gradient(circle at 62% 31%,#fff8 1px,transparent 1.5px) 0 0/61px 56px}\n  .sky:after{content:\"\";position:absolute;z-index:-1;inset:145px 0 0;background:repeating-linear-gradient(170deg,#559fc735 0 3px,transparent 4px 10px),linear-gradient(#276589,#153a60 52%,#142f4f)}\n  .lamps,.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:8px}\n  .lamps{height:200px;align-items:end;padding:0 4% 14px}\n  .tower{position:relative;display:grid;justify-items:center}\n  .tower:before{content:\"\";width:46px;height:62px;clip-path:polygon(22% 0,78% 0,100% 100%,0 100%);background:linear-gradient(100deg,transparent 55%,#0b233443 55%),repeating-linear-gradient(-20deg,#eee8d6 0 16px,#d26348 16px 32px);border-bottom:5px solid #081e35;box-sizing:border-box}\n  .tower:after{content:\"\";position:absolute;background:#0a2036;border-radius:50%;width:84%;max-width:124px;height:15px;top:54px;z-index:-1}\n  .tower:nth-child(2):before{height:88px}\n  .tower:nth-child(2):after{top:80px}\n  .tower i{position:absolute;bottom:calc(100% - 2px);height:25px;width:36px;background:#233e54;border:4px solid #0c253d;border-radius:4px}\n  .tower i:before{content:\"\";position:absolute;left:-8px;top:-20px;width:44px;height:17px;background:#ea7952;clip-path:polygon(50% 0,100% 100%,0 100%)}\n  .tower.on i{background:#ffe799;box-shadow:0 0 24px 7px #ffcb5969}\n  .on i:after{content:\"\";position:absolute;z-index:-1;inset:-16px -8vw;background:linear-gradient(90deg,transparent,#ffde75b0,transparent);clip-path:polygon(0 0,50% 40%,100% 0,100% 100%,50% 60%,0 100%)}\n  .tower small{margin-top:11px;letter-spacing:.06em;color:#d7e8f8}\n  .on small{color:#ffe794;font-weight:750}\n  .keys{padding:6px clamp(8px,3vw,26px) 21px}\n  .keys button,.win button{background:#ffda86;color:#222836;box-shadow:inset 0 -3px #e3aa4b;min-height:48px;padding:.55rem .35rem;font-weight:750}\n  .keys button:active{transform:translateY(2px)}\n  .win{text-align:center;padding:0 12px 18px}\n  .win strong{font-size:1.2rem;color:#ffda86}\n  .win button{margin:8px auto 0}\n  footer{gap:.7rem}\n  footer button{background:#e7f1fa;color:#204971}\n  footer small{color:#54677c}\n  details{margin:0 clamp(.85rem,3.6vw,1.85rem) 1rem;font-size:.9rem;color:#425c72}\n  summary{cursor:pointer;font-weight:660}\n  .keys button:focus-visible{outline-color:white}\n  @media(max-width:520px){\n    h1{font-size:1.25rem}\n    .count{font-size:.8rem;padding:3px 10px}\n    .count b{font-size:1rem}\n    header{padding-block:.7rem}\n    header p{font-size:.84rem}\n    .keys button{font-size:.77rem}\n    .tower small{font-size:.72rem}\n    .row{gap:5px}\n    button{font-size:.8rem;padding:.55rem .72rem}\n  }\n  summary{min-height:44px;padding-top:8px}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"lamps\":\"101\",\"moves\":0}'>\n  <header>\n    <div class=\"row\" style=\"justify-content:space-between;width:100%\">\n      <h1>Beacon Bay</h1>\n      <span class=\"count\">Moves <b data-bind=\"moves\">0</b></span>\n    </div>\n    <p>Light all three beacons to guide the mail boat home. Each switch flips every light named on it. Can you do it in three moves?</p>\n  </header>\n  <div class=\"sky\" aria-live=\"polite\">\n    <section data-show=\"lamps=000\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=001\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=010\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=011\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=100\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=101\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=110\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower\"><i></i><small>Off</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>Left + middle</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>All three</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>Middle + right</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=111\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n        <div class=\"tower on\"><i></i><small>On</small></div>\n      </div>\n      <div class=\"win\">\n        <strong>The mail boat is home!</strong>\n        <p>All three beams now point the way.</p>\n        <button data-tb=\"reset\">Play again</button>\n      </div>\n    </section>\n  </div>\n  <footer>\n    <small>Save your position before trying a route.</small>\n    <div class=\"row\">\n      <button data-tb=\"checkpoint\">Set checkpoint</button>\n      <button data-tb=\"restore\">Go back</button>\n    </div>\n  </footer>\n  <details>\n    <summary>Show a hint</summary>\n    <p>From the starting pattern, each outer lamp must change twice. The middle one needs an odd number of changes.</p>\n  </details>\n</main>\n</body>\n</html>"
+},
+"zh-CN":{
+"type":"html",
+"title":"三灯海湾",
+"html":"<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>三灯海湾</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;font:16px/1.55 system-ui,sans-serif}\n  h1,h2,p{margin:0}\n  button,textarea,input{font:inherit;color:inherit}\n  button{border:0;background:none;font-size:.88rem;cursor:pointer;border-radius:12px;padding:.65rem .95rem;font-weight:630;min-height:44px;line-height:1.35;transition:filter .14s}\n  button:enabled:hover{filter:brightness(1.09)}\n  button:active{transform:translateY(1px)}\n  button:disabled{opacity:.45;cursor:default}\n  button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #ee9f47;outline-offset:3px}\n  .row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}\n  h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.28;letter-spacing:-.03em}\n  small{font-size:.8rem}\n  body{background:#eaf0f5;color:#102945;padding:clamp(6px,2.4vw,24px)}\n  main{max-width:780px;margin:auto;border-radius:22px;overflow:hidden;background:white;box-shadow:0 12px 28px #30506e13}\n  header,footer{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:1rem clamp(.85rem,3.6vw,1.85rem)}\n  header p{font-size:.95rem;max-width:37rem;color:#475f75;margin-top:6px}\n  .count{display:flex;align-items:center;gap:.55rem;border-radius:30px;background:#e6f2fc;color:#144575;font-size:.9rem;padding:4px 14px}\n  .count b{font-size:1.28rem;font-variant-numeric:tabular-nums}\n  .sky{position:relative;isolation:isolate;background:radial-gradient(circle at 80% 18%,#fff2c3 0 18px,#ffd28016 19px 34px,transparent 35px),linear-gradient(160deg,#112641,#27568a 56%,#d58583);overflow:hidden;color:white}\n  .sky:before{content:\"\";position:absolute;inset:0;z-index:-2;background:radial-gradient(circle at 25% 14%,#fff 1px,transparent 1.6px) 0 0/96px 82px,radial-gradient(circle at 62% 31%,#fff8 1px,transparent 1.5px) 0 0/61px 56px}\n  .sky:after{content:\"\";position:absolute;z-index:-1;inset:145px 0 0;background:repeating-linear-gradient(170deg,#559fc735 0 3px,transparent 4px 10px),linear-gradient(#276589,#153a60 52%,#142f4f)}\n  .lamps,.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:8px}\n  .lamps{height:200px;align-items:end;padding:0 4% 14px}\n  .tower{position:relative;display:grid;justify-items:center}\n  .tower:before{content:\"\";width:46px;height:62px;clip-path:polygon(22% 0,78% 0,100% 100%,0 100%);background:linear-gradient(100deg,transparent 55%,#0b233443 55%),repeating-linear-gradient(-20deg,#eee8d6 0 16px,#d26348 16px 32px);border-bottom:5px solid #081e35;box-sizing:border-box}\n  .tower:after{content:\"\";position:absolute;background:#0a2036;border-radius:50%;width:84%;max-width:124px;height:15px;top:54px;z-index:-1}\n  .tower:nth-child(2):before{height:88px}\n  .tower:nth-child(2):after{top:80px}\n  .tower i{position:absolute;bottom:calc(100% - 2px);height:25px;width:36px;background:#233e54;border:4px solid #0c253d;border-radius:4px}\n  .tower i:before{content:\"\";position:absolute;left:-8px;top:-20px;width:44px;height:17px;background:#ea7952;clip-path:polygon(50% 0,100% 100%,0 100%)}\n  .tower.on i{background:#ffe799;box-shadow:0 0 24px 7px #ffcb5969}\n  .on i:after{content:\"\";position:absolute;z-index:-1;inset:-16px -8vw;background:linear-gradient(90deg,transparent,#ffde75b0,transparent);clip-path:polygon(0 0,50% 40%,100% 0,100% 100%,50% 60%,0 100%)}\n  .tower small{margin-top:11px;letter-spacing:.06em;color:#d7e8f8}\n  .on small{color:#ffe794;font-weight:750}\n  .keys{padding:6px clamp(8px,3vw,26px) 21px}\n  .keys button,.win button{background:#ffda86;color:#222836;box-shadow:inset 0 -3px #e3aa4b;min-height:48px;padding:.55rem .35rem;font-weight:750}\n  .keys button:active{transform:translateY(2px)}\n  .win{text-align:center;padding:0 12px 18px}\n  .win strong{font-size:1.2rem;color:#ffda86}\n  .win button{margin:8px auto 0}\n  footer{gap:.7rem}\n  footer button{background:#e7f1fa;color:#204971}\n  footer small{color:#54677c}\n  details{margin:0 clamp(.85rem,3.6vw,1.85rem) 1rem;font-size:.9rem;color:#425c72}\n  summary{cursor:pointer;font-weight:660}\n  .keys button:focus-visible{outline-color:white}\n  @media(max-width:520px){\n    h1{font-size:1.25rem}\n    .count{font-size:.8rem;padding:3px 10px}\n    .count b{font-size:1rem}\n    header{padding-block:.7rem}\n    header p{font-size:.84rem}\n    .keys button{font-size:.77rem}\n    .tower small{font-size:.72rem}\n    .row{gap:5px}\n    button{font-size:.8rem;padding:.55rem .72rem}\n  }\n  summary{min-height:44px;padding-top:8px}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"lamps\":\"101\",\"moves\":0}'>\n  <header>\n    <div class=\"row\" style=\"justify-content:space-between;width:100%\">\n      <h1>三灯海湾</h1>\n      <span class=\"count\">步数 <b data-bind=\"moves\">0</b></span>\n    </div>\n    <p>点亮三座灯塔，带邮船回家。每个开关会反转标出的灯，亮的熄灭，灭的点亮。能用三步完成吗？</p>\n  </header>\n  <div class=\"sky\" aria-live=\"polite\">\n    <section data-show=\"lamps=000\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=001\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=010\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=011\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=100\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=101\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=110\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower\"><i></i><small>灭</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>左灯＋中灯</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>全部三盏</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>中灯＋右灯</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=111\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n        <div class=\"tower on\"><i></i><small>亮</small></div>\n      </div>\n      <div class=\"win\">\n        <strong>邮船到港了！</strong>\n        <p>三道光连成航线，照亮了回家的路。</p>\n        <button data-tb=\"reset\">再玩一局</button>\n      </div>\n    </section>\n  </div>\n  <footer>\n    <small>试新路线之前，可以先在这里存档。</small>\n    <div class=\"row\">\n      <button data-tb=\"checkpoint\">设为存档点</button>\n      <button data-tb=\"restore\">回到存档点</button>\n    </div>\n  </footer>\n  <details>\n    <summary>看一条提示</summary>\n    <p>从初始状态出发，两边的灯各切换两次就能重新亮起。中间的灯需要切换奇数次。</p>\n  </details>\n</main>\n</body>\n</html>"
+},
+"ja":{
+"type":"html",
+"title":"灯台の入り江",
+"html":"<!doctype html>\n<html lang=\"ja\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>灯台の入り江</title>\n<style>\n  *{box-sizing:border-box}\n  body{margin:0;font:16px/1.55 system-ui,sans-serif}\n  h1,h2,p{margin:0}\n  button,textarea,input{font:inherit;color:inherit}\n  button{border:0;background:none;font-size:.88rem;cursor:pointer;border-radius:12px;padding:.65rem .95rem;font-weight:630;min-height:44px;line-height:1.35;transition:filter .14s}\n  button:enabled:hover{filter:brightness(1.09)}\n  button:active{transform:translateY(1px)}\n  button:disabled{opacity:.45;cursor:default}\n  button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #ee9f47;outline-offset:3px}\n  .row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}\n  h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.28;letter-spacing:-.03em}\n  small{font-size:.8rem}\n  body{background:#eaf0f5;color:#102945;padding:clamp(6px,2.4vw,24px)}\n  main{max-width:780px;margin:auto;border-radius:22px;overflow:hidden;background:white;box-shadow:0 12px 28px #30506e13}\n  header,footer{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:1rem clamp(.85rem,3.6vw,1.85rem)}\n  header p{font-size:.95rem;max-width:37rem;color:#475f75;margin-top:6px}\n  .count{display:flex;align-items:center;gap:.55rem;border-radius:30px;background:#e6f2fc;color:#144575;font-size:.9rem;padding:4px 14px}\n  .count b{font-size:1.28rem;font-variant-numeric:tabular-nums}\n  .sky{position:relative;isolation:isolate;background:radial-gradient(circle at 80% 18%,#fff2c3 0 18px,#ffd28016 19px 34px,transparent 35px),linear-gradient(160deg,#112641,#27568a 56%,#d58583);overflow:hidden;color:white}\n  .sky:before{content:\"\";position:absolute;inset:0;z-index:-2;background:radial-gradient(circle at 25% 14%,#fff 1px,transparent 1.6px) 0 0/96px 82px,radial-gradient(circle at 62% 31%,#fff8 1px,transparent 1.5px) 0 0/61px 56px}\n  .sky:after{content:\"\";position:absolute;z-index:-1;inset:145px 0 0;background:repeating-linear-gradient(170deg,#559fc735 0 3px,transparent 4px 10px),linear-gradient(#276589,#153a60 52%,#142f4f)}\n  .lamps,.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:8px}\n  .lamps{height:200px;align-items:end;padding:0 4% 14px}\n  .tower{position:relative;display:grid;justify-items:center}\n  .tower:before{content:\"\";width:46px;height:62px;clip-path:polygon(22% 0,78% 0,100% 100%,0 100%);background:linear-gradient(100deg,transparent 55%,#0b233443 55%),repeating-linear-gradient(-20deg,#eee8d6 0 16px,#d26348 16px 32px);border-bottom:5px solid #081e35;box-sizing:border-box}\n  .tower:after{content:\"\";position:absolute;background:#0a2036;border-radius:50%;width:84%;max-width:124px;height:15px;top:54px;z-index:-1}\n  .tower:nth-child(2):before{height:88px}\n  .tower:nth-child(2):after{top:80px}\n  .tower i{position:absolute;bottom:calc(100% - 2px);height:25px;width:36px;background:#233e54;border:4px solid #0c253d;border-radius:4px}\n  .tower i:before{content:\"\";position:absolute;left:-8px;top:-20px;width:44px;height:17px;background:#ea7952;clip-path:polygon(50% 0,100% 100%,0 100%)}\n  .tower.on i{background:#ffe799;box-shadow:0 0 24px 7px #ffcb5969}\n  .on i:after{content:\"\";position:absolute;z-index:-1;inset:-16px -8vw;background:linear-gradient(90deg,transparent,#ffde75b0,transparent);clip-path:polygon(0 0,50% 40%,100% 0,100% 100%,50% 60%,0 100%)}\n  .tower small{margin-top:11px;letter-spacing:.06em;color:#d7e8f8}\n  .on small{color:#ffe794;font-weight:750}\n  .keys{padding:6px clamp(8px,3vw,26px) 21px}\n  .keys button,.win button{background:#ffda86;color:#222836;box-shadow:inset 0 -3px #e3aa4b;min-height:48px;padding:.55rem .35rem;font-weight:750}\n  .keys button:active{transform:translateY(2px)}\n  .win{text-align:center;padding:0 12px 18px}\n  .win strong{font-size:1.2rem;color:#ffda86}\n  .win button{margin:8px auto 0}\n  footer{gap:.7rem}\n  footer button{background:#e7f1fa;color:#204971}\n  footer small{color:#54677c}\n  details{margin:0 clamp(.85rem,3.6vw,1.85rem) 1rem;font-size:.9rem;color:#425c72}\n  summary{cursor:pointer;font-weight:660}\n  .keys button:focus-visible{outline-color:white}\n  @media(max-width:520px){\n    h1{font-size:1.25rem}\n    .count{font-size:.8rem;padding:3px 10px}\n    .count b{font-size:1rem}\n    header{padding-block:.7rem}\n    header p{font-size:.84rem}\n    .keys button{font-size:.77rem}\n    .tower small{font-size:.72rem}\n    .row{gap:5px}\n    button{font-size:.8rem;padding:.55rem .72rem}\n  }\n  summary{min-height:44px;padding-top:8px}\n</style>\n</head>\n<body>\n<main data-tb=\"app\" data-state='{\"lamps\":\"101\",\"moves\":0}'>\n  <header>\n    <div class=\"row\" style=\"justify-content:space-between;width:100%\">\n      <h1>灯台の入り江</h1>\n      <span class=\"count\">手数 <b data-bind=\"moves\">0</b></span>\n    </div>\n    <p>灯台を3つとも点灯して、郵便船を港に導こう。スイッチを押すと、書いてある灯りのオンとオフが入れ替わります。3手でできるかな？</p>\n  </header>\n  <div class=\"sky\" aria-live=\"polite\">\n    <section data-show=\"lamps=000\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=001\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=010\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=011\">\n      <div class=\"lamps\">\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=100\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=101\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"010\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"110\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=110\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower\"><i></i><small>消灯</small></div>\n      </div>\n      <div class=\"keys\">\n        <button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>左と中央</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"001\"}' data-add='{\"moves\":1}'>すべて</button>\n        <button data-tb=\"update\" data-set='{\"lamps\":\"101\"}' data-add='{\"moves\":1}'>中央と右</button>\n      </div>\n    </section>\n    <section data-show=\"lamps=111\">\n      <div class=\"lamps\">\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n        <div class=\"tower on\"><i></i><small>点灯</small></div>\n      </div>\n      <div class=\"win\">\n        <strong>郵便船が港に着いた！</strong>\n        <p>3つの灯りが帰り道を照らしました。</p>\n        <button data-tb=\"reset\">もう一度</button>\n      </div>\n    </section>\n  </div>\n  <footer>\n    <small>新しい作戦を試す前に、今の位置を残せます。</small>\n    <div class=\"row\">\n      <button data-tb=\"checkpoint\">ここで保存</button>\n      <button data-tb=\"restore\">保存地点に戻る</button>\n    </div>\n  </footer>\n  <details>\n    <summary>ヒントを見る</summary>\n    <p>最初の状態から考えよう。両端は2回ずつ切り替えると元どおり。中央は奇数回切り替えると点くよ。</p>\n  </details>\n</main>\n</body>\n</html>"
+}
+}
+}
+]
 }

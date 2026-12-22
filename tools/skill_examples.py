@@ -253,12 +253,15 @@ def shape(item):
 
 
 class SavedPage(HTMLParser):
-    """Validate the local state and the controls used by the two interactive examples."""
+    """Validate local state and the declared connections between app fields."""
     def __init__(self):
         super().__init__()
         self.state = None
         self.actions = set()
         self.inputs = set()
+        self.images = set()
+        self.connections = []
+        self.in_app = False
         self.views = set()
         self.view = None
         self.transitions = {}
@@ -267,14 +270,22 @@ class SavedPage(HTMLParser):
         props = dict(attrs)
         require(tag in {"html", "head", "meta", "title", "body", "style", "main", "header", "footer",
                         "article", "section", "p", "em", "i", "b", "div", "span", "strong", "small",
-                        "h1", "h2", "button", "textarea", "label", "input", "summary", "details"}
-                and not any(k.startswith("on") or k in {"src", "href", "http-equiv", "data-action", "formaction"}
+                        "h1", "h2", "button", "textarea", "label", "input", "summary", "details", "img"}
+                and not any(k.startswith("on") or k in {"src", "srcset", "href", "http-equiv", "data-action", "formaction"}
                             for k in props), "Unsupported interactive markup")
         action = props.get("data-tb")
         if action == "app":
             require(tag == "main" and self.state is None, "Use one app root")
             self.state = json.loads(props["data-state"])
             require(isinstance(self.state, dict), "Invalid initial state")
+            self.in_app = True
+        if tag in {"button", "textarea", "input", "img"}:
+            require(self.in_app, "Controls must be inside the app")
+        if tag == "img":
+            key = props.get("data-bind")
+            require(set(props) == {"data-bind", "alt"} and text(props.get("alt"), 140)
+                    and self.state.get(key) == "" and key not in self.images, "Invalid image result field")
+            self.images.add(key)
         if tag in {"textarea", "input"}:
             require(tag == "textarea" or props.get("type") == "checkbox", "Invalid field type")
             key = props.get("data-bind")
@@ -284,8 +295,21 @@ class SavedPage(HTMLParser):
             self.view = props["data-show"]
             require(self.view not in self.views, "Duplicate view")
             self.views.add(self.view)
+        if "data-from" in props or "data-result" in props or action in {"ask", "image"}:
+            source, target = props.get("data-from"), props.get("data-result")
+            require(tag == "button" and action in {"speak", "type", "ask", "image"}, "Invalid field control")
+            require(isinstance(source, str) and re.fullmatch(NAME, source)
+                    and isinstance(self.state.get(source), str), "Invalid source field")
+            if action in {"ask", "image"}:
+                require(isinstance(target, str) and re.fullmatch(NAME, target) and source != target
+                        and isinstance(self.state.get(target), str) and text(props.get("data-text"), 2000),
+                        "Invalid result field or request text")
+            else:
+                require("data-result" not in props and "data-text" not in props, "Read only the current field")
+            self.connections.append((action, source, target))
         if tag == "button":
-            require(action in {"update", "restore", "checkpoint", "reset", "speak", "type", "right", "wrong"}
+            require(action in {"update", "restore", "checkpoint", "reset", "speak", "type", "right", "wrong",
+                               "ask", "image"}
                     and "disabled" not in props, "Unsupported page control")
             self.actions.add(action)
             if action == "update":
@@ -299,6 +323,12 @@ class SavedPage(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "section":
             self.view = None
+        if tag == "main":
+            for action, source, target in self.connections:
+                require(source in self.inputs, "Missing editable source")
+                if target:
+                    require(target in (self.images if action == "image" else self.inputs), "Missing result binding")
+            self.in_app = False
 
 
 class Lesson(HTMLParser):
@@ -402,10 +432,15 @@ def validate_demo(activity, locale, demo):
                         and page.transitions.get(None) == [({"review": True}, {}), ({"review": False}, {})],
                         "Incomplete seven-day plan")
             elif activity['id'] == 'cafe':
-                require(page.inputs == {"order"} and {"right", "wrong", "speak", "type"} <= page.actions
+                require(page.inputs == {"order", "reply"} and page.images == {"art"}
+                        and text(page.state.get("reply"), 200)
+                        and {"right", "wrong", "speak", "type", "ask", "image"} <= page.actions
                         and page.state.get("turn") == 1 and page.transitions.get(None) ==
                         [({"turn": n}, {}) for n in (2, 3, 4, 1)], "Incomplete conversation")
-                for action, count in (("speak", 6), ("type", 3), ("right", 3), ("wrong", 3), ("quiz", 3)):
+                require(page.connections == [("ask", "order", "reply"), ("speak", "reply", None),
+                                             ("type", "reply", None), ("image", "reply", "art")],
+                        "Incomplete café order slip")
+                for action, count in (("speak", 7), ("type", 4), ("right", 3), ("wrong", 3), ("quiz", 3)):
                     require(content.count(f'data-tb="{action}"') == count, "Incomplete conversation controls")
             elif activity['id'] == 'notebook':
                 require(page.inputs == {"read", "note"} and {"right", "wrong", "speak", "type"} <= page.actions

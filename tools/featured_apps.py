@@ -35,7 +35,7 @@ class Page(SavedPage):
         if tag == 'html':
             self.language = values.get('lang')
         self.tags.append(tag)
-        if tag not in ('meta', 'input'):
+        if tag not in ('meta', 'input', 'img'):
             self.stack.append(tag)
 
     def handle_endtag(self, tag):
@@ -127,6 +127,6 @@ def build(root):
     require('storybooks' in slugs and not templates, 'Missing featured app')
     require(paths == {p.relative_to(root).as_posix() for p in (root / 'apps').rglob('*.html')},
             'Unlisted app source')
-    # A smaller indent leaves room for the readable source in the 100 kB package.
-    data = (json.dumps(package, ensure_ascii=False, indent=1) + '\n').encode('utf-8')
+    # Trim only JSON whitespace. Public HTML remains readable and byte-identical.
+    data = (json.dumps(package, ensure_ascii=False, indent=0, separators=(',', ':')) + '\n').encode('utf-8')
     return rows, data
