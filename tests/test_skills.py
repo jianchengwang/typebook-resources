@@ -49,8 +49,8 @@ class StudySkillsTest(unittest.TestCase):
     def test_complete_and_reproducible(self):
         catalog = build_catalog(ROOT)
         self.assertEqual([r['command'] for r in catalog], ['english', 'typing', 'create', 'play'])
-        self.assertEqual([row['count'] for row in catalog], [5, 3, 4, 3])
-        revisions = {'english': 4, 'typing': 3, 'create': 3, 'play': 1}
+        self.assertEqual([row['count'] for row in catalog], [5, 3, 4, 7])
+        revisions = {'english': 4, 'typing': 3, 'create': 3, 'play': 2}
         for row in catalog:
             self.assertGreaterEqual(row['revision'], revisions[row['command']])
             self.assertLessEqual(row['body']['bytes'], 90000)
@@ -62,7 +62,7 @@ class StudySkillsTest(unittest.TestCase):
             self.assertEqual((ROOT / path).read_bytes(), data, path)
 
     def test_each_activity_has_three_independent_usable_examples(self):
-        self.assertEqual(len(self.examples), 15)
+        self.assertEqual(len(self.examples), 19)
         for key, activity in self.examples.items():
             with self.subTest(activity=key):
                 validate_examples(activity)

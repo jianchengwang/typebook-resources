@@ -6,13 +6,13 @@ import re
 from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
                                resource_files, safe_path, transaction_directory)
 from manifest_io import finish_manifest, load_manifest
-from skill_examples import validate_examples
+from skill_examples import GAME_SIZES, validate_examples
 
 CATALOG = 'catalogs/skills.json'
-SUPPORT = {'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py',
+SUPPORT = {'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py', 'tests/test_game_studio.py',
            'tools/verify.py', 'README.md', 'docs/prompts.md'}
 SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
-OUTPUTS = {'flashcards': 8, 'correction': 0, 'sentence': 0, 'practice': 6, 'explore': 0, 'game': 40,
+OUTPUTS = {'flashcards': 8, 'correction': 0, 'sentence': 0, 'practice': 6, 'explore': 0, 'game': 0,
            'typing': 900, 'storybook': 12, 'slides': 12, 'whiteboard': 0, 'html': 0}
 ORDER = ('english', 'typing', 'create', 'play')
 HEAD = {'schema_version', 'id', 'command', 'revision', 'title_i18n', 'description_i18n'}
@@ -49,7 +49,10 @@ def validate(spec, guide, slug):
     for activity in items:
         require(isinstance(activity, dict) and isinstance(activity.get('output'), str)
                 and activity['output'] in OUTPUTS, 'Unknown activity output')
-        limit = OUTPUTS[activity['output']]
+        minimum, limit = 1, OUTPUTS[activity['output']]
+        if activity['output'] == 'game':
+            require(isinstance(activity.get('id'), str) and activity['id'] in GAME_SIZES, 'Unknown game activity')
+            minimum, limit = GAME_SIZES[activity['id']]
         fields = {'id', 'title_i18n', 'output', 'instruction', 'demo_i18n'} | ({'sizes'} if limit else set())
         require(set(activity) == fields and line(activity['id'], 32) and SLUG.fullmatch(activity['id'])
                 and activity['id'] not in ids, 'Invalid activity')
@@ -59,7 +62,7 @@ def validate(spec, guide, slug):
         if limit:
             choices = activity['sizes']
             require(isinstance(choices, list) and 1 <= len(choices) <= 5
-                    and all(type(n) is int and 1 <= n <= limit for n in choices)
+                    and all(type(n) is int and minimum <= n <= limit for n in choices)
                     and choices == sorted(set(choices)), 'Invalid activity sizes')
         validate_examples(activity)
 
@@ -92,13 +95,31 @@ def make_plan(root):
     manifest = load_manifest(root)
     recorded = {item['path']: item for item in manifest['files']}
     payloads = {row[key]['path'] for row in rows for key in ('body', 'guide')}
+    # A renamed package replaces the two files of the previous revision at the same command.
+    # Unrelated missing resources still stop the build.
+    retired = set()
+    by_command = {row['command']: row for row in rows}
+    if (root / CATALOG).exists():
+        for old in json.loads((root / CATALOG).read_text()):
+            current = by_command.get(old['command'])
+            if not current or current['id'] == old['id']:
+                continue
+            require(SLUG.fullmatch(old['id']) and current['revision'] > old['revision'],
+                    'Rename requires a newer revision')
+            for key, name in [('body', 'skill.json'), ('guide', 'SKILL.md')]:
+                path = f"skills/{old['id']}/{name}"
+                require(old[key]['path'] == path and recorded.get(path, {}).get('category') == 'skill'
+                        and recorded[path]['sha256'] == old[key]['sha256'] and not (root / path).exists(),
+                        'Old package still present or absent from the verified inventory')
+                retired.add(path)
+                del recorded[path]
     outputs = {CATALOG: json_bytes(rows)}
     summary = json.loads((root / 'catalogs/summary.json').read_text())
     summary['skills'] = len(rows)
     outputs['catalogs/summary.json'] = json_bytes(summary)
     profile = json.loads((root / 'profiles/default.json').read_text())
     profile['skills'] = [row['id'] for row in rows]
-    profile['files'] = sorted(set(profile['files']) | payloads | {CATALOG})
+    profile['files'] = sorted((set(profile['files']) - retired) | payloads | {CATALOG})
     profile['payload_bytes'] = sum(len(outputs[p]) if p in outputs else safe_path(root, p).stat().st_size
                                    for p in profile['files'])
     outputs['profiles/default.json'] = json_bytes(profile)
@@ -115,7 +136,7 @@ def make_plan(root):
             entry.update(category='skill', source={'kind': 'original-typebook-skill'})
         entry.setdefault('category', 'catalog' if path == CATALOG else 'tooling')
     if not (root / CATALOG).exists() or (root / CATALOG).read_bytes() != outputs[CATALOG]:
-        manifest['revision'] = '2026-12-22-explore'
+        manifest['revision'] = '2026-12-22-game-studio'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))
     finish_manifest(manifest, outputs)

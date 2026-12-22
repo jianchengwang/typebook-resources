@@ -114,12 +114,110 @@ def explore(example):
     require(count <= 16 and controls and used == set(controls), "Too many blocks or unused control")
 
 
+# The free-creation sample is a grid. New requests can use any supported mode.
+GAME_SIZES = {"free": (0, 0), "quest": (0, 0), "quiz": (2, 20), "match": (3, 8),
+              "defend": (2, 40), "spell": (2, 40), "listen": (2, 40)}
+
+
+def reachable(seeds, neighbors):
+    seen = set(seeds)
+    pending = list(seen)
+    while pending:
+        for node in neighbors(pending.pop()):
+            if node not in seen:
+                seen.add(node)
+                pending.append(node)
+    return seen
+
+
+def grid(board):
+    items(board, 4, 10)
+    require(all(isinstance(s, str) and re.fullmatch(r"[#.SG*]{4,10}", s)
+                and len(s) == len(board[0]) for s in board), "Invalid grid shape or cell")
+    cells = {(x, y): c for y, line in enumerate(board) for x, c in enumerate(line) if c != "#"}
+    start = {p for p, c in cells.items() if c == "S"}
+    finish = {p for p, c in cells.items() if c == "G"}
+    stars = {p for p, c in cells.items() if c == "*"}
+    require(len(start) == len(finish) == 1 and 1 <= len(stars) <= 8, "Invalid grid targets")
+
+    def neighbors(point):
+        x, y = point
+        for cell in ((x - 1, y), (x + 1, y), (x, y - 1), (x, y + 1)):
+            if cell in cells:
+                yield cell
+
+    require((stars | finish) <= reachable(start, neighbors), "Unreachable star or finish")
+
+
+def quest(scenes):
+    forward, endings = {}, {}
+    for scene in items(scenes, 2, 32):
+        require(isinstance(scene, dict) and text(scene.get("id"), 24) and text(scene.get("text"), 400)
+                and re.fullmatch(r"[a-z][a-z0-9-]*", scene["id"]) and scene["id"] not in forward,
+                "Invalid or duplicate scene")
+        key = scene["id"]
+        destinations = forward[key] = set()
+        if "ending" in scene:
+            require(set(scene) == {"id", "text", "ending"} and scene["ending"] in ("win", "retry"),
+                    "Invalid quest ending")
+            endings[key] = scene["ending"]
+        else:
+            require(set(scene) == {"id", "text", "choices"}, "Missing choices or unknown scene field")
+            labels = set()
+            for choice in items(scene["choices"], 1, 5):
+                row(choice, label=80, to=24)
+                label = choice["label"].casefold()
+                require(label not in labels, "Duplicate choice")
+                labels.add(label)
+                destinations.add(choice["to"])
+    require(set(endings.values()) == {"win", "retry"} and any(len(v) > 1 for v in forward.values()),
+            "A quest needs a real choice and both outcomes")
+    reverse = {key: set() for key in forward}
+    for origin, targets in forward.items():
+        for target in targets:
+            require(target in reverse, "Missing quest destination")
+            reverse[target].add(origin)
+    require(reachable([scenes[0]["id"]], forward.get) == set(forward), "Unreachable scene")
+    require(reachable(endings, reverse.get) == set(forward), "Scene cannot reach an ending")
+
+
+def quiz(questions):
+    prompts = set()
+    for item in items(questions, *GAME_SIZES["quiz"]):
+        require(isinstance(item, dict), "Invalid quiz question")
+        fields = dict(item)
+        options = items(fields.pop("options", None), 2, 5)
+        row(fields, prompt=260, answer=100, why=260)
+        require(all(text(option, 100) for option in options) and fields["answer"] in options
+                and len({s.casefold() for s in options}) == len(options), "Expected one correct quiz option")
+        require(item["prompt"].casefold() not in prompts, "Duplicate quiz question")
+        prompts.add(item["prompt"].casefold())
+
+
+def pairs(entries):
+    for pair in items(entries, *GAME_SIZES["match"]):
+        row(pair, left=50, right=50)
+    for side in ("left", "right"):
+        require(len({pair[side].casefold() for pair in entries}) == len(entries), "Repeated matching label")
+
+
 def game(example, activity):
-    require(set(example) == {"type", "title", "mode", "theme", "words"}
-            and example["mode"] == activity["id"] in {"defend", "spell", "listen"}
-            and example["theme"] in {"garden", "space", "ocean"}, "Game mode or theme mismatch")
+    key = activity["id"]
+    mode = "grid" if key == "free" else key
+    require(key in GAME_SIZES and example.get("mode") == mode
+            and example.get("theme") in ("garden", "space", "ocean"), "Game mode or theme mismatch")
+    fields = {"type", "title", "mode", "theme"}
+    if mode in ("grid", "quest"):
+        require(text(example.get("goal"), 180), "Missing game goal")
+        fields.add("goal")
+    content, checker = {"grid": ("board", grid), "quest": ("scenes", quest),
+                        "quiz": ("questions", quiz), "match": ("pairs", pairs)}.get(mode, ("words", None))
+    require(set(example) == fields | {content}, "Unexpected game fields")
+    if checker:
+        checker(example[content])
+        return
     seen = set()
-    for item in items(example["words"], 2, 40):
+    for item in items(example["words"], *GAME_SIZES[key]):
         row(item, word=56, clue=220, hint=120, example=220)
         target = item["word"].lower()
         key = " ".join(target.replace("’", "'").rstrip("!?.,").split())

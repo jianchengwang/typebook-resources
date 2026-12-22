@@ -11,7 +11,7 @@ Check each file's relative path, byte length and SHA-256 before loading it.
   of `en`, `zh-CN` and `ja`. The object's `type` matches the activity's `output`.
   Open it directly with the matching widget or artifact renderer.
 
-Once installed, all 15 activities can open an example without a model or
+Once installed, all 19 activities can open an example without a model or
 network request. The host supplies the controls, grading, game engine and
 speech. Listening needs an available voice. Generating new content or sending
 an optional follow-up to a model is a separate action.
@@ -20,7 +20,8 @@ an optional follow-up to a model is a separate action.
 
 Try each exercise in each language. Use the controls in the host app with
 the network disabled after installation. Instructions, clues and feedback
-follow the selected language. Keep the English being practised intact.
+follow the player's language. For English practice, keep the target expressions
+in English.
 
 | Package | Try this | Pass condition |
 | --- | --- | --- |
@@ -29,14 +30,36 @@ follow the selected language. Keep the English being practised intact.
 | `/typing` | Type the bakery story, focus drill and dialogue. | The title stays outside the typing area. The three bodies contain 60, 51 and 62 English words. The drill revisits `bake`, `wait` and `share`. Dialogue turns start on separate lines. |
 | `/create` | Turn the storybook pages, present the puddle slides and swap the names on the umbrella whiteboard. | Follow Mia's paper boat from launch to rescue in five pages. Translations appear only in Chinese and Japanese editions. The slides distinguish observation from prediction. The board opens on its own and shows who lends to whom. |
 | `/create` | On the umbrella page, offer a pen, then ask to borrow it. | The first choice explains the mistake. The retry succeeds. Both verbs are available as game cards. Listen, type and save target the selected English sentence. The question and image controls prepare editable prompts for confirmation. |
+| `/play` | Open the space hunt. Plan a route for the rocket before moving. | The station is the finish. Collect all four stars first. From the start, take the top star, bottom-left star, bottom star and right star in that order for a 25-move route. |
+| `/play` | Help the moon whale twice, once from each viewpoint. | The tower and glass-bottom boat give different clues for three flashes. Choose the western reply, gold, gold, blue, to reunite the family. A wrong count and a wrong reply give distinct hints for the next attempt. |
+| `/play` | Try the shadow theater quiz and the solar system matching game. | Moving the paper star toward the lamp enlarges its shadow. Moving the lamp left shifts the shadow right. Each of four space objects fits just one clue. |
 | `/play` | Use the eight garden words in defense, spelling and listening. | The clue “You rest your head on it” points to `pillow`. The spelling hint gives `p` and six letters. Clues never name the answer. Check the audio without displaying the answer first. |
 
 When reviewing a new lesson, check that only one quiz option fits, every
 hint leaves the learner a decision, and feedback names the useful difference.
-For listening, remove sound-alike pairs such as `sea` and `see`. For an A1
+For listening, remove sound-alike pairs such as `sea` and `see`. For an A1 English
 request, prefer a concrete choice. At B1, ask for a reason or test the same
 idea in a new situation. If the learner wants feedback on work they have
 not supplied, request a short sample before correcting it.
+
+## Design a game
+
+Use `/play` for a topic the player cares about. Free creation selects the
+mechanic. For example, “Help a rover collect rocks and get home” calls for a
+grid, while “Investigate a missing museum exhibit” invites a choice of clues.
+Adapt difficulty through routes, decisions and evidence. Use language levels
+only when practising a language.
+
+Each example is a `game` object with a `title`, `theme` and `mode`. The host
+plays the game from data alone. Supply no scripts, remote assets or markup.
+
+| Activity | Example mode and content | Before publishing |
+| --- | --- | --- |
+| `free` | `grid` with `goal` and `board` | Walk from `S` to every `*` and finally `G` with four-way movement. Check any promised move count. |
+| `quest` | `quest` with `goal` and `scenes` | Trace each choice from the first scene. Check that all destinations exist, both endings are possible and no branch traps the player. |
+| `quiz` | `quiz` with `questions` | Give each item one exact answer and a short reason. Use 3, 5 or 8 questions. |
+| `match` | `match` with `pairs` | Use 3, 4 or 6 distinct pairs. Read each label against the entire opposite column. |
+| `defend`, `spell`, `listen` | Corresponding mode with `words` | Use 5, 8 or 12 words. Check that the same set works for each task without revealing the answer. |
 
 ## Author a timeline
 
@@ -83,7 +106,7 @@ python3 tools/rebuild_prompts.py --render builtin-english-companion --locale ja
 
 Increment the revision of each changed package. Keep `skill.json` within
 90,000 bytes and its guide within 12,000 bytes. Run the checks from the
-repository root. A clean rebuild has four packages, 45 localized examples
+repository root. A clean rebuild has four packages, 57 localized examples
 and three built-in modes.
 
 ```sh

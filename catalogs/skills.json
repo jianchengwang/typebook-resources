@@ -82,29 +82,29 @@
   },
   {
     "schema_version": 1,
-    "id": "word-arcade",
-    "revision": 1,
+    "id": "game-studio",
+    "revision": 2,
     "command": "play",
     "title_i18n": {
-      "en": "Word games",
-      "zh-CN": "单词游戏",
-      "ja": "単語ゲーム"
+      "en": "Game studio",
+      "zh-CN": "游戏工坊",
+      "ja": "ゲーム工房"
     },
     "description_i18n": {
-      "en": "Pick a topic and a game. Answer with a word, spelling or sound. Save your game to resume later.",
-      "zh-CN": "自选主题，闯关练习选词、拼写或听音。加入资料库后可以继续上次的进度。",
-      "ja": "テーマを決めて、単語選択、つづり、聞き取りに挑戦。マイ教材に保存して再開できます。"
+      "en": "Turn any topic into a playable maze, story adventure, quiz, matching game or word challenge.",
+      "zh-CN": "选个感兴趣的主题，玩迷宫寻宝、剧情冒险、知识挑战、配对游戏，或练习选词、拼写和听音。",
+      "ja": "好きなテーマで、迷路や物語の冒険、クイズ、ペア合わせ、英単語のゲームを作って遊べます。"
     },
-    "count": 3,
+    "count": 7,
     "body": {
-      "path": "skills/word-arcade/skill.json",
-      "sha256": "7a609a531dbe1183577aa7ce00f7b635be416266410650179617df53355a5739",
-      "bytes": 19038
+      "path": "skills/game-studio/skill.json",
+      "sha256": "8cf6386220acc766a87e7e0e304c995e376c86d1414e4321eea0b99192cba359",
+      "bytes": 43992
     },
     "guide": {
-      "path": "skills/word-arcade/SKILL.md",
-      "sha256": "6f9a82cb3b8171e4a2df0fb3f5336ba6782529c3f1ce8e1e5d1d7f670a20c62b",
-      "bytes": 2346
+      "path": "skills/game-studio/SKILL.md",
+      "sha256": "5f2e67a895e70e9306bc42bc7ff929f49607bc50f1e140d769d2b9722b843a09",
+      "bytes": 4482
     }
   }
 ]
