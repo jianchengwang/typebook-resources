@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-22-app-studio",
+  "revision": "2026-12-22-featured-apps",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -37,8 +37,8 @@
     },
     "summary": {
       "path": "catalogs/summary.json",
-      "bytes": 438,
-      "sha256": "f6ebe957d52fe4c14517654dc2d47344b59cef4c2a34bebe7d042ba06ba4b641"
+      "bytes": 451,
+      "sha256": "c6dc2b248b7ddceb6349bc08d88e5f41c6a02f5930be5bf071b4bddd32b7e2c8"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -48,14 +48,19 @@
     "skills": {
       "path": "catalogs/skills.json",
       "bytes": 3968,
-      "sha256": "55c5d406a3d4823dd69fd790aa533d3245d4845634a42a41a131c4f64eefdf17"
+      "sha256": "92508751a8e573a666178b89aefb787986a4a225b5168fc77625c87e24ee51c4"
+    },
+    "apps": {
+      "path": "catalogs/apps.json",
+      "bytes": 8239,
+      "sha256": "d78dcf170c96a7f63cc5084c57312c48cfaac98c0f4854f9d5c9cc0f8e9ce3a9"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 239780,
-      "sha256": "9b11701d592ed2962adbd506361840a8bda037b4f91436a670fffb736a60321f"
+      "bytes": 239889,
+      "sha256": "5ee44c0fbcec690afaa8cb12e8aa66026d7ff1f17c3bd7f5bba08f63e085228a"
     }
   },
   "counts": {
@@ -75,9 +80,10 @@
     "stored_chapter_payloads": 3203,
     "courses": 22,
     "speaking_lessons": 288,
-    "skills": 4
+    "skills": 4,
+    "apps": 4
   },
-  "total_bytes": 368189689,
+  "total_bytes": 368500747,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +98,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 317482,
-    "sha256": "f6ea76c3854e7e1cc7388a9b52461beda2703256d3bd27a83f998b4531db4949"
+    "bytes": 318843,
+    "sha256": "36257c4682cbd15bfcd542c0c7ef864144dc298dd04f457808d2e2e4c46c13c1"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 911098,
-    "sha256": "a26acd3288efc3aaae06d580c57e9b889adf9a79296bd83594eee487c44c7424"
+    "bytes": 917890,
+    "sha256": "672e1a5475a42facdb740bed570ec4c0fa50b4eba9a449354a54b8acc407c616"
   }
 }

@@ -3,6 +3,7 @@
 import argparse
 import json
 import re
+import featured_apps
 from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
                                resource_files, safe_path, transaction_directory)
 from manifest_io import finish_manifest, load_manifest
@@ -10,7 +11,8 @@ from skill_examples import GAME_SIZES, validate_examples
 
 CATALOG = 'catalogs/skills.json'
 SUPPORT = {'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py', 'tests/test_game_studio.py',
-           'tools/verify.py', 'README.md', 'docs/prompts.md'}
+           'tools/verify.py', 'README.md', 'docs/prompts.md', 'tools/featured_apps.py', 'tests/test_featured_apps.py',
+           featured_apps.FEATURED, 'apps/README.md', 'apps/storybooks/README.md'}
 SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
 OUTPUTS = {'flashcards': 8, 'correction': 0, 'sentence': 0, 'practice': 6, 'explore': 0, 'game': 0,
            'typing': 900, 'storybook': 12, 'slides': 12, 'whiteboard': 0, 'html': 0}
@@ -67,7 +69,7 @@ def validate(spec, guide, slug):
         validate_examples(activity)
 
 
-def build_catalog(root):
+def build_catalog(root, generated=None):
     rows = []
     base = root / 'skills'
     require(not base.is_symlink(), 'Invalid skills directory')
@@ -77,8 +79,13 @@ def build_catalog(root):
         def payload(name):
             path = folder / name
             limit = 100000 if name == 'skill.json' else 12000
-            require(path.is_file() and not path.is_symlink() and path.stat().st_size <= limit, 'Invalid skill file')
-            return path.read_bytes()
+            require(path.is_file() and not path.is_symlink(), 'Invalid skill file')
+            data = (generated or {}).get(path.relative_to(root).as_posix())
+            if data is None:
+                require(path.stat().st_size <= limit, 'Invalid skill file')
+                data = path.read_bytes()
+            require(len(data) <= limit, 'Oversized skill file')
+            return data
         body, guide = payload('skill.json'), payload('SKILL.md')
         spec = json.loads(body)
         validate(spec, guide.decode(), folder.name)
@@ -91,7 +98,11 @@ def build_catalog(root):
 
 
 def make_plan(root):
-    rows = build_catalog(root)
+    apps, pack = featured_apps.build(root)
+    sources = {ref['path']: ref for ref in featured_apps.source_refs(apps)}
+    app_sources = set(sources)
+    outputs = {featured_apps.PACKAGE: pack, featured_apps.CATALOG: json_bytes(apps)}
+    rows = build_catalog(root, outputs)
     manifest = load_manifest(root)
     recorded = {item['path']: item for item in manifest['files']}
     payloads = {row[key]['path'] for row in rows for key in ('body', 'guide')}
@@ -113,31 +124,45 @@ def make_plan(root):
                         'Old package still present or absent from the verified inventory')
                 retired.add(path)
                 del recorded[path]
-    outputs = {CATALOG: json_bytes(rows)}
+    outputs[CATALOG] = json_bytes(rows)
     summary = json.loads((root / 'catalogs/summary.json').read_text())
     summary['skills'] = len(rows)
+    summary['apps'] = len(apps)
     outputs['catalogs/summary.json'] = json_bytes(summary)
     profile = json.loads((root / 'profiles/default.json').read_text())
     profile['skills'] = [row['id'] for row in rows]
-    profile['files'] = sorted((set(profile['files']) - retired) | payloads | {CATALOG})
+    profile['apps'] = [app['slug'] for app in apps]
+    # The website compiles Storybooks and App studio already contains each template.
+    profile['files'] = sorted((set(profile['files']) - retired - app_sources) | payloads | {CATALOG, featured_apps.CATALOG})
     profile['payload_bytes'] = sum(len(outputs[p]) if p in outputs else safe_path(root, p).stat().st_size
                                    for p in profile['files'])
     outputs['profiles/default.json'] = json_bytes(profile)
     actual = {p.relative_to(root).as_posix() for p in resource_files(root)}
     require(not set(recorded) - actual, 'Missing recorded files')
-    require(not actual - set(recorded) - set(outputs) - SUPPORT - payloads, 'Unexpected resource files')
-    for path in sorted(set(outputs) | payloads | SUPPORT):
+    tracked = set(outputs) | payloads | SUPPORT | app_sources
+    require(not actual - set(recorded) - tracked, 'Unexpected resource files')
+    for path in sorted(tracked):
         file = safe_path(root, path)
         require(not file.is_symlink(), 'Symlinked file')
         entry = recorded.setdefault(path, {})
-        entry.update(body_ref(path, outputs[path] if path in outputs else file.read_bytes()))
-        entry.setdefault('content_type', {'.json': 'application/json', '.py': 'text/x-python', '.md': 'text/markdown'}[file.suffix])
+        if path in sources:
+            entry.update(sources[path])
+        else:
+            entry.update(body_ref(path, outputs[path] if path in outputs else file.read_bytes()))
+        entry.setdefault('content_type', {'.json': 'application/json', '.py': 'text/x-python',
+                                          '.md': 'text/markdown', '.html': 'text/html',
+                                          '.ts': 'text/plain', '.vue': 'text/plain'}[file.suffix])
         if path in payloads:
             entry.update(category='skill', source={'kind': 'original-typebook-skill'})
-        entry.setdefault('category', 'catalog' if path == CATALOG else 'tooling')
-    if not (root / CATALOG).exists() or (root / CATALOG).read_bytes() != outputs[CATALOG]:
-        manifest['revision'] = '2026-12-22-app-studio'
+        if path in app_sources:
+            entry.update(category='app', source={'kind': 'original-typebook-app'})
+        if file.suffix == '.md':
+            entry.setdefault('category', 'documentation')
+        entry.setdefault('category', 'catalog' if path in (CATALOG, featured_apps.CATALOG) else 'tooling')
+    if any(not (root / p).exists() or (root / p).read_bytes() != outputs[p] for p in (CATALOG, featured_apps.CATALOG)):
+        manifest['revision'] = '2026-12-22-featured-apps'
     manifest['catalogs']['skills'] = {'path': CATALOG}
+    manifest['catalogs']['apps'] = {'path': featured_apps.CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))
     finish_manifest(manifest, outputs)
     return outputs

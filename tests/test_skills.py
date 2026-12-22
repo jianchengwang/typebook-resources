@@ -50,7 +50,7 @@ class StudySkillsTest(unittest.TestCase):
         catalog = build_catalog(ROOT)
         self.assertEqual([r['command'] for r in catalog], ['english', 'typing', 'create', 'app'])
         self.assertEqual([row['count'] for row in catalog], [5, 3, 5, 10])
-        revisions = {'english': 4, 'typing': 3, 'create': 5, 'app': 4}
+        revisions = {'english': 4, 'typing': 3, 'create': 5, 'app': 5}
         for row in catalog:
             self.assertGreaterEqual(row['revision'], revisions[row['command']])
             self.assertLessEqual(row['body']['bytes'], 100000)

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beacon Bay</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.55 system-ui,sans-serif}
+  h1,h2,p{margin:0}
+  button,textarea,input{font:inherit;color:inherit}
+  button{border:0;background:none;font-size:.88rem;cursor:pointer;border-radius:12px;padding:.65rem .95rem;font-weight:630;min-height:44px;line-height:1.35;transition:filter .14s}
+  button:enabled:hover{filter:brightness(1.09)}
+  button:active{transform:translateY(1px)}
+  button:disabled{opacity:.45;cursor:default}
+  button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #ee9f47;outline-offset:3px}
+  .row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+  h1{font-size:clamp(1.45rem,4vw,2rem);line-height:1.28;letter-spacing:-.03em}
+  small{font-size:.8rem}
+  body{background:#eaf0f5;color:#102945;padding:clamp(6px,2.4vw,24px)}
+  main{max-width:780px;margin:auto;border-radius:22px;overflow:hidden;background:white;box-shadow:0 12px 28px #30506e13}
+  header,footer{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:1rem clamp(.85rem,3.6vw,1.85rem)}
+  header p{font-size:.95rem;max-width:37rem;color:#475f75;margin-top:6px}
+  .count{display:flex;align-items:center;gap:.55rem;border-radius:30px;background:#e6f2fc;color:#144575;font-size:.9rem;padding:4px 14px}
+  .count b{font-size:1.28rem;font-variant-numeric:tabular-nums}
+  .sky{position:relative;isolation:isolate;background:radial-gradient(circle at 80% 18%,#fff2c3 0 18px,#ffd28016 19px 34px,transparent 35px),linear-gradient(160deg,#112641,#27568a 56%,#d58583);overflow:hidden;color:white}
+  .sky:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(circle at 25% 14%,#fff 1px,transparent 1.6px) 0 0/96px 82px,radial-gradient(circle at 62% 31%,#fff8 1px,transparent 1.5px) 0 0/61px 56px}
+  .sky:after{content:"";position:absolute;z-index:-1;inset:145px 0 0;background:repeating-linear-gradient(170deg,#559fc735 0 3px,transparent 4px 10px),linear-gradient(#276589,#153a60 52%,#142f4f)}
+  .lamps,.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:8px}
+  .lamps{height:200px;align-items:end;padding:0 4% 14px}
+  .tower{position:relative;display:grid;justify-items:center}
+  .tower:before{content:"";width:46px;height:62px;clip-path:polygon(22% 0,78% 0,100% 100%,0 100%);background:linear-gradient(100deg,transparent 55%,#0b233443 55%),repeating-linear-gradient(-20deg,#eee8d6 0 16px,#d26348 16px 32px);border-bottom:5px solid #081e35;box-sizing:border-box}
+  .tower:after{content:"";position:absolute;background:#0a2036;border-radius:50%;width:84%;max-width:124px;height:15px;top:54px;z-index:-1}
+  .tower:nth-child(2):before{height:88px}
+  .tower:nth-child(2):after{top:80px}
+  .tower i{position:absolute;bottom:calc(100% - 2px);height:25px;width:36px;background:#233e54;border:4px solid #0c253d;border-radius:4px}
+  .tower i:before{content:"";position:absolute;left:-8px;top:-20px;width:44px;height:17px;background:#ea7952;clip-path:polygon(50% 0,100% 100%,0 100%)}
+  .tower.on i{background:#ffe799;box-shadow:0 0 24px 7px #ffcb5969}
+  .on i:after{content:"";position:absolute;z-index:-1;inset:-16px -8vw;background:linear-gradient(90deg,transparent,#ffde75b0,transparent);clip-path:polygon(0 0,50% 40%,100% 0,100% 100%,50% 60%,0 100%)}
+  .tower small{margin-top:11px;letter-spacing:.06em;color:#d7e8f8}
+  .on small{color:#ffe794;font-weight:750}
+  .keys{padding:6px clamp(8px,3vw,26px) 21px}
+  .keys button,.win button{background:#ffda86;color:#222836;box-shadow:inset 0 -3px #e3aa4b;min-height:48px;padding:.55rem .35rem;font-weight:750}
+  .keys button:active{transform:translateY(2px)}
+  .win{text-align:center;padding:0 12px 18px}
+  .win strong{font-size:1.2rem;color:#ffda86}
+  .win button{margin:8px auto 0}
+  footer{gap:.7rem}
+  footer button{background:#e7f1fa;color:#204971}
+  footer small{color:#54677c}
+  details{margin:0 clamp(.85rem,3.6vw,1.85rem) 1rem;font-size:.9rem;color:#425c72}
+  summary{cursor:pointer;font-weight:660}
+  .keys button:focus-visible{outline-color:white}
+  @media(max-width:520px){
+    h1{font-size:1.25rem}
+    .count{font-size:.8rem;padding:3px 10px}
+    .count b{font-size:1rem}
+    header{padding-block:.7rem}
+    header p{font-size:.84rem}
+    .keys button{font-size:.77rem}
+    .tower small{font-size:.72rem}
+    .row{gap:5px}
+    button{font-size:.8rem;padding:.55rem .72rem}
+  }
+  summary{min-height:44px;padding-top:8px}
+</style>
+</head>
+<body>
+<main data-tb="app" data-state='{"lamps":"101","moves":0}'>
+  <header>
+    <div class="row" style="justify-content:space-between;width:100%">
+      <h1>Beacon Bay</h1>
+      <span class="count">Moves <b data-bind="moves">0</b></span>
+    </div>
+    <p>Light all three beacons to guide the mail boat home. Each switch flips every light named on it. Can you do it in three moves?</p>
+  </header>
+  <div class="sky" aria-live="polite">
+    <section data-show="lamps=000">
+      <div class="lamps">
+        <div class="tower"><i></i><small>Off</small></div>
+        <div class="tower"><i></i><small>Off</small></div>
+        <div class="tower"><i></i><small>Off</small></div>
+      </div>
+      <div class="keys">
+        <button data-tb="update" data-set='{"lamps":"110"}' data-add='{"moves":1}'>Left + middle</button>
+        <button data-tb="update" data-set='{"lamps":"111"}' data-add='{"moves":1}'>All three</button>
+        <button data-tb="update" data-set='{"lamps":"011"}' data-add='{"moves":1}'>Middle + right</button>
+      </div>
+    </section>
+    <section data-show="lamps=001">
+      <div class="lamps">
+        <div class="tower"><i></i><small>Off</small></div>
+        <div class="tower"><i></i><small>Off</small></div>
+        <div class="tower on"><i></i><small>On</small></div>
+      </div>
+      <div class="keys">
+        <button data-tb="update" data-set='{"lamps":"111"}' data-add='{"moves":1}'>Left + middle</button>
+        <button data-tb="update" data-set='{"lamps":"110"}' data-add='{"moves":1}'>All three</button>
+        <button data-tb="update" data-set='{"lamps":"010"}' data-add='{"moves":1}'>Middle + right</button>
+      </div>
+    </section>
+    <section data-show="lamps=010">
+      <div class="lamps">
+        <div class="tower"><i></i><small>Off</small></div>
+        <div class="tower on"><i></i><small>On</small></div>
+        <div class="tower"><i></i><small>Off</small></div>
+      </div>
+      <div class="keys">
+        <button data-tb="update" data-set='{"lamps":"100"}' data-add='{"moves":1}'>Left + middle</button>
+        <button data-tb="update" data-set='{"lamps":"101"}' data-add='{"moves":1}'>All three</button>
+        <button data-tb="update" data-set='{"lamps":"001"}' data-add='{"moves":1}'>Middle + right</button>
+      </div>
+    </section>
+    <section data-show="lamps=011">
+      <div class="lamps">
+        <div class="tower"><i></i><small>Off</small></div>
+        <div class="tower on"><i></i><small>On</small></div>
+        <div class="tower on"><i></i><small>On</small></div>
+      </div>
+      <div class="keys">
+        <button data-tb="update" data-set='{"lamps":"101"}' data-add='{"moves":1}'>Left + middle</button>
+        <button data-tb="update" data-set='{"lamps":"100"}' data-add='{"moves":1}'>All three</button>
+        <button data-tb="update" data-set='{"lamps":"000"}' data-add='{"moves":1}'>Middle + right</button>
+      </div>
+    </section>
+    <section data-show="lamps=100">
+      <div class="lamps">
+        <div class="tower on"><i></i><small>On</small></div>
+        <div class="tower"><i></i><small>Off</small></div>
+        <div class="tower"><i></i><small>Off</small></div>
+      </div>
+      <div class="keys">
+        <button data-tb="update" data-set='{"lamps":"010"}' data-add='{"moves":1}'>Left + middle</button>
+        <button data-tb="update" data-set='{"lamps":"011"}' data-add='{"moves":1}'>All three</button>
+        <button data-tb="update" data-set='{"lamps":"111"}' data-add='{"moves":1}'>Middle + right</button>
+      </div>
+    </section>
+    <section data-show="lamps=101">
+      <div class="lamps">
+        <div class="tower on"><i></i><small>On</small></div>
+        <div class="tower"><i></i><small>Off</small></div>
+        <div class="tower on"><i></i><small>On</small></div>
+      </div>
+      <div class="keys">
+        <button data-tb="update" data-set='{"lamps":"011"}' data-add='{"moves":1}'>Left + middle</button>
+        <button data-tb="update" data-set='{"lamps":"010"}' data-add='{"moves":1}'>All three</button>
+        <button data-tb="update" data-set='{"lamps":"110"}' data-add='{"moves":1}'>Middle + right</button>
+      </div>
+    </section>
+    <section data-show="lamps=110">
+      <div class="lamps">
+        <div class="tower on"><i></i><small>On</small></div>
+        <div class="tower on"><i></i><small>On</small></div>
+        <div class="tower"><i></i><small>Off</small></div>
+      </div>
+      <div class="keys">
+        <button data-tb="update" data-set='{"lamps":"000"}' data-add='{"moves":1}'>Left + middle</button>
+        <button data-tb="update" data-set='{"lamps":"001"}' data-add='{"moves":1}'>All three</button>
+        <button data-tb="update" data-set='{"lamps":"101"}' data-add='{"moves":1}'>Middle + right</button>
+      </div>
+    </section>
+    <section data-show="lamps=111">
+      <div class="lamps">
+        <div class="tower on"><i></i><small>On</small></div>
+        <div class="tower on"><i></i><small>On</small></div>
+        <div class="tower on"><i></i><small>On</small></div>
+      </div>
+      <div class="win">
+        <strong>The mail boat is home!</strong>
+        <p>All three beams now point the way.</p>
+        <button data-tb="reset">Play again</button>
+      </div>
+    </section>
+  </div>
+  <footer>
+    <small>Save your position before trying a route.</small>
+    <div class="row">
+      <button data-tb="checkpoint">Set checkpoint</button>
+      <button data-tb="restore">Go back</button>
+    </div>
+  </footer>
+  <details>
+    <summary>Show a hint</summary>
+    <p>From the starting pattern, each outer lamp must change twice. The middle one needs an odd number of changes.</p>
+  </details>
+</main>
+</body>
+</html>

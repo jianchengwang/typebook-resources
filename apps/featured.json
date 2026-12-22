@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "storybooks",
+    "kind": "package",
+    "entry": "storybooks",
+    "name_i18n": {
+      "en": "Storybooks",
+      "zh-CN": "故事书",
+      "ja": "絵本"
+    },
+    "description_i18n": {
+      "en": "Write and illustrate a story, save it on your shelf and practise typing a favorite page.",
+      "zh-CN": "写故事、配插画，放进自己的书架。翻到喜欢的一页，还可以听读和跟打。",
+      "ja": "お話に絵を添えて自分の本棚へ。好きなページを開いて、音読やタイピングの練習もできます。"
+    }
+  },
+  {
+    "slug": "seven-steps",
+    "kind": "template",
+    "template": {"skill": "app-studio", "activity": "build"},
+    "description_i18n": {
+      "en": "Choose one small goal for seven days. Check off each attempt and review what helped.",
+      "zh-CN": "选一个小目标试七天，每天打卡，回顾哪些做法帮你坚持了下来。",
+      "ja": "小さな目標を一つ決め、試した日にチェック。7日後に、続けるのに役立ったことを振り返ろう。"
+    }
+  },
+  {
+    "slug": "cafe",
+    "kind": "template",
+    "template": {"skill": "app-studio", "activity": "cafe"},
+    "description_i18n": {
+      "en": "Listen to the barista, try three replies and type a new order in English.",
+      "zh-CN": "听店员用英语提问，练习三轮对话，再换一种饮料，自己写下点单的话。",
+      "ja": "店員の英語を聞いて、3回のやりとりを練習。最後は別の飲み物を自分の言葉で注文しよう。"
+    }
+  },
+  {
+    "slug": "beacon-bay",
+    "kind": "template",
+    "template": {"skill": "app-studio", "activity": "web"},
+    "description_i18n": {
+      "en": "Each switch flips several lights. Can you light all three beacons in three moves and guide the mail boat home?",
+      "zh-CN": "每个开关会同时切换几盏灯。你能用三步点亮三座灯塔，带邮船回家吗？",
+      "ja": "一つのスイッチで複数の灯りが切り替わる。3手で灯台を全部ともして、郵便船を港に導けるかな？"
+    }
+  }
+]

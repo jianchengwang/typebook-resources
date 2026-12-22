@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>街角咖啡馆</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}
+  header{border-radius:22px;padding:24px;background:#78432f;color:#fff}
+  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}
+  small{letter-spacing:2px;color:#f7db96}
+  article{padding:18px 0}
+  p{margin:6px 0 12px}
+  button,label,textarea{font:inherit}
+  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}
+  button{min-height:44px;padding:9px 14px;max-width:100%;background:#f2e7d9;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}
+  button:disabled{opacity:.45}
+  button:hover{background:#f5dfac}
+  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}
+  p[lang]{font:26px/1.33 Georgia,serif;margin-top:12px}
+  article{min-height:250px}
+  article button[data-tb=update]{background:#78432f;color:white}
+  section{padding-top:12px}
+  :focus-visible{outline:3px solid #176688;outline-offset:2px}
+  footer button:last-child{background:transparent;text-decoration:underline}
+  summary{cursor:pointer;font-weight:600;padding:10px 0}
+  section button{display:block;width:100%;text-align:left}
+  details p[lang]{font-size:20px}
+  article>button:last-child{margin-top:12px}
+</style>
+</head>
+<body>
+<main data-tb="app" data-state='{"turn":1,"order":""}'>
+  <header>
+    <small>CAFÉ　/　A1</small>
+    <h1>街角咖啡馆</h1>
+  </header>
+  <article data-show="turn=1">
+    <b>01 / 03</b>
+    <p lang="en" data-tb="passage">What can I get you?</p>
+    <button data-tb="speak" data-text="What can I get you?">听一听</button>
+    <section data-tb="quiz" data-bind="q1">
+      <p>想点一杯热巧克力。</p>
+      <button lang="en" data-tb="right" data-text="Could I have…? 是礼貌的点单方式。">Could I have a hot chocolate, please?</button>
+      <button lang="en" data-tb="wrong" data-text="你刚开始点单，这句话在问已经点好的饮料在哪。">Where is my hot chocolate?</button>
+    </section>
+    <details>
+      <summary>练习回答</summary>
+      <p data-tb="passage" lang="en">Could I have a hot chocolate, please?</p>
+      <button data-tb="speak" data-text="Could I have a hot chocolate, please?">听一听</button>
+      <button data-tb="type" data-text="Could I have a hot chocolate, please?">跟打</button>
+    </details>
+    <button data-tb="update" data-set='{"turn":2}'>下一步</button>
+  </article>
+  <article data-show="turn=2">
+    <b>02 / 03</b>
+    <p lang="en" data-tb="passage">For here or to go?</p>
+    <button data-tb="speak" data-text="For here or to go?">听一听</button>
+    <section data-tb="quiz" data-bind="q2">
+      <p>想留在店里喝。</p>
+      <button lang="en" data-tb="wrong" data-text="To go 是打包带走。">To go, please.</button>
+      <button lang="en" data-tb="right" data-text="For here 表示在店里享用。">For here, please.</button>
+    </section>
+    <details>
+      <summary>练习回答</summary>
+      <p data-tb="passage" lang="en">For here, please.</p>
+      <button data-tb="speak" data-text="For here, please.">听一听</button>
+      <button data-tb="type" data-text="For here, please.">跟打</button>
+    </details>
+    <button data-tb="update" data-set='{"turn":3}'>下一步</button>
+  </article>
+  <article data-show="turn=3">
+    <b>03 / 03</b>
+    <p lang="en" data-tb="passage">Would you like a cookie, too?</p>
+    <button data-tb="speak" data-text="Would you like a cookie, too?">听一听</button>
+    <section data-tb="quiz" data-bind="q3">
+      <p>礼貌地谢绝饼干。</p>
+      <button lang="en" data-tb="right" data-text="既表达了感谢，又说明点好了。">No, thank you. That's all.</button>
+      <button lang="en" data-tb="wrong" data-text="这句话表示你想要饼干。">Yes, please.</button>
+    </section>
+    <details>
+      <summary>练习回答</summary>
+      <p data-tb="passage" lang="en">No, thank you. That's all.</p>
+      <button data-tb="speak" data-text="No, thank you. That's all.">听一听</button>
+      <button data-tb="type" data-text="No, thank you. That's all.">跟打</button>
+    </details>
+    <button data-tb="update" data-set='{"turn":4}'>下一步</button>
+  </article>
+  <article data-show="turn=4">
+    <h2>换你来点单</h2>
+    <label>试着换种饮料，再说明堂食还是外带。
+      <textarea lang="en" rows="3" data-bind="order"></textarea>
+    </label>
+    <button data-tb="update" data-set='{"turn":1}'>回看回答</button>
+  </article>
+  <footer>
+    <button data-tb="checkpoint">留份草稿</button>
+    <button data-tb="restore">恢复草稿</button>
+    <button data-tb="reset">重新开始</button>
+  </footer>
+</main>
+</body>
+</html>

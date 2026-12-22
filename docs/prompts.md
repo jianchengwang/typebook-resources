@@ -30,7 +30,7 @@ in English.
 | `/typing` | Type the bakery story, focus drill and dialogue. | The title stays outside the typing area. The three bodies contain 60, 51 and 62 English words. The drill revisits `bake`, `wait` and `share`. Dialogue turns start on separate lines. |
 | `/create` | Turn the storybook pages, present the puddle slides and swap the names on the umbrella whiteboard. | Follow Mia's paper boat from launch to rescue in five pages. Translations appear only in Chinese and Japanese editions. The slides distinguish observation from prediction. The board opens on its own and shows who lends to whom. |
 | `/create` | On the umbrella page, offer a pen, then ask to borrow it. | The first choice explains the mistake. The retry succeeds. Both verbs are available as game cards. Listen, type and save target the selected English sentence. The question and image controls prepare editable prompts for confirmation. |
-| `/create` | In the reading journal, write a prediction, check off reading and keep a draft. Edit it and restore the draft. | The earlier version, checkmark, counter and quiz answer return. Add to materials and reopen to resume. |
+| `/create` | In the reading journal, write a prediction, check off reading and keep a draft. Edit it and restore the draft. | The earlier version, checkmark, counter and quiz answer return. Install in the app library and reopen to resume. |
 | `/app` | Set a goal in Seven small steps. Check each day and review your week. | The last check unlocks a reflection. Restore a draft to try a different plan. |
 | `/app` | Listen to the café server. Choose a reply and type it. | Each of three choices has feedback. Order a different drink at the end. |
 | `/app` | In Beacon Bay, try the left pair and set a checkpoint. Try a different choice, restore, then flip all and the right pair. | The count returns to one on restore and all three lamps light in three moves. |
@@ -65,7 +65,11 @@ plays the game from data alone. Supply no scripts, remote assets or markup.
 | `match` | `match` with `pairs` | Use 3, 4 or 6 distinct pairs. Read each label against the entire opposite column. |
 | `defend`, `spell`, `listen` | Corresponding mode with `words` | Use 5, 8 or 12 words. Check that the same set works for each task without revealing the answer. |
 
-The `web` activity uses a self-contained `html` object with a `data-tb="app"` root. The same storage controls work in the `notebook` activity. These examples require no executable scripts. The application treats the HTML source and local progress as separate fields of a single material.
+The `build`, `cafe` and `web` activities use self-contained `html` objects with
+one `data-tb="app"` root. Edit the [public HTML sources](../apps/README.md)
+and rebuild the package to update all examples. The same storage controls
+work in the `notebook` activity. Saving a page to materials retains its source.
+Install an app in the app library for local progress across sessions.
 
 ## Author a timeline
 
@@ -111,9 +115,9 @@ python3 tools/rebuild_prompts.py --render builtin-english-companion --locale ja
 ## Publish checks
 
 Increment the revision of each changed package. Keep `skill.json` within
-90,000 bytes and its guide within 12,000 bytes. Run the checks from the
-repository root. A clean rebuild has four packages, 63 localized examples
-and three built-in modes.
+100,000 bytes and its guide within 12,000 bytes. Run the checks from the
+repository root. A clean rebuild has four skill packages, 69 localized
+examples, four featured apps and three built-in modes.
 
 ```sh
 python3 tools/rebuild_skills.py --write

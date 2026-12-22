@@ -1,8 +1,9 @@
 # TypeBook Resources
 
-Standalone official resource catalog extracted from TypeBook.fun on November 2,
-2026. This independent public repository contains resources, catalogs and validation tools;
-the application source remains in its existing repository.
+TypeBook's public resource catalog began with an export on November 2, 2026.
+This repository includes study materials, the official Storybooks package,
+editable app templates and tools to verify them. The TypeBook platform has
+its own application repository.
 
 ## Contents
 
@@ -14,6 +15,7 @@ the application source remains in its existing repository.
 | Dictionaries | 48 dictionaries, 82,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 4 packages, 23 activities and 69 ready-to-use examples in English, simplified Chinese and Japanese |
+| [Featured apps](apps/README.md) | Storybooks and three editable templates with complete English, Chinese and Japanese HTML sources |
 | Built-in modes | 3 source definitions for the application build |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
@@ -77,6 +79,14 @@ The existing English `title`, chapter text and original credits are unchanged.
 See [the field contract and reproducible editing workflow](docs/book-titles.md).
 Application integration is separate; this resource update does not deploy the site.
 
+## Featured apps
+
+Read the [Storybooks package](apps/storybooks/README.md), follow a goal from
+input to review in [Seven small steps](apps/seven-steps/en.html), practise
+ordering at a [café](apps/cafe/en.html) or trace the light switches in
+[Beacon Bay](apps/beacon-bay/en.html). The [source guide](apps/README.md)
+links all nine HTML pages and shows what to change first.
+
 ## Activity packages
 
 Choose a package from the [study catalog](catalogs/skills.json), open an
@@ -114,6 +124,8 @@ articles/starter/            Existing additional starter articles
 dictionaries/                Complete official dictionary JSON
 prompts/                     Three built-in mode sources and translations for the app build
 skills/                      Package guides, activity controls and localized offline examples
+apps/                        Storybooks source package and editable localized HTML templates
+catalogs/apps.json           Featured apps, entry points, activity links and source checksums
 live2d/models/               All eight model directories and their dependencies
 paradee/, onnx-runtime/      Existing browser speech assets
 tools/verify.py              Offline integrity and dependency checks
@@ -126,6 +138,7 @@ tools/story_anthology.py     Shared-body anthology and reversible old/new ID map
 catalogs/standalone-readers.json  Preserved short-reader records, not public listings
 tools/rebuild_prompts.py     Check and index built-in mode sources
 tools/rebuild_skills.py      Validate and index activity packages
+tools/featured_apps.py       Check public app sources and embed the template examples
 tools/skill_examples.py      Check exercise content, grading and offline interactions
 tests/                       Offline importer, prompt and skill regression tests
 docs/                       Hosting, frontend integration and rights notes
@@ -155,7 +168,7 @@ python3 -m unittest discover -s tests -v
 
 The validator checks every recorded file's size and SHA-256, dictionary entry
 counts, anthology/archive mappings, per-story credits, chapter references,
-built-in modes, activity packages, offline examples, model dependencies and
+built-in modes, activity packages, published app sources, offline examples, model dependencies and
 the default profile. Application integration needs a separate test.
 
 ## Recommended distribution

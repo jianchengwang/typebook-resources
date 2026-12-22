@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café conversations</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#fcfaf5;color:#233d37;font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+  main{max-width:700px;padding:clamp(14px,4vw,36px);margin:auto}
+  header{border-radius:22px;padding:24px;background:#78432f;color:#fff}
+  h1{font-size:clamp(25px,5vw,34px);margin:4px 0}
+  small{letter-spacing:2px;color:#f7db96}
+  article{padding:18px 0}
+  p{margin:6px 0 12px}
+  button,label,textarea{font:inherit}
+  textarea{display:block;margin:6px 0 12px;resize:vertical;border:1px solid #87978d;border-radius:12px;padding:12px;width:100%;background:#fff;color:inherit}
+  button{min-height:44px;padding:9px 14px;max-width:100%;background:#f2e7d9;color:inherit;border:0;border-radius:12px;margin:3px 6px 4px 0;cursor:pointer}
+  button:disabled{opacity:.45}
+  button:hover{background:#f5dfac}
+  footer{border-top:1px solid #ddded6;padding-top:14px;font-size:14px}
+  p[lang]{font:26px/1.33 Georgia,serif;margin-top:12px}
+  article{min-height:250px}
+  article button[data-tb=update]{background:#78432f;color:white}
+  section{padding-top:12px}
+  :focus-visible{outline:3px solid #176688;outline-offset:2px}
+  footer button:last-child{background:transparent;text-decoration:underline}
+  summary{cursor:pointer;font-weight:600;padding:10px 0}
+  section button{display:block;width:100%;text-align:left}
+  details p[lang]{font-size:20px}
+  article>button:last-child{margin-top:12px}
+</style>
+</head>
+<body>
+<main data-tb="app" data-state='{"turn":1,"order":""}'>
+  <header>
+    <small>CAFÉ　/　A1</small>
+    <h1>Café conversations</h1>
+  </header>
+  <article data-show="turn=1">
+    <b>01 / 03</b>
+    <p lang="en" data-tb="passage">What can I get you?</p>
+    <button data-tb="speak" data-text="What can I get you?">Listen</button>
+    <section data-tb="quiz" data-bind="q1">
+      <p>Ask for a hot chocolate.</p>
+      <button lang="en" data-tb="right" data-text="Could I have…? is a polite request.">Could I have a hot chocolate, please?</button>
+      <button lang="en" data-tb="wrong" data-text="You are placing a new order. “Where” asks about a drink you already ordered.">Where is my hot chocolate?</button>
+    </section>
+    <details>
+      <summary>Practise the reply</summary>
+      <p data-tb="passage" lang="en">Could I have a hot chocolate, please?</p>
+      <button data-tb="speak" data-text="Could I have a hot chocolate, please?">Listen</button>
+      <button data-tb="type" data-text="Could I have a hot chocolate, please?">Type it</button>
+    </details>
+    <button data-tb="update" data-set='{"turn":2}'>Next</button>
+  </article>
+  <article data-show="turn=2">
+    <b>02 / 03</b>
+    <p lang="en" data-tb="passage">For here or to go?</p>
+    <button data-tb="speak" data-text="For here or to go?">Listen</button>
+    <section data-tb="quiz" data-bind="q2">
+      <p>You want to stay.</p>
+      <button lang="en" data-tb="wrong" data-text="To go means you are taking it away.">To go, please.</button>
+      <button lang="en" data-tb="right" data-text="For here means you are staying.">For here, please.</button>
+    </section>
+    <details>
+      <summary>Practise the reply</summary>
+      <p data-tb="passage" lang="en">For here, please.</p>
+      <button data-tb="speak" data-text="For here, please.">Listen</button>
+      <button data-tb="type" data-text="For here, please.">Type it</button>
+    </details>
+    <button data-tb="update" data-set='{"turn":3}'>Next</button>
+  </article>
+  <article data-show="turn=3">
+    <b>03 / 03</b>
+    <p lang="en" data-tb="passage">Would you like a cookie, too?</p>
+    <button data-tb="speak" data-text="Would you like a cookie, too?">Listen</button>
+    <section data-tb="quiz" data-bind="q3">
+      <p>Decline politely.</p>
+      <button lang="en" data-tb="right" data-text="You thanked the server and finished your order.">No, thank you. That's all.</button>
+      <button lang="en" data-tb="wrong" data-text="That accepts the offer.">Yes, please.</button>
+    </section>
+    <details>
+      <summary>Practise the reply</summary>
+      <p data-tb="passage" lang="en">No, thank you. That's all.</p>
+      <button data-tb="speak" data-text="No, thank you. That's all.">Listen</button>
+      <button data-tb="type" data-text="No, thank you. That's all.">Type it</button>
+    </details>
+    <button data-tb="update" data-set='{"turn":4}'>Next</button>
+  </article>
+  <article data-show="turn=4">
+    <h2>Your turn at the counter</h2>
+    <label>Order another drink and say where you want to drink it.
+      <textarea lang="en" rows="3" data-bind="order"></textarea>
+    </label>
+    <button data-tb="update" data-set='{"turn":1}'>Review answers</button>
+  </article>
+  <footer>
+    <button data-tb="checkpoint">Keep a draft</button>
+    <button data-tb="restore">Restore draft</button>
+    <button data-tb="reset">Start over</button>
+  </footer>
+</main>
+</body>
+</html>

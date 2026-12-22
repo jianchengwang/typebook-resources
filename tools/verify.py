@@ -4,6 +4,7 @@ import hashlib
 import json
 import pathlib
 import sys
+import featured_apps
 from manifest_io import load_manifest
 from rebuild_skills import build_catalog
 from rebuild_metadata import localized_dictionaries
@@ -181,6 +182,12 @@ def main():
     skills = build_catalog(ROOT)
     require(skills == catalogs.get('skills'), 'Skill package or checksum differs from the index')
     require(len(skills) == catalogs['summary']['skills'] == manifest['counts']['skills'], 'Skill count mismatch')
+    apps, pack = featured_apps.build(ROOT)
+    require(apps == catalogs.get('apps') and len(apps) == catalogs['summary']['apps'], 'App catalog mismatch')
+    require(pack == safe_path(featured_apps.PACKAGE).read_bytes(), 'App studio differs from the public sources')
+    app_sources = list(featured_apps.source_refs(apps))
+    for ref in app_sources:
+        verify_body(ref)
     prompt_sources = {p["id"]: p for p in load_prompts(ROOT)}
     require(set(prompt_sources) == {p["id"] for p in catalogs["prompts"]}, "Prompt source/catalog IDs differ")
     for prompt in catalogs["prompts"]:
@@ -209,6 +216,8 @@ def main():
     require(sum(recorded[path]["bytes"] for path in profile["files"]) == profile["payload_bytes"], "Default-profile size mismatch")
     default_paths = set(profile["files"])
     require(profile['skills'] == [row['id'] for row in skills], 'Default profile skill mismatch')
+    require(profile['apps'] == [app['slug'] for app in apps] and featured_apps.CATALOG in default_paths
+            and not any(ref['path'] in default_paths for ref in app_sources), 'Default profile app mismatch')
     installed_packages = {path for path in default_paths if path.startswith('skills/')}
     expected_packages = {row[key]['path'] for row in skills for key in ('body', 'guide')}
     require('catalogs/skills.json' in default_paths and installed_packages == expected_packages,
@@ -232,6 +241,7 @@ def main():
         "dictionaries": len(catalogs["dictionaries"]), "dictionary_entries": dictionary_entries,
         "articles": len(catalogs["articles"]), "collections": len(catalogs["collections"]),
         "skills": len(skills), "skill_activities": sum(row["count"] for row in skills),
+        "featured_apps": len(apps), "app_sources_verified": len(app_sources),
         "prompts": len(catalogs["prompts"]),
         "built_in_modes_verified": len(catalogs["prompts"]),
         "offline_skill_examples": sum(row["count"] for row in skills) * 3,
