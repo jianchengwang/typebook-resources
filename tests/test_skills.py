@@ -49,8 +49,8 @@ class StudySkillsTest(unittest.TestCase):
     def test_complete_and_reproducible(self):
         catalog = build_catalog(ROOT)
         self.assertEqual([r['command'] for r in catalog], ['english', 'typing', 'create', 'play'])
-        self.assertEqual([row['count'] for row in catalog], [5, 3, 4, 7])
-        revisions = {'english': 4, 'typing': 3, 'create': 3, 'play': 2}
+        self.assertEqual([row['count'] for row in catalog], [5, 3, 5, 8])
+        revisions = {'english': 4, 'typing': 3, 'create': 4, 'play': 3}
         for row in catalog:
             self.assertGreaterEqual(row['revision'], revisions[row['command']])
             self.assertLessEqual(row['body']['bytes'], 90000)
@@ -62,7 +62,7 @@ class StudySkillsTest(unittest.TestCase):
             self.assertEqual((ROOT / path).read_bytes(), data, path)
 
     def test_each_activity_has_three_independent_usable_examples(self):
-        self.assertEqual(len(self.examples), 19)
+        self.assertEqual(len(self.examples), 21)
         for key, activity in self.examples.items():
             with self.subTest(activity=key):
                 validate_examples(activity)
@@ -256,6 +256,15 @@ class StudySkillsTest(unittest.TestCase):
             page['html'] = page['html'].replace(before, after)
             with self.subTest(before=before), self.assertRaises(ValueError):
                 validate_examples(activity)
+
+    def test_notebook_requires_bound_fields_and_restore_without_scripts(self):
+        activity = self.examples['create', 'notebook']
+        for locale, original in activity["demo_i18n"].items():
+            for old, new in [('data-tb="restore"', 'data-tb="send"'), ('data-bind="note"', ''),
+                             ('type="checkbox"', 'type="password"'), ('</main>', '<script></script></main>')]:
+                demo = dict(original, html=original['html'].replace(old, new))
+                with self.subTest(lang=locale, old=old), self.assertRaises(ValueError):
+                    validate_demo(activity, locale, demo)
 
     def test_typing_lesson_actions_and_game_cards(self):
         guide = (ROOT / 'skills/creative-studio/SKILL.md').read_text()

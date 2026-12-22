@@ -9,7 +9,7 @@ import unittest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'tools'))
 from rebuild_skills import validate
-from skill_examples import validate_demo
+from skill_examples import SavedPage, validate_demo
 
 
 def shortest_route(board):
@@ -44,10 +44,12 @@ class GameStudioTest(unittest.TestCase):
     def test_seven_localized_data_only_games(self):
         self.assertEqual((self.spec['id'], self.spec['command']), ('game-studio', 'play'))
         self.assertEqual(self.spec['title_i18n'], {'en': 'Game studio', 'zh-CN': '游戏工坊', 'ja': 'ゲーム工房'})
-        self.assertEqual(list(self.activities), ['free', 'quest', 'quiz', 'match', 'defend', 'spell', 'listen'])
+        self.assertEqual(list(self.activities), ['free', 'quest', 'quiz', 'match', 'defend', 'spell', 'listen', 'web'])
         self.assertEqual([a.get('sizes') for a in self.activities.values()],
-                         [None, None, [3, 5, 8], [3, 4, 6], [5, 8, 12], [5, 8, 12], [5, 8, 12]])
+                         [None, None, [3, 5, 8], [3, 4, 6], [5, 8, 12], [5, 8, 12], [5, 8, 12], None])
         for key, activity in self.activities.items():
+            if key == 'web':
+                continue
             self.assertEqual(activity['output'], 'game')
             self.assertEqual({*activity['demo_i18n']}, {'en', 'zh-CN', 'ja'})
             for locale, game in activity['demo_i18n'].items():
@@ -57,6 +59,28 @@ class GameStudioTest(unittest.TestCase):
                                 {'theme': 'invalid'}, {'title': 'x' * 101}]:
                     with self.subTest(mode=key, lang=locale, invalid=invalid), self.assertRaises(ValueError):
                         validate_demo(activity, locale, {**game, **invalid})
+
+    def test_beacon_bay_switches_and_shortest_solution_in_every_language(self):
+        activity = self.activities['web']
+        for lang, demo in activity['demo_i18n'].items():
+            page = SavedPage()
+            page.feed(demo['html'])
+            self.assertEqual(page.state, {"lamps": "101", "moves": 0})
+            self.assertEqual(len(page.views), 8)
+            self.assertNotIn("lamps=111", page.transitions)
+            for mask in range(7):
+                buttons = page.transitions["lamps=" + format(mask, "03b")]
+                self.assertEqual(buttons, [({"lamps": format(mask ^ switch, "03b")}, {"moves": 1})
+                                           for switch in [6, 7, 3]])
+            layer = {page.state["lamps"]}
+            for step in range(3):
+                self.assertNotIn("111", layer)
+                layer = {patch["lamps"] for current in layer
+                         for patch, cost in page.transitions["lamps=" + current]}
+            self.assertIn("111", layer)
+            broken = dict(demo, html=demo["html"].replace('data-tb="checkpoint"', 'data-tb="copy"'))
+            with self.assertRaises(ValueError):
+                validate_demo(activity, lang, broken)
 
     def test_activity_specific_size_controls(self):
         for index, sizes in [(0, [3]), (1, [4]), (2, [1]), (2, [21]), (3, [2]), (3, [9]), (4, [41])]:

@@ -252,6 +252,55 @@ def shape(item):
                                                            item[k]), "Invalid example board color")
 
 
+class SavedPage(HTMLParser):
+    """Validate the local state and the controls used by the two interactive examples."""
+    def __init__(self):
+        super().__init__()
+        self.state = None
+        self.actions = set()
+        self.inputs = set()
+        self.views = set()
+        self.view = None
+        self.transitions = {}
+
+    def handle_starttag(self, tag, attrs):
+        props = dict(attrs)
+        require(tag in {"html", "head", "meta", "title", "body", "style", "main", "header", "footer",
+                        "article", "section", "p", "em", "i", "b", "div", "span", "strong", "small",
+                        "h1", "h2", "button", "textarea", "label", "input", "summary", "details"}
+                and not any(k.startswith("on") or k in {"src", "href", "http-equiv", "data-action", "formaction"}
+                            for k in props), "Unsupported interactive markup")
+        action = props.get("data-tb")
+        if action == "app":
+            require(tag == "main" and self.state is None, "Use one app root")
+            self.state = json.loads(props["data-state"])
+            require(isinstance(self.state, dict), "Invalid initial state")
+        if tag in {"textarea", "input"}:
+            require(tag == "textarea" or props.get("type") == "checkbox", "Invalid field type")
+            key = props.get("data-bind")
+            require(key in self.state, "Missing field binding")
+            self.inputs.add(key)
+        if "data-show" in props and tag == "section":
+            self.view = props["data-show"]
+            require(self.view not in self.views, "Duplicate view")
+            self.views.add(self.view)
+        if tag == "button":
+            require(action in {"update", "restore", "checkpoint", "reset", "speak", "type", "right", "wrong"}
+                    and "disabled" not in props, "Unsupported page control")
+            self.actions.add(action)
+            if action == "update":
+                change = json.loads(props.get("data-set", "{}"))
+                add = json.loads(props.get("data-add", "{}"))
+                require(isinstance(change, dict) and isinstance(add, dict) and (change or add)
+                        and set(change) | set(add) <= set(self.state)
+                        and all(type(v) is int for v in add.values()), "Invalid state change")
+                self.transitions.setdefault(self.view, []).append((change, add))
+
+    def handle_endtag(self, tag):
+        if tag == "section":
+            self.view = None
+
+
 class Lesson(HTMLParser):
     """Check that the bundled page's controls are operable by TypeBook offline."""
     def __init__(self):
@@ -343,6 +392,21 @@ def validate_demo(activity, locale, demo):
             shape(item)
     elif output == "html":
         require(text(content, 220000) and not re.search(r"@import|url\s*\(", content, re.I), "Remote page assets")
+        if activity['id'] in {'notebook', 'web'}:
+            page = SavedPage()
+            page.feed(content)
+            page.close()
+            require(page.state and {"update", "checkpoint", "restore"} <= page.actions, "Missing storage action")
+            if activity['id'] == 'notebook':
+                require(page.inputs == {"read", "note"} and {"right", "wrong", "speak", "type"} <= page.actions
+                        and page.transitions.get(None) == [({}, {"rounds": 1})], "Incomplete reading journal")
+            else:
+                require("reset" in page.actions and "lamps=" + page.state["lamps"] in page.views and
+                        "lamps=111" in page.views and page.transitions, "Missing game scene")
+                for moves in page.transitions.values():
+                    require(all("lamps=" + step["lamps"] in page.views and cost == {"moves": 1}
+                                for step, cost in moves), "Unknown destination")
+            return
         page = Lesson()
         page.feed(content)
         page.close()

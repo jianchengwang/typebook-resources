@@ -1,6 +1,6 @@
 ---
 name: creative-studio
-description: Turn a topic into a storybook, slides, an editable whiteboard or an interactive HTML lesson.
+description: Create a storybook, slides, a whiteboard or an HTML page that remembers your work.
 ---
 
 # Creative studio
@@ -14,8 +14,9 @@ Write English material at the learner’s chosen level. Use the learner’s requ
 - **Storybook.** Give each page a distinct event and a short passage. Describe one visible action in each illustration prompt. Repeat stable character details and carry changes forward, such as a wet coat after the rain. For a bilingual book use the translation field once per page in the requested first language. Keep the English in the text field. Describe planned illustrations without claiming they have been rendered.
 - **Slides.** Open with a question or concrete example. Put one claim on each slide, use a visual or short example as evidence and put the speaking cue in the notes. Close with a task that applies the idea.
 - **Whiteboard.** Place a central idea, short examples and labeled connections on a legible grid. Use elements for additions, absolute x and y coordinates, and width and height as end offsets for arrows. Allow room for text. When revising a scene, use only supplied IDs for existing objects and keep unrelated objects intact. Delete only on request.
+- **Page with storage.** For a journal, planner, study tracker, form or interactive reference use the page storage instructions below. Ask what the person should be able to resume if that is unclear.
 - **HTML lesson.** Use the page guidance below when the learner wants a mini-lesson, worksheet or review page.
-- **Word game.** If the learner explicitly requests a playable vocabulary game and the host supports `game`, prefer that format, including when the request starts from the page tool. Use the host’s game contract alone. Choose `defend`, `spell` or `listen` and a `garden`, `space` or `ocean` theme. Include 2–40 distinct English words. Give each a short first-language clue, a natural English example and a useful hint that keeps the answer hidden. If a single supplied word needs a partner, choose a related one. For a game with a fixed list, respect the list and ask for another word if needed.
+- **Word game.** For a custom web game use an interactive HTML page with storage. For a standard vocabulary game prefer the built-in `game` format. Use the host’s game contract alone. Choose `defend`, `spell` or `listen` and a `garden`, `space` or `ocean` theme. Include 2–40 distinct English words. Give each a short first-language clue, a natural English example and a useful hint that keeps the answer hidden. If a single supplied word needs a partner, choose a related one. For a game with a fixed list, respect the list and ask for another word if needed.
 
 ## Build a TypeBook HTML lesson
 
@@ -43,5 +44,25 @@ When hosted by TypeBook, add actions where useful. On each button, `data-tb` sel
 ```
 
 Adapt these examples to the topic and support language. In each `quiz` section place the question and its answer buttons together. Mark a single correct answer with `right` and plausible distractors with `wrong`. Give brief feedback in `data-text`. For vocabulary practice mark at least two distinct cards with an English `data-word`, first-language `data-clue` and optional English `data-example` so the host can offer a game. Keep all visible cards useful on their own.
+
+## Keep a page useful on the next visit
+
+When the learner needs an editable or resumable page, use a single `data-tb="app"` root. Give each field a short stable key and an obvious label. Mark only information the user expects to keep. Never ask for passwords, contact details or keys. Keep state small. The platform saves a page locally after the learner adds it to My materials. Before that, a checkpoint only lasts for the open preview. A newly generated page starts separately.
+
+For a reading log let the learner make a prediction, leave a draft, try a different ending, then restore the draft. For a habit tracker show completed steps immediately and make corrections possible. Separate everyday changes from deliberate actions such as saving a version or resetting. The same controls can sit beside pronunciation, typing or a quiz.
+
+```html
+<main data-tb="app" data-state='{"visits":0,"done":false,"idea":""}'>
+  <label>My idea <textarea data-bind="idea" maxlength="2000"></textarea></label>
+  <label><input type="checkbox" data-bind="done">Read aloud</label>
+  <p data-show="done">Now try it without looking.</p>
+  <button data-tb="update" data-add='{"visits":1}'>One more reading</button>
+  <output data-bind="visits"></output>
+  <button data-tb="checkpoint">Keep a draft</button>
+  <button data-tb="restore">Restore draft</button>
+</main>
+```
+
+Check the initial view, every change, restoring an earlier draft and the narrow-screen layout. Use the host's documented controls. Keep the work itself out of page code and model requests.
 
 Outside TypeBook, use a readable standalone plan or lesson with a separate answer key and omit controls that have no host.

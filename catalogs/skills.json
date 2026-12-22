@@ -56,7 +56,7 @@
   {
     "schema_version": 1,
     "id": "creative-studio",
-    "revision": 3,
+    "revision": 4,
     "command": "create",
     "title_i18n": {
       "en": "Creative studio",
@@ -64,26 +64,26 @@
       "ja": "クリエイティブ工房"
     },
     "description_i18n": {
-      "en": "Turn a topic into a storybook, slides, an editable whiteboard or an interactive HTML lesson.",
-      "zh-CN": "将主题做成绘本、演示文稿、可编辑白板或可朗读、跟打和自测的 HTML 学习页。",
-      "ja": "テーマに合わせて絵本、スライド、編集できるホワイトボード、音読・タイピング・小テスト付きの HTML 教材を作ります。"
+      "en": "Create a storybook, slides, a whiteboard or an HTML page that remembers your work.",
+      "zh-CN": "把想法做成故事书、演示稿、白板或可保存填写内容和学习进度的网页。",
+      "ja": "絵本、スライド、ホワイトボードや、書き込みと進み具合を保存できるページを作ります。"
     },
-    "count": 4,
+    "count": 5,
     "body": {
       "path": "skills/creative-studio/skill.json",
-      "sha256": "62ed61cdbcce9d3a284fef0fac8db2a4c762343614db8d8ec14db6059ff4e1dd",
-      "bytes": 38689
+      "sha256": "d825ccbe80718244a2cc7205edbde58e66c0d2a9ca57ddd2350169e702def7b3",
+      "bytes": 55618
     },
     "guide": {
       "path": "skills/creative-studio/SKILL.md",
-      "sha256": "ac5ee7a0fdd0b9ad3e2b3643769e38b0fd450054d0207a744b4e145f1d2977e9",
-      "bytes": 5045
+      "sha256": "de410f9b50d97642f523cb41a443e121eaa86a99b68507b798324105a12ecb6b",
+      "bytes": 6742
     }
   },
   {
     "schema_version": 1,
     "id": "game-studio",
-    "revision": 2,
+    "revision": 3,
     "command": "play",
     "title_i18n": {
       "en": "Game studio",
@@ -91,20 +91,20 @@
       "ja": "ゲーム工房"
     },
     "description_i18n": {
-      "en": "Turn any topic into a playable maze, story adventure, quiz, matching game or word challenge.",
-      "zh-CN": "选个感兴趣的主题，玩迷宫寻宝、剧情冒险、知识挑战、配对游戏，或练习选词、拼写和听音。",
-      "ja": "好きなテーマで、迷路や物語の冒険、クイズ、ペア合わせ、英単語のゲームを作って遊べます。"
+      "en": "Design a custom web game with saves, a maze, a story adventure, a quiz, a matching puzzle or a word challenge.",
+      "zh-CN": "自由设计能存档的网页游戏，或玩迷宫寻宝、剧情冒险、知识挑战、配对和单词游戏。",
+      "ja": "保存できるウェブゲームや、迷路、物語の冒険、クイズ、ペア合わせ、英単語のゲームを作ります。"
     },
-    "count": 7,
+    "count": 8,
     "body": {
       "path": "skills/game-studio/skill.json",
-      "sha256": "8cf6386220acc766a87e7e0e304c995e376c86d1414e4321eea0b99192cba359",
-      "bytes": 43992
+      "sha256": "cc0fd4162e46789a03395796fcdccdc77ad384b6af447ebb152a3f09748e711b",
+      "bytes": 73809
     },
     "guide": {
       "path": "skills/game-studio/SKILL.md",
-      "sha256": "5f2e67a895e70e9306bc42bc7ff929f49607bc50f1e140d769d2b9722b843a09",
-      "bytes": 4482
+      "sha256": "a857c06fed4dbfe496f705755c901c7cae6ed4fd7e811eb3b7b1e128f8930980",
+      "bytes": 5956
     }
   }
 ]

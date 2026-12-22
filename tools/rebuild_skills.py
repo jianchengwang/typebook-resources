@@ -136,7 +136,7 @@ def make_plan(root):
             entry.update(category='skill', source={'kind': 'original-typebook-skill'})
         entry.setdefault('category', 'catalog' if path == CATALOG else 'tooling')
     if not (root / CATALOG).exists() or (root / CATALOG).read_bytes() != outputs[CATALOG]:
-        manifest['revision'] = '2026-12-22-game-studio'
+        manifest['revision'] = '2026-12-22-page-storage'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))
     finish_manifest(manifest, outputs)

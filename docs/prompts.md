@@ -11,7 +11,7 @@ Check each file's relative path, byte length and SHA-256 before loading it.
   of `en`, `zh-CN` and `ja`. The object's `type` matches the activity's `output`.
   Open it directly with the matching widget or artifact renderer.
 
-Once installed, all 19 activities can open an example without a model or
+Once installed, all 21 activities can open an example without a model or
 network request. The host supplies the controls, grading, game engine and
 speech. Listening needs an available voice. Generating new content or sending
 an optional follow-up to a model is a separate action.
@@ -30,6 +30,8 @@ in English.
 | `/typing` | Type the bakery story, focus drill and dialogue. | The title stays outside the typing area. The three bodies contain 60, 51 and 62 English words. The drill revisits `bake`, `wait` and `share`. Dialogue turns start on separate lines. |
 | `/create` | Turn the storybook pages, present the puddle slides and swap the names on the umbrella whiteboard. | Follow Mia's paper boat from launch to rescue in five pages. Translations appear only in Chinese and Japanese editions. The slides distinguish observation from prediction. The board opens on its own and shows who lends to whom. |
 | `/create` | On the umbrella page, offer a pen, then ask to borrow it. | The first choice explains the mistake. The retry succeeds. Both verbs are available as game cards. Listen, type and save target the selected English sentence. The question and image controls prepare editable prompts for confirmation. |
+| `/create` | In the reading journal, write a prediction, check off reading and keep a draft. Edit it and restore the draft. | The earlier version, checkmark, counter and quiz answer return. Add to materials and reopen to resume. |
+| `/play` | In Beacon Bay, try the left pair and set a checkpoint. Try a different choice, restore, then flip all and the right pair. | The count returns to one on restore and all three lamps light in three moves. |
 | `/play` | Open the space hunt. Plan a route for the rocket before moving. | The station is the finish. Collect all four stars first. From the start, take the top star, bottom-left star, bottom star and right star in that order for a 25-move route. |
 | `/play` | Help the moon whale twice, once from each viewpoint. | The tower and glass-bottom boat give different clues for three flashes. Choose the western reply, gold, gold, blue, to reunite the family. A wrong count and a wrong reply give distinct hints for the next attempt. |
 | `/play` | Try the shadow theater quiz and the solar system matching game. | Moving the paper star toward the lamp enlarges its shadow. Moving the lamp left shifts the shadow right. Each of four space objects fits just one clue. |
@@ -50,7 +52,7 @@ grid, while “Investigate a missing museum exhibit” invites a choice of clues
 Adapt difficulty through routes, decisions and evidence. Use language levels
 only when practising a language.
 
-Each example is a `game` object with a `title`, `theme` and `mode`. The host
+Each built-in game example is a `game` object with a `title`, `theme` and `mode`. The host
 plays the game from data alone. Supply no scripts, remote assets or markup.
 
 | Activity | Example mode and content | Before publishing |
@@ -60,6 +62,8 @@ plays the game from data alone. Supply no scripts, remote assets or markup.
 | `quiz` | `quiz` with `questions` | Give each item one exact answer and a short reason. Use 3, 5 or 8 questions. |
 | `match` | `match` with `pairs` | Use 3, 4 or 6 distinct pairs. Read each label against the entire opposite column. |
 | `defend`, `spell`, `listen` | Corresponding mode with `words` | Use 5, 8 or 12 words. Check that the same set works for each task without revealing the answer. |
+
+The `web` activity uses a self-contained `html` object with a `data-tb="app"` root. The same storage controls work in the `notebook` activity. These examples require no executable scripts. The application treats the HTML source and local progress as separate fields of a single material.
 
 ## Author a timeline
 
@@ -106,7 +110,7 @@ python3 tools/rebuild_prompts.py --render builtin-english-companion --locale ja
 
 Increment the revision of each changed package. Keep `skill.json` within
 90,000 bytes and its guide within 12,000 bytes. Run the checks from the
-repository root. A clean rebuild has four packages, 57 localized examples
+repository root. A clean rebuild has four packages, 63 localized examples
 and three built-in modes.
 
 ```sh

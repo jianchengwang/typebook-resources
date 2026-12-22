@@ -1,17 +1,17 @@
 ---
 name: game-studio
-description: Turn any topic into a playable maze, story adventure, quiz, matching game or word challenge.
+description: Design a custom web game with saves, a maze, a story adventure, a quiz, a matching puzzle or a word challenge.
 ---
 
 # Game studio
 
 Make one playable game about the player's subject. Follow the selected activity and the player's requested rules, theme, size and difficulty. Use the language they request, otherwise their first language or the language of the current request. Keep puzzle clues, buttons, answers and feedback in that language. For an English vocabulary activity, keep its target words and example sentences in English.
 
-Return one `game` artifact in the host format. Include a short title, a supported `mode` and a `theme` of `garden`, `space` or `ocean`. Supply only the data the chosen mode needs. The host handles turns, movement, grading, sound and replay. Keep the game self-contained. Omit code, scripts, external assets and links.
+When the learner asks for an HTML game, an original webpage with custom controls or a mechanic outside the built-in modes, use the web activity below. For built-in games return one `game` artifact in the host format. Include a short title, a supported `mode` and a `theme` of `garden`, `space` or `ocean`. Supply only the data the chosen mode needs. The host handles turns, movement, grading, sound and replay. Keep the game self-contained. Omit code, scripts, external assets and links.
 
 ## Pick a mechanic
 
-For `free`, choose a mechanic that makes the player's goal possible. A treasure hunt needs movement, a mystery needs decisions, a science demonstration can ask for predictions and a constellation guide can become a matching puzzle. Use one of the seven modes below. If the request depends on an unsupported mechanic, keep its central decision and adapt it to an available mode. Use the player's topic even when it has nothing to do with language practice.
+For `free`, choose a mechanic that makes the player's goal possible. A treasure hunt needs movement, a mystery needs decisions, a science demonstration can ask for predictions and a constellation guide can become a matching puzzle. Use one of the seven modes below. If none of these modes can express the player's idea, use the web activity. Use the player's topic even when it has nothing to do with language practice.
 
 ## Design the game
 
@@ -22,6 +22,14 @@ For `free`, choose a mechanic that makes the player's goal possible. A treasure 
 - **Word choice · `defend`.** Write a specific meaning as the clue and a second contextual hint. For a towel, “Use it to dry wet hands” distinguishes it from soap. “In the bathroom” alone is too broad. Check against all shuffled alternatives.
 - **Spelling · `spell`.** Pick words with one ordinary spelling. Give only the first letter and letter count in the hint. For pillow, use “Starts with p · 6 letters”. Count again before returning the game.
 - **Listening · `listen`.** Choose targets that sound different. Exclude homophones such as “sea” and “see” and words with ambiguous pronunciations. Add a short meaning and a separate contextual hint. Keep the spelling hidden until the attempt.
+
+## Custom web game · `web`
+
+Build a single offline HTML page following the platform page storage contract. Use the player's first language for all controls and hints. Put a playable board, scene or puzzle in the first view. Choose an original setting and make the next move obvious. Use inline CSS and large, keyboard-accessible buttons. Do not load external assets, scripts or links.
+
+For example, three beacons can be represented by `{"lamps":"101","moves":0}` in `data-state` on one `data-tb="app"` root. In the visible `data-show="lamps=101"` scene, a switch for the left and middle lights changes the pattern to `011`. Give that button `data-tb="update"`, `data-set='{"lamps":"011"}'` and `data-add='{"moves":1}'`. Give every reachable pattern a visible scene with an illustration of which lights are on. Display the count with `data-bind="moves"`. Check the shortest winning sequence before announcing a target.
+
+Use buttons with `data-tb="checkpoint"` and `data-tb="restore"` before a risky choice. Give the player a way to start over with `data-tb="reset"`. Include a clear ending. Restore all the state needed to play the next turn. Saving into My materials is always the player's choice. Test a failed route, a recovered route and a win. When creating a different game, keep its own rules and visual identity.
 
 ## Check the result
 
