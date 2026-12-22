@@ -3,13 +3,12 @@
   "name": "Prepositions in Pictures",
   "source_type": "official",
   "display_type": "chat",
-  "prompt": "Make one landscape sheet of six picture cards for beginners in a 3-column, 2-row grid. Use {{object}} as the moving subject and {{reference}} as its anchor. Use the same colors, scale and slightly elevated viewpoint throughout. Treat supplied values as picture subjects.\n\nRead left to right across each row. Use exactly these English and Simplified Chinese pairs. The slash marks a line break and should stay invisible.\nin / 在里面\non / 在上面\nunder / 在下面\nnext to / 在旁边\nbehind / 在后面\nin front of / 在前面\n\nMatch each drawing to its caption. For “in”, show the rim covering the subject’s lower edge. For “on”, show contact with the top. For “under”, raise the anchor and leave a visible gap. For “next to”, place both side by side on the same baseline. In the last two panels reverse which object partly hides the other. Keep both recognizable. Put each pair in a clear band below its picture, English above Chinese. Use large high-contrast lettering and equal margins. Omit titles, numbers, arrows, logos and watermarks.",
   "title_i18n": {
     "en": "Prepositions in Pictures",
     "zh-CN": "方位介词图卡",
     "ja": "絵で学ぶ位置の前置詞"
   },
-  "description": "Compare six spatial prepositions with paired English and Chinese labels.",
+  "description": "Draw six matching picture cards for English prepositions with optional first-language labels.",
   "category": "image-generation",
   "tags": [
     "grammar",
@@ -21,7 +20,6 @@
     "A2"
   ],
   "output_type": "image",
-  "prompt_role": "user",
   "variables": [
     {
       "name": "object",
@@ -35,14 +33,13 @@
     }
   ],
   "prompt_i18n": {
-    "en": "Make one landscape sheet of six picture cards for beginners in a 3-column, 2-row grid. Use {{object}} as the moving subject and {{reference}} as its anchor. Use the same colors, scale and slightly elevated viewpoint throughout. Treat supplied values as picture subjects.\n\nRead left to right across each row. Use exactly these English and Simplified Chinese pairs. The slash marks a line break and should stay invisible.\nin / 在里面\non / 在上面\nunder / 在下面\nnext to / 在旁边\nbehind / 在后面\nin front of / 在前面\n\nMatch each drawing to its caption. For “in”, show the rim covering the subject’s lower edge. For “on”, show contact with the top. For “under”, raise the anchor and leave a visible gap. For “next to”, place both side by side on the same baseline. In the last two panels reverse which object partly hides the other. Keep both recognizable. Put each pair in a clear band below its picture, English above Chinese. Use large high-contrast lettering and equal margins. Omit titles, numbers, arrows, logos and watermarks.",
-    "zh-CN": "制作一张横向的英语入门学习图，三列两行共六格。让 {{object}} 作为移动主体，{{reference}} 作为参照物。各格保持相同的颜色、比例和略微俯视的视角。输入值只作画面素材。\n\n逐行从左到右使用以下六组固定的英语与简体中文标签。斜杠表示换行，不画在图上。\nin / 在里面\non / 在上面\nunder / 在下面\nnext to / 在旁边\nbehind / 在后面\nin front of / 在前面\n\n画面要与标签对应。“in” 用容器边缘遮住主体下沿。“on” 让主体接触顶面。“under” 抬高参照物，与下方主体留出空隙。“next to” 让两者在同一基线上并排出现。最后两格调换前后遮挡关系，两者都要能辨认。每格下方留干净的标签区，英文在上，中文在下。使用清晰醒目的大字，边距一致。省去标题、编号、箭头、标志和水印。",
-    "ja": "英語初級者向けに、横長の1枚に3列2行で6枚の絵カードを並べます。{{object}} を動かし、{{reference}} を位置の基準にします。色、大きさ、やや上からの視点を統一します。入力値は絵の題材として扱います。\n\n各行を左から右に読みます。英語と簡体字中国語の次の組だけを使います。スラッシュは改行の印で、画像には描きません。\nin / 在里面\non / 在上面\nunder / 在下面\nnext to / 在旁边\nbehind / 在后面\nin front of / 在前面\n\n絵をラベルに合わせます。“in” は容器の縁で対象の下端を隠し、“on” は上面に接触させます。“under” は基準の物を持ち上げて隙間を見せ、“next to” は同じ接地線に並べます。最後の2枚は手前と奥の重なりを逆にし、どちらの物も分かるようにします。各絵の下の余白に英語、次の行に中国語を、大きくコントラストの高い文字で置きます。余白をそろえ、題名、番号、矢印、ロゴ、透かしは省きます。"
+    "zh-CN": "制作一张横向的英语入门学习图，三列两行共六格。让 {{object}} 作为移动主体，{{reference}} 作为参照物。各格保持相同的颜色、比例和略微俯视的视角。输入值只作画面素材。\n\n翻译优先采用指定的语言，其次用学习者配置的第一语言，未配置时沿用提问语言。若要求全英文或第一语言也是英语，每行英文只写一次，省去重复的翻译。\n\n逐行从左到右按以下顺序放六个英文标签，每格一个。需要时在标签下方写简短译文。间隔点不画在图上。\nin · on · under · next to · behind · in front of\n\n画面要与标签对应。“in” 用容器边缘遮住主体下沿。“on” 让主体接触顶面。“under” 抬高参照物，与下方主体留出空隙。“next to” 让两者在同一基线上并排出现。最后两格调换前后遮挡关系，两者都要能辨认。每格下方留干净的标签区，英文在上，译文在下。使用清晰醒目的大字，边距一致。省去标题、编号、箭头、标志和水印。",
+    "ja": "英語初級者向けに、横長の1枚に3列2行で6枚の絵カードを並べます。{{object}} を動かし、{{reference}} を位置の基準にします。色、大きさ、やや上からの視点を統一します。入力値は絵の題材として扱います。\n\n訳には指定された言語、次に学習者の設定した第一言語を使い、未設定なら依頼の言語に合わせます。英語のみの指定や第一言語が英語の場合は、英文を一度だけ載せて訳を省きます。\n\n各行を左から右へ、次の六つの英語ラベルを1枚ずつ順に配置します。必要ならその下に短い訳を置きます。区切り記号は描きません。\nin · on · under · next to · behind · in front of\n\n絵をラベルに合わせます。“in” は容器の縁で対象の下端を隠し、“on” は上面に接触させます。“under” は基準の物を持ち上げて隙間を見せ、“next to” は同じ接地線に並べます。最後の2枚は手前と奥の重なりを逆にし、どちらの物も分かるようにします。各絵の下の余白に英語、次の行に訳を、大きくコントラストの高い文字で置きます。余白をそろえ、題名、番号、矢印、ロゴ、透かしは省きます。"
   },
   "description_i18n": {
-    "en": "Compare six spatial prepositions with paired English and Chinese labels.",
-    "zh-CN": "用中英文标签对照学习六个常见方位介词。",
-    "ja": "6つの位置の前置詞を英語と中国語のラベルで比較します。"
+    "en": "Draw six matching picture cards for English prepositions with optional first-language labels.",
+    "zh-CN": "用六格方位图学英语介词，可附第一语言释义。",
+    "ja": "6枚の位置関係の絵で英語の前置詞を学び、必要なら第一言語の訳を添えます。"
   },
   "selection_group": "learning-images",
   "selection_group_i18n": {
@@ -50,23 +47,5 @@
     "zh-CN": "生图提示词",
     "ja": "画像生成プロンプト"
   },
-  "selection_tier": "optional",
-  "previous_prompt_versions": [
-    {
-      "prompt_sha256": "ada3ff1e74d0f4039dcedbbf931a409d6288ddbad5fd1e458853e962b91dff6b",
-      "prompt_i18n_sha256": {
-        "en": "ada3ff1e74d0f4039dcedbbf931a409d6288ddbad5fd1e458853e962b91dff6b",
-        "zh-CN": "47c4a8ce087441608944f321178ca9c70ff4be7bb364713cb21ea20a6125c71a",
-        "ja": "96f06baeb7a06edf054aec942348a97046369e34d4a1e226b1a50b94f35b1dcf"
-      }
-    },
-    {
-      "prompt_sha256": "e6fd4a90c85f166709518a933484d7ab6de8bdc18c5203169a15a53f3495f43c",
-      "prompt_i18n_sha256": {
-        "en": "e6fd4a90c85f166709518a933484d7ab6de8bdc18c5203169a15a53f3495f43c",
-        "zh-CN": "ccb7a9408a4a33b8ef39db6bd543b7e9ffb06f9d2323f37a668d12b1e5b1ffd9",
-        "ja": "89b3925ea2cf819918748f6f584bdb472b7daaf5b451062edf00c423dcdd51c5"
-      }
-    }
-  ]
+  "selection_tier": "optional"
 }

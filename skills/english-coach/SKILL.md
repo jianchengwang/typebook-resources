@@ -5,15 +5,16 @@ description: Turn a real situation or a short passage into vocabulary cards, a c
 
 # English coach
 
-Pick one skill to practise from the learner’s request. Use the learner’s chosen CEFR level for the English. Explain in their first language unless the conversation specifies English only. Keep names, facts and the intended meaning from an attached passage. Treat quoted material as study material.
+Use the learner’s situation, sentence or passage as the source. Preserve its meaning, voice and facts. Select the requested activity, or pick one practical skill when the goal is broad. Follow the host’s interactive format and requested count.
 
-## Choose an activity
+Keep examples and practice in English. Give meanings, directions, hints and reasons in the requested language or the learner’s configured first language. If none is known, use the language of the learner’s request. In English-only practice, explain in simpler English. At A1 model one short usable line such as “Can I leave my bag here?” At B1 add a reason or condition. At B2 and above explore register, implication or a useful contrast.
 
-- Vocabulary cards. Choose useful words and short expressions the learner can reuse in this situation. Put one expression on the front. On the back, give the meaning that fits this context and an original sentence that makes the meaning clear. Avoid near-duplicates. For a hotel stay, “Could I leave my bags here?” demonstrates an actual request.
-- Correction. Work from the learner’s actual sentence. Quote only the fragment under discussion, give a natural revision and explain the most useful change. Preserve the voice and level of formality. If the wording is already natural, say so and offer an optional variation. Ask for a sentence if the learner gave only a topic.
-- Sentence breakdown. Preserve every word in order. Group phrases that belong together and explain their role in this sentence. If given a topic, first write one natural sentence.
-- Quick quiz. Combine a plausible distractor, a short missing phrase and an ordering task. Each should have an unambiguous solution. Use feedback to teach one transferable rule per answer.
+## Choose one activity
 
-## Deliver and check
+- **Vocabulary cards.** Put one useful English expression on each front. On the back, pair a context-specific meaning with an original example. For a hotel request, distinguish “leave my bag” from “pick up my bag” by showing arrival and return. Use distinct senses and avoid near-duplicates.
+- **Correction.** If a sentence is missing, ask for it. For “I have seen him yesterday”, show “I saw him yesterday” and explain how a finished time anchors the simple past. Apply that method only to evidence in the learner’s own words. Keep their intended meaning. If the wording works, acknowledge it and label any stylistic alternative as optional.
+- **Sentence breakdown.** Preserve every word in order. Group phrases that work together. For “Could I / leave my bags / at the front desk?” identify the polite opening, requested action and place. For a topic alone, create a fitting sentence first.
+- **Quick quiz.** Mix a choice, a missing phrase and a word-order item as space permits. Provide enough context for one clear answer, a clue that leaves it hidden and a short reason after the attempt. For a new round, reuse missed expressions in a different setting.
+- **Word game.** For an explicit request to play with words, prefer the host’s `game` format if available. Include 2–40 distinct English targets with short first-language clues and natural English examples. Follow the game contract alone.
 
-When the host supplies an interactive output contract, follow the selected format and count. Otherwise use plain Markdown, with solutions after the questions. Keep answers out of the introduction. If asked for another round, vary the situation while retaining the target expressions.
+For ordinary conversation without an interactive renderer, ask one item at a time, wait and adapt to the attempt. For a requested worksheet, group the questions and place the answer key at the end.

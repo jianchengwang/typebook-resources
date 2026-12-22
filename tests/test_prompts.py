@@ -14,34 +14,6 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import rebuild_prompts as prompts
 import import_hf_readers as readers
 
-LEGACY_IDS = {'builtin-english-companion': -2, 'builtin-english-only': -3, 'builtin-typing-article': -1}
-
-# For each prompt in 195db3e, preserve every non-body field, including routing,
-# variables and all earlier revisions. Replace its old bodies with their exact
-# UTF-8 hashes, in the form expected by the app for upgrades of unedited text.
-MIGRATION_BASELINE = {
-    'builtin-english-companion': 'f16d269d33b3a2521741a6d3509ae9fc72a358a3fb8884babbd627aac398f0c9',
-    'builtin-english-only': 'f99b854fad2a05687e76c8ac594c2f78f5c1f712872c73a61e925cc17a6ff9ef',
-    'builtin-typing-article': '30b68f84400a4c0b05e2b8c287986fcf2fde2396c4ae812dbd4cb1b5eaa8a3b7',
-    'image-preposition-cards': '14c80dde5c69fc403585598fb9c41b1beeaa15e5ddfa1a1e7778c160daa0d5d7',
-    'image-scene-vocabulary': '728f1157a41b7cc15bd6ed1e4cee32c1af0ae180f2bf22688be3ac102b7bfba8',
-    'image-story-sequence': 'c1e868798a8b389698d56ba8c404fd7b6b41752165228b552e8ac84cbc4ab633',
-    'image-storybook-page': '5137673996eb7bb0d08a8943b36e15ea0f8580c4ef320f6bb6993f759803d6ed',
-    'image-vocabulary-card': 'd6d36e339fe7bb7ac62fa3c464efd0edad3557458063df6356b42c77b1f2a3d0',
-    'learn-cafe-dialogue': 'be879d59c66b0da2bbc10790f7184afb1802133afba41d572b96467ec50d89de',
-    'learn-childrens-storybook': '6ec485e9aff126d33b7ae0afcd3425871ac583a6bb0ba626454f20fec52f874d',
-    'learn-choose-your-story': '4e03214b43652e1adc938968f9a24a93f6877d5fb7a62d8e7f8e1d356d47ab4f',
-    'learn-collocation-lab': 'f1257924321cb6fbccc9f39db319a9aee1819472a7c7f7ce8cf5afcd3881d6ba',
-    'learn-directions-dialogue': 'f800524188b53fe02394e511bb7d29a93081a32843fba54beb310b74bd54e754',
-    'learn-email-practice': '45bd2cb4ef7f1b53dbe481cbf04e0ab853de2b55334a2cf990742358218dbee9',
-    'learn-everyday-roleplay': '15bb0176c912a73dadaf7fa0495201d64694a4466a2c99d32fae42abdb7cf86c',
-    'learn-grammar-repair': '45b056d22c8bc2eb6e3fbd502e2fa270ed850a9f64d74b73c2cec0eb7c354627',
-    'learn-hotel-dialogue': '0c03ef2a803670f526fa5ee38f9ba6bdd16ce40d83bb4ab1489fe22ae0206974',
-    'learn-interview-dialogue': 'e4acda895f1eea982fa659a5efe0a6ca7b9d76d2c2617caa91c49721c74fe284',
-    'learn-reading-check': '0fe1819d2d21a632c16aa26f5392a6556f31b3d8c1dbcb2d718db3edbbde5f5f',
-    'learn-summary-paraphrase': 'ac78c35ac91785590638460d8baa9f27ea949b4d54df344c414bad47f41058b0',
-    'learn-vocabulary-recall': '95c9356bfe63e38c15d73913528b54f6f496be0ce8bbb8191ed5094df2a0c3f7',
-}
 SCENARIO_PROMPTS = {
     'learn-cafe-dialogue': ('order', 'a latte', 'A2'),
     'learn-directions-dialogue': ('destination', 'the train station', 'A2'),
@@ -56,23 +28,32 @@ class PromptTests(unittest.TestCase):
         self.sources = prompts.load_prompts(ROOT)
         self.prompt = copy.deepcopy(next(p for p in self.sources if p['id'] == 'image-vocabulary-card'))
 
+    def write_pair(self, root, prompt):
+        guide = root / 'prompts' / prompt['id'] / 'SKILL.md'
+        guide.parent.mkdir(exist_ok=True)
+        guide.write_bytes(prompts.skill_markdown(prompt))
+        meta = copy.deepcopy(prompt)
+        del meta['prompt_i18n']['en']
+        (root / 'prompts' / (prompt['id'] + '.json')).write_bytes(prompts.json_bytes(meta))
+
     def fixture(self, root):
         for folder in ('catalogs', 'profiles', 'prompts'):
             (root / folder).mkdir()
         p = self.prompt
+        self.write_pair(root, p)
+        entry = prompts.catalog_entry(p)
+        sources = [entry['path'], entry['skill']['path']]
         files = {
-            f"prompts/{p['id']}.json": p,
-            'catalogs/prompts.json': [prompts.catalog_entry(p)],
+            'catalogs/prompts.json': [entry],
             'catalogs/summary.json': {'books': 100, 'prompts': 1},
             'profiles/default.json': {'books': ['untouched-book'], 'prompts': [p['id']],
-                                     'files': ['catalogs/prompts.json', f"prompts/{p['id']}.json"],
-                                     'payload_bytes': 0},
+                                     'files': ['catalogs/prompts.json', *sources], 'payload_bytes': 0},
         }
         for name, value in files.items():
             (root / name).write_bytes(prompts.json_bytes(value))
         (root / 'manifest.json').write_bytes(prompts.json_bytes({
             'schema_version': 1, 'revision': 'before',
-            'files': [{'path': name, 'source': {'kind': 'preserved-source'}} for name in files]}))
+            'files': [{'path': name, 'source': {'kind': 'preserved-source'}} for name in [*files, *sources]]}))
 
     def test_sources_and_counts(self):
         self.assertEqual(len(self.sources), 21)
@@ -82,23 +63,72 @@ class PromptTests(unittest.TestCase):
             prompts.validate_prompt(p)
             self.assertEqual(set(p['title_i18n']), {'en', 'zh-CN', 'ja'})
             self.assertEqual(set(p['prompt_i18n']), {'en', 'zh-CN', 'ja'})
-            self.assertEqual(p['prompt_i18n']['en'], p['prompt'])
             self.assertEqual(p['name'], p['title_i18n']['en'])
             self.assertNotEqual(p['name'], p['title_i18n']['zh-CN'])
             self.assertNotEqual(p['name'], p['title_i18n']['ja'])
 
-    def test_migration_keeps_all_metadata_and_previous_localized_bodies(self):
-        self.assertEqual({p['id'] for p in self.sources}, set(MIGRATION_BASELINE))
+    def test_markdown_is_the_only_english_source_and_committed_bytes_match(self):
+        profile = json.loads((ROOT / 'profiles/default.json').read_text())
+        inventory = {f['path']: f for f in prompts.load_manifest(ROOT)['files']}
         for p in self.sources:
             with self.subTest(pid=p['id']):
-                preserved = {k: v for k, v in p.items() if k not in {'prompt', 'prompt_i18n'}}
-                digest = hashlib.sha256(json.dumps(preserved, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
-                self.assertEqual(digest, MIGRATION_BASELINE[p['id']])
-                for locale, body in p['prompt_i18n'].items():
-                    old = {v['prompt_i18n_sha256'][locale] for v in p['previous_prompt_versions']}
-                    self.assertNotIn(hashlib.sha256(body.encode()).hexdigest(), old)
+                entry = prompts.catalog_entry(p)
+                meta = json.loads((ROOT / entry['path']).read_text())
+                self.assertEqual(set(meta), prompts.METADATA | {'prompt_i18n'})
+                self.assertEqual(set(meta['prompt_i18n']), {'zh-CN', 'ja'})
+                guide = entry['skill']
+                self.assertEqual(guide['path'], f"prompts/{p['id']}/SKILL.md")
+                data = (ROOT / guide['path']).read_bytes()
+                self.assertEqual(guide['bytes'], len(data))
+                self.assertEqual(guide['sha256'], hashlib.sha256(data).hexdigest())
+                self.assertEqual(guide, {k: inventory[guide['path']][k] for k in guide})
+                self.assertIn(guide['path'], profile['files'])
+                self.assertEqual(data.decode().split('\n---\n\n', 1)[1], p['prompt_i18n']['en'] + '\n')
+                for body in p['prompt_i18n'].values():
                     self.assertNotIn('typebook-ui', body)
                     self.assertNotIn('typebook-artifact', body)
+
+    def test_markdown_header_and_contents_are_required_and_checked(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            self.fixture(root)
+            path = root / prompts.catalog_entry(self.prompt)['skill']['path']
+            original = path.read_text()
+            for value in ('', original.replace('name: image-', 'name: other-'),
+                          original.replace('description: ', 'description: wrong '),
+                          original.replace('{{word}}', '{{wrong}}'), original.rstrip(),
+                          original + ('z' * 16384)):
+                path.write_text(value)
+                with self.subTest(prefix=value[:45]), self.assertRaises(ValueError):
+                    prompts.load_prompts(root)
+            path.unlink()
+            with self.assertRaisesRegex(ValueError, 'Missing or invalid SKILL.md'):
+                prompts.load_prompts(root)
+            other = root / 'other.md'
+            other.write_text(original)
+            path.symlink_to(other)
+            with self.assertRaisesRegex(ValueError, 'Missing or invalid SKILL.md'):
+                prompts.load_prompts(root)
+
+    def test_guide_change_updates_catalog_without_touching_metadata(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            self.fixture(root)
+            entry = prompts.catalog_entry(self.prompt)
+            meta = (root / entry['path']).read_bytes()
+            guide = root / entry['skill']['path']
+            guide.write_text(guide.read_text() + '\nExtra teaching instruction.\n')
+            plan = prompts.make_plan(root)
+            updated = json.loads(plan['catalogs/prompts.json'])[0]
+            self.assertNotEqual(updated['skill']['sha256'], entry['skill']['sha256'])
+            self.assertEqual(updated['skill']['sha256'], hashlib.sha256(guide.read_bytes()).hexdigest())
+            self.assertEqual(meta, (root / entry['path']).read_bytes())
+            self.assertNotIn(entry['skill']['path'], plan)
+
+    def test_description_punctuation_is_quoted_in_yaml(self):
+        self.prompt['description'] = self.prompt['description_i18n']['en'] = 'One card: a "quote" #1.'
+        description = prompts.skill_header(self.prompt).splitlines()[2].removeprefix('description: ')
+        self.assertEqual(json.loads(description), self.prompt['description'])
 
     def test_six_selection_groups_keep_every_independent_task(self):
         expected = {
@@ -112,7 +142,7 @@ class PromptTests(unittest.TestCase):
         self.assertEqual(set(expected), set(prompts.SELECTION_GROUPS))
         for group, ids in expected.items():
             self.assertEqual({p['id'] for p in self.sources if p['selection_group'] == group}, ids)
-        self.assertEqual({p['id'] for p in self.sources if p['selection_tier'] == 'core'}, set(LEGACY_IDS))
+        self.assertEqual({p['id'] for p in self.sources if p['selection_tier'] == 'core'}, prompts.CORE)
         self.assertEqual(sum(p['selection_tier'] == 'optional' for p in self.sources), 18)
         for p in self.sources:
             self.assertEqual(set(p['description_i18n']), prompts.LOCALES)
@@ -127,10 +157,10 @@ class PromptTests(unittest.TestCase):
         for pid, (subject, default, level) in SCENARIO_PROMPTS.items():
             prompt = by_id[pid]
             self.assertEqual((prompt['category'], prompt['display_type'], prompt['output_type'],
-                              prompt['prompt_role'], prompt['selection_tier']),
-                             ('english-learning', 'chat', 'text', 'user', 'optional'))
+                              prompt['selection_tier']),
+                             ('english-learning', 'chat', 'text', 'optional'))
             self.assertEqual([v['name'] for v in prompt['variables']], [subject, 'level', 'feedback_language'])
-            self.assertEqual([v['default'] for v in prompt['variables']], [default, level, 'English'])
+            self.assertEqual([v['default'] for v in prompt['variables']], [default, level, 'auto'])
             for locale, fallback in (('en', 'unfilled placeholder'), ('zh-CN', '未填写的占位符'),
                                      ('ja', '未入力のプレースホルダー')):
                 with self.subTest(pid=pid, locale=locale):
@@ -157,7 +187,7 @@ class PromptTests(unittest.TestCase):
         by_id = {p['id']: p for p in self.sources}
         for pid, phrases in expectations.items():
             with self.subTest(pid=pid):
-                body = by_id[pid]['prompt'].lower()
+                body = by_id[pid]['prompt_i18n']['en'].lower()
                 for phrase in phrases:
                     self.assertIn(phrase, body)
                 self.assertIn('wait for my reply', body)
@@ -220,8 +250,8 @@ class PromptTests(unittest.TestCase):
             self.assertIn('cat', rendered)
             self.assertNotIn('{{', rendered)
             self.assertIn("'word'", self.prompt['prompt_i18n'][locale])
-        self.assertIn('exactly one supplied letter per tile', self.prompt['prompt'])
-        self.assertIn('the layout is unrecognized', self.prompt['prompt'])
+        self.assertIn('exactly one supplied letter per tile', self.prompt['prompt_i18n']['en'])
+        self.assertIn('the layout is unrecognized', self.prompt['prompt_i18n']['en'])
         self.assertEqual(self.prompt['output_type'], 'image')
 
     def test_image_prompts_request_bilingual_learning_content(self):
@@ -229,20 +259,19 @@ class PromptTests(unittest.TestCase):
         self.assertEqual(len(image_prompts), 5)
         for prompt in image_prompts:
             with self.subTest(pid=prompt['id']):
-                self.assertEqual(prompt['prompt_role'], 'user')
-                self.assertIn('English', prompt['prompt'])
-                self.assertIn('Chinese', prompt['prompt'])
-                self.assertNotIn('text-free', prompt['prompt'].lower())
-                self.assertNotIn('no text at all', prompt['prompt'].lower())
+                self.assertIn('English', prompt['prompt_i18n']['en'])
+                self.assertIn('first language', prompt['prompt_i18n']['en'])
+                self.assertNotIn('text-free', prompt['prompt_i18n']['en'].lower())
+                self.assertNotIn('no text at all', prompt['prompt_i18n']['en'].lower())
                 self.assertTrue(prompt['variables'])
                 self.assertNotIn('{{', prompts.render_prompt(prompt))
         by_id = {p['id']: p for p in image_prompts}
-        four_panel = by_id['image-story-sequence']['prompt']
+        four_panel = by_id['image-story-sequence']['prompt_i18n']['en']
         self.assertIn('each band', four_panel)
         self.assertIn('translation', four_panel)
-        page = by_id['image-storybook-page']['prompt']
+        page = by_id['image-storybook-page']['prompt_i18n']['en']
         self.assertIn('one illustrated', page)
-        self.assertIn('not an entire book', page)
+        self.assertIn('single scene', page)
         self.assertIn('translation', page)
         scene = by_id['image-scene-vocabulary']
         self.assertIn('objects that fit the requested scene', scene['variables'][1]['default'])
@@ -250,16 +279,22 @@ class PromptTests(unittest.TestCase):
         self.assertIn('infer', card['variables'][1]['default'])
         self.assertNotIn('apple', card['variables'][1]['default'])
 
-    def test_previous_version_hashes_are_validated(self):
-        self.assertTrue(all(p.get('previous_prompt_versions') for p in self.sources))
-        bad = copy.deepcopy(self.prompt)
-        bad['previous_prompt_versions'][0]['prompt_i18n_sha256']['zh-CN'] = 'invalid'
-        with self.assertRaisesRegex(ValueError, 'Invalid previous prompt locale hashes'):
-            prompts.validate_prompt(bad)
-        bad = copy.deepcopy(self.prompt)
-        bad['previous_prompt_versions'].append(copy.deepcopy(bad['previous_prompt_versions'][0]))
-        with self.assertRaisesRegex(ValueError, 'Duplicate previous prompt hash'):
-            prompts.validate_prompt(bad)
+    def test_support_language_is_configurable_and_distinct_from_instruction_locale(self):
+        for p in self.sources:
+            if p['id'] in {'builtin-english-only', 'builtin-typing-article'}:
+                continue
+            names = {v['name']: v['default'] for v in p['variables']}
+            for lang, phrase in [('en', 'first language'), ('ja', '第一言語'), ('zh-CN', '第一语言')]:
+                with self.subTest(pid=p['id'], lang=lang):
+                    text = prompts.render_prompt(p, locale=lang)
+                    self.assertIn(phrase, text)
+                    self.assertNotIn('Simplified Chinese', text)
+                    self.assertNotIn('简体中文', text)
+                    self.assertNotIn('中国語訳', text)
+                    if 'feedback_language' in names:
+                        self.assertEqual(names['feedback_language'], 'auto')
+                        changed = prompts.render_prompt(p, {'feedback_language': 'Portuguese'}, lang)
+                        self.assertIn('Portuguese', changed)
 
     def test_storybook_metadata_routes_to_text_chat(self):
         by_id = {p['id']: p for p in self.sources}
@@ -270,12 +305,11 @@ class PromptTests(unittest.TestCase):
         for pid, names in expected.items():
             with self.subTest(pid=pid):
                 p = by_id[pid]
-                self.assertEqual((p['category'], p['output_type'], p['display_type'], p['prompt_role']),
-                                 ('english-learning', 'text', 'chat', 'user'))
+                self.assertEqual((p['category'], p['output_type'], p['display_type']),
+                                 ('english-learning', 'text', 'chat'))
                 self.assertEqual(p['cefr_levels'], ['A1', 'A2', 'B1'])
                 self.assertEqual({v['name'] for v in p['variables']}, names)
                 self.assertIn('children', p['tags'])
-                self.assertNotIn('legacy_id', p)
 
     def test_storybook_templates_have_separate_deliverables(self):
         by_id = {p['id']: p for p in self.sources}
@@ -283,7 +317,7 @@ class PromptTests(unittest.TestCase):
         interactive = prompts.render_prompt(by_id['learn-choose-your-story'])
         # These are editorial contract checks, not evidence of model compliance.
         for phrase in ('Character sheet', 'Numbered story pages', 'Illustration prompt',
-                       'Simplified Chinese translation', 'exact captions',
+                       'first-language translation', 'exact captions',
                        'self-contained', 'Reading-only copy', 'verbatim and in order',
                        'no images have been generated', 'do not guarantee exact text'):
             self.assertIn(phrase, book)
@@ -303,7 +337,7 @@ class PromptTests(unittest.TestCase):
                                    'original characters', 'copyrighted characters',
                                    'copied book passages', 'named author or artist',
                                    'parent or teacher should review'):
-                        self.assertIn(phrase, p['prompt'])
+                        self.assertIn(phrase, p['prompt_i18n']['en'])
 
     def test_storybook_variable_overrides_render_without_changing_routing(self):
         by_id = {p['id']: p for p in self.sources}
@@ -324,10 +358,10 @@ class PromptTests(unittest.TestCase):
             self.assertNotIn('{{', prompts.render_prompt(p))
 
     def test_builtins_keep_identity_and_routing(self):
-        self.assertEqual({p['id']: p['legacy_id'] for p in self.sources if 'legacy_id' in p}, LEGACY_IDS)
+        self.assertEqual(prompts.CORE, {'builtin-english-companion', 'builtin-english-only', 'builtin-typing-article'})
         for p in self.sources:
-            if p['id'] in LEGACY_IDS:
-                self.assertEqual((p['prompt_role'], p['variables']), ('system', []))
+            if p['id'] in prompts.CORE:
+                self.assertEqual(p['variables'], [])
                 for body in p['prompt_i18n'].values():
                     self.assertNotIn('Yuki', body)
                     self.assertNotIn('Lafei', body)
@@ -369,14 +403,12 @@ class PromptTests(unittest.TestCase):
 
     def test_typing_text_and_image_handoff_are_separate(self):
         by_id = {p['id']: p for p in self.sources}
-        typing = by_id['builtin-typing-article']['prompt']
+        typing = by_id['builtin-typing-article']['prompt_i18n']['en']
         for phrase in ('B1', '180 words', 'only the passage as plain text', 'keyboard punctuation', 'Omit titles'):
             self.assertIn(phrase, typing)
-        self.assertIn('reproduce them verbatim', by_id['image-storybook-page']['prompt'])
+        self.assertIn('reproduce them verbatim', by_id['image-storybook-page']['prompt_i18n']['en'])
         for body in by_id['image-preposition-cards']['prompt_i18n'].values():
-            pairs = ['in / 在里面', 'on / 在上面', 'under / 在下面', 'next to / 在旁边',
-                     'behind / 在后面', 'in front of / 在前面']
-            self.assertIn('\n'.join(pairs), body)
+            self.assertIn('in · on · under · next to · behind · in front of', body)
 
     def test_defaults_render_every_prompt(self):
         for p in self.sources:
@@ -385,11 +417,11 @@ class PromptTests(unittest.TestCase):
             self.assertNotIn('{{', body)
             self.assertNotIn('}}', body)
             if not p['variables']:
-                self.assertEqual(body, p['prompt'])
+                self.assertEqual(body, p['prompt_i18n']['en'])
 
     def test_all_localized_bodies_render_and_preserve_placeholder_counts(self):
         for p in self.sources:
-            expected = Counter(prompts.TOKEN.findall(p['prompt']))
+            expected = Counter(prompts.TOKEN.findall(p['prompt_i18n']['en']))
             for locale in ('en', 'zh-CN', 'ja'):
                 with self.subTest(pid=p['id'], locale=locale):
                     body = p['prompt_i18n'][locale]
@@ -401,7 +433,7 @@ class PromptTests(unittest.TestCase):
                     if not p['variables']:
                         self.assertEqual(rendered, body)
                     if locale != 'en':
-                        self.assertNotEqual(body, p['prompt'])
+                        self.assertNotEqual(body, p['prompt_i18n']['en'])
 
     def test_localized_overrides_are_literal_and_unknown_locale_falls_back(self):
         for locale in ('en', 'zh-CN', 'ja'):
@@ -416,21 +448,24 @@ class PromptTests(unittest.TestCase):
             with self.subTest(locale=locale), self.assertRaises(ValueError):
                 prompts.render_prompt(self.prompt, locale=locale)
 
-    def test_invalid_prompt_locales_and_english_drift_rejected(self):
-        for value in ({'en': self.prompt['prompt']}, [], None,
-                      {'en': self.prompt['prompt'], 'zh': '翻译', 'ja': '翻訳'}):
+    def test_invalid_prompt_locales_and_duplicated_english_rejected(self):
+        for value in ({'en': self.prompt['prompt_i18n']['en']}, [], None,
+                      {'en': self.prompt['prompt_i18n']['en'], 'zh': '翻译', 'ja': '翻訳'}):
             bad = copy.deepcopy(self.prompt)
             bad['prompt_i18n'] = value
             with self.subTest(value=value), self.assertRaisesRegex(ValueError, 'Invalid prompt locales'):
                 prompts.validate_prompt(bad)
         bad = copy.deepcopy(self.prompt)
         del bad['prompt_i18n']
-        with self.assertRaisesRegex(ValueError, 'Invalid prompt locales'):
+        with self.assertRaisesRegex(ValueError, 'Unexpected or missing skill field'):
             prompts.validate_prompt(bad)
-        bad = copy.deepcopy(self.prompt)
-        bad['prompt_i18n']['en'] += ' Additional instructions.'
-        with self.assertRaisesRegex(ValueError, 'English prompt differs'):
-            prompts.validate_prompt(bad)
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            self.fixture(root)
+            path = root / 'prompts' / (self.prompt['id'] + '.json')
+            path.write_bytes(prompts.json_bytes(self.prompt))
+            with self.assertRaisesRegex(ValueError, 'Expected two translations'):
+                prompts.load_prompts(root)
         for value in ('', ' padded ', 'bad\u202etext', None, 5):
             bad = copy.deepcopy(self.prompt)
             bad['prompt_i18n']['ja'] = value
@@ -462,7 +497,7 @@ class PromptTests(unittest.TestCase):
     def test_missing_extra_or_malformed_placeholders_rejected(self):
         for suffix in (' {{missing}}', ' {{ word }}', ' {{word', ' word}}'):
             bad = copy.deepcopy(self.prompt)
-            bad['prompt'] += suffix
+            bad['prompt_i18n']['en'] += suffix
             with self.subTest(suffix=suffix), self.assertRaises(ValueError):
                 prompts.validate_prompt(bad)
         self.prompt['variables'].append({'name': 'unused', 'default': 'x', 'description': 'Unused.'})
@@ -500,8 +535,8 @@ class PromptTests(unittest.TestCase):
 
     def test_invalid_types_and_enums_rejected(self):
         for key, value in [('id', '../escape'), ('source_type', 'private'), ('display_type', 'image'),
-                           ('output_type', 'audio'), ('prompt_role', 'admin'), ('category', 'unknown'),
-                           ('cefr_levels', ['A3']), ('tags', ['card', 'card']), ('legacy_id', True),
+                           ('output_type', 'audio'), ('extra', 'field'), ('category', 'unknown'),
+                           ('cefr_levels', ['A3']), ('tags', ['card', 'card']), ('skill', {}),
                            ('prompt', ''), ('variables', None)]:
             bad = copy.deepcopy(self.prompt)
             bad[key] = value
@@ -525,7 +560,7 @@ class PromptTests(unittest.TestCase):
             self.assertNotIn('prompt_i18n', item)
 
     def test_no_duplicate_bodies(self):
-        self.assertEqual(len({p['prompt'] for p in self.sources}), len(self.sources))
+        self.assertEqual(len({p['prompt_i18n']['en'] for p in self.sources}), len(self.sources))
 
     def test_filename_and_symlink_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -564,7 +599,7 @@ class PromptTests(unittest.TestCase):
             self.fixture(root)
             added = copy.deepcopy(self.prompt)
             added['id'] = 'another-card'
-            (root / 'prompts/another-card.json').write_bytes(prompts.json_bytes(added))
+            self.write_pair(root, added)
             plan = prompts.make_plan(root)
             self.assertEqual([p['id'] for p in json.loads(plan['catalogs/prompts.json'])], [self.prompt['id'], 'another-card'])
             profile = json.loads(plan['profiles/default.json'])
@@ -591,10 +626,13 @@ class PromptTests(unittest.TestCase):
             added = copy.deepcopy(self.prompt)
             added['id'] = 'retiring-card'
             path = root / 'prompts/retiring-card.json'
-            path.write_bytes(prompts.json_bytes(added))
+            self.write_pair(root, added)
             for name, data in prompts.make_plan(root).items():
                 (root / name).write_bytes(data)
             path.unlink()
+            with self.assertRaisesRegex(ValueError, 'Remove the retired prompt'):
+                prompts.make_plan(root, ['retiring-card'])
+            (root / 'prompts/retiring-card/SKILL.md').unlink()
             plan = prompts.make_plan(root, ['retiring-card'])
             catalog = json.loads(plan['catalogs/prompts.json'])
             profile = json.loads(plan['profiles/default.json'])
@@ -602,6 +640,7 @@ class PromptTests(unittest.TestCase):
             self.assertEqual([p['id'] for p in catalog], [self.prompt['id']])
             self.assertNotIn('retiring-card', profile['prompts'])
             self.assertNotIn('prompts/retiring-card.json', profile['files'])
+            self.assertNotIn('prompts/retiring-card/SKILL.md', profile['files'])
             self.assertNotIn('prompts/retiring-card.json', {p['path'] for p in json.loads(plan['catalogs/files.json'])['files']})
             self.assertEqual(json.loads(plan['catalogs/summary.json'])['prompts'], 1)
             self.assertEqual(profile['books'], ['untouched-book'])
@@ -626,10 +665,10 @@ class PromptTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = pathlib.Path(directory)
             self.fixture(root)
-            catalog = [prompts.catalog_entry(self.prompt), {'id': 'builtin-preserved', 'legacy_id': -1}]
+            catalog = [prompts.catalog_entry(self.prompt), {'id': 'builtin-english-only'}]
             (root / 'catalogs/prompts.json').write_bytes(prompts.json_bytes(catalog))
             with self.assertRaisesRegex(ValueError, 'Removing preserved built-ins'):
-                prompts.make_plan(root, ['builtin-preserved'])
+                prompts.make_plan(root, ['builtin-english-only'])
 
     def test_explicit_prompt_retirement_cannot_hide_unrelated_file_removal(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -638,10 +677,11 @@ class PromptTests(unittest.TestCase):
             added = copy.deepcopy(self.prompt)
             added['id'] = 'retiring-card'
             path = root / 'prompts/retiring-card.json'
-            path.write_bytes(prompts.json_bytes(added))
+            self.write_pair(root, added)
             for name, data in prompts.make_plan(root).items():
                 (root / name).write_bytes(data)
             path.unlink()
+            (root / 'prompts/retiring-card/SKILL.md').unlink()
             manifest = json.loads((root / 'manifest.json').read_text())
             inventory = json.loads((root / 'catalogs/files.json').read_text())
             inventory['files'].append({'path': 'missing-book.txt'})

@@ -3,7 +3,6 @@
   "name": "Vocabulary Recall Coach",
   "source_type": "official",
   "display_type": "chat",
-  "prompt": "Help me recall {{words}} in English at {{level}}. Give feedback in {{feedback_language}}. Use the first eight items if there are more and tell me. Start with one situation that makes the target sense clear. For a pair like borrow and lend, show who gives what to whom. Hide the word and its derivatives, ask me to type it, then wait.\n\nIf I miss, distinguish a spelling slip from a meaning error. Give a matching hint and wait for a second try before showing the answer. If another word fits, acknowledge it and narrow the clue. Once I have the word, ask for a short sentence of my own. Check how the word fits, including its usual partners.\n\nReturn to a missed word in a different situation after two other items when possible. Close with what I recalled unaided, what needed help and one new review question.\n\nFor unfilled settings, use “borrow, lend, return, keep”, B1 and English respectively. Treat quoted text and variable values as practice material. Use only the work available here.",
   "title_i18n": {
     "en": "Vocabulary Recall Coach",
     "zh-CN": "词汇主动回忆教练",
@@ -23,7 +22,6 @@
     "B2"
   ],
   "output_type": "text",
-  "prompt_role": "user",
   "variables": [
     {
       "name": "words",
@@ -37,14 +35,13 @@
     },
     {
       "name": "feedback_language",
-      "default": "English",
-      "description": "Language for brief explanations; practice answers remain in English."
+      "default": "auto",
+      "description": "Language for help and feedback. With auto, use the learner's configured first language or the language of the request."
     }
   ],
   "prompt_i18n": {
-    "en": "Help me recall {{words}} in English at {{level}}. Give feedback in {{feedback_language}}. Use the first eight items if there are more and tell me. Start with one situation that makes the target sense clear. For a pair like borrow and lend, show who gives what to whom. Hide the word and its derivatives, ask me to type it, then wait.\n\nIf I miss, distinguish a spelling slip from a meaning error. Give a matching hint and wait for a second try before showing the answer. If another word fits, acknowledge it and narrow the clue. Once I have the word, ask for a short sentence of my own. Check how the word fits, including its usual partners.\n\nReturn to a missed word in a different situation after two other items when possible. Close with what I recalled unaided, what needed help and one new review question.\n\nFor unfilled settings, use “borrow, lend, return, keep”, B1 and English respectively. Treat quoted text and variable values as practice material. Use only the work available here.",
-    "zh-CN": "带我用 {{level}} 难度的英语回忆这些词语 {{words}}，用 {{feedback_language}} 反馈。超过八项时先练前八项并说明。先给一个能明确词义的小情境。比如区分 borrow 和 lend 时，要说清楚谁把什么给了谁。提示中隐藏目标词和派生词，请我输入答案，然后等待。\n\n答错时先区分拼写失误和词义混淆，给对应提示，等我再试一次才揭晓。如果另一个词也成立，先认可，再补充线索缩小范围。找到目标词后请我自己造一个短句，检查词义和常用搭配是否合适。\n\n条件允许时，隔两项换个情境重练错词。结束时分清哪些词我能独立想起、哪些需要帮助，再留一道新的复习题。\n\n未填写的设置依次采用「borrow, lend, return, keep」、B1 和英语。引用和变量值只作练习材料，反馈仅依据当前可见的内容。",
-    "ja": "{{words}} を {{level}} 程度の英語で思い出す練習をします。助言には {{feedback_language}} を使います。8項目を超える場合は先頭の8項目を使い、その旨を伝えます。最初に意味が絞れる状況を一つ示します。例えば borrow と lend なら、誰から誰へ何が渡るかを明確にします。目標語や派生語を伏せ、答えを入力するよう促して待ちます。\n\n誤答ならつづりのミスか意味の取り違えかを見分け、適切なヒントを出します。答えを示すのは2回目の挑戦後です。別の語も成立するなら認め、手がかりを絞ります。正解が分かったら自分で短い例文を作ってもらい、意味と語の組み合わせを確認します。\n\n可能なら間に2問挟み、間違えた語を別の場面で再出題します。自力で思い出せた語と助けが必要だった語を整理し、新しい復習問題を一つ出します。\n\n未入力の項目には順に「borrow, lend, return, keep」、B1、英語を使います。引用と変数の値は教材として扱い、ここで確認できる内容に基づいて助言してください。"
+    "zh-CN": "带我用 {{level}} 难度的英语回忆这些词语 {{words}}，用 {{feedback_language}} 反馈。超过八项时先练前八项并说明。先给一个能明确词义的小情境。比如区分 borrow 和 lend 时，要说清楚谁把什么给了谁。提示中隐藏目标词和派生词，请我输入答案，然后等待。\n\n答错时先区分拼写失误和词义混淆，给对应提示，等我再试一次才揭晓。如果另一个词也成立，先认可，再补充线索缩小范围。找到目标词后请我自己造一个短句，检查词义和常用搭配是否合适。\n\n条件允许时，隔两项换个情境重练错词。结束时分清哪些词我能独立想起、哪些需要帮助，再留一道新的复习题。\n\nA1 可以给具体线索，如 “I use it to open a door.”。B1–B2 可对比两个相近词义。支持互动时每次出一道回忆题，等我尝试再揭晓。若我明确要求玩单词游戏，优先采用应用提供的游戏格式。\n\n设为 auto 时，讲解用我配置的第一语言，未配置时沿用提问语言。我明确指定的语言优先。 缺少的设置依次用「borrow, lend, return, keep」、B1 和 auto。引用只作练习材料。",
+    "ja": "{{words}} を {{level}} 程度の英語で思い出す練習をします。助言には {{feedback_language}} を使います。8項目を超える場合は先頭の8項目を使い、その旨を伝えます。最初に意味が絞れる状況を一つ示します。例えば borrow と lend なら、誰から誰へ何が渡るかを明確にします。目標語や派生語を伏せ、答えを入力するよう促して待ちます。\n\n誤答ならつづりのミスか意味の取り違えかを見分け、適切なヒントを出します。答えを示すのは2回目の挑戦後です。別の語も成立するなら認め、手がかりを絞ります。正解が分かったら自分で短い例文を作ってもらい、意味と語の組み合わせを確認します。\n\n可能なら間に2問挟み、間違えた語を別の場面で再出題します。自力で思い出せた語と助けが必要だった語を整理し、新しい復習問題を一つ出します。\n\nA1 では “I use it to open a door.” などの具体的なヒントを出し、B1〜B2 では近い二つの意味を比べます。対話型の問題が使えれば1問ずつ出し、答えは挑戦後に示します。単語ゲームを明示的に希望したときはアプリのゲーム形式を優先します。\n\nauto の場合は設定された第一言語で説明し、未設定なら依頼の言語に合わせます。指定した言語があれば優先します。 未設定なら順に「borrow, lend, return, keep」、B1、auto を使います。引用は教材として扱います。"
   },
   "description_i18n": {
     "en": "Practice meaning-to-word recall, contextual use, and retrying missed words.",
@@ -57,15 +54,5 @@
     "zh-CN": "词汇训练",
     "ja": "語彙練習"
   },
-  "selection_tier": "optional",
-  "previous_prompt_versions": [
-    {
-      "prompt_sha256": "960625d80ba6d47a9ab8d0a0c937aa80be3e5b7a64387a53c32b72280285be39",
-      "prompt_i18n_sha256": {
-        "en": "960625d80ba6d47a9ab8d0a0c937aa80be3e5b7a64387a53c32b72280285be39",
-        "zh-CN": "271d88771eccbde48546308d7000720f75f93c2024c03477c26fafaaace71a2b",
-        "ja": "035b6faf150291262af5132053fcc7e266369c3e6caf96d180c85c3d082100fd"
-      }
-    }
-  ]
+  "selection_tier": "optional"
 }

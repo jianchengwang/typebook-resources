@@ -14,7 +14,7 @@ OUTPUTS = {'flashcards': 10, 'correction': 0, 'sentence': 0, 'practice': 6,
            'typing': 1000, 'storybook': 20, 'slides': 40, 'whiteboard': 0, 'html': 0}
 HEAD = {'schema_version', 'id', 'command', 'revision', 'title_i18n', 'description_i18n'}
 RESERVED = {'story', 'type', 'board', 'ppt', 'html', 'open', 'voice', 'file', 'image', 'read',
-            'draw', 'quiz', 'grammar', 'passage', 'correct', 'tale', 'include', 'skills'}
+            'draw', 'quiz', 'grammar', 'passage', 'correct', 'tale', 'include', 'skills', 'play'}
 
 
 def line(value, limit):
@@ -111,7 +111,7 @@ def make_plan(root):
             entry.update(category='skill', source={'kind': 'original-typebook-skill'})
         entry.setdefault('category', 'catalog' if path == CATALOG else 'tooling')
     if not (root / CATALOG).exists() or (root / CATALOG).read_bytes() != outputs[CATALOG]:
-        manifest['revision'] = '2026-12-21-study-skills'
+        manifest['revision'] = '2026-12-22-prompt-skills'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))
     finish_manifest(manifest, outputs)

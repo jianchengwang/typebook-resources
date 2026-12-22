@@ -173,6 +173,7 @@ def main():
     require(set(prompt_sources) == {p["id"] for p in catalogs["prompts"]}, "Prompt source/catalog IDs differ")
     for prompt in catalogs["prompts"]:
         require(prompt == catalog_entry(prompt_sources[prompt["id"]]), "Prompt metadata differs: " + prompt["id"])
+        verify_body(prompt["skill"])
     require(catalogs["summary"]["prompts"] == len(prompt_sources), "Prompt summary count mismatch")
     require(manifest["counts"] == catalogs["summary"], "Manifest summary counts differ")
     dependencies = 0
@@ -198,6 +199,8 @@ def main():
             'Missing default-profile skill payload')
     require(set(profile["prompts"]) == set(prompt_sources), "Default profile must include all prompts")
     require(all(p["path"] in default_paths for p in catalogs["prompts"]), "Default profile missing prompt payload")
+    require(all(p["skill"]["path"] in default_paths for p in catalogs["prompts"]),
+            "Default profile missing prompt SKILL.md")
     for name, key in (("books", "books"), ("dictionaries", "dictionaries"), ("articles", "articles"),
                       ("collections", "collections"), ("prompts", "prompts"), ("live2d", "models")):
         require(set(profile[key]) <= {item["id"] for item in catalogs[name]}, "Unknown default-profile ID: " + key)
@@ -216,6 +219,7 @@ def main():
         "articles": len(catalogs["articles"]), "collections": len(catalogs["collections"]),
         "skills": len(skills), "skill_activities": sum(row["count"] for row in skills),
         "prompts": len(catalogs["prompts"]),
+        "prompt_skills_verified": len(catalogs["prompts"]),
         "prompts_with_localized_titles": len(prompt_sources),
         "prompts_with_localized_bodies": len(prompt_sources),
         "prompts_with_localized_descriptions": len(prompt_sources),

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-21-study-skills",
+  "revision": "2026-12-22-prompt-skills",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -32,8 +32,8 @@
     },
     "prompts": {
       "path": "catalogs/prompts.json",
-      "bytes": 46999,
-      "sha256": "cd597e551c618df877b1e700449a72b1e4e2968457d3dc090914faf6f76e6300"
+      "bytes": 40228,
+      "sha256": "cde9330b1c6e5d8f3150086c0f1f730f69a74a25d20e65c634c1428a53fcae8b"
     },
     "summary": {
       "path": "catalogs/summary.json",
@@ -47,15 +47,15 @@
     },
     "skills": {
       "path": "catalogs/skills.json",
-      "bytes": 2883,
-      "sha256": "75c78a69be0097bf81bb3dd1fa8e92a6d7229f57740d953da3c3631b1b799208"
+      "bytes": 2960,
+      "sha256": "aec159c0380858e9cb03c897011989447660009a8562c5372cb684bd8671205f"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 241303,
-      "sha256": "bded694d2a027e2a02c627f8d9d814f8e6dde947c74c853c905d2a12847ef498"
+      "bytes": 242287,
+      "sha256": "d6fe289f1f98c4518cb34c4dc933c668bcf4892b32d992487dd907ec3ba3e6e8"
     }
   },
   "counts": {
@@ -77,7 +77,7 @@
     "speaking_lessons": 288,
     "skills": 3
   },
-  "total_bytes": 368730012,
+  "total_bytes": 368693470,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 318290,
-    "sha256": "39aa789f712b3dc6ec7e593e8f4e9b6f7494a05c82fe611ca4043e8863a95f53"
+    "bytes": 319227,
+    "sha256": "d1e2a8c196429fc015c2baa1222230381c79ab2b72c2392c154bad79b2f78ffd"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 913482,
-    "sha256": "1385a76ee7d29b3e26aec25c8fdbac7e2ae9fc2340d839afce8c80a1ab3f5fda"
+    "bytes": 917593,
+    "sha256": "0a8fa4d657c230f15be3cf34ffcb6311d461b4e3a17af72f8fc9becce4d6bb4b"
   }
 }

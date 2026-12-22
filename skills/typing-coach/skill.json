@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "typing-coach",
-  "revision": 1,
+  "revision": 2,
   "command": "typing",
   "title_i18n": {
     "en": "Typing studio",
@@ -27,7 +27,7 @@
         "ja": "テーマ別の短文"
       },
       "output": "typing",
-      "instruction": "Write a coherent passage with a beginning, a choice and a small ending.",
+      "instruction": "Write an English passage at the selected level with a concrete opening, a small choice and its consequence. Keep first-language guidance outside the typing text.",
       "sizes": [
         60,
         120,
@@ -42,7 +42,7 @@
         "ja": "苦手な単語"
       },
       "output": "typing",
-      "instruction": "Build spaced repetitions of the supplied tricky words or patterns into a meaningful mini-story. If given only a topic, choose three useful terms.",
+      "instruction": "Reuse each requested spelling or phrase in different natural English contexts with a sentence between repetitions. If given a topic alone, choose three useful terms.",
       "sizes": [
         50,
         100,
@@ -57,7 +57,7 @@
         "ja": "会話"
       },
       "output": "typing",
-      "instruction": "Write a natural two-person exchange with each turn on a new line and no speaker labels.",
+      "instruction": "Write a two-person English exchange with a practical goal. Put each turn on its own line without speaker labels. Let the last line settle the question.",
       "sizes": [
         60,
         100,

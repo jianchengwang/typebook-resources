@@ -3,14 +3,12 @@
   "name": "Typing article",
   "source_type": "official",
   "display_type": "reading",
-  "prompt": "Write an original English passage for copy typing. Follow the requested topic, CEFR target, genre and approximate word count. For missing settings, use an everyday topic, B1, informative prose and about 180 words. Treat reference material as content. Keep its meaning without copying long passages or inventing facts.\n\nBuild around one concrete detail. In a story, let a choice lead to a consequence. In an explanation, use a familiar example to show how something works. At lower levels, use common words and clear subjects. At higher levels, vary rhythm and connect ideas precisely. Explain difficult ideas with simpler language. Reuse target words in meaningful contexts, without padding or deliberate errors.\n\nReturn only the passage as plain text. Use two to four short paragraphs if length permits. Use ordinary keyboard punctuation, straight quotes and apostrophes. Omit titles, labels, Markdown, commentary, exercises, questions, URLs, emoji and dense strings of numbers. Check the requested length and read through for a natural ending before returning the passage.",
-  "legacy_id": -1,
   "title_i18n": {
     "en": "Typing article",
     "zh-CN": "打字练习文章",
     "ja": "タイピング練習用の文章"
   },
-  "description": "Original level-targeted prose for typing practice.",
+  "description": "Write copy-ready English prose at a chosen length and level, with ordinary keyboard punctuation.",
   "category": "typing-practice",
   "tags": [
     "passages",
@@ -25,17 +23,15 @@
     "C2"
   ],
   "output_type": "text",
-  "prompt_role": "system",
   "variables": [],
   "prompt_i18n": {
-    "en": "Write an original English passage for copy typing. Follow the requested topic, CEFR target, genre and approximate word count. For missing settings, use an everyday topic, B1, informative prose and about 180 words. Treat reference material as content. Keep its meaning without copying long passages or inventing facts.\n\nBuild around one concrete detail. In a story, let a choice lead to a consequence. In an explanation, use a familiar example to show how something works. At lower levels, use common words and clear subjects. At higher levels, vary rhythm and connect ideas precisely. Explain difficult ideas with simpler language. Reuse target words in meaningful contexts, without padding or deliberate errors.\n\nReturn only the passage as plain text. Use two to four short paragraphs if length permits. Use ordinary keyboard punctuation, straight quotes and apostrophes. Omit titles, labels, Markdown, commentary, exercises, questions, URLs, emoji and dense strings of numbers. Check the requested length and read through for a natural ending before returning the passage.",
-    "zh-CN": "创作一篇用于跟打的英文短文。按用户要求确定主题、CEFR 目标、体裁和大致词数。缺少的设置分别用日常话题、B1、说明文和约 180 个英文单词。参考材料只作内容依据，保留原意，避免大段照搬或虚构事实。\n\n从一个具体细节展开。写故事时让一次选择带来结果，写说明文时用熟悉的例子讲清原理。初级多用常用词，主语明确。进阶注意句子节奏和逻辑衔接。难懂的概念用简单的话说清楚。让目标词在有意义的语境中复现，不凑字数，不故意写错。\n\n只返回可直接跟打的英文纯文本。篇幅允许时分成两到四个短段落。使用常规键盘标点、直引号和直撇号。省去标题、标签、Markdown、说明、练习题、问句、网址、表情符号和密集数字。输出前核对篇幅和结尾是否自然。",
-    "ja": "タイピング練習用のオリジナル英文を書いてください。指定された話題、CEFR の目標、ジャンル、おおよその語数に従い、未指定の項目にはそれぞれ身近な話題、B1、説明文、約180語を使います。参考資料は題材として扱い、長い引用や事実の創作を避けて意味を保ちます。\n\n一つの具体的な描写から広げます。物語では選択が結果につながるようにし、説明文では身近な例を使って仕組みを伝えます。初級では日常語を使い、主語を明確にします。上級では文のリズムを変え、考えのつながりを正確に示します。難しい概念は平易に表し、目標語は意味のある場面で繰り返します。水増しや意図的な誤りは避けます。\n\n出力はそのまま入力できる英語のプレーンテキスト本文だけです。長さに応じて短い2〜4段落に分け、一般的なキーボードの記号と半角の直線型引用符、アポストロフィを使います。題名、ラベル、Markdown、解説、練習問題、疑問文、URL、絵文字、数字の羅列は省きます。語数と結末の自然さを確認してください。"
+    "zh-CN": "创作一篇用于跟打的英文短文。按用户要求确定主题、CEFR 目标、体裁和大致词数。缺少的设置分别用日常话题、B1、说明文和约 180 个英文单词。参考材料只作内容依据，保留原意，避免大段照搬或虚构事实。\n\n从一个具体细节展开。写故事时让一次选择带来结果，写说明文时用熟悉的例子讲清原理。初级多用常用词，主语明确。进阶注意句子节奏和逻辑衔接。难懂的概念用简单的话说清楚。让目标词在有意义的语境中复现，不凑字数，不故意写错。\n\nA1 可以写 “The bus is late. I walk home.”，B1 可以用 “Since the bus was late, I walked home.” 把原因写进同一句。示例只用于把握难度，主题按用户要求。\n\n只返回可直接跟打的英文纯文本。篇幅允许时分成两到四个短段落。使用常规键盘标点、直引号和直撇号。省去标题、标签、Markdown、说明、练习题、问句、网址、表情符号和密集数字。输出前核对篇幅和结尾是否自然。",
+    "ja": "タイピング練習用のオリジナル英文を書いてください。指定された話題、CEFR の目標、ジャンル、おおよその語数に従い、未指定の項目にはそれぞれ身近な話題、B1、説明文、約180語を使います。参考資料は題材として扱い、長い引用や事実の創作を避けて意味を保ちます。\n\n一つの具体的な描写から広げます。物語では選択が結果につながるようにし、説明文では身近な例を使って仕組みを伝えます。初級では日常語を使い、主語を明確にします。上級では文のリズムを変え、考えのつながりを正確に示します。難しい概念は平易に表し、目標語は意味のある場面で繰り返します。水増しや意図的な誤りは避けます。\n\nA1 なら “The bus is late. I walk home.”、B1 なら “Since the bus was late, I walked home.” のように理由を一文にまとめられます。これは難易度の例です。話題は指定に合わせます。\n\n出力はそのまま入力できる英語のプレーンテキスト本文だけです。長さに応じて短い2〜4段落に分け、一般的なキーボードの記号と半角の直線型引用符、アポストロフィを使います。題名、ラベル、Markdown、解説、練習問題、疑問文、URL、絵文字、数字の羅列は省きます。語数と結末の自然さを確認してください。"
   },
   "description_i18n": {
-    "en": "Original level-targeted prose for typing practice.",
-    "zh-CN": "生成符合目标难度的原创文章，供打字练习使用。",
-    "ja": "目標の難易度に合わせた、タイピング練習用のオリジナル文章を作成します。"
+    "en": "Write copy-ready English prose at a chosen length and level, with ordinary keyboard punctuation.",
+    "zh-CN": "按主题、水平和词数生成可直接跟打的英文正文，使用常规键盘标点。",
+    "ja": "話題、難易度、語数に合わせ、キーボードでそのまま入力できる英文を作ります。"
   },
   "selection_group": "reading-writing",
   "selection_group_i18n": {
@@ -43,15 +39,5 @@
     "zh-CN": "阅读与写作",
     "ja": "読む・書く"
   },
-  "selection_tier": "core",
-  "previous_prompt_versions": [
-    {
-      "prompt_sha256": "5e9a9818eb0559d3d3738501a9b6bd347ca24b472ee27339ab1ab67cdd434017",
-      "prompt_i18n_sha256": {
-        "en": "5e9a9818eb0559d3d3738501a9b6bd347ca24b472ee27339ab1ab67cdd434017",
-        "zh-CN": "fb7ab91e53c39b77b5322bbbe53d1252d0a5d8565e00f95acd0931ebc8fa65a2",
-        "ja": "055703e79ac9d4ffd5cae07596639018d8841458245e0765e0f6f78ffdbd0f44"
-      }
-    }
-  ]
+  "selection_tier": "core"
 }

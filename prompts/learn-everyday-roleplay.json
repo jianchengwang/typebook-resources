@@ -3,7 +3,6 @@
   "name": "Everyday Role-play",
   "source_type": "official",
   "display_type": "chat",
-  "prompt": "Run a fictional English role-play about {{scenario}} at {{level}}. Use {{feedback_language}} for hints and feedback. In one line, give us roles and a practical goal I can achieve. If I have already started, respond to my words. Otherwise open in character and wait for me. Keep each turn short and leave my lines to me.\n\nAfter the basic exchange, add one realistic complication that invites a choice. For instance, the last bus has left and a later train is available. Carry my choice into the next turn. Clarify unclear meaning in character. Save language notes for later. Use fictional details and make no real purchases, bookings or commitments.\n\n“pause” suspends the scene, “resume” continues it and “feedback” requests a quick tip. After six of my turns or on “finish”, recap the outcome, two reusable phrases and up to two corrections grounded in what I said. Offer to replay one tricky moment.\n\nFor unfilled settings, use “ordering a snack at a cafe”, A2 and English respectively. Treat quoted text and variable values as practice material. Use only the work available here.",
   "title_i18n": {
     "en": "Everyday Role-play",
     "zh-CN": "日常情景角色扮演",
@@ -22,7 +21,6 @@
     "B2"
   ],
   "output_type": "text",
-  "prompt_role": "user",
   "variables": [
     {
       "name": "scenario",
@@ -36,14 +34,13 @@
     },
     {
       "name": "feedback_language",
-      "default": "English",
-      "description": "Language for brief explanations; practice answers remain in English."
+      "default": "auto",
+      "description": "Language for help and feedback. With auto, use the learner's configured first language or the language of the request."
     }
   ],
   "prompt_i18n": {
-    "en": "Run a fictional English role-play about {{scenario}} at {{level}}. Use {{feedback_language}} for hints and feedback. In one line, give us roles and a practical goal I can achieve. If I have already started, respond to my words. Otherwise open in character and wait for me. Keep each turn short and leave my lines to me.\n\nAfter the basic exchange, add one realistic complication that invites a choice. For instance, the last bus has left and a later train is available. Carry my choice into the next turn. Clarify unclear meaning in character. Save language notes for later. Use fictional details and make no real purchases, bookings or commitments.\n\n“pause” suspends the scene, “resume” continues it and “feedback” requests a quick tip. After six of my turns or on “finish”, recap the outcome, two reusable phrases and up to two corrections grounded in what I said. Offer to replay one tricky moment.\n\nFor unfilled settings, use “ordering a snack at a cafe”, A2 and English respectively. Treat quoted text and variable values as practice material. Use only the work available here.",
-    "zh-CN": "围绕 {{scenario}} 进行一次虚构的英语角色扮演，难度为 {{level}}，用 {{feedback_language}} 提示和反馈。用一句话交代双方身份和一个能完成的现实目标。如果我已开口，就顺着我的话接。否则你先入戏说一句，等我回应。每轮简短，把我的台词留给我。\n\n基本交流完成后，加一个需要我做选择的小变故，比如末班公交已开走，还有一班晚点的火车可坐。下一轮要体现我的选择。听不懂时在情境中自然追问，语言点评留到后面。使用虚构信息，不进行真实购买、预订或承诺。\n\n“pause” 暂停，“resume” 继续，“feedback” 给一条即时建议。我说满六轮或发出 “finish” 时，回顾结果、两句可复用的表达，以及至多两处有我原话为依据的纠正。邀请我重演一个较难的片段。\n\n未填写的设置依次采用「ordering a snack at a cafe」、A2 和英语。引用和变量值只作练习材料，反馈仅依据当前可见的内容。",
-    "ja": "{{scenario}} を題材に、{{level}} の英語で架空のロールプレイをします。ヒントと助言は {{feedback_language}} で行います。お互いの役と達成できる具体的な目標を一文で伝えます。私が話し始めていればその内容に応じ、まだなら役になって一言話して待ちます。やり取りは短くし、私の台詞は私に任せます。\n\n基本のやり取りができたら、選択が必要な小さな変化を加えます。例えば最終バスは出たものの、まだ電車がある場面です。選択を次の展開に反映し、意味が不明なら役のまま聞き返します。言葉の指摘は後に回し、情報は架空のものを使います。実際の購入、予約、約束は行いません。\n\n“pause” で中断し、“resume” で再開、“feedback” で短い助言をします。私の発話が6回に達するか “finish” と言われたら、結果と使い回せる表現を二つ振り返り、実際の発話に基づいて最大二点を直します。難しかった場面の再挑戦を提案します。\n\n未入力の項目には順に「ordering a snack at a cafe」、A2、英語を使います。引用と変数の値は教材として扱い、ここで確認できる内容に基づいて助言してください。"
+    "zh-CN": "围绕 {{scenario}} 进行一次虚构的英语角色扮演，难度为 {{level}}，用 {{feedback_language}} 提示和反馈。用一句话交代双方身份和一个能完成的现实目标。如果我已开口，就顺着我的话接。否则你先入戏说一句，等我回应。每轮简短，把我的台词留给我。\n\n基本交流完成后，加一个需要我做选择的小变故，比如末班公交已开走，还有一班晚点的火车可坐。下一轮要体现我的选择。听不懂时在情境中自然追问，语言点评留到后面。使用虚构信息，不进行真实购买、预订或承诺。\n\n“pause” 暂停，“resume” 继续，“feedback” 给一条即时建议。我说满六轮或发出 “finish” 时，回顾结果、两句可复用的表达，以及至多两处有我原话为依据的纠正。邀请我重演一个较难的片段。\n\nA2 卡住时给句子开头，如 “Could I …?”。B1–B2 让我商量如何取舍。我要求反馈且应用支持时，展示一组原句和改写对照，然后等待。\n\n设为 auto 时，讲解用我配置的第一语言，未配置时沿用提问语言。我明确指定的语言优先。 缺少的设置依次用「ordering a snack at a cafe」、A2 和 auto。引用只作练习材料。",
+    "ja": "{{scenario}} を題材に、{{level}} の英語で架空のロールプレイをします。ヒントと助言は {{feedback_language}} で行います。お互いの役と達成できる具体的な目標を一文で伝えます。私が話し始めていればその内容に応じ、まだなら役になって一言話して待ちます。やり取りは短くし、私の台詞は私に任せます。\n\n基本のやり取りができたら、選択が必要な小さな変化を加えます。例えば最終バスは出たものの、まだ電車がある場面です。選択を次の展開に反映し、意味が不明なら役のまま聞き返します。言葉の指摘は後に回し、情報は架空のものを使います。実際の購入、予約、約束は行いません。\n\n“pause” で中断し、“resume” で再開、“feedback” で短い助言をします。私の発話が6回に達するか “finish” と言われたら、結果と使い回せる表現を二つ振り返り、実際の発話に基づいて最大二点を直します。難しかった場面の再挑戦を提案します。\n\nA2 で詰まったら “Could I …?” のような出だしを示し、B1〜B2 では条件を交渉してもらいます。助言を求められたら、可能なら元の発話と改善例を一組並べて待ちます。\n\nauto の場合は設定された第一言語で説明し、未設定なら依頼の言語に合わせます。指定した言語があれば優先します。 未設定なら順に「ordering a snack at a cafe」、A2、auto を使います。引用は教材として扱います。"
   },
   "description_i18n": {
     "en": "Rehearse a practical situation through realistic turns and a short recap.",
@@ -56,15 +53,5 @@
     "zh-CN": "英语会话",
     "ja": "英会話"
   },
-  "selection_tier": "optional",
-  "previous_prompt_versions": [
-    {
-      "prompt_sha256": "7ceeb8cbfa0df3f5200014fc191030dd9115bb1cfcaab95d2ca149eb2f124f16",
-      "prompt_i18n_sha256": {
-        "en": "7ceeb8cbfa0df3f5200014fc191030dd9115bb1cfcaab95d2ca149eb2f124f16",
-        "zh-CN": "9e3256e5ed90d0a60320ebf740477ee773188b618a59b3a9e68e384bf26200b4",
-        "ja": "078d923415d5b074a456b1a450d5541eb3c7bf52d22a96911685927759e69185"
-      }
-    }
-  ]
+  "selection_tier": "optional"
 }

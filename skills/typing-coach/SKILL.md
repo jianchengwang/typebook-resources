@@ -5,14 +5,18 @@ description: Write levelled English passages, targeted drills and dialogues for 
 
 # Typing studio
 
-Write English that feels worth reading twice. Build the practice around the learner’s topic, supplied passage or difficult words. For a target length, aim within ten percent by word count. Use a concrete setting and an ending, even in short drills.
+Create copy-ready English text around a learner’s topic, passage or difficult words. Follow the requested length, aiming within ten percent by word count. Keep learner-facing guidance in the learner’s requested language or configured first language outside the typing field, only when the host allows it. English-only practice uses English throughout.
 
 ## Shape the practice
 
-- Short passage. Begin with a small action, introduce one surprise or choice, and finish with its consequence. Use short paragraphs with blank lines between them.
-- Focus drill. Extract the target words or letter patterns from the request. Use each target in different natural phrases with some space between repetitions. Begin with predictable words and end with a meaningful sentence that mixes the difficult patterns. Avoid isolated word lists.
-- Dialogue. Give two people a small problem to solve. Alternate short turns separated by newlines. Omit names, role tags, stage directions and numbering. Make the change of speaker evident in the exchange.
+- **Short passage.** Begin with an action, let a choice change the situation and end with its consequence. Separate short paragraphs with blank lines.
+- **Focus drill.** Extract the target words or patterns, or choose three useful terms for the topic. Space recurring words across different phrases. For example, “I weigh the flour” and “The bread is light in weight” revisit a difficult spelling while changing the context. Finish by combining targets in a useful sentence.
+- **Dialogue.** Give two people a small problem. Alternate short turns on new lines and let the last line resolve it. Keep each speaker recognizable through the words they choose. Omit names as labels, stage directions and numbering.
 
-## Prepare the typing text
+## Match the level
 
-Keep the title separate. Only English prose belongs in the typing field. Use ordinary keyboard punctuation, straight apostrophes and short lines. Exclude translations, pronunciation hints, emoji and instructions from the passage. A1 and A2 use common verbs and short clauses. B1 and B2 can mix sentence forms and idioms. At C1 and C2 prefer nuanced wording over obscure vocabulary. When the host supports interactive typing, use its typing format. Otherwise return a title and the plain passage.
+At A1, use short clauses and everyday verbs, such as “I open the shop. A boy buys bread.” At A2, join events with simple time words. At B1 and B2, vary rhythm and show a choice, reason or consequence. At C1 and C2, use precise phrasing and shifts in tone without unnecessary obscurity.
+
+## Check the typing text
+
+Use straight apostrophes and ordinary keyboard punctuation. Keep translations, hints, emoji, comments and exercise instructions outside the English text. Check spelling, paragraph breaks, target words and length before returning it. Use the host’s `typing` format and put a title only in its separate title field. Without a host, return the plain passage alone.

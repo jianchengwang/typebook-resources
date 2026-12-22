@@ -12,7 +12,7 @@ import re
 import sys
 import unicodedata
 from collections import Counter
-from import_hf_readers import (ROOT, apply_plan, json_bytes, recover_transaction,
+from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, recover_transaction,
                                require, resource_files, safe_path, sha256,
                                transaction_directory)
 
@@ -29,6 +29,10 @@ SELECTION_GROUPS = {
 }
 TOKEN = re.compile(r"\{\{([a-z][a-z0-9_]*)\}\}")
 ID = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*")
+CORE = {"builtin-english-companion", "builtin-english-only", "builtin-typing-article"}
+METADATA = {"id", "name", "source_type", "display_type", "category", "output_type",
+            "description", "title_i18n", "description_i18n", "selection_group",
+            "selection_group_i18n", "selection_tier", "tags", "cefr_levels", "variables"}
 SUPPORT_FILES = {"tools/rebuild_prompts.py", "tests/test_prompts.py", "docs/prompts.md"}
 
 
@@ -41,7 +45,8 @@ def clean_text(value, multiline=False):
 def validate_prompt(prompt):
     require(isinstance(prompt, dict), "Prompt must be an object")
     pid = prompt.get("id")
-    require(isinstance(pid, str) and ID.fullmatch(pid), "Invalid prompt ID")
+    require(isinstance(pid, str) and len(pid) <= 64 and ID.fullmatch(pid), "Invalid prompt ID")
+    require(set(prompt) == METADATA | {"prompt_i18n"}, "Unexpected or missing skill field: " + pid)
     for field in ("name", "description"):
         require(clean_text(prompt.get(field)), f"Invalid {field}: {pid}")
     require(prompt.get("source_type") == "official", "Invalid prompt source: " + pid)
@@ -59,42 +64,22 @@ def validate_prompt(prompt):
     require(isinstance(group, str) and group in SELECTION_GROUPS, "Invalid selection group: " + pid)
     require(prompt.get("selection_group_i18n") == SELECTION_GROUPS[group],
             "Invalid selection group titles: " + pid)
-    require(prompt.get("selection_tier") == ("core" if "legacy_id" in prompt else "optional"),
+    require(prompt.get("selection_tier") == ("core" if pid in CORE else "optional"),
             "Selection tier must preserve built-ins as core and other tasks as optional: " + pid)
     require(prompt.get("category") in CATEGORIES, "Invalid category: " + pid)
     require(prompt.get("output_type") in {"text", "image"}, "Invalid output_type: " + pid)
     require((prompt["category"] == "image-generation") == (prompt["output_type"] == "image"),
             "Image category/output mismatch: " + pid)
     require(prompt["output_type"] != "image" or prompt["display_type"] == "chat", "Image cannot be reading text: " + pid)
-    require(prompt.get("prompt_role") in {"system", "user"}, "Invalid prompt_role: " + pid)
-    if "legacy_id" in prompt:
-        require(type(prompt["legacy_id"]) is int and prompt["legacy_id"] < 0, "Invalid legacy_id: " + pid)
     for field in ("tags", "cefr_levels"):
         values = prompt.get(field)
         require(isinstance(values, list) and values and all(clean_text(v) for v in values), "Invalid " + field + ": " + pid)
         require(len(values) == len(set(values)), "Duplicate " + field + ": " + pid)
     require(set(prompt["cefr_levels"]) <= LEVELS, "Invalid CEFR level: " + pid)
-    body = prompt.get("prompt")
-    require(clean_text(body, multiline=True), "Empty or invalid prompt body: " + pid)
-    bodies = prompt.get("prompt_i18n")
+    bodies = prompt["prompt_i18n"]
     require(isinstance(bodies, dict) and set(bodies) == LOCALES, "Invalid prompt locales: " + pid)
     require(all(clean_text(v, multiline=True) for v in bodies.values()), "Invalid localized prompt: " + pid)
-    require(bodies["en"] == body, "English prompt differs from prompt: " + pid)
-    previous = prompt.get("previous_prompt_versions", [])
-    require(isinstance(previous, list) and len(previous) <= 20, "Invalid prompt version history: " + pid)
-    hashes = set()
-    for version in previous:
-        require(isinstance(version, dict) and set(version) == {"prompt_sha256", "prompt_i18n_sha256"},
-                "Invalid prompt version history: " + pid)
-        digest = version["prompt_sha256"]
-        translations = version["prompt_i18n_sha256"]
-        require(isinstance(digest, str) and re.fullmatch(r"[a-f0-9]{64}", digest),
-                "Invalid previous prompt hash: " + pid)
-        require(isinstance(translations, dict) and set(translations) == LOCALES and
-                all(isinstance(value, str) and re.fullmatch(r"[a-f0-9]{64}", value) for value in translations.values()) and
-                translations["en"] == digest, "Invalid previous prompt locale hashes: " + pid)
-        require(digest not in hashes, "Duplicate previous prompt hash: " + pid)
-        hashes.add(digest)
+    body = bodies["en"]
     variables = prompt.get("variables")
     require(isinstance(variables, list), "Invalid variables: " + pid)
     names = []
@@ -126,29 +111,56 @@ def render_prompt(prompt, values=None, locale="en"):
     require(all(clean_text(v, multiline=True) for v in values.values()), "Invalid variable override")
     require(all("{{" not in v and "}}" not in v for v in values.values()), "Nested placeholder in override")
     resolved.update(values)
-    body = prompt["prompt_i18n"].get(locale, prompt["prompt"])
+    body = prompt["prompt_i18n"].get(locale, prompt["prompt_i18n"]["en"])
     return TOKEN.sub(lambda match: resolved[match.group(1)], body)
 
 
+def skill_header(prompt):
+    """Canonical two-field YAML front matter. No YAML dependency is needed."""
+    description = prompt.get("description")
+    require(clean_text(description) and len(description) <= 1024
+            and not re.search(r"[<>]", description), "Invalid skill description")
+    if not re.fullmatch(r"[A-Za-z][A-Za-z0-9 .,’'-]*\.", description):
+        description = json.dumps(description, ensure_ascii=False)
+    name = prompt["id"]
+    if name in {"true", "false", "yes", "no", "on", "off", "null"}:
+        name = json.dumps(name)
+    return f"---\nname: {name}\ndescription: {description}\n---\n\n"
+
+
+def skill_markdown(prompt):
+    return (skill_header(prompt) + prompt["prompt_i18n"]["en"] + "\n").encode("utf-8")
+
+
 def load_prompts(root):
+    """Join a required SKILL.md with metadata and two translations for local rendering."""
+    require(not (root / "prompts").is_symlink(), "Symlinked prompt directory")
     prompts = []
     for path in sorted((root / "prompts").glob("*.json")):
         require(not path.is_symlink(), "Symlinked prompt: " + path.name)
         prompt = json.loads(path.read_text(encoding="utf-8"))
+        require(isinstance(prompt, dict) and prompt.get("id") == path.stem and ID.fullmatch(path.stem),
+                "Prompt filename/ID mismatch: " + path.name)
+        translations = prompt.get("prompt_i18n")
+        require(isinstance(translations, dict) and set(translations) == LOCALES - {"en"},
+                "Expected two translations beside SKILL.md: " + path.name)
+        file = safe_path(root, f"prompts/{path.stem}/SKILL.md")
+        require(file.is_file() and not file.parent.is_symlink() and not file.is_symlink()
+                and file.stat().st_size <= 16384, "Missing or invalid SKILL.md: " + path.stem)
+        raw = file.read_bytes().decode("utf-8")
+        header = skill_header(prompt)
+        require(raw.startswith(header) and raw.endswith("\n"), "Invalid SKILL.md header or newline: " + path.stem)
+        prompt["prompt_i18n"] = {"en": raw[len(header):-1], **translations}
         validate_prompt(prompt)
-        require(path.name == prompt["id"] + ".json", "Prompt filename/ID mismatch: " + path.name)
         prompts.append(prompt)
     require(prompts, "No prompt sources")
-    ids = [p["id"] for p in prompts]
-    require(len(ids) == len(set(ids)), "Duplicate prompt ID")
-    legacy_ids = [p["legacy_id"] for p in prompts if "legacy_id" in p]
-    require(len(legacy_ids) == len(set(legacy_ids)), "Duplicate legacy prompt ID")
     return prompts
 
 
 def catalog_entry(prompt):
-    return {**{key: value for key, value in prompt.items() if key not in {"prompt", "prompt_i18n"}},
-            "path": "prompts/" + prompt["id"] + ".json"}
+    return {**{key: value for key, value in prompt.items() if key in METADATA},
+            "path": "prompts/" + prompt["id"] + ".json",
+            "skill": body_ref(f"prompts/{prompt['id']}/SKILL.md", skill_markdown(prompt))}
 
 
 def make_plan(root, remove_ids=()):
@@ -161,12 +173,12 @@ def make_plan(root, remove_ids=()):
     retired = set(remove_ids)
     require(len(retired) == len(remove_ids), "Duplicate removal ID")
     require(retired <= set(old_ids), "Unknown removal ID")
-    require(not any(item["id"] in retired and ("legacy_id" in item or item["id"].startswith("builtin-"))
-                    for item in old_catalog), "Removing preserved built-ins is not supported")
+    require(not retired & CORE, "Removing preserved built-ins is not supported")
     require(not retired & set(prompts), "Remove the authorized source files before rebuilding")
     require(set(old_ids) - set(prompts) == retired,
             "Removing existing prompts requires explicit --remove-prompt IDs")
     retired_paths = {"prompts/" + pid + ".json" for pid in retired}
+    retired_paths.update(f"prompts/{pid}/SKILL.md" for pid in retired)
     ordered = [pid for pid in old_ids if pid not in retired] + sorted(set(prompts) - set(old_ids))
     catalog = [catalog_entry(prompts[pid]) for pid in ordered]
     outputs = {"catalogs/prompts.json": json_bytes(catalog)}
@@ -176,16 +188,18 @@ def make_plan(root, remove_ids=()):
     profile = json.loads((root / "profiles/default.json").read_text())
     profile["prompts"] = list(dict.fromkeys([pid for pid in profile["prompts"] if pid not in retired] + ordered))
     require(set(profile["prompts"]) == set(prompts), "Unknown default-profile prompt")
-    profile["files"] = sorted((set(profile["files"]) - retired_paths) | {item["path"] for item in catalog})
+    prompt_files = {item["path"] for item in catalog} | {item["skill"]["path"] for item in catalog}
+    profile["files"] = sorted((set(profile["files"]) - retired_paths) | prompt_files)
     profile["payload_bytes"] = sum(len(outputs[p]) if p in outputs else safe_path(root, p).stat().st_size
                                    for p in profile["files"])
     outputs["profiles/default.json"] = json_bytes(profile)
     manifest = load_manifest(root)
     recorded = {item["path"]: item for item in manifest["files"]}
     actual = {p.relative_to(root).as_posix() for p in resource_files(root)}
-    allowed = set(recorded) | set(outputs) | SUPPORT_FILES | {item["path"] for item in catalog}
+    allowed = set(recorded) | set(outputs) | SUPPORT_FILES | prompt_files
     require(not actual - allowed, "Unexpected local files; not adding to manifest: " + ", ".join(sorted(actual - allowed)))
     require(retired_paths <= set(recorded), "Removal source path is not recorded in the manifest")
+    require(not (retired_paths & actual), "Remove the retired prompt and its SKILL.md before rebuilding")
     require(not set(recorded) - actual - retired_paths, "Removing recorded files is not supported")
     require(not any(p.endswith(".tmp") for p in actual), "Temporary file found; refusing manifest update")
     files = []
@@ -201,13 +215,13 @@ def make_plan(root, remove_ids=()):
             if "source" not in entry:
                 entry["source"] = {"kind": "original-typebook-prompt"}
             elif entry["source"].get("kind") == "frontend-builtin":
-                entry["source"] = {**entry["source"], "metadata_note": "TypeBook revised the localized teaching instructions here. Original identifiers and routing are preserved, with previous text hashes for upgrades."}
+                entry["source"] = {**entry["source"], "metadata_note": "TypeBook maintains the translated instructions and metadata here. The paired SKILL.md contains the English instructions."}
         files.append(entry)
     manifest.update(counts=summary, files=files, total_bytes=sum(p["bytes"] for p in files))
     # This descriptive revision is supplied only on an intentional catalog update.
     # Later book-only imports preserve it when their generated book data is unchanged.
     if outputs["catalogs/prompts.json"] != (root / "catalogs/prompts.json").read_bytes():
-        manifest["revision"] = "2026-12-21-study-skills"
+        manifest["revision"] = "2026-12-22-prompt-skills"
     finish_manifest(manifest, outputs)
     return outputs
 

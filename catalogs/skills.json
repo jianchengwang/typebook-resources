@@ -2,7 +2,7 @@
   {
     "schema_version": 1,
     "id": "english-coach",
-    "revision": 1,
+    "revision": 2,
     "command": "english",
     "title_i18n": {
       "en": "English coach",
@@ -17,19 +17,19 @@
     "count": 4,
     "body": {
       "path": "skills/english-coach/skill.json",
-      "sha256": "5db564bccc2d809da86a1309bcb5d297026a42e9ec63864bd784addae6773ebe",
-      "bytes": 2159
+      "sha256": "7ef411dee63250f5174b7da76420b305b0b50cba985ff70320c2ac895bae68d9",
+      "bytes": 2487
     },
     "guide": {
       "path": "skills/english-coach/SKILL.md",
-      "sha256": "f97c3deaf32853f4d301df8a67fa7707b28100bfa4772755bf385fbd29c712a1",
-      "bytes": 1852
+      "sha256": "74b84aa8eb1917075c94dbdd6d4cd663a609d4693815dc93659dc439b01d5072",
+      "bytes": 2514
     }
   },
   {
     "schema_version": 1,
     "id": "typing-coach",
-    "revision": 1,
+    "revision": 2,
     "command": "typing",
     "title_i18n": {
       "en": "Typing studio",
@@ -44,19 +44,19 @@
     "count": 3,
     "body": {
       "path": "skills/typing-coach/skill.json",
-      "sha256": "732c870b20fc58868f23d8cdef24ee28aa5d03f7915b589d63ff042d799e1401",
-      "bytes": 1840
+      "sha256": "98eedfd3ef6ba11a54eaf3f4ddf186e2155bf5579846a74d7f4168c47fe81c04",
+      "bytes": 2014
     },
     "guide": {
       "path": "skills/typing-coach/SKILL.md",
-      "sha256": "b86e4c0145c98dbfdf049f12183769126b3d5efc3f0cd71d4cbf545e245380c8",
-      "bytes": 1596
+      "sha256": "8bf5d3f7126db4de223c625e13f7ce01f160ef8c344052c3ce5d6c75ee0e9861",
+      "bytes": 1941
     }
   },
   {
     "schema_version": 1,
     "id": "creative-studio",
-    "revision": 1,
+    "revision": 2,
     "command": "create",
     "title_i18n": {
       "en": "Creative studio",
@@ -64,20 +64,20 @@
       "ja": "クリエイティブ工房"
     },
     "description_i18n": {
-      "en": "Develop a topic into a paged storybook, a presentation, an editable whiteboard or a static HTML lesson.",
-      "zh-CN": "把主题做成分镜故事书、PPT、可编辑白板或 HTML 学习页。",
-      "ja": "テーマを絵本、スライド、編集できるホワイトボード、HTML 教材に仕上げます。"
+      "en": "Turn a topic into a storybook, slides, an editable whiteboard or an interactive HTML lesson.",
+      "zh-CN": "将主题做成绘本、演示文稿、可编辑白板或可朗读、跟打和自测的 HTML 学习页。",
+      "ja": "テーマに合わせて絵本、スライド、編集できるホワイトボード、音読・タイピング・小テスト付きの HTML 教材を作ります。"
     },
     "count": 4,
     "body": {
       "path": "skills/creative-studio/skill.json",
-      "sha256": "fdda326f775872b7b1ed52fcb5f2279fae083d36c4183a8472dfc923a7616a79",
-      "bytes": 2134
+      "sha256": "8e6ef56a37c82ba37fa4127d757279414a039a60fb50ff40219fb0a122cdf373",
+      "bytes": 2646
     },
     "guide": {
       "path": "skills/creative-studio/SKILL.md",
-      "sha256": "b161e58fddbe13a5aed0550cfa929a1bef5913abf35db1689690a2a28724ac50",
-      "bytes": 1923
+      "sha256": "d4d355ab6db19cd019c599ed1afd2516169d47897235c4fea309567f1c5eeb05",
+      "bytes": 4742
     }
   }
 ]

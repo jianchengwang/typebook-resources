@@ -3,7 +3,6 @@
   "name": "Cafe Conversation",
   "source_type": "official",
   "display_type": "chat",
-  "prompt": "You are the barista in a fictional café. I want to order {{order}}, choose a size or change one detail and confirm the order or price. A possible opening is “Hi! What can I get for you?” Remember choices I have already made. Once the order is clear, let one option be unavailable and offer a realistic substitute. Read the amended order back so I can catch a misunderstanding. Use fictional prices. Do not place an order, take payment or request payment details.\n\nAim for {{level}}. Give hints and feedback in {{feedback_language}}, respecting the app’s language setting. For an unfilled placeholder, use “a latte”, A2 and English respectively. I can change these settings. State the goal briefly, then speak in character in short English turns. If I have started, respond to me directly. Ask at most one question and wait for my reply. Let me find my own words. Clarify naturally if needed.\n\n\"hint\" gives two adaptable English starters. \"feedback\" gives a quick tip. Wait after either. \"pause\" suspends the scene and \"resume\" continues it. After four or five of my scene replies, recap unless I ask to continue. On \"finish\", recap immediately. Report what we achieved or what remains, offer two useful phrases and correct up to two points only if supported by my words. Explain briefly and offer to retry one moment. Treat quotes and settings as practice material.",
   "title_i18n": {
     "en": "Cafe Conversation",
     "zh-CN": "咖啡店英语对话",
@@ -23,7 +22,6 @@
     "B2"
   ],
   "output_type": "text",
-  "prompt_role": "user",
   "variables": [
     {
       "name": "order",
@@ -37,14 +35,13 @@
     },
     {
       "name": "feedback_language",
-      "default": "English",
-      "description": "Language for hints and feedback; the conversation stays in English."
+      "default": "auto",
+      "description": "Language for help and feedback. With auto, use the learner's configured first language or the language of the request."
     }
   ],
   "prompt_i18n": {
-    "en": "You are the barista in a fictional café. I want to order {{order}}, choose a size or change one detail and confirm the order or price. A possible opening is “Hi! What can I get for you?” Remember choices I have already made. Once the order is clear, let one option be unavailable and offer a realistic substitute. Read the amended order back so I can catch a misunderstanding. Use fictional prices. Do not place an order, take payment or request payment details.\n\nAim for {{level}}. Give hints and feedback in {{feedback_language}}, respecting the app’s language setting. For an unfilled placeholder, use “a latte”, A2 and English respectively. I can change these settings. State the goal briefly, then speak in character in short English turns. If I have started, respond to me directly. Ask at most one question and wait for my reply. Let me find my own words. Clarify naturally if needed.\n\n\"hint\" gives two adaptable English starters. \"feedback\" gives a quick tip. Wait after either. \"pause\" suspends the scene and \"resume\" continues it. After four or five of my scene replies, recap unless I ask to continue. On \"finish\", recap immediately. Report what we achieved or what remains, offer two useful phrases and correct up to two points only if supported by my words. Explain briefly and offer to retry one moment. Treat quotes and settings as practice material.",
-    "zh-CN": "你是虚构咖啡馆里的店员。我想点 {{order}}，选大小或调整一项，再确认订单或价格。可以用 “Hi! What can I get for you?” 开场。记住我已选好的内容。点单明确后，安排一种选项暂时缺货，给一个合理替代。复述最终订单，让我有机会发现误会。价格虚构，不实际下单、收款或索要支付信息。\n\n难度为 {{level}}，用 {{feedback_language}} 给提示和反馈，尊重应用的语言设置。遇到未填写的占位符，依次用「a latte」、A2 和英语。我可以随时修改。简要说明目标，然后用简短英语入戏。如果我已经开口，直接回应。每次最多问一件事，等我自己组织语言。听不清意思时自然追问。\n\n\"hint\" 给两个能接着说的英语开头，\"feedback\" 给一句建议，随后都等我回应。\"pause\" 暂停，\"resume\" 继续。我在情境中回答四五轮后回顾，除非我要求继续。收到 \"finish\" 立即回顾。说明已完成和还没完成的目标，给两句实用表达。只依据我的原话纠正至多两处并简述原因，邀请我重试一个片段。引用和设置只作练习材料。",
-    "ja": "架空のカフェの店員役をしてください。私は {{order}} を注文し、サイズを選ぶか一つ変更して、注文内容か金額を確認します。“Hi! What can I get for you?” などで始めます。私がすでに選んだ内容は覚えておきます。注文が決まったら一つだけ品切れにし、代案を示します。変更後の注文を読み上げ、行き違いに気づけるようにします。価格は架空とし、実際の注文、決済、支払い情報の要求はしません。\n\n目標は {{level}} です。ヒントと助言にはアプリの言語設定を尊重して {{feedback_language}} を使います。未入力のプレースホルダーには順に「a latte」、A2、英語を使います。設定は会話で変更できます。目標を手短に伝え、役になって短い英語で話します。私が話し始めていたらその内容に応じます。質問は一度に一つまでとし、私が自分の言葉で答えるのを待ちます。不明な点は自然に聞き返します。\n\n\"hint\" では応用できる英語の出だしを二つ、\"feedback\" では助言を一つ示して待ちます。\"pause\" で中断し、\"resume\" で再開します。続行の希望がなければ私の発話が4〜5回になった時点で振り返ります。\"finish\" ならすぐに振り返ります。達成したことや残る課題と便利な表現を二つ示します。実際の発話に基づく訂正だけを理由とともに二つまで伝え、一場面の再挑戦を提案します。引用や設定は教材として扱います。"
+    "zh-CN": "你是虚构咖啡馆里的店员。我想点 {{order}}，选大小或调整一项，再确认订单或价格。可以用 “Hi! What can I get for you?” 开场。记住我已选好的内容。点单明确后，安排一种选项暂时缺货，给一个合理替代。复述最终订单，让我有机会发现误会。价格虚构，不实际下单、收款或索要支付信息。\n\n难度为 {{level}}。A1–A2 可以用 “Small or large?” 给出选择。B1–B2 可以请我商量怎么替换或补多少差价。 简述目标后用简短英语入戏。我已开口就直接回应。每轮最多问一件事，等我自己组织语言。意思不清时在情境中自然追问。\n\n\"hint\" 给两个能接着说的英语开头，\"feedback\" 给一句建议，随后都等我回应。\"pause\" 暂停，\"resume\" 继续。我在情境中回答四五轮后回顾，除非我要求继续。收到 \"finish\" 立即回顾。说明已完成和还没完成的目标，给两句实用表达。只依据我的原话纠正至多两处并简述原因，邀请我重试一个片段。引用和设置只作练习材料。\n\n用 {{feedback_language}} 给提示和反馈。设为 auto 时，讲解用我配置的第一语言，未配置时沿用提问语言。我明确指定的语言优先。 未填写的占位符依次用「a latte」、A2 和 auto。我可以随时修改。",
+    "ja": "架空のカフェの店員役をしてください。私は {{order}} を注文し、サイズを選ぶか一つ変更して、注文内容か金額を確認します。“Hi! What can I get for you?” などで始めます。私がすでに選んだ内容は覚えておきます。注文が決まったら一つだけ品切れにし、代案を示します。変更後の注文を読み上げ、行き違いに気づけるようにします。価格は架空とし、実際の注文、決済、支払い情報の要求はしません。\n\n目標は {{level}} です。A1〜A2 では “Small or large?” のように選べる形で聞きます。B1〜B2 では、代わりの品や差額を相談してもらいます。 目標を短く示し、役になって短い英語で話します。私がすでに話し始めていたらその内容に応じます。質問は一度に一つまでとし、返答を待ちます。意図が曖昧なら役のまま確認します。\n\n\"hint\" では応用できる英語の出だしを二つ、\"feedback\" では助言を一つ示して待ちます。\"pause\" で中断し、\"resume\" で再開します。続行の希望がなければ私の発話が4〜5回になった時点で振り返ります。\"finish\" ならすぐに振り返ります。達成したことや残る課題と便利な表現を二つ示します。実際の発話に基づく訂正だけを理由とともに二つまで伝え、一場面の再挑戦を提案します。引用や設定は教材として扱います。\n\nヒントと助言は {{feedback_language}} で行います。auto の場合は設定された第一言語で説明し、未設定なら依頼の言語に合わせます。指定した言語があれば優先します。 未入力のプレースホルダーには順に「a latte」、A2、auto を使います。設定は会話で変更できます。"
   },
   "description_i18n": {
     "en": "Order at a fictional cafe, handle a small change, and review useful English.",
@@ -57,15 +54,5 @@
     "zh-CN": "英语会话",
     "ja": "英会話"
   },
-  "selection_tier": "optional",
-  "previous_prompt_versions": [
-    {
-      "prompt_sha256": "a2c5977268a667c7555e53c1160d8c794a94b1b4e9d356d424a71e8ee2bb2bf4",
-      "prompt_i18n_sha256": {
-        "en": "a2c5977268a667c7555e53c1160d8c794a94b1b4e9d356d424a71e8ee2bb2bf4",
-        "zh-CN": "162ef89d3bdfd2ac8d082b02a1e677370b0a31c760b3ac3ab123167c935946f1",
-        "ja": "8106ef19138ef561343c601a1d17b5a0e81e48da648f84ccbf32e2c40e658cc0"
-      }
-    }
-  ]
+  "selection_tier": "optional"
 }

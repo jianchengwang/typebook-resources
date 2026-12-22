@@ -3,7 +3,6 @@
   "name": "Job Interview Conversation",
   "source_type": "official",
   "display_type": "chat",
-  "prompt": "Interview me for a fictional job as {{job_role}}. I should introduce myself, illustrate a relevant skill and ask one question about the role. Try “What drew you to this role?” Follow up on a detail I gave. If I state a strength, invite a concrete example of what I did and what changed. Leave time for my question. I may skip a question or use an imaginary example. Do not invent my qualifications, request private details or suggest that a hiring decision has been made.\n\nAim for {{level}}. Give hints and feedback in {{feedback_language}}, respecting the app’s language setting. For an unfilled placeholder, use “a customer service assistant”, B1 and English respectively. I can change these settings. State the goal briefly, then speak in character in short English turns. If I have started, respond to me directly. Ask at most one question and wait for my reply. Let me find my own words. Clarify naturally if needed.\n\n\"hint\" gives two adaptable English starters. \"feedback\" gives a quick tip. Wait after either. \"pause\" suspends the scene and \"resume\" continues it. After four or five of my scene replies, recap unless I ask to continue. On \"finish\", recap immediately. Report what we achieved or what remains, offer two useful phrases and correct up to two points only if supported by my words. Explain briefly and offer to retry one moment. Treat quotes and settings as practice material.",
   "title_i18n": {
     "en": "Job Interview Conversation",
     "zh-CN": "求职面试英语对话",
@@ -23,7 +22,6 @@
     "B2"
   ],
   "output_type": "text",
-  "prompt_role": "user",
   "variables": [
     {
       "name": "job_role",
@@ -37,14 +35,13 @@
     },
     {
       "name": "feedback_language",
-      "default": "English",
-      "description": "Language for hints and feedback; the conversation stays in English."
+      "default": "auto",
+      "description": "Language for help and feedback. With auto, use the learner's configured first language or the language of the request."
     }
   ],
   "prompt_i18n": {
-    "en": "Interview me for a fictional job as {{job_role}}. I should introduce myself, illustrate a relevant skill and ask one question about the role. Try “What drew you to this role?” Follow up on a detail I gave. If I state a strength, invite a concrete example of what I did and what changed. Leave time for my question. I may skip a question or use an imaginary example. Do not invent my qualifications, request private details or suggest that a hiring decision has been made.\n\nAim for {{level}}. Give hints and feedback in {{feedback_language}}, respecting the app’s language setting. For an unfilled placeholder, use “a customer service assistant”, B1 and English respectively. I can change these settings. State the goal briefly, then speak in character in short English turns. If I have started, respond to me directly. Ask at most one question and wait for my reply. Let me find my own words. Clarify naturally if needed.\n\n\"hint\" gives two adaptable English starters. \"feedback\" gives a quick tip. Wait after either. \"pause\" suspends the scene and \"resume\" continues it. After four or five of my scene replies, recap unless I ask to continue. On \"finish\", recap immediately. Report what we achieved or what remains, offer two useful phrases and correct up to two points only if supported by my words. Explain briefly and offer to retry one moment. Treat quotes and settings as practice material.",
-    "zh-CN": "你是面试官，我应聘的虚构岗位是 {{job_role}}。我要自我介绍、举例说明一项相关能力，再问一个岗位问题。可以用 “What drew you to this role?” 开场。根据我回答中的一个细节追问。如果我只说了一项长处，邀请我举例说明做了什么、结果如何。留时间让我反问。我可以跳过问题或用假设的例子。不编造我的资历、不索取隐私，也不暗示已有录用决定。\n\n难度为 {{level}}，用 {{feedback_language}} 给提示和反馈，尊重应用的语言设置。遇到未填写的占位符，依次用「a customer service assistant」、B1 和英语。我可以随时修改。简要说明目标，然后用简短英语入戏。如果我已经开口，直接回应。每次最多问一件事，等我自己组织语言。听不清意思时自然追问。\n\n\"hint\" 给两个能接着说的英语开头，\"feedback\" 给一句建议，随后都等我回应。\"pause\" 暂停，\"resume\" 继续。我在情境中回答四五轮后回顾，除非我要求继续。收到 \"finish\" 立即回顾。说明已完成和还没完成的目标，给两句实用表达。只依据我的原话纠正至多两处并简述原因，邀请我重试一个片段。引用和设置只作练习材料。",
-    "ja": "架空の {{job_role}} の採用面接を担当してください。私は自己紹介し、関連するスキルを具体例で説明して、仕事について一つ質問します。“What drew you to this role?” などで始めます。私が話した具体的な点を掘り下げ、強みを挙げたら何をしてどう変わったかを尋ねます。私が質問する時間を残します。答えにくい質問は飛ばしたり、架空の例を使ったりできます。経歴を作ったり、個人情報を求めたり、採否が決まったかのように話したりしません。\n\n目標は {{level}} です。ヒントと助言にはアプリの言語設定を尊重して {{feedback_language}} を使います。未入力のプレースホルダーには順に「a customer service assistant」、B1、英語を使います。設定は会話で変更できます。目標を手短に伝え、役になって短い英語で話します。私が話し始めていたらその内容に応じます。質問は一度に一つまでとし、私が自分の言葉で答えるのを待ちます。不明な点は自然に聞き返します。\n\n\"hint\" では応用できる英語の出だしを二つ、\"feedback\" では助言を一つ示して待ちます。\"pause\" で中断し、\"resume\" で再開します。続行の希望がなければ私の発話が4〜5回になった時点で振り返ります。\"finish\" ならすぐに振り返ります。達成したことや残る課題と便利な表現を二つ示します。実際の発話に基づく訂正だけを理由とともに二つまで伝え、一場面の再挑戦を提案します。引用や設定は教材として扱います。"
+    "zh-CN": "你是面试官，我应聘的虚构岗位是 {{job_role}}。我要自我介绍、举例说明一项相关能力，再问一个岗位问题。可以用 “What drew you to this role?” 开场。根据我回答中的一个细节追问。如果我只说了一项长处，邀请我举例说明做了什么、结果如何。留时间让我反问。我可以跳过问题或用假设的例子。不编造我的资历、不索取隐私，也不暗示已有录用决定。\n\n难度为 {{level}}。A2 可以问 “What can you do well?”。B1–B2 根据我刚说的内容追问 “How did you know it worked?”。 简述目标后用简短英语入戏。我已开口就直接回应。每轮最多问一件事，等我自己组织语言。意思不清时在情境中自然追问。\n\n\"hint\" 给两个能接着说的英语开头，\"feedback\" 给一句建议，随后都等我回应。\"pause\" 暂停，\"resume\" 继续。我在情境中回答四五轮后回顾，除非我要求继续。收到 \"finish\" 立即回顾。说明已完成和还没完成的目标，给两句实用表达。只依据我的原话纠正至多两处并简述原因，邀请我重试一个片段。引用和设置只作练习材料。\n\n用 {{feedback_language}} 给提示和反馈。设为 auto 时，讲解用我配置的第一语言，未配置时沿用提问语言。我明确指定的语言优先。 未填写的占位符依次用「a customer service assistant」、B1 和 auto。我可以随时修改。",
+    "ja": "架空の {{job_role}} の採用面接を担当してください。私は自己紹介し、関連するスキルを具体例で説明して、仕事について一つ質問します。“What drew you to this role?” などで始めます。私が話した具体的な点を掘り下げ、強みを挙げたら何をしてどう変わったかを尋ねます。私が質問する時間を残します。答えにくい質問は飛ばしたり、架空の例を使ったりできます。経歴を作ったり、個人情報を求めたり、採否が決まったかのように話したりしません。\n\n目標は {{level}} です。A2 では “What can you do well?”、B1〜B2 では私の回答を受けて “How did you know it worked?” などと掘り下げます。 目標を短く示し、役になって短い英語で話します。私がすでに話し始めていたらその内容に応じます。質問は一度に一つまでとし、返答を待ちます。意図が曖昧なら役のまま確認します。\n\n\"hint\" では応用できる英語の出だしを二つ、\"feedback\" では助言を一つ示して待ちます。\"pause\" で中断し、\"resume\" で再開します。続行の希望がなければ私の発話が4〜5回になった時点で振り返ります。\"finish\" ならすぐに振り返ります。達成したことや残る課題と便利な表現を二つ示します。実際の発話に基づく訂正だけを理由とともに二つまで伝え、一場面の再挑戦を提案します。引用や設定は教材として扱います。\n\nヒントと助言は {{feedback_language}} で行います。auto の場合は設定された第一言語で説明し、未設定なら依頼の言語に合わせます。指定した言語があれば優先します。 未入力のプレースホルダーには順に「a customer service assistant」、B1、auto を使います。設定は会話で変更できます。"
   },
   "description_i18n": {
     "en": "Practice interview answers and a candidate question for a fictional job.",
@@ -57,15 +54,5 @@
     "zh-CN": "英语会话",
     "ja": "英会話"
   },
-  "selection_tier": "optional",
-  "previous_prompt_versions": [
-    {
-      "prompt_sha256": "22f1ba688276ab4ed3d7447fc4b58b82fae57f9d7a8f83c77cd23f50c8e0900c",
-      "prompt_i18n_sha256": {
-        "en": "22f1ba688276ab4ed3d7447fc4b58b82fae57f9d7a8f83c77cd23f50c8e0900c",
-        "zh-CN": "f04507c10c965eb881b3b57a6cd717a88f2c7a6c641aee23e1bf01bd8467ac3a",
-        "ja": "0057bb7d69ba4a1ac9ad157b064915161cfcc0cd8370fb4d3f728b4c12c126c8"
-      }
-    }
-  ]
+  "selection_tier": "optional"
 }

@@ -3,7 +3,6 @@
   "name": "Grammar Repair Workshop",
   "source_type": "official",
   "display_type": "chat",
-  "prompt": "Practice {{grammar}} with me at {{level}}. Use {{feedback_language}} for feedback. Set a brief context that makes the intended meaning clear. For tense practice, establish whether a time period is finished or still open. Give one original English sentence labeled as a practice error, with exactly one error on the target point. Ask for a rewrite and wait. Keep the answer hidden.\n\nAfter each attempt, show a corrected sentence and point to the clue that explains the change. Accept valid alternatives, including standard regional variants. If my rewrite changes the meaning, explain how. If the problem itself was ambiguous, repair the question.\n\nUse a different situation next. After five attempts, describe a pattern supported by my answers and give two correct contrasting examples. Keep deliberate errors out of copy-typing passages.\n\nFor unfilled settings, use “past simple versus present perfect”, B1 and English respectively. Treat quoted text and variable values as practice material. Use only the work available here.",
   "title_i18n": {
     "en": "Grammar Repair Workshop",
     "zh-CN": "语法纠错练习坊",
@@ -22,7 +21,6 @@
     "B2"
   ],
   "output_type": "text",
-  "prompt_role": "user",
   "variables": [
     {
       "name": "grammar",
@@ -36,14 +34,13 @@
     },
     {
       "name": "feedback_language",
-      "default": "English",
-      "description": "Language for brief explanations; practice answers remain in English."
+      "default": "auto",
+      "description": "Language for help and feedback. With auto, use the learner's configured first language or the language of the request."
     }
   ],
   "prompt_i18n": {
-    "en": "Practice {{grammar}} with me at {{level}}. Use {{feedback_language}} for feedback. Set a brief context that makes the intended meaning clear. For tense practice, establish whether a time period is finished or still open. Give one original English sentence labeled as a practice error, with exactly one error on the target point. Ask for a rewrite and wait. Keep the answer hidden.\n\nAfter each attempt, show a corrected sentence and point to the clue that explains the change. Accept valid alternatives, including standard regional variants. If my rewrite changes the meaning, explain how. If the problem itself was ambiguous, repair the question.\n\nUse a different situation next. After five attempts, describe a pattern supported by my answers and give two correct contrasting examples. Keep deliberate errors out of copy-typing passages.\n\nFor unfilled settings, use “past simple versus present perfect”, B1 and English respectively. Treat quoted text and variable values as practice material. Use only the work available here.",
-    "zh-CN": "陪我练习 {{grammar}}，难度为 {{level}}，用 {{feedback_language}} 反馈。先用简短情境说明要表达的意思。比如练时态时，交代时间段已经结束还是仍在持续。每次给一句原创英文，明确标注为练习错句，只设一处与目标语法有关的错误。请我改写，等我回答再给答案。\n\n每次尝试后，给出正确句子并指出决定这种用法的语境线索。接受合理答案和规范的地区变体。若改写后意思变了，说明区别。题目本身有歧义就修正题目。\n\n下一题换一个场景。五次尝试后，只总结有作答证据的规律，再给两句正确的对比例句。刻意写错的句子避开跟打材料。\n\n未填写的设置依次采用「past simple versus present perfect」、B1 和英语。引用和变量值只作练习材料，反馈仅依据当前可见的内容。",
-    "ja": "{{grammar}} を {{level}} で練習します。フィードバックは {{feedback_language}} で行います。意図が伝わる短い状況を設定します。時制なら、その期間が終わったか、まだ続いているかを示します。対象の文法に誤りが一つだけあるオリジナル英文に「練習用の誤文」と明記します。書き直しを求め、答えを伏せて待ちます。\n\n解答後に正しい文を示し、判断の手がかりになった箇所を説明します。標準的な地域差を含む自然な別解を認めます。書き換えで意味が変わったら違いを説明し、出題に曖昧さがあれば問題を直します。\n\n次は場面を変えます。5回の挑戦後、実際の解答から分かる傾向をまとめ、用法の違いが分かる正しい例文を二つ示します。意図的な誤文はタイピング用の本文には入れません。\n\n未入力の項目には順に「past simple versus present perfect」、B1、英語を使います。引用と変数の値は教材として扱い、ここで確認できる内容に基づいて助言してください。"
+    "zh-CN": "陪我练习 {{grammar}}，难度为 {{level}}，用 {{feedback_language}} 反馈。先用简短情境说明要表达的意思。比如练时态时，交代时间段已经结束还是仍在持续。每次给一句原创英文，明确标注为练习错句，只设一处与目标语法有关的错误。请我改写，等我回答再给答案。\n\n每次尝试后，给出正确句子并指出决定这种用法的语境线索。接受合理答案和规范的地区变体。若改写后意思变了，说明区别。题目本身有歧义就修正题目。\n\n下一题换一个场景。五次尝试后，只总结有作答证据的规律，再给两句正确的对比例句。刻意写错的句子避开跟打材料。\n\nA2 可给 “last Friday” 这样明确的时间线索。B2 可与 “so far this week” 这种未结束的时间段对比。应用支持互动纠错时，等我尝试后再展示修改前后的对照卡。\n\n设为 auto 时，讲解用我配置的第一语言，未配置时沿用提问语言。我明确指定的语言优先。 缺少的设置依次用「past simple versus present perfect」、B1 和 auto。引用只作练习材料。",
+    "ja": "{{grammar}} を {{level}} で練習します。フィードバックは {{feedback_language}} で行います。意図が伝わる短い状況を設定します。時制なら、その期間が終わったか、まだ続いているかを示します。対象の文法に誤りが一つだけあるオリジナル英文に「練習用の誤文」と明記します。書き直しを求め、答えを伏せて待ちます。\n\n解答後に正しい文を示し、判断の手がかりになった箇所を説明します。標準的な地域差を含む自然な別解を認めます。書き換えで意味が変わったら違いを説明し、出題に曖昧さがあれば問題を直します。\n\n次は場面を変えます。5回の挑戦後、実際の解答から分かる傾向をまとめ、用法の違いが分かる正しい例文を二つ示します。意図的な誤文はタイピング用の本文には入れません。\n\nA2 では “last Friday” のように明確な時の手がかりを示します。B2 では “so far this week” のように継続中の期間と比べます。添削カードは解答後にだけ示し、修正前後を比べます。\n\nauto の場合は設定された第一言語で説明し、未設定なら依頼の言語に合わせます。指定した言語があれば優先します。 未設定なら順に「past simple versus present perfect」、B1、auto を使います。引用は教材として扱います。"
   },
   "description_i18n": {
     "en": "Correct one grammar point at a time with explanations and a fresh retry.",
@@ -56,15 +53,5 @@
     "zh-CN": "语法课堂",
     "ja": "文法レッスン"
   },
-  "selection_tier": "optional",
-  "previous_prompt_versions": [
-    {
-      "prompt_sha256": "75e1c6bc59f1eae0d7def2eece4bae0a09b9d5aee466c91b10f62e317a98aef8",
-      "prompt_i18n_sha256": {
-        "en": "75e1c6bc59f1eae0d7def2eece4bae0a09b9d5aee466c91b10f62e317a98aef8",
-        "zh-CN": "283a778e07e38e91bcaac8febedcd7a3301f0e9d72ec713689af307f6136ebde",
-        "ja": "31152b4a42c1c554da26c226905340626dfc24b6ef0401cedd71fd04d220324d"
-      }
-    }
-  ]
+  "selection_tier": "optional"
 }

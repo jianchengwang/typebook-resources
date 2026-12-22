@@ -14,7 +14,7 @@ the application source remains in its existing repository.
 | Dictionaries | 49 dictionaries, 85,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 3 packages with 11 activities for English, typing and creative work, with English, Chinese and Japanese controls |
-| Learning prompts | 3 built-in modes and 18 task templates, including four practical conversation scenarios, with titles and prompts in English, Chinese and Japanese |
+| Learning prompts | 21 individual skills with English instructions and Chinese and Japanese translations |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 
@@ -77,43 +77,41 @@ The existing English `title`, chapter text and original credits are unchanged.
 See [the field contract and reproducible editing workflow](docs/book-titles.md).
 Application integration is separate; this resource update does not deploy the site.
 
-## Learning and typing prompts
+## Learning skills
 
-The 21-prompt catalog includes 3 built-in modes and 18 task templates.
-The six groups cover conversation, vocabulary, reading/writing,
-grammar, children's stories, and image prompts. Four conversation templates
-provide focused practice at a cafe, asking for directions, checking in at a hotel,
-and interviewing for a job. Across all entries, there are 15 English learning
-prompts, 1 English passage typing prompt and 5 image generation prompts.
+The [prompt catalog](catalogs/prompts.json) lists 21 individual skills. Each
+has a required `prompts/<id>/SKILL.md` containing its English instructions.
+The paired JSON supplies Chinese and Japanese translations, localized labels,
+input variables and output settings. The catalog records a path, byte count
+and SHA-256 for each Markdown file. See [the skill format and rendering
+examples](docs/prompts.md).
 
-Image tasks cover vocabulary cards, scenes, spatial relationships, four-panel
-stories, and a single illustrated storybook page. They request readable English
-and Simplified Chinese labels or captions. Image models can still make spelling,
-translation or layout mistakes, so review the result before learning from it.
-The storybook manuscript is a text task that also supplies bilingual prompts for
-individual illustrated pages. Use an image model for the illustrations.
+Pick a conversation partner, rehearse a specific situation, practise vocabulary
+or grammar, revise a text, or build a story. The five image skills produce
+illustration instructions for an image model. The typing skill supplies clean
+English prose. The learner’s first language guides hints and translations.
+English-only mode keeps every visible response in English.
 
-All 21 prompts have revised instructions in three languages. The two conversation
-modes respect the selected companion name. Practice tasks wait for an attempt
-before giving feedback, and the copy-typing mode returns clean English prose.
-The catalog records old text hashes so an importer can recognize unedited
-official prompts while keeping a learner’s personal changes intact.
+## Activity packages
 
-All prompts include `title_i18n` and `prompt_i18n` maps for `en`, `zh-CN` and `ja`,
-plus localized descriptions and group labels, output types and placeholder
-metadata. The application can import the prompts and route image templates to
-the configured image model. For consistent results, fill declared defaults before sending a template.
-Learners can change the scenario or difficulty in conversation.
-See [task selection, field contracts, current integration limits and local
-rendering](docs/prompts.md).
+The [package catalog](catalogs/skills.json) offers three guided workflows with
+11 activities. Each package has a portable `SKILL.md` and a `skill.json`
+containing labels, examples, a slash command and a choice of activities.
 
-## Study skills
+| Package | Command | Activities |
+| --- | --- | --- |
+| [English coach](skills/english-coach/SKILL.md) | `/english` | Vocabulary cards, sentence correction, sentence analysis and quizzes |
+| [Typing studio](skills/typing-coach/SKILL.md) | `/typing` | Passages, focused drills and dialogues |
+| [Creative studio](skills/creative-studio/SKILL.md) | `/create` | Storybooks, slides, editable whiteboards and interactive HTML lessons |
 
-The [skills catalog](catalogs/skills.json) lists three independent packages. [English coach](skills/english-coach/SKILL.md) offers vocabulary cards, sentence correction, sentence analysis and quizzes. [Typing studio](skills/typing-coach/SKILL.md) builds a passage, a focused drill or a dialogue. [Creative studio](skills/creative-studio/SKILL.md) provides storybooks, PowerPoint outlines, whiteboard diagrams and HTML lessons.
+TypeBook supplies the renderers. A page can offer pronunciation, typing,
+saving, follow-up prompts, illustration prompts and immediate quiz feedback.
+The learner confirms model requests. For a playable word game, the host
+provides `/play`. These packages contain only instructions and metadata.
 
-Each directory contains a portable `SKILL.md` with a name, description and teaching instructions. A companion `skill.json` declares localized labels, examples, a slash command and activities. Each activity selects one supported response format and may offer a choice of lengths. A skill never installs executable plugins or changes providers. The TypeBook app supplies its own renderers and waits for the learner to send the prepared request.
-
-For changes, update the package revision and run `python3 tools/rebuild_skills.py --write`. The discovery index records separate byte lengths and SHA-256 values for both files. Check the catalog and the complete inventory before publishing.
+After changing a package, increment its revision and run
+`python3 tools/rebuild_skills.py --write`. The catalog records separate
+byte lengths and hashes for its guide and activity definitions.
 
 ## Layout
 
@@ -127,7 +125,7 @@ books/                       Chapter text and covers
 collections/demo-anthology/  Original demo articles
 articles/starter/            Existing additional starter articles
 dictionaries/                Complete official dictionary JSON
-prompts/                     Prompt source JSON and localized display metadata
+prompts/                     Individual SKILL.md files, translations and metadata
 skills/                      SKILL.md instructions and declarative activity metadata
 live2d/models/               All eight model directories and their dependencies
 paradee/, onnx-runtime/      Existing browser speech assets
@@ -139,7 +137,7 @@ tools/hf_readers.json        Curated reading list and upstream checksums
 tools/book_titles.json       English, Chinese and Japanese book display titles
 tools/story_anthology.py     Shared-body anthology and reversible old/new ID mapping
 catalogs/standalone-readers.json  Preserved short-reader records, not public listings
-tools/rebuild_prompts.py     Offline prompt validation, rendering and catalog rebuild
+tools/rebuild_prompts.py     Validate individual skills, render instructions and rebuild the catalog
 tools/rebuild_skills.py      Offline skill and activity checks and catalog generation
 tests/                       Offline importer, prompt and skill regression tests
 docs/                       Hosting, frontend integration and rights notes

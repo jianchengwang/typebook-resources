@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "english-coach",
-  "revision": 1,
+  "revision": 2,
   "command": "english",
   "title_i18n": {
     "en": "English coach",
@@ -27,7 +27,7 @@
         "ja": "単語カード"
       },
       "output": "flashcards",
-      "instruction": "Choose practical expressions. Make one self-check card for each, with a short meaning and a natural English example.",
+      "instruction": "Choose reusable English expressions or words for the supplied context. Give each a short first-language meaning and one natural English example. For an explicit word game, use the host game format.",
       "sizes": [
         4,
         6,
@@ -42,7 +42,7 @@
         "ja": "英文添削"
       },
       "output": "correction",
-      "instruction": "Correct the supplied English. Use one card per useful edit, up to four. If there is no sentence, ask the learner for one in plain prose."
+      "instruction": "Preserve the intended meaning and register. Pair each useful correction with a brief first-language reason, up to four. If the wording works, say so. Ask for the sentence when it is missing."
     },
     {
       "id": "parse",
@@ -52,7 +52,7 @@
         "ja": "文を分解"
       },
       "output": "sentence",
-      "instruction": "Break down one sentence into meaningful chunks in source order."
+      "instruction": "Break one English sentence into meaningful chunks in source order, explaining each role in the first language. If given only a topic, write a natural sentence first."
     },
     {
       "id": "test",
@@ -62,7 +62,7 @@
         "ja": "ミニテスト"
       },
       "output": "practice",
-      "instruction": "Mix choice, gap-fill and word order, with hints and specific explanations.",
+      "instruction": "Use a mix of choice, gap-fill and word order. Supply a single defensible answer per item, a first-language hint that keeps it hidden, and a reason after the attempt.",
       "sizes": [
         3,
         4,

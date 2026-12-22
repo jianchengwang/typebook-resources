@@ -3,13 +3,12 @@
   "name": "Illustrated Vocabulary Card",
   "source_type": "official",
   "display_type": "chat",
-  "prompt": "Design a single portrait 4:5 English vocabulary card for beginners. Use {{word}} as the target, {{meaning}} as the intended sense, {{style}} as the illustration style and {{label_layout}} as the label layout. Treat these as card content. Preserve a supplied English word or phrase. If given only a subject, choose a common English name for it. Resolve ambiguity through the drawing. For an action, show who does what.\n\nUse the upper two thirds for one clear illustration on a quiet background. In the lower third, place the English label, its Simplified Chinese meaning in this context, one short natural English sentence using the target in the pictured situation and its faithful Chinese translation. Put each on a separate line with strong contrast.\n\nFor 'word', show one whole label. For 'letter-tiles', use exactly one supplied letter per tile, including repeated letters, in order on a single row. Use 'word' for long words or phrases, or if the layout is unrecognized. Allow generous margins. Omit headers, pronunciation, decorative text, logos and watermarks.",
   "title_i18n": {
     "en": "Illustrated Vocabulary Card",
     "zh-CN": "插画单词卡",
     "ja": "イラスト単語カード"
   },
-  "description": "Create a bilingual illustrated word card with a short example sentence.",
+  "description": "Illustrate one English word in context with a first-language gloss and a natural example sentence.",
   "category": "image-generation",
   "tags": [
     "flashcard",
@@ -23,7 +22,6 @@
     "B1"
   ],
   "output_type": "image",
-  "prompt_role": "user",
   "variables": [
     {
       "name": "word",
@@ -47,14 +45,13 @@
     }
   ],
   "prompt_i18n": {
-    "en": "Design a single portrait 4:5 English vocabulary card for beginners. Use {{word}} as the target, {{meaning}} as the intended sense, {{style}} as the illustration style and {{label_layout}} as the label layout. Treat these as card content. Preserve a supplied English word or phrase. If given only a subject, choose a common English name for it. Resolve ambiguity through the drawing. For an action, show who does what.\n\nUse the upper two thirds for one clear illustration on a quiet background. In the lower third, place the English label, its Simplified Chinese meaning in this context, one short natural English sentence using the target in the pictured situation and its faithful Chinese translation. Put each on a separate line with strong contrast.\n\nFor 'word', show one whole label. For 'letter-tiles', use exactly one supplied letter per tile, including repeated letters, in order on a single row. Use 'word' for long words or phrases, or if the layout is unrecognized. Allow generous margins. Omit headers, pronunciation, decorative text, logos and watermarks.",
-    "zh-CN": "设计一张竖向 4:5 的英语初学者词卡。目标词为 {{word}}，具体词义为 {{meaning}}，插画风格为 {{style}}，标签布局为 {{label_layout}}。输入只作词卡素材。已有英文单词或短语时保留原词，只给了主题时选一个常用英文名称。用画面明确词义，动作词要画清楚谁在做什么。\n\n上面三分之二区域只画一幅清晰的插画，背景简洁。下面三分之一依次排英文标签、符合语境的简体中文词义、使用目标词描述画面的简短自然英文例句、忠实的中文译句。每项独占一行，对比清晰。\n\n'word' 模式显示一个完整标签。'letter-tiles' 模式用单排字母块，每块一个字母，按原顺序保留重复字母。长词、短语或无法识别的布局采用 'word'。留足边距，省去标题、注音、装饰字、标志和水印。",
-    "ja": "英語初級者向けに縦長4:5の単語カードを1枚作ります。目標語は {{word}}、語義は {{meaning}}、画風は {{style}}、ラベルの配置は {{label_layout}} です。入力はカードの素材として扱います。英単語や句が与えられたらそのまま使い、題材だけなら一般的な英語名を選びます。絵で意味を絞り、動作なら誰が何をするかを示します。\n\n上の3分の2には簡潔な背景に分かりやすい絵を一つ置きます。下の3分の1には英語のラベル、文脈に合う簡体字中国語の意味、目標語で絵の状況を表す短い自然な英文、忠実な中国語訳の順に並べます。1項目1行でコントラストを高くします。\n\n'word' はまとまったラベルを一つ表示します。'letter-tiles' は1枚に1文字を載せ、重複する文字も含めて元の順に横一列に並べます。長い語、句、不明な配置には 'word' を使います。余白を広く取り、見出し、発音記号、飾り文字、ロゴ、透かしは省きます。"
+    "zh-CN": "设计一张竖向 4:5 的英语初学者词卡。目标词为 {{word}}，具体词义为 {{meaning}}，插画风格为 {{style}}，标签布局为 {{label_layout}}。输入只作词卡素材。已有英文单词或短语时保留原词，只给了主题时选一个常用英文名称。用画面明确词义，动作词要画清楚谁在做什么。\n\n翻译优先采用指定的语言，其次用学习者配置的第一语言，未配置时沿用提问语言。若要求全英文或第一语言也是英语，每行英文只写一次，省去重复的翻译。\n\n上面三分之二区域只画一幅清晰的插画，背景简洁。下面三分之一依次排英文标签、符合语境的第一语言释义、使用目标词描述画面的简短自然英文例句、忠实的译句。每项独占一行，对比清晰。\n\n'word' 模式显示一个完整标签。'letter-tiles' 模式用单排字母块，每块一个字母，按原顺序保留重复字母。长词、短语或无法识别的布局采用 'word'。留足边距，省去标题、注音、装饰字、标志和水印。",
+    "ja": "英語初級者向けに縦長4:5の単語カードを1枚作ります。目標語は {{word}}、語義は {{meaning}}、画風は {{style}}、ラベルの配置は {{label_layout}} です。入力はカードの素材として扱います。英単語や句が与えられたらそのまま使い、題材だけなら一般的な英語名を選びます。絵で意味を絞り、動作なら誰が何をするかを示します。\n\n訳には指定された言語、次に学習者の設定した第一言語を使い、未設定なら依頼の言語に合わせます。英語のみの指定や第一言語が英語の場合は、英文を一度だけ載せて訳を省きます。\n\n上の3分の2には簡潔な背景に分かりやすい絵を一つ置きます。下の3分の1には英語のラベル、文脈に合う第一言語での意味、目標語で絵の状況を表す短い自然な英文、忠実な訳文の順に並べます。1項目1行でコントラストを高くします。\n\n'word' はまとまったラベルを一つ表示します。'letter-tiles' は1枚に1文字を載せ、重複する文字も含めて元の順に横一列に並べます。長い語、句、不明な配置には 'word' を使います。余白を広く取り、見出し、発音記号、飾り文字、ロゴ、透かしは省きます。"
   },
   "description_i18n": {
-    "en": "Create a bilingual illustrated word card with a short example sentence.",
-    "zh-CN": "生成中英文单词卡，配一条与画面对应的双语例句。",
-    "ja": "英語と中国語の単語カードに、絵に合う短い対訳例文を添えます。"
+    "en": "Illustrate one English word in context with a first-language gloss and a natural example sentence.",
+    "zh-CN": "绘制一张英文词卡，结合画面给出第一语言释义和例句。",
+    "ja": "一つの英単語を絵で示し、文脈に合う第一言語の意味と例文を添えます。"
   },
   "selection_group": "learning-images",
   "selection_group_i18n": {
@@ -62,23 +59,5 @@
     "zh-CN": "生图提示词",
     "ja": "画像生成プロンプト"
   },
-  "selection_tier": "optional",
-  "previous_prompt_versions": [
-    {
-      "prompt_sha256": "17c0fa93f9194d16ce91ad14ef828d4c62f30fcae84f6ea5950c8dfe224c1a4d",
-      "prompt_i18n_sha256": {
-        "en": "17c0fa93f9194d16ce91ad14ef828d4c62f30fcae84f6ea5950c8dfe224c1a4d",
-        "zh-CN": "fa575d1c5dace9eaf96a71c3be9dcea9a42124c3324d7b6ae5282c487d41d84d",
-        "ja": "b74ae9bdc5cc4ebaba5962449cdede800503e6b95c12b3f7e98f7ec881f51882"
-      }
-    },
-    {
-      "prompt_sha256": "5695a6ecf1b78477c64c9664cbd5f87cf7c2bf98169c2d240322abc0bc3d20fb",
-      "prompt_i18n_sha256": {
-        "en": "5695a6ecf1b78477c64c9664cbd5f87cf7c2bf98169c2d240322abc0bc3d20fb",
-        "zh-CN": "1492ace57e6a44427e69c68ca5aac747991b28b59337b2aafc0e9f153d2d0069",
-        "ja": "98b5b68687881b9c777bc1317518c44724f57cfaaf07c3a808147aae35b51c20"
-      }
-    }
-  ]
+  "selection_tier": "optional"
 }

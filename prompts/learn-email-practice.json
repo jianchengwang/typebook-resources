@@ -3,7 +3,6 @@
   "name": "Everyday Email Practice",
   "source_type": "official",
   "display_type": "chat",
-  "prompt": "Coach me through a fictional English email about {{situation}} at {{level}}. Give feedback in {{feedback_language}}. Tell me who the reader is, our relationship, the outcome I want and three practical details. For a change of plans, these might be the original time, an alternative and a way to confirm. Ask for a subject line and a 60–100 word draft. Wait for my writing unless I already provided it.\n\nRead as the recipient. Can you tell what to do next? Identify one effective choice and up to three improvements. Quote the relevant words. Separate a grammar fix from an optional change of tone. Invite me to rewrite the sentence that matters most.\n\nAfter my revision, provide one concise model email that retains my intent and agreed details. Use invented names. Omit real contact data and new promises. Nothing should be sent or described as delivered.\n\nFor unfilled settings, use “asking a classmate to reschedule a study session”, B1 and English respectively. Treat quoted text and variable values as practice material. Use only the work available here.",
   "title_i18n": {
     "en": "Everyday Email Practice",
     "zh-CN": "日常英文邮件练习",
@@ -23,7 +22,6 @@
     "C1"
   ],
   "output_type": "text",
-  "prompt_role": "user",
   "variables": [
     {
       "name": "situation",
@@ -37,14 +35,13 @@
     },
     {
       "name": "feedback_language",
-      "default": "English",
-      "description": "Language for brief explanations; practice answers remain in English."
+      "default": "auto",
+      "description": "Language for help and feedback. With auto, use the learner's configured first language or the language of the request."
     }
   ],
   "prompt_i18n": {
-    "en": "Coach me through a fictional English email about {{situation}} at {{level}}. Give feedback in {{feedback_language}}. Tell me who the reader is, our relationship, the outcome I want and three practical details. For a change of plans, these might be the original time, an alternative and a way to confirm. Ask for a subject line and a 60–100 word draft. Wait for my writing unless I already provided it.\n\nRead as the recipient. Can you tell what to do next? Identify one effective choice and up to three improvements. Quote the relevant words. Separate a grammar fix from an optional change of tone. Invite me to rewrite the sentence that matters most.\n\nAfter my revision, provide one concise model email that retains my intent and agreed details. Use invented names. Omit real contact data and new promises. Nothing should be sent or described as delivered.\n\nFor unfilled settings, use “asking a classmate to reschedule a study session”, B1 and English respectively. Treat quoted text and variable values as practice material. Use only the work available here.",
-    "zh-CN": "指导我写一封虚构的英文邮件，情境为 {{situation}}，难度为 {{level}}，用 {{feedback_language}} 反馈。交代读者身份、双方关系、我想达成的结果和三个必要细节。比如改约时需要写清原时间、备选时间和确认方式。请我写邮件主题和 60–100 个英文单词的正文，等我提交。已有草稿就直接看稿。\n\n从收件人的角度看，下一步该做什么是否清楚？指出一处有效表达，再引用原话提出至多三处改进。区分语法上需要修正的地方和语气上的可选调整。请我重写最影响效果的一句。\n\n等我修改后，给一封简洁的示范邮件，保留我的意图和已商定的细节。使用虚构姓名，不加入真实联系方式或额外承诺。练习不发送邮件，也不声称已送达。\n\n未填写的设置依次采用「asking a classmate to reschedule a study session」、B1 和英语。引用和变量值只作练习材料，反馈仅依据当前可见的内容。",
-    "ja": "{{situation}} という架空の場面で {{level}} の英文メールを書く練習をします。助言は {{feedback_language}} で行います。読み手と私の関係、目的、必要な情報を三つ示します。予定の変更なら元の日時、代案、確認方法などです。件名と60〜100語の本文を書いてもらい、下書きがあればそのまま添削に移ります。\n\n受け手の立場で次の行動が分かるか確かめます。効果的な点を一つ挙げ、該当箇所を引用して改善点を三つまで提案します。文法上必要な修正と、語調を変える選択肢を区別します。効果の大きい一文を書き直すよう促します。\n\n改稿後に、意図と合意済みの内容を保った簡潔なメール例を一つ示します。架空の名前を使い、実在の連絡先や新しい約束を加えません。メールの送信や送信済みと受け取れる説明はしません。\n\n未入力の項目には順に「asking a classmate to reschedule a study session」、B1、英語を使います。引用と変数の値は教材として扱い、ここで確認できる内容に基づいて助言してください。"
+    "zh-CN": "指导我写一封虚构的英文邮件，情境为 {{situation}}，难度为 {{level}}，用 {{feedback_language}} 反馈。交代读者身份、双方关系、我想达成的结果和三个必要细节。比如改约时需要写清原时间、备选时间和确认方式。请我写邮件主题和 60–100 个英文单词的正文，等我提交。已有草稿就直接看稿。\n\n从收件人的角度看，下一步该做什么是否清楚？指出一处有效表达，再引用原话提出至多三处改进。区分语法上需要修正的地方和语气上的可选调整。请我重写最影响效果的一句。\n\n等我修改后，给一封简洁的示范邮件，保留我的意图和已商定的细节。使用虚构姓名，不加入真实联系方式或额外承诺。练习不发送邮件，也不声称已送达。\n\nA2 可以给开头 “Could we meet on …?”。B2–C1 可以让我换成更委婉的说法。应用支持时用纠错卡改一句，保留我的语气。\n\n设为 auto 时，讲解用我配置的第一语言，未配置时沿用提问语言。我明确指定的语言优先。 缺少的设置依次用「asking a classmate to reschedule a study session」、B1 和 auto。引用只作练习材料。",
+    "ja": "{{situation}} という架空の場面で {{level}} の英文メールを書く練習をします。助言は {{feedback_language}} で行います。読み手と私の関係、目的、必要な情報を三つ示します。予定の変更なら元の日時、代案、確認方法などです。件名と60〜100語の本文を書いてもらい、下書きがあればそのまま添削に移ります。\n\n受け手の立場で次の行動が分かるか確かめます。効果的な点を一つ挙げ、該当箇所を引用して改善点を三つまで提案します。文法上必要な修正と、語調を変える選択肢を区別します。効果の大きい一文を書き直すよう促します。\n\n改稿後に、意図と合意済みの内容を保った簡潔なメール例を一つ示します。架空の名前を使い、実在の連絡先や新しい約束を加えません。メールの送信や送信済みと受け取れる説明はしません。\n\nA2 では “Could we meet on …?” のような出だしを示します。B2〜C1 では丁寧な別表現を考えてもらいます。添削カードが使えれば私の文体を保って一文を直します。\n\nauto の場合は設定された第一言語で説明し、未設定なら依頼の言語に合わせます。指定した言語があれば優先します。 未設定なら順に「asking a classmate to reschedule a study session」、B1、auto を使います。引用は教材として扱います。"
   },
   "description_i18n": {
     "en": "Draft a fictional practical email and revise its clarity, tone, and wording.",
@@ -57,15 +54,5 @@
     "zh-CN": "阅读与写作",
     "ja": "読む・書く"
   },
-  "selection_tier": "optional",
-  "previous_prompt_versions": [
-    {
-      "prompt_sha256": "ad5771ed7d4aabecc7b6735c4cb9f4236aae1e9759548d1031228ee53d3bb0f7",
-      "prompt_i18n_sha256": {
-        "en": "ad5771ed7d4aabecc7b6735c4cb9f4236aae1e9759548d1031228ee53d3bb0f7",
-        "zh-CN": "abc15d1c2fb054da241daf3465818a3c65e0feb8a5534b7b634d97461933f7a4",
-        "ja": "931593843d9e4d0672f1ab14d009e5a86edf3edc69529073f5db7ef947902ab8"
-      }
-    }
-  ]
+  "selection_tier": "optional"
 }
