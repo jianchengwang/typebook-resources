@@ -734,5 +734,131 @@
       "type",
       "works"
     ]
+  },
+  {
+    "slug": "episode-vocab",
+    "kind": "app",
+    "revision": 1,
+    "description_i18n": {
+      "en": "Find an episode or load subtitles. Study up to 50 expressions in context and export to Anki or Markdown.",
+      "zh-CN": "按剧名和集数找台词，或导入字幕。翻卡练习最多 50 个表达，导出 Anki 和 Markdown。",
+      "ja": "ドラマの回を検索するか字幕を読み込み、最大50の表現を学習。Anki や Markdown に書き出せます。"
+    },
+    "name_i18n": {
+      "en": "Episode Vocabulary",
+      "zh-CN": "追剧学英语",
+      "ja": "海外ドラマ英語"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/episode-vocab/en.html",
+        "sha256": "b9fff9511a602d807d9dd1c3cc2e7ca02cbcaa6aa651eff1c0b59ba1c4720ca9",
+        "bytes": 4782
+      },
+      "zh-CN": {
+        "path": "apps/episode-vocab/zh-CN.html",
+        "sha256": "5a99a7ba62d3bfe1ea0655698c2e28e452a0cef439de6918e369c4cc3e5bcb27",
+        "bytes": 4798
+      },
+      "ja": {
+        "path": "apps/episode-vocab/ja.html",
+        "sha256": "52f80931cda084b5d2636b3f6e8b9d30605b5d74d31c66d6a6be426c6d170634",
+        "bytes": 4855
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/episode-vocab/en.data.json",
+            "sha256": "c6828e0351eeabacccae5d6bf7a96d9714abbd52232ddbfbd2aa89fe962338e5",
+            "bytes": 1384
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/episode-vocab/cover.png",
+            "sha256": "ec0670c04e939ef05b8affef51c96a5b52a5f4256d6f00fa36bb49c07fdee2fe",
+            "bytes": 3361
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/episode-vocab/zh-CN.data.json",
+            "sha256": "4c588bb87eef940f7d317b34bc0206d4f0444ee6f2186eadf301131502454979",
+            "bytes": 1372
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/episode-vocab/cover.png",
+            "sha256": "ec0670c04e939ef05b8affef51c96a5b52a5f4256d6f00fa36bb49c07fdee2fe",
+            "bytes": 3361
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/episode-vocab/ja.data.json",
+            "sha256": "ae2793e7dc451a017e90996fa7f91925ff38ec75069d36848040378700085af4",
+            "bytes": 1453
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/episode-vocab/cover.png",
+            "sha256": "ec0670c04e939ef05b8affef51c96a5b52a5f4256d6f00fa36bb49c07fdee2fe",
+            "bytes": 3361
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/episode-vocab/en.typebook.zip",
+        "sha256": "8b008ca24461aa4de869ec39ef97e1ec22143eaf1bbd0a3570dd0bc009a9ad8b",
+        "bytes": 19162
+      },
+      "zh-CN": {
+        "path": "apps/episode-vocab/zh-CN.typebook.zip",
+        "sha256": "e145e7e23d1deb56e377f404fe32b1039a0d06ed2466e5a6b4215b1ce8d70adb",
+        "bytes": 19143
+      },
+      "ja": {
+        "path": "apps/episode-vocab/ja.typebook.zip",
+        "sha256": "276a0371b463302703e5232b8e0c26e8edfc2b8300521a4825ee2b5e5a67240c",
+        "bytes": 19432
+      }
+    },
+    "cover": {
+      "path": "apps/episode-vocab/cover.svg",
+      "sha256": "cce20c40501be2518aa60a76e4e1f60a4c09f142ab9dfbde1c5d1027e21bdda2",
+      "bytes": 847
+    },
+    "hooks": [
+      "ask",
+      "files",
+      "keep",
+      "save",
+      "speak",
+      "storage",
+      "type",
+      "works"
+    ]
   }
 ]
