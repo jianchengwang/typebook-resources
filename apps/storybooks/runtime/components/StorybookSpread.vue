@@ -1,7 +1,7 @@
 <template>
-  <article class="spread" :class="{ portrait, illustrated: page.image }">
-    <div v-if="page.image" class="art-leaf">
-      <div class="frame"><img :src="page.image" :alt="t('Illustration for page {number}', { number })" /></div>
+  <article class="spread" :class="{ portrait, illustrated: !!page.image || !!scene }">
+    <div v-if="page.image || scene" class="art-leaf">
+      <div class="frame"><LighthouseArt v-if="scene" :page="scene" class="sample" /><img v-else :src="page.image" :alt="t('Illustration for page {number}', { number })" /></div>
       <footer><span>{{ t('Page {number}', { number }) }}</span><span>{{ counter }}</span></footer>
     </div>
     <div class="text-leaf">
@@ -32,6 +32,8 @@ import { computed } from 'vue'
 import { useI18n } from '@/i18n'
 import type { StoryLanguageMode, StoryPage } from '../utils/storybook'
 import { publishedTranslation, translationParagraphs } from '../utils/storyTranslation'
+import LighthouseArt from './LighthouseArt.vue'
+import { samplePage } from '../utils/sampleArt'
 import StoryLanguageChoice from './StoryLanguageChoice.vue'
 
 const props = defineProps<{ page: StoryPage; title: string; number: number; total: number; portrait: boolean;
@@ -39,6 +41,7 @@ const props = defineProps<{ page: StoryPage; title: string; number: number; tota
 const mode = defineModel<StoryLanguageMode>()
 defineEmits<{ edit: [] }>()
 const { t } = useI18n()
+const scene = computed(()=>props.page.image ? 0 : samplePage(props.page.text))
 const counter = computed(() => `${String(props.number).padStart(2, '0')} / ${String(props.total).padStart(2, '0')}`)
 const paragraphs = computed(() => {
   const groups: { index: number; text: string }[][] = [[]]
@@ -85,5 +88,15 @@ p[lang=en] { font-size: 1.25rem; line-height: 1.55; letter-spacing: -.015em; }
   .text-leaf { padding: 1.5rem; }
   .illustrated .text-leaf { background: none; }
   .paragraphs { max-width: 60ch; }
+}
+.frame .sample {position:absolute; inset:0}
+.spread {border-radius:7px 18px 18px 7px;box-shadow:0 3px var(--tb-panel),0 4px var(--tb-border),0 7px #245245,0 16px 26px #493b2221}
+.art-leaf {padding:1rem;background:var(--tb-panel)}
+.paragraphs {font-family:Georgia,"Songti SC",serif}
+p[lang=en] {font-size:clamp(1.25rem,2.1vw,1.7rem);line-height:1.52}
+@container storybook (max-width:860px) {
+ .frame:has(.sample) {aspect-ratio:12/11}
+ .art-leaf footer {display:none}
+ .text-leaf {padding-top:1rem;gap:1.125rem}
 }
 </style>

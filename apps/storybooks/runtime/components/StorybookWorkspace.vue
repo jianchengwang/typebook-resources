@@ -43,6 +43,7 @@
 </template>
 
 <script setup lang="ts">
+import "../theme.css"
 import { onMounted, ref } from 'vue'
 import { onBeforeRouteLeave, onBeforeRouteUpdate, useRoute, useRouter } from 'vue-router'
 import { ElMessageBox } from 'element-plus'

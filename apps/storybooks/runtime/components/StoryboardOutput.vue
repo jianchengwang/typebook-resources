@@ -27,6 +27,7 @@
   </el-dialog>
 </template>
 <script setup lang="ts">
+import "../theme.css"
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useI18n } from '@/i18n'
 import { imageModelReady, resolveImageProvider } from '@/platform/appModels'

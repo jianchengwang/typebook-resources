@@ -1,0 +1,6 @@
+html:not(.dark) :is(.storybook-workspace,.book-shelf,.story-output) {
+  --tb-bg:#f5f1e7; --tb-panel:#fffdf6; --tb-card:#fffaf0;
+  --tb-border:#ded8c8; --tb-text:#233d38; --tb-muted:#636c61;
+  --tb-accent:#185e50; --tb-accent-soft:#e2eee5; --tb-on-accent:#fff;
+  --tb-font-ui:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;
+}
