@@ -4,13 +4,14 @@ import argparse
 import json
 import re
 import featured_apps
+import app_runtime
 from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
                                resource_files, safe_path, transaction_directory)
 from manifest_io import finish_manifest, load_manifest
 from skill_examples import GAME_SIZES, validate_examples
 
 CATALOG = 'catalogs/skills.json'
-SUPPORT = {'tools/app_package.py', 'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py', 'tests/test_game_studio.py',
+SUPPORT = {'tools/app_runtime.py','tests/test_app_runtime.py','apps/runtime.json','tools/app_package.py', 'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py', 'tests/test_game_studio.py',
            'tools/verify.py', 'README.md', 'docs/prompts.md', 'tools/featured_apps.py', 'tests/test_featured_apps.py',
            featured_apps.FEATURED, 'apps/README.md', 'apps/storybooks/README.md',
            'docs/RIGHTS.md', 'docs/childrens-short-stories.md', 'docs/compact-manifest.md',
@@ -162,6 +163,9 @@ def make_plan(root):
     actual = {p.relative_to(root).as_posix() for p in resource_files(root)}
     require(not set(recorded) - actual, 'Missing recorded files')
     templates = {p.relative_to(root).as_posix() for p in (root / 'apps').glob('*/*.in')}
+    runtime = app_runtime.index()
+    require((root / 'apps/runtime.json').read_text() == runtime, 'Regenerate apps/runtime.json')
+    app_sources.update('apps/' + path for path in json.loads(runtime))
     tracked = set(outputs) | payloads | SUPPORT | app_sources | templates
     require(not actual - set(recorded) - tracked, 'Unexpected resource files')
     for path in sorted(tracked):
@@ -174,6 +178,7 @@ def make_plan(root):
             entry.update(body_ref(path, outputs[path] if path in outputs else file.read_bytes()))
         entry.setdefault('content_type', {'.json': 'application/json', '.py': 'text/x-python',
                                           '.md': 'text/markdown', '.html': 'text/html',
+                                          '.ts': 'text/typescript', '.vue': 'text/plain', '.mjs': 'text/javascript', '.css': 'text/css',
                                           '.svg': 'image/svg+xml', '.png':'image/png', '.zip':'application/zip',
                                           '.in': 'application/json' if path.endswith('.json.in') else 'text/html'}[file.suffix])
         if path in payloads:

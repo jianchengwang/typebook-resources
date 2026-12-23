@@ -194,7 +194,8 @@ def build(root, write=False):
             expected.update(locale + '.' + name for locale in LOCALES)
         if slug=='storybooks':
             expected.add('README.md')
-        require(all(p.is_file() and not p.is_symlink() and p.name in expected
+        require(all(not p.is_symlink() and ((p.is_file() and p.name in expected) or
+                    (p.name == "runtime" and p.is_dir()))
                     for p in template.parent.iterdir()), 'Unexpected file in app directory')
         for locale in LOCALES:
             relative = f'apps/{slug}/{locale}.html'
