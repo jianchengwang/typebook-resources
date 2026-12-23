@@ -11,6 +11,7 @@
       <form method="dialog"><a :href="url" :download="filename">{{ t('Download MP4 video') }}</a><button>{{ t('Close') }}</button></form>
     </dialog>
     <a v-if="url" :href="url" :download="filename">{{ t('Download MP4 video') }}</a>
+    <span v-if="voice && !error" role="status">{{ t('Video narration · {engine}', { engine: voice }) }}</span>
     <span v-if="error" role="alert">{{ t(error, { page: currentPage }) }}</span>
   </div>
 </template>
@@ -18,12 +19,14 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useI18n } from '@/i18n'
+import { exportStorybookVideo } from '../utils/storybookVideo'
 import type { Storybook } from '../utils/storybook'
 
 const props = defineProps<{ book: Storybook; disabled: boolean }>()
 const emit = defineEmits<{ start: [] }>()
 const { t } = useI18n()
 const preview = ref<HTMLDialogElement>(), player = ref<HTMLVideoElement>()
+const voice = ref('')
 const running = ref(false), currentPage = ref(1), url = ref(''), error = ref('')
 const filename = computed(() => `${props.book.title.trim().replace(/[<>:"/\\|?*]/g, '_') || 'storybook'}.mp4`)
 let controller: AbortController | null = null
@@ -34,6 +37,7 @@ function cancel() {
   running.value = false
   if (url.value) URL.revokeObjectURL(url.value)
   url.value = ''
+  voice.value = ''
   error.value = ''
 }
 onBeforeUnmount(cancel)
@@ -44,17 +48,19 @@ async function generate() {
   const request = controller = new AbortController()
   running.value = true
   currentPage.value = 1
+  voice.value = ''
   error.value = ''
   try {
-    const { exportStorybookVideo } = await import('../utils/storybookVideo')
     request.signal.throwIfAborted()
-    const blob = await exportStorybookVideo(props.book, request.signal, page => { currentPage.value = page })
+    const blob = await exportStorybookVideo(props.book, request.signal, page => { currentPage.value = page }, name => { voice.value = name })
     if (!request.signal.aborted) url.value = URL.createObjectURL(blob)
   } catch (cause) {
     if (!request.signal.aborted) {
       const message = cause instanceof Error ? cause.message : ''
-      error.value = ['Speech generation failed. Check the speech model settings.', 'This browser cannot encode an MP4 video. Try another browser or device.', 'Add English narration to at least one page before exporting.', 'Shorten the Chinese translation on page {page} to fit the English narration.'].includes(message)
-        ? message : 'Could not export page {page}. Check its illustration and local English voice, then try again.'
+      error.value = ['Video encoder unavailable. Save your work and refresh the page.',
+        'No narration available on page {page}. Check the English text and local reading engines.',
+        'Cannot read the illustration on page {page}. Replace it and retry.', 'This browser cannot encode an MP4 video. Try another browser or device.', 'Add English narration to at least one page before exporting.', 'Shorten the Chinese translation on page {page} to fit the English narration.'].includes(message)
+        ? message : 'Video encoding failed on page {page}. Try another browser or device.'
     }
   } finally {
     if (controller === request) { controller = null; running.value = false }

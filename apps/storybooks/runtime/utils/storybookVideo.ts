@@ -4,7 +4,7 @@ import { publishedTranslation } from './storyTranslation'
 import type { Storybook } from './storybook'
 import { ttsService } from '../../../utils/tts'
 import { narrationSynthesizer } from '@/platform/appModels'
-import { readReadingSettings } from '../../../utils/ttsSettings'
+import { changeReadingEngine, readReadingSettings } from '../../../utils/ttsSettings'
 
 const fps = 24, sampleRate = 24000
 const unsupported = 'This browser cannot encode an MP4 video. Try another browser or device.'
@@ -18,14 +18,14 @@ function makeCanvas(layout: SceneLayout) {
   return context
 }
 
-export async function exportStorybookVideo(book: Storybook, signal: AbortSignal, onPage: (number: number) => void) {
+export async function exportStorybookVideo(book: Storybook, signal: AbortSignal, onPage: (number: number) => void, onVoice?: (name: string) => void) {
   const orientation = book.orientation ?? 'landscape'
   const layout = sceneLayout(orientation)
   const { width, height } = layout
   const videoConfig = { codec: 'avc' as const, bitrate: 3_000_000 }
   if (!await canEncodeVideo('avc', { width, height, bitrate: videoConfig.bitrate })) throw new Error(unsupported)
   if (!await canEncodeAudio('aac', { numberOfChannels: 1, sampleRate, bitrate: 96000 })) {
-    const { registerAacEncoder } = await import('@mediabunny/aac-encoder')
+    const { registerAacEncoder } = await import('@mediabunny/aac-encoder').catch(() => { throw new Error('Video encoder unavailable. Save your work and refresh the page.') })
     registerAacEncoder()
   }
   signal.throwIfAborted()
@@ -42,7 +42,33 @@ export async function exportStorybookVideo(book: Storybook, signal: AbortSignal,
   output.addVideoTrack(video, { frameRate: fps })
   output.addAudioTrack(audio)
   const settings = readReadingSettings()
-  const speech = narrationSynthesizer(settings.speed, 'video')
+  const cloud = narrationSynthesizer(settings.speed, 'video')
+  const engines: Array<'tiny-voca' | 'paradee'> = settings.engine === 'paradee' ? ['paradee', 'tiny-voca'] : ['tiny-voca', 'paradee']
+  const voices = engines.map(engine => {
+    const { voiceId, speed, enableCache } = changeReadingEngine(settings, engine)
+    return {
+      name: engine === 'paradee' ? 'Paradee' : 'Tiny Voca',
+      speak: (text: string) => ttsService.synthesize(text, { engine, voiceId, speed, enableCache, signal })
+    }
+  })
+  if (cloud) voices.unshift({ name: '', speak: text => cloud(text, AbortSignal.any([signal, AbortSignal.timeout(60000)])) })
+  // Once a provider fails, keep the replacement for the rest of this export.
+  async function narrate(text: string) {
+    for (const voice of voices.slice()) {
+      signal.throwIfAborted()
+      try {
+        const buffer = await voice.speak(text)
+        signal.throwIfAborted()
+        if (!buffer.length || buffer.sampleRate !== sampleRate) throw new Error('Invalid narration audio')
+        onVoice?.(voice.name)
+        return buffer
+      } catch {
+        signal.throwIfAborted()
+        voices.shift()
+      }
+    }
+    throw new Error('No narration available on page {page}. Check the English text and local reading engines.')
+  }
   let frameNumber = 0
   async function writeSegment(frameCount: number, narration?: AudioBuffer, draw?: (index: number) => void) {
     const samples = new AudioBuffer({ numberOfChannels: 1, length: frameCount * sampleRate / fps, sampleRate })
@@ -60,7 +86,10 @@ export async function exportStorybookVideo(book: Storybook, signal: AbortSignal,
       signal.throwIfAborted()
       onPage(index + 1)
       const illustration = page.image ? new Image() : null
-      if (illustration) { illustration.src = page.image; await illustration.decode() }
+      if (illustration) {
+        illustration.src = page.image
+        await illustration.decode().catch(() => { throw new Error('Cannot read the illustration on page {page}. Replace it and retry.') })
+      }
       drawSceneArt(art, illustration, layout)
       frame.drawImage(art.canvas, 0, 0)
       if (index > 0) {
@@ -80,9 +109,7 @@ export async function exportStorybookVideo(book: Storybook, signal: AbortSignal,
       if (!page.captions.length) await writeSegment(2 * fps)
       for (const { lines, chinese } of page.captions) {
         signal.throwIfAborted()
-        const narration = speech
-          ? await speech(lines.join(' '), signal).catch(() => { throw new Error('Speech generation failed. Check the speech model settings.') })
-          : await ttsService.synthesize(lines.join(' '), { engine: 'paradee', speed: settings.enginePreferences.paradee?.speed ?? 1, enableCache: settings.enableCache })
+        const narration = await narrate(lines.join(' '))
         signal.throwIfAborted()
         const frames = Math.ceil(narration.duration * fps) + 3
         if (chinese.length > frames) throw new Error('Shorten the Chinese translation on page {page} to fit the English narration.')
@@ -102,7 +129,7 @@ export async function exportStorybookVideo(book: Storybook, signal: AbortSignal,
     await output.finalize()
     return new Blob([output.target.buffer!], { type: 'video/mp4' })
   } catch (error) {
-    if (output.state !== 'finalized' && output.state !== 'canceled') await output.cancel()
+    if (output.state !== 'finalized' && output.state !== 'canceled') await output.cancel().catch(() => {})
     throw error
   }
 }

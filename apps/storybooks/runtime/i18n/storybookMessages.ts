@@ -1,4 +1,9 @@
 const translations = {
+  'Video narration · {engine}': ['视频配音 · {engine}', '動画の音声 · {engine}'],
+  'Video encoder unavailable. Save your work and refresh the page.': ['视频编码模块加载失败，请保存作品后刷新页面。', '動画エンコーダーを読み込めません。保存して再読み込みしてください。'],
+  'No narration available on page {page}. Check the English text and local reading engines.': ['第 {page} 页配音失败，请检查英文正文和本地朗读引擎。', '{page} ページの音声を生成できません。英文とローカル音声を確認してください。'],
+  'Cannot read the illustration on page {page}. Replace it and retry.': ['第 {page} 页配图无法读取，请换图后重试。', '{page} ページの挿絵を読み込めません。差し替えてください。'],
+  'Video encoding failed on page {page}. Try another browser or device.': ['第 {page} 页视频编码失败，请换浏览器或设备重试。', '{page} ページの動画エンコードに失敗しました。別のブラウザか端末をお試しください。'],
   'Draw this character as a cartoon in the chosen style, preserving age, facial features and hairstyle. Ignore the photo background and pose. Keep identities distinct.': ['按所选画风将角色画成卡通形象，保留年龄特征、五官和发型。忽略原照片的背景和姿势。多位角色的外貌要能清晰区分。', '選んだ画風でキャラクター化し、年齢、顔立ち、髪型を保ちます。写真の背景やポーズは使わず、各人物をはっきり描き分けます。'],
   'Delete style {name}? Existing books keep their styles.': ['删除画风「{name}」吗？已有故事的画风会保留。', '画風「{name}」を削除しますか？既存の本の画風は変わりません。'],
   'Replace the current style text with {name}?': ['用「{name}」替换当前画风文字吗？', '現在の画風の文章を「{name}」で置き換えますか？'],
