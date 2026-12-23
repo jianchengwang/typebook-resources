@@ -9,6 +9,8 @@ export function readerNavigation(doc:Document, signal:AbortSignal) {
   if(!spread?.querySelector('.plate') || !spread.querySelector('.sheet[data-show="mode=read"]') || !controls)return
   const listen=spread.querySelector<HTMLButtonElement>('.sheet[data-show="mode=read"] button[data-tb="speak"][data-from="line"]')
   if(!listen)return
+  // Imported copies retain their original HTML. Drop only the retired footer action.
+  doc.querySelectorAll('footer.bar button[data-tb="books"]').forEach(button=>button.remove())
   // Keep the page counter and turn buttons anchored even on the first and last pages.
   const layout=doc.createElement('style')
   layout.textContent=`
