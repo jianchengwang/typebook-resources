@@ -32,6 +32,22 @@ class AppSourcesTest(unittest.TestCase):
         for locale in apps.LOCALES:
             yield example[locale]['html']
 
+    def test_storyboard_uses_the_book_and_hosted_actions(self):
+        for locale in apps.LOCALES:
+            html = (ROOT / f'apps/storybooks/{locale}.html').read_text()
+            state = read(f'apps/storybooks/{locale}.data.json')
+            self.assertTrue(state['pagesVisible'])
+            self.assertFalse(state['daily'])
+            self.assertIn('data-then="dailyDraft" data-fields="topic,level,length"', html)
+            self.assertIn('data-fields="line,gloss,level" data-then="polish"', html)
+            self.assertIn('data-tb="publish-book" data-from="book"', html)
+            for page in state['book']['pages']:
+                self.assertIn(page['phrase'], page['text'])
+            for i in range(8):
+                self.assertIn(f'data-show="book.pages.{i}.text"', html)
+                self.assertIn(f'data-from="voice{i+1}"', html)
+                self.assertIn(f'data-action="edit{i+1}"', html)
+
     def test_document_and_metadata_integrity(self):
         for slug in ('seven-steps', 'cafe', 'beacon-bay'):
             for source in self.pages(slug):

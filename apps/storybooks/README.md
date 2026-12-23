@@ -2,7 +2,7 @@
 
 [中文](zh-CN.html) · [English](en.html) · [日本語](ja.html) · [多语言模板](app.html.in)
 
-[下载中文工作区](../../workspaces/storybooks/zh-CN.typebook.zip)后，在 TypeBook 的工作区页面导入。打开应用编辑器，可修改 `data.json` 里的绘本、封面标题和初始页，或替换 `cover.png`。
+[下载中文工作区](zh-CN.typebook.zip)后，在 TypeBook 的工作区页面导入。打开应用编辑器，可修改 `data.json` 里的绘本、封面标题和初始页，或替换 `cover.png`。
 
 《The Little Light》是一本能立即翻阅的四页绘本。每页的插画用内联 SVG 绘制。尝试翻到第三页，找出之前没有出现过的纸船，再点朗读或跟打。
 
