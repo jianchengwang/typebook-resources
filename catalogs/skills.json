@@ -106,5 +106,32 @@
       "sha256": "e36ca7eb0e6acd5d63d573b9c8c4ae05b1d021814e7f8cc0e598f870e9f4ffb7",
       "bytes": 11581
     }
+  },
+  {
+    "schema_version": 1,
+    "id": "develop-web-game",
+    "revision": 1,
+    "command": "develop-web-game",
+    "title_i18n": {
+      "en": "Web game development",
+      "zh-CN": "网页游戏开发",
+      "ja": "ウェブゲーム開発"
+    },
+    "description_i18n": {
+      "en": "Design a playable game, try a round and refine it. Build a maze, timed typing challenge, word snake or custom puzzle.",
+      "zh-CN": "设计、试玩并改进游戏。可做迷宫、限时打字狙击、单词贪吃蛇或自定义解谜。",
+      "ja": "ゲームを作り、試して改善。迷路、タイピング狙撃、単語スネーク、パズルに対応。"
+    },
+    "count": 4,
+    "body": {
+      "path": "skills/develop-web-game/skill.json",
+      "sha256": "25b11b6f65b6f29c34022d050cd3a4166a84b4e561d1867bf939c5baa92e1353",
+      "bytes": 17010
+    },
+    "guide": {
+      "path": "skills/develop-web-game/SKILL.md",
+      "sha256": "c57c0f555fcb77d89d785c33649f82c461330c7f7bf6d47a15ce6148a85c35a8",
+      "bytes": 4889
+    }
   }
 ]

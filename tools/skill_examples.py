@@ -116,7 +116,7 @@ def explore(example):
 
 # The free-creation sample is a grid. New requests can use any supported mode.
 GAME_SIZES = {"free": (0, 0), "quest": (0, 0), "quiz": (2, 20), "match": (3, 8),
-              "defend": (2, 40), "spell": (2, 40), "listen": (2, 40)}
+              "defend": (2, 40), "spell": (2, 40), "listen": (2, 40), "snake": (2, 40), "sniper": (2, 40)}
 
 
 def reachable(seeds, neighbors):
@@ -222,6 +222,10 @@ def game(example, activity):
         target = item["word"].lower()
         key = " ".join(target.replace("’", "'").rstrip("!?.,").split())
         require(re.fullmatch(r"[a-z][a-z .,'’?!-]*", target) and key not in seen, "Invalid or duplicate game word")
+        if mode == 'snake':
+            require(len(target) <= 10, 'Snake target too long')
+        if mode == 'sniper':
+            require(len(target) <= 24 and re.fullmatch(r"[a-z]+(?:[ '’-][a-z]+)*", target), 'Invalid sniper target')
         seen.add(key)
         exact = re.compile(r"(?<![a-z])" + re.escape(key) + r"(?![a-z])", re.I)
         require(not exact.search(item["clue"]) and not exact.search(item["hint"]), "Game clue reveals answer")
