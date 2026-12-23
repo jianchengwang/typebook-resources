@@ -582,5 +582,157 @@
       "type",
       "works"
     ]
+  },
+  {
+    "slug": "word-snake",
+    "kind": "app",
+    "revision": 1,
+    "description_i18n": {
+      "en": "Listen, steer and eat the right English word. Try fruit, animals or your own deck.",
+      "zh-CN": "听发音，看图找单词。带小蛇吃掉正确答案，挑出错词再玩一轮。",
+      "ja": "発音を聴いて、絵に合う英単語を食べよう。間違えた単語だけでもう一度。"
+    },
+    "name_i18n": {
+      "en": "Word Snake",
+      "zh-CN": "单词贪吃蛇",
+      "ja": "単語スネーク"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/word-snake/en.html",
+        "sha256": "f1e08bd4bfcce3641ad546a478116bb3645c7897df32028b580bccbafa2f0c7a",
+        "bytes": 3108
+      },
+      "zh-CN": {
+        "path": "apps/word-snake/zh-CN.html",
+        "sha256": "7f4e0af549f8e27e7fdccaa600ab3cf1eb8f2c14a952be2550dea3b03e1daced",
+        "bytes": 3173
+      },
+      "ja": {
+        "path": "apps/word-snake/ja.html",
+        "sha256": "fea3daf00ceda56630877c4c912c03d1ac367957628a2db6e8ea15f5569a4f9d",
+        "bytes": 3205
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-snake/en.data.json",
+            "sha256": "d5aa531d704d23b8444eab8c597041361ade8e197f1cfd75106ed71d497eb276",
+            "bytes": 1103
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-snake/en.examples.json",
+            "sha256": "53bb24e66034c352e7f8597f69d44a1f258873d34f32d12b1ed444747d03db00",
+            "bytes": 2861
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-snake/cover.png",
+            "sha256": "b538650e2933dc09ec896db21786b90cbc53f1971f9f1115ee21c4dcd57f5d5c",
+            "bytes": 3479
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-snake/zh-CN.data.json",
+            "sha256": "96c013f20cedef25537346367b4b1ff86d6a668ab629af8f0ee2a2b01e000db2",
+            "bytes": 1031
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-snake/zh-CN.examples.json",
+            "sha256": "133648fa432d51b3fb167ed5aa962f72053c406b620e5bb0d2ebafce4f5dbcfe",
+            "bytes": 2679
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-snake/cover.png",
+            "sha256": "b538650e2933dc09ec896db21786b90cbc53f1971f9f1115ee21c4dcd57f5d5c",
+            "bytes": 3479
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-snake/ja.data.json",
+            "sha256": "b28d53f59487210e402edc0cc33dd575341c5cfd2c34ca9c3a0d906358346b8c",
+            "bytes": 1058
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-snake/ja.examples.json",
+            "sha256": "76466cd6cf105dc76560d3ffdf7bc41c4f5240bcc6dd032a07acf7167e2b9829",
+            "bytes": 2739
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-snake/cover.png",
+            "sha256": "b538650e2933dc09ec896db21786b90cbc53f1971f9f1115ee21c4dcd57f5d5c",
+            "bytes": 3479
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/word-snake/en.typebook.zip",
+        "sha256": "191910de48f3668ce586dafed05b14b5aab5734cc35050645f8fa7bd04cc701f",
+        "bytes": 24524
+      },
+      "zh-CN": {
+        "path": "apps/word-snake/zh-CN.typebook.zip",
+        "sha256": "d64f721be25ce651e74f3d2c2fb511e46e9a0b947a553708d851863c35809d81",
+        "bytes": 24020
+      },
+      "ja": {
+        "path": "apps/word-snake/ja.typebook.zip",
+        "sha256": "a47c340fe412df7b526b7e464c1c37f3c3bae133ce925cf000ec0c8145e9703f",
+        "bytes": 24282
+      }
+    },
+    "cover": {
+      "path": "apps/word-snake/cover.svg",
+      "sha256": "d42d271f1cfb08fb1db1d39d1d62af1ce3eaba93f3462a98a451d831a8d673f9",
+      "bytes": 917
+    },
+    "hooks": [
+      "ask",
+      "files",
+      "keep",
+      "speak",
+      "storage",
+      "type",
+      "works"
+    ]
   }
 ]

@@ -10,6 +10,7 @@
 | 英语侦探社 | [下载](casebook/zh-CN.typebook.zip) | [Download](casebook/en.typebook.zip) | [ダウンロード](casebook/ja.typebook.zip) |
 | 英语出发站 | [下载](field-trip/zh-CN.typebook.zip) | [Download](field-trip/en.typebook.zip) | [ダウンロード](field-trip/ja.typebook.zip) |
 | 英语随听台 | [下载](airwaves/zh-CN.typebook.zip) | [Download](airwaves/en.typebook.zip) | [ダウンロード](airwaves/ja.typebook.zip) |
+| 单词贪吃蛇 | [下载](word-snake/zh-CN.typebook.zip) | [Download](word-snake/en.typebook.zip) | [ダウンロード](word-snake/ja.typebook.zip) |
 
 | 应用 | 第一次可以试试 | 完整源文件 |
 | --- | --- | --- |
@@ -17,6 +18,7 @@
 | 英语侦探社 | 比对三份证词和三条记录，找出 a quarter past six 对应的时间 | [中文](casebook/zh-CN.html) · [English](casebook/en.html) · [日本語](casebook/ja.html) |
 | 英语出发站 | 买船票，解决自行车上船的问题，用自己的话问清出发时间 | [中文](field-trip/zh-CN.html) · [English](field-trip/en.html) · [日本語](field-trip/ja.html) |
 | 英语随听台 | 收听码头晨间广播，按听到的顺序拼短语，单独重练错句 | [中文](airwaves/zh-CN.html) · [English](airwaves/en.html) · [日本語](airwaves/ja.html) |
+| 单词贪吃蛇 | 选一组词，点上方播放按钮，用方向键或滑动控制小蛇。棋盘由 TypeBook 单词游戏播放器提供 | [中文](word-snake/zh-CN.html) · [English](word-snake/en.html) · [日本語](word-snake/ja.html) |
 
 ## 从一个可用的例子开始
 

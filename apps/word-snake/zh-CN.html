@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>单词贪吃蛇</title>
+<style>
+body{margin:0;background:#f5f7ed;color:#163c38;font:16px/1.5 system-ui}
+main{max-width:660px;margin:auto;padding:18px}
+header,section,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{background:#163c38;color:white;border-radius:20px;overflow:hidden}
+img{width:42%;min-width:125px}header div{flex:1;padding:12px}
+h1,p{margin:0 0 6px}h1{font-size:23px;color:#cbff85}
+section,details{margin:14px 0;padding:16px;background:white;border-radius:16px}
+section div{flex:1;min-width:120px}strong{font-size:26px}
+button,input,select{font:inherit;color:inherit;border:1px solid #ccdaca;padding:9px;border-radius:10px;max-width:100%;box-sizing:border-box}
+button,summary{cursor:pointer;font-weight:600}button{background:#e8f7ce}
+:focus-visible{outline:3px solid #ff805d}input{width:100%;margin:10px 0}
+</style></head>
+<body><main data-tb="app" data-state-file="data.json">
+<header><img data-asset="cover.png" alt=""><div><h1>单词贪吃蛇</h1>
+<p>点上方 ▶ 开玩。滑动或按方向键，吃掉提示对应的英文单词。</p></div></header>
+<section><div><strong data-bind="word" lang="en"></strong><p data-bind="clue"></p><small data-bind="example"></small></div>
+<button data-tb="speak" data-from="word">听发音</button>
+<button data-tb="type" data-from="example">跟打例句</button>
+<button data-tb="update" data-action="next">换一个 →</button></section>
+<footer>
+<button data-tb="update" data-action="fruit">水果</button>
+<button data-tb="update" data-action="animal">动物</button>
+<button data-tb="update" data-action="school">校园</button>
+<button data-tb="keep" data-from="word">保存词组</button>
+<button data-tb="works">我的词组</button></footer>
+<details><summary>用 AI 定制词组</summary>
+<label>主题或课文<input data-bind="topic" maxlength="900"></label>
+<button data-tb="ask" data-fields="topic" data-then="generate" data-text='Return only JSON {"words":[{"word":"apple","clue":"🍎 苹果","example":"I eat an apple."}]}. Give eight different simple English nouns from the topic, letters only, max ten letters. Use an emoji and a short Chinese translation as clue and a short English example.'>生成 8 个词</button></details>
+</main><script type="text/typebook">
+const s=TypeBook.storage.load(),a=TypeBook.action
+if(a==="generate"){
+  const words=TypeBook.result.words
+  if(!Array.isArray(words)||words.length!==8)throw Error()
+  s.snakeWords=words.map(w=>{
+    if(typeof w.word!=="string"||!/^[a-z]{1,10}$/i.test(w.word)||typeof w.clue!=="string"||!w.clue.trim()||w.clue.length>50||typeof w.example!=="string"||!w.example.trim()||w.example.length>150)throw Error()
+    return {word:w.word,clue:w.clue,example:w.example}
+  })
+  if(new Set(s.snakeWords.map(w=>w.word.toLowerCase())).size!==8)throw Error()
+}else if(a!=="next"){
+  s.snakeWords=TypeBook.files.json("examples.json")[["fruit","animal","school"].indexOf(a)]
+}
+s.index=a==="next"?(s.index+1)%s.snakeWords.length:0
+const w=s.snakeWords[s.index]
+s.word=w.word
+s.clue=w.clue
+s.example=w.example
+TypeBook.storage.save(s)
+</script></body></html>
