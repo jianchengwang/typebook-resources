@@ -13,8 +13,6 @@ import MainLayout from '@/layouts/MainLayout.vue'
 import StorybookWorkspace from '../components/StorybookWorkspace.vue'
 import { useI18n } from '@/i18n'
 
-import { provideBookStore } from '../composables/useBookStore'
-provideBookStore()
 defineProps<{ bookId: string; slug?:string }>()
 const { t } = useI18n()
 const canGenerateImages = ref(imageModelReady())

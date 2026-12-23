@@ -1,26 +1,10 @@
 import {ref,computed} from 'vue'
 import {ElMessage} from 'element-plus'
 import {useI18n} from '@/i18n'
-import {useRouter} from 'vue-router'
-import type {AppEntry} from '@/utils/appLibrary'
 import type {usePageStorage} from '@/composables/usePageStorage'
-export function bindControls(doc:Document,app?:AppEntry){
-  // Upgrade the controls of already imported editions without rewriting their files.
-  const {t}=useI18n()
-  const edition=app?.featured
-  if(edition?.slug==='storybooks' && edition.revision<5){
-    for(const button of doc.querySelectorAll('button[data-tb="publish-book"]')){
-      button.textContent=t('Illustrate & export video')
-      const intro=button.closest('.row')?.previousElementSibling?.previousElementSibling
-      if(intro?.matches('p') && /layout copy|排版副本|レイアウトのコピー/.test(intro.textContent || ''))intro.textContent=t('New illustrations are saved to the current storyboard.')
-    }
-    doc.querySelector('button[data-tb="books"]')?.remove()
-  }
-}
 export function useOutput(storage:ReturnType<typeof usePageStorage>){
 const {state,photos,edit,accepts,applyResult,failure:storageFailure}=storage
 const {t}=useI18n()
-const router=useRouter()
 const output=ref<{draft:import('./utils/storybook').Storybook;fields:string[];save:(i:number,image:string,signal:AbortSignal)=>Promise<boolean>}>()
 const openingOutput=ref(false)
 const publishing=computed(()=>openingOutput.value || !!output.value)
@@ -48,8 +32,7 @@ async function publish(key:string,signal:AbortSignal) {
   finally { openingOutput.value=false }
 }
 
-function run(id:string,app:AppEntry,key:string|undefined,signal:AbortSignal){
-  if(id==='books')return router.push({name:'storybooks',params:{slug:app.slug}})
+function run(id:string,key:string|undefined,signal:AbortSignal){
   if(id==='publish-book' && key)return publish(key,signal)
 }
 return {output,publishing,run}

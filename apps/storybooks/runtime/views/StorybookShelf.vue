@@ -1,8 +1,7 @@
 <template>
   <MainLayout>
     <section class="book-shelf page-frame" aria-labelledby="shelf-title">
-      <RouterLink v-if="route.params.slug" class="apps-back" :to="'/apps/'+route.params.slug">‹ {{ t('Back to app') }}</RouterLink>
-      <RouterLink v-else class="apps-back" to="/companion">‹ {{ t('Back to chat') }}</RouterLink>
+      <RouterLink class="apps-back" to="/companion">‹ {{ t('Back to chat') }}</RouterLink>
       <header class="catalog-header">
         <h1 id="shelf-title" class="catalog-title">{{ t('Storybooks') }}</h1>
         <button type="button" class="btn-primary" :disabled="loading || creating" @click="create">{{ t('New storybook') }}</button>
@@ -15,7 +14,7 @@
       </div>
       <ul v-else-if="books.length" class="shelf-grid" role="list">
         <li v-for="(book, index) in books" :key="book.id">
-          <RouterLink class="shelf-link" :to="{ name: bookRoute, params: { bookId: book.id } }" :aria-labelledby="`book-title-${index}`">
+          <RouterLink class="shelf-link" :to="{ name: 'companion-book', params: { bookId: book.id } }" :aria-labelledby="`book-title-${index}`">
             <article>
               <div class="binding">
               <img v-if="book.cover" class="book-cover" :src="book.cover" alt="" loading="lazy" decoding="async" />
@@ -39,16 +38,13 @@
 <script setup lang="ts">
 import "../theme.css"
 import { onMounted, ref, shallowRef } from 'vue'
-import { useRoute, useRouter } from 'vue-router'
+import {createStorybookDraft,listStorybookShelf} from '../utils/storybookStorage'
+import { useRouter } from 'vue-router'
 import MainLayout from '@/layouts/MainLayout.vue'
 import LighthouseArt from '../components/LighthouseArt.vue'
 import {samplePage} from '../utils/sampleArt'
 import TypeCover from '@/components/TypeCover.vue'
 import { useI18n } from '@/i18n'
-import { provideBookStore } from '../composables/useBookStore'
-const route=useRoute()
-const bookRoute=route.params.slug?'storybook-book':'companion-book'
-const {createStorybookDraft,listStorybookShelf}=provideBookStore()
 const { t } = useI18n(), router = useRouter()
 const books = shallowRef<Awaited<ReturnType<typeof listStorybookShelf>>>([])
 const loading = ref(true), loadFailed = ref(false), creating = ref(false), error = ref('')
@@ -63,7 +59,7 @@ async function create() {
   creating.value = true; error.value = ''
   try {
     const id = await createStorybookDraft()
-    await router.push({ name: bookRoute, params: { bookId: id } })
+    await router.push({ name: 'companion-book', params: { bookId: id } })
   } catch { error.value = 'Could not save the storybook. Check browser storage and try again.' }
   finally { creating.value = false }
 }

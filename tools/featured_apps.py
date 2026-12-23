@@ -13,7 +13,7 @@ LOCALES = ('en', 'zh-CN', 'ja')
 SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
 LABEL = re.compile(r'⟦([^⟦⟧\n]+)⟧')
 FIELD = re.compile(r'[A-Za-z][\w-]{0,95}', re.ASCII)
-ACTIONS = {'update', 'speak', 'type', 'ask', 'image', 'save', 'works', 'keep', 'publish-book', 'books',
+ACTIONS = {'update', 'speak', 'type', 'ask', 'image', 'save', 'works', 'keep', 'publish-book',
            'checkpoint', 'restore', 'reset'}
 TAGS = set('''html head meta body title style main header section article aside footer nav div
     h1 h2 h3 h4 span b strong i small output p em sub sup br mark time blockquote dl dd dt

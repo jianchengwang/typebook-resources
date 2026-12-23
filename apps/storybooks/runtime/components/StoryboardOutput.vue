@@ -8,7 +8,6 @@
       </select>
       <button v-if="running" class="btn-ghost" @click="stop">{{ t('Cancel') }}</button>
       <button v-else-if="missing.length" class="btn-primary" :disabled="!model || stale" @click="fill">{{ t('Illustrate missing pages ({count})',{count:missing.length}) }}</button>
-      <router-link v-if="legacy" :to="{name:'storybooks',params:{slug:app.slug}}">{{ t('Earlier layouts') }}</router-link>
     </div>
     <details v-if="missing.length && model">
       <summary>{{ t('Review prompts for {model} · One paid request per missing page may apply.',{model}) }}</summary>
@@ -32,23 +31,19 @@ import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useI18n } from '@/i18n'
 import { imageModelReady, resolveImageProvider } from '@/platform/appModels'
 import { generateImages } from '@/platform/appModels'
-import type { AppEntry } from '@/utils/appLibrary'
 import { storyIllustrationPrompt, type Storybook } from '@/official/storybooks/utils/storybook'
 import { readStoryArt } from '@/official/storybooks/utils/storyArt'
 import StorybookSubtitlePreview from '@/official/storybooks/components/StorybookSubtitlePreview.vue'
 
-const props=defineProps<{app:AppEntry; draft:Storybook; fields:string[]; stale:boolean; save:(i:number,image:string,signal:AbortSignal)=>Promise<boolean>}>()
+const props=defineProps<{draft:Storybook; fields:string[]; stale:boolean; save:(i:number,image:string,signal:AbortSignal)=>Promise<boolean>}>()
 const emit=defineEmits<{close:[]}>()
 const {t}=useI18n()
 const book=ref<Storybook>({...props.draft,orientation:'landscape',subtitleMode:'english'})
-const index=ref(0), working=ref(-1), failed=ref<number[]>([]), legacy=ref(false)
+const index=ref(0), working=ref(-1), failed=ref<number[]>([])
 const running=computed(()=>working.value>=0)
 const missing=computed(()=>book.value.pages.flatMap((p,i)=>!p.image && props.fields[i] ? [i] : []))
 const provider=resolveImageProvider()
 const model=imageModelReady() && provider?.model
-void import('@/official/storybooks/utils/storybookStorage').then(async ({bookStore})=>{
-  legacy.value=!!(await bookStore(props.app.id).listStorybookShelf()).length
-}).catch(()=>{ /* Older local records are optional. */ })
 let controller:AbortController|undefined
 function stop(){ controller?.abort() }
 onBeforeUnmount(stop)

@@ -45,7 +45,7 @@
 <script setup lang="ts">
 import "../theme.css"
 import { onMounted, ref } from 'vue'
-import { onBeforeRouteLeave, onBeforeRouteUpdate, useRoute, useRouter } from 'vue-router'
+import { onBeforeRouteLeave, onBeforeRouteUpdate, useRouter } from 'vue-router'
 import { ElMessageBox } from 'element-plus'
 import { useI18n } from '@/i18n'
 import { useBookStore } from '../composables/useBookStore'
@@ -57,7 +57,7 @@ const props = defineProps<{ active: boolean; imageGenerationAvailable: boolean; 
 const emit = defineEmits<{ close: []; fullscreenChange: [fullscreen: boolean] }>()
 const { t } = useI18n()
 const router = useRouter()
-const shelf=useRoute().params.slug?'storybooks':'companion-books'
+const shelf='companion-books'
 const { records, storybookKey, deleteStorybook, listStorybooks, saveStorybook }=useBookStore()
 const ownerId = records.ownerId()
 const books = ref<StorybookSummary[]>([])
