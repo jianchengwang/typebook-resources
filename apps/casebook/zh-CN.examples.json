@@ -1,0 +1,56 @@
+[
+  {
+    "title": "The Quiet Bell",
+    "scene": "A birthday parcel disappeared. Someone remembers an impossible sound.",
+    "witnesses": [
+      {
+        "name": "Kit",
+        "line": "I heard the doorbell twice while I was in the kitchen at noon."
+      },
+      {
+        "name": "Zoe",
+        "line": "I saw a parcel by the door just before lunch."
+      },
+      {
+        "name": "Sam",
+        "line": "I knocked three times, but no one answered."
+      }
+    ],
+    "clues": [
+      "A photo taken at 11:55 shows a small box on the doorstep.",
+      "The family ate lunch at one in the afternoon.",
+      "The doorbell had no battery all morning. It first worked at 2 pm."
+    ],
+    "answer": 1,
+    "evidence": 3,
+    "hint": "敲门和按门铃是同一种声音吗？",
+    "why": "at noon 是中午十二点，门铃两点才恢复。Kit 听不到铃响。Sam 用的是 knocked，也就是敲门。"
+  },
+  {
+    "title": "The Missing Map",
+    "scene": "A map vanished during a museum tour. Check how each visitor got upstairs.",
+    "witnesses": [
+      {
+        "name": "Rue",
+        "line": "I walked up the east stairs and took a photo at the top."
+      },
+      {
+        "name": "Leo",
+        "line": "I stayed downstairs until the tour ended."
+      },
+      {
+        "name": "Mo",
+        "line": "I took the lift upstairs halfway through the tour."
+      }
+    ],
+    "clues": [
+      "The lift was out of order for the entire tour.",
+      "The east stairs were open to visitors.",
+      "A camera shows Leo near the entrance at the end."
+    ],
+    "answer": 3,
+    "evidence": 1,
+    "hint": "哪条记录覆盖了参观的整段时间？",
+    "why": "for the entire tour 表示整个参观期间。电梯一直 out of order（故障），中途也不可能乘坐。"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "title": "The Quiet Bell",
+    "scene": "A birthday parcel disappeared. Someone remembers an impossible sound.",
+    "witnesses": [
+      {
+        "name": "Kit",
+        "line": "I heard the doorbell twice while I was in the kitchen at noon."
+      },
+      {
+        "name": "Zoe",
+        "line": "I saw a parcel by the door just before lunch."
+      },
+      {
+        "name": "Sam",
+        "line": "I knocked three times, but no one answered."
+      }
+    ],
+    "clues": [
+      "A photo taken at 11:55 shows a small box on the doorstep.",
+      "The family ate lunch at one in the afternoon.",
+      "The doorbell had no battery all morning. It first worked at 2 pm."
+    ],
+    "answer": 1,
+    "evidence": 3,
+    "hint": "ドアをたたく音とベルの音を区別しよう。",
+    "why": "at noon は正午。ベルは午後2時まで鳴りません。Sam の knocked はノックしたという意味です。"
+  },
+  {
+    "title": "The Missing Map",
+    "scene": "A map vanished during a museum tour. Check how each visitor got upstairs.",
+    "witnesses": [
+      {
+        "name": "Rue",
+        "line": "I walked up the east stairs and took a photo at the top."
+      },
+      {
+        "name": "Leo",
+        "line": "I stayed downstairs until the tour ended."
+      },
+      {
+        "name": "Mo",
+        "line": "I took the lift upstairs halfway through the tour."
+      }
+    ],
+    "clues": [
+      "The lift was out of order for the entire tour.",
+      "The east stairs were open to visitors.",
+      "A camera shows Leo near the entrance at the end."
+    ],
+    "answer": 3,
+    "evidence": 1,
+    "hint": "ツアーの全時間を表す語句を探そう。",
+    "why": "for the entire tour はツアーの間ずっと。out of order は故障中で、途中でも乗れません。"
+  }
+]

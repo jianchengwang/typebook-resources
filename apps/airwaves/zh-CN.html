@@ -43,15 +43,18 @@ h2{font-size:clamp(24px,3.3vw,36px);letter-spacing:-1px;line-height:1.15;margin:
 .score p{font-weight:600;font-size:18px}
 footer{font-size:14px;margin-top:13px;color:#595174}
 @media(max-width:560px){h1{font-size:19px}.brand{width:32px}.tuner{border-radius:19px}.play{padding:9px 14px;min-height:48px;font-size:15px}.wave{height:50px}.listen{gap:14px;margin-top:18px}.pool button{font-size:15px;padding:10px 12px}.station,.frequency{font-size:11px}.score strong{font-size:20px;padding:10px}.score p{font-size:15px}.machine .bar{gap:10px}.track{font-size:18px}.fields label:first-child{flex-basis:100%}}
+.workspace-cover{float:right;display:block;width:clamp(88px,14vw,140px);height:auto;margin:0 0 10px 20px;border-radius:9px}
+@media(max-width:720px){.workspace-cover{display:none}}
 </style>
 </head>
 <body>
-<main data-tb="app" data-state='{"listening":true,"last":false,"hint":"太阳快升起时，集市就热闹起来了。","note":"comes to life 表示变得热闹、有活力。","pack":{"title":"Morning on the pier","lines":[{"chunks":["A little before sunrise,","the market","comes to life."],"hint":"太阳快升起时，集市就热闹起来了。","note":"comes to life 表示变得热闹、有活力。"},{"chunks":["By seven,","the air","smells of","coffee and bread."],"hint":"到了七点，空气里满是咖啡和面包的香味。","note":"smells of 连读时，of 往往很轻，注意听两个词的衔接。"},{"chunks":["If you listen closely,","you can hear","the first boat","coming in."],"hint":"仔细听，能听到第一艘船靠岸。","note":"hear … coming in 表示听到某物正在靠近。"}]},"title":"Morning on the pier","sample":0,"queue":[0,1,2],"at":0,"n":1,"total":3,"level":"A2","actual":"A2","amount":"3","mode":"play","line":"A little before sunrise, the market comes to life.","parts":["comes to life.","A little before sunrise,","the market"],"can0":true,"can1":true,"can2":true,"help":false,"script":false,"selected":[],"marked":[],"perfect":0,"clean":true,"count":0,"size":3,"round":0,"blank":true}'>
+<main data-tb="app" data-state-file="data.json">
 <header>
 <h1><span class="brand"><svg width="22" height="22" viewBox="0 0 24 24" stroke="#fff" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></svg></span>英语随听台</h1>
 <div class="row"><button class="plain" data-tb="works">节目单</button><button class="action" data-tb="update" data-action="new">＋ 定制节目</button></div>
 </header>
 <section class="program" data-show="make">
+<img class="workspace-cover" data-asset="cover.png" alt="">
 <div class="fields">
 <label>话题或一段原文<input data-bind="topic" maxlength="900" placeholder="早高峰的地铁广播"></label>
 <label>英语难度<select data-bind="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></label>
@@ -183,108 +186,7 @@ footer{font-size:14px;margin-top:13px;color:#595174}
 </main>
 <script type="text/typebook">
 const s=TypeBook.storage.load(),a=TypeBook.action
-const samples=[
-  {
-    "title": "Morning on the pier",
-    "lines": [
-      {
-        "chunks": [
-          "A little before sunrise,",
-          "the market",
-          "comes to life."
-        ],
-        "hint": "太阳快升起时，集市就热闹起来了。",
-        "note": "comes to life 表示变得热闹、有活力。"
-      },
-      {
-        "chunks": [
-          "By seven,",
-          "the air",
-          "smells of",
-          "coffee and bread."
-        ],
-        "hint": "到了七点，空气里满是咖啡和面包的香味。",
-        "note": "smells of 连读时，of 往往很轻，注意听两个词的衔接。"
-      },
-      {
-        "chunks": [
-          "If you listen closely,",
-          "you can hear",
-          "the first boat",
-          "coming in."
-        ],
-        "hint": "仔细听，能听到第一艘船靠岸。",
-        "note": "hear … coming in 表示听到某物正在靠近。"
-      }
-    ]
-  },
-  {
-    "title": "Lost and found",
-    "lines": [
-      {
-        "chunks": [
-          "Has anyone",
-          "seen a blue scarf",
-          "near the door?"
-        ],
-        "hint": "有人在门口见过一条蓝色围巾吗？",
-        "note": "寻找失物时，可以用 Has anyone seen…? 开头。"
-      },
-      {
-        "chunks": [
-          "I left it",
-          "on a chair",
-          "about an hour ago."
-        ],
-        "hint": "大约一小时前，我把它落在了椅子上。",
-        "note": "hour 的 h 不发音，所以用 an hour。"
-      },
-      {
-        "chunks": [
-          "If you find it,",
-          "please bring it",
-          "to the front desk."
-        ],
-        "hint": "找到的话，请把它交到前台。",
-        "note": "bring it 常连成一串，注意听 it 的起音。"
-      }
-    ]
-  },
-  {
-    "title": "An extra stop",
-    "lines": [
-      {
-        "chunks": [
-          "This evening,",
-          "our bus",
-          "will make",
-          "one extra stop."
-        ],
-        "hint": "今天傍晚，公交车会多停一站。",
-        "note": "make a stop 指中途停靠。"
-      },
-      {
-        "chunks": [
-          "We will pick up",
-          "the visiting team",
-          "outside the stadium."
-        ],
-        "hint": "我们会在体育场外接上客队。",
-        "note": "pick up 在这里指接人。"
-      },
-      {
-        "chunks": [
-          "Even with the detour,",
-          "we should arrive",
-          "just in time",
-          "for dinner."
-        ],
-        "hint": "即使绕路，我们应该也刚好赶得上晚饭。",
-        "note": "just in time 意思是刚好赶上，差一点就迟了。"
-      }
-    ]
-  }
-]
+const samples=[TypeBook.files.json("data.json").pack, ...TypeBook.files.json("examples.json")]
 function text(v,max){
   if(typeof v!=="string" || !v.trim() || v.length>max) throw Error()
   return v.trim().replace(/\s+/g," ")
@@ -328,7 +230,7 @@ if(a==="new") s.make=!s.make
 else if(a==="generate") tune(read(TypeBook.result),s.level)
 else if(a==="another"){
   s.sample=(s.sample+1)%samples.length
-  tune(samples[s.sample],["A2","A2","B1"][s.sample])
+  tune(samples[s.sample],["A2","A2","B1"][s.sample] || s.level)
 }else if(a==="again") tune(s.pack,s.actual)
 else if(a==="review" && s.marked.length) tune(s.pack,s.actual,[...s.marked])
 else if(a==="next" && s.mode==="answer"){

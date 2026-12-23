@@ -47,15 +47,18 @@ h3 i{font:700 12px ui-monospace,monospace;color:#aa4a2b;border:1px solid #bc715b
 .stamp{font:bold 14px ui-monospace,monospace;letter-spacing:.12em;color:#257460;border:3px double;border-radius:5px;padding:6px 11px;transform:rotate(-6deg)}
 footer{border-top:1px solid #ffffff24;margin-top:20px;padding-top:13px;color:#d2ddd6;font-size:13px}
 @media(max-width:720px){.files{grid-template-columns:1fr}.motif{display:none}.brief p{font-size:16px}.option{min-height:0;padding:10px}.line{font-size:15px}.initial,.number{width:27px;height:27px}.option button:first-child{gap:8px}.tag{font-size:11px}.tray{gap:10px}.tray>.row{width:100%}.tray .gold{flex:1}header button{padding-inline:9px}h1{font-size:19px}.brand{height:30px;width:30px}}
+.workspace-cover{float:right;display:block;width:clamp(88px,14vw,140px);height:auto;margin:0 0 10px 20px;border-radius:9px}
+@media(max-width:720px){.workspace-cover{display:none}}
 </style>
 </head>
 <body>
-<main data-tb="app" data-state='{"file":{"title":"The Last Train","scene":"A suitcase was left on platform six. One account cannot be true.","witnesses":[{"name":"Nora","line":"I bought a ticket at six and waited inside."},{"name":"Eli","line":"I crossed the footbridge at a quarter past six."},{"name":"Bea","line":"I saw the suitcase before the train arrived."}],"clues":["The train arrived at 6:30. The suitcase was already there.","The footbridge was shut from 6:05 to 6:25. Nobody crossed it.","The ticket office closed at 6:10."],"answer":2,"evidence":2,"hint":"15分を英語でどう言うでしょう？時間帯に注目。","why":"a quarter past six は6時15分。閉鎖中なので、Eli は渡れません。"},"title":"The Last Train","scene":"A suitcase was left on platform six. One account cannot be true.","serial":1,"sample":0,"choice":0,"clue":0,"tries":0,"wins":0,"open":true,"solved":false,"tip":false,"stage":"play","level":"A2","line":"A suitcase was left on platform six. One account cannot be true.","levelPlayed":"A2","voice1":"I bought a ticket at six and waited inside.","voice2":"I crossed the footbridge at a quarter past six.","voice3":"I saw the suitcase before the train arrived.","fact1":"The train arrived at 6:30. The suitcase was already there.","fact2":"The footbridge was shut from 6:05 to 6:25. Nobody crossed it.","fact3":"The ticket office closed at 6:10."}'>
+<main data-tb="app" data-state-file="data.json">
 <header>
 <h1><span class="brand"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 15l6 6M7 10q0-3 3-3" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/></svg></span>英語探偵手帳</h1>
 <div class="row"><button class="plain" data-tb="works">事件簿</button><button class="gold" data-tb="update" data-action="create">＋ 事件を作る</button></div>
 </header>
 <section class="new" data-show="create">
+<img class="workspace-cover" data-asset="cover.png" alt="">
 <p>場所や練習したい表現を選びましょう。今の事件は先に保存できます。</p>
 <div class="fields"><label>舞台や表現<input maxlength="400" data-bind="topic" placeholder="キャンプ場で before と after"></label>
 <label>英語レベル<select data-bind="level"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select></label>
@@ -116,89 +119,7 @@ footer{border-top:1px solid #ffffff24;margin-top:20px;padding-top:13px;color:#d2
 </main>
 <script type="text/typebook">
 const s=TypeBook.storage.load(), a=TypeBook.action
-const samples=[
-  {
-    "title": "The Last Train",
-    "scene": "A suitcase was left on platform six. One account cannot be true.",
-    "witnesses": [
-      {
-        "name": "Nora",
-        "line": "I bought a ticket at six and waited inside."
-      },
-      {
-        "name": "Eli",
-        "line": "I crossed the footbridge at a quarter past six."
-      },
-      {
-        "name": "Bea",
-        "line": "I saw the suitcase before the train arrived."
-      }
-    ],
-    "clues": [
-      "The train arrived at 6:30. The suitcase was already there.",
-      "The footbridge was shut from 6:05 to 6:25. Nobody crossed it.",
-      "The ticket office closed at 6:10."
-    ],
-    "answer": 2,
-    "evidence": 2,
-    "hint": "15分を英語でどう言うでしょう？時間帯に注目。",
-    "why": "a quarter past six は6時15分。閉鎖中なので、Eli は渡れません。"
-  },
-  {
-    "title": "The Quiet Bell",
-    "scene": "A birthday parcel disappeared. Someone remembers an impossible sound.",
-    "witnesses": [
-      {
-        "name": "Kit",
-        "line": "I heard the doorbell twice while I was in the kitchen at noon."
-      },
-      {
-        "name": "Zoe",
-        "line": "I saw a parcel by the door just before lunch."
-      },
-      {
-        "name": "Sam",
-        "line": "I knocked three times, but no one answered."
-      }
-    ],
-    "clues": [
-      "A photo taken at 11:55 shows a small box on the doorstep.",
-      "The family ate lunch at one in the afternoon.",
-      "The doorbell had no battery all morning. It first worked at 2 pm."
-    ],
-    "answer": 1,
-    "evidence": 3,
-    "hint": "ドアをたたく音とベルの音を区別しよう。",
-    "why": "at noon は正午。ベルは午後2時まで鳴りません。Sam の knocked はノックしたという意味です。"
-  },
-  {
-    "title": "The Missing Map",
-    "scene": "A map vanished during a museum tour. Check how each visitor got upstairs.",
-    "witnesses": [
-      {
-        "name": "Rue",
-        "line": "I walked up the east stairs and took a photo at the top."
-      },
-      {
-        "name": "Leo",
-        "line": "I stayed downstairs until the tour ended."
-      },
-      {
-        "name": "Mo",
-        "line": "I took the lift upstairs halfway through the tour."
-      }
-    ],
-    "clues": [
-      "The lift was out of order for the entire tour.",
-      "The east stairs were open to visitors.",
-      "A camera shows Leo near the entrance at the end."
-    ],
-    "answer": 3,
-    "evidence": 1,
-    "hint": "ツアーの全時間を表す語句を探そう。",
-    "why": "for the entire tour はツアーの間ずっと。out of order は故障中で、途中でも乗れません。"
-  }
-]
+const samples=[TypeBook.files.json("data.json").file, ...TypeBook.files.json("examples.json")]
 function text(v,n=160){
   if(typeof v!=="string" || !v.trim() || v.length>n) throw Error()
   return v.trim()
@@ -231,7 +152,7 @@ if(a==="create") s.create=!s.create
 else if(a==="generate") start(TypeBook.result,s.level)
 else if(a==="another"){
   s.sample=(s.sample+1)%samples.length
-  start(samples[s.sample],["A2","A2","B1"][s.sample])
+  start(samples[s.sample],["A2","A2","B1"][s.sample] || s.level)
 }else if(s.open){
   if(a==="tip") s.tip=!s.tip
   else if(a==="check"){

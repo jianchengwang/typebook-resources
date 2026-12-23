@@ -1,0 +1,86 @@
+{
+  "trip": {
+    "title": "The last ferry",
+    "role": "Ticket agent",
+    "goal": "今晚带自行车去岛上，确认好发船时间。",
+    "turns": [
+      {
+        "line": "Hi! Are you going to the island or coming back?",
+        "task": "买一张去岛上的单程票。",
+        "options": [
+          "A return from the island, please.",
+          "One way to the island, please.",
+          "How long did it take?"
+        ],
+        "correct": 2,
+        "feedback": [
+          "from 表示从岛上出发，方向相反。",
+          "one way 是单程，to 接目的地。",
+          "did 询问过去的事。先说目的地。"
+        ]
+      },
+      {
+        "line": "The fast boat is full, but the slow ferry has room.",
+        "task": "慢船也行，先问能否带自行车。",
+        "options": [
+          "Can I rent a bike there?",
+          "I can ride very fast.",
+          "That works. Can I bring my bike?"
+        ],
+        "correct": 3,
+        "feedback": [
+          "rent 是租，你要带自己的车。",
+          "要问能否带车，骑得快慢无关。",
+          "That works 表示可以接受。bring 表示随身带上。"
+        ]
+      },
+      {
+        "line": "Of course. Boarding starts at six. Here is your ticket.",
+        "task": "六点开始登船。问清楚几点开船。",
+        "options": [
+          "Thanks! What time does it leave?",
+          "Great! When can I get on?",
+          "Thanks! How much is a return?"
+        ],
+        "correct": 1,
+        "feedback": [
+          "六点半开船。boarding 是登船，leave 才是出发。",
+          "get on 是上船，这个时间已经知道了。",
+          "How much 问的是价格。"
+        ]
+      }
+    ]
+  },
+  "title": "The last ferry",
+  "goal": "今晚带自行车去岛上，确认好发船时间。",
+  "line": "Hi! Are you going to the island or coming back?",
+  "task": "买一张去岛上的单程票。",
+  "current": {
+    "line": "Hi! Are you going to the island or coming back?",
+    "task": "买一张去岛上的单程票。",
+    "options": [
+      "A return from the island, please.",
+      "One way to the island, please.",
+      "How long did it take?"
+    ],
+    "correct": 2,
+    "feedback": [
+      "from 表示从岛上出发，方向相反。",
+      "one way 是单程，to 接目的地。",
+      "did 询问过去的事。先说目的地。"
+    ]
+  },
+  "round": 1,
+  "stampCount": 0,
+  "sample": 0,
+  "level": "A2",
+  "actual": "A2",
+  "mode": "pick",
+  "step3": false,
+  "done": false,
+  "own": "",
+  "replies": [],
+  "stamps": [],
+  "misses": 0,
+  "show": false
+}

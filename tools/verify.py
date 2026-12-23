@@ -5,6 +5,7 @@ import json
 import pathlib
 import sys
 import featured_apps
+import workspace_packages
 from manifest_io import load_manifest
 from rebuild_skills import build_catalog
 from rebuild_metadata import localized_dictionaries
@@ -183,7 +184,11 @@ def main():
     require(len(skills) == catalogs['summary']['skills'] == manifest['counts']['skills'], 'Skill count mismatch')
     apps = featured_apps.build(ROOT)
     require(apps == catalogs.get('apps') and len(apps) == catalogs['summary']['apps'], 'App catalog mismatch')
+    projects = workspace_packages.build(ROOT, apps)
+    require(projects == catalogs.get('workspaces') and len(projects) == catalogs['summary']['workspaces'],
+            'Workspace catalog mismatch')
     app_sources = list(featured_apps.source_refs(apps))
+    app_sources.extend(ref for project in projects for ref in project['packages'].values())
     for ref in app_sources:
         verify_body(ref)
     require(manifest["counts"] == catalogs["summary"], "Manifest summary counts differ")
@@ -210,6 +215,8 @@ def main():
     require(profile['skills'] == [row['id'] for row in skills], 'Default profile skill mismatch')
     require(profile['apps'] == [app['slug'] for app in apps] and featured_apps.CATALOG in default_paths
             and all(ref['path'] in default_paths for ref in app_sources), 'Default profile app mismatch')
+    require(profile['workspaces'] == [p['id'] for p in projects] and workspace_packages.CATALOG in default_paths,
+            'Default workspace selection mismatch')
     installed_packages = {path for path in default_paths if path.startswith('skills/')}
     expected_packages = {row[key]['path'] for row in skills for key in ('body', 'guide')}
     require('catalogs/skills.json' in default_paths and installed_packages == expected_packages,
@@ -231,7 +238,7 @@ def main():
         "dictionaries": len(catalogs["dictionaries"]), "dictionary_entries": dictionary_entries,
         "articles": len(catalogs["articles"]), "collections": len(catalogs["collections"]),
         "skills": len(skills), "skill_activities": sum(row["count"] for row in skills),
-        "featured_apps": len(apps), "app_sources_verified": len(app_sources),
+        "featured_apps": len(apps), "workspaces": len(projects), "app_sources_verified": len(app_sources),
         "offline_skill_examples": sum(row["count"] for row in skills) * 3,
         "models": len(catalogs["live2d"]),
         "model_dependencies_verified": dependencies, "default_profile_bytes": profile["payload_bytes"]

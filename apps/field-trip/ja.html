@@ -49,15 +49,18 @@ button:hover{background:#f6eadc}
 .end>.bar{margin-top:20px}
 footer{margin-top:17px;font-size:14px;color:#535f6c}footer button{font-size:13px}
 @media(max-width:700px){.ticket{grid-template-columns:1fr}.stub{padding:16px 0;flex-direction:row;align-items:center;overflow:hidden;min-height:130px}.stub>div{padding:0 16px;width:72%;z-index:1}.stub h2{margin:10px 0 6px;font-size:26px;letter-spacing:-1px}.stub p{font-size:13px}.landscape{width:37%;position:absolute;right:-6%;bottom:0}.pass{border:0;border-top:2px dashed #dbbe93}.pass:before,.pass:after{display:none}.dialogue{padding:13px 16px;margin:12px 0}.option{font-size:15px;padding:10px;gap:10px}.task{font-size:14px}.code{font-size:10px}.primary{padding-inline:13px}h1{font-size:18px}h1 svg{width:29px}.recap{font-size:14px}}
+.workspace-cover{float:right;display:block;width:clamp(88px,14vw,140px);height:auto;margin:0 0 10px 20px;border-radius:9px}
+@media(max-width:720px){.workspace-cover{display:none}}
 </style>
 </head>
 <body>
-<main data-tb="app" data-state='{"trip":{"title":"The last ferry","role":"Ticket agent","goal":"今夜、自転車と一緒に島へ。出航時間も確認しましょう。","turns":[{"line":"Hi! Are you going to the island or coming back?","task":"島行きの片道切符を買おう。","options":["A return from the island, please.","One way to the island, please.","How long did it take?"],"correct":2,"feedback":["from は島からの出発です。","one way は片道、to は行き先です。","did は過去の質問。まず行き先を伝えましょう。"]},{"line":"The fast boat is full, but the slow ferry has room.","task":"遅い便でも大丈夫。自転車を載せられるか確認。","options":["Can I rent a bike there?","I can ride very fast.","That works. Can I bring my bike?"],"correct":3,"feedback":["rent は借りること。自分の自転車を持ち込みます。","速さよりも持ち込みの確認を。","That works は提案を受け入れる表現。bring で持ち込みを伝えます。"]},{"line":"Of course. Boarding starts at six. Here is your ticket.","task":"6時は乗船開始。出航時刻を尋ねよう。","options":["Thanks! What time does it leave?","Great! When can I get on?","Thanks! How much is a return?"],"correct":1,"feedback":["6時半に出航します。boarding は乗船、leave は出発。","get on は乗船。時刻はすでに分かっています。","How much は料金の質問です。"]}]},"title":"The last ferry","goal":"今夜、自転車と一緒に島へ。出航時間も確認しましょう。","line":"Hi! Are you going to the island or coming back?","task":"島行きの片道切符を買おう。","current":{"line":"Hi! Are you going to the island or coming back?","task":"島行きの片道切符を買おう。","options":["A return from the island, please.","One way to the island, please.","How long did it take?"],"correct":2,"feedback":["from は島からの出発です。","one way は片道、to は行き先です。","did は過去の質問。まず行き先を伝えましょう。"]},"round":1,"stampCount":0,"sample":0,"level":"A2","actual":"A2","mode":"pick","step3":false,"done":false,"own":"","replies":[],"stamps":[],"misses":0,"show":false}'>
+<main data-tb="app" data-state-file="data.json">
 <header>
 <h1><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="13" fill="#dd4b29"/><path d="M7 20L33 8l-9 25-5-9-12-4Z" fill="#fff5dc"/><path d="M19 24 33 8 16 22l-1 8Z" fill="#ffac68"/></svg>旅する英会話</h1>
 <div class="row"><button class="plain" data-tb="works">旅の記録</button><button class="primary" data-tb="update" data-action="make">＋ 場面を作る</button></div>
 </header>
 <section class="make" data-show="show">
+<img class="workspace-cover" data-asset="cover.png" alt="">
 <p>身近な場面で3往復の会話を練習。途中で小さなハプニングが起きます。</p>
 <div class="fields">
 <label>場面と目標<input maxlength="450" data-bind="topic" placeholder="休日の朝、友達を朝食に誘う"></label>
@@ -126,112 +129,7 @@ footer{margin-top:17px;font-size:14px;color:#535f6c}footer button{font-size:13px
 </main>
 <script type="text/typebook">
 const s=TypeBook.storage.load(), a=TypeBook.action
-const samples=[
-  {
-    "title": "The last ferry",
-    "role": "Ticket agent",
-    "goal": "今夜、自転車と一緒に島へ。出航時間も確認しましょう。",
-    "turns": [
-      {
-        "line": "Hi! Are you going to the island or coming back?",
-        "task": "島行きの片道切符を買おう。",
-        "options": [
-          "A return from the island, please.",
-          "One way to the island, please.",
-          "How long did it take?"
-        ],
-        "correct": 2,
-        "feedback": [
-          "from は島からの出発です。",
-          "one way は片道、to は行き先です。",
-          "did は過去の質問。まず行き先を伝えましょう。"
-        ]
-      },
-      {
-        "line": "The fast boat is full, but the slow ferry has room.",
-        "task": "遅い便でも大丈夫。自転車を載せられるか確認。",
-        "options": [
-          "Can I rent a bike there?",
-          "I can ride very fast.",
-          "That works. Can I bring my bike?"
-        ],
-        "correct": 3,
-        "feedback": [
-          "rent は借りること。自分の自転車を持ち込みます。",
-          "速さよりも持ち込みの確認を。",
-          "That works は提案を受け入れる表現。bring で持ち込みを伝えます。"
-        ]
-      },
-      {
-        "line": "Of course. Boarding starts at six. Here is your ticket.",
-        "task": "6時は乗船開始。出航時刻を尋ねよう。",
-        "options": [
-          "Thanks! What time does it leave?",
-          "Great! When can I get on?",
-          "Thanks! How much is a return?"
-        ],
-        "correct": 1,
-        "feedback": [
-          "6時半に出航します。boarding は乗船、leave は出発。",
-          "get on は乗船。時刻はすでに分かっています。",
-          "How much は料金の質問です。"
-        ]
-      }
-    ]
-  },
-  {
-    "title": "A window table",
-    "role": "Server",
-    "goal": "静かな二人席で、ナッツなしのデザートを注文しよう。",
-    "turns": [
-      {
-        "line": "Welcome! How many are in your party?",
-        "task": "静かな席を二人分お願いしましょう。",
-        "options": [
-          "Two. Could we sit somewhere quiet?",
-          "We have two hours.",
-          "Is the party tonight?"
-        ],
-        "correct": 1,
-        "feedback": [
-          "Could we で丁寧にお願いできます。",
-          "人数を伝えましょう。",
-          "ここで party は一緒に来た人たちです。"
-        ]
-      },
-      {
-        "line": "The window table will be free in ten minutes. Is that okay?",
-        "task": "待つことにしてデザートのメニューを頼もう。",
-        "options": [
-          "No, thanks. We are leaving.",
-          "We can wait. May we see the dessert menu?",
-          "Is the window open?"
-        ],
-        "correct": 2,
-        "feedback": [
-          "leaving は店を出るという意味。",
-          "May we see…? は丁寧で明確です。",
-          "メニューを頼みましょう。"
-        ]
-      },
-      {
-        "line": "The lemon cake has almonds. The apple pie has no nuts.",
-        "task": "ナッツなしの一品を注文しよう。",
-        "options": [
-          "A slice of lemon cake, please.",
-          "Could we have both?",
-          "We will share the apple pie, please."
-        ],
-        "correct": 3,
-        "feedback": [
-          "almonds はアーモンド。",
-          "both にはケーキも含まれます。",
-          "share で一皿を分けると伝えられます。"
-        ]
-      }
-    ]
-  }
-]
+const samples=[TypeBook.files.json("data.json").trip, ...TypeBook.files.json("examples.json")]
 function text(v,max=210){
   if(typeof v!=="string" || !v.trim() || v.length>max) throw Error()
   return v.trim()

@@ -1,0 +1,54 @@
+[
+  {
+    "title": "A window table",
+    "role": "Server",
+    "goal": "⟦Find a quiet table for two and order a nut-free dessert.|为两个人找个安静的位置，点一份不含坚果的甜品。|静かな二人席で、ナッツなしのデザートを注文しよう。⟧",
+    "turns": [
+      {
+        "line": "Welcome! How many are in your party?",
+        "task": "⟦You need two seats somewhere quiet.|你们有两人，想坐安静些的位子。|静かな席を二人分お願いしましょう。⟧",
+        "options": [
+          "Two. Could we sit somewhere quiet?",
+          "We have two hours.",
+          "Is the party tonight?"
+        ],
+        "correct": 1,
+        "feedback": [
+          "⟦Could we makes a gentle request.|Could we 是委婉的请求。|Could we で丁寧にお願いできます。⟧",
+          "⟦Give the number of people.|对方问的是人数。|人数を伝えましょう。⟧",
+          "⟦Party here means group.|这里的 party 指一行人。|ここで party は一緒に来た人たちです。⟧"
+        ]
+      },
+      {
+        "line": "The window table will be free in ten minutes. Is that okay?",
+        "task": "⟦Agree to wait and ask for the dessert menu.|愿意等，顺便要一份甜品菜单。|待つことにしてデザートのメニューを頼もう。⟧",
+        "options": [
+          "No, thanks. We are leaving.",
+          "We can wait. May we see the dessert menu?",
+          "Is the window open?"
+        ],
+        "correct": 2,
+        "feedback": [
+          "⟦Leaving means going away.|leaving 表示要离开。|leaving は店を出るという意味。⟧",
+          "⟦May we see…? is polite and clear.|May we see…? 礼貌又清楚。|May we see…? は丁寧で明確です。⟧",
+          "⟦Ask for a menu, not an open window.|你想要的是菜单。|メニューを頼みましょう。⟧"
+        ]
+      },
+      {
+        "line": "The lemon cake has almonds. The apple pie has no nuts.",
+        "task": "⟦Order a dessert with no nuts.|点一份不含坚果的甜品。|ナッツなしの一品を注文しよう。⟧",
+        "options": [
+          "A slice of lemon cake, please.",
+          "Could we have both?",
+          "We will share the apple pie, please."
+        ],
+        "correct": 3,
+        "feedback": [
+          "⟦Almonds are nuts.|almonds 指杏仁。|almonds はアーモンド。⟧",
+          "⟦Both includes the cake.|both 包括含坚果的蛋糕。|both にはケーキも含まれます。⟧",
+          "⟦Share tells the server one portion is enough.|share 说明两人分享一份。|share で一皿を分けると伝えられます。⟧"
+        ]
+      }
+    ]
+  }
+]

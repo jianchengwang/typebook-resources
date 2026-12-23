@@ -1,0 +1,86 @@
+{
+  "trip": {
+    "title": "The last ferry",
+    "role": "Ticket agent",
+    "goal": "今夜、自転車と一緒に島へ。出航時間も確認しましょう。",
+    "turns": [
+      {
+        "line": "Hi! Are you going to the island or coming back?",
+        "task": "島行きの片道切符を買おう。",
+        "options": [
+          "A return from the island, please.",
+          "One way to the island, please.",
+          "How long did it take?"
+        ],
+        "correct": 2,
+        "feedback": [
+          "from は島からの出発です。",
+          "one way は片道、to は行き先です。",
+          "did は過去の質問。まず行き先を伝えましょう。"
+        ]
+      },
+      {
+        "line": "The fast boat is full, but the slow ferry has room.",
+        "task": "遅い便でも大丈夫。自転車を載せられるか確認。",
+        "options": [
+          "Can I rent a bike there?",
+          "I can ride very fast.",
+          "That works. Can I bring my bike?"
+        ],
+        "correct": 3,
+        "feedback": [
+          "rent は借りること。自分の自転車を持ち込みます。",
+          "速さよりも持ち込みの確認を。",
+          "That works は提案を受け入れる表現。bring で持ち込みを伝えます。"
+        ]
+      },
+      {
+        "line": "Of course. Boarding starts at six. Here is your ticket.",
+        "task": "6時は乗船開始。出航時刻を尋ねよう。",
+        "options": [
+          "Thanks! What time does it leave?",
+          "Great! When can I get on?",
+          "Thanks! How much is a return?"
+        ],
+        "correct": 1,
+        "feedback": [
+          "6時半に出航します。boarding は乗船、leave は出発。",
+          "get on は乗船。時刻はすでに分かっています。",
+          "How much は料金の質問です。"
+        ]
+      }
+    ]
+  },
+  "title": "The last ferry",
+  "goal": "今夜、自転車と一緒に島へ。出航時間も確認しましょう。",
+  "line": "Hi! Are you going to the island or coming back?",
+  "task": "島行きの片道切符を買おう。",
+  "current": {
+    "line": "Hi! Are you going to the island or coming back?",
+    "task": "島行きの片道切符を買おう。",
+    "options": [
+      "A return from the island, please.",
+      "One way to the island, please.",
+      "How long did it take?"
+    ],
+    "correct": 2,
+    "feedback": [
+      "from は島からの出発です。",
+      "one way は片道、to は行き先です。",
+      "did は過去の質問。まず行き先を伝えましょう。"
+    ]
+  },
+  "round": 1,
+  "stampCount": 0,
+  "sample": 0,
+  "level": "A2",
+  "actual": "A2",
+  "mode": "pick",
+  "step3": false,
+  "done": false,
+  "own": "",
+  "replies": [],
+  "stamps": [],
+  "misses": 0,
+  "show": false
+}

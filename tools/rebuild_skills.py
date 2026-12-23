@@ -4,13 +4,14 @@ import argparse
 import json
 import re
 import featured_apps
+import workspace_packages
 from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
                                resource_files, safe_path, transaction_directory)
 from manifest_io import finish_manifest, load_manifest
 from skill_examples import GAME_SIZES, validate_examples
 
 CATALOG = 'catalogs/skills.json'
-SUPPORT = {'tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py', 'tests/test_game_studio.py',
+SUPPORT = {'tools/workspace_packages.py','tools/rebuild_skills.py', 'tools/skill_examples.py', 'tests/test_skills.py', 'tests/test_game_studio.py',
            'tools/verify.py', 'README.md', 'docs/prompts.md', 'tools/featured_apps.py', 'tests/test_featured_apps.py',
            featured_apps.FEATURED, 'apps/README.md', 'apps/storybooks/README.md',
            'docs/RIGHTS.md', 'docs/childrens-short-stories.md', 'docs/compact-manifest.md',
@@ -120,8 +121,10 @@ def build_catalog(root, generated=None):
 def make_plan(root):
     apps = featured_apps.build(root)
     sources = {ref['path']: ref for ref in featured_apps.source_refs(apps)}
+    packages = workspace_packages.build(root,apps)
+    sources.update({ref['path']:ref for project in packages for ref in project['packages'].values()})
     app_sources = set(sources)
-    outputs = {featured_apps.CATALOG: json_bytes(apps)}
+    outputs = {featured_apps.CATALOG: json_bytes(apps), workspace_packages.CATALOG: json_bytes(packages)}
     rows = build_catalog(root, outputs)
     manifest = load_manifest(root)
     recorded = {item['path']: item for item in manifest['files']}
@@ -148,17 +151,20 @@ def make_plan(root):
     summary = json.loads((root / 'catalogs/summary.json').read_text())
     summary['skills'] = len(rows)
     summary['apps'] = len(apps)
+    summary['workspaces'] = len(packages)
     outputs['catalogs/summary.json'] = json_bytes(summary)
     profile = json.loads((root / 'profiles/default.json').read_text())
     profile['skills'] = [row['id'] for row in rows]
     profile['apps'] = [app['slug'] for app in apps]
-    profile['files'] = sorted((set(profile['files']) - retired) | app_sources | payloads | {CATALOG, featured_apps.CATALOG})
+    profile['workspaces'] = [project['id'] for project in packages]
+    profile['files'] = sorted((set(profile['files']) - retired) | app_sources | payloads | {CATALOG, featured_apps.CATALOG, workspace_packages.CATALOG})
     profile['payload_bytes'] = sum(len(outputs[p]) if p in outputs else safe_path(root, p).stat().st_size
                                    for p in profile['files'])
     outputs['profiles/default.json'] = json_bytes(profile)
     actual = {p.relative_to(root).as_posix() for p in resource_files(root)}
     require(not set(recorded) - actual, 'Missing recorded files')
-    templates = {f"apps/{row['slug']}/app.html.in" for row in apps}
+    templates = {p.relative_to(root).as_posix() for p in (root / 'apps').glob('*/*.in')}
+    templates.update(f"workspaces/{p['slug']}/course.json" for p in packages if p['lesson_count'])
     tracked = set(outputs) | payloads | SUPPORT | app_sources | templates
     require(not actual - set(recorded) - tracked, 'Unexpected resource files')
     for path in sorted(tracked):
@@ -171,18 +177,22 @@ def make_plan(root):
             entry.update(body_ref(path, outputs[path] if path in outputs else file.read_bytes()))
         entry.setdefault('content_type', {'.json': 'application/json', '.py': 'text/x-python',
                                           '.md': 'text/markdown', '.html': 'text/html',
-                                          '.svg': 'image/svg+xml', '.in': 'text/html'}[file.suffix])
+                                          '.svg': 'image/svg+xml', '.png':'image/png', '.zip':'application/zip',
+                                          '.in': 'application/json' if path.endswith('.json.in') else 'text/html'}[file.suffix])
         if path in payloads:
             entry.update(category='skill', source={'kind': 'original-typebook-skill'})
         if path in app_sources or path in templates:
             entry.update(category='app', source={'kind': 'original-typebook-app'})
+        if path.startswith('workspaces/'):
+            entry.update(category='workspace', source={'kind':'original-typebook-workspace'})
         if file.suffix == '.md':
             entry.setdefault('category', 'documentation')
-        entry.setdefault('category', 'catalog' if path in (CATALOG, featured_apps.CATALOG) else 'tooling')
-    if any(not (root / p).exists() or (root / p).read_bytes() != outputs[p] for p in (CATALOG, featured_apps.CATALOG)):
-        manifest['revision'] = '2026-12-22-activity-guides'
+        entry.setdefault('category', 'catalog' if path in (CATALOG, featured_apps.CATALOG, workspace_packages.CATALOG) else 'tooling')
+    if any(not (root / p).exists() or (root / p).read_bytes() != outputs[p] for p in (CATALOG, featured_apps.CATALOG, workspace_packages.CATALOG)):
+        manifest['revision'] = '2026-12-23-runnable-workspaces'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest['catalogs']['apps'] = {'path': featured_apps.CATALOG}
+    manifest['catalogs']['workspaces'] = {'path': workspace_packages.CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))
     finish_manifest(manifest, outputs)
     return outputs

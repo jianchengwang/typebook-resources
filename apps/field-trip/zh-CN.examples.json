@@ -1,0 +1,54 @@
+[
+  {
+    "title": "A window table",
+    "role": "Server",
+    "goal": "为两个人找个安静的位置，点一份不含坚果的甜品。",
+    "turns": [
+      {
+        "line": "Welcome! How many are in your party?",
+        "task": "你们有两人，想坐安静些的位子。",
+        "options": [
+          "Two. Could we sit somewhere quiet?",
+          "We have two hours.",
+          "Is the party tonight?"
+        ],
+        "correct": 1,
+        "feedback": [
+          "Could we 是委婉的请求。",
+          "对方问的是人数。",
+          "这里的 party 指一行人。"
+        ]
+      },
+      {
+        "line": "The window table will be free in ten minutes. Is that okay?",
+        "task": "愿意等，顺便要一份甜品菜单。",
+        "options": [
+          "No, thanks. We are leaving.",
+          "We can wait. May we see the dessert menu?",
+          "Is the window open?"
+        ],
+        "correct": 2,
+        "feedback": [
+          "leaving 表示要离开。",
+          "May we see…? 礼貌又清楚。",
+          "你想要的是菜单。"
+        ]
+      },
+      {
+        "line": "The lemon cake has almonds. The apple pie has no nuts.",
+        "task": "点一份不含坚果的甜品。",
+        "options": [
+          "A slice of lemon cake, please.",
+          "Could we have both?",
+          "We will share the apple pie, please."
+        ],
+        "correct": 3,
+        "feedback": [
+          "almonds 指杏仁。",
+          "both 包括含坚果的蛋糕。",
+          "share 说明两人分享一份。"
+        ]
+      }
+    ]
+  }
+]

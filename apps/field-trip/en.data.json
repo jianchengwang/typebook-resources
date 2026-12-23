@@ -1,0 +1,86 @@
+{
+  "trip": {
+    "title": "The last ferry",
+    "role": "Ticket agent",
+    "goal": "Reach the island tonight with your bike. Make sure of the departure time.",
+    "turns": [
+      {
+        "line": "Hi! Are you going to the island or coming back?",
+        "task": "Buy a one-way ticket to the island.",
+        "options": [
+          "A return from the island, please.",
+          "One way to the island, please.",
+          "How long did it take?"
+        ],
+        "correct": 2,
+        "feedback": [
+          "From is the opposite direction.",
+          "One way names the ticket type. To gives your destination.",
+          "Did asks about the past. Give a destination first."
+        ]
+      },
+      {
+        "line": "The fast boat is full, but the slow ferry has room.",
+        "task": "Accept the slower boat if it takes bikes.",
+        "options": [
+          "Can I rent a bike there?",
+          "I can ride very fast.",
+          "That works. Can I bring my bike?"
+        ],
+        "correct": 3,
+        "feedback": [
+          "Rent means borrowing for a fee. You have your own.",
+          "Describe what you need, not your speed.",
+          "That works accepts the offer. Bring means take it along."
+        ]
+      },
+      {
+        "line": "Of course. Boarding starts at six. Here is your ticket.",
+        "task": "Find out when the ferry actually leaves.",
+        "options": [
+          "Thanks! What time does it leave?",
+          "Great! When can I get on?",
+          "Thanks! How much is a return?"
+        ],
+        "correct": 1,
+        "feedback": [
+          "It leaves at six thirty. Boarding starts half an hour earlier.",
+          "Get on means board. You already know that time.",
+          "How much asks about price."
+        ]
+      }
+    ]
+  },
+  "title": "The last ferry",
+  "goal": "Reach the island tonight with your bike. Make sure of the departure time.",
+  "line": "Hi! Are you going to the island or coming back?",
+  "task": "Buy a one-way ticket to the island.",
+  "current": {
+    "line": "Hi! Are you going to the island or coming back?",
+    "task": "Buy a one-way ticket to the island.",
+    "options": [
+      "A return from the island, please.",
+      "One way to the island, please.",
+      "How long did it take?"
+    ],
+    "correct": 2,
+    "feedback": [
+      "From is the opposite direction.",
+      "One way names the ticket type. To gives your destination.",
+      "Did asks about the past. Give a destination first."
+    ]
+  },
+  "round": 1,
+  "stampCount": 0,
+  "sample": 0,
+  "level": "A2",
+  "actual": "A2",
+  "mode": "pick",
+  "step3": false,
+  "done": false,
+  "own": "",
+  "replies": [],
+  "stamps": [],
+  "misses": 0,
+  "show": false
+}

@@ -1,4 +1,4 @@
-"""Render standalone localized TypeBook apps and check their complete source files."""
+"""Render the localized source tree for each TypeBook app workspace."""
 import argparse
 import json
 import re
@@ -26,6 +26,7 @@ class Page(HTMLParser):
         self.stack, self.tags = [], []
         self.title = self.script = ''
         self.language = self.state = None
+        self.assets = set()
         self.controls, self.bindings, self.inputs = [], set(), set()
 
     def handle_starttag(self, tag, attrs):
@@ -39,12 +40,16 @@ class Page(HTMLParser):
             require(values == {'type': 'text/typebook'}, 'Expected isolated rules')
         if tag == 'main':
             require(values.get('data-tb') == 'app', 'Missing application')
-            self.state = json.loads(values['data-state'])
-            require(isinstance(self.state, dict) and len(values['data-state'].encode()) <= 32768, 'Invalid state')
+            require(values.get('data-state-file') == 'data.json' and 'data-state' not in values,
+                    'Expected the workspace data file')
+        if 'data-asset' in values:
+            require(tag == 'img' and values['data-asset'] == 'cover.png' and 'data-bind' not in values,
+                    'Invalid file binding')
+            self.assets.add(values['data-asset'])
         if tag == 'button':
             require(values.get('data-tb') in ACTIONS, 'Unknown action')
             self.controls.append(values)
-        if tag in {'textarea','select','input','img'}:
+        if tag in {'textarea','select','input','img'} and 'data-asset' not in values:
             require(FIELD.fullmatch(values.get('data-bind','')), 'Unbound field')
         if tag in {'input','select','textarea'}:
             self.inputs.add(values['data-bind'])
@@ -74,6 +79,7 @@ class Page(HTMLParser):
                 all(self.tags.count(tag) == 1 for tag in ('html','head','title','body','main','script')),
                 'Incomplete app')
         require(0 < len(self.script) <= 32000 and 'TypeBook.storage' in self.script, 'Incomplete rules')
+        require(self.assets == {'cover.png'}, 'Missing app illustration')
         require(any(c.get('data-then') for c in self.controls), 'Missing model workflow')
         require({'keep','works','ask','speak','type'} <= {c['data-tb'] for c in self.controls},
                 'Featured apps must support saving, generation and English practice')
@@ -96,7 +102,7 @@ class Page(HTMLParser):
                         'Unbound update button')
 
 
-def read_page(root, relative, locale):
+def read_page(root, relative, locale, actions=None):
     path = safe_path(root, relative)
     require(path.is_file() and not path.is_symlink() and not path.parent.is_symlink()
             and path.stat().st_size <= 100000, 'Invalid app source ' + relative)
@@ -107,7 +113,13 @@ def read_page(root, relative, locale):
     page = Page()
     page.feed(html)
     page.close()
+    initial = path.with_name(locale + '.data.json')
+    require(initial.is_file() and not initial.is_symlink() and initial.stat().st_size <= 32768, 'Missing app data')
+    page.state = json.loads(initial.read_bytes())
+    require(isinstance(page.state, dict), 'Invalid app data')
     page.verify(locale)
+    if actions is not None:
+        actions.update(c['data-tb'] for c in page.controls if c['data-tb'] != 'update')
     return {'type':'html', 'title':page.title, 'html':html}, body_ref(relative, data)
 
 
@@ -133,6 +145,9 @@ def source_refs(apps):
     for app in apps:
         yield from app['sources'].values()
         yield app['cover']
+        for files in app['files'].values():
+            for asset in files:
+                yield asset['body']
 
 
 def localize(template, locale):
@@ -147,7 +162,7 @@ def build(root, write=False):
     rows = json.loads(safe_path(root,FEATURED).read_text(encoding='utf-8'))
     paths, slugs = set(), set()
     for row in rows:
-        require(set(row)=={'slug','description_i18n','kind','revision'} and row['kind']=='web' and
+        require(set(row)=={'slug','description_i18n','kind','revision'} and row['kind']=='workspace' and
                 type(row['revision']) is int and row['revision']>0, 'Invalid app metadata')
         slug = row['slug']
         require(SLUG.fullmatch(slug) and len(slug)<=48 and slug not in slugs, 'Invalid slug')
@@ -155,13 +170,25 @@ def build(root, write=False):
         labels = row['description_i18n']
         require(set(labels)==set(LOCALES) and all(0<len(v)<=240 and v.isprintable() for v in labels.values()),
                 'Invalid description')
-        row['name_i18n'], row['sources'] = {}, {}
+        row['name_i18n'], row['sources'], row['files'] = {}, {}, {}
+        row['workspace'] = 'workspace:' + slug
         template = safe_path(root,f'apps/{slug}/app.html.in')
         require(template.is_file() and not template.is_symlink() and not template.parent.is_symlink()
                 and not template.parent.parent.is_symlink(), 'Invalid template')
         source = template.read_text(encoding='utf-8')
         row['cover'] = read_cover(root,slug)
-        expected = {'app.html.in','cover.svg'} | {locale+'.html' for locale in LOCALES}
+        png = template.with_name('cover.png')
+        require(png.is_file() and not png.is_symlink() and png.stat().st_size <= 100000, 'Missing workspace image')
+        picture = png.read_bytes()
+        require(picture.startswith(b'\x89PNG\r\n\x1a\n') and
+                picture[16:24] == b'\x00\x00\x01@\x00\x00\x00\xa2', 'Invalid workspace illustration')
+        data_files = ['data.json']
+        if 'TypeBook.files.json("examples.json")' in source:
+            data_files.append('examples.json')
+        expected = {'app.html.in','cover.svg','cover.png'} | {locale+'.html' for locale in LOCALES}
+        for name in data_files:
+            expected.add(name + '.in')
+            expected.update(locale + '.' + name for locale in LOCALES)
         if slug=='storybooks':
             expected.add('README.md')
         require(all(p.is_file() and not p.is_symlink() and p.name in expected
@@ -173,7 +200,26 @@ def build(root, write=False):
             rendered = localize(source,locale)
             if write and (not file.exists() or file.read_bytes()!=rendered.encode()):
                 file.write_bytes(rendered.encode())
-            page, row['sources'][locale] = read_page(root,relative,locale)
+            files = row['files'][locale] = []
+            for name in data_files:
+                relative_data = f'apps/{slug}/{locale}.{name}'
+                origin = template.with_name(name+'.in')
+                require(origin.is_file() and not origin.is_symlink(), 'Missing app data template')
+                value = json.loads(localize(origin.read_text(encoding='utf-8'),locale))
+                require((name=='data.json' and isinstance(value,dict)) or
+                        (name=='examples.json' and isinstance(value,list) and value), 'Invalid JSON file')
+                body = (json.dumps(value,indent=2,ensure_ascii=False,allow_nan=False)+'\n').encode()
+                require(len(body) <= 32768, 'Oversized app data')
+                target = safe_path(root,relative_data)
+                require(not target.is_symlink(), 'Invalid file target')
+                if write and (not target.exists() or target.read_bytes()!=body):
+                    target.write_bytes(body)
+                require(target.is_file() and target.read_bytes()==body, 'Regenerate '+relative_data)
+                files.append({'kind':'text','name':name,'body':body_ref(relative_data,body)})
+            files.append({'kind':'image','name':'cover.png','body':body_ref(f'apps/{slug}/cover.png',picture)})
+            actions = {'storage','files'}
+            page, row['sources'][locale] = read_page(root,relative,locale,actions)
+            require(row.setdefault('hooks', sorted(actions)) == sorted(actions), 'Inconsistent platform actions')
             require(page['html']==rendered, 'Regenerate '+relative+' with tools/featured_apps.py --write')
             row['name_i18n'][locale] = page['title']
             paths.add(relative)
@@ -186,4 +232,7 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--write',action='store_true')
     args=parser.parse_args()
-    print('Verified web apps:',', '.join(row['slug'] for row in build(ROOT,args.write)))
+    from workspace_packages import build as build_workspaces
+    apps = build(ROOT,args.write)
+    packages = build_workspaces(ROOT,apps,args.write)
+    print('Verified workspaces:',', '.join(row['slug'] for row in packages))

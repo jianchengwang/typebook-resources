@@ -1,0 +1,50 @@
+{
+  "file": {
+    "title": "The Last Train",
+    "scene": "A suitcase was left on platform six. One account cannot be true.",
+    "witnesses": [
+      {
+        "name": "Nora",
+        "line": "I bought a ticket at six and waited inside."
+      },
+      {
+        "name": "Eli",
+        "line": "I crossed the footbridge at a quarter past six."
+      },
+      {
+        "name": "Bea",
+        "line": "I saw the suitcase before the train arrived."
+      }
+    ],
+    "clues": [
+      "The train arrived at 6:30. The suitcase was already there.",
+      "The footbridge was shut from 6:05 to 6:25. Nobody crossed it.",
+      "The ticket office closed at 6:10."
+    ],
+    "answer": 2,
+    "evidence": 2,
+    "hint": "15分を英語でどう言うでしょう？時間帯に注目。",
+    "why": "a quarter past six は6時15分。閉鎖中なので、Eli は渡れません。"
+  },
+  "title": "The Last Train",
+  "scene": "A suitcase was left on platform six. One account cannot be true.",
+  "serial": 1,
+  "sample": 0,
+  "choice": 0,
+  "clue": 0,
+  "tries": 0,
+  "wins": 0,
+  "open": true,
+  "solved": false,
+  "tip": false,
+  "stage": "play",
+  "level": "A2",
+  "line": "A suitcase was left on platform six. One account cannot be true.",
+  "levelPlayed": "A2",
+  "voice1": "I bought a ticket at six and waited inside.",
+  "voice2": "I crossed the footbridge at a quarter past six.",
+  "voice3": "I saw the suitcase before the train arrived.",
+  "fact1": "The train arrived at 6:30. The suitcase was already there.",
+  "fact2": "The footbridge was shut from 6:05 to 6:25. Nobody crossed it.",
+  "fact3": "The ticket office closed at 6:10."
+}

@@ -1,8 +1,8 @@
 [
   {
     "slug": "storybooks",
-    "kind": "web",
-    "revision": 1,
+    "kind": "workspace",
+    "revision": 2,
     "description_i18n": {
       "en": "Turn an idea into a picture book. Rewrite a page, illustrate it and listen to your story.",
       "zh-CN": "把一个点子写成英语绘本。逐页改写、配图，听一听自己写的故事。",
@@ -16,30 +16,105 @@
     "sources": {
       "en": {
         "path": "apps/storybooks/en.html",
-        "sha256": "b91663c4776663787386ce69192992ba9b12f8466c3e87676d0c5c766f352f9f",
-        "bytes": 25388
+        "sha256": "b60829e5be61c63b280e76af029a920d6530a34d86928d7385b986a6507c6a3f",
+        "bytes": 23796
       },
       "zh-CN": {
         "path": "apps/storybooks/zh-CN.html",
-        "sha256": "04449fc395b98dae0b4466fdfc5a53190ecc3ddc0a13a5cac973ceb910152a46",
-        "bytes": 25572
+        "sha256": "bfe5529abf7647c32d3f0db153f37aa2405a22b8e0f7a6cf46473b165773e0aa",
+        "bytes": 23779
       },
       "ja": {
         "path": "apps/storybooks/ja.html",
-        "sha256": "57243ce5e5c30373c952fc08e58564ff52b38cbec810aeba0cbc532f656fa097",
-        "bytes": 25842
+        "sha256": "9fc8841f9a2893337ecabde0b51305211299fac336b699ef2802dad261f20e78",
+        "bytes": 23959
       }
     },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/storybooks/en.data.json",
+            "sha256": "addd096c7e1309c10837ecf4ce4e12a801f761dc66c10fd65dfd24ec686b468a",
+            "bytes": 2154
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/storybooks/cover.png",
+            "sha256": "ec2cf16b4396f52223470bf0d2e8bd66b65dea8825b10941f2595f8b2642f9ed",
+            "bytes": 13869
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/storybooks/zh-CN.data.json",
+            "sha256": "4e41802b73d5704f8f4f32c04585d80b05a36d2502e1a1dd88ef9988c656fecd",
+            "bytes": 2355
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/storybooks/cover.png",
+            "sha256": "ec2cf16b4396f52223470bf0d2e8bd66b65dea8825b10941f2595f8b2642f9ed",
+            "bytes": 13869
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/storybooks/ja.data.json",
+            "sha256": "142bb9448953b600b47fabe8551c9aca2df310272994002fc12382c58562059a",
+            "bytes": 2445
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/storybooks/cover.png",
+            "sha256": "ec2cf16b4396f52223470bf0d2e8bd66b65dea8825b10941f2595f8b2642f9ed",
+            "bytes": 13869
+          }
+        }
+      ]
+    },
+    "workspace": "workspace:storybooks",
     "cover": {
       "path": "apps/storybooks/cover.svg",
       "sha256": "e9a96412e994994c99efe1e2b34d1ad0e9c17fd8b13ba885a5ed5cd012da8bcc",
       "bytes": 3912
-    }
+    },
+    "hooks": [
+      "ask",
+      "books",
+      "files",
+      "image",
+      "keep",
+      "publish-book",
+      "speak",
+      "storage",
+      "type",
+      "works"
+    ]
   },
   {
     "slug": "casebook",
-    "kind": "web",
-    "revision": 1,
+    "kind": "workspace",
+    "revision": 2,
     "description_i18n": {
       "en": "Read three witness accounts. Find the detail that gives one away and prove your case.",
       "zh-CN": "三份英文证词，一个说不通的细节。找出矛盾，用证据破案。",
@@ -53,30 +128,129 @@
     "sources": {
       "en": {
         "path": "apps/casebook/en.html",
-        "sha256": "cc824f2010a408cebbe79d6a3a9bd0a932eda5f554447996f118515191a3b640",
-        "bytes": 18374
+        "sha256": "fcad5703fc281e77938082e537bad716388ee384e3d46d4961ea81829157ffd7",
+        "bytes": 14752
       },
       "zh-CN": {
         "path": "apps/casebook/zh-CN.html",
-        "sha256": "aae3d1af1e7d5af3e8d44724a234c851cb7b622af7d3d2e13425a81c39d74f31",
-        "bytes": 18486
+        "sha256": "711fd38183f4809c657b27130997b87eecea5258d9072e2dd08ec1f5e63de917",
+        "bytes": 14786
       },
       "ja": {
         "path": "apps/casebook/ja.html",
-        "sha256": "22a2a1e99802ddc030ecffc270dc1c00e11f29ec23711eb36c0a68c1850eecb4",
-        "bytes": 18595
+        "sha256": "20ea1b979a45bc4a06cfa7ca3567c2a912b366bce921f534b4cd8838952041b7",
+        "bytes": 14867
       }
     },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/casebook/en.data.json",
+            "sha256": "babbdaaa9e6197e351b985f49169879c4be47bd399c4d77c7d5686b8f183a548",
+            "bytes": 1624
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/casebook/en.examples.json",
+            "sha256": "3f654bd073943cf3ca0cf70547acb42f85f1127e600d0b9a8bcbf2cf29d92af5",
+            "bytes": 1765
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/casebook/cover.png",
+            "sha256": "69a11e5b760503cd231ecd7471ad710c14cfd8517c4ea5fe7cb94c2c06704520",
+            "bytes": 15014
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/casebook/zh-CN.data.json",
+            "sha256": "1ea01fbb25dc97f9f06d1de17b8d539f3660cd43ce6d57e7c806e8a6c72f4b4f",
+            "bytes": 1640
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/casebook/zh-CN.examples.json",
+            "sha256": "af83cf80ab28c24670cd6207b8fcdaadb3c6b596562ac0122f4d331afad04091",
+            "bytes": 1811
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/casebook/cover.png",
+            "sha256": "69a11e5b760503cd231ecd7471ad710c14cfd8517c4ea5fe7cb94c2c06704520",
+            "bytes": 15014
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/casebook/ja.data.json",
+            "sha256": "c7bc77cea03d4f1c1d64d06f04722add08184636030a288a12e2783752585431",
+            "bytes": 1643
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/casebook/ja.examples.json",
+            "sha256": "8ac2541cc7656f5ee7a286e1ce48366c38e21702821e31a8d13f96983227e398",
+            "bytes": 1833
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/casebook/cover.png",
+            "sha256": "69a11e5b760503cd231ecd7471ad710c14cfd8517c4ea5fe7cb94c2c06704520",
+            "bytes": 15014
+          }
+        }
+      ]
+    },
+    "workspace": "workspace:casebook",
     "cover": {
       "path": "apps/casebook/cover.svg",
       "sha256": "40b1f763d6571df6e227572a2f1e403e45b468120062c57961579e369b281885",
       "bytes": 1526
-    }
+    },
+    "hooks": [
+      "ask",
+      "files",
+      "keep",
+      "speak",
+      "storage",
+      "type",
+      "works"
+    ]
   },
   {
     "slug": "field-trip",
-    "kind": "web",
-    "revision": 1,
+    "kind": "workspace",
+    "revision": 2,
     "description_i18n": {
       "en": "Step into a real-life conversation. Handle a surprise in English and collect a stamp for each trip.",
       "zh-CN": "走进真实场景，用英语接住突发状况。试试自己的说法，再收一枚旅行印章。",
@@ -90,30 +264,129 @@
     "sources": {
       "en": {
         "path": "apps/field-trip/en.html",
-        "sha256": "d81f811218182af8d969a278d839be33a712d2989f6fc3c40c6aa84c907e781a",
-        "bytes": 21082
+        "sha256": "558a78c5c4575703675677c4b811c7dda2dd7b8dcf6691e48f72fd9e617f3ae6",
+        "bytes": 15959
       },
       "zh-CN": {
         "path": "apps/field-trip/zh-CN.html",
-        "sha256": "4e92a17d75e75e628491c15a0836b1b2ce9c01446a38283e61cd8885257e4a2a",
-        "bytes": 21046
+        "sha256": "9ead0bb6b4bb6e807dbca4319e55d1ab82c080f838fc42843c91d57f8893895b",
+        "bytes": 16007
       },
       "ja": {
         "path": "apps/field-trip/ja.html",
-        "sha256": "942e85f8917300b111a0e0aaeccc4fc19feae4208093686026957066723ebe51",
-        "bytes": 21661
+        "sha256": "facef8d422027052fc20bcf759e518fd9227dd884f6e37a516ddd7f6e5eaec02",
+        "bytes": 16081
       }
     },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/field-trip/en.data.json",
+            "sha256": "80584a6ac36f46384f487ac9c34db2e7b16665c24fa17652eb15f831f89b8b64",
+            "bytes": 2717
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/field-trip/en.examples.json",
+            "sha256": "14800cc31813613731bf3d31ce7a4e74935b25924badbec041d053153bc41061",
+            "bytes": 1594
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/field-trip/cover.png",
+            "sha256": "659c5c80036d391e1c4a59e224c65fc7819a7367a64392086ba446a2107548c9",
+            "bytes": 9623
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/field-trip/zh-CN.data.json",
+            "sha256": "aa4fd4cdc63f97a1679b6307d5e17b5d765bae091cd2699f29bf2944842818b7",
+            "bytes": 2648
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/field-trip/zh-CN.examples.json",
+            "sha256": "900d7c0a13b63b4cb3c1a32c676e753c97a9dfa82c7be6074d8ae8d5aad508a6",
+            "bytes": 1612
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/field-trip/cover.png",
+            "sha256": "659c5c80036d391e1c4a59e224c65fc7819a7367a64392086ba446a2107548c9",
+            "bytes": 9623
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/field-trip/ja.data.json",
+            "sha256": "51173cee0a18834bb0d0fdd63349cb3caae1088b626aa86ad4b78400dd7b368a",
+            "bytes": 2866
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/field-trip/ja.examples.json",
+            "sha256": "80e3d278f0f7413c6a8f6050ae1a82329e7670d39cbac8446508b1d0f757a64d",
+            "bytes": 1771
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/field-trip/cover.png",
+            "sha256": "659c5c80036d391e1c4a59e224c65fc7819a7367a64392086ba446a2107548c9",
+            "bytes": 9623
+          }
+        }
+      ]
+    },
+    "workspace": "workspace:field-trip",
     "cover": {
       "path": "apps/field-trip/cover.svg",
       "sha256": "480f7babb86659881ff2d95e810229443c17d1e954bb012d8e721531dd54c9a8",
       "bytes": 1418
-    }
+    },
+    "hooks": [
+      "ask",
+      "files",
+      "keep",
+      "speak",
+      "storage",
+      "type",
+      "works"
+    ]
   },
   {
     "slug": "airwaves",
-    "kind": "web",
-    "revision": 1,
+    "kind": "workspace",
+    "revision": 2,
     "description_i18n": {
       "en": "Tune in to a short English broadcast. Piece it back together by ear, then replay the tricky lines.",
       "zh-CN": "收听一段迷你英语广播，按听到的顺序拼回句子。没听清的地方可以单独重练。",
@@ -127,24 +400,123 @@
     "sources": {
       "en": {
         "path": "apps/airwaves/en.html",
-        "sha256": "45f0f864965df6cf143f1724c62bd0d349c9ee2c9ee6a68c3a3aa4b086ce769b",
-        "bytes": 23220
+        "sha256": "2e0bb27739b126bab409acedf91167b8a82ac58f6d24fbedfe6aa5848e7d0b93",
+        "bytes": 19863
       },
       "zh-CN": {
         "path": "apps/airwaves/zh-CN.html",
-        "sha256": "15796b1c76a314d5c9cc38738eb7db5d61136d6dd42673f6f578cb5ccc292b09",
-        "bytes": 23419
+        "sha256": "c55af3e8bd60635916ab8bd7961b4c6f5db04f3ccf39dbed033986f28bafd327",
+        "bytes": 19876
       },
       "ja": {
         "path": "apps/airwaves/ja.html",
-        "sha256": "df0b0ffd2b68b726ffda5f7145e4505a21b6b54fa632fac429284fb4512b2a8b",
-        "bytes": 23785
+        "sha256": "bc6212868e82e1845f56bf7d10c2a4bdccccc77c352b11e93d3926536c0edf80",
+        "bytes": 19939
       }
     },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/airwaves/en.data.json",
+            "sha256": "1d1abd8725a397a8385c89889230a7f0400099f290d2d5804be58a3fd1c19f57",
+            "bytes": 1588
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/airwaves/en.examples.json",
+            "sha256": "ad0193e89dcb1c456beb6a369e4e2801edeed146f0d72a7debabbd61de3953c6",
+            "bytes": 1692
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/airwaves/cover.png",
+            "sha256": "7f00166c65b1071a51429b4abc7079c471ec5b61cffdb383edebb001df15c2e4",
+            "bytes": 19762
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/airwaves/zh-CN.data.json",
+            "sha256": "ea3ac08d1745694833da809c8bf4a5142143bad816bfbf83f0595f8bc670f6fd",
+            "bytes": 1667
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/airwaves/zh-CN.examples.json",
+            "sha256": "4e892ffadd282305d638aeb445b939b2ad6b39c039a284f909d51d614652cfc3",
+            "bytes": 1739
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/airwaves/cover.png",
+            "sha256": "7f00166c65b1071a51429b4abc7079c471ec5b61cffdb383edebb001df15c2e4",
+            "bytes": 19762
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/airwaves/ja.data.json",
+            "sha256": "b6abf74d2eae527135e2d33808d21d463d02067b0b55226870ef51d1ba1a720d",
+            "bytes": 1738
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/airwaves/ja.examples.json",
+            "sha256": "ffe2b501dab11ee5eb73a95819b4ddbe685cce91d1b39f5f2769aa4fe0800f4e",
+            "bytes": 1906
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/airwaves/cover.png",
+            "sha256": "7f00166c65b1071a51429b4abc7079c471ec5b61cffdb383edebb001df15c2e4",
+            "bytes": 19762
+          }
+        }
+      ]
+    },
+    "workspace": "workspace:airwaves",
     "cover": {
       "path": "apps/airwaves/cover.svg",
       "sha256": "16c768ed1a48dbc708d4793c554f82d3bfede3e63e72f27bf77ee941e302c3d9",
       "bytes": 1560
-    }
+    },
+    "hooks": [
+      "ask",
+      "files",
+      "keep",
+      "speak",
+      "storage",
+      "type",
+      "works"
+    ]
   }
 ]

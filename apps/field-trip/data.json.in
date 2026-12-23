@@ -1,0 +1,86 @@
+{
+  "trip": {
+    "title": "The last ferry",
+    "role": "Ticket agent",
+    "goal": "⟦Reach the island tonight with your bike. Make sure of the departure time.|今晚带自行车去岛上，确认好发船时间。|今夜、自転車と一緒に島へ。出航時間も確認しましょう。⟧",
+    "turns": [
+      {
+        "line": "Hi! Are you going to the island or coming back?",
+        "task": "⟦Buy a one-way ticket to the island.|买一张去岛上的单程票。|島行きの片道切符を買おう。⟧",
+        "options": [
+          "A return from the island, please.",
+          "One way to the island, please.",
+          "How long did it take?"
+        ],
+        "correct": 2,
+        "feedback": [
+          "⟦From is the opposite direction.|from 表示从岛上出发，方向相反。|from は島からの出発です。⟧",
+          "⟦One way names the ticket type. To gives your destination.|one way 是单程，to 接目的地。|one way は片道、to は行き先です。⟧",
+          "⟦Did asks about the past. Give a destination first.|did 询问过去的事。先说目的地。|did は過去の質問。まず行き先を伝えましょう。⟧"
+        ]
+      },
+      {
+        "line": "The fast boat is full, but the slow ferry has room.",
+        "task": "⟦Accept the slower boat if it takes bikes.|慢船也行，先问能否带自行车。|遅い便でも大丈夫。自転車を載せられるか確認。⟧",
+        "options": [
+          "Can I rent a bike there?",
+          "I can ride very fast.",
+          "That works. Can I bring my bike?"
+        ],
+        "correct": 3,
+        "feedback": [
+          "⟦Rent means borrowing for a fee. You have your own.|rent 是租，你要带自己的车。|rent は借りること。自分の自転車を持ち込みます。⟧",
+          "⟦Describe what you need, not your speed.|要问能否带车，骑得快慢无关。|速さよりも持ち込みの確認を。⟧",
+          "⟦That works accepts the offer. Bring means take it along.|That works 表示可以接受。bring 表示随身带上。|That works は提案を受け入れる表現。bring で持ち込みを伝えます。⟧"
+        ]
+      },
+      {
+        "line": "Of course. Boarding starts at six. Here is your ticket.",
+        "task": "⟦Find out when the ferry actually leaves.|六点开始登船。问清楚几点开船。|6時は乗船開始。出航時刻を尋ねよう。⟧",
+        "options": [
+          "Thanks! What time does it leave?",
+          "Great! When can I get on?",
+          "Thanks! How much is a return?"
+        ],
+        "correct": 1,
+        "feedback": [
+          "⟦It leaves at six thirty. Boarding starts half an hour earlier.|六点半开船。boarding 是登船，leave 才是出发。|6時半に出航します。boarding は乗船、leave は出発。⟧",
+          "⟦Get on means board. You already know that time.|get on 是上船，这个时间已经知道了。|get on は乗船。時刻はすでに分かっています。⟧",
+          "⟦How much asks about price.|How much 问的是价格。|How much は料金の質問です。⟧"
+        ]
+      }
+    ]
+  },
+  "title": "The last ferry",
+  "goal": "⟦Reach the island tonight with your bike. Make sure of the departure time.|今晚带自行车去岛上，确认好发船时间。|今夜、自転車と一緒に島へ。出航時間も確認しましょう。⟧",
+  "line": "Hi! Are you going to the island or coming back?",
+  "task": "⟦Buy a one-way ticket to the island.|买一张去岛上的单程票。|島行きの片道切符を買おう。⟧",
+  "current": {
+    "line": "Hi! Are you going to the island or coming back?",
+    "task": "⟦Buy a one-way ticket to the island.|买一张去岛上的单程票。|島行きの片道切符を買おう。⟧",
+    "options": [
+      "A return from the island, please.",
+      "One way to the island, please.",
+      "How long did it take?"
+    ],
+    "correct": 2,
+    "feedback": [
+      "⟦From is the opposite direction.|from 表示从岛上出发，方向相反。|from は島からの出発です。⟧",
+      "⟦One way names the ticket type. To gives your destination.|one way 是单程，to 接目的地。|one way は片道、to は行き先です。⟧",
+      "⟦Did asks about the past. Give a destination first.|did 询问过去的事。先说目的地。|did は過去の質問。まず行き先を伝えましょう。⟧"
+    ]
+  },
+  "round": 1,
+  "stampCount": 0,
+  "sample": 0,
+  "level": "A2",
+  "actual": "A2",
+  "mode": "pick",
+  "step3": false,
+  "done": false,
+  "own": "",
+  "replies": [],
+  "stamps": [],
+  "misses": 0,
+  "show": false
+}

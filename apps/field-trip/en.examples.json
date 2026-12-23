@@ -1,0 +1,54 @@
+[
+  {
+    "title": "A window table",
+    "role": "Server",
+    "goal": "Find a quiet table for two and order a nut-free dessert.",
+    "turns": [
+      {
+        "line": "Welcome! How many are in your party?",
+        "task": "You need two seats somewhere quiet.",
+        "options": [
+          "Two. Could we sit somewhere quiet?",
+          "We have two hours.",
+          "Is the party tonight?"
+        ],
+        "correct": 1,
+        "feedback": [
+          "Could we makes a gentle request.",
+          "Give the number of people.",
+          "Party here means group."
+        ]
+      },
+      {
+        "line": "The window table will be free in ten minutes. Is that okay?",
+        "task": "Agree to wait and ask for the dessert menu.",
+        "options": [
+          "No, thanks. We are leaving.",
+          "We can wait. May we see the dessert menu?",
+          "Is the window open?"
+        ],
+        "correct": 2,
+        "feedback": [
+          "Leaving means going away.",
+          "May we see…? is polite and clear.",
+          "Ask for a menu, not an open window."
+        ]
+      },
+      {
+        "line": "The lemon cake has almonds. The apple pie has no nuts.",
+        "task": "Order a dessert with no nuts.",
+        "options": [
+          "A slice of lemon cake, please.",
+          "Could we have both?",
+          "We will share the apple pie, please."
+        ],
+        "correct": 3,
+        "feedback": [
+          "Almonds are nuts.",
+          "Both includes the cake.",
+          "Share tells the server one portion is enough."
+        ]
+      }
+    ]
+  }
+]
