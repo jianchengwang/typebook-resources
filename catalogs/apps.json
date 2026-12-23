@@ -2,11 +2,11 @@
   {
     "slug": "storybooks",
     "kind": "app",
-    "revision": 3,
+    "revision": 4,
     "description_i18n": {
-      "en": "Turn an idea into a picture book. Rewrite a page, illustrate it and listen to your story.",
-      "zh-CN": "把一个点子写成英语绘本。逐页改写、配图，听一听自己写的故事。",
-      "ja": "アイデアを英語の絵本に。ページごとに書き直して絵を添え、音声で楽しもう。"
+      "en": "Write a picture book or a Daily English storyboard. Listen line by line, add illustrations and export a narrated video.",
+      "zh-CN": "从故事绘本或每日英语开始。逐句试听、改写分镜、配图，再到排版稿导出配音视频。",
+      "ja": "絵本や毎日の英語の絵コンテを作り、一文ずつ試聴・編集。挿絵を添えて音声付き動画に書き出せます。"
     },
     "name_i18n": {
       "en": "Storybooks",
@@ -16,18 +16,18 @@
     "sources": {
       "en": {
         "path": "apps/storybooks/en.html",
-        "sha256": "b60829e5be61c63b280e76af029a920d6530a34d86928d7385b986a6507c6a3f",
-        "bytes": 23796
+        "sha256": "032c58033ec4ef277a4b0a8f3e6f47e29f9a587dc9fdab4beadd29985f709d48",
+        "bytes": 36005
       },
       "zh-CN": {
         "path": "apps/storybooks/zh-CN.html",
-        "sha256": "bfe5529abf7647c32d3f0db153f37aa2405a22b8e0f7a6cf46473b165773e0aa",
-        "bytes": 23779
+        "sha256": "7c5529e178c51ebedabea5cf6531d700311008e6688bb050d492048543f44793",
+        "bytes": 35992
       },
       "ja": {
         "path": "apps/storybooks/ja.html",
-        "sha256": "9fc8841f9a2893337ecabde0b51305211299fac336b699ef2802dad261f20e78",
-        "bytes": 23959
+        "sha256": "e80e6125808c792e385bda37b396ed2ba0d35e21cccf934afb33dab32642a556",
+        "bytes": 36272
       }
     },
     "files": {
@@ -37,8 +37,8 @@
           "name": "data.json",
           "body": {
             "path": "apps/storybooks/en.data.json",
-            "sha256": "addd096c7e1309c10837ecf4ce4e12a801f761dc66c10fd65dfd24ec686b468a",
-            "bytes": 2154
+            "sha256": "0bbe845e867e665a581227a4b0a266c3ea9f4e17d643e9ce82d361b7714e657e",
+            "bytes": 2366
           }
         },
         {
@@ -57,8 +57,8 @@
           "name": "data.json",
           "body": {
             "path": "apps/storybooks/zh-CN.data.json",
-            "sha256": "4e41802b73d5704f8f4f32c04585d80b05a36d2502e1a1dd88ef9988c656fecd",
-            "bytes": 2355
+            "sha256": "5fae871bd4af29729e80dba2352c08de56bc8af4d46f7caa42e6e6363ddae59e",
+            "bytes": 2567
           }
         },
         {
@@ -77,8 +77,8 @@
           "name": "data.json",
           "body": {
             "path": "apps/storybooks/ja.data.json",
-            "sha256": "142bb9448953b600b47fabe8551c9aca2df310272994002fc12382c58562059a",
-            "bytes": 2445
+            "sha256": "9b9a296c6e79d5a58a0f46a826b44f6f9a8b76d4362c94ccb9a97ab99c035c3c",
+            "bytes": 2657
           }
         },
         {
@@ -95,18 +95,18 @@
     "packages": {
       "en": {
         "path": "apps/storybooks/en.typebook.zip",
-        "sha256": "b5c23ac4dd596dfa7e0504380705dc5a5599c73c0eb1ee7d9d8f27814ddee0ca",
-        "bytes": 69050
+        "sha256": "673aeb63d32935a12460ce18ab5300f155a99efe3389844f25feffae4c4e8bc0",
+        "bytes": 82526
       },
       "zh-CN": {
         "path": "apps/storybooks/zh-CN.typebook.zip",
-        "sha256": "0630a32d6ebd82b619e6ad6d412695f17353f390e731794463a4bb1ffcff71f2",
-        "bytes": 69499
+        "sha256": "00401ed80f261c0c9d11ac9d453a248927d1436a41686d3587f94a681c0214b0",
+        "bytes": 82973
       },
       "ja": {
         "path": "apps/storybooks/ja.typebook.zip",
-        "sha256": "6cae285dbf3744e21e7502e077c931b4b94d0eb14d5d5b54780850f1ebabdd1c",
-        "bytes": 69919
+        "sha256": "d81e38c8c22d0f3b71b0dc64264cf931f76279b2a3d5517de8c7ea35acc3ae5c",
+        "bytes": 83502
       }
     },
     "cover": {
