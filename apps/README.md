@@ -1,16 +1,15 @@
 # TypeBook 精选应用
 
-每个精选应用都是可以运行的工作区。可以在[应用库](https://app.typebook.fun/apps)直接打开，也可以下载下表里的 ZIP，在[工作区](https://app.typebook.fun/workspaces)点「导入工作区」。每位学习者拥有独立的副本和存档。
+在[应用库](https://app.typebook.fun/apps)选择一款精选应用，点「导入到本地」。从「我的应用」可以直接练习，也可以打开对应的本地工作区，替换示例和图片、修改入口页面或搭配课程使用。每个副本都有独立的存档。
 
-| 官方工作区 | 简体中文 | English | 日本語 |
+下面的 ZIP 也能用「导入工作区」打开，适合离线传递。
+
+| 精选应用 | 简体中文 | English | 日本語 |
 | --- | --- | --- | --- |
-| 故事书 | [下载](../workspaces/storybooks/zh-CN.typebook.zip) | [Download](../workspaces/storybooks/en.typebook.zip) | [ダウンロード](../workspaces/storybooks/ja.typebook.zip) |
-| 英语侦探社 | [下载](../workspaces/casebook/zh-CN.typebook.zip) | [Download](../workspaces/casebook/en.typebook.zip) | [ダウンロード](../workspaces/casebook/ja.typebook.zip) |
-| 英语出发站 | [下载](../workspaces/field-trip/zh-CN.typebook.zip) | [Download](../workspaces/field-trip/en.typebook.zip) | [ダウンロード](../workspaces/field-trip/ja.typebook.zip) |
-| 英语随听台 | [下载](../workspaces/airwaves/zh-CN.typebook.zip) | [Download](../workspaces/airwaves/en.typebook.zip) | [ダウンロード](../workspaces/airwaves/ja.typebook.zip) |
-| 码头英语一日游 | [下载](../workspaces/harbor-english/zh-CN.typebook.zip) | [Download](../workspaces/harbor-english/en.typebook.zip) | [ダウンロード](../workspaces/harbor-english/ja.typebook.zip) |
-
-「码头英语一日游」串联听广播、买船票和给朋友回信三个课时。课程引用两个完整的应用和一篇短文。点工作区的启动按钮可直接练习听力。打开课程可以按顺序学习，或调整课时安排。
+| 故事书 | [下载](storybooks/zh-CN.typebook.zip) | [Download](storybooks/en.typebook.zip) | [ダウンロード](storybooks/ja.typebook.zip) |
+| 英语侦探社 | [下载](casebook/zh-CN.typebook.zip) | [Download](casebook/en.typebook.zip) | [ダウンロード](casebook/ja.typebook.zip) |
+| 英语出发站 | [下载](field-trip/zh-CN.typebook.zip) | [Download](field-trip/en.typebook.zip) | [ダウンロード](field-trip/ja.typebook.zip) |
+| 英语随听台 | [下载](airwaves/zh-CN.typebook.zip) | [Download](airwaves/en.typebook.zip) | [ダウンロード](airwaves/ja.typebook.zip) |
 
 | 应用 | 第一次可以试试 | 完整源文件 |
 | --- | --- | --- |
@@ -38,7 +37,7 @@
 
 ## 修改与发布
 
-每款应用的 `cover.svg` 是列表封面，`cover.png` 是在应用中使用的 320 × 162 像素图片。编辑 `data.json.in` 和可选的 `examples.json.in` 来替换示例。可以在 `workspaces/<slug>/course.json` 中编排应用、课时和阅读材料。
+每款应用的 `cover.svg` 是列表封面，`cover.png` 是在应用中使用的 320 × 162 像素图片。编辑 `data.json.in` 和可选的 `examples.json.in` 来替换示例。
 
 编辑对应目录的 `app.html.in`，用 `⟦English|简体中文|日本語⟧` 标记界面文案，`@lang@` 标记语言。调整 `apps/featured.json` 的版本号和简介，再执行以下命令。
 
@@ -50,4 +49,4 @@ python3 tools/verify.py
 python3 -m unittest discover -s tests
 ```
 
-[应用目录](../catalogs/apps.json)逐语言记录源文件的相对路径、长度和 SHA-256。[工作区目录](../catalogs/workspaces.json)记录可下载的三语包及其校验值。平台按固定提交校验源文件、目录和工作区包。
+[应用目录](../catalogs/apps.json)逐语言记录 HTML、素材和应用包的相对路径、长度和 SHA-256。平台按固定提交校验目录和文件。

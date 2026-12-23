@@ -1,8 +1,8 @@
 [
   {
     "slug": "storybooks",
-    "kind": "workspace",
-    "revision": 2,
+    "kind": "app",
+    "revision": 3,
     "description_i18n": {
       "en": "Turn an idea into a picture book. Rewrite a page, illustrate it and listen to your story.",
       "zh-CN": "把一个点子写成英语绘本。逐页改写、配图，听一听自己写的故事。",
@@ -92,7 +92,23 @@
         }
       ]
     },
-    "workspace": "workspace:storybooks",
+    "packages": {
+      "en": {
+        "path": "apps/storybooks/en.typebook.zip",
+        "sha256": "b5c23ac4dd596dfa7e0504380705dc5a5599c73c0eb1ee7d9d8f27814ddee0ca",
+        "bytes": 69050
+      },
+      "zh-CN": {
+        "path": "apps/storybooks/zh-CN.typebook.zip",
+        "sha256": "0630a32d6ebd82b619e6ad6d412695f17353f390e731794463a4bb1ffcff71f2",
+        "bytes": 69499
+      },
+      "ja": {
+        "path": "apps/storybooks/ja.typebook.zip",
+        "sha256": "6cae285dbf3744e21e7502e077c931b4b94d0eb14d5d5b54780850f1ebabdd1c",
+        "bytes": 69919
+      }
+    },
     "cover": {
       "path": "apps/storybooks/cover.svg",
       "sha256": "e9a96412e994994c99efe1e2b34d1ad0e9c17fd8b13ba885a5ed5cd012da8bcc",
@@ -113,8 +129,8 @@
   },
   {
     "slug": "casebook",
-    "kind": "workspace",
-    "revision": 2,
+    "kind": "app",
+    "revision": 3,
     "description_i18n": {
       "en": "Read three witness accounts. Find the detail that gives one away and prove your case.",
       "zh-CN": "三份英文证词，一个说不通的细节。找出矛盾，用证据破案。",
@@ -231,7 +247,23 @@
         }
       ]
     },
-    "workspace": "workspace:casebook",
+    "packages": {
+      "en": {
+        "path": "apps/casebook/en.typebook.zip",
+        "sha256": "68c6c9632e8f4bb40b34c3fe867dd56c445e3241b35fcbdafbd1152f9cd83b69",
+        "bytes": 65896
+      },
+      "zh-CN": {
+        "path": "apps/casebook/zh-CN.typebook.zip",
+        "sha256": "9b471fced48ed5e1471fe4895255416a2b423421eaadd175c1099500527be648",
+        "bytes": 66096
+      },
+      "ja": {
+        "path": "apps/casebook/ja.typebook.zip",
+        "sha256": "2ff3597f656a04a25bb4843f38169671a74e07e56b77b0d4f9a315e8243b776b",
+        "bytes": 66273
+      }
+    },
     "cover": {
       "path": "apps/casebook/cover.svg",
       "sha256": "40b1f763d6571df6e227572a2f1e403e45b468120062c57961579e369b281885",
@@ -249,8 +281,8 @@
   },
   {
     "slug": "field-trip",
-    "kind": "workspace",
-    "revision": 2,
+    "kind": "app",
+    "revision": 3,
     "description_i18n": {
       "en": "Step into a real-life conversation. Handle a surprise in English and collect a stamp for each trip.",
       "zh-CN": "走进真实场景，用英语接住突发状况。试试自己的说法，再收一枚旅行印章。",
@@ -367,7 +399,23 @@
         }
       ]
     },
-    "workspace": "workspace:field-trip",
+    "packages": {
+      "en": {
+        "path": "apps/field-trip/en.typebook.zip",
+        "sha256": "1f5f0eb9aa35f2ea321d16c7db5adea0927b3c99924d3a99ecae99e040ce9c17",
+        "bytes": 54998
+      },
+      "zh-CN": {
+        "path": "apps/field-trip/zh-CN.typebook.zip",
+        "sha256": "525a197849cab610b272f0dc3dfdeb2bb70818e278583e831efa460632fd522d",
+        "bytes": 54950
+      },
+      "ja": {
+        "path": "apps/field-trip/ja.typebook.zip",
+        "sha256": "b659b238ba925cb362d3bfcf53f0d1b1ae8e1932f3cce3667a6b727d1391bd39",
+        "bytes": 55950
+      }
+    },
     "cover": {
       "path": "apps/field-trip/cover.svg",
       "sha256": "480f7babb86659881ff2d95e810229443c17d1e954bb012d8e721531dd54c9a8",
@@ -385,8 +433,8 @@
   },
   {
     "slug": "airwaves",
-    "kind": "workspace",
-    "revision": 2,
+    "kind": "app",
+    "revision": 3,
     "description_i18n": {
       "en": "Tune in to a short English broadcast. Piece it back together by ear, then replay the tricky lines.",
       "zh-CN": "收听一段迷你英语广播，按听到的顺序拼回句子。没听清的地方可以单独重练。",
@@ -503,7 +551,23 @@
         }
       ]
     },
-    "workspace": "workspace:airwaves",
+    "packages": {
+      "en": {
+        "path": "apps/airwaves/en.typebook.zip",
+        "sha256": "d6739120a4804a1b7122bc4cf864e34a4e7941e9406ab1f1eb3f1d7ba8abc337",
+        "bytes": 84408
+      },
+      "zh-CN": {
+        "path": "apps/airwaves/zh-CN.typebook.zip",
+        "sha256": "b0c8cee5063dcd7450c996e2352955e618c3d795465d20e0c91e385f22f7a3c7",
+        "bytes": 84750
+      },
+      "ja": {
+        "path": "apps/airwaves/ja.typebook.zip",
+        "sha256": "7d0c2ef815822d69c5370c9a07900b94790abb198b2eaba7755523e36cbb7772",
+        "bytes": 85389
+      }
+    },
     "cover": {
       "path": "apps/airwaves/cover.svg",
       "sha256": "16c768ed1a48dbc708d4793c554f82d3bfede3e63e72f27bf77ee941e302c3d9",

@@ -13,7 +13,7 @@ import shutil
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
 import featured_apps as apps
-import workspace_packages
+import app_package
 from manifest_io import load_manifest
 from rebuild_skills import make_plan
 from skill_examples import SavedPage, validate_demo
@@ -137,10 +137,14 @@ class FeaturedCatalogTest(unittest.TestCase):
         profile = read('profiles/default.json')
         self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves'])
         inventory = {f['path']: f for f in load_manifest(ROOT)['files']}
-        self.assertEqual(len(list(apps.source_refs(catalog))), 49)
+        refs = list(apps.source_refs(catalog))
+        self.assertEqual(len(refs), 61)
+        for path in {ref['path'] for ref in refs}:
+            self.assertEqual(profile['files'].count(path), 1)
+        self.assertNotIn('workspaces', profile)
         self.assertEqual(len({app['cover']['sha256'] for app in catalog}), len(catalog))
         for app in catalog:
-            self.assertEqual(app['kind'], 'workspace')
+            self.assertEqual(app['kind'], 'app')
             self.assertEqual(app['cover'], apps.read_cover(ROOT,app['slug']))
             self.assertEqual(profile['files'].count(app['cover']['path']), 1)
             self.assertEqual(set(app['sources']), set(apps.LOCALES))
@@ -158,23 +162,21 @@ class FeaturedCatalogTest(unittest.TestCase):
                 self.assertNotIn('⟦', page['html'])
                 self.assertNotIn('localStorage', page['html'])
 
-    def test_public_workspaces_are_portable_and_do_not_contain_personal_data(self):
+    def test_featured_apps_are_portable_and_do_not_contain_personal_data(self):
         catalog = apps.build(ROOT)
-        projects = workspace_packages.build(ROOT, catalog)
-        self.assertEqual(projects, read(workspace_packages.CATALOG))
-        self.assertEqual(len(projects), 5)
-        for project in projects:
+        self.assertEqual(catalog, read(apps.CATALOG))
+        for project in catalog:
             for locale in apps.LOCALES:
                 ref = project['packages'][locale]
                 self.assertEqual(hashlib.sha256((ROOT/ref['path']).read_bytes()).hexdigest(), ref['sha256'])
                 with ZipFile(ROOT/ref['path']) as archive:
                     manifest = json.loads(archive.read('manifest.json'))
                     checksum = manifest.pop('checksum')
-                    self.assertEqual(checksum, hashlib.sha256(workspace_packages.compact(manifest)).hexdigest())
+                    self.assertEqual(checksum, hashlib.sha256(app_package.compact(manifest)).hexdigest())
                     self.assertEqual(manifest['format'], 'typebook-workspace')
                     self.assertFalse(manifest['progress'])
                     self.assertEqual(manifest['chats'], [])
-                    self.assertEqual(manifest['direct'], project['resource_count'])
+                    self.assertEqual(manifest['direct'], 1+len(project['files'][locale]))
                     self.assertEqual(len(archive.namelist()), 1 + manifest['direct'])
                     rows = {}
                     for index, part in enumerate(manifest['items'], 1):
@@ -184,7 +186,7 @@ class FeaturedCatalogTest(unittest.TestCase):
                         item = json.loads(raw)
                         self.assertNotIn(item['handle'], rows)
                         rows[item['handle']] = item
-                    self.assertEqual(rows[manifest['entry']]['slug'],project['apps'][0])
+                    self.assertEqual(rows[manifest['entry']]['slug'],project['slug'])
                     for item in rows.values():
                         if item['kind']=='app':
                             self.assertNotIn('save',item)
@@ -195,26 +197,20 @@ class FeaturedCatalogTest(unittest.TestCase):
                                 source=rows[asset['key']]
                                 self.assertEqual(asset['data'],source['data'] if source['kind']=='image'
                                                  else b64decode(source['content']['data']).decode('utf-8'))
-                        if item['kind']=='course':
-                            self.assertEqual(len(item['lessons']),project['lesson_count'])
-                            for lesson in item['lessons']:
-                                self.assertIn(lesson['link'],rows)
-                                self.assertNotIn('done',lesson)
 
-    def test_workspace_generation_fails_closed_for_unlisted_files_and_changed_packages(self):
+    def test_app_generation_fails_closed_for_unlisted_files_and_changed_packages(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
             shutil.copytree(ROOT/'apps',root/'apps')
-            catalog = apps.build(root)
-            workspace_packages.build(root,catalog,write=True)
-            path = root/'workspaces/casebook/en.typebook.zip'
+            apps.build(root,write=True)
+            path = root/'apps/casebook/en.typebook.zip'
             path.write_bytes(path.read_bytes()[:100])
             with self.assertRaisesRegex(ValueError,'Regenerate'):
-                workspace_packages.build(root,catalog)
-            workspace_packages.build(root,catalog,write=True)
-            (root/'workspaces/private.txt').write_text('do not include')
-            with self.assertRaisesRegex(ValueError,'Unlisted'):
-                workspace_packages.build(root,catalog)
+                apps.build(root)
+            apps.build(root,write=True)
+            (root/'apps/casebook/private.txt').write_text('do not include')
+            with self.assertRaisesRegex(ValueError,'Unexpected file'):
+                apps.build(root)
 
     def test_sources_rebuild_byte_for_byte(self):
         for path, data in make_plan(ROOT).items():

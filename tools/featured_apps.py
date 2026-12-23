@@ -1,5 +1,6 @@
-"""Render the localized source tree for each TypeBook app workspace."""
+"""Render the localized source tree for each featured TypeBook app."""
 import argparse
+import app_package
 import json
 import re
 from html.parser import HTMLParser
@@ -144,6 +145,7 @@ def read_cover(root, slug):
 def source_refs(apps):
     for app in apps:
         yield from app['sources'].values()
+        yield from app['packages'].values()
         yield app['cover']
         for files in app['files'].values():
             for asset in files:
@@ -162,7 +164,7 @@ def build(root, write=False):
     rows = json.loads(safe_path(root,FEATURED).read_text(encoding='utf-8'))
     paths, slugs = set(), set()
     for row in rows:
-        require(set(row)=={'slug','description_i18n','kind','revision'} and row['kind']=='workspace' and
+        require(set(row)=={'slug','description_i18n','kind','revision'} and row['kind']=='app' and
                 type(row['revision']) is int and row['revision']>0, 'Invalid app metadata')
         slug = row['slug']
         require(SLUG.fullmatch(slug) and len(slug)<=48 and slug not in slugs, 'Invalid slug')
@@ -171,7 +173,7 @@ def build(root, write=False):
         require(set(labels)==set(LOCALES) and all(0<len(v)<=240 and v.isprintable() for v in labels.values()),
                 'Invalid description')
         row['name_i18n'], row['sources'], row['files'] = {}, {}, {}
-        row['workspace'] = 'workspace:' + slug
+        row['packages'] = {}
         template = safe_path(root,f'apps/{slug}/app.html.in')
         require(template.is_file() and not template.is_symlink() and not template.parent.is_symlink()
                 and not template.parent.parent.is_symlink(), 'Invalid template')
@@ -186,6 +188,7 @@ def build(root, write=False):
         if 'TypeBook.files.json("examples.json")' in source:
             data_files.append('examples.json')
         expected = {'app.html.in','cover.svg','cover.png'} | {locale+'.html' for locale in LOCALES}
+        expected.update(locale+'.typebook.zip' for locale in LOCALES)
         for name in data_files:
             expected.add(name + '.in')
             expected.update(locale + '.' + name for locale in LOCALES)
@@ -222,6 +225,7 @@ def build(root, write=False):
             require(row.setdefault('hooks', sorted(actions)) == sorted(actions), 'Inconsistent platform actions')
             require(page['html']==rendered, 'Regenerate '+relative+' with tools/featured_apps.py --write')
             row['name_i18n'][locale] = page['title']
+            row['packages'][locale] = app_package.build(root, row, locale, write)
             paths.add(relative)
     require(paths and paths=={p.relative_to(root).as_posix() for p in (root/'apps').rglob('*.html')},
             'Unlisted app file')
@@ -232,7 +236,5 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--write',action='store_true')
     args=parser.parse_args()
-    from workspace_packages import build as build_workspaces
     apps = build(ROOT,args.write)
-    packages = build_workspaces(ROOT,apps,args.write)
-    print('Verified workspaces:',', '.join(row['slug'] for row in packages))
+    print('Verified apps:',', '.join(row['slug'] for row in apps))

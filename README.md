@@ -80,12 +80,10 @@ Application integration is separate; this resource update does not deploy the si
 
 ## Featured apps
 
-Each app is a runnable [workspace](catalogs/workspaces.json). Choose an edition in the
-[workspace guide](apps/README.md) and import its `.typebook.zip` file in TypeBook.
-The [English on the pier project](workspaces/harbor-english/en.typebook.zip)
-connects two apps with three lessons and a reading. All packages are generated
-from reviewed public sources. They contain no learner profiles, API keys, chat
-history, app saves or authorizations.
+Import a featured app in [TypeBook](https://app.typebook.fun/apps) or download a
+[portable edition](apps/README.md). Its editable files live together in a local
+workspace. Packages include only published source files, initial data and media.
+Your answers, generated work and settings stay in your browser.
 
 Write an illustrated [storybook](apps/storybooks/en.html), compare clues in
 [Casebook](apps/casebook/en.html), practise a three-turn conversation in
@@ -129,8 +127,6 @@ articles/starter/            Existing additional starter articles
 dictionaries/                Complete official dictionary JSON
 skills/                      Package guides, activity controls and localized offline examples
 apps/                        App templates, HTML, editable JSON and local images
-workspaces/                  One reproducible .typebook.zip per project and language
-catalogs/workspaces.json     Entry applications, lesson counts and package checksums
 catalogs/apps.json           Featured apps, language editions and source checksums
 live2d/models/               All eight model directories and their dependencies
 paradee/, onnx-runtime/      Existing browser speech assets
@@ -144,7 +140,7 @@ tools/story_anthology.py     Shared-body anthology and reversible old/new ID map
 catalogs/standalone-readers.json  Preserved short-reader records, not public listings
 tools/rebuild_skills.py      Validate and index activity packages
 tools/featured_apps.py       Render and check localized web apps
-tools/workspace_packages.py  Assemble content-only workspaces for the browser importer
+tools/app_package.py         Package the source, initial data and media of a featured app
 tools/skill_examples.py      Check exercise content, grading and offline interactions
 tests/                       Offline importer, app and skill regression tests
 docs/                       Hosting, frontend integration and rights notes

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-23-runnable-workspaces",
+  "revision": "2026-12-23-featured-app-packages",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -32,8 +32,8 @@
     },
     "summary": {
       "path": "catalogs/summary.json",
-      "bytes": 454,
-      "sha256": "4b7efeb7eb1a51fbad3d78b950e71637711cb894e4407a84f41bf629f138d3bf"
+      "bytes": 435,
+      "sha256": "0b782b57d2caadb32fe8a39836b7dd21369e015350ddeb88c5f275dd0335fa43"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -47,20 +47,15 @@
     },
     "apps": {
       "path": "catalogs/apps.json",
-      "bytes": 15483,
-      "sha256": "f0397c8357d2ab21024a17fc9dc69d4077b4566a8108b696acaaeb642f58c555"
-    },
-    "workspaces": {
-      "path": "catalogs/workspaces.json",
-      "bytes": 6574,
-      "sha256": "7b9d10d8f3f1e7d63b04c4077077f8a4447299bdaa9517d361958a2e9a27531e"
+      "bytes": 17603,
+      "sha256": "437daee1d260eeef42f33b7eefbf1b69e72afe9d617bcef2517cd5be5204ed36"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 242174,
-      "sha256": "27e2e8e6c936bb6555320c1959fe0eea9040b514d6374794d916aec41c221662"
+      "bytes": 241758,
+      "sha256": "c4db6bf55207acdaedf485a8e75b24eb9ccd52ba0a8bb531746331a352040d0b"
     }
   },
   "counts": {
@@ -80,10 +75,9 @@
     "courses": 22,
     "speaking_lessons": 288,
     "skills": 4,
-    "apps": 4,
-    "workspaces": 5
+    "apps": 4
   },
-  "total_bytes": 369917726,
+  "total_bytes": 369477118,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -98,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 319418,
-    "sha256": "6d231b61aed0ef9603fe5cc27888498a7de252ace25102641b81af54a1dba1a9"
+    "bytes": 319092,
+    "sha256": "4f1d5551fed1a5c20abc38ba91756d6380afed56c597ad525850903af28e01f5"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 923486,
-    "sha256": "1deafedabec188a78895affb0a0169418c380d45c44aa452883e3b0dae988660"
+    "bytes": 922332,
+    "sha256": "ff745606738f45a685d090575425b5b12686d40c3bfbc5abca5d1c9ea419150a"
   }
 }
