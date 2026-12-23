@@ -15,7 +15,7 @@ its own application repository.
 | Dictionaries | 48 dictionaries, 82,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 4 packages, 23 activities and 69 ready-to-use examples in English, simplified Chinese and Japanese |
-| [Featured apps](apps/README.md) | Six copyable web apps, each with complete English, Chinese and Japanese sources |
+| [Featured apps](apps/README.md) | Seven copyable web apps, each with complete English, Chinese and Japanese sources |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 

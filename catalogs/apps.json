@@ -860,5 +860,157 @@
       "type",
       "works"
     ]
+  },
+  {
+    "slug": "zombie-sniper",
+    "kind": "app",
+    "revision": 1,
+    "description_i18n": {
+      "en": "Type the target before the zombies reach you. Chain shots, practise phrases and retry missed words.",
+      "zh-CN": "僵尸正在逼近。打出准星锁定的单词或短语，自动开枪，守住最后一道防线。",
+      "ja": "迫るゾンビの英単語やフレーズを入力して自動射撃。苦手な単語だけでもう一度。"
+    },
+    "name_i18n": {
+      "en": "Zombie Sniper",
+      "zh-CN": "僵尸狙击",
+      "ja": "ゾンビ狙撃"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/zombie-sniper/en.html",
+        "sha256": "9c90f628dc0f5642e3957621d82a16bd6da4136d799b1dec0c7e6708d53e145f",
+        "bytes": 4320
+      },
+      "zh-CN": {
+        "path": "apps/zombie-sniper/zh-CN.html",
+        "sha256": "e9a7ee36a550adaa514d9e99bd3d8220afd7ec474340f2ecbf8d627657a762b1",
+        "bytes": 4354
+      },
+      "ja": {
+        "path": "apps/zombie-sniper/ja.html",
+        "sha256": "7715261e6d5255fb1583c1cb787e0f39aba6f94796271b10fe09622ff0434c8f",
+        "bytes": 4379
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/zombie-sniper/en.data.json",
+            "sha256": "daa6e35abf0e93ed53a36a695e16d1d526cb9834401d866190548f9c0ae8b3ad",
+            "bytes": 950
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/zombie-sniper/en.examples.json",
+            "sha256": "cb3f30524f04a3c378fd3032122a69e847815c38fab76722ddf5e7dafd4dbba0",
+            "bytes": 2865
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/zombie-sniper/cover.png",
+            "sha256": "cd405a1841910a5f0273d2a923737f5c2442b01e2c2344e267b3136d0861af01",
+            "bytes": 7273
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/zombie-sniper/zh-CN.data.json",
+            "sha256": "e0517a317e63b4458f69fb87311322095662ce327b29b740b97450cf826e6a3f",
+            "bytes": 891
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/zombie-sniper/zh-CN.examples.json",
+            "sha256": "8b612cc3cc702f2bfe05d3ff629b43d7570570c0b97d4973d2b0e563de0f1c64",
+            "bytes": 2737
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/zombie-sniper/cover.png",
+            "sha256": "cd405a1841910a5f0273d2a923737f5c2442b01e2c2344e267b3136d0861af01",
+            "bytes": 7273
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/zombie-sniper/ja.data.json",
+            "sha256": "2ca43c5b6093b3fbe620a7ffe65bb0d21fb082e9d6c5b90e3eb9db5a7b58d9ca",
+            "bytes": 897
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/zombie-sniper/ja.examples.json",
+            "sha256": "63d30ac4fa45f9d2e3fb46acc309114c83cf7cfc4532907ee440bb1f82c7913e",
+            "bytes": 2800
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/zombie-sniper/cover.png",
+            "sha256": "cd405a1841910a5f0273d2a923737f5c2442b01e2c2344e267b3136d0861af01",
+            "bytes": 7273
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/zombie-sniper/en.typebook.zip",
+        "sha256": "a8dad74723dcb1ebed7da1551e2034bfdcc92f864ebfae1b239addff645f5c3c",
+        "bytes": 35653
+      },
+      "zh-CN": {
+        "path": "apps/zombie-sniper/zh-CN.typebook.zip",
+        "sha256": "5d152b24c9e337a20f6f2a08b8c2c770e4345c9a2a8cab838472f86fa5830663",
+        "bytes": 35251
+      },
+      "ja": {
+        "path": "apps/zombie-sniper/ja.typebook.zip",
+        "sha256": "4e777fbe72ab900fc6d35d4b7ee3294b8ade283a44268f5f0eaddb6c69f1b37f",
+        "bytes": 35458
+      }
+    },
+    "cover": {
+      "path": "apps/zombie-sniper/cover.svg",
+      "sha256": "af770fc5fcc58c691f0bf586253de5945f730ea74d543d199ce0abdb6189b2c2",
+      "bytes": 1312
+    },
+    "hooks": [
+      "ask",
+      "files",
+      "keep",
+      "speak",
+      "storage",
+      "type",
+      "works"
+    ]
   }
 ]

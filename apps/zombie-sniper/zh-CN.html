@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>僵尸狙击</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#12152b;color:#f9f7ff;font:15px/1.5 system-ui}
+main{max-width:740px;margin:auto;padding:clamp(12px,3vw,28px)}
+header,section,footer,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{background:#22203e;overflow:hidden;border-radius:16px}
+img{width:41%}header div{flex:1;padding:12px 12px 12px 0}
+h1,p{margin:0}h1{color:#dcff85;font-size:24px}nav,footer{margin:16px 0}
+section,details{border:1px solid #434465;background:#20233e;padding:16px;border-radius:14px}
+section div{width:100%}strong{font:700 25px monospace;color:#dbff8b;overflow-wrap:anywhere}
+small{color:#ffa778}button,input,textarea{font:inherit;padding:9px 12px;border-radius:9px;border:1px solid #56587d;color:inherit;background:#2d3153;max-width:100%}
+input,textarea{display:block;width:100%;margin:8px 0;background:#14182f}
+button,summary{cursor:pointer}button:hover,button:active{background:#4a466b}:focus-visible{outline:3px solid #ddff84}
+details{margin:10px 0}summary{color:#dcff85}label{display:block;margin-top:10px}
+</style></head>
+<body><main data-tb="app" data-state-file="data.json">
+<header><img data-asset="cover.png" alt=""><div><h1>僵尸狙击</h1>
+<p>点上方 ▶ 开战。在僵尸逼近前打出高亮词块，输对自动开枪。</p></div></header>
+<nav><button data-tb="update" data-action="gear">生存装备</button>
+<button data-tb="update" data-action="escape">逃生口令</button>
+<button data-tb="update" data-action="night">夜间巡逻</button></nav>
+<section><div><small data-bind="title"></small>　<small data-bind="position"></small><p><strong data-bind="word" lang="en"></strong>　<span data-bind="clue"></span></p></div>
+<button data-tb="speak" data-from="word">听发音</button>
+<button data-tb="type" data-from="word">热身跟打</button>
+<button data-tb="update" data-action="next">下一个 →</button></section>
+<footer><button data-tb="keep" data-from="title">保存词库</button><button data-tb="works">我的词库</button></footer>
+<details><summary>自定义词库</summary>
+<label>每行一个英文单词或短语，2–40 个，不重复。每条最多 24 个英文字符，等号后可填释义。
+<textarea data-bind="custom" rows="5" maxlength="3500" placeholder="stay low&#10;take cover"></textarea></label>
+<button data-tb="update" data-action="custom">载入词库</button>
+<p data-show="invalid" role="alert">请检查条数、英文格式和重复项。</p></details>
+<details><summary>用 AI 生成词库</summary>
+<label>主题或课文<input data-bind="topic" maxlength="900"></label>
+<button data-tb="ask" data-fields="topic" data-then="generate" data-text='Create 12 distinct English words or useful short phrases related to the topic. Return only JSON {"words":[{"word":"take cover","clue":"找掩护"}]}. Each word must be at most 24 characters, English letters and single spaces only. Give a brief Chinese translation under 50 characters.'>生成词库</button></details>
+</main><script type="text/typebook">
+const s=TypeBook.storage.load(),a=TypeBook.action
+s.invalid=false
+if(a==="next")s.index=(s.index+1)%s.sniperWords.length
+else {
+  let deck
+  if(a==="custom"||a==="generate"){
+    const words=a==="custom"?s.custom.split(/\n/).map(t=>t.trim()).filter(Boolean).map(t=>{
+      const parts=t.split("=")
+      return {word:parts[0].trim().replace(/\s+/g," "),clue:parts.slice(1).join("=").trim()||parts[0].trim()}
+    }):TypeBook.result.words
+    if(!Array.isArray(words)||words.length<2||words.length>40||
+      words.some(w=>typeof w.word!=="string"||w.word.length>24||!/^[a-z]+(?:[ '-][a-z]+)*$/i.test(w.word)||typeof w.clue!=="string"||!w.clue.trim()||w.clue.length>80)||
+      new Set(words.map(w=>w.word.toLowerCase())).size!==words.length){
+      if(a==="generate")throw Error()
+      s.invalid=true
+    }else deck={title:a==="custom"?"自选词库":"AI · "+s.topic.slice(0,28),words:words.map(w=>({word:w.word,clue:w.clue}))}
+  }else deck=TypeBook.files.json("examples.json")[["gear","escape","night"].indexOf(a)]
+  if(deck){s.title=deck.title;s.sniperWords=deck.words;s.index=0}
+}
+const w=s.sniperWords[s.index]
+s.word=w.word
+s.clue=w.clue
+s.position=(s.index+1)+" / "+s.sniperWords.length
+TypeBook.storage.save(s)
+</script></body></html>

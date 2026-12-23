@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="@lang@"><head><meta charset="utf-8">
+<title>⟦Zombie Sniper|僵尸狙击|ゾンビ狙撃⟧</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#12152b;color:#f9f7ff;font:15px/1.5 system-ui}
+main{max-width:740px;margin:auto;padding:clamp(12px,3vw,28px)}
+header,section,footer,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{background:#22203e;overflow:hidden;border-radius:16px}
+img{width:41%}header div{flex:1;padding:12px 12px 12px 0}
+h1,p{margin:0}h1{color:#dcff85;font-size:24px}nav,footer{margin:16px 0}
+section,details{border:1px solid #434465;background:#20233e;padding:16px;border-radius:14px}
+section div{width:100%}strong{font:700 25px monospace;color:#dbff8b;overflow-wrap:anywhere}
+small{color:#ffa778}button,input,textarea{font:inherit;padding:9px 12px;border-radius:9px;border:1px solid #56587d;color:inherit;background:#2d3153;max-width:100%}
+input,textarea{display:block;width:100%;margin:8px 0;background:#14182f}
+button,summary{cursor:pointer}button:hover,button:active{background:#4a466b}:focus-visible{outline:3px solid #ddff84}
+details{margin:10px 0}summary{color:#dcff85}label{display:block;margin-top:10px}
+</style></head>
+<body><main data-tb="app" data-state-file="data.json">
+<header><img data-asset="cover.png" alt=""><div><h1>⟦Zombie Sniper|僵尸狙击|ゾンビ狙撃⟧</h1>
+<p>⟦Press ▶ above. Type the highlighted word or phrase before the zombie reaches you. Fire automatically on the last letter.|点上方 ▶ 开战。在僵尸逼近前打出高亮词块，输对自动开枪。|上の ▶ から開始。ゾンビが迫る前に、光る英語を入力すると自動で発射。⟧</p></div></header>
+<nav><button data-tb="update" data-action="gear">⟦Gear|生存装备|装備⟧</button>
+<button data-tb="update" data-action="escape">⟦Escape|逃生口令|脱出⟧</button>
+<button data-tb="update" data-action="night">⟦Night watch|夜间巡逻|夜警⟧</button></nav>
+<section><div><small data-bind="title"></small>　<small data-bind="position"></small><p><strong data-bind="word" lang="en"></strong>　<span data-bind="clue"></span></p></div>
+<button data-tb="speak" data-from="word">⟦Listen|听发音|聴く⟧</button>
+<button data-tb="type" data-from="word">⟦Warm up|热身跟打|入力練習⟧</button>
+<button data-tb="update" data-action="next">⟦Next|下一个|次へ⟧ →</button></section>
+<footer><button data-tb="keep" data-from="title">⟦Save deck|保存词库|セットを保存⟧</button><button data-tb="works">⟦My decks|我的词库|保存したセット⟧</button></footer>
+<details><summary>⟦Use my own words|自定义词库|自分の単語を使う⟧</summary>
+<label>⟦2–40 different entries, one per line. Up to 24 English characters, optional meaning after =.|每行一个英文单词或短语，2–40 个，不重复。每条最多 24 个英文字符，等号后可填释义。|英単語やフレーズを1行に1つ、2～40件。英語は24文字以内。= の後に意味を追加できます。⟧
+<textarea data-bind="custom" rows="5" maxlength="3500" placeholder="stay low&#10;take cover"></textarea></label>
+<button data-tb="update" data-action="custom">⟦Use deck|载入词库|読み込む⟧</button>
+<p data-show="invalid" role="alert">⟦Check the number, spelling and duplicates.|请检查条数、英文格式和重复项。|件数、英字、重複を確認してください。⟧</p></details>
+<details><summary>⟦Build a deck with AI|用 AI 生成词库|AI で作成⟧</summary>
+<label>⟦Topic or passage|主题或课文|テーマや文章⟧<input data-bind="topic" maxlength="900"></label>
+<button data-tb="ask" data-fields="topic" data-then="generate" data-text='Create 12 distinct English words or useful short phrases related to the topic. Return only JSON {"words":[{"word":"take cover","clue":"⟦seek shelter|找掩护|身を隠す⟧"}]}. Each word must be at most 24 characters, English letters and single spaces only. Give a brief ⟦English definition|Chinese translation|Japanese translation⟧ under 50 characters.'>⟦Generate|生成词库|生成⟧</button></details>
+</main><script type="text/typebook">
+const s=TypeBook.storage.load(),a=TypeBook.action
+s.invalid=false
+if(a==="next")s.index=(s.index+1)%s.sniperWords.length
+else {
+  let deck
+  if(a==="custom"||a==="generate"){
+    const words=a==="custom"?s.custom.split(/\n/).map(t=>t.trim()).filter(Boolean).map(t=>{
+      const parts=t.split("=")
+      return {word:parts[0].trim().replace(/\s+/g," "),clue:parts.slice(1).join("=").trim()||parts[0].trim()}
+    }):TypeBook.result.words
+    if(!Array.isArray(words)||words.length<2||words.length>40||
+      words.some(w=>typeof w.word!=="string"||w.word.length>24||!/^[a-z]+(?:[ '-][a-z]+)*$/i.test(w.word)||typeof w.clue!=="string"||!w.clue.trim()||w.clue.length>80)||
+      new Set(words.map(w=>w.word.toLowerCase())).size!==words.length){
+      if(a==="generate")throw Error()
+      s.invalid=true
+    }else deck={title:a==="custom"?"⟦Custom|自选词库|カスタム⟧":"AI · "+s.topic.slice(0,28),words:words.map(w=>({word:w.word,clue:w.clue}))}
+  }else deck=TypeBook.files.json("examples.json")[["gear","escape","night"].indexOf(a)]
+  if(deck){s.title=deck.title;s.sniperWords=deck.words;s.index=0}
+}
+const w=s.sniperWords[s.index]
+s.word=w.word
+s.clue=w.clue
+s.position=(s.index+1)+" / "+s.sniperWords.length
+TypeBook.storage.save(s)
+</script></body></html>
