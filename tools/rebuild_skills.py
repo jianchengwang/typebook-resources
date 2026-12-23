@@ -58,6 +58,8 @@ def validate(spec, guide, slug):
             require(isinstance(activity.get('id'), str) and activity['id'] in GAME_SIZES, 'Unknown game activity')
             minimum, limit = GAME_SIZES[activity['id']]
         fields = {'id', 'title_i18n', 'output', 'instruction', 'demo_i18n'} | ({'sizes'} if limit else set())
+        if slug == 'develop-web-game':
+            fields.remove('demo_i18n')
         require(set(activity) == fields and line(activity['id'], 32) and SLUG.fullmatch(activity['id'])
                 and activity['id'] not in ids, 'Invalid activity')
         ids.add(activity['id'])
@@ -68,7 +70,8 @@ def validate(spec, guide, slug):
             require(isinstance(choices, list) and 1 <= len(choices) <= 5
                     and all(type(n) is int and minimum <= n <= limit for n in choices)
                     and choices == sorted(set(choices)), 'Invalid activity sizes')
-        validate_examples(activity)
+        if 'demo_i18n' in activity:
+            validate_examples(activity)
 
     # Activity IDs at the start of a Markdown heading scope its examples.
     # Never silently send a mistyped section to every activity.

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "develop-web-game",
-  "revision": 1,
+  "revision": 2,
   "command": "develop-web-game",
   "title_i18n": {
     "en": "Web game development",
@@ -27,54 +27,7 @@
         "ja": "ゲームを設計"
       },
       "output": "game",
-      "instruction": "Choose a supported mechanic for the requested game. Deliver a complete first round, check the win path and make replay possible.",
-      "demo_i18n": {
-        "en": {
-          "type": "game",
-          "mode": "grid",
-          "theme": "garden",
-          "title": "Firefly garden",
-          "goal": "Collect all three stars, then reach the gate.",
-          "board": [
-            "S..#.*",
-            ".#.#..",
-            ".*...#",
-            "##.#..",
-            "...#*.",
-            ".#...G"
-          ]
-        },
-        "zh-CN": {
-          "type": "game",
-          "mode": "grid",
-          "theme": "garden",
-          "title": "萤火花园",
-          "goal": "收集三颗星，再走到出口。",
-          "board": [
-            "S..#.*",
-            ".#.#..",
-            ".*...#",
-            "##.#..",
-            "...#*.",
-            ".#...G"
-          ]
-        },
-        "ja": {
-          "type": "game",
-          "mode": "grid",
-          "theme": "garden",
-          "title": "ホタルの庭",
-          "goal": "星を3つ集めてから出口へ進もう。",
-          "board": [
-            "S..#.*",
-            ".#.#..",
-            ".*...#",
-            "##.#..",
-            "...#*.",
-            ".#...G"
-          ]
-        }
-      }
+      "instruction": "Choose a supported mechanic for the requested game. Deliver a complete first round, check the win path and make replay possible."
     },
     {
       "id": "sniper",
@@ -85,122 +38,6 @@
       },
       "output": "game",
       "instruction": "Build a sniper typing round from the topic or supplied vocabulary. Keep each target short enough to type while the zombie approaches.",
-      "demo_i18n": {
-        "en": {
-          "type": "game",
-          "mode": "sniper",
-          "theme": "space",
-          "title": "Zombie Sniper",
-          "words": [
-            {
-              "word": "hold on",
-              "example": "Hold on while I grab the map.",
-              "clue": "wait a moment",
-              "hint": "Ask for a short delay."
-            },
-            {
-              "word": "turn left",
-              "example": "Turn left after the bridge.",
-              "clue": "go the opposite way from right",
-              "hint": "Change direction at a corner."
-            },
-            {
-              "word": "stay low",
-              "example": "Stay low behind the wall.",
-              "clue": "keep near the ground",
-              "hint": "Avoid being seen."
-            },
-            {
-              "word": "take cover",
-              "example": "Take cover behind the gate.",
-              "clue": "find protection",
-              "hint": "Use a wall as shelter."
-            },
-            {
-              "word": "move out",
-              "example": "We move out at dawn.",
-              "clue": "leave this position",
-              "hint": "The group is ready to go."
-            }
-          ]
-        },
-        "zh-CN": {
-          "type": "game",
-          "mode": "sniper",
-          "theme": "space",
-          "title": "僵尸狙击",
-          "words": [
-            {
-              "word": "hold on",
-              "example": "Hold on while I grab the map.",
-              "clue": "稍等",
-              "hint": "请求对方稍等。"
-            },
-            {
-              "word": "turn left",
-              "example": "Turn left after the bridge.",
-              "clue": "向左转",
-              "hint": "在路口改变方向。"
-            },
-            {
-              "word": "stay low",
-              "example": "Stay low behind the wall.",
-              "clue": "压低身体",
-              "hint": "不要让人看见。"
-            },
-            {
-              "word": "take cover",
-              "example": "Take cover behind the gate.",
-              "clue": "找掩护",
-              "hint": "用墙遮挡。"
-            },
-            {
-              "word": "move out",
-              "example": "We move out at dawn.",
-              "clue": "出发",
-              "hint": "队伍准备好了。"
-            }
-          ]
-        },
-        "ja": {
-          "type": "game",
-          "mode": "sniper",
-          "theme": "space",
-          "title": "ゾンビ狙撃",
-          "words": [
-            {
-              "word": "hold on",
-              "example": "Hold on while I grab the map.",
-              "clue": "少し待って",
-              "hint": "少し時間をもらう。"
-            },
-            {
-              "word": "turn left",
-              "example": "Turn left after the bridge.",
-              "clue": "左に曲がる",
-              "hint": "角で方向を変える。"
-            },
-            {
-              "word": "stay low",
-              "example": "Stay low behind the wall.",
-              "clue": "身を低くして",
-              "hint": "見つからないようにする。"
-            },
-            {
-              "word": "take cover",
-              "example": "Take cover behind the gate.",
-              "clue": "身を隠して",
-              "hint": "壁の陰に入る。"
-            },
-            {
-              "word": "move out",
-              "example": "We move out at dawn.",
-              "clue": "出発する",
-              "hint": "全員の準備ができた。"
-            }
-          ]
-        }
-      },
       "sizes": [
         5,
         8,
@@ -216,122 +53,6 @@
       },
       "output": "game",
       "instruction": "Build a snake round with unambiguous meaning clues. Keep every target easy to read on the board.",
-      "demo_i18n": {
-        "en": {
-          "type": "game",
-          "mode": "snake",
-          "theme": "garden",
-          "title": "Word Snake",
-          "words": [
-            {
-              "word": "lemon",
-              "example": "Cut the lemon in half.",
-              "clue": "sour yellow fruit",
-              "hint": "Add a slice to tea."
-            },
-            {
-              "word": "grape",
-              "example": "I picked a grape from the bunch.",
-              "clue": "small fruit that grows in bunches",
-              "hint": "It dries into a raisin."
-            },
-            {
-              "word": "peach",
-              "example": "The peach is soft and sweet.",
-              "clue": "fuzzy stone fruit",
-              "hint": "It has pink skin."
-            },
-            {
-              "word": "banana",
-              "example": "Peel the banana before eating it.",
-              "clue": "long curved fruit",
-              "hint": "Its skin turns yellow."
-            },
-            {
-              "word": "melon",
-              "example": "We shared a melon at lunch.",
-              "clue": "large round fruit with a thick rind",
-              "hint": "Serve cold wedges in summer."
-            }
-          ]
-        },
-        "zh-CN": {
-          "type": "game",
-          "mode": "snake",
-          "theme": "garden",
-          "title": "单词贪吃蛇",
-          "words": [
-            {
-              "word": "lemon",
-              "example": "Cut the lemon in half.",
-              "clue": "柠檬",
-              "hint": "切片放入茶中。"
-            },
-            {
-              "word": "grape",
-              "example": "I picked a grape from the bunch.",
-              "clue": "葡萄",
-              "hint": "晒干后成为果干。"
-            },
-            {
-              "word": "peach",
-              "example": "The peach is soft and sweet.",
-              "clue": "桃子",
-              "hint": "果皮呈粉色。"
-            },
-            {
-              "word": "banana",
-              "example": "Peel the banana before eating it.",
-              "clue": "香蕉",
-              "hint": "熟了以后外皮变黄。"
-            },
-            {
-              "word": "melon",
-              "example": "We shared a melon at lunch.",
-              "clue": "甜瓜",
-              "hint": "夏天切块冰镇。"
-            }
-          ]
-        },
-        "ja": {
-          "type": "game",
-          "mode": "snake",
-          "theme": "garden",
-          "title": "単語スネーク",
-          "words": [
-            {
-              "word": "lemon",
-              "example": "Cut the lemon in half.",
-              "clue": "レモン",
-              "hint": "薄切りにして紅茶に入れる。"
-            },
-            {
-              "word": "grape",
-              "example": "I picked a grape from the bunch.",
-              "clue": "ブドウ",
-              "hint": "干すとレーズンになる。"
-            },
-            {
-              "word": "peach",
-              "example": "The peach is soft and sweet.",
-              "clue": "モモ",
-              "hint": "皮がピンク色。"
-            },
-            {
-              "word": "banana",
-              "example": "Peel the banana before eating it.",
-              "clue": "バナナ",
-              "hint": "熟すと黄色くなる。"
-            },
-            {
-              "word": "melon",
-              "example": "We shared a melon at lunch.",
-              "clue": "メロン",
-              "hint": "夏は冷やして切り分ける。"
-            }
-          ]
-        }
-      },
       "sizes": [
         5,
         8,
@@ -346,24 +67,7 @@
         "ja": "カスタムウェブゲーム"
       },
       "output": "html",
-      "instruction": "Build an original turn-based game with visible state, clear input feedback, a reachable win, checkpoint recovery and replay.",
-      "demo_i18n": {
-        "en": {
-          "type": "html",
-          "title": "Harbor signals",
-          "html": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Harbor signals</title>\n<style>\nbody{background:#12283a;color:#f9f6de;font:16px/1.6 system-ui;text-align:center;margin:0}\nmain{max-width:580px;padding:18px;margin:auto}section{padding:20px 4px;background:#1d4051;border-radius:18px}\nstrong{font-size:52px;letter-spacing:12px;color:#ffdb76}button{font:inherit;font-weight:600;background:#ffdb76;color:#162834;border:0;border-radius:10px;padding:12px;margin:5px}footer button{background:#b4e1df}button:focus-visible{outline:3px solid white}\n</style></head><body><main data-tb=\"app\" data-state='{\"lamps\":\"000\",\"moves\":0}'><h1>Harbor signals</h1><p>Light all three signals in two moves. Press again to reverse a switch.</p><section data-show=\"lamps=000\"><strong>○○○</strong><div><button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>Left lamp</button><button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>Right pair</button></div></section><section data-show=\"lamps=100\"><strong>●○○</strong><div><button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>Left lamp</button><button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>Right pair</button></div></section><section data-show=\"lamps=011\"><strong>○●●</strong><div><button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>Left lamp</button><button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>Right pair</button></div></section><section data-show=\"lamps=111\"><strong>●●●</strong><h2>The ferry can dock!</h2></section><p>Moves <b data-bind=\"moves\"></b></p><footer><button data-tb=\"checkpoint\">Checkpoint</button><button data-tb=\"restore\">Restore</button><button data-tb=\"reset\">Restart</button></footer></main></body></html>"
-        },
-        "zh-CN": {
-          "type": "html",
-          "title": "港口信号灯",
-          "html": "<!doctype html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><title>港口信号灯</title>\n<style>\nbody{background:#12283a;color:#f9f6de;font:16px/1.6 system-ui;text-align:center;margin:0}\nmain{max-width:580px;padding:18px;margin:auto}section{padding:20px 4px;background:#1d4051;border-radius:18px}\nstrong{font-size:52px;letter-spacing:12px;color:#ffdb76}button{font:inherit;font-weight:600;background:#ffdb76;color:#162834;border:0;border-radius:10px;padding:12px;margin:5px}footer button{background:#b4e1df}button:focus-visible{outline:3px solid white}\n</style></head><body><main data-tb=\"app\" data-state='{\"lamps\":\"000\",\"moves\":0}'><h1>港口信号灯</h1><p>用两步点亮三盏灯。再按同一开关会反转灯光。</p><section data-show=\"lamps=000\"><strong>○○○</strong><div><button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>左边一盏</button><button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>右边两盏</button></div></section><section data-show=\"lamps=100\"><strong>●○○</strong><div><button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>左边一盏</button><button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>右边两盏</button></div></section><section data-show=\"lamps=011\"><strong>○●●</strong><div><button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>左边一盏</button><button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>右边两盏</button></div></section><section data-show=\"lamps=111\"><strong>●●●</strong><h2>渡船可以靠岸了！</h2></section><p>步数 <b data-bind=\"moves\"></b></p><footer><button data-tb=\"checkpoint\">存档</button><button data-tb=\"restore\">读档</button><button data-tb=\"reset\">重来</button></footer></main></body></html>"
-        },
-        "ja": {
-          "type": "html",
-          "title": "港の信号灯",
-          "html": "<!doctype html><html lang=\"ja\"><head><meta charset=\"utf-8\"><title>港の信号灯</title>\n<style>\nbody{background:#12283a;color:#f9f6de;font:16px/1.6 system-ui;text-align:center;margin:0}\nmain{max-width:580px;padding:18px;margin:auto}section{padding:20px 4px;background:#1d4051;border-radius:18px}\nstrong{font-size:52px;letter-spacing:12px;color:#ffdb76}button{font:inherit;font-weight:600;background:#ffdb76;color:#162834;border:0;border-radius:10px;padding:12px;margin:5px}footer button{background:#b4e1df}button:focus-visible{outline:3px solid white}\n</style></head><body><main data-tb=\"app\" data-state='{\"lamps\":\"000\",\"moves\":0}'><h1>港の信号灯</h1><p>2手で3つの灯りをつけよう。同じスイッチを押すと元に戻るよ。</p><section data-show=\"lamps=000\"><strong>○○○</strong><div><button data-tb=\"update\" data-set='{\"lamps\":\"100\"}' data-add='{\"moves\":1}'>左の1灯</button><button data-tb=\"update\" data-set='{\"lamps\":\"011\"}' data-add='{\"moves\":1}'>右の2灯</button></div></section><section data-show=\"lamps=100\"><strong>●○○</strong><div><button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>左の1灯</button><button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>右の2灯</button></div></section><section data-show=\"lamps=011\"><strong>○●●</strong><div><button data-tb=\"update\" data-set='{\"lamps\":\"111\"}' data-add='{\"moves\":1}'>左の1灯</button><button data-tb=\"update\" data-set='{\"lamps\":\"000\"}' data-add='{\"moves\":1}'>右の2灯</button></div></section><section data-show=\"lamps=111\"><strong>●●●</strong><h2>船が到着！</h2></section><p>手数 <b data-bind=\"moves\"></b></p><footer><button data-tb=\"checkpoint\">保存</button><button data-tb=\"restore\">復元</button><button data-tb=\"reset\">やり直す</button></footer></main></body></html>"
-        }
-      }
+      "instruction": "Build an original turn-based game with visible state, clear input feedback, a reachable win, checkpoint recovery and replay."
     }
   ]
 }

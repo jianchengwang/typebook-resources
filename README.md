@@ -14,7 +14,7 @@ its own application repository.
 | Books | 117 entries, including 17 course books and 100 library books (96 English originals for young readers, 3 retained books and one 64-story anthology). 3,167 public reading sections. 100 standalone records retained for compatibility |
 | Dictionaries | 48 dictionaries, 82,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
-| Study skills | 5 packages, 27 activities and 81 ready-to-use examples in English, simplified Chinese and Japanese |
+| Study skills | 5 packages, 27 activities and 69 ready-to-use examples in English, simplified Chinese and Japanese |
 | [Featured apps](apps/README.md) | Seven copyable web apps, each with complete English, Chinese and Japanese sources |
 | Live2D models | 8 models, 158 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
@@ -103,7 +103,7 @@ choose a topic and level, or supply your own material.
 | [English coach](skills/english-coach/SKILL.md) | `/english` | Explore tenses on a timeline, learn hotel phrases, correct a request, unpack a sentence or try a quiz |
 | [Typing studio](skills/typing-coach/SKILL.md) | `/typing` | Type a bakery story, practise three recurring words or play out a dialogue |
 | [Creative studio](skills/creative-studio/SKILL.md) | `/create` | Read a storybook, present a science lesson, edit a diagram or save drafts in a reading journal |
-| [Web game development](skills/develop-web-game/SKILL.md) | `/develop-web-game` | Design a game, try a maze, timed typing, Word Snake or a switch puzzle, then refine the rules |
+| [Web game development](skills/develop-web-game/SKILL.md) | `/develop-web-game` | Design and refine games using TypeBook players. Play existing games in the app library. |
 | [App studio](skills/app-studio/SKILL.md) | `/app` | Track a habit, order at a café, solve the beacon puzzle or design your own app |
 
 Each package pairs a `SKILL.md` guide with a `skill.json` file for the

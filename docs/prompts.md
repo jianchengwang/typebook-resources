@@ -7,11 +7,11 @@ Check each file's relative path, byte length and SHA-256 before loading it.
 - `skills/<id>/SKILL.md` describes the teaching workflow, how to adjust the
   level, when to ask for missing material and how to check the result.
 - `skills/<id>/skill.json` defines localized controls, selectable activities
-  and complete examples. Each activity's `demo_i18n` holds an object for each
+  and optional examples. When present, `demo_i18n` holds an object for each
   of `en`, `zh-CN` and `ja`. The object's `type` matches the activity's `output`.
   Open it directly with the matching widget or artifact renderer.
 
-Once installed, all 27 activities can open an example without a model or
+Once installed, 23 of the 27 activities can open an example without a model or
 network request. The host supplies the controls, grading, game engine and
 speech. Listening needs an available voice. Generating new content or sending
 an optional follow-up to a model is a separate action.
@@ -31,7 +31,7 @@ in English.
 | `/create` | Turn the storybook pages, present the puddle slides and swap the names on the umbrella whiteboard. | Follow Mia's paper boat from launch to rescue in five pages. Translations appear only in Chinese and Japanese editions. The slides distinguish observation from prediction. The board opens on its own and shows who lends to whom. |
 | `/create` | On the umbrella page, offer a pen, then ask to borrow it. | The first choice explains the mistake. The retry succeeds. Both verbs are available as game cards. Listen, type and save target the selected English sentence. The question and image controls prepare editable prompts for confirmation. |
 | `/create` | In the reading journal, write a prediction, check off reading and keep a draft. Edit it and restore the draft. | The earlier version, checkmark, counter and quiz answer return. Install in the app library and reopen to resume. |
-| `/develop-web-game` | Try a maze, type an escape phrase, steer to a fruit or toggle the harbor lights. | Check the win route, recover from a mistake and restart. |
+| `/develop-web-game` | Design a game. Find playable games in the official app library. | Check the win route, recover from a mistake and restart. |
 | `/app` | Set a goal in Seven small steps. Check each day and review your week. | The last check unlocks a reflection. Restore a draft to try a different plan. |
 | `/app` | Listen to the café server. Choose a reply and type it. | Each of three choices has feedback. Order a different drink at the end. |
 | `/app` | On the café order slip, replace iced tea with hot milk. Listen and type it. Try polishing a separate draft and illustrating the current order. | Editing works without a model. The optional requests show the instruction and exactly one field for confirmation. Accepting text updates the practice line. Accepting art displays it in the app. Cancelling keeps the previous values. |
@@ -123,7 +123,7 @@ without any HTML sample or slide instructions.
 
 Increment the revision of each changed package. Keep `skill.json` within
 100,000 bytes and its guide within 12,000 bytes. Run the checks from the
-repository root. A clean rebuild has five skill packages, 81 localized
+repository root. A clean rebuild has five skill packages, 69 localized
 examples and seven editable web apps in three languages.
 
 ```sh

@@ -41,26 +41,15 @@ class GameStudioTest(unittest.TestCase):
         cls.guide = (folder / 'SKILL.md').read_text()
         cls.activities = {a['id']: a for a in cls.spec['activities']}
 
-    def test_web_game_development_examples(self):
+    def test_web_game_development_uses_library_games(self):
         folder = ROOT / 'skills/develop-web-game'
         pack = json.loads((folder / 'skill.json').read_text())
         self.assertEqual(pack['command'], folder.name)
         demos = {a['id']: a for a in pack['activities']}
         self.assertEqual(list(demos), ['free', 'sniper', 'snake', 'web'])
-        for key, limit in [('snake', 10), ('sniper', 24)]:
-            source = demos[key]['demo_i18n']['en']
-            invalid = dict(source, words=[dict(w) for w in source['words']])
-            word = 'x' * (limit + 1)
-            invalid['words'][0].update(word=word, example='Try ' + word + '.')
-            with self.assertRaises(ValueError):
-                validate_demo(demos[key], 'en', invalid)
-        for demo in demos['web']['demo_i18n'].values():
-            page = SavedPage()
-            page.feed(demo['html'])
-            self.assertEqual(page.state, {'lamps':'000', 'moves':0})
-            for start in ('000', '100', '011'):
-                self.assertEqual(page.transitions['lamps='+start],
-                                 [({'lamps':format(int(start,2)^mask,'03b')},{'moves':1}) for mask in (4,3)])
+        for activity in demos.values():
+            self.assertNotIn('demo_i18n', activity)
+            self.assertTrue(activity['instruction'])
 
     def test_seven_localized_data_only_games(self):
         self.assertEqual((self.spec['id'], self.spec['command']), ('app-studio', 'app'))
