@@ -6,6 +6,16 @@ import { ttsService } from '../../../utils/tts'
 import { narrationSynthesizer } from '@/platform/appModels'
 import { changeReadingEngine, readReadingSettings } from '../../../utils/ttsSettings'
 
+import { listReadingEngines } from '@/platform/appVoices'
+import { paperRustle, turnArtwork } from './paper'
+
+export type VideoOptions = {
+  engine: ReturnType<typeof listReadingEngines>[number]['id'] | 'cloud'
+  voice: string
+  profile: string
+  sound: boolean
+}
+
 const fps = 24, sampleRate = 24000
 const unsupported = 'This browser cannot encode an MP4 video. Try another browser or device.'
 
@@ -18,7 +28,45 @@ function makeCanvas(layout: SceneLayout) {
   return context
 }
 
-export async function exportStorybookVideo(book: Storybook, signal: AbortSignal, onPage: (number: number) => void, onVoice?: (name: string) => void) {
+export function makeNarrator(signal: AbortSignal, options?: VideoOptions, onVoice?: (name: string) => void, preview = false) {
+  const settings = readReadingSettings()
+  const choice = options?.engine === 'cloud' ? { id: options.profile, voice: options.voice } : undefined
+  const cloud = !options || choice ? narrationSynthesizer(settings.speed, 'video', choice) : undefined
+  const preferred = !options || choice ? settings.engine : options.engine
+  const engines = listReadingEngines(true).sort((a,b) => Number(b.id === preferred) - Number(a.id === preferred))
+  const voices: { name: string; speak: (text: string) => Promise<AudioBuffer> }[] = engines.map(({ id: engine, name }) => {
+    const { voiceId: saved, speed, enableCache } = changeReadingEngine(settings, engine)
+    const voiceId = options?.engine === engine ? options.voice : saved
+    return {
+      name,
+      speak: (text: string) => ttsService.synthesize(text, { engine, voiceId, speed, enableCache, signal })
+    }
+  })
+  if (cloud) voices.unshift({ name: choice?.voice || '', speak: text => cloud(text, AbortSignal.any([signal, AbortSignal.timeout(60000)])) })
+  // Once a provider fails, keep the replacement for the rest of this export.
+  if (preview) {
+    if (choice && !cloud) throw new Error('Unavailable model')
+    voices.splice(1)
+  }
+  return async function narrate(text: string) {
+    for (const voice of voices.slice()) {
+      signal.throwIfAborted()
+      try {
+        const buffer = await voice.speak(text)
+        signal.throwIfAborted()
+        if (!buffer.length || buffer.sampleRate !== sampleRate) throw new Error('Invalid narration audio')
+        onVoice?.(voice.name)
+        return buffer
+      } catch {
+        signal.throwIfAborted()
+        voices.shift()
+      }
+    }
+    throw new Error('No narration available on page {page}. Check the English text and local reading engines.')
+  }
+}
+
+export async function exportStorybookVideo(book: Storybook, signal: AbortSignal, onPage: (number: number) => void, onVoice?: (name: string) => void, options?: VideoOptions) {
   const orientation = book.orientation ?? 'landscape'
   const layout = sceneLayout(orientation)
   const { width, height } = layout
@@ -41,34 +89,7 @@ export async function exportStorybookVideo(book: Storybook, signal: AbortSignal,
   const audio = new AudioBufferSource({ codec: 'aac', bitrate: 96000 })
   output.addVideoTrack(video, { frameRate: fps })
   output.addAudioTrack(audio)
-  const settings = readReadingSettings()
-  const cloud = narrationSynthesizer(settings.speed, 'video')
-  const engines: Array<'tiny-voca' | 'paradee'> = settings.engine === 'paradee' ? ['paradee', 'tiny-voca'] : ['tiny-voca', 'paradee']
-  const voices = engines.map(engine => {
-    const { voiceId, speed, enableCache } = changeReadingEngine(settings, engine)
-    return {
-      name: engine === 'paradee' ? 'Paradee' : 'Tiny Voca',
-      speak: (text: string) => ttsService.synthesize(text, { engine, voiceId, speed, enableCache, signal })
-    }
-  })
-  if (cloud) voices.unshift({ name: '', speak: text => cloud(text, AbortSignal.any([signal, AbortSignal.timeout(60000)])) })
-  // Once a provider fails, keep the replacement for the rest of this export.
-  async function narrate(text: string) {
-    for (const voice of voices.slice()) {
-      signal.throwIfAborted()
-      try {
-        const buffer = await voice.speak(text)
-        signal.throwIfAborted()
-        if (!buffer.length || buffer.sampleRate !== sampleRate) throw new Error('Invalid narration audio')
-        onVoice?.(voice.name)
-        return buffer
-      } catch {
-        signal.throwIfAborted()
-        voices.shift()
-      }
-    }
-    throw new Error('No narration available on page {page}. Check the English text and local reading engines.')
-  }
+  const narrate = makeNarrator(signal, options, onVoice)
   let frameNumber = 0
   async function writeSegment(frameCount: number, narration?: AudioBuffer, draw?: (index: number) => void) {
     const samples = new AudioBuffer({ numberOfChannels: 1, length: frameCount * sampleRate / fps, sampleRate })
@@ -93,17 +114,10 @@ export async function exportStorybookVideo(book: Storybook, signal: AbortSignal,
       drawSceneArt(art, illustration, layout)
       frame.drawImage(art.canvas, 0, 0)
       if (index > 0) {
-        const steps = 12
-        await writeSegment(steps, undefined, step => {
-          const edge = width * Math.cos((step + 1) / steps * Math.PI / 2)
+        const steps = 15
+        await writeSegment(steps, options?.sound === false ? undefined : paperRustle(), step => {
           frame.drawImage(art.canvas, 0, 0)
-          if (edge < 1) return
-          frame.drawImage(previous.canvas, 0, 0, edge, height)
-          const shade = frame.createLinearGradient(0, 0, edge, 0)
-          shade.addColorStop(0, 'transparent')
-          shade.addColorStop(1, 'rgba(52, 40, 30, .32)')
-          frame.fillStyle = shade
-          frame.fillRect(0, 0, edge, height)
+          turnArtwork(frame, previous.canvas, (step + 1) / steps)
         })
       }
       if (!page.captions.length) await writeSegment(2 * fps)

@@ -17,7 +17,7 @@ When adapting an existing example, make one change at a time. In a seven-day exp
 
 Deliver one offline HTML document. Use the host's data-tb contract. Put one main data-tb="app" root around interaction, explicitly bind only values worth keeping, and let the user undo an experiment or reset. Give meaningful initial values and check the first use, an edit and a return visit. Keep notes private. Saving a page in My materials retains source only. Persistent state belongs to apps in the App library. The user decides when to create or update an app.
 
-Keep a fixed sentence in `<p lang="en" data-tb="passage">`. Put its exact English text in `data-text` on the adjacent speak or type button. For learner edits, read the current field with `data-from` instead. The host supplies the voice and typing controls. Plan for narrow screens, meaningful labels and keyboard access. Never embed credentials, load external resources, send hidden state or claim a save or installation.
+Keep a fixed sentence in `<p lang="en" data-tb="passage">`. Put its exact English text in `data-text` on the adjacent speak or type button. For learner edits, read the current field with `data-from` instead. The host supplies the voice and typing controls. For a voice chooser add one labelled <select data-tb="voice"></select> without data-bind. The host queries installed reading engines and voices, fills the options and uses the selection for speak buttons on this page. Never hardcode voice IDs or request credentials. Plan for narrow screens, meaningful labels and keyboard access. Never embed credentials, load external resources, send hidden state or claim a save or installation.
 
 ## `build` Personal tool
 

@@ -1,3 +1,6 @@
+import { getReadingAudioContext } from '@/platform/appVoices'
+import { paperRustle } from './utils/paper'
+
 // Keep the live controls and media bindings in place. Only inert, temporary
 // copies of the two leaves move, so navigation never writes an extra save.
 export function readerNavigation(doc:Document, signal:AbortSignal) {
@@ -14,7 +17,14 @@ export function readerNavigation(doc:Document, signal:AbortSignal) {
   label.style.cssText='display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-size:13px'
   const lang=doc.documentElement.lang
   label.append(auto,lang.startsWith('zh')?'自动翻页':lang.startsWith('ja')?'自動でめくる':'Auto-turn')
-  listen.parentElement?.append(label)
+  const soundLabel=label.cloneNode(false) as HTMLLabelElement
+  const sound=auto.cloneNode() as HTMLInputElement
+  sound.checked=true
+  soundLabel.append(sound,lang.startsWith('zh')?'翻页音效':lang.startsWith('ja')?'ページ音':'Page sound')
+  listen.parentElement?.append(label,soundLabel)
+  signal.addEventListener('abort',()=>soundLabel.remove(),{once:true})
+  let rustle:AudioBufferSourceNode|undefined
+  signal.addEventListener('abort',()=>rustle?.stop(),{once:true})
   signal.addEventListener('abort',()=>label.remove(),{once:true})
   let layer:HTMLElement|undefined
   const clear=()=>{layer?.remove();layer=undefined}
@@ -28,14 +38,24 @@ export function readerNavigation(doc:Document, signal:AbortSignal) {
     clear()
     const action=button.getAttribute('data-action')
     if(!controls?.contains(button) || !['prev','next','again'].includes(action||'') ||
-      !spread || !spread.querySelector('.sheet[data-show="mode=read"]:not([hidden])') ||
-      doc.defaultView?.matchMedia('(prefers-reduced-motion: reduce)').matches)return
+      !spread || !spread.querySelector('.sheet[data-show="mode=read"]:not([hidden])'))return
+    const audio=sound.checked ? getReadingAudioContext() : null
+    if(audio)void audio.resume().catch(()=>{})
+    const reduced=doc.defaultView?.matchMedia('(prefers-reduced-motion: reduce)').matches
     const forward=action==='next'
     const old=spread.cloneNode(true) as HTMLElement
     const height=spread.offsetHeight
     const page=controls.querySelector('[data-bind="page"]')?.textContent
     return ()=>{
       if(signal.aborted || page===controls.querySelector('[data-bind="page"]')?.textContent)return
+      if(audio && audio.state==='running'){
+        rustle?.stop()
+        rustle=audio.createBufferSource()
+        rustle.buffer=paperRustle()
+        rustle.connect(audio.destination)
+        rustle.start()
+      }
+      if(reduced)return
       const stage=layer=doc.createElement('div')
       stage.inert=true
       stage.setAttribute('aria-hidden','true')
@@ -58,21 +78,55 @@ export function readerNavigation(doc:Document, signal:AbortSignal) {
         return face
       }
       if(!narrow)leaf(old,opposite)
-      const front=leaf(old,side)
-      const back=narrow?null:leaf(spread,side,true)
-      spread.append(stage)
-      const direction=forward?-1:1
-      const options={duration:narrow?320:490,easing:'cubic-bezier(.35,.08,.23,1)',fill:'both' as const}
-      function turn(face:HTMLElement,start:number,end:number) {
-        face.style.transformOrigin=opposite+' center'
-        return face.animate([0,.5,1].map(f=>({
-          transform:'rotateY('+direction*(start+(end-start)*f)+'deg)',
-          filter:'brightness('+(f===.5 ? .78 : 1)+')',
-          boxShadow:f===.5?'0 8px 32px #43291355':'0 0 0 transparent'
-        })),options)
+      const shadow=doc.createElement('div')
+      shadow.style.cssText='position:absolute;inset:0;background:linear-gradient(to right,transparent 12%,#331e0c55 50%,transparent 88%)'
+      shadow.animate([{opacity:0},{opacity:1},{opacity:0}],{duration:625,fill:'both'})
+      stage.append(shadow)
+      // Integrate the varying angle across the sheet. The loose edge
+      // leads the spine on lift and settles slightly later on landing.
+      const direction=forward?1:-1
+      const width=spread.clientWidth/(narrow?1:2)
+      const count=8, strip=width/count
+      const frames:Keyframe[][]=Array.from({length:count},()=>[])
+      for(let k=0;k<=20;k++){
+        const t=k/20, arc=Math.sin(Math.PI*t)
+        let x=0,z=0
+        for(let i=0;i<count;i++){
+          const angle=(narrow?2.04:Math.PI)*(.5-.5*Math.cos(t*Math.PI))+
+            ((i+.5)/count-.5)*arc*Math.cos(t*Math.PI)*1.25
+          const dx=strip*Math.cos(angle), dz=strip*Math.sin(angle)
+          frames[i].push({
+            transform:'translate3d('+direction*(x+dx/2-strip/2)+'px,0,'+(z+dz/2)+'px) rotateY('+(-direction*angle)+'rad)'
+          })
+          x+=dx; z+=dz
+        }
       }
-      const animation=turn(front,0,narrow?95:180)
-      if(back)turn(back,-180,0)
+      const opts={duration:625,fill:'both' as const}
+      let animation:Animation|undefined
+      for(let i=0;i<count;i++){
+        const slice=doc.createElement('div')
+        slice.style.cssText='position:absolute;inset-block:0;transform-style:preserve-3d'
+        slice.style.width=strip+1+'px'
+        slice.style.setProperty(opposite,narrow?'0':'50%')
+        for(const back of narrow?[false]:[false,true]){
+          const face=leaf(back?spread:old,side,back)
+          face.style.width='100%'
+          const copy=face.firstElementChild as HTMLElement
+          copy.style.width=spread.clientWidth+'px'
+          copy.style.setProperty(back?opposite:side,-(count-i-1)*strip+'px')
+          if(back)face.style.transform='rotateY(180deg)'
+          const shade=doc.createElement('div')
+          const a=.24*(1-i/count), b=.24*(1-(i+1)/count)
+          shade.style.cssText='position:absolute;inset:0;background:linear-gradient(to '+(back?opposite:side)+',rgba(41,25,9,'+a+'),rgba(41,25,9,'+b+'))'
+          shade.animate([{opacity:0},{opacity:1},{opacity:0}],opts)
+          face.append(shade)
+          slice.append(face)
+        }
+        stage.append(slice)
+        animation=slice.animate(frames[i],opts)
+      }
+      spread.append(stage)
+      if(!animation)return
       const done=()=>{if(layer===stage)clear()}
       animation.onfinish=animation.oncancel=done
     }

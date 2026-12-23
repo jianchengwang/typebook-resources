@@ -1,4 +1,12 @@
 const translations = {
+  'To use a speech model, enable video export for it in Voice settings.': ['如需使用语音模型，请在语音设置中为该模型开启视频导出。', '音声設定でモデルの動画書き出しを許可してください。'],
+  'Voice preview and export may incur charges. Local voices take over if export narration fails.': ['试听和导出可能产生费用。导出配音失败时自动切换到本地朗读。', '試聴と書き出しは有料の場合があります。失敗時はローカル音声で書き出します。'],
+  'Voice preview failed. Check the selected voice.': ['试听失败，请检查所选音色。', '選んだ音声を確認してください。'],
+  'Stop preview': ['停止试听', '試聴を停止'],
+  'Preview voice': ['试听', '試聴'],
+  'Page sound': ['翻页音效', 'ページ音'],
+  'Narrator voice': ['音色', '声の種類'],
+  'Narration engine': ['配音引擎', '音声エンジン'],
   'Video narration · {engine}': ['视频配音 · {engine}', '動画の音声 · {engine}'],
   'Video encoder unavailable. Save your work and refresh the page.': ['视频编码模块加载失败，请保存作品后刷新页面。', '動画エンコーダーを読み込めません。保存して再読み込みしてください。'],
   'No narration available on page {page}. Check the English text and local reading engines.': ['第 {page} 页配音失败，请检查英文正文和本地朗读引擎。', '{page} ページの音声を生成できません。英文とローカル音声を確認してください。'],
