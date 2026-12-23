@@ -1012,5 +1012,131 @@
       "type",
       "works"
     ]
+  },
+  {
+    "slug": "trail-journal",
+    "kind": "app",
+    "revision": 1,
+    "description_i18n": {
+      "en": "Listen to a journal entry, explore four words and take apart a sentence. Write and save your own entry with optional feedback.",
+      "zh-CN": "听一篇英文小记，学四个词，拆一句话。换个主题，用两三句英文写下今天，再润色、收藏。",
+      "ja": "英語の日記を聴き、四つの単語と文のしくみを学ぼう。自分の日記を書き、添削を見ながら仕上げて保存。"
+    },
+    "name_i18n": {
+      "en": "Trail Journal",
+      "zh-CN": "日志手帐",
+      "ja": "英語の手帳"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/trail-journal/en.html",
+        "sha256": "3d09edbf8c32f69c6ab69c6b15264da5348277e81414c8e84320d513127d34d6",
+        "bytes": 25037
+      },
+      "zh-CN": {
+        "path": "apps/trail-journal/zh-CN.html",
+        "sha256": "693785f0938e8bd525478dda179ca5318d48e4efcabcf1053155b4cf1bd73384",
+        "bytes": 25117
+      },
+      "ja": {
+        "path": "apps/trail-journal/ja.html",
+        "sha256": "0664963597a110d32c437762be9a3272da1cc90f8521bfa099899c75a8145631",
+        "bytes": 25216
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/trail-journal/en.data.json",
+            "sha256": "7b3ebbf1ca314030e0ae72ec207151927a90caf03fa67fe17c376a6ee3a8e3ec",
+            "bytes": 2021
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/trail-journal/cover.png",
+            "sha256": "9ab9424691d8e6973e64d9ae47a796702a52b1e785006bd37336a2e5269f1e76",
+            "bytes": 6519
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/trail-journal/zh-CN.data.json",
+            "sha256": "277195d340b9800accd5a1207e23a967aae8c2d40f1e71cd87fb2438a052976e",
+            "bytes": 2156
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/trail-journal/cover.png",
+            "sha256": "9ab9424691d8e6973e64d9ae47a796702a52b1e785006bd37336a2e5269f1e76",
+            "bytes": 6519
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/trail-journal/ja.data.json",
+            "sha256": "9c65343bfeac5ee6c574833be5a7d920c53b22f801c4618e59e1f5f78334e974",
+            "bytes": 2235
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/trail-journal/cover.png",
+            "sha256": "9ab9424691d8e6973e64d9ae47a796702a52b1e785006bd37336a2e5269f1e76",
+            "bytes": 6519
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/trail-journal/en.typebook.zip",
+        "sha256": "37366de432ee44ed9fcc688241bc346b963a8553d575731546ec3a6120a50b67",
+        "bytes": 50703
+      },
+      "zh-CN": {
+        "path": "apps/trail-journal/zh-CN.typebook.zip",
+        "sha256": "b206ad33ade8481fa7b1a0d903ae3c1b36575e6360b35e8765ff4897aea26762",
+        "bytes": 51091
+      },
+      "ja": {
+        "path": "apps/trail-journal/ja.typebook.zip",
+        "sha256": "8bf51f3327fd922c44d7b1b7d3d37beb1add1203ddf903989541bac655697fba",
+        "bytes": 51406
+      }
+    },
+    "cover": {
+      "path": "apps/trail-journal/cover.svg",
+      "sha256": "bc91f2bcd6aef77e166e93f6712783926fc941b082f1439597036822f9a75da5",
+      "bytes": 2498
+    },
+    "hooks": [
+      "ask",
+      "files",
+      "keep",
+      "reset",
+      "speak",
+      "storage",
+      "type",
+      "works"
+    ]
   }
 ]

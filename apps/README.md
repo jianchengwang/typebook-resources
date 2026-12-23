@@ -13,6 +13,7 @@
 | 单词贪吃蛇 | [下载](word-snake/zh-CN.typebook.zip) | [Download](word-snake/en.typebook.zip) | [ダウンロード](word-snake/ja.typebook.zip) |
 | 追剧学英语 | [下载](episode-vocab/zh-CN.typebook.zip) | [Download](episode-vocab/en.typebook.zip) | [ダウンロード](episode-vocab/ja.typebook.zip) |
 | 僵尸狙击 | [下载](zombie-sniper/zh-CN.typebook.zip) | [Download](zombie-sniper/en.typebook.zip) | [ダウンロード](zombie-sniper/ja.typebook.zip) |
+| 日志手帐 | [下载](trail-journal/zh-CN.typebook.zip) | [Download](trail-journal/en.typebook.zip) | [ダウンロード](trail-journal/ja.typebook.zip) |
 
 | 应用 | 第一次可以试试 | 完整源文件 |
 | --- | --- | --- |
@@ -23,6 +24,7 @@
 | 单词贪吃蛇 | 选一组词，点上方播放按钮，用方向键或滑动控制小蛇。棋盘由 TypeBook 单词游戏播放器提供 | [中文](word-snake/zh-CN.html) · [English](word-snake/en.html) · [日本語](word-snake/ja.html) |
 | 追剧学英语 | 用播放器上方工具查找剧集或导入字幕，翻卡、跟打、导出 Anki 和 Markdown | [中文](episode-vocab/zh-CN.html) · [English](episode-vocab/en.html) · [日本語](episode-vocab/ja.html) |
 | 僵尸狙击 | 选择词库，点上方播放键，赶在僵尸靠近前打完目标词块 | [中文](zombie-sniper/zh-CN.html) · [English](zombie-sniper/en.html) · [日本語](zombie-sniper/ja.html) |
+| 日志手帐 | 听一篇小记，试着用两三句话写下自己的经历 | [中文](trail-journal/zh-CN.html) · [English](trail-journal/en.html) · [日本語](trail-journal/ja.html) |
 
 ## 从一个可用的例子开始
 
