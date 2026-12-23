@@ -44,7 +44,7 @@ class GameStudioTest(unittest.TestCase):
     def test_web_game_development_uses_library_games(self):
         folder = ROOT / 'skills/develop-web-game'
         pack = json.loads((folder / 'skill.json').read_text())
-        self.assertEqual(pack['command'], folder.name)
+        self.assertEqual(pack['command'], 'game')
         demos = {a['id']: a for a in pack['activities']}
         self.assertEqual(list(demos), ['free', 'sniper', 'snake', 'web'])
         for activity in demos.values():

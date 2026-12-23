@@ -31,7 +31,7 @@ in English.
 | `/create` | Turn the storybook pages, present the puddle slides and swap the names on the umbrella whiteboard. | Follow Mia's paper boat from launch to rescue in five pages. Translations appear only in Chinese and Japanese editions. The slides distinguish observation from prediction. The board opens on its own and shows who lends to whom. |
 | `/create` | On the umbrella page, offer a pen, then ask to borrow it. | The first choice explains the mistake. The retry succeeds. Both verbs are available as game cards. Listen, type and save target the selected English sentence. The question and image controls prepare editable prompts for confirmation. |
 | `/create` | In the reading journal, write a prediction, check off reading and keep a draft. Edit it and restore the draft. | The earlier version, checkmark, counter and quiz answer return. Install in the app library and reopen to resume. |
-| `/develop-web-game` | Design a game. Find playable games in the official app library. | Check the win route, recover from a mistake and restart. |
+| `/game` | Design a game. Find playable games in the official app library. | Check the win route, recover from a mistake and restart. |
 | `/app` | Set a goal in Seven small steps. Check each day and review your week. | The last check unlocks a reflection. Restore a draft to try a different plan. |
 | `/app` | Listen to the café server. Choose a reply and type it. | Each of three choices has feedback. Order a different drink at the end. |
 | `/app` | On the café order slip, replace iced tea with hot milk. Listen and type it. Try polishing a separate draft and illustrating the current order. | Editing works without a model. The optional requests show the instruction and exactly one field for confirmation. Accepting text updates the practice line. Accepting art displays it in the app. Cancelling keeps the previous values. |
@@ -50,7 +50,7 @@ not supplied, request a short sample before correcting it.
 
 ## Design a game
 
-Use `/develop-web-game` to design and playtest a game. The TypeBook edition
+Use `/game` to design and playtest a game. The TypeBook edition
 uses hosted players and sandboxed page controls. The guide asks the model
 to trace transitions. The player can try the preview and request revisions.
 Local browser automation stays in the developer test suite.

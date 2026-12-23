@@ -103,7 +103,7 @@ choose a topic and level, or supply your own material.
 | [English coach](skills/english-coach/SKILL.md) | `/english` | Explore tenses on a timeline, learn hotel phrases, correct a request, unpack a sentence or try a quiz |
 | [Typing studio](skills/typing-coach/SKILL.md) | `/typing` | Type a bakery story, practise three recurring words or play out a dialogue |
 | [Creative studio](skills/creative-studio/SKILL.md) | `/create` | Read a storybook, present a science lesson, edit a diagram or save drafts in a reading journal |
-| [Web game development](skills/develop-web-game/SKILL.md) | `/develop-web-game` | Design and refine games using TypeBook players. Play existing games in the app library. |
+| [Web game development](skills/develop-web-game/SKILL.md) | `/game` | Design and refine games using TypeBook players. Play existing games in the app library. |
 | [App studio](skills/app-studio/SKILL.md) | `/app` | Track a habit, order at a café, solve the beacon puzzle or design your own app |
 
 Each package pairs a `SKILL.md` guide with a `skill.json` file for the
