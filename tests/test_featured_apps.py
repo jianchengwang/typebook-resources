@@ -41,6 +41,8 @@ class AppSourcesTest(unittest.TestCase):
             self.assertIn('data-then="dailyDraft" data-fields="topic,level,length"', html)
             self.assertIn('data-fields="line,gloss,level" data-then="polish"', html)
             self.assertIn('data-tb="publish-book" data-from="book"', html)
+            self.assertNotIn('data-tb="books"', html)
+            self.assertNotIn('排版副本', html)
             for page in state['book']['pages']:
                 self.assertIn(page['phrase'], page['text'])
             for i in range(8):

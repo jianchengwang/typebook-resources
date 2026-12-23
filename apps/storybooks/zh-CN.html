@@ -98,9 +98,9 @@ footer{padding-top:12px;border-top:1px solid #ddd7c8}footer button{font-weight:5
 <div class="strip-head">
 <small>分镜表　<span data-bind="total"></span> 页　·　已配图 <span data-bind="artCount"></span> / <span data-bind="total"></span></small>
 <h2 data-bind="title"></h2>
-<p>逐句试听，按需修改。创建排版副本后可批量补图、选择字幕并导出 MP4。副本中的修改独立保存。</p>
+<p>逐句试听、修改分镜。批量补图会保留已有插画，完成后可预览字幕、导出配音 MP4。</p>
 <p data-show="sample">示例书的灯塔插画仅在这里显示，不会带入视频。</p>
-<div class="row"><button class="export" data-tb="publish-book" data-from="book">制作视频排版稿 ↗</button>
+<div class="row"><button class="export" data-tb="publish-book" data-from="book">批量补图与视频导出</button>
 <button data-show="narration" data-tb="speak" data-from="narration">▷ 整本试听</button>
 <button data-tb="update" data-action="resume">返回绘本</button></div></div>
 <article class="shot" data-show="book.pages.0.text">
@@ -262,7 +262,7 @@ footer{padding-top:12px;border-top:1px solid #ddd7c8}footer button{font-weight:5
 </div>
 <footer class="bar">
 <button data-tb="keep" data-from="title">＋ 存一份到书架</button>
-<div class="row"><button data-tb="books">我的排版稿</button><button data-tb="publish-book" data-show="mode=read" data-from="book">排版与视频导出 ↗</button></div>
+<div class="row"><button data-tb="publish-book" data-show="mode=read" data-from="book">批量补图与视频导出</button></div>
 </footer>
 </main>
 <script type="text/typebook">

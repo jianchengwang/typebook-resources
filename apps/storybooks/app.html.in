@@ -98,9 +98,9 @@ footer{padding-top:12px;border-top:1px solid #ddd7c8}footer button{font-weight:5
 <div class="strip-head">
 <small>⟦STORYBOARD|分镜表|絵コンテ⟧　<span data-bind="total"></span> ⟦pages|页|ページ⟧　·　⟦Illustrated|已配图|挿絵あり⟧ <span data-bind="artCount"></span> / <span data-bind="total"></span></small>
 <h2 data-bind="title"></h2>
-<p>⟦Listen to a line or edit the scene. Create a layout copy to add missing art, choose subtitles and export MP4. Changes to the copy stay separate.|逐句试听，按需修改。创建排版副本后可批量补图、选择字幕并导出 MP4。副本中的修改独立保存。|一文ずつ聞いて調整します。レイアウトのコピーで不足した挿絵をまとめて追加し、字幕を選んで MP4 に書き出せます。コピーは別に保存されます。⟧</p>
+<p>⟦Listen and edit each scene. Fill missing illustrations here, preview subtitles and export a narrated MP4.|逐句试听、修改分镜。批量补图会保留已有插画，完成后可预览字幕、导出配音 MP4。|一文ずつ試聴・編集し、不足した挿絵を追加。字幕を確認して音声付き MP4 を書き出せます。⟧</p>
 <p data-show="sample">⟦The built-in lighthouse drawings are only visible in this reader.|示例书的灯塔插画仅在这里显示，不会带入视频。|サンプルの灯台の絵はこの画面だけに表示されます。⟧</p>
-<div class="row"><button class="export" data-tb="publish-book" data-from="book">⟦Create video layout|制作视频排版稿|動画用レイアウトを作成⟧ ↗</button>
+<div class="row"><button class="export" data-tb="publish-book" data-from="book">⟦Illustrate &amp; export video|批量补图与视频导出|挿絵の一括生成と動画出力⟧</button>
 <button data-show="narration" data-tb="speak" data-from="narration">▷ ⟦Listen to all|整本试听|通して聴く⟧</button>
 <button data-tb="update" data-action="resume">⟦Back to book|返回绘本|絵本に戻る⟧</button></div></div>
 <article class="shot" data-show="book.pages.0.text">
@@ -262,7 +262,7 @@ footer{padding-top:12px;border-top:1px solid #ddd7c8}footer button{font-weight:5
 </div>
 <footer class="bar">
 <button data-tb="keep" data-from="title">＋ ⟦Save a copy to shelf|存一份到书架|本棚に保存⟧</button>
-<div class="row"><button data-tb="books">⟦My layouts|我的排版稿|レイアウト一覧⟧</button><button data-tb="publish-book" data-show="mode=read" data-from="book">⟦Layout &amp; video|排版与视频导出|レイアウトと動画⟧ ↗</button></div>
+<div class="row"><button data-tb="publish-book" data-show="mode=read" data-from="book">⟦Illustrate &amp; export video|批量补图与视频导出|挿絵の一括生成と動画出力⟧</button></div>
 </footer>
 </main>
 <script type="text/typebook">

@@ -2,10 +2,10 @@
   {
     "slug": "storybooks",
     "kind": "app",
-    "revision": 4,
+    "revision": 5,
     "description_i18n": {
       "en": "Write a picture book or a Daily English storyboard. Listen line by line, add illustrations and export a narrated video.",
-      "zh-CN": "从故事绘本或每日英语开始。逐句试听、改写分镜、配图，再到排版稿导出配音视频。",
+      "zh-CN": "从故事绘本或每日英语开始。逐句试听、改写分镜、批量补图，预览字幕并导出配音视频。",
       "ja": "絵本や毎日の英語の絵コンテを作り、一文ずつ試聴・編集。挿絵を添えて音声付き動画に書き出せます。"
     },
     "name_i18n": {
@@ -16,18 +16,18 @@
     "sources": {
       "en": {
         "path": "apps/storybooks/en.html",
-        "sha256": "032c58033ec4ef277a4b0a8f3e6f47e29f9a587dc9fdab4beadd29985f709d48",
-        "bytes": 36005
+        "sha256": "2b8d7186afe7957c7df2c57461a75c3eb2104861ff3f83c1980f3bc5c1fd15a1",
+        "bytes": 35936
       },
       "zh-CN": {
         "path": "apps/storybooks/zh-CN.html",
-        "sha256": "7c5529e178c51ebedabea5cf6531d700311008e6688bb050d492048543f44793",
-        "bytes": 35992
+        "sha256": "60107f9589d3c97657b40a68e219147327aa5c628fe5a3d99473b3238d3b9ae0",
+        "bytes": 35930
       },
       "ja": {
         "path": "apps/storybooks/ja.html",
-        "sha256": "e80e6125808c792e385bda37b396ed2ba0d35e21cccf934afb33dab32642a556",
-        "bytes": 36272
+        "sha256": "a7a197436d8143fa82ba27c1bdec41af81ffae1ce5d6571d3dfd42479a371714",
+        "bytes": 36150
       }
     },
     "files": {
@@ -95,18 +95,18 @@
     "packages": {
       "en": {
         "path": "apps/storybooks/en.typebook.zip",
-        "sha256": "673aeb63d32935a12460ce18ab5300f155a99efe3389844f25feffae4c4e8bc0",
-        "bytes": 82526
+        "sha256": "9eb3135a592ae6a94efadc42f65bf5603d7017d888c613617895a5552b8b67a3",
+        "bytes": 82455
       },
       "zh-CN": {
         "path": "apps/storybooks/zh-CN.typebook.zip",
-        "sha256": "00401ed80f261c0c9d11ac9d453a248927d1436a41686d3587f94a681c0214b0",
-        "bytes": 82973
+        "sha256": "0c57bf30ebbff52a2e22c04ff43c1c6a360721513b29aa8b4a7b1bd3fa442328",
+        "bytes": 82915
       },
       "ja": {
         "path": "apps/storybooks/ja.typebook.zip",
-        "sha256": "d81e38c8c22d0f3b71b0dc64264cf931f76279b2a3d5517de8c7ea35acc3ae5c",
-        "bytes": 83502
+        "sha256": "622b347994f388c4e4fe76f16a03b896b6f4cd9886bccd3ec9f64881a0d6d90a",
+        "bytes": 83378
       }
     },
     "cover": {
@@ -116,7 +116,6 @@
     },
     "hooks": [
       "ask",
-      "books",
       "files",
       "image",
       "keep",

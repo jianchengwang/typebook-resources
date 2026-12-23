@@ -98,9 +98,9 @@ footer{padding-top:12px;border-top:1px solid #ddd7c8}footer button{font-weight:5
 <div class="strip-head">
 <small>絵コンテ　<span data-bind="total"></span> ページ　·　挿絵あり <span data-bind="artCount"></span> / <span data-bind="total"></span></small>
 <h2 data-bind="title"></h2>
-<p>一文ずつ聞いて調整します。レイアウトのコピーで不足した挿絵をまとめて追加し、字幕を選んで MP4 に書き出せます。コピーは別に保存されます。</p>
+<p>一文ずつ試聴・編集し、不足した挿絵を追加。字幕を確認して音声付き MP4 を書き出せます。</p>
 <p data-show="sample">サンプルの灯台の絵はこの画面だけに表示されます。</p>
-<div class="row"><button class="export" data-tb="publish-book" data-from="book">動画用レイアウトを作成 ↗</button>
+<div class="row"><button class="export" data-tb="publish-book" data-from="book">挿絵の一括生成と動画出力</button>
 <button data-show="narration" data-tb="speak" data-from="narration">▷ 通して聴く</button>
 <button data-tb="update" data-action="resume">絵本に戻る</button></div></div>
 <article class="shot" data-show="book.pages.0.text">
@@ -262,7 +262,7 @@ footer{padding-top:12px;border-top:1px solid #ddd7c8}footer button{font-weight:5
 </div>
 <footer class="bar">
 <button data-tb="keep" data-from="title">＋ 本棚に保存</button>
-<div class="row"><button data-tb="books">レイアウト一覧</button><button data-tb="publish-book" data-show="mode=read" data-from="book">レイアウトと動画 ↗</button></div>
+<div class="row"><button data-tb="publish-book" data-show="mode=read" data-from="book">挿絵の一括生成と動画出力</button></div>
 </footer>
 </main>
 <script type="text/typebook">
