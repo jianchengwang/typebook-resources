@@ -87,18 +87,22 @@ export async function exportStorybookVideo(book: Storybook, signal: AbortSignal,
   const output = new Output({ format: new Mp4OutputFormat({ fastStart: 'in-memory' }), target: new BufferTarget() })
   const video = new CanvasSource(frame.canvas, videoConfig)
   const audio = new AudioBufferSource({ codec: 'aac', bitrate: 96000 })
-  output.addVideoTrack(video, { frameRate: fps })
+  output.addVideoTrack(video, { frameRate: fps * 2 })
   output.addAudioTrack(audio)
   const narrate = makeNarrator(signal, options, onVoice)
   let frameNumber = 0
-  async function writeSegment(frameCount: number, narration?: AudioBuffer, draw?: (index: number) => void) {
+  async function writeSegment(frameCount: number, narration?: AudioBuffer, draw?: (index: number) => void, smooth = false) {
     const samples = new AudioBuffer({ numberOfChannels: 1, length: frameCount * sampleRate / fps, sampleRate })
     if (narration) samples.getChannelData(0).set(narration.getChannelData(0))
     await audio.add(samples)
-    for (let index = 0; index < frameCount; index++) {
+    // Double the time resolution only while the page moves. Keep static
+    // captions at 24 fps and the audio timeline in exact 24 kHz samples.
+    const stride = smooth ? 1 : 2
+    for (let index = 0; index < frameCount * 2 / stride; index++) {
       signal.throwIfAborted()
       draw?.(index)
-      await video.add(frameNumber++ / fps, 1 / fps)
+      await video.add(frameNumber / (2 * fps), stride / (2 * fps))
+      frameNumber += stride
     }
   }
   try {
@@ -117,8 +121,8 @@ export async function exportStorybookVideo(book: Storybook, signal: AbortSignal,
         const steps = 15
         await writeSegment(steps, options?.sound === false ? undefined : paperRustle(), step => {
           frame.drawImage(art.canvas, 0, 0)
-          turnArtwork(frame, previous.canvas, (step + 1) / steps)
-        })
+          turnArtwork(frame, previous.canvas, (step + 1) / (steps * 2))
+        }, true)
       }
       if (!page.captions.length) await writeSegment(2 * fps)
       for (const { lines, chinese } of page.captions) {
