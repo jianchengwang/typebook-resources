@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-25-learning-surfaces",
+  "revision": "2026-12-25-word-orbit",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -33,7 +33,7 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 436,
-      "sha256": "2fabb2110135d7711a8504da24218f5034d64ca3ac400676ed3bd7fa5f0da8ac"
+      "sha256": "9cd61d7ab57309e8305e34b71248c08a924e0b06df286c8b7b133d52f191f715"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -47,15 +47,15 @@
     },
     "apps": {
       "path": "catalogs/apps.json",
-      "bytes": 44202,
-      "sha256": "8d9ae3f3d416adec6edfc6104d79746f591ce838988aaa71b6358d95c1207838"
+      "bytes": 48986,
+      "sha256": "fa7ef63ff1262f9ed688829fd98699e427a4e7e6ed67e6e6ee46d324bbd94a52"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 245071,
-      "sha256": "3647538e28f11cfc6cef913fcadc872b02386a004b3f528721088694b54b0cb6"
+      "bytes": 245605,
+      "sha256": "9faa3360e07eacffb3edd74402ba366a9a367790e37de0f62f05ef11c4bc0b66"
     }
   },
   "counts": {
@@ -75,9 +75,9 @@
     "courses": 22,
     "speaking_lessons": 288,
     "skills": 5,
-    "apps": 10
+    "apps": 11
   },
-  "total_bytes": 370800638,
+  "total_bytes": 371161328,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 325582,
-    "sha256": "df76ee9cd87d191e493e081218db4a269bf5b2a76e2df358d38c413838e075c5"
+    "bytes": 326158,
+    "sha256": "37474c064e8af2566da18b39ed439f3a0ad926f83f7a9de16f89296c97ecc598"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 952808,
-    "sha256": "3218be5c4df618b39f17efc149d729e320102f9531927439776c400f9d15a0af"
+    "bytes": 955932,
+    "sha256": "c5cb0a8a5dce687c82a6f56b92b6d6e30fc14490d63f8e9596cd5668f72907ac"
   }
 }

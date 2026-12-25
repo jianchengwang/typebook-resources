@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Word Orbit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3eb;color:#293d3f;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:64rem;margin:auto;padding:clamp(.8rem,2.3vw,1.8rem);overflow-wrap:anywhere}button,select{font:inherit;color:inherit}button{touch-action:manipulation;cursor:pointer}h1,h2,p{margin:0}
+header{display:grid;grid-template-columns:auto 1fr auto;gap:.9rem;align-items:center;padding:.25rem 0 1rem;border-bottom:1px solid #cdd5c8}.cover{width:clamp(3.2rem,8vw,5.1rem);aspect-ratio:320/162;border-radius:.4rem}h1{font-size:clamp(1.4rem,1.13rem + 1.5vw,2.3rem);line-height:1.1;letter-spacing:-.032em}.kicker{color:#4e6766;letter-spacing:.14em;font-weight:750;font-size:.66rem}.score{background:#f8e8ad;border:1px solid #d5c17a;border-radius:2rem;padding:.42rem .76rem;white-space:nowrap;font-size:.85rem}.score b{font-variant-numeric:tabular-nums;color:#493814}
+nav{display:flex;flex-wrap:wrap;gap:.42rem;align-items:center;padding:.8rem 0}.chip,footer button,section button:not(.orb),details button{background:#fffdf5;border:1px solid #a9b9b4;border-radius:.7rem;padding:.5rem .8rem;min-height:2.75rem;font-weight:650}.chip:hover,footer button:hover,section button:hover:not(.orb),details button:hover{background:#e7f3e9}nav .label{margin-right:.35rem;font-size:.8rem;color:#586968}nav:has(.g-all:not([hidden])) .c-all,nav:has(.g-home:not([hidden])) .c-home,nav:has(.g-out:not([hidden])) .c-out,nav:has(.g-food:not([hidden])) .c-food,nav:has(.g-daily:not([hidden])) .c-daily{background:#294d4b;color:#fffaf0;border-color:#294d4b}
+.clue{display:grid;grid-template-columns:1fr auto;gap:.45rem .9rem;align-items:center;background:#fffcf3;border:1px solid #d7d5c6;border-radius:.95rem .95rem .38rem .38rem;padding:clamp(.8rem,2.2vw,1.25rem)}.clue h2{font-size:clamp(1.16rem,1rem + .8vw,1.65rem);font-weight:650;line-height:1.22}.clue button{border-radius:.65rem}.clue .filled{background:#ffe7aa;color:#594216}
+.cells{display:flex;gap:.28rem;flex-wrap:wrap;grid-column:1/-1}.cell{position:relative;display:grid;place-items:center;min-width:2rem;min-height:2.2rem;background:#eaf2e7;border:1px solid #b9c9bd;border-radius:.33rem;font:750 1rem ui-monospace,monospace;color:#214d45}.cell:has(b:empty){background:#fff; border-style:dashed}.cell:has(.cursor:not([hidden])){border:2px solid #c4892b}.cell .cursor{width:.45rem;height:.13rem;border-radius:2px;background:#b67124;position:absolute;bottom:.38rem}
+.feedback{min-height:2rem;color:#425a5a;font-size:.85rem;padding:.25rem .12rem .05rem}.feedback .yes{color:#20594b;font-weight:750}.feedback .retry{color:#80502d}
+.board{position:relative;display:grid;place-items:center;isolation:isolate;min-height:clamp(14.5rem,38vw,21.5rem);background:radial-gradient(ellipse at 45% 29%,#fff7d7 0%,#edf2df 36%,#d6eae4 77%,#cee3df);border:1px solid #aac8be;border-radius:.85rem;perspective:42rem;overflow:hidden}.grid-bg{position:absolute;inset:0;background:radial-gradient(#4261684d .65px,transparent 1px) 0 0/18px 18px;mask-image:radial-gradient(ellipse,#0000 33%,black 100%);pointer-events:none}.board-tag{position:absolute;top:.55rem;left:.7rem;color:#4b6866;font-size:.63rem;font-weight:800;letter-spacing:.15em;z-index:1}
+.world{position:relative;width:100%;min-height:inherit;transform-style:preserve-3d;transform:rotateY(var(--yaw,0deg)) rotateX(5deg);pointer-events:none}.board:has(.yaw0:not([hidden])){--yaw:-37deg}.board:has(.yaw1:not([hidden])){--yaw:-19deg}.board:has(.yaw3:not([hidden])){--yaw:19deg}.board:has(.yaw4:not([hidden])){--yaw:37deg}
+.ellipse{position:absolute;left:50%;top:52%;width:78%;height:63%;border:1px solid #67948c99;border-radius:50%;transform:translate(-50%,-50%) rotateX(61deg);pointer-events:none}.ellipse.alt{width:61%;height:69%;transform:translate(-50%,-50%) rotateX(43deg) rotate(-20deg);border-color:#93894e77;border-style:dashed}.ellipse.core{width:14%;height:48%;background:radial-gradient(ellipse,#ffefb888,transparent 72%);border:0;transform:translate(-50%,-50%)}.core::after{content:'';position:absolute;top:46%;left:46%;width:.5rem;height:.5rem;border-radius:100%;background:#fff8d8;box-shadow:0 0 1.5rem .8rem #ffd87364}
+.tile{position:absolute;left:var(--x);top:var(--y);transform:translate3d(-50%,-50%,var(--z));transform-style:preserve-3d}.orb{position:relative;display:grid;place-items:center;pointer-events:auto;width:clamp(2.95rem,7.7vw,4.6rem);height:clamp(2.95rem,7.7vw,4.6rem);padding:0;border-radius:50%;border:2px solid var(--outline);color:var(--ink);background:radial-gradient(circle at 38% 24%,#fff9e9,var(--tint) 72%);box-shadow:inset 0 0 0 3px #ffffff82,0 .28rem 0 var(--shade),0 .4rem .72rem #31535342;font:750 clamp(1.2rem,.93rem + 1.65vw,2rem) ui-monospace,monospace;transform:rotateY(calc(-1 * var(--yaw,0deg))) rotateX(-5deg)}.orb:hover{filter:brightness(1.08)}.orb:active{box-shadow:inset 0 0 0 3px #ffffff82,0 .09rem 0 var(--shade)}.tile:has(.hinted:not([hidden])) .orb{outline:3px solid #986826;outline-offset:4px}
+.t0{--x:23%;--y:31%;--z:-3rem}.t1{--x:48%;--y:26%;--z:1.5rem}.t2{--x:75%;--y:33%;--z:2.7rem}.t3{--x:69%;--y:64%;--z:-1.3rem}.t4{--x:37%;--y:71%;--z:2.1rem}.t5{--x:16%;--y:63%;--z:-1.1rem}.t6{--x:54%;--y:52%;--z:4.2rem}.t7{--x:87%;--y:57%;--z:-2rem}
+.tile:nth-of-type(4n+1){--tint:#bee7d3;--shade:#78b29f;--outline:#80b5a8;--ink:#254d40}.tile:nth-of-type(4n+2){--tint:#cfd5f4;--shade:#969fc9;--outline:#979fca;--ink:#3e3963}.tile:nth-of-type(4n+3){--tint:#ffd8cb;--shade:#d79783;--outline:#d79783;--ink:#623d30}.tile:nth-of-type(4n){--tint:#ffe3a4;--shade:#d4b368;--outline:#c2a365;--ink:#583f18}
+.yaw-controls{position:absolute;bottom:.58rem;left:.7rem;right:.7rem;display:flex;gap:.42rem;justify-content:space-between;align-items:center;color:#486766;font-size:.75rem;z-index:2}.yaw-controls button{font-size:1rem;padding:.34rem .65rem!important;background:#fffcf2!important}
+footer{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem;margin-block:.8rem}.primary{background:#294d4b!important;color:white}.primary:hover{background:#36635f!important}.answer{background:#fdf9ea;border-left:.22rem solid #8fb7a4;padding:.7rem .85rem;margin-top:.65rem;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.answer p{flex-basis:100%;font-family:Georgia,serif;font-size:1.2rem}
+details{margin-top:.9rem;background:#fffcf3;border:1px solid #d9d6c8;border-radius:.6rem;padding:.45rem .76rem}.notebook summary{cursor:pointer;font-weight:700;min-height:2rem;padding:.26rem 0}.notebook p{margin:.55rem 0;color:#546564}.notebook .entries{white-space:pre-line;max-height:14rem;overflow:auto;font-size:.93rem;color:#304b4a}.tipline{font-size:.75rem;color:#576d6c;margin-top:.68rem}
+:focus-visible{outline:3px solid #396988;outline-offset:3px}.orb:focus-visible{outline:3px solid #396988;outline-offset:4px}.cell b:empty{visibility:hidden}
+@media(prefers-reduced-motion:no-preference){.world,.orb{transition:transform 340ms cubic-bezier(.2,.78,.28,1)}}
+@media(max-width:34rem){header{gap:.63rem}.board-tag{display:none}nav{gap:.36rem}.chip,footer button{padding:.43rem .62rem}.score{padding:.31rem .53rem}.clue{gap:.5rem}.cell{min-width:1.89rem}.yaw-controls small{font-size:.66rem}.board{perspective:27rem}}
+</style></head><body><main data-tb="app" data-state-file="data.json">
+<header><img class="cover" data-asset="cover.png" alt=""><div><p class="kicker">TYPEBOOK PLAYROOM</p><h1>Word Orbit</h1></div><span class="score">Solved <b data-bind="score"></b></span></header>
+<nav aria-label="Word scenes"><small class="label">Scene</small>
+<span class="g-all" data-show="group=all" aria-hidden="true"></span>
+<button type="button" data-tb="update" data-action="set-all" class="chip c-all">All</button>
+<span class="g-home" data-show="group=home" aria-hidden="true"></span>
+<button type="button" data-tb="update" data-action="set-home" class="chip c-home">Home</button>
+<span class="g-out" data-show="group=out" aria-hidden="true"></span>
+<button type="button" data-tb="update" data-action="set-out" class="chip c-out">Out &amp; about</button>
+<span class="g-food" data-show="group=food" aria-hidden="true"></span>
+<button type="button" data-tb="update" data-action="set-food" class="chip c-food">Food &amp; drinks</button>
+<span class="g-daily" data-show="group=daily" aria-hidden="true"></span>
+<button type="button" data-tb="update" data-action="set-daily" class="chip c-daily">Everyday words</button></nav>
+<section class="clue" aria-label="Word clue">
+<div><p class="kicker"><span data-show="review">SAVED REVIEW · </span><b data-bind="prompt"></b> LETTERS</p><h2 data-bind="clue"></h2></div>
+<button type="button" data-tb="update" data-action="star" data-show="favorite=false">☆ Save</button><button type="button" data-tb="update" data-action="star" class="filled" data-show="favorite">★ Saved</button><div class="cells" role="group" aria-label="Spelling so far"><span class="cell" data-show="cells.0.show"><b data-bind="cells.0.letter"></b><i class="cursor" data-show="cells.0.next" aria-hidden="true"></i></span><span class="cell" data-show="cells.1.show"><b data-bind="cells.1.letter"></b><i class="cursor" data-show="cells.1.next" aria-hidden="true"></i></span><span class="cell" data-show="cells.2.show"><b data-bind="cells.2.letter"></b><i class="cursor" data-show="cells.2.next" aria-hidden="true"></i></span><span class="cell" data-show="cells.3.show"><b data-bind="cells.3.letter"></b><i class="cursor" data-show="cells.3.next" aria-hidden="true"></i></span><span class="cell" data-show="cells.4.show"><b data-bind="cells.4.letter"></b><i class="cursor" data-show="cells.4.next" aria-hidden="true"></i></span><span class="cell" data-show="cells.5.show"><b data-bind="cells.5.letter"></b><i class="cursor" data-show="cells.5.next" aria-hidden="true"></i></span><span class="cell" data-show="cells.6.show"><b data-bind="cells.6.letter"></b><i class="cursor" data-show="cells.6.next" aria-hidden="true"></i></span></div></section>
+<div class="feedback" role="status" aria-live="polite" aria-atomic="true">
+<span data-show="feedback=idle">Tap the letters in order. No timer.</span>
+<span class="retry" data-show="feedback=miss">Not that letter yet. Try another.</span>
+<span data-show="feedback=hint">Look for the ringed letter.</span>
+<span class="yes" data-show="feedback=done">Word complete: <b data-bind="word" lang="en"></b></span>
+<span data-show="feedback=empty">Save a word first to start a review.</span></div>
+<section class="board" aria-label="Rotating letter orbit">
+<span class="board-tag" aria-hidden="true">ORBIT / 01</span><div class="grid-bg" aria-hidden="true"></div><span class="yaw0" data-show="angle=0" aria-hidden="true"></span><span class="yaw1" data-show="angle=1" aria-hidden="true"></span><span class="yaw2" data-show="angle=2" aria-hidden="true"></span><span class="yaw3" data-show="angle=3" aria-hidden="true"></span><span class="yaw4" data-show="angle=4" aria-hidden="true"></span><div class="world"><i class="ellipse"></i><i class="ellipse alt"></i><i class="ellipse core"></i><div class="tile t0" data-show="tiles.0.show"><i class="hinted" data-show="tiles.0.hint" aria-hidden="true"></i><button type="button" data-tb="update" data-action="tile-0" class="orb" data-bind="tiles.0.letter"></button></div><div class="tile t1" data-show="tiles.1.show"><i class="hinted" data-show="tiles.1.hint" aria-hidden="true"></i><button type="button" data-tb="update" data-action="tile-1" class="orb" data-bind="tiles.1.letter"></button></div><div class="tile t2" data-show="tiles.2.show"><i class="hinted" data-show="tiles.2.hint" aria-hidden="true"></i><button type="button" data-tb="update" data-action="tile-2" class="orb" data-bind="tiles.2.letter"></button></div><div class="tile t3" data-show="tiles.3.show"><i class="hinted" data-show="tiles.3.hint" aria-hidden="true"></i><button type="button" data-tb="update" data-action="tile-3" class="orb" data-bind="tiles.3.letter"></button></div><div class="tile t4" data-show="tiles.4.show"><i class="hinted" data-show="tiles.4.hint" aria-hidden="true"></i><button type="button" data-tb="update" data-action="tile-4" class="orb" data-bind="tiles.4.letter"></button></div><div class="tile t5" data-show="tiles.5.show"><i class="hinted" data-show="tiles.5.hint" aria-hidden="true"></i><button type="button" data-tb="update" data-action="tile-5" class="orb" data-bind="tiles.5.letter"></button></div><div class="tile t6" data-show="tiles.6.show"><i class="hinted" data-show="tiles.6.hint" aria-hidden="true"></i><button type="button" data-tb="update" data-action="tile-6" class="orb" data-bind="tiles.6.letter"></button></div></div><div class="yaw-controls"><button type="button" data-tb="update" data-action="turn-left" aria-label="Rotate left">↶</button><small>Turn the orbit</small><button type="button" data-tb="update" data-action="turn-right" aria-label="Rotate right">↷</button></div></section><footer><button type="button" data-tb="update" data-action="hint" data-show="done=false">Hint</button><button type="button" data-tb="update" data-action="redo">Reset word</button><button type="button" data-tb="update" data-action="next" class="primary">Next word →</button></footer><section class="answer" data-show="done"><p data-bind="example" lang="en"></p>
+<button type="button" data-tb="speak" data-from="word">Hear the word</button>
+<button type="button" data-tb="type" data-from="example">Type the example</button></section>
+<details class="notebook" data-bind="notebookOpen"><summary>Saved words · <b data-bind="pinCount"></b></summary>
+<p>Saved on this device for this copy. Review uses only these words.</p>
+<div class="entries" lang="en" data-bind="preview"></div><button type="button" data-tb="update" data-action="review">Start saved-word review</button><button type="button" data-tb="update" data-action="set-all">All scenes</button></details>
+<p class="tipline">Keyboard: Tab to a tile and press Enter or Space.</p>
+</main><script type="text/typebook">
+const s=TypeBook.storage.load(), a=TypeBook.action, deck=TypeBook.files.json("examples.json")
+if(!Array.isArray(deck)||!deck.length||deck.length>80||deck.some(w=>!w||typeof w.word!=="string"||!/^[a-z]{3,7}$/.test(w.word)||!["home","out","food","daily"].includes(w.group)||typeof w.clue!=="string"||!w.clue.trim()||w.clue.length>160||typeof w.example!=="string"||!w.example.trim()||w.example.length>200)||new Set(deck.map(w=>w.word)).size!==deck.length)throw Error()
+if(!Number.isInteger(s.index)||!deck[s.index])s.index=0
+s.pinned=Array.isArray(s.pinned)?[...new Set(s.pinned.filter(i=>Number.isInteger(i)&&deck[i]))]:[]
+function start(index){
+  s.index=index
+  s.angle=2
+  s.pos=0
+  s.used=[]
+  s.done=false
+  s.hint=-1
+  s.feedback="idle"
+  const letters=deck[index].word.toUpperCase().split("")
+  for(let i=letters.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1))
+    ;[letters[i],letters[j]]=[letters[j],letters[i]]
+  }
+  if(letters.join("")===deck[index].word.toUpperCase())letters.push(letters.shift())
+  s.tiles=letters.map(letter=>({letter,show:true,hint:false}))
+}
+function eligible(){
+  return deck.map((w,i)=>i).filter(i=>s.review?s.pinned.includes(i):s.group==="all"||deck[i].group===s.group)
+}
+if(a.startsWith("set-")&&["all","home","out","food","daily"].includes(a.slice(4))){
+  s.group=a.slice(4)
+  s.review=false
+  const first=eligible()[0]
+  if(first!==undefined)start(first)
+  else s.feedback="empty"
+}else if(a==="review"){
+  if(s.pinned.length){s.review=true;s.group="saved";start(eligible()[0])}
+  else s.feedback="empty"
+}else if(a==="star"){
+  const found=s.pinned.indexOf(s.index)
+  if(found<0)s.pinned.push(s.index)
+  else s.pinned.splice(found,1)
+}else if(a==="next"){
+  const list=eligible(), here=list.indexOf(s.index)
+  if(list.length)start(list[(here+1)%list.length])
+  else s.feedback="empty"
+}else if(a==="redo"){
+  start(s.index)
+}else if(a==="turn-left"||a==="turn-right"){
+  const step=a==="turn-left"?-1:1
+  s.angle=(s.angle+step+5)%5
+}else if(a==="hint"&&!s.done){
+  s.hint=s.tiles.findIndex((t,i)=>!s.used.includes(i)&&t.letter===deck[s.index].word[s.pos].toUpperCase())
+  s.feedback="hint"
+}else if(/^tile-[0-6]$/.test(a)&&!s.done){
+  const i=Number(a.slice(-1)), t=s.tiles[i]
+  if(t&&!s.used.includes(i)){
+    s.hint=-1
+    if(t.letter===deck[s.index].word[s.pos].toUpperCase()){
+      s.used.push(i)
+      s.pos++
+      s.done=s.pos===deck[s.index].word.length
+      if(s.done)s.score++
+      s.feedback=s.done?"done":"idle"
+    }else s.feedback="miss"
+  }
+}
+const w=deck[s.index]
+s.word=w.word
+s.example=w.example
+s.clue=w.clue
+s.prompt=String(w.word.length)
+s.tiles=s.tiles.map((t,i)=>({letter:t.letter,show:!s.used.includes(i),hint:s.hint===i}))
+s.cells=w.word.toUpperCase().split("").map((letter,i)=>({letter:i<s.pos?letter:"",show:true,next:i===s.pos}))
+s.favorite=s.pinned.includes(s.index)
+s.pinCount=s.pinned.length
+s.preview=s.pinned.length?s.pinned.map(i=>deck[i].word+"  ·  "+deck[i].clue).join("\n"):"—"
+TypeBook.storage.save(s)
+</script></body></html>

@@ -16,6 +16,7 @@
 | 日志手帐 | [下载](trail-journal/zh-CN.typebook.zip) | [Download](trail-journal/en.typebook.zip) | [ダウンロード](trail-journal/ja.typebook.zip) |
 | 章节阅览室 | [下载](chapter-atlas/zh-CN.typebook.zip) | [Download](chapter-atlas/en.typebook.zip) | [ダウンロード](chapter-atlas/ja.typebook.zip) |
 | 对照打字台 | [下载](typing-studio/zh-CN.typebook.zip) | [Download](typing-studio/en.typebook.zip) | [ダウンロード](typing-studio/ja.typebook.zip) |
+| 字母轨道 | [下载](word-orbit/zh-CN.typebook.zip) | [Download](word-orbit/en.typebook.zip) | [ダウンロード](word-orbit/ja.typebook.zip) |
 
 | 应用 | 第一次可以试试 | 完整源文件 |
 | --- | --- | --- |
@@ -27,6 +28,9 @@
 | 追剧学英语 | 用播放器上方工具查找剧集或导入字幕，翻卡、跟打、导出 Anki 和 Markdown | [中文](episode-vocab/zh-CN.html) · [English](episode-vocab/en.html) · [日本語](episode-vocab/ja.html) |
 | 僵尸狙击 | 选择词库，点上方播放键，赶在僵尸靠近前打完目标词块 | [中文](zombie-sniper/zh-CN.html) · [English](zombie-sniper/en.html) · [日本語](zombie-sniper/ja.html) |
 | 日志手帐 | 听一篇小记，试着用两三句话写下自己的经历 | [中文](trail-journal/zh-CN.html) · [English](trail-journal/en.html) · [日本語](trail-journal/ja.html) |
+| 字母轨道 | 转动 3D 轨道，按词义顺序点击字母；收藏错词，再练一遍 | [中文](word-orbit/zh-CN.html) · [English](word-orbit/en.html) · [日本語](word-orbit/ja.html) |
+
+「字母轨道」的旋转拼词思路参考 [cakeHU 的公开演示](https://x.com/hchunchun4/status/2136378165434175619)，画面、交互代码、词义线索和例句由 TypeBook 独立实现，不含原视频或音轨。
 
 ## 从一个可用的例子开始
 

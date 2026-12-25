@@ -1431,5 +1431,155 @@
     "hooks": [
       "files"
     ]
+  },
+  {
+    "slug": "word-orbit",
+    "kind": "app",
+    "revision": 1,
+    "offline": true,
+    "description_i18n": {
+      "en": "Turn a 3D orbit and tap letters in order. Find 32 everyday words in four scenes, with hints and a saved-word review. No timer or model setup.",
+      "zh-CN": "转动 3D 轨道，按词义顺序点字母。32 个生活词、4 个主题，支持提示、生词收藏和专项复习。没有倒计时，无需配置模型。",
+      "ja": "3D 軌道を回し、文字を順番に選ぼう。4 テーマの身近な 32 語を、ヒントや保存した単語の復習で練習。時間制限やモデル設定はありません。"
+    },
+    "name_i18n": {
+      "en": "Word Orbit",
+      "zh-CN": "字母轨道",
+      "ja": "ことばの軌道"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/word-orbit/en.html",
+        "sha256": "ec7d274552091beab4534389bacc363ff937862ceabaaefb1bf82eb3e3cd1564",
+        "bytes": 17065
+      },
+      "zh-CN": {
+        "path": "apps/word-orbit/zh-CN.html",
+        "sha256": "b38c1f6bfa5a932b42f609166f2151999126465848d24b4230f6b77780cbf5ca",
+        "bytes": 17116
+      },
+      "ja": {
+        "path": "apps/word-orbit/ja.html",
+        "sha256": "5aa9a134dd1cd650d0b4fc10010fb2bac2cf503c069536c2fd9055b3aa021764",
+        "bytes": 17341
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-orbit/en.data.json",
+            "sha256": "33eefc0e0e65fdebd642e5d5490deaf79ab799df9eb03fc910eb9323c222ac84",
+            "bytes": 996
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-orbit/en.examples.json",
+            "sha256": "1edf920eed9c75b5b86182881c2f0268e0d4548411b37d144a072a1e52964c49",
+            "bytes": 4682
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-orbit/cover.png",
+            "sha256": "50ed584964cc72090d2c97f9d861cc0cf1b7e072bbf364d74f3f6edbade93bc9",
+            "bytes": 17260
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-orbit/zh-CN.data.json",
+            "sha256": "28ef3b91085a419187398b8ff0158da2cc01cd33bfccedddca446285bd9c2d35",
+            "bytes": 981
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-orbit/zh-CN.examples.json",
+            "sha256": "05279b644fd6ceae509f359fe39412524eae0de2370db9812ebe9f689c22d050",
+            "bytes": 3983
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-orbit/cover.png",
+            "sha256": "50ed584964cc72090d2c97f9d861cc0cf1b7e072bbf364d74f3f6edbade93bc9",
+            "bytes": 17260
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-orbit/ja.data.json",
+            "sha256": "28ef3b91085a419187398b8ff0158da2cc01cd33bfccedddca446285bd9c2d35",
+            "bytes": 981
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-orbit/ja.examples.json",
+            "sha256": "bd891badae3ce29f4ffc7e15462f5b2ca6566c33fe346f25d948d731bb210b8b",
+            "bytes": 4016
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-orbit/cover.png",
+            "sha256": "50ed584964cc72090d2c97f9d861cc0cf1b7e072bbf364d74f3f6edbade93bc9",
+            "bytes": 17260
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/word-orbit/en.typebook.zip",
+        "sha256": "9c879f00acbd14b7f462c2217ee29e7bd18423f4b66007e7662320ab9a5d0ad8",
+        "bytes": 80180
+      },
+      "zh-CN": {
+        "path": "apps/word-orbit/zh-CN.typebook.zip",
+        "sha256": "86d5fd9ca85cce54cf328666a568c89163cd5d95150de8bcabe4db4f1ac98848",
+        "bytes": 78594
+      },
+      "ja": {
+        "path": "apps/word-orbit/ja.typebook.zip",
+        "sha256": "d84f131b75fa398a14ece0fa238e8eb969a8607e061a92a0c77091231c16d2f4",
+        "bytes": 78947
+      }
+    },
+    "cover": {
+      "path": "apps/word-orbit/cover.svg",
+      "sha256": "41480d0ba854b2f4a0f45da82393247312b2386a6159f8d016344d847043272f",
+      "bytes": 1263
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
   }
 ]

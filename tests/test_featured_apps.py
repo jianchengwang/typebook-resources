@@ -153,10 +153,10 @@ class FeaturedCatalogTest(unittest.TestCase):
         catalog = apps.build(ROOT)
         self.assertEqual(catalog, read(apps.CATALOG))
         profile = read('profiles/default.json')
-        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio'])
+        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit'])
         inventory = {f['path']: f for f in load_manifest(ROOT)['files']}
         refs = list(apps.source_refs(catalog))
-        self.assertEqual(len(refs), 151)
+        self.assertEqual(len(refs), 167)
         for path in {ref['path'] for ref in refs}:
             self.assertEqual(profile['files'].count(path), 1)
         self.assertNotIn('workspaces', profile)
@@ -173,13 +173,16 @@ class FeaturedCatalogTest(unittest.TestCase):
                 self.assertEqual(len(data), ref['bytes'])
                 self.assertEqual(hashlib.sha256(data).hexdigest(), ref['sha256'])
                 self.assertEqual(inventory[path]['sha256'], ref['sha256'])
-                page = apps.read_page(ROOT, path, locale, surface=app.get('surface'))[0]
+                page = apps.read_page(ROOT, path, locale, surface=app.get('surface'), offline=app.get('offline',False))[0]
                 self.assertEqual(page['title'], app['name_i18n'][locale])
                 self.assertIn(':focus-visible', page['html'])
                 if 'surface' in app:
                     self.assertNotIn('<script', page['html'])
                     self.assertEqual(app['hooks'], ['files'])
                     self.assertIn('data-surface="' + app['surface'] + '"', page['html'])
+                elif app.get('offline'):
+                    self.assertEqual(app['hooks'], ['files','speak','storage','type'])
+                    self.assertNotIn('data-tb="ask"', page['html'])
                 else:
                     self.assertIn('TypeBook.result', page['html'])
                 self.assertNotIn('⟦', page['html'])
@@ -215,6 +218,22 @@ class FeaturedCatalogTest(unittest.TestCase):
                 shutil.copy(ROOT/'apps/typing-studio/en.data.json', root/'en.data.json')
                 with self.assertRaises(ValueError):
                     apps.read_page(root,'test.html','en',surface='typing@1')
+
+    def test_word_orbit_carries_localized_cards_and_real_rotation(self):
+        for locale in apps.LOCALES:
+            prefix = f'apps/word-orbit/{locale}'
+            cards = read(prefix + '.examples.json')
+            state = read(prefix + '.data.json')
+            self.assertEqual(len({entry['word'] for entry in cards}), 32)
+            self.assertEqual({row['group'] for row in cards}, {'home','out','food','daily'})
+            self.assertTrue(all(re.fullmatch(r'[a-z]{3,7}', row['word']) for row in cards))
+            self.assertEqual(sorted(row['letter'] for row in state['tiles']), sorted(cards[0]['word'].upper()))
+            self.assertEqual(state['pinned'], [])
+            page = (ROOT / (prefix + '.html')).read_text()
+            self.assertIn('perspective:', page)
+            self.assertIn('transform-style:preserve-3d', page)
+            self.assertIn('prefers-reduced-motion', page)
+            self.assertNotRegex(page, r'localStorage|fetch\(|audio/|data-tb="image"|data-tb="ask"')
 
     def test_featured_apps_are_portable_and_do_not_contain_personal_data(self):
         catalog = apps.build(ROOT)

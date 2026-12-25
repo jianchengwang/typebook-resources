@@ -110,7 +110,7 @@ class Page(HTMLParser):
         if self.stack and self.stack[-1] == 'script':
             self.script += data
 
-    def verify(self, locale):
+    def verify(self, locale, offline=False):
         require(not self.stack and self.language == locale and self.state and
                 0 < len(self.title.strip()) <= 80 and self.title.strip() == self.title and
                 all(self.tags.count(tag) == 1 for tag in ('html','head','title','body','main')),
@@ -122,9 +122,14 @@ class Page(HTMLParser):
             return
         require(self.tags.count('script') == 1, 'Incomplete app')
         require(0 < len(self.script) <= 32000 and 'TypeBook.storage' in self.script, 'Incomplete rules')
-        require(any(c.get('data-then') for c in self.controls), 'Missing model workflow')
-        require({'keep','works','ask','speak','type'} <= {c['data-tb'] for c in self.controls},
-                'Featured apps must support saving, generation and English practice')
+        used = {c['data-tb'] for c in self.controls}
+        if offline:
+            require({'update','speak','type'} <= used and not used & {'ask','image','publish-book'},
+                    'Offline practice apps must not invoke model generation or publication')
+        else:
+            require(any(c.get('data-then') for c in self.controls), 'Missing model workflow')
+            require({'keep','works','ask','speak','type'} <= used,
+                    'Featured apps must support saving, generation and English practice')
         for c in self.controls:
             kind = c['data-tb']
             if kind in ('ask','image'):
@@ -144,7 +149,7 @@ class Page(HTMLParser):
                         'Unbound update button')
 
 
-def read_page(root, relative, locale, actions=None, surface=None):
+def read_page(root, relative, locale, actions=None, surface=None, offline=False):
     path = safe_path(root, relative)
     require(path.is_file() and not path.is_symlink() and not path.parent.is_symlink()
             and path.stat().st_size <= 100000, 'Invalid app source ' + relative)
@@ -160,7 +165,7 @@ def read_page(root, relative, locale, actions=None, surface=None):
     page.state = json.loads(initial.read_bytes())
     require(isinstance(page.state, dict), 'Invalid app data')
     require(page.surface == surface, 'Route surface declaration differs from catalogue')
-    page.verify(locale)
+    page.verify(locale,offline)
     if actions is not None:
         actions.update(c['data-tb'] for c in page.controls if c['data-tb'] != 'update')
     return {'type':'html', 'title':page.title, 'html':html}, body_ref(relative, data)
@@ -209,7 +214,10 @@ def build(root, write=False):
         surface = row.get('surface')
         if 'surface' in row:
             require(surface in SURFACES, 'Invalid route surface version')
-        keys = {'slug','description_i18n','kind','revision'} | ({'surface'} if surface else set())
+        offline = row.get('offline', False)
+        if 'offline' in row:
+            require(offline is True and not surface, 'Invalid offline practice declaration')
+        keys = {'slug','description_i18n','kind','revision'} | ({'surface'} if surface else set()) | ({'offline'} if offline else set())
         require(set(row)==keys and row['kind']=='app' and
                 type(row['revision']) is int and row['revision']>0, 'Invalid app metadata')
         slug = row['slug']
@@ -271,7 +279,7 @@ def build(root, write=False):
                 files.append({'kind':'text','name':name,'body':body_ref(relative_data,body)})
             files.append({'kind':'image','name':'cover.png','body':body_ref(f'apps/{slug}/cover.png',picture)})
             actions = {'files'} if surface else {'storage','files'}
-            page, row['sources'][locale] = read_page(root,relative,locale,actions,surface)
+            page, row['sources'][locale] = read_page(root,relative,locale,actions,surface,offline)
             require(row.setdefault('hooks', sorted(actions)) == sorted(actions), 'Inconsistent platform actions')
             require(page['html']==rendered, 'Regenerate '+relative+' with tools/featured_apps.py --write')
             row['name_i18n'][locale] = page['title']
