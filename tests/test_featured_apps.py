@@ -153,10 +153,10 @@ class FeaturedCatalogTest(unittest.TestCase):
         catalog = apps.build(ROOT)
         self.assertEqual(catalog, read(apps.CATALOG))
         profile = read('profiles/default.json')
-        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit'])
+        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit','word-switch-sprint'])
         inventory = {f['path']: f for f in load_manifest(ROOT)['files']}
         refs = list(apps.source_refs(catalog))
-        self.assertEqual(len(refs), 167)
+        self.assertEqual(len(refs), 183)
         for path in {ref['path'] for ref in refs}:
             self.assertEqual(profile['files'].count(path), 1)
         self.assertNotIn('workspaces', profile)
@@ -218,6 +218,22 @@ class FeaturedCatalogTest(unittest.TestCase):
                 shutil.copy(ROOT/'apps/typing-studio/en.data.json', root/'en.data.json')
                 with self.assertRaises(ValueError):
                     apps.read_page(root,'test.html','en',surface='typing@1')
+
+    def test_word_switch_sprint_contains_a_trilingual_deck_with_plausible_distractors(self):
+        for locale in apps.LOCALES:
+            base = f'apps/word-switch-sprint/{locale}'
+            words = read(base+'.examples.json')
+            self.assertEqual(len({item['word'] for item in words}), 24)
+            self.assertEqual(len({item['meaning'] for item in words}), 24)
+            self.assertEqual([sum(item['group']==i for item in words) for i in range(8)], [3]*8)
+            for item in words:
+                self.assertIn(item['word'], item['example'].lower())
+            html = (ROOT / (base+'.html')).read_text()
+            self.assertIn('data-word-switch="1"',html)
+            self.assertNotRegex(html, 'data-tb="(?:ask|image|publish-book)"')
+            with ZipFile(ROOT / (base+'.typebook.zip')) as package:
+                entry = json.loads(package.read('resources/0001.json'))
+                self.assertEqual({f['name'] for f in entry['assets']}, {'data.json','examples.json','cover.png'})
 
     def test_word_orbit_carries_localized_cards_and_real_rotation(self):
         for locale in apps.LOCALES:

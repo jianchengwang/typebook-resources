@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>三轨冲刺</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1229;color:#f5fcff;font:16px/1.5 system-ui,sans-serif}main{max-width:950px;margin:auto;padding:clamp(14px,4vw,35px)}[hidden]{display:none!important}.sprint-fallback{padding:clamp(16px,4vw,30px);border:1px solid #425377;border-radius:20px;background:#171f3b}.sprint-fallback img{display:block;width:min(100%,320px);height:auto;border-radius:12px}.sprint-fallback button{padding:10px 14px;background:#381e59;color:#fff;border:1px solid #6976ac;border-radius:10px;font:inherit}.sprint-fallback button:focus-visible{outline:3px solid #ffde77;outline-offset:3px}
+</style></head><body><main data-tb="app" data-state-file="data.json" data-word-switch="1">
+<section class="sprint-fallback"><img data-asset="cover.png" alt="">
+<h1>三轨冲刺</h1><p>在 TypeBook 精选应用里可以限时切换三条赛道。这里可先试一个可移植的单词样例。</p>
+<p data-bind="sample" lang="en">courier</p><p data-bind="meaning">快递员</p>
+<button type="button" data-tb="update" data-action="next">下一个样例</button><button type="button" data-tb="speak" data-from="sample">听读</button><button type="button" data-tb="type" data-from="sample">打字练习</button>
+</section>
+<script type="text/typebook">
+const deck = TypeBook.files.json("examples.json"), s = TypeBook.storage.load();
+if (!Array.isArray(deck) || !deck.length) throw Error();
+const i = Number.isSafeInteger(s.sampleIndex) ? Math.max(0,s.sampleIndex) : 0;
+if (TypeBook.action === "next") {
+  s.sampleIndex = (i + 1) % deck.length;
+  s.sample = deck[s.sampleIndex].word;
+  s.meaning = deck[s.sampleIndex].meaning;
+  TypeBook.storage.save(s);
+}
+</script></main></body></html>

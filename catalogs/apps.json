@@ -1581,5 +1581,155 @@
       "storage",
       "type"
     ]
+  },
+  {
+    "slug": "word-switch-sprint",
+    "kind": "app",
+    "revision": 1,
+    "offline": true,
+    "description_i18n": {
+      "en": "Race down three lanes. Pick the right meaning before the gate, keep your streak as it speeds up, then retry missed words.",
+      "zh-CN": "限时冲过三条赛道，抢在到门前切到正确释义。关卡越跑越快，错词可以再冲一轮。",
+      "ja": "３レーンを疾走。ゲートまでに正しい意味を選び、加速しながら連続正解を狙おう。苦手な単語は再挑戦できます。"
+    },
+    "name_i18n": {
+      "en": "Word Switch Sprint",
+      "zh-CN": "三轨冲刺",
+      "ja": "英単語レーンラン"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/word-switch-sprint/en.html",
+        "sha256": "c89fcc1378645037f08f8aac77513c2a7a4338d767dc63583fcc5710d37b9c63",
+        "bytes": 1864
+      },
+      "zh-CN": {
+        "path": "apps/word-switch-sprint/zh-CN.html",
+        "sha256": "4e36e0e8d5797373705ab2bbafaea9ad7cfc366129e4d84db8fcfbb2270d0c13",
+        "bytes": 1860
+      },
+      "ja": {
+        "path": "apps/word-switch-sprint/ja.html",
+        "sha256": "850b04af38475a6634a46b5e0f8ca3d91e099f870268b1962265c58a8a420a7f",
+        "bytes": 1904
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-switch-sprint/en.data.json",
+            "sha256": "34f0e09a24a0670ac46ad4b7247693218c3f024b148d94daf23647698d42d153",
+            "bytes": 80
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-switch-sprint/en.examples.json",
+            "sha256": "7c0e5e336b93739ecd4f56ff7a944d0ba077e37600b0620fc7b34a46d3d11924",
+            "bytes": 3445
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-switch-sprint/cover.png",
+            "sha256": "f084120320ce3c4049e1c24f87c668185486fdff19341797d5542734629738e9",
+            "bytes": 6044
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-switch-sprint/zh-CN.data.json",
+            "sha256": "2213b45692cb98bc35383cfd43219f896aebe85538adb79bb45b23a579338e3e",
+            "bytes": 72
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-switch-sprint/zh-CN.examples.json",
+            "sha256": "2b0b3571439dbc0e03764a2c1b2a1a6fdc96f0d49f43ac368ca99ed8d3a80904",
+            "bytes": 3086
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-switch-sprint/cover.png",
+            "sha256": "f084120320ce3c4049e1c24f87c668185486fdff19341797d5542734629738e9",
+            "bytes": 6044
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-switch-sprint/ja.data.json",
+            "sha256": "eeac8b130fa975019364c94aaab967cdf0d2dd13b24bb1d6098efeb06286dc60",
+            "bytes": 72
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-switch-sprint/ja.examples.json",
+            "sha256": "6cfe9063d789e7e9d0ec24bfa75d23dfc6ec456de222bc65a32d852be7d7a94a",
+            "bytes": 3149
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-switch-sprint/cover.png",
+            "sha256": "f084120320ce3c4049e1c24f87c668185486fdff19341797d5542734629738e9",
+            "bytes": 6044
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/word-switch-sprint/en.typebook.zip",
+        "sha256": "e913832fe5c25f5a0d4d80ff39ac57cb113f8881c500c1ce0338486235fed9d8",
+        "bytes": 29014
+      },
+      "zh-CN": {
+        "path": "apps/word-switch-sprint/zh-CN.typebook.zip",
+        "sha256": "0d5e3d6fd87d236230db2e8a85356b0a345e87976c59a7d946d851b3b1e1f6fa",
+        "bytes": 28117
+      },
+      "ja": {
+        "path": "apps/word-switch-sprint/ja.typebook.zip",
+        "sha256": "4bbb01a63b1912678fb8d5542c8e742ce7906b4eeb32220306965e98b1261ec4",
+        "bytes": 28401
+      }
+    },
+    "cover": {
+      "path": "apps/word-switch-sprint/cover.svg",
+      "sha256": "7513db2c0f39e8d396d15272b982feec1c2992f42605c6ac6cc7d55991c039b5",
+      "bytes": 1249
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
   }
 ]
