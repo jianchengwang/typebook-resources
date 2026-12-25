@@ -77,7 +77,8 @@
       "en": "NGSL Core Vocabulary",
       "zh-CN": "NGSL 核心词汇",
       "ja": "NGSL 基礎語彙"
-    }
+    },
+    "superseded_by": "dict:850199"
   },
   {
     "name": "DUOLINGGUO-B1",
@@ -555,13 +556,15 @@
     "game_level": {
       "version": 1,
       "series": "everyday",
-      "slug": "jobs"
+      "slug": "jobs",
+      "legacy": true
     },
     "body": {
       "path": "dictionaries/game-levels/jobs.json",
       "sha256": "8bcfe7ec832f3a9995754dfd872070d4c2cc124fc1191a0b16ae357f526d7385",
       "bytes": 1948
-    }
+    },
+    "superseded_by": "dict:850199"
   },
   {
     "id": "dict:850101",
@@ -579,13 +582,15 @@
     "game_level": {
       "version": 1,
       "series": "everyday",
-      "slug": "fruit"
+      "slug": "fruit",
+      "legacy": true
     },
     "body": {
       "path": "dictionaries/game-levels/fruit.json",
       "sha256": "ca811994914305ad3c265df1f720f23f40b4eb1b7f022818a931ad718338e69a",
       "bytes": 1993
-    }
+    },
+    "superseded_by": "dict:850199"
   },
   {
     "id": "dict:850102",
@@ -603,13 +608,15 @@
     "game_level": {
       "version": 1,
       "series": "everyday",
-      "slug": "everyday-objects"
+      "slug": "everyday-objects",
+      "legacy": true
     },
     "body": {
       "path": "dictionaries/game-levels/everyday-objects.json",
       "sha256": "48502a66ad7363f4d260e3b0e9f2420dacdd2b8e39135cb4b4183daf7581ab85",
       "bytes": 1980
-    }
+    },
+    "superseded_by": "dict:850199"
   },
   {
     "id": "dict:850103",
@@ -627,13 +634,15 @@
     "game_level": {
       "version": 1,
       "series": "everyday",
-      "slug": "daily-actions"
+      "slug": "daily-actions",
+      "legacy": true
     },
     "body": {
       "path": "dictionaries/game-levels/daily-actions.json",
       "sha256": "644b8479c74aa2fee7a2ba95ab2bb5bb20cdb7f512ae854c284a1807ce0f5db7",
       "bytes": 1858
-    }
+    },
+    "superseded_by": "dict:850199"
   },
   {
     "id": "dict:850104",
@@ -651,13 +660,15 @@
     "game_level": {
       "version": 1,
       "series": "everyday",
-      "slug": "food-and-drink"
+      "slug": "food-and-drink",
+      "legacy": true
     },
     "body": {
       "path": "dictionaries/game-levels/food-and-drink.json",
       "sha256": "46cf9415eb52a64a99686793ae5d5e76fdc61294130cb7fd91c4ae73971fab88",
       "bytes": 1948
-    }
+    },
+    "superseded_by": "dict:850199"
   },
   {
     "id": "dict:850105",
@@ -675,13 +686,15 @@
     "game_level": {
       "version": 1,
       "series": "everyday",
-      "slug": "town"
+      "slug": "town",
+      "legacy": true
     },
     "body": {
       "path": "dictionaries/game-levels/town.json",
       "sha256": "7f6552d70ae5f85e223c74d21a23b5ade4a6e7dc8866728157cf3c26dfd6d9b1",
       "bytes": 2017
-    }
+    },
+    "superseded_by": "dict:850199"
   },
   {
     "id": "dict:850106",
@@ -699,13 +712,15 @@
     "game_level": {
       "version": 1,
       "series": "everyday",
-      "slug": "animals"
+      "slug": "animals",
+      "legacy": true
     },
     "body": {
       "path": "dictionaries/game-levels/animals.json",
       "sha256": "3085d8f2c478401deb9dcc5fe6c3a316e15e143f08e7fdbdc2d256bc1dbc9707",
       "bytes": 1915
-    }
+    },
+    "superseded_by": "dict:850199"
   },
   {
     "id": "dict:850107",
@@ -723,12 +738,636 @@
     "game_level": {
       "version": 1,
       "series": "everyday",
-      "slug": "getting-around"
+      "slug": "getting-around",
+      "legacy": true
     },
     "body": {
       "path": "dictionaries/game-levels/getting-around.json",
       "sha256": "5b1eb2e2e395028eed0e37776e0f656b6848160171ace28a1b576e6d7fb82d94",
       "bytes": 2010
+    },
+    "superseded_by": "dict:850199"
+  },
+  {
+    "id": "dict:850199",
+    "legacy_id": 850199,
+    "name": "Everyday English · NGSL",
+    "title_i18n": {
+      "en": "Everyday English · NGSL",
+      "zh-CN": "日常英语主题词库 · NGSL",
+      "ja": "日常英語テーマ辞書 · NGSL"
+    },
+    "description": "All 2,809 ranked NGSL 1.2 headwords, plus practical vocabulary and expressions. The themed sets include Chinese and Japanese meanings and work in the word games; other entries use English definitions.",
+    "description_i18n": {
+      "en": "All 2,809 ranked NGSL 1.2 headwords, plus practical vocabulary and expressions. The themed sets include Chinese and Japanese meanings and work in the word games; other entries use English definitions.",
+      "zh-CN": "收录 NGSL 1.2 全部 2,809 个有词频排名的词头，另补充日常词和短语。主题词附中日释义、可用于单词游戏；其余词条提供英语释义。",
+      "ja": "NGSL 1.2の頻度順位付き全2,809語に、日常語や表現を追加。テーマ語彙には中国語・日本語の意味があり、単語ゲームにも対応。その他は英語の定義を掲載。"
+    },
+    "word_count": 3172,
+    "difficulty": "easy",
+    "revision": 7,
+    "license_status": "CC-BY-SA-4.0",
+    "attribution": {
+      "title": "New General Service List 1.2",
+      "authors": "Charles Browne, Brent Culligan, and Joseph Phillips",
+      "url": "https://www.newgeneralservicelist.com/new-general-service-list",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "TypeBook added topic labels, selected contextual definitions, Chinese and Japanese glosses and original examples; some spellings were normalized."
+    },
+    "game_dictionary": {
+      "version": 1,
+      "series": "everyday",
+      "topics": [
+        {
+          "id": 850100,
+          "slug": "jobs",
+          "group": "work",
+          "title_i18n": {
+            "en": "Jobs",
+            "zh-CN": "常见职业",
+            "ja": "身近な職業"
+          },
+          "count": 10
+        },
+        {
+          "id": 850101,
+          "slug": "fruit",
+          "group": "food",
+          "title_i18n": {
+            "en": "Fruit",
+            "zh-CN": "水果",
+            "ja": "果物"
+          },
+          "count": 10
+        },
+        {
+          "id": 850102,
+          "slug": "everyday-objects",
+          "group": "home",
+          "title_i18n": {
+            "en": "Everyday objects",
+            "zh-CN": "日常用品",
+            "ja": "日用品"
+          },
+          "count": 10
+        },
+        {
+          "id": 850103,
+          "slug": "daily-actions",
+          "group": "basics",
+          "title_i18n": {
+            "en": "Daily actions",
+            "zh-CN": "日常动作",
+            "ja": "毎日の動作"
+          },
+          "count": 10
+        },
+        {
+          "id": 850104,
+          "slug": "food-and-drink",
+          "group": "food",
+          "title_i18n": {
+            "en": "Food and drink",
+            "zh-CN": "食物与饮品",
+            "ja": "食べ物と飲み物"
+          },
+          "count": 10
+        },
+        {
+          "id": 850105,
+          "slug": "town",
+          "group": "town",
+          "title_i18n": {
+            "en": "Places in town",
+            "zh-CN": "城镇里的地方",
+            "ja": "街の場所"
+          },
+          "count": 10
+        },
+        {
+          "id": 850106,
+          "slug": "animals",
+          "group": "outside",
+          "title_i18n": {
+            "en": "Common animals",
+            "zh-CN": "常见动物",
+            "ja": "身近な動物"
+          },
+          "count": 10
+        },
+        {
+          "id": 850107,
+          "slug": "getting-around",
+          "group": "town",
+          "title_i18n": {
+            "en": "Getting around",
+            "zh-CN": "出行与交通",
+            "ja": "乗り物と交通"
+          },
+          "count": 10
+        },
+        {
+          "id": 850108,
+          "slug": "rooms-at-home",
+          "group": "home",
+          "title_i18n": {
+            "en": "Rooms at home",
+            "zh-CN": "家里的空间",
+            "ja": "家の中の場所"
+          },
+          "count": 18
+        },
+        {
+          "id": 850109,
+          "slug": "furniture-and-fixtures",
+          "group": "home",
+          "title_i18n": {
+            "en": "Furniture and fixtures",
+            "zh-CN": "家具与室内设施",
+            "ja": "家具と家の設備"
+          },
+          "count": 18
+        },
+        {
+          "id": 850110,
+          "slug": "bed-and-laundry",
+          "group": "home",
+          "title_i18n": {
+            "en": "Bedtime and laundry",
+            "zh-CN": "睡觉与洗衣",
+            "ja": "寝具と洗濯"
+          },
+          "count": 18
+        },
+        {
+          "id": 850111,
+          "slug": "bath-and-grooming",
+          "group": "home",
+          "title_i18n": {
+            "en": "Washing and grooming",
+            "zh-CN": "洗漱与护理",
+            "ja": "洗面と身だしなみ"
+          },
+          "count": 18
+        },
+        {
+          "id": 850112,
+          "slug": "clothes-to-wear",
+          "group": "home",
+          "title_i18n": {
+            "en": "Getting dressed",
+            "zh-CN": "日常衣物",
+            "ja": "毎日の服"
+          },
+          "count": 18
+        },
+        {
+          "id": 850113,
+          "slug": "accessories-and-fit",
+          "group": "home",
+          "title_i18n": {
+            "en": "Accessories and clothing details",
+            "zh-CN": "配饰与衣物细节",
+            "ja": "服飾小物と服の各部"
+          },
+          "count": 19
+        },
+        {
+          "id": 850114,
+          "slug": "kitchen-and-table",
+          "group": "food",
+          "title_i18n": {
+            "en": "Cooking and serving tools",
+            "zh-CN": "厨具与餐具",
+            "ja": "調理道具と食器"
+          },
+          "count": 18
+        },
+        {
+          "id": 850115,
+          "slug": "vegetable-stall",
+          "group": "food",
+          "title_i18n": {
+            "en": "Vegetables at the market",
+            "zh-CN": "菜摊上的蔬菜",
+            "ja": "野菜売り場"
+          },
+          "count": 18
+        },
+        {
+          "id": 850116,
+          "slug": "pantry-and-seasoning",
+          "group": "food",
+          "title_i18n": {
+            "en": "The pantry and seasoning",
+            "zh-CN": "主食与调味料",
+            "ja": "保存食と調味料"
+          },
+          "count": 18
+        },
+        {
+          "id": 850117,
+          "slug": "protein-and-snacks",
+          "group": "food",
+          "title_i18n": {
+            "en": "Meat, fish and snacks",
+            "zh-CN": "肉类、水产与零食",
+            "ja": "肉・魚・おやつ"
+          },
+          "count": 18
+        },
+        {
+          "id": 850118,
+          "slug": "cooking-actions",
+          "group": "food",
+          "title_i18n": {
+            "en": "Making a meal",
+            "zh-CN": "下厨常用动作",
+            "ja": "料理の基本動作"
+          },
+          "count": 18
+        },
+        {
+          "id": 850119,
+          "slug": "meals-and-orders",
+          "group": "food",
+          "title_i18n": {
+            "en": "Meals and ordering",
+            "zh-CN": "三餐与点餐",
+            "ja": "食事と注文"
+          },
+          "count": 18
+        },
+        {
+          "id": 850120,
+          "slug": "shop-and-pay",
+          "group": "shopping",
+          "title_i18n": {
+            "en": "Shopping and paying",
+            "zh-CN": "购物与付款",
+            "ja": "買い物と支払い"
+          },
+          "count": 19
+        },
+        {
+          "id": 850121,
+          "slug": "classroom-supplies",
+          "group": "work",
+          "title_i18n": {
+            "en": "Classroom supplies",
+            "zh-CN": "教室文具",
+            "ja": "教室の文房具"
+          },
+          "count": 18
+        },
+        {
+          "id": 850122,
+          "slug": "learning-in-class",
+          "group": "work",
+          "title_i18n": {
+            "en": "Learning in class",
+            "zh-CN": "课堂学习",
+            "ja": "授業と学習"
+          },
+          "count": 19
+        },
+        {
+          "id": 850123,
+          "slug": "work-and-office",
+          "group": "work",
+          "title_i18n": {
+            "en": "At work",
+            "zh-CN": "日常工作",
+            "ja": "職場のことば"
+          },
+          "count": 18
+        },
+        {
+          "id": 850124,
+          "slug": "devices-on-the-desk",
+          "group": "work",
+          "title_i18n": {
+            "en": "Everyday devices",
+            "zh-CN": "常用电子设备",
+            "ja": "身近な機器"
+          },
+          "count": 18
+        },
+        {
+          "id": 850125,
+          "slug": "digital-tasks",
+          "group": "work",
+          "title_i18n": {
+            "en": "Online and on screen",
+            "zh-CN": "上网与屏幕操作",
+            "ja": "ネットと画面操作"
+          },
+          "count": 19
+        },
+        {
+          "id": 850126,
+          "slug": "cleaning-around-home",
+          "group": "home",
+          "title_i18n": {
+            "en": "Household chores",
+            "zh-CN": "居家清洁",
+            "ja": "家の掃除"
+          },
+          "count": 18
+        },
+        {
+          "id": 850127,
+          "slug": "street-scene",
+          "group": "town",
+          "title_i18n": {
+            "en": "On the street",
+            "zh-CN": "街道设施",
+            "ja": "街にあるもの"
+          },
+          "count": 17
+        },
+        {
+          "id": 850128,
+          "slug": "public-transit",
+          "group": "town",
+          "title_i18n": {
+            "en": "Taking public transport",
+            "zh-CN": "搭乘公共交通",
+            "ja": "公共交通を使う"
+          },
+          "count": 17
+        },
+        {
+          "id": 850129,
+          "slug": "airport-journey",
+          "group": "town",
+          "title_i18n": {
+            "en": "At the airport",
+            "zh-CN": "机场出行",
+            "ja": "空港で"
+          },
+          "count": 15
+        },
+        {
+          "id": 850130,
+          "slug": "overnight-trip",
+          "group": "town",
+          "title_i18n": {
+            "en": "Staying away from home",
+            "zh-CN": "住宿旅行",
+            "ja": "旅先の宿泊"
+          },
+          "count": 15
+        },
+        {
+          "id": 850131,
+          "slug": "community-errands",
+          "group": "shopping",
+          "title_i18n": {
+            "en": "Community services",
+            "zh-CN": "社区办事",
+            "ja": "街の公共サービス"
+          },
+          "count": 15
+        },
+        {
+          "id": 850132,
+          "slug": "body-parts",
+          "group": "health",
+          "title_i18n": {
+            "en": "Head to toe",
+            "zh-CN": "从头到脚",
+            "ja": "頭からつま先まで"
+          },
+          "count": 17
+        },
+        {
+          "id": 850133,
+          "slug": "feeling-unwell",
+          "group": "health",
+          "title_i18n": {
+            "en": "When you feel unwell",
+            "zh-CN": "身体不舒服",
+            "ja": "体調が悪いとき"
+          },
+          "count": 17
+        },
+        {
+          "id": 850134,
+          "slug": "clinic-visit",
+          "group": "health",
+          "title_i18n": {
+            "en": "Visiting a clinic",
+            "zh-CN": "诊所就医",
+            "ja": "診察を受ける"
+          },
+          "count": 17
+        },
+        {
+          "id": 850135,
+          "slug": "everyday-safety",
+          "group": "health",
+          "title_i18n": {
+            "en": "Staying safe",
+            "zh-CN": "日常安全",
+            "ja": "暮らしの安全"
+          },
+          "count": 17
+        },
+        {
+          "id": 850136,
+          "slug": "daily-weather",
+          "group": "outside",
+          "title_i18n": {
+            "en": "Talking about the weather",
+            "zh-CN": "聊日常天气",
+            "ja": "日々の天気"
+          },
+          "count": 17
+        },
+        {
+          "id": 850137,
+          "slug": "outdoor-places",
+          "group": "outside",
+          "title_i18n": {
+            "en": "Land and water",
+            "zh-CN": "户外地貌",
+            "ja": "身近な自然"
+          },
+          "count": 17
+        },
+        {
+          "id": 850138,
+          "slug": "sports-games",
+          "group": "outside",
+          "title_i18n": {
+            "en": "Playing sports",
+            "zh-CN": "运动赛场",
+            "ja": "スポーツの場面"
+          },
+          "count": 16
+        },
+        {
+          "id": 850139,
+          "slug": "free-time",
+          "group": "outside",
+          "title_i18n": {
+            "en": "Free time and hobbies",
+            "zh-CN": "兴趣与闲暇",
+            "ja": "趣味と余暇"
+          },
+          "count": 15
+        },
+        {
+          "id": 850140,
+          "slug": "friends-family",
+          "group": "people",
+          "title_i18n": {
+            "en": "People in our lives",
+            "zh-CN": "家人与朋友",
+            "ja": "家族や友人"
+          },
+          "count": 17
+        },
+        {
+          "id": 850141,
+          "slug": "social-plans",
+          "group": "people",
+          "title_i18n": {
+            "en": "Making plans together",
+            "zh-CN": "约见与聚会",
+            "ja": "人と会う約束"
+          },
+          "count": 17
+        },
+        {
+          "id": 850142,
+          "slug": "everyday-feelings",
+          "group": "people",
+          "title_i18n": {
+            "en": "Everyday feelings",
+            "zh-CN": "日常情绪",
+            "ja": "日々の気持ち"
+          },
+          "count": 17
+        },
+        {
+          "id": 850143,
+          "slug": "finding-the-way",
+          "group": "town",
+          "title_i18n": {
+            "en": "Finding your way",
+            "zh-CN": "问路与辨别方向",
+            "ja": "道を探す"
+          },
+          "count": 17
+        },
+        {
+          "id": 850144,
+          "slug": "town-activities",
+          "group": "town",
+          "title_i18n": {
+            "en": "Things to do in town",
+            "zh-CN": "城里的去处",
+            "ja": "街のお出かけ先"
+          },
+          "count": 14
+        },
+        {
+          "id": 850145,
+          "slug": "talking-together",
+          "group": "talk",
+          "title_i18n": {
+            "en": "Talking with others",
+            "zh-CN": "日常交流",
+            "ja": "人との会話"
+          },
+          "count": 16
+        },
+        {
+          "id": 850146,
+          "slug": "basic-movement",
+          "group": "basics",
+          "title_i18n": {
+            "en": "Go, come and move",
+            "zh-CN": "移动和往来",
+            "ja": "移動する動作"
+          },
+          "count": 18
+        },
+        {
+          "id": 850147,
+          "slug": "basic-thought-actions",
+          "group": "basics",
+          "title_i18n": {
+            "en": "Think, choose and try",
+            "zh-CN": "思考、选择和尝试",
+            "ja": "考える・選ぶ・試す"
+          },
+          "count": 20
+        },
+        {
+          "id": 850148,
+          "slug": "describing-things",
+          "group": "basics",
+          "title_i18n": {
+            "en": "Size, shape and condition",
+            "zh-CN": "大小、形状与状态",
+            "ja": "大きさ・形・状態"
+          },
+          "count": 18
+        },
+        {
+          "id": 850149,
+          "slug": "dates-and-routines",
+          "group": "basics",
+          "title_i18n": {
+            "en": "Time and routines",
+            "zh-CN": "时间与频率",
+            "ja": "時間と頻度"
+          },
+          "count": 20
+        },
+        {
+          "id": 850150,
+          "slug": "directions-and-position",
+          "group": "basics",
+          "title_i18n": {
+            "en": "Position and simple directions",
+            "zh-CN": "方位与位置",
+            "ja": "位置と簡単な方向"
+          },
+          "count": 16
+        },
+        {
+          "id": 850151,
+          "slug": "numbers-and-amounts",
+          "group": "basics",
+          "title_i18n": {
+            "en": "Numbers and amounts",
+            "zh-CN": "数字与数量",
+            "ja": "数と量"
+          },
+          "count": 19
+        },
+        {
+          "id": 850152,
+          "slug": "polite-english",
+          "group": "talk",
+          "title_i18n": {
+            "en": "Small courtesies",
+            "zh-CN": "日常礼貌口语",
+            "ja": "毎日の丁寧な表現"
+          },
+          "count": 17
+        }
+      ]
+    },
+    "body": {
+      "path": "dictionaries/everyday-english.json",
+      "sha256": "34534b708fb887be5cd89717bdbb28201a2379bb71a8d58a050a94cb5a04d7c1",
+      "bytes": 1378133
     }
   },
   {

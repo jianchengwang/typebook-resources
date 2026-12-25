@@ -10,6 +10,7 @@ sys.path.insert(0,str(ROOT/'tools'))
 import rebuild_metadata as metadata
 from rebuild_metadata import localized_dictionaries
 from verify import verify_dictionary_inventory
+from game_dictionaries import official_ngsl
 
 class DictionaryTitleTests(unittest.TestCase):
     def setUp(self):
@@ -35,7 +36,8 @@ class DictionaryTitleTests(unittest.TestCase):
     def test_real_catalog(self):
         rows=json.loads((ROOT/'catalogs/dictionaries.json').read_text());titles=json.loads((ROOT/'tools/dictionary_titles.json').read_text())
         games = [r for r in rows if r.get('game_level', {}).get('series') == 'everyday']
-        original = [r for r in rows if r not in games]
+        unified, = [r for r in rows if r['id']=='dict:850199']
+        original = [r for r in rows if r not in games and r != unified]
         guides = [r.get('practice', {}) for r in original]
         self.assertEqual(sum(not (g.get('series') or g.get('dialogue')) for g in guides), 27)
         self.assertEqual(sum(bool(g.get('series')) for g in guides), 17)
@@ -46,12 +48,37 @@ class DictionaryTitleTests(unittest.TestCase):
         self.assertEqual(sum(r['word_count'] for r in games), 80)
         for row in games:
             self.assertEqual(row['game_level']['version'], 1)
+            self.assertTrue(row['game_level']['legacy'])
+            self.assertEqual(row['superseded_by'],unified['id'])
             self.assertEqual(row['license_status'], 'typebook-original')
             body = json.loads((ROOT / row['body']['path']).read_text())
             self.assertEqual(len(body), 10)
             self.assertTrue(all(set(entry) == {'name', 'trans', 'trans_en', 'trans_ja', 'example'} for entry in body))
         self.assertEqual(localized_dictionaries(rows,titles),rows)
         for row in rows:self.assertEqual(set(row['title_i18n']),{'en','zh-CN','ja'})
+
+    def test_unified_everyday_vocabulary_has_full_rank_coverage_and_real_topics(self):
+        rows = json.loads((ROOT/'catalogs/dictionaries.json').read_text())
+        visible = [row['id'] for row in rows if row.get('superseded_by') != 'dict:850199']
+        self.assertIn('dict:850199', visible)
+        self.assertNotIn('dict:25', visible)
+        self.assertTrue(all(f'dict:{number}' not in visible for number in range(850100, 850108)))
+        unified = next(row for row in rows if row['id']=='dict:850199')
+        self.assertEqual(unified['license_status'],'CC-BY-SA-4.0')
+        data = json.loads((ROOT/unified['body']['path']).read_text())
+        self.assertEqual(len(data), unified['word_count'])
+        self.assertEqual(len({word['name'].lower() for word in data}),len(data))
+        actual = {word['name'].lower(): word['ngsl_rank'] for word in data if 'ngsl_rank' in word}
+        self.assertEqual(actual, {word: rank for word,(rank,_) in official_ngsl(ROOT).items()})
+        self.assertTrue(all(word.get('trans_ja') and word.get('example') for word in data if word.get('ngsl_rank',2809) <= 100))
+        playable = [word for word in data if word['study'].get('game')!='skip']
+        self.assertGreaterEqual(len(playable),800)
+        self.assertTrue(all(word.get('trans_ja') and word.get('example') for word in playable))
+        self.assertTrue(any(' ' in word['name'] for word in playable))
+        grammatical = [word for word in data if word['study']['topic']['slug']=='grammar']
+        self.assertTrue(all(word['study']['game']=='skip' for word in grammatical))
+        self.assertIn('the', [word['name'] for word in grammatical])
+        self.assertIn('I', [word['name'] for word in grammatical])
 
     def test_dictionary_inventory_must_agree_with_profile_and_summary(self):
         name = 'dictionaries/demo.json'

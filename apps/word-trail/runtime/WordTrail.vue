@@ -31,30 +31,23 @@
         <p>{{ l('Choose the meaning to strike. Missed words return before the guardian.','选对释义就出招，错词会在首领战前再遇到。','意味を選んで攻撃。間違えた単語は守護者戦の前に再登場します。') }}</p>
       </div>
       <div class="trail-pickers">
-        <label>{{ l('Vocabulary set','词库','単語セット') }}
-          <select :value="dictionaries.selection.value?.key" @change="choose">
-            <optgroup :label="l('Everyday levels','官方日常词库','日常語彙')">
-              <option v-for="(theme,i) in dictionaries.themes.value" :key="theme.id" :value="'official:'+theme.id">{{ i+1 }} · {{ theme.name }}</option>
-            </optgroup>
-            <optgroup v-if="dictionaries.dictionaries.value.length" :label="l('My dictionaries','我的词库','マイ辞書')">
-              <option v-for="item in dictionaries.dictionaries.value" :key="item.id" :value="'local:'+item.id">{{ item.name }}</option>
-            </optgroup>
-            <option v-if="chosenMissing" :value="dictionaries.selection.value?.key" disabled>{{ l('This set is unavailable','这个词库不可用','この辞書は利用できません') }}</option>
-          </select>
-        </label>
+        <GameVocabularyPicker :selected="dictionaries.selection.value?.key || ''" :themes="dictionaries.themes.value"
+          :locals="dictionaries.dictionaries.value" :locals-failed="dictionaries.localsFailed.value"
+          :disabled="disabled" @choose="choose" @refresh="dictionaries.readLocals" />
         <label v-if="dictionaries.groups.value.length>1">{{ l('Set group','分组','グループ') }}
           <select :value="dictionaries.part.value" @change="choosePart"><option v-for="(group,i) in dictionaries.groups.value" :key="i" :value="i+1">
-            {{ i+1 }} / {{ dictionaries.groups.value.length }} · {{ group.words.length }}
+            {{ dictionaries.selection.value?.kind==='local' ? group.title : i+1 + ' / ' + dictionaries.groups.value.length }} · {{ group.words.length }}
           </option></select>
         </label>
         <label class="trail-switch"><input v-model="relaxed" type="checkbox">{{ l('Relaxed timer','宽松计时','ゆっくりタイマー') }}</label>
       </div>
-      <p v-if="dictionaries.loading.value" class="trail-message" role="status">{{ l('Loading the dictionary…','正在读取本地词库…','辞書を読み込み中…') }}</p>
+      <p v-if="dictionaries.loading.value" class="trail-message" role="status">{{ l('Loading the dictionary…','正在加载词库…','辞書を読み込み中…') }}</p>
       <p v-else-if="!canPlay" class="trail-message" role="status">{{ l('Choose a set with at least two different English words and meanings.','请选择至少有两个不同英文词和释义的词库。','異なる意味の英単語が2件以上ある辞書を選んでください。') }}</p>
       <div class="trail-actions">
         <button class="trail-primary" type="button" :disabled="disabled || !canPlay" @click="study">{{ l('Learn this set','开始学词','学習開始') }}<span v-if="canPlay"> · {{ deck.length }}</span></button>
         <button v-if="due.length" type="button" :disabled="disabled" @click="start(due)">{{ l('Review due words','复习到期词','復習する') }} · {{ due.length }}</button>
       </div>
+      <GameVocabularyCredit v-if="dictionaries.selection.value?.kind==='official'" />
       <details class="trail-generate">
         <summary>{{ l('Make a vocabulary set with AI','用 AI 生成词库','AIで単語帳を作る') }}</summary>
         <p>{{ l('Optional. Only your topic is sent to your configured model. A confirmed set is saved in My dictionaries.','可选。只把主题发送给你配置的模型；确认后保存到「我的词库」。','任意。設定済みモデルにテーマだけを送信し、確認後マイ辞書に保存します。') }}</p>
@@ -128,6 +121,8 @@ import {localRepository} from '@/utils/localRepository'
 import type {PageRequest} from '@/utils/pageActivities'
 import type {PageState} from '@/utils/pageProgress'
 import type {AppEntry} from '@/utils/appLibrary'
+import GameVocabularyPicker from '@/components/artifacts/GameVocabularyPicker.vue'
+import GameVocabularyCredit from '@/components/artifacts/GameVocabularyCredit.vue'
 import PageModelAction from '@/components/artifacts/PageModelAction.vue'
 import {advanceTrail,HEALTH,newTrailBattle,planReview,planTrailReview,seconds,SHIELDS,strike,target,trailGeneratedDeck,trailOptions,type TrailBattle} from './rules'
 import {createTrailScene} from './scene'
@@ -145,13 +140,11 @@ const selected=ref(seed())
 const dictionaries=useGameDictionaries(computed(()=>true),computed(()=>selected.value),()=>locale.value,()=>language())
 const deck=computed(()=>dictionaries.game.value?.words??[])
 const canPlay=computed(()=>deck.value.length>=2&&new Set(deck.value.map(word=>word.clue.toLowerCase())).size>=2)
-const chosenMissing=computed(()=>dictionaries.selection.value?.kind==='local' && !dictionaries.dictionaries.value.some(item=>item.id===dictionaries.selection.value?.id))
 function select(slot:string){
   selected.value=slot
   try{localSettings.setItem(preference,slot)}catch{ /* use the current session */ }
 }
-function choose(event:Event){
-  const value=(event.target as HTMLSelectElement).value
+function choose(value:string){
   if([...dictionaries.themes.value.map(item=>'official:'+item.id),...dictionaries.dictionaries.value.map(item=>'local:'+item.id)].includes(value))
     select(value+':1')
 }
