@@ -52,6 +52,11 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   const fallback = original?.querySelector<HTMLElement>('.sprint-fallback')
   const scope=doc.defaultView
   if(!original||!fallback||!scope||signal.aborted||!validateDeck(deck))return false
+  // This verified binder runs in the host, not in the preview document.
+  // WebKit can stop servicing the sandboxed frame clock after resume/focus.
+  // Keep both timestamps and frame scheduling on the same host clock; the
+  // iframe visibility and host activity checks still pause the game normally.
+  const clockHost=window
   const l=copy[locale]??copy.en
   const el = <K extends keyof HTMLElementTagNameMap>(tag:K,className?:string,text?:string)=>{
     const node=doc.createElement(tag)
@@ -180,7 +185,7 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
     root.dataset.remaining=String(Math.ceil(run.remaining))
   }
   function cancelFrame(){
-    if(raf)scope!.cancelAnimationFrame(raf)
+    if(raf)clockHost.cancelAnimationFrame(raf)
     raf=0;last=0
   }
   function tick(now:number){
@@ -197,20 +202,20 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
     if(signal.aborted||paused||run.phase==='finish'||run.phase==='ready')return
     if(doc.hidden||!active()){pause();return}
     tick(now)
-    if((run.phase as Phase)!=='finish')raf=scope!.requestAnimationFrame(loop)
+    if((run.phase as Phase)!=='finish')raf=clockHost.requestAnimationFrame(loop)
   }
   function start(mode:Mode,words:Item[]=[]){
     if(!active()||doc.hidden)return
     run=makeRun(deck,mode,words) as Run
     run.phase='running'
     cancelFrame();paused=false;sessionReview=words;displayedLane=1
-    paintUI(true);scene.resize();paint();last=scope!.performance.now()
+    paintUI(true);scene.resize();paint();last=clockHost.performance.now()
     toggle.focus({preventScroll:true})
-    raf=scope!.requestAnimationFrame(loop)
+    raf=clockHost.requestAnimationFrame(loop)
   }
   function pause(){
     if(paused||run.phase==='ready'||run.phase==='finish')return
-    if(active()&&!doc.hidden)tick(scope!.performance.now())
+    if(active()&&!doc.hidden)tick(clockHost.performance.now())
     if((run.phase as Phase)==='finish')return
     paused=true;pointer=undefined;cancelFrame();paintUI();paint()
     live.textContent=l.paused
@@ -219,13 +224,13 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   function pauseOrResume(){
     if(paused){
       if(doc.hidden||!active())return
-      paused=false;paintUI(true);toggle.focus({preventScroll:true})
-      last=scope!.performance.now();raf=scope!.requestAnimationFrame(loop)
+      paused=false;paintUI(true);paint();toggle.focus({preventScroll:true})
+      last=clockHost.performance.now();raf=clockHost.requestAnimationFrame(loop)
     }else pause()
   }
   function select(lane:number){
     if(paused||!active()||run.phase!=='running'||doc.hidden)return
-    tick(scope!.performance.now())
+    tick(clockHost.performance.now())
     if(choose(run,lane)){
       if(reduced.matches)displayedLane=run.lane
       paintUI();paint()
