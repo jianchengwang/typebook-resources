@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="@lang@"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>⟦Wordblade Trail|词锋冒险|単語ブレード⟧</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141c32;color:#f5fcff;font:16px/1.5 system-ui,sans-serif}main{max-width:780px;margin:auto;padding:clamp(14px,4vw,35px)}section{padding:clamp(16px,4vw,30px);border:1px solid #62789c;border-radius:20px;background:#202d46}img{display:block;width:min(100%,320px);height:auto;border-radius:12px}button{padding:10px 14px;background:#302849;color:#fff;border:1px solid #8c83ab;border-radius:10px;font:inherit}button:focus-visible{outline:3px solid #ffd785;outline-offset:3px}
+</style></head><body><main data-tb="app" data-state-file="data.json" data-word-trail="1"><section class="word-trail-fallback">
+<img data-asset="cover.png" alt=""><h1>⟦Wordblade Trail|词锋冒险|単語ブレード⟧</h1>
+<p>⟦Open the official TypeBook app to enter the 3D trail. Learn the words, clear the creatures, then break the guardian's shield.|在 TypeBook 中打开官方精选应用进入 3D 山谷。先学词，再选对释义打怪，最终击破守卫的护盾。|TypeBook の公式アプリで 3D の谷へ。単語を学び、意味を選んで敵を倒し、最後に守護者の盾を壊します。⟧</p>
+<p><strong data-bind="sample" lang="en"></strong> · <span data-bind="clue"></span></p>
+<button type="button" data-tb="update" data-action="next">⟦Next example|下一个例词|次の例⟧</button><button type="button" data-tb="speak" data-from="sample">⟦Listen|听发音|聞く⟧</button><button type="button" data-tb="type" data-from="sample">⟦Type the word|打字练习|入力練習⟧</button>
+</section><script type="text/typebook">
+const samples=TypeBook.files.json("examples.json"),s=TypeBook.storage.load();
+if(TypeBook.action==="next"){s.index=((Number.isInteger(s.index)?s.index:0)+1)%samples.length;s.sample=samples[s.index].word;s.clue=samples[s.index].clue;TypeBook.storage.save(s)}
+</script></main></body></html>

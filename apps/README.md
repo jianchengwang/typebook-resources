@@ -16,6 +16,7 @@
 | 日志手帐 | [下载](trail-journal/zh-CN.typebook.zip) | [Download](trail-journal/en.typebook.zip) | [ダウンロード](trail-journal/ja.typebook.zip) |
 | 章节阅览室 | [下载](chapter-atlas/zh-CN.typebook.zip) | [Download](chapter-atlas/en.typebook.zip) | [ダウンロード](chapter-atlas/ja.typebook.zip) |
 | 对照打字台 | [下载](typing-studio/zh-CN.typebook.zip) | [Download](typing-studio/en.typebook.zip) | [ダウンロード](typing-studio/ja.typebook.zip) |
+| 词锋冒险 | [下载](word-trail/zh-CN.typebook.zip) | [Download](word-trail/en.typebook.zip) | [ダウンロード](word-trail/ja.typebook.zip) |
 | 字母轨道 | [下载](word-orbit/zh-CN.typebook.zip) | [Download](word-orbit/en.typebook.zip) | [ダウンロード](word-orbit/ja.typebook.zip) |
 
 | 应用 | 第一次可以试试 | 完整源文件 |
@@ -73,3 +74,5 @@ python3 -m unittest discover -s tests
 ```
 
 [应用目录](../catalogs/apps.json)逐语言记录 HTML、素材和应用包的相对路径、长度和 SHA-256。平台按固定提交校验目录和文件。
+
+**词锋冒险**（[源码](word-trail/app.html.in)）的官方原件由 TypeBook 宿主加载原生 3D 闯关。词库直接使用[共享主题词典](../docs/game-dictionaries.md)和导入的本地词典；可选的生成流程只有在用户发送且确认后才使用其已配置的模型。改动包或离开 TypeBook 时，可以使用无模型的例词预览。玩法参考 [Word Rush 作者的演示](https://x.com/TomYuan9527/status/2135674156175995051)；代码、图形、音效均为原创。

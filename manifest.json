@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-25-everyday-game-dictionaries",
+  "revision": "2026-12-25-word-orbit-motion",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -33,7 +33,7 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 436,
-      "sha256": "65aab330368ee08b74644875d6bccda63b4effd8cc89db7f1fb19c94b5727ed9"
+      "sha256": "2b3e7e57e8383f19232b81e5bd19bda3086db35e51a1e90df45fd9e3029b1fa3"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -47,15 +47,15 @@
     },
     "apps": {
       "path": "catalogs/apps.json",
-      "bytes": 53807,
-      "sha256": "00cabb9b42e453a3507599930de38c0a57f51ede80660f6c8583d0ca29f8e27d"
+      "bytes": 58573,
+      "sha256": "a65e438a9040365b8708428e3d298d47b454d590a2ec9d28f4981fed11fde0aa"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 246792,
-      "sha256": "de888e8b2241e64f90c8c0fe5fd84d56e1627d48289296203dd2631d7bdd1090"
+      "bytes": 247326,
+      "sha256": "dd127419f8d62d329f2c2972cf51d62da049b844e009f0b9662c877d4d69d100"
     }
   },
   "counts": {
@@ -75,9 +75,9 @@
     "courses": 22,
     "speaking_lessons": 288,
     "skills": 5,
-    "apps": 12
+    "apps": 13
   },
-  "total_bytes": 371431132,
+  "total_bytes": 371558400,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 328155,
-    "sha256": "514059a7eb1fc9df783e87db53d553dd031f81a0d294bbc90f02fcbf9a1d4992"
+    "bytes": 328731,
+    "sha256": "5349f34660c88400efb1c509420f39da8fa754052226254b950773c8499c9fb6"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 965311,
-    "sha256": "306253677297ff88e69acce211502d7dee7cb432796a5a92bda84f0cbc6bb3d0"
+    "bytes": 968423,
+    "sha256": "53b01947add76be3ac719380f84b8cac2ccba76451891365cd0a2733c2147cdc"
   }
 }

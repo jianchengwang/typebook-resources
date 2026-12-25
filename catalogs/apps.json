@@ -1731,5 +1731,155 @@
       "storage",
       "type"
     ]
+  },
+  {
+    "slug": "word-trail",
+    "kind": "app",
+    "revision": 1,
+    "offline": true,
+    "description_i18n": {
+      "en": "Learn the words, choose meanings to strike in a 3D valley, then break the guardian’s shield. Use everyday levels, your own dictionaries or an optional model-made deck.",
+      "zh-CN": "先学单词，再在 3D 山谷选释义打怪，连击突破首领护盾。可用官方主题、自己的词库，或用已配置的 AI 生成词库。",
+      "ja": "先に単語を覚え、3D の谷で意味を選んで攻撃。連続正解で守護者の盾を破ろう。公式・自分の辞書と AI 生成に対応。"
+    },
+    "name_i18n": {
+      "en": "Wordblade Trail",
+      "zh-CN": "词锋冒险",
+      "ja": "単語ブレード"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/word-trail/en.html",
+        "sha256": "7c0e2570a4550c4e70c08fc178cfd11087385704a7d702f4c8aa448c16b62145",
+        "bytes": 1650
+      },
+      "zh-CN": {
+        "path": "apps/word-trail/zh-CN.html",
+        "sha256": "d17b8d1ea88c8ac9fcfa8364f6e3855eaf0da1b63152639b331f55bda4c9d4aa",
+        "bytes": 1652
+      },
+      "ja": {
+        "path": "apps/word-trail/ja.html",
+        "sha256": "24aa98b9ee468307916904dac313ddf89992a40bbd5c7964a6d4534e4e698f82",
+        "bytes": 1666
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-trail/en.data.json",
+            "sha256": "383a72db7cc24358d06fa7f3a999114aefc29362329fd8b28d69747f1083b51c",
+            "bytes": 65
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-trail/en.examples.json",
+            "sha256": "53769615571f8e46885f328015c7ca14c48f7beb588bb93cc29f39c886dacca6",
+            "bytes": 130
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-trail/cover.png",
+            "sha256": "9367ad10dd2cedaf1c3ab46ce12f8ab9264fa7599983a43634cc49035d5db47b",
+            "bytes": 10508
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-trail/zh-CN.data.json",
+            "sha256": "85c4fa2bf02875205f8424e98001839a9aa20170c91cd502382bebec9c016122",
+            "bytes": 60
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-trail/zh-CN.examples.json",
+            "sha256": "1b4fc6b25153ad114aefe3e526cdc6e3d6a36d4893e5a3c3ecee96fb7532b2cc",
+            "bytes": 108
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-trail/cover.png",
+            "sha256": "9367ad10dd2cedaf1c3ab46ce12f8ab9264fa7599983a43634cc49035d5db47b",
+            "bytes": 10508
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-trail/ja.data.json",
+            "sha256": "0e2a3e4ac381e6018bab4b31a65d9131630dd3ef1dd3b29d6bc45842e1f6e5de",
+            "bytes": 63
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-trail/ja.examples.json",
+            "sha256": "b78b12df0ad26e2e8468200d4ab4fcb57ca735872c72a2b81c16d6b8a20bfe29",
+            "bytes": 108
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-trail/cover.png",
+            "sha256": "9367ad10dd2cedaf1c3ab46ce12f8ab9264fa7599983a43634cc49035d5db47b",
+            "bytes": 10508
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/word-trail/en.typebook.zip",
+        "sha256": "74ee2541da10bebb268a505c46339067aebc860e9497a2ad18d5558b144ba0fd",
+        "bytes": 32498
+      },
+      "zh-CN": {
+        "path": "apps/word-trail/zh-CN.typebook.zip",
+        "sha256": "77c686478d7b33d14cd9eb0383d366cfe387c5bf107e8ea186792625a2505316",
+        "bytes": 32404
+      },
+      "ja": {
+        "path": "apps/word-trail/ja.typebook.zip",
+        "sha256": "aa30a51c5322d9cac355d28cc3bd13fe52705b877ccb078b937bc6bf5c19edfe",
+        "bytes": 32454
+      }
+    },
+    "cover": {
+      "path": "apps/word-trail/cover.svg",
+      "sha256": "5bec0ee63fe5c129ec2920bb448ba3e1241f82ac58d5c5394249cfb3b130663d",
+      "bytes": 1292
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
   }
 ]
