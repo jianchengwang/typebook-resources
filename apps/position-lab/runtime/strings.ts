@@ -1,0 +1,32 @@
+export const strings = {
+  en: {
+    title: 'Where does it go?', badge: 'POSITION LAB', app: 'Position Lab',
+    launch: 'Open position lab', close: 'Fold up lab', back: 'Back to Study Companion',
+    instructions: 'Drag the object or tap a position. Watch the sentence change.',
+    scene: 'Scene', keyBox: 'Key & box', appleBasket: 'Apple & basket', ballCrate: 'Ball & crate',
+    move: 'Move object with Up and Down arrow keys',
+    locations: 'Choose a position',
+    on: 'on top', in: 'inside', under: 'underneath',
+    onNote: 'It is resting on the top surface.', inNote: 'It is inside the container.', underNote: 'It is below the container.',
+  },
+  'zh-CN': {
+    title: '它在哪里？', badge: '方位词实验室', app: '方位词实验室',
+    launch: '打开方位词实验', close: '收起实验', back: '返回学习伙伴',
+    instructions: '拖动物件，或直接点一个位置，看英文句子怎么变。',
+    scene: '切换场景', keyBox: '钥匙与盒子', appleBasket: '苹果与篮子', ballCrate: '球与木箱',
+    move: '移动物件，使用上、下方向键',
+    locations: '选择位置',
+    on: '上面', in: '里面', under: '下方',
+    onNote: '物件接触容器的上表面，用 on。', inNote: '物件在容器里面，用 in。', underNote: '物件在容器下方，用 under。',
+  },
+  ja: {
+    title: 'どこにある？', badge: '位置のことばラボ', app: '位置のことばラボ',
+    launch: '位置のことばラボを開く', close: 'ラボを閉じる', back: '学習パートナーに戻る',
+    instructions: '物をドラッグするか、位置をタップ。英文がどう変わるか見てみよう。',
+    scene: '場面を選ぶ', keyBox: '鍵と箱', appleBasket: 'りんごとかご', ballCrate: 'ボールと木箱',
+    move: '上下の矢印キーで物を移動',
+    locations: '位置を選ぶ',
+    on: '上', in: '中', under: '下',
+    onNote: '上の面に触れているときは on。', inNote: '入れ物の中にあるときは in。', underNote: '入れ物の下にあるときは under。',
+  },
+}
