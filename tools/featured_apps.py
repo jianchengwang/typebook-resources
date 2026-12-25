@@ -232,6 +232,12 @@ def build(root, write=False):
         require(template.is_file() and not template.is_symlink() and not template.parent.is_symlink()
                 and not template.parent.parent.is_symlink(), 'Invalid template')
         source = template.read_text(encoding='utf-8')
+        if '@wordOrbitReducer@' in source:
+            require(slug == 'word-orbit' and offline, 'Only Word Orbit embeds its portable game rules')
+            rules = safe_path(root, f'apps/{slug}/runtime/rules.mjs').read_text(encoding='utf-8')
+            require(rules.count('export function orbitStep(') == 1 and '</script' not in rules.lower(),
+                    'Invalid shared Orbit rules')
+            source = source.replace('@wordOrbitReducer@', rules.replace('export function orbitStep(', 'function orbitStep('))
         row['cover'] = read_cover(root,slug)
         png = template.with_name('cover.png')
         require(png.is_file() and not png.is_symlink() and png.stat().st_size <= 100000, 'Missing workspace image')

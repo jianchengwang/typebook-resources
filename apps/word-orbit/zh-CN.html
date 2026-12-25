@@ -51,7 +51,10 @@ details{margin-top:.9rem;background:#fffcf3;border:1px solid #d9d6c8;border-radi
 <div class="entries" lang="en" data-bind="preview"></div><button type="button" data-tb="update" data-action="review">开始生词复习</button><button type="button" data-tb="update" data-action="set-all">回到全部场景</button></details>
 <p class="tipline">键盘：按 Tab 选中字母，按回车或空格确认。</p>
 </main><script type="text/typebook">
-const s=TypeBook.storage.load(), a=TypeBook.action, deck=TypeBook.files.json("examples.json")
+// One transition implementation is compiled into the trusted interactive
+// runtime and the portable app's isolated rule fallback.
+function orbitStep(previous, deck, a, random = Math.random){
+const s = JSON.parse(JSON.stringify(previous))
 if(!Array.isArray(deck)||!deck.length||deck.length>80||deck.some(w=>!w||typeof w.word!=="string"||!/^[a-z]{3,7}$/.test(w.word)||!["home","out","food","daily"].includes(w.group)||typeof w.clue!=="string"||!w.clue.trim()||w.clue.length>160||typeof w.example!=="string"||!w.example.trim()||w.example.length>200)||new Set(deck.map(w=>w.word)).size!==deck.length)throw Error()
 if(!Number.isInteger(s.index)||!deck[s.index])s.index=0
 s.pinned=Array.isArray(s.pinned)?[...new Set(s.pinned.filter(i=>Number.isInteger(i)&&deck[i]))]:[]
@@ -65,7 +68,7 @@ function start(index){
   s.feedback="idle"
   const letters=deck[index].word.toUpperCase().split("")
   for(let i=letters.length-1;i>0;i--){
-    const j=Math.floor(Math.random()*(i+1))
+    const j=Math.floor(random()*(i+1))
     ;[letters[i],letters[j]]=[letters[j],letters[i]]
   }
   if(letters.join("")===deck[index].word.toUpperCase())letters.push(letters.shift())
@@ -74,14 +77,27 @@ function start(index){
 function eligible(){
   return deck.map((w,i)=>i).filter(i=>s.review?s.pinned.includes(i):s.group==="all"||deck[i].group===s.group)
 }
-if(a.startsWith("set-")&&["all","home","out","food","daily"].includes(a.slice(4))){
+if(!Number.isSafeInteger(s.score)||s.score<0)s.score=0
+if(!Number.isSafeInteger(s.chain)||s.chain<0)s.chain=0
+if(a==="toggle-auto"){
+  s.autoNext=s.autoNext===false
+}else if(a==="toggle-sound"){
+  s.soundOn=s.soundOn===false
+}else if(a==="star-last"){
+  if(Number.isInteger(s.lastSolved)&&deck[s.lastSolved]){
+    const found=s.pinned.indexOf(s.lastSolved)
+    if(found<0)s.pinned.push(s.lastSolved)
+    else s.pinned.splice(found,1)
+  }
+}else if(a.startsWith("set-")&&["all","home","out","food","daily"].includes(a.slice(4))){
+  s.chain=0
   s.group=a.slice(4)
   s.review=false
   const first=eligible()[0]
   if(first!==undefined)start(first)
   else s.feedback="empty"
 }else if(a==="review"){
-  if(s.pinned.length){s.review=true;s.group="saved";start(eligible()[0])}
+  if(s.pinned.length){s.review=true;s.group="saved";s.chain=0;start(eligible()[0])}
   else s.feedback="empty"
 }else if(a==="star"){
   const found=s.pinned.indexOf(s.index)
@@ -89,7 +105,7 @@ if(a.startsWith("set-")&&["all","home","out","food","daily"].includes(a.slice(4)
   else s.pinned.splice(found,1)
 }else if(a==="next"){
   const list=eligible(), here=list.indexOf(s.index)
-  if(list.length)start(list[(here+1)%list.length])
+  if(list.length){if(!s.done)s.chain=0;start(list[(here+1)%list.length])}
   else s.feedback="empty"
 }else if(a==="redo"){
   start(s.index)
@@ -107,9 +123,9 @@ if(a.startsWith("set-")&&["all","home","out","food","daily"].includes(a.slice(4)
       s.used.push(i)
       s.pos++
       s.done=s.pos===deck[s.index].word.length
-      if(s.done)s.score++
+      if(s.done){ s.score++; s.chain=(Number.isSafeInteger(s.chain)?s.chain:0)+1; s.lastSolved=s.index }
       s.feedback=s.done?"done":"idle"
-    }else s.feedback="miss"
+    }else {s.feedback="miss";s.chain=0}
   }
 }
 const w=deck[s.index]
@@ -122,5 +138,8 @@ s.cells=w.word.toUpperCase().split("").map((letter,i)=>({letter:i<s.pos?letter:"
 s.favorite=s.pinned.includes(s.index)
 s.pinCount=s.pinned.length
 s.preview=s.pinned.length?s.pinned.map(i=>deck[i].word+"  ·  "+deck[i].clue).join("\n"):"—"
-TypeBook.storage.save(s)
+return s
+}
+
+TypeBook.storage.save(orbitStep(TypeBook.storage.load(),TypeBook.files.json("examples.json"),TypeBook.action))
 </script></body></html>

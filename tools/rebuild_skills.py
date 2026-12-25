@@ -189,7 +189,7 @@ def make_plan(root):
             entry.setdefault('category', 'documentation')
         entry.setdefault('category', 'catalog' if path in (CATALOG, featured_apps.CATALOG) else 'tooling')
     if any(not (root / p).exists() or (root / p).read_bytes() != outputs[p] for p in (CATALOG, featured_apps.CATALOG)):
-        manifest['revision'] = '2026-12-25-word-orbit'
+        manifest['revision'] = '2026-12-25-word-orbit-motion'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest['catalogs']['apps'] = {'path': featured_apps.CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))

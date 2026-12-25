@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-25-word-orbit",
+  "revision": "2026-12-25-word-orbit-motion",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -48,14 +48,14 @@
     "apps": {
       "path": "catalogs/apps.json",
       "bytes": 48986,
-      "sha256": "fa7ef63ff1262f9ed688829fd98699e427a4e7e6ed67e6e6ee46d324bbd94a52"
+      "sha256": "812af84fd6c959a69982de2d91a66bc8d0dedc5797af4180ff3c9450cef7be79"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
       "bytes": 245605,
-      "sha256": "9faa3360e07eacffb3edd74402ba366a9a367790e37de0f62f05ef11c4bc0b66"
+      "sha256": "2542501abb5cc72b0d0e8249d557cfe486f7f08771b8383034d6b3e3cfa9b2a7"
     }
   },
   "counts": {
@@ -77,7 +77,7 @@
     "skills": 5,
     "apps": 11
   },
-  "total_bytes": 371161328,
+  "total_bytes": 371192207,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 326158,
-    "sha256": "37474c064e8af2566da18b39ed439f3a0ad926f83f7a9de16f89296c97ecc598"
+    "bytes": 326351,
+    "sha256": "49d515254f01c9c08a94056f02e1e52a83d98a066af877d9850e3af8d50d6b98"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 955932,
-    "sha256": "c5cb0a8a5dce687c82a6f56b92b6d6e30fc14490d63f8e9596cd5668f72907ac"
+    "bytes": 956874,
+    "sha256": "1179e75a81b64b339a9874e02fc6c07503019b19a1df962d64026a5d801d2cff"
   }
 }
