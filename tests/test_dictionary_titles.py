@@ -34,12 +34,22 @@ class DictionaryTitleTests(unittest.TestCase):
         with self.assertRaises(ValueError):localized_dictionaries(self.rows,self.titles)
     def test_real_catalog(self):
         rows=json.loads((ROOT/'catalogs/dictionaries.json').read_text());titles=json.loads((ROOT/'tools/dictionary_titles.json').read_text())
-        guides = [r.get('practice', {}) for r in rows]
+        games = [r for r in rows if r.get('game_level', {}).get('series') == 'everyday']
+        original = [r for r in rows if r not in games]
+        guides = [r.get('practice', {}) for r in original]
         self.assertEqual(sum(not (g.get('series') or g.get('dialogue')) for g in guides), 27)
         self.assertEqual(sum(bool(g.get('series')) for g in guides), 17)
         self.assertEqual(sum(bool(g.get('dialogue')) for g in guides), 4)
-        self.assertEqual(len(rows), 48)
-        self.assertEqual(sum(r['word_count'] for r in rows), 82295)
+        self.assertEqual(len(original), 48)
+        self.assertEqual(sum(r['word_count'] for r in original), 82295)
+        self.assertEqual(len(games), 8)
+        self.assertEqual(sum(r['word_count'] for r in games), 80)
+        for row in games:
+            self.assertEqual(row['game_level']['version'], 1)
+            self.assertEqual(row['license_status'], 'typebook-original')
+            body = json.loads((ROOT / row['body']['path']).read_text())
+            self.assertEqual(len(body), 10)
+            self.assertTrue(all(set(entry) == {'name', 'trans', 'trans_en', 'trans_ja'} for entry in body))
         self.assertEqual(localized_dictionaries(rows,titles),rows)
         for row in rows:self.assertEqual(set(row['title_i18n']),{'en','zh-CN','ja'})
 

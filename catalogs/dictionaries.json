@@ -540,6 +540,198 @@
     }
   },
   {
+    "id": "dict:850100",
+    "legacy_id": 850100,
+    "name": "Jobs",
+    "title_i18n": {
+      "en": "Jobs",
+      "zh-CN": "常见职业",
+      "ja": "身近な職業"
+    },
+    "word_count": 10,
+    "difficulty": "easy",
+    "revision": 1,
+    "license_status": "typebook-original",
+    "game_level": {
+      "version": 1,
+      "series": "everyday",
+      "slug": "jobs"
+    },
+    "body": {
+      "path": "dictionaries/game-levels/jobs.json",
+      "sha256": "b7c1af1f4d230ecab7dd1dc63bdd5818648b15fed27db0fcd61bed043f7da55b",
+      "bytes": 1467
+    }
+  },
+  {
+    "id": "dict:850101",
+    "legacy_id": 850101,
+    "name": "Fruit",
+    "title_i18n": {
+      "en": "Fruit",
+      "zh-CN": "水果",
+      "ja": "果物"
+    },
+    "word_count": 10,
+    "difficulty": "easy",
+    "revision": 1,
+    "license_status": "typebook-original",
+    "game_level": {
+      "version": 1,
+      "series": "everyday",
+      "slug": "fruit"
+    },
+    "body": {
+      "path": "dictionaries/game-levels/fruit.json",
+      "sha256": "46a9d336f58c46fa7cddcff66577ed201e76550e14b46e656910ba42875b515d",
+      "bytes": 1523
+    }
+  },
+  {
+    "id": "dict:850102",
+    "legacy_id": 850102,
+    "name": "Everyday objects",
+    "title_i18n": {
+      "en": "Everyday objects",
+      "zh-CN": "日常用品",
+      "ja": "日用品"
+    },
+    "word_count": 10,
+    "difficulty": "easy",
+    "revision": 1,
+    "license_status": "typebook-original",
+    "game_level": {
+      "version": 1,
+      "series": "everyday",
+      "slug": "everyday-objects"
+    },
+    "body": {
+      "path": "dictionaries/game-levels/everyday-objects.json",
+      "sha256": "cacab2e92053744b674fa7563fcb1afaca8fe4b47eb90fa215cbb8ef60b7aff8",
+      "bytes": 1506
+    }
+  },
+  {
+    "id": "dict:850103",
+    "legacy_id": 850103,
+    "name": "Daily actions",
+    "title_i18n": {
+      "en": "Daily actions",
+      "zh-CN": "日常动作",
+      "ja": "毎日の動作"
+    },
+    "word_count": 10,
+    "difficulty": "easy",
+    "revision": 1,
+    "license_status": "typebook-original",
+    "game_level": {
+      "version": 1,
+      "series": "everyday",
+      "slug": "daily-actions"
+    },
+    "body": {
+      "path": "dictionaries/game-levels/daily-actions.json",
+      "sha256": "3a22e73df1d7a34dced735860dd4a5024ced743c4c4f2cb6646792d10dd99007",
+      "bytes": 1404
+    }
+  },
+  {
+    "id": "dict:850104",
+    "legacy_id": 850104,
+    "name": "Food and drink",
+    "title_i18n": {
+      "en": "Food and drink",
+      "zh-CN": "食物与饮品",
+      "ja": "食べ物と飲み物"
+    },
+    "word_count": 10,
+    "difficulty": "easy",
+    "revision": 1,
+    "license_status": "typebook-original",
+    "game_level": {
+      "version": 1,
+      "series": "everyday",
+      "slug": "food-and-drink"
+    },
+    "body": {
+      "path": "dictionaries/game-levels/food-and-drink.json",
+      "sha256": "f33f8007b11f1d1210e5a48640c0aa2a4f4a602b6ca59d48f76a4a758ea0f258",
+      "bytes": 1494
+    }
+  },
+  {
+    "id": "dict:850105",
+    "legacy_id": 850105,
+    "name": "Places in town",
+    "title_i18n": {
+      "en": "Places in town",
+      "zh-CN": "城镇里的地方",
+      "ja": "街の場所"
+    },
+    "word_count": 10,
+    "difficulty": "easy",
+    "revision": 1,
+    "license_status": "typebook-original",
+    "game_level": {
+      "version": 1,
+      "series": "everyday",
+      "slug": "town"
+    },
+    "body": {
+      "path": "dictionaries/game-levels/town.json",
+      "sha256": "f75ca7d28ca9c1b8082a60af669c4106ffa7671c17e02ac480a79c4226c835c4",
+      "bytes": 1528
+    }
+  },
+  {
+    "id": "dict:850106",
+    "legacy_id": 850106,
+    "name": "Common animals",
+    "title_i18n": {
+      "en": "Common animals",
+      "zh-CN": "常见动物",
+      "ja": "身近な動物"
+    },
+    "word_count": 10,
+    "difficulty": "easy",
+    "revision": 1,
+    "license_status": "typebook-original",
+    "game_level": {
+      "version": 1,
+      "series": "everyday",
+      "slug": "animals"
+    },
+    "body": {
+      "path": "dictionaries/game-levels/animals.json",
+      "sha256": "10e14274ad101ed1f464e761239d27358a82d8cc04df10415d9aa5da13e52e16",
+      "bytes": 1444
+    }
+  },
+  {
+    "id": "dict:850107",
+    "legacy_id": 850107,
+    "name": "Getting around",
+    "title_i18n": {
+      "en": "Getting around",
+      "zh-CN": "出行与交通",
+      "ja": "乗り物と交通"
+    },
+    "word_count": 10,
+    "difficulty": "easy",
+    "revision": 1,
+    "license_status": "typebook-original",
+    "game_level": {
+      "version": 1,
+      "series": "everyday",
+      "slug": "getting-around"
+    },
+    "body": {
+      "path": "dictionaries/game-levels/getting-around.json",
+      "sha256": "13d86a1ecffaadd08d79a69daa737efd1db4fdd495dc003b786a65d5b7c65df5",
+      "bytes": 1553
+    }
+  },
+  {
     "id": "dict:830000",
     "legacy_id": 830000,
     "revision": 2,

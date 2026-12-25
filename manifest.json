@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-25-word-orbit-motion",
+  "revision": "2026-12-25-everyday-game-dictionaries",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -22,8 +22,8 @@
     },
     "dictionaries": {
       "path": "catalogs/dictionaries.json",
-      "bytes": 52588,
-      "sha256": "291eb153fd2f76c8ba21aa49ce487ffa05800f4207b8e7d143cba642bec278ee"
+      "bytes": 57351,
+      "sha256": "b48bf9326b46423c27fdc4b3b6f6d7d1148f80943e6b6f9f2f7ea6af3245309d"
     },
     "live2d": {
       "path": "catalogs/live2d.json",
@@ -33,7 +33,7 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 436,
-      "sha256": "6af9840722d4d67a737d66d4ebbf9f116d066e645845d5919904d9c23c43bb8e"
+      "sha256": "65aab330368ee08b74644875d6bccda63b4effd8cc89db7f1fb19c94b5727ed9"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -54,8 +54,8 @@
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 246259,
-      "sha256": "f3294d7e6757859389c8b6dd94480c027f5e19613e2cc0848200b884e28d5535"
+      "bytes": 246792,
+      "sha256": "de888e8b2241e64f90c8c0fe5fd84d56e1627d48289296203dd2631d7bdd1090"
     }
   },
   "counts": {
@@ -64,8 +64,8 @@
     "additional_starter_articles": 3,
     "books": 117,
     "chapters": 3167,
-    "dictionaries": 48,
-    "dictionary_entries": 82295,
+    "dictionaries": 56,
+    "dictionary_entries": 82375,
     "live2d_models": 8,
     "live2d_files": 158,
     "cloudflare_objects_verified": 217,
@@ -77,7 +77,7 @@
     "skills": 5,
     "apps": 12
   },
-  "total_bytes": 371390605,
+  "total_bytes": 371431132,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 327674,
-    "sha256": "617baca186fe81ef3a164e90fc1796a11c8c04efd22da720adcd64e03c5e2ef6"
+    "bytes": 328155,
+    "sha256": "514059a7eb1fc9df783e87db53d553dd031f81a0d294bbc90f02fcbf9a1d4992"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 963119,
-    "sha256": "02c6425b402bc780570a8bba8a77dc825919e7a9517d83f8ca2bb9211f90895e"
+    "bytes": 965311,
+    "sha256": "306253677297ff88e69acce211502d7dee7cb432796a5a92bda84f0cbc6bb3d0"
   }
 }
