@@ -113,6 +113,7 @@ export function createTrailScene(canvas:HTMLCanvasElement){
     backdrop(s.boss,at)
     const ground=c.createLinearGradient(0,H*.33,0,H)
     ground.addColorStop(0,s.boss?'#614d73':'#4e7890');ground.addColorStop(1,s.boss?'#273751':'#294959')
+    c.fillStyle=ground;c.fillRect(0,H*.62,W,H*.38)
     paint([[-26,0,-4],[26,0,-4],[33,0,13.5],[-33,0,20.5]],ground)
     for(let i=0;i<32;i++){
       const z=i%3===0 ? -1.32-(i%5)*.29 : 1.82+(i%9)*.34
