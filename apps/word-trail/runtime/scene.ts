@@ -1,4 +1,4 @@
-import {contactPose,impactKind,type ImpactKind} from './impact'
+import {CONTACT_MS,contactPose,impactKind,type ImpactKind} from './impact'
 // Original, asset-free perspective models: painter-sorted faces projected from
 // three-dimensional coordinates. Canvas 2D is the portable drawing surface.
 type P=[number,number,number]
@@ -78,8 +78,20 @@ export function createTrailScene(canvas:HTMLCanvasElement){
     column(x+.221,1.14+bob,z-.270,.061,.065,.016,['#fbf6bb'])
     column(x+.37,.51+bob,z-.08,.26,.35,.26,dark,.07)
     column(x+.48,.63+bob,z-.17,.21,.18,.23,skin)
-    column(x+.71,.75+bob,z-.16,.47,.125,.1,bronze,.10)
-    polys.push({vertices:[[x+.79,.88+bob,z-.20],[x+1.39,1.22+bob,z-.20],[x+1.23,.98+bob,z-.20],[x+.80,.78+bob,z-.20]],color:'#f9eac1'})
+    // Rotate the actual grip, guard and blade as one rigid shape. The blade,
+    // not a screen overlay, passes through the rune at the impact frame.
+    const pivotX=x+.49,pivotY=.74+bob, sign=s.combo%2?1:-1
+    const wind=swinging?Math.min(1,s.hitMs/21):0
+    const cut=swinging?Math.max(0,Math.min(1,(s.hitMs-21)/(CONTACT_MS+21))):0
+    const settle=swinging?Math.max(0,1-Math.max(0,s.hitMs-124)/177):0
+    const ang=.20+sign*(wind*.74-cut*1.38)*settle, cs=Math.cos(ang),sn=Math.sin(ang)
+    function blade(points:number[][],color:string){
+      polys.push({vertices:points.map(([u,v]):P=>[pivotX+u*cs-v*sn,pivotY+u*sn+v*cs,z-.24]),color})
+    }
+    blade([[-.05,-.055],[.31,-.055],[.31,.055],[-.05,.055]],'#a98263')
+    blade([[.26,-.14],[.37,-.13],[.36,.15],[.28,.17]],'#ffdb9b')
+    blade([[.35,-.059],[.98,-.041],[1.16,.02],[.95,.078],[.35,.075]],'#efdaa4')
+    blade([[.36,.021],[1.16,.02],[.95,.078],[.35,.075]],'#fffae6')
     polys.push({vertices:[[x-.14,.94+bob,z-.25],[x-.63,.97+scarf+bob,z-.20],[x-.80,.91+scarf+bob,z-.17],[x-.38,.83+bob,z-.24]],color:'#ed8b82'})
   }
   function monster(x:number,s:SceneState,t:number,reduced:boolean){
