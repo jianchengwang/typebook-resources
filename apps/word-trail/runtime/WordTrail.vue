@@ -8,7 +8,7 @@
         <button v-else-if="phase!=='menu'" type="button" @click="back">{{ l('Word sets','返回词库','単語帳に戻る') }}</button>
       </div>
     </header>
-    <div class="trail-arena">
+    <div class="trail-arena" :data-impact="visibleImpact">
       <canvas ref="canvas" aria-hidden="true"></canvas>
       <div v-if="battle && phase!=='menu'" class="trail-hud">
         <span :aria-label="l('Lives','生命','ライフ')+': '+battle.hearts" class="trail-hearts" :class="{critical:battle.hearts===1}">
@@ -126,6 +126,7 @@ import GameVocabularyCredit from '@/components/artifacts/GameVocabularyCredit.vu
 import PageModelAction from '@/components/artifacts/PageModelAction.vue'
 import {advanceTrail,HEALTH,newTrailBattle,planReview,planTrailReview,seconds,SHIELDS,strike,target,trailGeneratedDeck,trailOptions,type TrailBattle} from './rules'
 import {createTrailScene} from './scene'
+import {createImpactAudio,impactKind,type ImpactKind} from './impact'
 
 const emit=defineEmits<{ fighting:[active:boolean] }>()
 const props=defineProps<{app:AppEntry; state?:PageState; disabled:boolean; save:(key:string,value:unknown)=>void}>()
@@ -154,12 +155,16 @@ function choosePart(event:Event){
 }
 const {toggleSpeak:speak,stopSpeaking,error:audioError}=useYukiTTSPlayback()
 const {record}=useVocabularyReview(owner)
-const phase=ref<'menu'|'study'|'fight'|'result'>('menu'), paused=ref(false), relaxed=ref(false), sound=ref(false)
+const phase=ref<'menu'|'study'|'fight'|'result'>('menu'), paused=ref(false), relaxed=ref(false)
+const sound=ref(readSound()),audio=createImpactAudio()
+function readSound(){try{return localSettings.getItem(preference+':sfx')!=='off'}catch{return true}}
 watch(phase,value=>emit('fighting',value==='fight'))
 onBeforeUnmount(()=>emit('fighting',false))
 const studyAt=ref(0), currentStudy=computed(()=>deck.value[studyAt.value])
 const due=computed(()=>planReview(props.state?.trailReview,deck.value))
 const battle=shallowRef<TrailBattle>()
+const visibleImpact=computed<ImpactKind|undefined>(()=>phase.value==='fight'&&battle.value?.feedback?
+  impactKind(battle.value.feedback.right,battle.value.stage==='guardian',battle.value.shield):undefined)
 const activeWord=computed(()=>battle.value?.deck[target(battle.value)])
 const options=shallowRef<{ids:number[];correct:number}>({ids:[],correct:0})
 const canvas=ref<HTMLCanvasElement>(),question=ref<HTMLElement>(),resultHeading=ref<HTMLElement>()
@@ -176,6 +181,7 @@ function study(){if(!canPlay.value||props.disabled)return;studyAt.value=0;phase.
 function nextStudy(step:number){studyAt.value+=step;void stopSpeaking()}
 function start(targets?:number[]){
   if(!canPlay.value||props.disabled)return
+  if(sound.value)audio.unlock() // Trusted start gesture unlocks audio on phones without making a sound.
   battle.value=newTrailBattle(deck.value,targets)
   if(!battle.value.order.length)return
   void stopSpeaking()
@@ -195,19 +201,10 @@ function togglePause(){
   paused.value=!paused.value;last=performance.now()
 }
 function pause(){if(phase.value==='fight'&&!battle.value?.feedback)paused.value=true}
-let engine:AudioContext|undefined
 function toggleSound(){
-  if(!engine&&window.AudioContext)engine=new AudioContext()
-  sound.value=!!engine&&!sound.value
-  if(sound.value)void engine?.resume().catch(()=>{})
-}
-function effect(right:boolean){
-  if(!engine||!sound.value||engine.state!=='running')return
-  const at=engine.currentTime,osc=engine.createOscillator(),gain=engine.createGain()
-  osc.type=right?'triangle':'sawtooth'; osc.frequency.setValueAtTime(right?620:102,at)
-  osc.frequency.exponentialRampToValueAtTime(right?140:48,at+.15)
-  gain.gain.setValueAtTime(.08,at);gain.gain.exponentialRampToValueAtTime(.001,at+.20)
-  osc.connect(gain).connect(engine.destination);osc.start();osc.stop(at+.2)
+  sound.value=!sound.value
+  try{localSettings.setItem(preference+':sfx',sound.value?'on':'off')}catch{/* session only */}
+  if(sound.value)audio.unlock();else audio.stop()
 }
 function answer(index:number|null){
   const current=battle.value
@@ -216,16 +213,18 @@ function answer(index:number|null){
   const choice=time.value>0?index:null
   const next=strike(current,choice,options.value.correct,time.value,limit.value)
   if(next===current||!next.feedback)return
+  battle.value=next;impact=0;impactBegan=performance.now()
+  if(sound.value&&!document.hidden)audio.play(impactKind(next.feedback.right,current.stage==='guardian',next.shield))
   const word=current.deck[target(current)]
   if(current.stage==='trail'){
     record({word:word.word,correct:next.feedback.right,kind:'meaning',translation:word.clue})
     props.save('trailReview',planTrailReview(props.state?.trailReview,word.word,next.feedback.right))
   }
-  battle.value=next;impact=0;effect(next.feedback.right)
 }
-let last=0,impact=0,frame=0,sceneClock=0
+let last=0,impact=0,impactBegan=0,frame=0,sceneClock=0
 let scene:ReturnType<typeof createTrailScene>|undefined
-let reduced=false
+let reduced=false,reducedQuery:MediaQueryList|undefined
+function syncMotion(){reduced=!!reducedQuery?.matches}
 function loop(now:number){
   const delta=Math.max(0,Math.min(64,now-last));last=now
   let state=battle.value
@@ -251,7 +250,7 @@ function loop(now:number){
   }
   if(!paused.value)sceneClock+=delta
   scene?.({phase:phase.value,boss:state?.stage==='guardian',approach:phase.value==='fight'?1-fraction.value:.13,
-    hit:state?.feedback?Math.max(.02,Math.min(1,impact/(state.feedback.right?340:820))):0,correct:!!state?.feedback?.right,
+    hitMs:state?.feedback&&phase.value==='fight'?Math.max(0,now-impactBegan):-1,correct:!!state?.feedback?.right,
     combo:state?.combo??0,shields:state?.shield??SHIELDS},sceneClock/1000,reduced)
   frame=requestAnimationFrame(loop)
 }
@@ -263,13 +262,13 @@ function keys(event:KeyboardEvent){
 }
 function visibility(){if(document.hidden)pause()}
 onMounted(()=>{
-  reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  reducedQuery=window.matchMedia('(prefers-reduced-motion: reduce)');syncMotion();reducedQuery.addEventListener('change',syncMotion)
   if(canvas.value)scene=createTrailScene(canvas.value)
   last=performance.now();frame=requestAnimationFrame(loop)
   window.addEventListener('keydown',keys,true);window.addEventListener('blur',pause);document.addEventListener('visibilitychange',visibility)
 })
 onBeforeUnmount(()=>{
-  cancelAnimationFrame(frame); void engine?.close().catch(()=>{});void stopSpeaking()
+  cancelAnimationFrame(frame);audio.close();reducedQuery?.removeEventListener('change',syncMotion);void stopSpeaking()
   window.removeEventListener('keydown',keys,true);window.removeEventListener('blur',pause);document.removeEventListener('visibilitychange',visibility)
 })
 watch(()=>props.disabled, value=>{if(value)pause()})

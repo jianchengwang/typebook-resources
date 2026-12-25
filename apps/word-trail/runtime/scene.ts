@@ -1,8 +1,9 @@
+import {contactPose,impactKind,type ImpactKind} from './impact'
 // Original, asset-free perspective models: painter-sorted faces projected from
 // three-dimensional coordinates. Canvas 2D is the portable drawing surface.
 type P=[number,number,number]
 type Shape={vertices:P[]; color:string}
-type SceneState={phase:string; boss:boolean; approach:number; hit:number; correct:boolean; combo:number; shields:number}
+type SceneState={phase:string; boss:boolean; approach:number; hitMs:number; correct:boolean; combo:number; shields:number}
 export function createTrailScene(canvas:HTMLCanvasElement){
   const c=canvas.getContext('2d')
   if(!c)return (_s:SceneState,_t:number,_reduced:boolean)=>{}
@@ -61,14 +62,15 @@ export function createTrailScene(canvas:HTMLCanvasElement){
     }
   }
   function hero(x:number,t:number,s:SceneState,reduced:boolean){
-    const run=reduced?0:Math.sin(t*13), bob=Math.abs(run)*.055+((s.hit&&s.correct)?Math.sin(s.hit*Math.PI)*.33:0)
+    const swinging=!reduced&&s.hitMs>=0&&s.correct, run=reduced?0:swinging?0:Math.sin(t*13)
+    const reach=swinging?contactPose(s.hitMs,true).reach:0, bob=Math.abs(run)*.055+reach*.13
     const z=.1, scarf=.23+(reduced?0:Math.cos(t*10)*.08)
     oval(x,z,.46,'#1c35446b')
     for(let i=0;i<2;i++){
       column(x-.2+i*.38+run*(i?-.15:.15),.04+(i?Math.max(0,-run):Math.max(0,run))*.08,z+.11*(i?-1:1),.26,.42,.28,dark)
       column(x-.14+i*.38+run*(i?-.16:.16),.035,z+.11*(i?-1:1),.29,.13,.33,bronze)
     }
-    column(x,.38+bob,z,.65,.59,.42,armor,s.hit&&s.correct?.12:0)
+    column(x,.38+bob,z,.65,.59,.42,armor,reach*.14)
     column(x,.35+bob,z-.01,.65,.11,.44,dark)
     column(x+.09,.96+bob,z,.53,.49,.43,skin)
     column(x+.018,1.29+bob,z,.58,.25,.49,bronze,.04)
@@ -81,11 +83,13 @@ export function createTrailScene(canvas:HTMLCanvasElement){
     polys.push({vertices:[[x-.14,.94+bob,z-.25],[x-.63,.97+scarf+bob,z-.20],[x-.80,.91+scarf+bob,z-.17],[x-.38,.83+bob,z-.24]],color:'#ed8b82'})
   }
   function monster(x:number,s:SceneState,t:number,reduced:boolean){
-    const defeated=s.hit&&s.correct&&!s.boss
+    const contact=s.hitMs>=0?contactPose(s.hitMs,s.correct):undefined
+    const defeated=!reduced && s.correct && (!s.boss || s.shields===0) && contact && contact.age>=0
     const z=.16, size=s.boss?1.72:1
-    const fall=defeated ? Math.max(.18,1-s.hit*.9) : 1
-    const jump=(reduced ? 0 : Math.sin(t*7)*.075) + (defeated?.35*Math.sin(s.hit*Math.PI):0)
-    const x1=x+(defeated ? s.hit*1.1 : 0), y=.09+Math.max(0,jump)
+    const fade=defeated?Math.min(1,contact.age/228):0
+    const fall=1-.73*fade
+    const jump=(reduced?0:Math.sin(t*7)*.075)+(defeated?.25*Math.sin(fade*Math.PI):0)
+    const x1=x+(defeated?fade*.48:0),y=.09+Math.max(0,jump)
     const shade=s.boss?dark:crystal
     oval(x1,z,.55*size,'#20293e75')
     column(x1,y,z,.95*size*fall,.68*size*fall,.76*size*fall,shade,.11)
@@ -93,12 +97,62 @@ export function createTrailScene(canvas:HTMLCanvasElement){
       spike(x1-.31*size,y+.58*size,z,.42*size,.34*size,.48*size,s.boss?bronze:crystal,-.17)
       spike(x1+.29*size,y+.58*size,z,.40*size,.41*size,.48*size,s.boss?bronze:crystal,.2)
       for(const eye of [-.23,.07])column(x1+eye*size,y+.34*size,z-.39*size,.13*size,.14*size,.07*size,['#ffe5a8'])
-      if(s.boss){
-        const halo=view([x1,y+1.6,z-.55])
-        c!.strokeStyle='#b6f8fa95';c!.lineWidth=2
-        c!.beginPath();c!.ellipse(halo.x,halo.y,H*.16+(3-s.shields)*3,H*.25, .13,0,TAU);c!.stroke()
-      }
+
     }
+  }
+  function shieldAt(x:number,pips:number){
+    if(!pips)return
+    const p=view([x,.9,-.38]),rx=scale/14*.92,ry=rx*1.25
+    c!.save();c!.translate(p.x,p.y);c!.rotate(-.11)
+    c!.lineWidth=Math.max(2,rx*.052);c!.lineCap='round'
+    for(let i=0;i<3;i++){
+      const a=-Math.PI/2+i*TAU/3
+      c!.beginPath();c!.ellipse(0,0,rx,ry,0,a+.075,a+TAU/3-.075)
+      c!.strokeStyle=i<pips?'#9bf4eb':'#366575';c!.stroke()
+    }
+    c!.restore()
+  }
+  function cutMark(x:number,y:number,r:number,alpha:number,chain:number){
+    c!.save();c!.translate(x,y);c!.scale(r,r*(chain%2?-1:1));c!.globalAlpha=alpha
+    c!.fillStyle='#f5a749'
+    c!.beginPath();c!.moveTo(-1.23,.37);c!.quadraticCurveTo(-.02,.15,.83,-.75)
+    c!.quadraticCurveTo(.47,-.01,-.13,.19);c!.lineTo(-.03,.24);c!.closePath();c!.fill()
+    c!.fillStyle='#fff3c7'
+    c!.beginPath();c!.moveTo(-.94,.30);c!.quadraticCurveTo(-.05,.11,.78,-.68)
+    c!.quadraticCurveTo(.14,.02,-.50,.25);c!.closePath();c!.fill()
+    c!.restore()
+  }
+  function burst(kind:ImpactKind,x:number,y:number,r:number,age:number,reduced:boolean){
+    if(age<0)return
+    const hurt=kind==='hurt',hard=kind==='shield'||kind==='finish',end=kind==='finish'?265:hard?215:hurt?185:150
+    const t=Math.min(1,age/end)
+    if(t>=1)return
+    const color=hurt?'#ffa094':hard?'#a2fff1':'#ffd678',core=hurt?'#ffd8b9':hard?'#deffff':'#fff6ce'
+    c!.save();c!.translate(x,y);c!.scale(r,r)
+    const pulse=reduced?.48:Math.max(.14,.94-t*.85)
+    c!.globalAlpha=(1-t)*(reduced?.76:.98);c!.fillStyle=core
+    // One local, asymmetric impact star, never a full-screen flash.
+    c!.beginPath()
+    for(let i=0;i<10;i++){
+      const a=i*Math.PI/5-.55,rad=(i%2?.10:.54+(i%3)*.11)*pulse
+      const px=Math.cos(a)*rad,py=Math.sin(a)*rad
+      if(i)c!.lineTo(px,py);else c!.moveTo(px,py)
+    };c!.closePath();c!.fill()
+    if(!reduced){
+      const count=kind==='finish'?15:hard?10:hurt?6:8
+      for(let i=0;i<count;i++){
+        const a=i*2.399+.17;const v=.58+(i%4)*.22
+        const d=.11+(1-(1-t)*(1-t))*(hard?1.21:.91)*v
+        const px=Math.cos(a)*d,py=Math.sin(a)*d*.71+t*t*.34
+        c!.save();c!.translate(px,py);c!.rotate(a+(hard?t*2.6:0))
+        c!.fillStyle=i%3?color:core;c!.beginPath()
+        const w=(hard?.20:.25)*(1-t*.54),h=(hard?.075:.032)*(1-t*.4)
+        c!.moveTo(w*.6,0);c!.lineTo(-w,h);c!.lineTo(-w*.52,-h);c!.closePath();c!.fill();c!.restore()
+      }
+      if(hard){c!.globalAlpha=(1-t)*.69;c!.strokeStyle=color;c!.lineWidth=.04*(1-t*.5)
+        c!.beginPath();c!.ellipse(0,0,.20+t*1.1,.14+t*.73,-.2,-2.8,2.15);c!.stroke()}
+    }
+    c!.restore()
   }
   return (s:SceneState,t:number,reduced:boolean)=>{
     const cssW=canvas.clientWidth,cssH=canvas.clientHeight
@@ -144,25 +198,28 @@ export function createTrailScene(canvas:HTMLCanvasElement){
       column(x,.015,-2.14+(i%2)*.32,.23,.16+(i%3)*.13,.28,stone)
       if(i%3===0)spike(x-.41,.06,-2.17,.28,.54,.37,crystal,.09)
     }
-    const attack=s.hit&&s.correct?Math.sin(s.hit*Math.PI)*(.9+Math.min(s.combo,6)*.1*.15):0
-    const recoil=s.hit&&!s.correct?Math.sin(s.hit*Math.PI)*.62:0
-    const hx=-2.22+attack-recoil, ex=3.12-approach*3.25
+    const active=s.hitMs>=0, targetX=3.12-approach*3.25, home=-2.22
+    const pose=contactPose(Math.max(0,s.hitMs),s.correct)
+    const reach=active&&!reduced?pose.reach:0,knock=active&&!reduced?pose.recoil:0
+    // Fast answers happen before the monster walks into range. Close the actual
+    // projected distance so the sword can't "hit" empty air on a quick tap.
+    const gap=Math.max(0,targetX-home-(s.boss?1.68:1.50))
+    const hx=s.correct?home+gap*reach*.76:home-.30*knock
+    const ex=s.correct?targetX-gap*reach*.24+knock*.23:targetX-(targetX-home-.86)*reach
     hero(hx,at,s,reduced)
     monster(ex,s,at,reduced)
     polys.sort((a,b)=>depth(b)-depth(a))
     function depth(item:Shape){return item.vertices.reduce((sum,pt)=>sum+view(pt).depth,0)/item.vertices.length}
     for(const face of polys)paint(face.vertices,face.color)
-    if(s.hit>0&&s.hit<1){
-      const p=view([s.correct?ex-.47:hx+.58,.87,0]), r=H*(.13+s.hit*.19)
-      c.globalAlpha=Math.max(0,1-s.hit)
-      c.strokeStyle=s.correct?'#fff2aa':'#ffaaa0';c.lineWidth=Math.max(2,H*.024*(1-s.hit))
-      c.beginPath();c.ellipse(p.x,p.y,r,r*.58,-.55,-1.4,1.2);c.stroke()
-      c.fillStyle=s.correct?'#ffd979':'#ff8f88'
-      for(let i=0;i<8;i++){
-        const a=i*2.4,x=p.x+Math.cos(a)*r*s.hit,y=p.y+Math.sin(a)*r*s.hit*.76
-        c.fillRect(x,y,2+i%3,2+i%3)
+    if(s.boss)shieldAt(ex,s.shields+Number(active&&s.correct&&pose.age<0))
+    if(active){
+      const kind=impactKind(s.correct,s.boss,s.shields),p=view([s.correct?ex-(s.boss?.60:.40):hx+.20,s.correct&&s.boss?1.02:.78,-.28])
+      const radius=Math.min(H*.20,W*.17,78)
+      if(s.correct&&!reduced&&s.hitMs<204){
+        const slash=Math.min(1,s.hitMs/56),opacity=Math.max(0,1-Math.max(0,pose.age)/135)
+        cutMark(p.x,p.y,radius*(.52+.72*slash),opacity,s.combo)
       }
-      c.globalAlpha=1
+      burst(kind,p.x,p.y,radius,pose.age,reduced)
     }
   }
 }
