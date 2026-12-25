@@ -21,6 +21,22 @@ TAGS = set('''html head meta body title style main header section article aside 
     svg g rect circle ellipse path line polygon polyline defs lineargradient stop clippath'''.split())
 
 
+SURFACES = {
+    'reading@1': {'catalog': 'nav', 'text': 'article', 'title': None, 'collection': None,
+                  'previous': 'button', 'next': 'button', 'builtin': 'button'},
+    'typing@1': {'text': ('article','section','div','pre','p'), 'input': 'textarea', 'title': None, 'progress': None, 'accuracy': None,
+                 'feedback': None, 'restart': 'button', 'builtin': 'button'},
+}
+
+
+def surface_example(value):
+    return (isinstance(value, dict) and set(value) == {'title', 'chapters'} and
+            isinstance(value['title'], str) and 0 < len(value['title'].strip()) <= 200 and
+            isinstance(value['chapters'], list) and 0 < len(value['chapters']) <= 100 and
+            all(isinstance(c, dict) and set(c) == {'title', 'text'} and all(
+                isinstance(c[k], str) and c[k].strip() for k in ('title', 'text')) for c in value['chapters']))
+
+
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -28,6 +44,7 @@ class Page(HTMLParser):
         self.title = self.script = ''
         self.language = self.state = None
         self.assets = set()
+        self.surface, self.slots = None, set()
         self.controls, self.bindings, self.inputs = [], set(), set()
 
     def handle_starttag(self, tag, attrs):
@@ -43,16 +60,35 @@ class Page(HTMLParser):
             require(values.get('data-tb') == 'app', 'Missing application')
             require(values.get('data-state-file') == 'data.json' and 'data-state' not in values,
                     'Expected the workspace data file')
+        if 'data-surface' in values:
+            self.surface = values['data-surface']
+            require(tag == 'main' and self.surface in SURFACES, 'Unknown route surface')
+        slot = values.get('data-slot')
+        if slot is not None:
+            require(self.surface in SURFACES and slot in SURFACES[self.surface] and 'main' in self.stack
+                    and slot not in self.slots and (SURFACES[self.surface][slot] is None or
+                    tag in ((SURFACES[self.surface][slot],) if isinstance(SURFACES[self.surface][slot],str)
+                            else SURFACES[self.surface][slot])),
+                    'Invalid or duplicate mounting point')
+            self.slots.add(slot)
+        if self.surface and tag != 'main':
+            require(not any(k in values for k in {'data-tb','data-action','data-bind','data-then'}),
+                    'Unexpected action in scriptless route app')
         if 'data-asset' in values:
             require(tag == 'img' and values['data-asset'] == 'cover.png' and 'data-bind' not in values,
                     'Invalid file binding')
             self.assets.add(values['data-asset'])
-        if tag == 'button':
+        if self.surface and tag in ('button', 'textarea', 'select', 'input'):
+            require((tag == 'button' and slot in ('previous','next','restart','builtin')) or
+                    (tag == 'textarea' and slot == 'input' and 'disabled' not in values and 'readonly' not in values
+                     and (values.get('aria-label') or values.get('aria-labelledby'))),
+                    'Expected a local route control')
+        elif tag == 'button':
             require(values.get('data-tb') in ACTIONS, 'Unknown action')
             self.controls.append(values)
-        if tag in {'textarea','select','input','img'} and 'data-asset' not in values:
+        if not self.surface and tag in {'textarea','select','input','img'} and 'data-asset' not in values:
             require(FIELD.fullmatch(values.get('data-bind','')), 'Unbound field')
-        if tag in {'input','select','textarea'}:
+        if not self.surface and tag in {'input','select','textarea'}:
             self.inputs.add(values['data-bind'])
         if 'data-bind' in values:
             self.bindings.add(values['data-bind'])
@@ -77,10 +113,15 @@ class Page(HTMLParser):
     def verify(self, locale):
         require(not self.stack and self.language == locale and self.state and
                 0 < len(self.title.strip()) <= 80 and self.title.strip() == self.title and
-                all(self.tags.count(tag) == 1 for tag in ('html','head','title','body','main','script')),
+                all(self.tags.count(tag) == 1 for tag in ('html','head','title','body','main')),
                 'Incomplete app')
-        require(0 < len(self.script) <= 32000 and 'TypeBook.storage' in self.script, 'Incomplete rules')
         require(self.assets == {'cover.png'}, 'Missing app illustration')
+        if self.surface:
+            keys = {'catalog', 'text'} if self.surface == 'reading@1' else {'text', 'input'}
+            require(keys <= self.slots and 'script' not in self.tags, 'Incomplete route surface')
+            return
+        require(self.tags.count('script') == 1, 'Incomplete app')
+        require(0 < len(self.script) <= 32000 and 'TypeBook.storage' in self.script, 'Incomplete rules')
         require(any(c.get('data-then') for c in self.controls), 'Missing model workflow')
         require({'keep','works','ask','speak','type'} <= {c['data-tb'] for c in self.controls},
                 'Featured apps must support saving, generation and English practice')
@@ -103,7 +144,7 @@ class Page(HTMLParser):
                         'Unbound update button')
 
 
-def read_page(root, relative, locale, actions=None):
+def read_page(root, relative, locale, actions=None, surface=None):
     path = safe_path(root, relative)
     require(path.is_file() and not path.is_symlink() and not path.parent.is_symlink()
             and path.stat().st_size <= 100000, 'Invalid app source ' + relative)
@@ -118,6 +159,7 @@ def read_page(root, relative, locale, actions=None):
     require(initial.is_file() and not initial.is_symlink() and initial.stat().st_size <= 32768, 'Missing app data')
     page.state = json.loads(initial.read_bytes())
     require(isinstance(page.state, dict), 'Invalid app data')
+    require(page.surface == surface, 'Route surface declaration differs from catalogue')
     page.verify(locale)
     if actions is not None:
         actions.update(c['data-tb'] for c in page.controls if c['data-tb'] != 'update')
@@ -164,7 +206,11 @@ def build(root, write=False):
     rows = json.loads(safe_path(root,FEATURED).read_text(encoding='utf-8'))
     paths, slugs = set(), set()
     for row in rows:
-        require(set(row)=={'slug','description_i18n','kind','revision'} and row['kind']=='app' and
+        surface = row.get('surface')
+        if 'surface' in row:
+            require(surface in SURFACES, 'Invalid route surface version')
+        keys = {'slug','description_i18n','kind','revision'} | ({'surface'} if surface else set())
+        require(set(row)==keys and row['kind']=='app' and
                 type(row['revision']) is int and row['revision']>0, 'Invalid app metadata')
         slug = row['slug']
         require(SLUG.fullmatch(slug) and len(slug)<=48 and slug not in slugs, 'Invalid slug')
@@ -187,6 +233,8 @@ def build(root, write=False):
         data_files = ['data.json']
         if 'TypeBook.files.json("examples.json")' in source:
             data_files.append('examples.json')
+        if surface:
+            data_files.append('surface-example.json')
         expected = {'app.html.in','cover.svg','cover.png'} | {locale+'.html' for locale in LOCALES}
         expected.update(locale+'.typebook.zip' for locale in LOCALES)
         for name in data_files:
@@ -211,7 +259,8 @@ def build(root, write=False):
                 require(origin.is_file() and not origin.is_symlink(), 'Missing app data template')
                 value = json.loads(localize(origin.read_text(encoding='utf-8'),locale))
                 require((name=='data.json' and isinstance(value,dict)) or
-                        (name=='examples.json' and isinstance(value,list) and value), 'Invalid JSON file')
+                        (name=='examples.json' and isinstance(value,list) and value) or
+                        (name=='surface-example.json' and surface_example(value)), 'Invalid JSON file')
                 body = (json.dumps(value,indent=2,ensure_ascii=False,allow_nan=False)+'\n').encode()
                 require(len(body) <= 32768, 'Oversized app data')
                 target = safe_path(root,relative_data)
@@ -221,8 +270,8 @@ def build(root, write=False):
                 require(target.is_file() and target.read_bytes()==body, 'Regenerate '+relative_data)
                 files.append({'kind':'text','name':name,'body':body_ref(relative_data,body)})
             files.append({'kind':'image','name':'cover.png','body':body_ref(f'apps/{slug}/cover.png',picture)})
-            actions = {'storage','files'}
-            page, row['sources'][locale] = read_page(root,relative,locale,actions)
+            actions = {'files'} if surface else {'storage','files'}
+            page, row['sources'][locale] = read_page(root,relative,locale,actions,surface)
             require(row.setdefault('hooks', sorted(actions)) == sorted(actions), 'Inconsistent platform actions')
             require(page['html']==rendered, 'Regenerate '+relative+' with tools/featured_apps.py --write')
             row['name_i18n'][locale] = page['title']

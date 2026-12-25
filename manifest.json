@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-23-featured-app-packages",
+  "revision": "2026-12-25-learning-surfaces",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -32,8 +32,8 @@
     },
     "summary": {
       "path": "catalogs/summary.json",
-      "bytes": 435,
-      "sha256": "6ac73b402eae2517d6add95ea2116a7a50f49a85ee0f079fd596911a4ee7bce2"
+      "bytes": 436,
+      "sha256": "2fabb2110135d7711a8504da24218f5034d64ca3ac400676ed3bd7fa5f0da8ac"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -47,15 +47,15 @@
     },
     "apps": {
       "path": "catalogs/apps.json",
-      "bytes": 34695,
-      "sha256": "880a1fd8317fb164c2d585526e3c3d22346fec0e161ffedb04d28387058d0a73"
+      "bytes": 44202,
+      "sha256": "8d9ae3f3d416adec6edfc6104d79746f591ce838988aaa71b6358d95c1207838"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 243871,
-      "sha256": "7c6f7f2293622901d027bc086f04a3cc43e90198dc47f20d81e04213d03228c3"
+      "bytes": 245071,
+      "sha256": "3647538e28f11cfc6cef913fcadc872b02386a004b3f528721088694b54b0cb6"
     }
   },
   "counts": {
@@ -75,9 +75,9 @@
     "courses": 22,
     "speaking_lessons": 288,
     "skills": 5,
-    "apps": 8
+    "apps": 10
   },
-  "total_bytes": 370594954,
+  "total_bytes": 370800638,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 324272,
-    "sha256": "6b486655541b8f2b7883943b644ce231caf8c4bb929b989eeed2f59efdc9da70"
+    "bytes": 325582,
+    "sha256": "df76ee9cd87d191e493e081218db4a269bf5b2a76e2df358d38c413838e075c5"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 946430,
-    "sha256": "c3b8eaaaaf8bd5d9e9ba5eeb5ad0b80367e4a89c2744e7e9d03fb4c9baa0b291"
+    "bytes": 952808,
+    "sha256": "3218be5c4df618b39f17efc149d729e320102f9531927439776c400f9d15a0af"
   }
 }

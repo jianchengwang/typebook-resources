@@ -1137,5 +1137,299 @@
       "type",
       "works"
     ]
+  },
+  {
+    "slug": "chapter-atlas",
+    "kind": "app",
+    "revision": 1,
+    "surface": "reading@1",
+    "description_i18n": {
+      "en": "Open a chapter atlas beside a clean, numbered text. Explore a three-part original story, or make it your reader for the current book.",
+      "zh-CN": "用目录选章，边读边对照段落编号。先试读三章原创小故事，也可设成当前阅读材料的阅读器。",
+      "ja": "目次で章を選び、段落番号付きの本文を読む。三章の掌編で試し、自分の教材のリーダーにも設定できます。"
+    },
+    "name_i18n": {
+      "en": "Chapter Atlas",
+      "zh-CN": "章节阅览室",
+      "ja": "章の読書室"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/chapter-atlas/en.html",
+        "sha256": "d754897a576baf2dcf72313dd111becb8cc66b3b49651ba089c0996f303f07ac",
+        "bytes": 3650
+      },
+      "zh-CN": {
+        "path": "apps/chapter-atlas/zh-CN.html",
+        "sha256": "3ef2c551102540738f97ea9411a08f43a9532a4d6fb8342f01988c3de9c5088e",
+        "bytes": 3648
+      },
+      "ja": {
+        "path": "apps/chapter-atlas/ja.html",
+        "sha256": "48588242f8f29f34e513ae473ad6d92a70d8c814c9ca5c10070861e59d270b96",
+        "bytes": 3657
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/chapter-atlas/en.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/chapter-atlas/en.surface-example.json",
+            "sha256": "483e44ab977f6bb2f53e287ee11293a52ebc8f2a4ea7e8cff40a6ba02d6ee90a",
+            "bytes": 923
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/chapter-atlas/cover.png",
+            "sha256": "84fcb529e769a1be43721ca7578faffa973c8745b31d408be51fafbe9ca1ed48",
+            "bytes": 7479
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/chapter-atlas/zh-CN.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/chapter-atlas/zh-CN.surface-example.json",
+            "sha256": "accccfe42f8b0d578f6ec4b583db60317939e813467633ee525c93156e5957ad",
+            "bytes": 860
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/chapter-atlas/cover.png",
+            "sha256": "84fcb529e769a1be43721ca7578faffa973c8745b31d408be51fafbe9ca1ed48",
+            "bytes": 7479
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/chapter-atlas/ja.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/chapter-atlas/ja.surface-example.json",
+            "sha256": "20e781583e418a2ecf4866e3c8fd4d365e8f50da07d364142d58980b5a1c04d3",
+            "bytes": 1052
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/chapter-atlas/cover.png",
+            "sha256": "84fcb529e769a1be43721ca7578faffa973c8745b31d408be51fafbe9ca1ed48",
+            "bytes": 7479
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/chapter-atlas/en.typebook.zip",
+        "sha256": "6eee911dc546ae664fe3a8e8aaf31942c316fec0c397b754dfbc1188900acd33",
+        "bytes": 28178
+      },
+      "zh-CN": {
+        "path": "apps/chapter-atlas/zh-CN.typebook.zip",
+        "sha256": "7c14631f5cd5eee942c771104e04da387f0d377af20ca19f56f7e451d99257d5",
+        "bytes": 28030
+      },
+      "ja": {
+        "path": "apps/chapter-atlas/ja.typebook.zip",
+        "sha256": "519174b2f48452e67b745c0abb0114c03aa8906d41220e2aca37c1772449dfc7",
+        "bytes": 28508
+      }
+    },
+    "cover": {
+      "path": "apps/chapter-atlas/cover.svg",
+      "sha256": "79fccbcd7f7d15285d7bb73461ee05e114b61803bb8f85340a8ea9283761974e",
+      "bytes": 679
+    },
+    "hooks": [
+      "files"
+    ]
+  },
+  {
+    "slug": "typing-studio",
+    "kind": "app",
+    "revision": 1,
+    "surface": "typing@1",
+    "description_i18n": {
+      "en": "Type beside the original, then fold it away for a recall run. Compare your characters, see local accuracy and retry without saving a grade.",
+      "zh-CN": "对照原文跟打，也能收起原文试着默打。逐字看差异、查看本轮准确率或重新练习，不写入成绩。",
+      "ja": "原文を見ながら入力し、閉じれば記憶からの練習に。文字の違いや今回の正確さを確認でき、成績は保存しません。"
+    },
+    "name_i18n": {
+      "en": "Copy Desk",
+      "zh-CN": "对照打字台",
+      "ja": "タイピングデスク"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/typing-studio/en.html",
+        "sha256": "1f4fc5f481634ad191b11f72ada76ea237f8a4e7f17ca461efbe3e5bb41e4bfe",
+        "bytes": 3891
+      },
+      "zh-CN": {
+        "path": "apps/typing-studio/zh-CN.html",
+        "sha256": "9a44c7e06f268d3f4a9c142f0542b511ac2805aa46cbe2d2598a24d6d6812ff9",
+        "bytes": 3913
+      },
+      "ja": {
+        "path": "apps/typing-studio/ja.html",
+        "sha256": "0cbf82295a3e6b9eefff56f167f7cc570e58a78139cdf405986a26acd54c76ce",
+        "bytes": 3979
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/typing-studio/en.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/typing-studio/en.surface-example.json",
+            "sha256": "e56b3fc724d8947b33568c9ed3676bf893edf71361b2ef61a17a2093ea1dbcc9",
+            "bytes": 217
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/typing-studio/cover.png",
+            "sha256": "82a285493631b6b53e45ca60809aa60abbfc06bc995b649a21bd23151f92e54f",
+            "bytes": 2923
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/typing-studio/zh-CN.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/typing-studio/zh-CN.surface-example.json",
+            "sha256": "b183b73178caad8f44b5f26b5405b71e152bee221decd3ad636cdce1b44a6e8b",
+            "bytes": 213
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/typing-studio/cover.png",
+            "sha256": "82a285493631b6b53e45ca60809aa60abbfc06bc995b649a21bd23151f92e54f",
+            "bytes": 2923
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/typing-studio/ja.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/typing-studio/ja.surface-example.json",
+            "sha256": "35f10486e248792b2e3cc99cced356796917b7e61f4102e3959bd1a6390e7e1c",
+            "bytes": 237
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/typing-studio/cover.png",
+            "sha256": "82a285493631b6b53e45ca60809aa60abbfc06bc995b649a21bd23151f92e54f",
+            "bytes": 2923
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/typing-studio/en.typebook.zip",
+        "sha256": "09285d2046203aace876fea837f49c415bbe163e9e69508d1645713b1d9fad0c",
+        "bytes": 14598
+      },
+      "zh-CN": {
+        "path": "apps/typing-studio/zh-CN.typebook.zip",
+        "sha256": "37f801c70aeb34de123122dd88d5c30e99983e9c797cc24c5638d8f21ab4e054",
+        "bytes": 14622
+      },
+      "ja": {
+        "path": "apps/typing-studio/ja.typebook.zip",
+        "sha256": "5a1d08f0bcb6d8b187a1a3d836763f6d89e85bddfae33f55d9705e1d7c345b47",
+        "bytes": 14807
+      }
+    },
+    "cover": {
+      "path": "apps/typing-studio/cover.svg",
+      "sha256": "77542e6702b931ae59f3918cce6bc0a9f57d40d31e23ce6f2a8b984d60663e60",
+      "bytes": 980
+    },
+    "hooks": [
+      "files"
+    ]
   }
 ]

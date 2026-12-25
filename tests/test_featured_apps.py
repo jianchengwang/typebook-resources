@@ -153,10 +153,10 @@ class FeaturedCatalogTest(unittest.TestCase):
         catalog = apps.build(ROOT)
         self.assertEqual(catalog, read(apps.CATALOG))
         profile = read('profiles/default.json')
-        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal'])
+        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio'])
         inventory = {f['path']: f for f in load_manifest(ROOT)['files']}
         refs = list(apps.source_refs(catalog))
-        self.assertEqual(len(refs), 119)
+        self.assertEqual(len(refs), 151)
         for path in {ref['path'] for ref in refs}:
             self.assertEqual(profile['files'].count(path), 1)
         self.assertNotIn('workspaces', profile)
@@ -173,12 +173,48 @@ class FeaturedCatalogTest(unittest.TestCase):
                 self.assertEqual(len(data), ref['bytes'])
                 self.assertEqual(hashlib.sha256(data).hexdigest(), ref['sha256'])
                 self.assertEqual(inventory[path]['sha256'], ref['sha256'])
-                page = apps.read_page(ROOT, path, locale)[0]
+                page = apps.read_page(ROOT, path, locale, surface=app.get('surface'))[0]
                 self.assertEqual(page['title'], app['name_i18n'][locale])
                 self.assertIn(':focus-visible', page['html'])
-                self.assertIn('TypeBook.result', page['html'])
+                if 'surface' in app:
+                    self.assertNotIn('<script', page['html'])
+                    self.assertEqual(app['hooks'], ['files'])
+                    self.assertIn('data-surface="' + app['surface'] + '"', page['html'])
+                else:
+                    self.assertIn('TypeBook.result', page['html'])
                 self.assertNotIn('⟦', page['html'])
                 self.assertNotIn('localStorage', page['html'])
+
+    def test_route_packages_have_scoped_standalone_examples_in_all_locales(self):
+        catalog = {row['slug']: row for row in apps.build(ROOT)}
+        for slug, surface in [('chapter-atlas', 'reading@1'), ('typing-studio', 'typing@1')]:
+            row = catalog[slug]
+            self.assertEqual(row['surface'], surface)
+            for locale in apps.LOCALES:
+                with ZipFile(ROOT / row['packages'][locale]['path']) as package:
+                    entry = json.loads(package.read('resources/0001.json'))
+                    files = {f['name']: f for f in entry['assets']}
+                    example = json.loads(files['surface-example.json']['data'])
+                    self.assertTrue(apps.surface_example(example))
+                    self.assertLess(len(files['surface-example.json']['data'].encode()), 5120)
+                    if surface == 'reading@1':
+                        self.assertGreater(len(set(c['text'] for c in example['chapters'])), 1)
+                    else:
+                        self.assertIn('<details class="copy" open>', entry['content']['html'])
+
+    def test_invalid_slot_or_active_markup_cannot_be_catalogued(self):
+        html = (ROOT / 'apps/typing-studio/en.html').read_text()
+        for old, new in [('typing@1', 'typing@2'), ('typing@1', 'reading@1'),
+                         ('data-slot="input"', 'data-slot="text"'), ('data-slot="input"', 'data-slot="other"'),
+                         ('data-slot="input"', 'data-bind="draft"'), ('data-slot="input"', 'data-slot="input" readonly'),
+                         ('<footer>', '<footer data-tb="ask">'), ('<div class="source"', '<i class="source"'),
+                         ('<body>', '<body><script type="text/typebook">start()</script>')]:
+            with self.subTest(new=new), tempfile.TemporaryDirectory() as folder:
+                root = Path(folder)
+                (root/'test.html').write_text(html.replace(old,new,1))
+                shutil.copy(ROOT/'apps/typing-studio/en.data.json', root/'en.data.json')
+                with self.assertRaises(ValueError):
+                    apps.read_page(root,'test.html','en',surface='typing@1')
 
     def test_featured_apps_are_portable_and_do_not_contain_personal_data(self):
         catalog = apps.build(ROOT)

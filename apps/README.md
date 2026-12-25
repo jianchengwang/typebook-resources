@@ -1,6 +1,6 @@
 # TypeBook 精选应用
 
-在[应用库](https://app.typebook.fun/apps)选择一款精选应用，点「导入到本地」。从「我的应用」可以直接练习，也可以打开对应的本地工作区，替换示例和图片、修改入口页面或搭配课程使用。每个副本都有独立的存档。
+在[应用库](https://app.typebook.fun/apps)选择一款精选应用，点「导入到本地」。从「我的应用」可以直接练习，也可以打开对应的本地工作区，替换示例和图片、修改入口页面或搭配课程使用。每个副本独立运行；阅读与打字插槽应用不会自动保存本轮练习。
 
 下面的 ZIP 也能用「导入工作区」打开，适合离线传递。
 
@@ -14,6 +14,8 @@
 | 追剧学英语 | [下载](episode-vocab/zh-CN.typebook.zip) | [Download](episode-vocab/en.typebook.zip) | [ダウンロード](episode-vocab/ja.typebook.zip) |
 | 僵尸狙击 | [下载](zombie-sniper/zh-CN.typebook.zip) | [Download](zombie-sniper/en.typebook.zip) | [ダウンロード](zombie-sniper/ja.typebook.zip) |
 | 日志手帐 | [下载](trail-journal/zh-CN.typebook.zip) | [Download](trail-journal/en.typebook.zip) | [ダウンロード](trail-journal/ja.typebook.zip) |
+| 章节阅览室 | [下载](chapter-atlas/zh-CN.typebook.zip) | [Download](chapter-atlas/en.typebook.zip) | [ダウンロード](chapter-atlas/ja.typebook.zip) |
+| 对照打字台 | [下载](typing-studio/zh-CN.typebook.zip) | [Download](typing-studio/en.typebook.zip) | [ダウンロード](typing-studio/ja.typebook.zip) |
 
 | 应用 | 第一次可以试试 | 完整源文件 |
 | --- | --- | --- |
@@ -28,12 +30,21 @@
 
 ## 从一个可用的例子开始
 
-直接在 TypeBook 里试用示例，无需请求模型。普通浏览器可以查看静态源码，操作按钮依赖 TypeBook 的宿主环境。每个应用都可以按主题和难度生成一整组新内容。模型收到的指令和字段可在发送前查看。生成成功后，学习者确认才替换当前内容。需要保留旧内容时先保存一份。
+直接在 TypeBook 里试用示例，无需请求模型。普通浏览器可以查看静态源码，操作按钮依赖 TypeBook 的宿主环境。需要生成内容的应用可以按主题和难度生成一整组新内容。模型收到的指令和字段可在发送前查看。生成成功后，学习者确认才替换当前内容。需要保留旧内容时先保存一份。
 
 - 用 `data-tb="ask"`、`data-fields` 和 `data-then` 指定生成动作。字段只包含本次需要的文本。模型只返回数据。隔离规则先检查 `TypeBook.result` 的结构和边界，通过后整体更新状态。
 - 应用用 `data-tb="keep"` 保存一份命名作品，用 `data-tb="works"` 打开自己的列表。资料库里的普通网页只保留源文件。复制应用或引用源码时，个人填写的内容、图片和进度留在原应用。
 - 朗读和跟打只用当前英文句子。听力和对话示例在答题之后给出发音或用法提示，练习过程不需要逐句调用模型。
 - 视觉设计从实际任务出发。书页、案卷、船票和电台分别采用适合阅读、比对、对话和听辨的布局。设计思路参考 [Gemini Frontend Design](https://github.com/google-gemini/demolab/tree/5fea8df7114d443f147665f2c9917889361c1444/skills/gemini-frontend-design)，这里的图形和交互由 TypeBook 独立实现。
+
+## 可以替换平台界面的应用
+
+**章节阅览室**（[源码](chapter-atlas/app.html.in)）把一份材料的章节目录与带段落编号的正文并排显示；小屏可收起目录。**对照打字台**（[源码](typing-studio/app.html.in)）在原文旁输入，能折起原文练习回忆，查看本轮对错后重练。先在应用库试用随包示例，再按需要指定为阅读或打字应用。内置仍是默认，不要求安装。
+
+作者可复制一个官方包、更改 HTML/CSS、替换样例。兼容性取决于入口的声明与控件，不看应用名称或是否官方：
+- 阅读：在唯一的 `<main data-tb="app">` 声明 `data-surface="reading@1"`，放置 `<nav data-slot="catalog">` 及 `<article data-slot="text">`。可选标题（`title`）、书名（`collection`）、上一章/下一章按钮（`previous`、`next`）。
+- 打字：声明 `data-surface="typing@1"`，提供原文容器 `data-slot="text"` 和有标签的 `<textarea data-slot="input">`。可选 `title`、`progress`、`accuracy`、`feedback` 与按钮 `restart`。宿主管理输入法及逐字反馈，应用决定布局、样式和原文是否展开。
+- 独立打开时宿主使用包内 `surface-example.json`（形如 `{"title":"样例","chapters":[{"title":"第一章","text":"第一段。\n\n第二段。"}]}`）。作为替代应用时只使用当前被选中的学习材料。两个官方包都不需要模型、网络请求或自定义脚本；不写入平台成绩。
 
 ## 应用里的文件、数据和操作
 
