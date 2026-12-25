@@ -49,7 +49,7 @@ class DictionaryTitleTests(unittest.TestCase):
             self.assertEqual(row['license_status'], 'typebook-original')
             body = json.loads((ROOT / row['body']['path']).read_text())
             self.assertEqual(len(body), 10)
-            self.assertTrue(all(set(entry) == {'name', 'trans', 'trans_en', 'trans_ja'} for entry in body))
+            self.assertTrue(all(set(entry) == {'name', 'trans', 'trans_en', 'trans_ja', 'example'} for entry in body))
         self.assertEqual(localized_dictionaries(rows,titles),rows)
         for row in rows:self.assertEqual(set(row['title_i18n']),{'en','zh-CN','ja'})
 

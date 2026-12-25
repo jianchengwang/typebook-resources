@@ -41,12 +41,13 @@ def build(root):
         require(set(names) == LOCALES and all(label(v, 90) for v in names.values()), 'Invalid level titles')
         require(8 <= len(entries) <= 16, 'A level needs 8 to 16 words')
         words = []
-        for name, en, zh, ja in entries:
+        for name, en, zh, ja, example in entries:
             require(isinstance(name, str) and WORD.fullmatch(name) and len(name) <= 10 and name not in all_words,
                     f'Invalid or duplicate word: {name}')
             require(all(label(v, 120) for v in (en, zh, ja)), f'Invalid translations: {name}')
+            require(label(example, 120) and re.search(r'\b'+re.escape(name)+r'\b', example, re.I), f'Invalid example: {name}')
             all_words.add(name)
-            words.append(dict(name=name, trans=[zh], trans_en=en, trans_ja=ja))
+            words.append(dict(name=name, trans=[zh], trans_en=en, trans_ja=ja, example=example))
         payload = json_bytes(words)
         path = f'dictionaries/game-levels/{slug}.json'
         body = dict(path=path, sha256=sha256(payload), bytes=len(payload))
