@@ -32,7 +32,7 @@ export function createTrailScene(canvas:HTMLCanvasElement){
     const up=(z*.982+x*.19)*.39+y*.92
     return {x:W*.49+adjustedX*scale/depth,y:H*.71-up*scale/depth,depth}
   }
-  function paint(points:P[], color:string){
+  function paint(points:P[], color:string|CanvasGradient){
     c!.beginPath()
     points.forEach((p,i)=>{const s=view(p);if(i)c!.lineTo(s.x,s.y);else c!.moveTo(s.x,s.y)})
     c!.closePath();c!.fillStyle=color;c!.fill()
@@ -107,11 +107,19 @@ export function createTrailScene(canvas:HTMLCanvasElement){
     if(canvas.width!==Math.round(cssW*ratio)||canvas.height!==Math.round(cssH*ratio)){
       canvas.width=Math.round(cssW*ratio);canvas.height=Math.round(cssH*ratio)
     }
-    W=cssW;H=cssH;scale=Math.min(W*1.24,H*2.21); at=reduced?0:t; polys=[]
+    W=cssW;H=cssH;scale=Math.min(W*1.48,H*2.14); at=reduced?0:t; polys=[]
     c.setTransform(ratio,0,0,ratio,0,0)
     const approach=Math.min(1,Math.max(0,s.approach))
     backdrop(s.boss,at)
-    paint([[-26,0,-4],[26,0,-4],[41,0,50],[-41,0,50]],'#42647a')
+    const ground=c.createLinearGradient(0,H*.33,0,H)
+    ground.addColorStop(0,s.boss?'#614d73':'#4e7890');ground.addColorStop(1,s.boss?'#273751':'#294959')
+    paint([[-26,0,-4],[26,0,-4],[33,0,13.5],[-33,0,20.5]],ground)
+    for(let i=0;i<32;i++){
+      const z=i%3===0 ? -1.32-(i%5)*.29 : 1.82+(i%9)*.34
+      const x=(i%16)*1.34-9.8-(at*.47)%1.34+(i%5)*.11
+      if(i%3===0)paint([[x,.02,z],[x+.14,.02,z],[x+.21,.02,z+.13],[x+.08,.02,z+.18]],'#315565')
+      else paint([[x,.02,z],[x+.33,.02,z],[x+.45,.02,z+.14],[x+.04,.02,z+.21]],i%4?'#4a7187':'#62939b')
+    }
     paint([[-45,.008,-1.15],[45,.008,-1.15],[45,.008,1.5],[-45,.008,1.5]],'#a17d76')
     for(let d=-7;d<12;d++){
       const x=d*1.14-(at*(s.phase==='fight'?1.7:.48))%1.14
@@ -123,6 +131,12 @@ export function createTrailScene(canvas:HTMLCanvasElement){
       spike(x,.47,z,w*1.8,.95,w*1.8,leaf)
       spike(x,.87,z,w*1.45,.98,w*1.45,leaf,.10)
       if(i%2===0)spike(x+.47,.03,z+1.5,.28,.39,.33,crystal,-.07)
+    }
+    for(let j=0;j<6;j++){
+      const x=j*2.09-5.8-(at*.63)%2.09, z=1.82+(j%2)*.38
+      spike(x,.03,z,.26,.29,.38,leaf,-.08)
+      spike(x+.15,.03,z+.19,.29,.38,.42,leaf,.12)
+      if(j%2===0)spike(x-.09,.05,z-.02,.17,.23,.22,['#ebbd85','#b37f81','#895e7b','#e2a68b'])
     }
     for(let i=0;i<7;i++){
       const x=1.78*i-5.4-(at*.75)%1.78

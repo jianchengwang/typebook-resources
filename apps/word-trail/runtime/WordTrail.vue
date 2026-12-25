@@ -307,6 +307,9 @@ async function useGenerated(req:PageRequest,raw:string,signal:AbortSignal){
 <style scoped>
 .trail{height:100%;overflow:auto;overscroll-behavior:contain;background:#121b30;color:#f3f4ff;padding:clamp(.42rem,2vw,1.1rem);font-family:system-ui,sans-serif;scrollbar-color:#727c9c #172139;}
 .trail>*{max-width:54rem;margin-inline:auto}
+.trail[data-phase=fight]{display:flex;flex-direction:column;}
+.trail[data-phase=fight]>:is(.trail-top,.trail-console){flex:none;width:100%;}
+.trail[data-phase=fight]>.trail-arena{width:100%;flex:1 0 clamp(148px,26dvh,275px);max-height:min(54dvh,465px);}
 .trail-top{display:flex;justify-content:space-between;align-items:center;gap:.6rem;padding:0 .2rem .65rem;}
 .trail-top small{display:block;font-size:.64rem;font-weight:800;letter-spacing:.15em;color:#addbd7;}
 .trail-top strong{font-size:clamp(1.02rem,3vw,1.45rem);line-height:1.15;display:block}
