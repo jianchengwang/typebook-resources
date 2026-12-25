@@ -1,3 +1,6 @@
+// @ts-expect-error Shared with the headless game tests.
+import {crossing,horizon as ridgeLine} from './game.mjs'
+
 const city=Array.from({length:36},(_,i)=>({
   x:i/35,w:.021+((i*71)%19)/1000,h:.046+((i*37)%15)/105,t:(i*5)%3,
 }))
@@ -19,7 +22,7 @@ export function track(board:HTMLElement){
   let w=0,h=0
   const view=(lane:number,z:number)=>{
     const depth=.13+z*.87
-    return {x:w*(.5+(lane-1)*(.084+.237*depth)),y:h*(.376+.624*z)}
+    return {x:w*(.5+(lane-1)*(.084+.237*depth)),y:h*(ridgeLine+(1-ridgeLine)*z)}
   }
   const path=(layer:SVGGElement,c:string,stroke='none',width=1)=>{
     const item=node('path',{fill:c,stroke,'stroke-width':width,'stroke-linejoin':'round','stroke-linecap':'round'})
@@ -29,7 +32,12 @@ export function track(board:HTMLElement){
   const lanePaths=Array.from({length:3},()=>path(roads,'#192d46'))
   const steps=Array.from({length:8},(_,i)=>path(moving,'none',i%2===0?'#536a91':'#475b82',1.1))
   const gateColors=['#8ce5cd','#f6cc8e','#c8aeff']
-  const arches=gateColors.map(c=>path(gates,'none',c,2.4))
+  const arches=gateColors.map(c=>{
+    const arch=path(gates,'none',c,2.4)
+    arch.setAttribute('class','sprint-arch')
+    return arch
+  })
+  robot.setAttribute('class','sprint-robot')
   const tail=path(robot,'#a1ffe295')
   robot.append(node('ellipse',{cx:0,cy:'.32',rx:'.92',ry:'.28',fill:'#07132f'}),
     node('rect',{x:'-.87',y:'-.57',width:'1.74',height:'.86',rx:'.36',fill:'#ffce79'}),
@@ -40,26 +48,31 @@ export function track(board:HTMLElement){
     if(!w||!h)return
     root.setAttribute('viewBox','0 0 '+w+' '+h)
     horizon.replaceChildren(node('rect',{width:w,height:h,fill:'url(#sprint-sky)'}),
-      node('circle',{cx:w*.752,cy:h*.161,r:Math.min(h*.17,w*.112),fill:'#79619e'}))
+      node('circle',{cx:w*.752,cy:h*.14,r:Math.min(h*.127,w*.107),fill:'#79619e'}))
     for(let i=0;i<25;i++){
-      const x=((i*113+41)%997)/997*w, y=(.024+((i*43+7)%31)*.009)*h
+      const x=((i*113+41)%997)/997*w, y=(.016+((i*43+7)%31)*.0063)*h
       horizon.append(node('rect',{x,y,width:i%4===0?2:1,height:1,fill:i%3===0?'#acdfed':'#8b9bc2'}))
     }
     for(const p of city){
-      const x=(p.x-.012)*w,bw=p.w*w,bh=p.h*h,y=h*.437-bh
+      const x=(p.x-.012)*w,bw=p.w*w,bh=p.h*h*.77,y=h*(ridgeLine+.023)-bh
       horizon.append(node('rect',{x,y,width:bw,height:bh,fill:['#15223a','#1e2b48','#2c4063'][p.t]}))
       for(let yy=y+5;yy<y+bh-3;yy+=7){
         horizon.append(node('rect',{x:x+bw*.2,y:yy,width:Math.max(1,bw*.12),height:1.3,fill:'#8194b5'}))
         if(bw>9)horizon.append(node('rect',{x:x+bw*.65,y:yy,width:1.5,height:1.3,fill:'#8194b5'}))
       }
     }
-    const ridge=h*.376
-    plot(path(horizon,'#172942'),[[0,h],[w*.343,ridge],[w*.657,ridge],[w,h]],true)
+    const left=view(-.5,0),right=view(2.5,0)
+    plot(path(horizon,'#172942'),[[0,h],[left.x,left.y],[right.x,right.y],[w,h]],true)
     for(let i=0;i<3;i++){
       const a=view(i-.49,0),b=view(i+.49,0),c=view(i+.49,1),e=view(i-.49,1)
       plot(lanePaths[i],[[a.x,a.y],[b.x,b.y],[c.x,c.y],[e.x,e.y]],true)
     }
     markings.replaceChildren()
+    const finishLeft=view(-.5,crossing),finishRight=view(2.5,crossing)
+    const timingLine=path(markings,'none','#bed669',2)
+    timingLine.setAttribute('class','sprint-crossing')
+    timingLine.setAttribute('stroke-dasharray','8 5')
+    plot(timingLine,[[finishLeft.x,finishLeft.y],[finishRight.x,finishRight.y]])
     for(let i=0;i<4;i++){
       const a=view(i-.5,0),b=view(i-.5,1)
       plot(path(markings,'none',i===0||i===3?'#87d7e4':'#7c96bb',i===0||i===3?2.4:1.4),[[a.x,a.y],[b.x,b.y]])
@@ -88,7 +101,7 @@ export function track(board:HTMLElement){
       arch.setAttribute('stroke-width',String(2+z*3))
       plot(arch,[[p.x-span,p.y],[p.x-span,p.y-tall],[p.x+span,p.y-tall],[p.x+span,p.y]])
     })
-    const p=view(lane,.83),size=Math.min(w*.071,h*.14)
+    const p=view(lane,crossing),size=Math.min(w*.071,h*.14)
     robot.setAttribute('transform','translate('+p.x+','+p.y+') scale('+size+')')
     tail.setAttribute('visibility',reduced?'hidden':'visible')
     if(!reduced)plot(tail,[[-.45,0],[-.22,.46+.20*Math.sin(d*.04)],[.18,.71],[.49,0]],true)

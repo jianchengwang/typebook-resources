@@ -1,5 +1,5 @@
 // @ts-expect-error This simulation intentionally runs in node tests as well.
-import {advance,choose,makeRun,validateDeck} from './game.mjs'
+import {advance,choose,gateDepth,makeRun,validateDeck} from './game.mjs'
 import {track} from './track'
 import css from './style.css?inline'
 
@@ -87,7 +87,7 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   const live=el('p','sprint-sr');live.setAttribute('role','status');live.setAttribute('aria-live','polite');live.setAttribute('aria-atomic','true')
   const status=el('p','sprint-status',l.prompt)
   const timerHead=el('div','sprint-sign-head'), clock=el('span','sprint-clock');clock.setAttribute('aria-hidden','true')
-  timerHead.append(counter,clock);sign.append(timerHead,word,meter);board.append(sign)
+  timerHead.append(counter,clock);sign.append(timerHead,word,meter)
   const controls=el('div','sprint-controls'), paths=el('div','sprint-choices')
   paths.setAttribute('role','group');paths.setAttribute('aria-label',l.choose)
   const choices=[0,1,2].map(i=>{
@@ -102,7 +102,7 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   const resumeButton=button(l.resume,'sprint-primary',()=>pauseOrResume())
   pauseButtons.append(resumeButton,button(l.restart,'sprint-secondary',()=>start(run.mode,sessionReview)))
   pauseCard.append(el('h2',undefined,l.paused),el('p',undefined,l.pauseText),pauseButtons)
-  pauseLayer.append(pauseCard);play.append(board,controls,pauseLayer)
+  pauseLayer.append(pauseCard);play.append(sign,board,controls,pauseLayer)
   const launch=el('section','sprint-menu'), launchArt=el('div','sprint-menu-sub','CITY LOOP / 03')
   const startButtons=el('div','sprint-buttons')
   startButtons.append(button(l.go,'sprint-primary',()=>start('sprint')),button(l.steady,'sprint-secondary',()=>start('steady')))
@@ -142,7 +142,7 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
     controls.inert=paused
     ;[run.score,run.chain,run.lives].forEach((num,i)=>{metricNodes[i].textContent=String(num)})
     const gate=run.gates[run.index]
-    sign.hidden=ready;word.textContent=gate.word.word
+    sign.hidden=ready||ended;word.textContent=gate.word.word
     counter.textContent=(run.isReview?l.review+' / ':'')+l.counter+' '+(run.index+1)+' / '+run.gates.length
     const isResult=run.phase==='feedback'
     status.textContent=isResult?l[run.verdict as 'right'|'wrong'|'late']+' · '+l.correct+': '+gate.word.meaning:l.prompt
@@ -158,7 +158,7 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   }
   function paint(){
     const p=run.phase==='ready'?.30:1-Math.max(0,run.remaining)/run.duration
-    const z=reduced.matches?.50:.24+.61*p**1.56
+    const z=gateDepth(p,reduced.matches)
     const show=run.phase!=='ready'
     scene.draw(run.distance,z,displayedLane,show,run.picked,reduced.matches)
     const {w,h}=scene.dimension()
@@ -166,7 +166,9 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
       gate.hidden=!show
       gate.dataset.selected=String(i===run.lane&&run.picked)
       const at=scene.view(i,z)
-      gate.style.left=Math.max(16,Math.min(w-16,at.x))+'px';gate.style.top=at.y-h*(.06+.158*z)+3+'px'
+      gate.style.left=Math.max(16,Math.min(w-16,at.x))+'px'
+      gate.style.top=at.y-h*(.06+.158*z)+4+'px'
+      gate.style.transform='translate(-50%,-50%) scale('+(.76+.24*z)+')'
     })
     fill.style.transform='scaleX('+Math.max(0,1-p)+')'
     sign.dataset.urgent=String(run.remaining<1000)
@@ -174,6 +176,7 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
     if(clock.textContent!==time)clock.textContent=time
     root.dataset.phase=run.phase;root.dataset.paused=String(paused)
     root.dataset.lane=String(run.lane+1);root.dataset.limit=String(run.duration)
+    root.dataset.depth=z.toFixed(4)
     root.dataset.remaining=String(Math.ceil(run.remaining))
   }
   function cancelFrame(){

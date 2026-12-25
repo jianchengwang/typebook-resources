@@ -89,3 +89,14 @@ export function advance(run, elapsed) {
   }
   return false
 }
+
+// All gates use the same track coordinate as the robot. Zero is the
+// skyline; there is no separate early collision radius or visual deadline.
+export const horizon = .213
+export const crossing = .842
+export function gateDepth(progress, reducedMotion = false) {
+  const p = Math.min(1, Math.max(0, progress))
+  if (p === 1) return crossing
+  if (reducedMotion) return .33
+  return .022 + (crossing - .022) * p * (.69 + .31*p)
+}
