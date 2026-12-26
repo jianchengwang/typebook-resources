@@ -178,8 +178,9 @@ the default profile. Application integration needs a separate test.
 TypeBook’s original characters are 米栗 (a fox mail carrier), 星芽 (a
 storybook librarian) and 豆丁 (a frog nature observer). In [Study companion](https://app.typebook.fun/companion),
 open Settings → Learning partners to choose a character for a new chat. They
-support idle blinking and short preset facial animations, not synchronized
-speech. These optional profiles do not replace Lafei or change existing choices.
+support subtle idle breathing, blinking, and short preset mouth
+animations, not synchronized speech. A normal TypeBook reload upgrades previously
+imported copies of the official characters without reimporting them. These optional profiles do not replace Lafei or change existing choices.
 
 ## Recommended distribution
 
