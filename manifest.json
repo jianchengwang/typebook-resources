@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-26-teaching-live2d-gestures",
+  "revision": "2026-12-26-teaching-live2d-two-gestures",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -27,8 +27,8 @@
     },
     "live2d": {
       "path": "catalogs/live2d.json",
-      "bytes": 4722,
-      "sha256": "bb3ed43e8a16aa40c19554f1fb9541e76c9488730b15e76320e580b5247d8562"
+      "bytes": 4770,
+      "sha256": "2e69ecbc61a426b21b0398dd2302d4d250141ed1d5fa94dde85084551ea76d92"
     },
     "summary": {
       "path": "catalogs/summary.json",
@@ -55,7 +55,7 @@
     "default": {
       "path": "profiles/default.json",
       "bytes": 247387,
-      "sha256": "0ac7c84c7e359f074c2ec5d0a3636898fbf3c959c3d945d051ad2153cc3d7762"
+      "sha256": "430221788d055b3fd359b6ef8effe41c4fe8e6d9e4e11fd03ce84428e5c5e565"
     }
   },
   "counts": {
@@ -77,7 +77,7 @@
     "skills": 5,
     "apps": 13
   },
-  "total_bytes": 375426385,
+  "total_bytes": 375551115,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 330582,
-    "sha256": "1922dd9aac0ec896c4055757c3cf54e0315df9227f1d2eef8b5abde4e93652f4"
+    "bytes": 330977,
+    "sha256": "a87145c314c6980dedb344b72866f7987ffa47be32dca518967f840dc319bf48"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 975941,
-    "sha256": "97ad740a6f8984dbf27a00f4208174e77eec3441abeca3ff831eeb0cbdaef7c7"
+    "bytes": 977246,
+    "sha256": "ed98b4a0359164f6d5c23d33508a4d25724ec820c6e06052ba2c5c164aa8644a"
   }
 }
