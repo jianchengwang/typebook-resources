@@ -98,7 +98,7 @@ Write an illustrated [storybook](apps/storybooks/en.html), compare clues in
 [Casebook](apps/casebook/en.html), practise a three-turn conversation in
 [Field Trip](apps/field-trip/en.html), or rebuild a broadcast by ear in
 [Airwaves](apps/airwaves/en.html). The [source guide](apps/README.md)
-links all twelve pages, with instructions for editing and verification.
+links the 22 packages and explains how to edit and verify them.
 
 ## Activity packages
 

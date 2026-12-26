@@ -223,6 +223,8 @@ class FeaturedCatalogTest(unittest.TestCase):
                         self.assertGreater(len(set(c['text'] for c in example['chapters'])), 1)
                     elif slug == 'typing-studio':
                         self.assertIn('<details class="copy" open>', entry['content']['html'])
+                        self.assertIn('data-follow="cursor"', entry['content']['html'])
+                        self.assertIn('overflow:auto', entry['content']['html'])
                     else:
                         self.assertIn('data-slot="retry"',entry['content']['html'])
                         self.assertIn('data-slot="input"',entry['content']['html'])

@@ -10,7 +10,7 @@ h1{font-size:clamp(1.4rem,1.15rem + 1vw,2rem);line-height:1.2}h2,summary{font-si
 .copy,.draft{border:1px solid #c6cadb;border-radius:.65rem;min-width:0;overflow:hidden}.copy{background:#f9f9ff}.draft{background:white}
 summary{padding:.85rem 1rem;min-height:2.75rem;cursor:pointer;background:#e9e9fa;color:#33345f}
 .copy p{padding:.8rem 1.1rem 0;color:#50566b;font-size:.86rem}
-.source{padding:1.1rem 1.25rem 1.5rem;min-height:8rem;white-space:pre-wrap;font:1.16rem/1.8 ui-monospace,monospace;tab-size:4}
+.source{position:relative;max-height:clamp(8rem,49dvh,32rem);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:1.1rem 1.25rem 1.5rem;min-height:8rem;white-space:pre-wrap;font:1.16rem/1.8 ui-monospace,monospace;tab-size:4}
 .source [data-part=correct]{color:#236449}.source [data-part=incorrect]{color:#88243c;background:#fce4e9;text-decoration:underline wavy;text-underline-offset:.17em}.source [data-part=cursor]{color:#242736;background:#f7db77;border-bottom:2px solid #5c500c}
 .draft h2{padding:.85rem 1rem;border-bottom:1px solid #d6d9e2}.edit{padding:1.1rem}.edit label{display:block;font-size:.86rem;color:#50566b;margin-bottom:.6rem}
 textarea{width:100%;min-height:11rem;resize:vertical;border:1px solid #9ca1b9;border-radius:.4rem;background:white;color:inherit;padding:.8rem;font:1.12rem/1.65 ui-monospace,monospace}
@@ -19,11 +19,17 @@ textarea{width:100%;min-height:11rem;resize:vertical;border:1px solid #9ca1b9;bo
 button{font:inherit;color:#393968;background:white;border:1px solid #a6aac0;border-radius:.4rem;padding:.35rem .9rem;min-height:2.75rem;cursor:pointer;margin-inline-start:auto}
 .deck:has(.copy:not([open])) .hint{visibility:hidden}.hint{font-size:.86rem;color:#4b5062}footer{color:#53596e;font-size:.85rem;margin-top:1rem}
 :focus-visible{outline:3px solid #4849ab;outline-offset:2px}
-@media(max-width:43rem){.deck{grid-template-columns:minmax(0,1fr)}.source{min-height:0;padding-block:.7rem 1rem}.edit{padding:.85rem}textarea{min-height:7rem}header{padding-bottom:.75rem}}
+@media(max-width:43rem){.deck{grid-template-columns:minmax(0,1fr)}.source{min-height:0;max-height:clamp(6rem,26dvh,15rem);padding:.6rem .9rem;font-size:1.06rem}
+.draft h2,.copy p,header small{display:none}header{padding-bottom:.55rem}h1{font-size:1.24rem;line-height:1.4;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+header img{width:3rem}summary{padding:.62rem .9rem}.edit{padding:.75rem .85rem}textarea{min-height:5.5rem;max-height:24dvh}
+.metrics{margin-top:.5rem}.edit label{margin-bottom:.45rem}}
+@media(max-height:460px){header{display:none}main{padding:.4rem}.deck{gap:.45rem}.edit{padding:.45rem .7rem}
+.edit label,.copy p,.draft h2{display:none}.source{min-height:0;max-height:33dvh;padding:.4rem .75rem;line-height:1.55}
+textarea{min-height:3.5rem;height:23dvh;line-height:1.4;padding:.4rem .65rem}}
 </style></head><body><main data-tb="app" data-state-file="data.json" data-surface="typing@1">
 <header><img data-asset="cover.png" alt=""><div><small>⟦COPY DESK|对照打字台|タイピングデスク⟧</small><h1 data-slot="title">⟦A note on the counter|柜台上的便签|カウンターのメモ⟧</h1></div></header>
 <div class="deck"><details class="copy" open><summary>⟦Source card|原文卡|原文カード⟧</summary><p>⟦Read once. Close this card if you want to type from memory.|先读一遍。想试试默打，就收起这张卡。|一度読んでから、閉じて記憶だけで入力してみましょう。⟧</p>
-<div class="source" data-slot="text">Please leave the green umbrella by the door.</div></details>
+<div class="source" data-slot="text" data-follow="cursor" tabindex="0">Please leave the green umbrella by the door.</div></details>
 <section class="draft"><h2>⟦Your draft|输入区|入力欄⟧</h2><div class="edit">
 <label for="copy-input">⟦Type the passage, including spaces and punctuation.|照着原文输入，留意空格和标点。|空白や句読点も含めて入力します。⟧</label>
 <textarea id="copy-input" data-slot="input" aria-label="⟦Practice text|练习输入框|練習入力欄⟧" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
