@@ -16,7 +16,7 @@ its own application repository.
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 5 packages, 27 activities and 69 ready-to-use examples in English, simplified Chinese and Japanese |
 | [Featured apps](apps/README.md) | Eleven copyable web apps, each with complete English, Chinese and Japanese sources |
-| Live2D models | 8 models, 158 files |
+| Live2D models | 11 models, 179 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 
 Original books:
@@ -129,7 +129,7 @@ dictionaries/                Complete official dictionary JSON
 skills/                      Package guides, activity controls and localized offline examples
 apps/                        App templates, HTML, editable JSON and local images
 catalogs/apps.json           Featured apps, language editions and source checksums
-live2d/models/               All eight model directories and their dependencies
+live2d/models/               Model directories and their dependencies
 paradee/, onnx-runtime/      Existing browser speech assets
 tools/verify.py              Offline integrity and dependency checks
 tools/import_hf_readers.py   Pinned, license-checked short-reader importer
@@ -173,13 +173,21 @@ counts, anthology/archive mappings, per-story credits, chapter references,
 activity packages, published app sources, offline examples, model dependencies and
 the default profile. Application integration needs a separate test.
 
+## Children's Live2D study partners
+
+TypeBook’s original characters are 米栗 (a fox mail carrier), 星芽 (a
+storybook librarian) and 豆丁 (a frog nature observer). In [Study companion](https://app.typebook.fun/companion),
+open Settings → Learning partners to choose a character for a new chat. They
+support idle blinking and short preset facial animations, not synchronized
+speech. These optional profiles do not replace Lafei or change existing choices.
+
 ## Recommended distribution
 
 The full resource set is approximately 351 MiB. Live2D files account for about
 211 MiB. The suggested default profile is about 96 MiB. It includes the
 browser runtimes, books, dictionaries, study packages, demo and starter
 texts, and Lafei (`live2d:7`). Original Gutenberg HTML audit sources are retained in the full
-repository but excluded from the default practice bundle. The other seven models can be loaded on demand.
+repository but excluded from the default practice bundle. Other models can be loaded on demand. The three original children’s study partners are not default models.
 
 TypeBook's resource import dialog follows this public repository's `main` by
 default, with a pinned commit as a fallback, and verifies downloaded catalogs and

@@ -13,6 +13,14 @@ The [First Readers series](first-readers.md) contains new stories, exercises and
 created for this project with AI assistance. Its `typebook-original` value records provenance.
 No existing third-party book or image is included in the series.
 
+## Children's Live2D study partners
+
+米栗, 星芽 and 豆丁 are original characters prepared for TypeBook. The resource
+owner explicitly approved distribution through TypeBook's public official
+Live2D catalog. Only the runtime assets and catalog portraits are included;
+no new standalone open license is declared. The publication does not extend
+rights to other models or to Cubism Core.
+
 ## Recorded attribution
 
 - Demo anthology attribution and copy policy are preserved in the article

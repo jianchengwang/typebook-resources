@@ -1,0 +1,53 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "model.moc3",
+    "Textures": [
+      "textures/texture_00.png"
+    ],
+    "Motions": {
+      "Idle": [
+        {
+          "File": "motions/idle.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.18
+        }
+      ],
+      "TapBody": [
+        {
+          "File": "motions/say-hello.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.18
+        },
+        {
+          "File": "motions/twice-blink.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.18
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ],
+  "HitAreas": [
+    {
+      "Id": "base",
+      "Name": "Body"
+    }
+  ]
+}
