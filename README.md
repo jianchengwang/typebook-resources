@@ -16,7 +16,7 @@ its own application repository.
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 5 packages, 27 activities and 69 ready-to-use examples in English, simplified Chinese and Japanese |
 | [Featured apps](apps/README.md) | Eleven copyable web apps, each with complete English, Chinese and Japanese sources |
-| Live2D models | 11 models, 179 files |
+| Live2D models | 11 models, 185 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 
 Original books:
@@ -179,7 +179,11 @@ TypeBook’s original characters are 米栗 (a fox mail carrier), 星芽 (a
 storybook librarian) and 豆丁 (a frog nature observer). In [Study companion](https://app.typebook.fun/companion),
 open Settings → Learning partners to choose a character for a new chat. They
 support subtle idle breathing, blinking, and short preset mouth
-animations, not synchronized speech. A normal TypeBook reload upgrades previously
+animations, not synchronized speech. The companion stage adds one optional gesture per
+character: wave hello, point to the storybook page, or raise the magnifying glass.
+Each gesture uses its own Cubism parameter, plays once only on request and returns
+to idle; with reduced motion the same control shows a still pose instead.
+A normal TypeBook reload upgrades previously
 imported copies of the official characters without reimporting them. These optional profiles do not replace Lafei or change existing choices.
 
 ## Recommended distribution
