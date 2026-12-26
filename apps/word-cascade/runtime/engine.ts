@@ -18,6 +18,17 @@ export function trace(board:Piece[],word:string){
   return []
 }
 export function solution(board:Piece[],deck:Entry[],avoid=''){for(const e of deck.filter(e=>e.word!==avoid).concat(deck.filter(e=>e.word===avoid))){const path=trace(board,e.word);if(path.length)return {entry:e,path}}}
+export function recognize(word:string,deck:Entry[],isGeneral:(word:string)=>boolean){
+  const entry=deck.find(e=>e.word===word)
+  if(entry)return {entry,extra:false}
+  if(/^[a-z]{3,10}$/.test(word)&&isGeneral(word))return {entry:{word,clue:''},extra:true}
+}
+export type Clue=NonNullable<ReturnType<typeof solution>>
+export function nextHint(board:Piece[],deck:Entry[],avoid:string,current?:{clue:Clue;full:boolean}){
+  if(current)return {clue:current.clue,full:true}
+  const clue=solution(board,deck,avoid)
+  if(clue)return {clue,full:false}
+}
 export function factory(rng:Rng=Math.random){
   let seq=0
   const piece=(ch:string):Piece=>({id:++seq,ch})

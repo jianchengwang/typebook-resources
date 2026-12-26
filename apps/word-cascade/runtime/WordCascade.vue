@@ -7,11 +7,12 @@
       <template v-if="!board.length">
         <div class="intro"><div class="demo" aria-hidden="true"><i>l</i><i>e</i><i>a</i><i>f</i></div>
           <h2>{{ l('Grow words, one letter at a time.','连成一个词，收获一簇字母。','文字をつないで、単語を収穫。') }}</h2>
-          <p>{{ l('Trace a word across neighbouring tiles in any direction. Release to harvest it. No timer.','上下左右或斜向滑过相邻字母，拼出单词后松手消除。不计时，慢慢找。','縦・横・斜めに隣り合う文字をつなぎ、離して収穫。時間制限はありません。') }}</p></div>
+          <p>{{ l('Connect neighbouring letters, then release to harvest. Find words from your set or discover other everyday words. No timer.','滑过相邻字母，拼出单词后松手消除。可以找本局词，也可以发现其他常用英语单词。不计时。','隣り合う文字をつないで収穫。選んだ組の単語だけでなく、ほかの一般的な単語も見つけられます。時間制限なし。') }}</p></div>
         <GameVocabularyPicker :selected="d.selection.value?.key||''" :themes="d.themes.value" :locals="d.dictionaries.value" :locals-failed="d.localsFailed.value" @choose="slot=$event+':1'" @refresh="d.readLocals"/>
         <label v-if="d.groups.value.length>1" class="part">{{l('Set','分组','グループ')}} <select :value="d.part.value" @change="part"><option v-for="(g,i) in d.groups.value" :key="i" :value="i+1">{{g.title}} · {{g.words.length}}</option></select></label>
         <button type="button" class="start" :disabled="!deck.length" @click="start">{{l('Enter the garden','进入字母花圃','花畑に入る')}} <span>↗</span></button>
         <p class="caption">{{ d.loading.value?l('Loading…','正在加载…','読み込み中…'):deck.length?l('Words in this set','本关词数','この組の単語')+' · '+deck.length:l('Choose a set with English words of 2–10 letters.','请选择有 2–10 个英文字母单词的分组。','英字2～10文字の単語がある組を選んでください。') }}</p>
+        <p class="caption">{{l('The set guides hints and new letters. Other English words of 3–10 letters can also clear tiles.','本局词库决定提示和补字。其他 3–10 个字母的常用英语单词也能消除。','ヒントと補充文字は選んだ組に準拠。英字3～10文字の一般的な英単語でも消せます。')}} <a href="/licenses/scowl-word-cascade.txt" target="_blank" rel="noopener">SCOWL</a></p>
         <GameVocabularyCredit v-if="d.selection.value?.kind==='official'"/>
       </template>
       <template v-else>
@@ -38,7 +39,8 @@ import {useGameDictionaries} from '@/composables/useGameDictionaries'
 import GameVocabularyPicker from '@/components/artifacts/GameVocabularyPicker.vue'
 import GameVocabularyCredit from '@/components/artifacts/GameVocabularyCredit.vue'
 import {useYukiTTSPlayback} from '@/composables/useYukiTTSPlayback'
-import {factory,extend,spell,playable,solution,type Entry,type Piece} from './engine'
+import {isCascadeEnglish} from '@/utils/cascadeEnglish'
+import {factory,extend,spell,playable,recognize,nextHint,type Clue,type Entry,type Piece} from './engine'
 const emit=defineEmits<{playing:[active:boolean]}>()
 const {locale}=useI18n(),{language}=useActivityLanguage(),{toggleSpeak:speak,stopSpeaking}=useYukiTTSPlayback()
 const l=(en:string,zh:string,ja:string)=>locale.value==='zh-CN'?zh:locale.value==='ja'?ja:en
@@ -48,22 +50,39 @@ function part(e:Event){if(d.selection.value)slot.value=d.selection.value.key+':'
 const deck=computed(()=>playable(d.game.value?.words??[])),active=shallowRef<Entry[]>([])
 const game=factory(),board=shallowRef<Piece[]>([]),path=ref<number[]>([]),hints=ref<number[]>([]),cursor=ref(0)
 const grid=ref<HTMLDivElement>(),drops=ref<Record<number,number>>({}),removing=ref<number[]>([]),busy=ref(false),count=ref(0),last=ref<Entry>(),message=ref('')
+const hintState=shallowRef<{clue:Clue;full:boolean}>()
+let lastDeckWord=''
 const word=computed(()=>spell(board.value,path.value)),points=computed(()=>path.value.map(i=>(i%4+.5)+','+((i>>2)+.5)).join(' '))
 const guide=()=>l('Draw a word or ask for a hint.','找找能连成的单词，也可以点提示。','単語を探そう。ヒントも使えます。')
 let timer:ReturnType<typeof setTimeout>|undefined, drag:{id:number,x:number,y:number,dragged:boolean,start:number,box:DOMRect,old:number[]}|undefined
-function start(){if(!deck.value.length)return;active.value=deck.value.slice();board.value=game.fresh(active.value);resetPath();count.value=0;last.value=undefined;message.value=guide();emit('playing',true)}
+function start(){if(!deck.value.length)return;active.value=deck.value.slice();board.value=game.fresh(active.value);resetPath();count.value=0;lastDeckWord='';last.value=undefined;message.value=guide();emit('playing',true)}
 function back(){clearTimeout(timer);drag=undefined;busy.value=false;removing.value=[];drops.value={};board.value=[];emit('playing',false);void stopSpeaking()}
 onBeforeUnmount(()=>{clearTimeout(timer);emit('playing',false);void stopSpeaking()})
-function resetPath(){path.value=[];hints.value=[]}
-function hint(){if(busy.value)return;const s=solution(board.value,active.value,last.value?.word);if(!s)return;path.value=[];last.value=undefined;const more=hints.value[0]===s.path[0];hints.value=more?s.path:[s.path[0]];message.value=s.entry.clue+' · '+s.entry.word.length+' '+l('letters','个字母','文字')}
+function discardHint(){hints.value=[];hintState.value=undefined}
+function resetPath(){path.value=[];discardHint()}
+function hint(){
+ if(busy.value)return
+ const next=nextHint(board.value,active.value,lastDeckWord,hintState.value)
+ if(!next)return
+ hintState.value=next;path.value=[];last.value=undefined
+ const {entry,path:route}=next.clue
+ hints.value=next.full?route:[route[0]]
+ message.value=entry.clue+' · '+entry.word.length+' '+l('letters','个字母','文字')
+}
 function commit(){if(busy.value||path.value.length<2)return
- const found=active.value.find(w=>w.word===word.value)
- if(!found){last.value=undefined;message.value='“'+word.value+'” · '+l('Not in this set. Try another path.','不在这个词组里，换一条路线试试。','この組にはありません。別のルートを試そう。');resetPath();return}
- const chosen=path.value.slice(),before=board.value;busy.value=true;removing.value=chosen;count.value++;last.value=found;message.value=found.clue;hints.value=[]
+ const found=recognize(word.value,active.value,isCascadeEnglish)
+ if(!found){last.value=undefined
+  message.value='“'+word.value+'” · '+l('Not found in the English word list or your set.','没在英语词表或本局词库中找到。','英単語リストにも選んだ組にもありません。')
+  resetPath();return}
+ const {entry,extra}=found,chosen=path.value.slice(),before=board.value
+ busy.value=true;removing.value=chosen;count.value++;last.value=entry
+ if(!extra)lastDeckWord=entry.word
+ const verdict=extra?l('Extra word','额外发现','追加の単語'):entry.clue
+ message.value=verdict;discardHint()
  timer=setTimeout(()=>{const r=game.refill(before,chosen,active.value);const prev=new Map(before.map((b,i)=>[b.id,i]))
    drops.value=Object.fromEntries(r.board.map((b,i)=>[b.id,prev.has(b.id)?(i>>2)-(prev.get(b.id)!>>2):r.reshuffled?1:((i>>2)+1)]))
    board.value=r.board;resetPath();removing.value=[];busy.value=false
-   if(r.reshuffled)message.value=found.clue+' · '+l('New garden: no more paths remained.','原棋盘已无可连词，已换新棋盘。','残りの単語がないので花畑を更新。')
+   if(r.reshuffled)message.value=verdict+' · '+l('New garden: no more words from this set fit.','当前没有可连的本局词，已换新棋盘。','この組の単語が残っていないので花畑を更新。')
    void nextTick(()=>{for(const tile of grid.value?.querySelectorAll<HTMLElement>('.tile')??[]){const n=Number(tile.style.getPropertyValue('--drop'));if(n>0&&!matchMedia('(prefers-reduced-motion: reduce)').matches)tile.animate([{transform:'translateY(-'+Math.min(n,4)*60+'%)',opacity:.4},{transform:'translateY(0)',opacity:1}],{duration:200,easing:'ease-out'})}})
  },135)
 }
