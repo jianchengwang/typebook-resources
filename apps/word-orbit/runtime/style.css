@@ -22,3 +22,5 @@
 .orbit-sr{position:absolute;block-size:1px;inline-size:1px;overflow:hidden;clip-path:inset(50%)}
 .orbit-trail{display:grid;place-items:center;pointer-events:none;position:fixed;z-index:60;inline-size:2.2rem;block-size:2.2rem;border-radius:50%;background:#e0ffe9;border:2px solid #439067;color:#26564b;box-shadow:0 0 1rem #5fca8b6e;font:750 1rem ui-monospace,monospace}
 @media(prefers-reduced-motion:no-preference){.orbit-track em{animation:orbit-track-shimmer 3s ease-in-out 1}@keyframes orbit-track-shimmer{to{transform:rotate(97deg);opacity:.3}}}
+
+.orbit-live .tile .orb,.orbit-live .cell b,.orbit-live .orbit-trail{text-transform:lowercase}

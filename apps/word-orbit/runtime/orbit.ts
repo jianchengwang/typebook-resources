@@ -128,13 +128,18 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
     last=state
     root?.classList.add('orbit-ready')
     if(!last)return
+    // Render letters in lowercase without changing the reducer, legacy deck, or stored game.
+    for(const node of root!.querySelectorAll<HTMLElement>('.orb[data-bind], .cell b[data-bind]')){
+      const value=node.textContent||''
+      if(/^[A-Z]$/.test(value))node.textContent=value.toLowerCase()
+    }
     auto.checked=last.autoNext!==false;audio.checked=last.soundOn!==false
     chain.textContent=titles[3]+' '+(last.chain||0)
     const word=last.lastSolved===undefined || last.lastSolved===last.index ? undefined:deck[last.lastSolved]
     recent.hidden=!word
     if(word){
       const pinned=last.pinned.includes(last.lastSolved!)
-      recent.textContent=(pinned?'★ '+titles[5]:'☆ '+titles[4])+' · '+word.word.toUpperCase()
+      recent.textContent=(pinned?'★ '+titles[5]:'☆ '+titles[4])+' · '+word.word.toLowerCase()
       recent.setAttribute('aria-pressed',String(pinned))
     }
     draw()
@@ -161,7 +166,7 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
   }
   function trail(from:DOMRect, dest:DOMRect, label:string) {
     if(reduced.matches)return
-    const burst=el('b','orbit-trail');burst.textContent=label;burst.setAttribute('aria-hidden','true');burst.inert=true
+    const burst=el('b','orbit-trail');burst.textContent=label.toLowerCase();burst.setAttribute('aria-hidden','true');burst.inert=true
     burst.style.left=from.x+from.width/2+'px';burst.style.top=from.y+from.height/2+'px';doc.body.append(burst)
     const dx=(dest.x+dest.width/2)-(from.x+from.width/2),dy=(dest.y+dest.height/2)-(from.y+from.height/2)
     const animation=burst.animate([{transform:'translate(-50%,-50%) scale(1)',opacity:.95},

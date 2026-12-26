@@ -153,10 +153,10 @@ class FeaturedCatalogTest(unittest.TestCase):
         catalog = apps.build(ROOT)
         self.assertEqual(catalog, read(apps.CATALOG))
         profile = read('profiles/default.json')
-        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit','word-switch-sprint','word-trail'])
+        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit','word-switch-sprint','word-trail','word-cascade'])
         inventory = {f['path']: f for f in load_manifest(ROOT)['files']}
         refs = list(apps.source_refs(catalog))
-        self.assertEqual(len(refs), 199)
+        self.assertEqual(len(refs), 215)
         for path in {ref['path'] for ref in refs}:
             self.assertEqual(profile['files'].count(path), 1)
         self.assertNotIn('workspaces', profile)

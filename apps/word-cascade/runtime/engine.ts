@@ -1,0 +1,45 @@
+/** Four by four board. Coordinates are row-major; pieces have stable identities for falling animations. */
+export const side=4
+export type Entry={word:string,clue:string}
+export type Piece={id:number,ch:string}
+export type Rng=()=>number
+const range=Array.from({length:16},(_,i)=>i)
+const sample=<T>(a:T[],rng:Rng)=>a[Math.floor(rng()*a.length)%a.length]
+export function adjacent(a:number,b:number){return a>=0 && a<16 && b>=0 && b<16 && a!==b && Math.abs((a>>2)-(b>>2))<=1 && Math.abs((a%4)-(b%4))<=1}
+const neighbors=range.map(i=>range.filter(j=>adjacent(i,j)))
+export function playable(rows:Entry[]){const seen=new Set<string>();return rows.flatMap(v=>{const word=v.word.trim().toLowerCase();if(!/^[a-z]{2,10}$/.test(word)||seen.has(word))return [];seen.add(word);return [{word,clue:v.clue}]})}
+export function extend(path:number[],i:number){if(!range.includes(i))return path;if(!path.length)return [i];if(path.length>1&&path[path.length-2]===i)return path.slice(0,-1);return !path.includes(i)&&adjacent(path[path.length-1],i)?[...path,i]:path}
+export function spell(board:Piece[],path:number[]){return path.map(i=>board[i]?.ch||'').join('')}
+export function trace(board:Piece[],word:string){
+  const path:number[]=[]
+  function walk(i:number,p:number,mask:number):boolean{if(mask&(1<<i)||board[i]?.ch!==word[p])return false
+    path.push(i);if(p===word.length-1||neighbors[i].some(j=>walk(j,p+1,mask|(1<<i))))return true;path.pop();return false}
+  for(const i of range)if(walk(i,0,0))return path
+  return []
+}
+export function solution(board:Piece[],deck:Entry[],avoid=''){for(const e of deck.filter(e=>e.word!==avoid).concat(deck.filter(e=>e.word===avoid))){const path=trace(board,e.word);if(path.length)return {entry:e,path}}}
+export function factory(rng:Rng=Math.random){
+  let seq=0
+  const piece=(ch:string):Piece=>({id:++seq,ch})
+  const letters=(deck:Entry[])=>deck.flatMap(w=>[...w.word])
+  function fresh(deck:Entry[],avoid=''){
+    if(!deck.length)throw new Error('Empty word set')
+    const pool=letters(deck), b=range.map(()=>piece(sample(pool,rng))), alternatives=deck.filter(e=>e.word!==avoid)
+    const target=sample(alternatives.length?alternatives:deck,rng)
+    // A randomly reflected / transposed winding path cannot trap a long word.
+    const flipX=rng()<.5,flipY=rng()<.5,transpose=rng()<.5
+    const snake=range.map(i=>{let y=i>>2,x=y%2?3-(i%4):i%4;if(flipX)x=3-x;if(flipY)y=3-y;return transpose?4*x+y:4*y+x})
+    if(rng()<.5)snake.reverse()
+    const start=Math.floor(rng()*(17-target.word.length))
+    ;[...target.word].forEach((ch,i)=>{b[snake[start+i]].ch=ch})
+    return b
+  }
+  function fall(board:Piece[],path:number[],deck:Entry[]){const next=board.slice(),gone=new Set(path),pool=letters(deck)
+    for(let x=0;x<4;x++){const col=range.filter(i=>i%4===x),keep=col.filter(i=>!gone.has(i)).map(i=>board[i]),drop=4-keep.length
+      col.forEach((i,y)=>{next[i]=y<drop?piece(sample(pool,rng)):keep[y-drop]})}
+    return next
+  }
+  function refill(board:Piece[],path:number[],deck:Entry[]){const fallen=fall(board,path,deck),avoid=spell(board,path)
+    return solution(fallen,deck,avoid)?{board:fallen,reshuffled:false}:{board:fresh(deck,avoid),reshuffled:true}}
+  return {fresh,fall,refill}
+}

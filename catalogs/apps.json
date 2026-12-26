@@ -1881,5 +1881,155 @@
       "storage",
       "type"
     ]
+  },
+  {
+    "slug": "word-cascade",
+    "kind": "app",
+    "revision": 1,
+    "offline": true,
+    "description_i18n": {
+      "en": "Draw a path through neighbouring letters. Harvest words and watch fresh letters tumble into the garden. Play with everyday topics or an imported dictionary.",
+      "zh-CN": "把相邻字母串成单词，让新字母落入花圃。可以用日常主题或自己已导入的词典，不限时。",
+      "ja": "隣り合う文字をつなぎ、英単語を収穫。空いた場所には新しい文字が落ちてきます。公式テーマ・自分の辞書で遊べます。"
+    },
+    "name_i18n": {
+      "en": "Word Cascade",
+      "zh-CN": "单词消消乐",
+      "ja": "ことばの花畑"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/word-cascade/en.html",
+        "sha256": "487ab0702c3515206e579e555043b21a63eff680045cf07277cab5410d85593e",
+        "bytes": 1639
+      },
+      "zh-CN": {
+        "path": "apps/word-cascade/zh-CN.html",
+        "sha256": "30b3a792b52bc8420efad37e05dee6770212b859344697a01466d65fcccaad38",
+        "bytes": 1622
+      },
+      "ja": {
+        "path": "apps/word-cascade/ja.html",
+        "sha256": "07698a9105cc0390754f78c34cf3abc88f14287fae18449c719f4e28952d5a29",
+        "bytes": 1651
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-cascade/en.data.json",
+            "sha256": "51658719d4040c8c1902bc4cdd146d7e7d1848aa8cdaf5bad09b667b89b2e188",
+            "bytes": 76
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-cascade/en.examples.json",
+            "sha256": "b5ed52450152192d438e34e1f900d1ceae30bc3747d1e5d88130ebf5fc7eb2db",
+            "bytes": 136
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-cascade/cover.png",
+            "sha256": "39f2ac11f33f0f496c2a400347f66240cb1c39d8b5cee3fd7878e81c6822d26d",
+            "bytes": 13764
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-cascade/zh-CN.data.json",
+            "sha256": "efcc0ad865cb04532dcea824b5f658be64c47e15d5a9d230fcca4c34c75ffc95",
+            "bytes": 57
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-cascade/zh-CN.examples.json",
+            "sha256": "025dfdc827bdd68e9ae39a344cfe99a433b87e86d480dd861dedbca183595d91",
+            "bytes": 103
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-cascade/cover.png",
+            "sha256": "39f2ac11f33f0f496c2a400347f66240cb1c39d8b5cee3fd7878e81c6822d26d",
+            "bytes": 13764
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/word-cascade/ja.data.json",
+            "sha256": "3f512d5085d857942ea7ea8c903ef81e719e9c51eb4a236a0f304634ec45a687",
+            "bytes": 54
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/word-cascade/ja.examples.json",
+            "sha256": "456ffd2dbfd27e47d07124e310010fe2674ce51dfdde9082c8774f349331a603",
+            "bytes": 100
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/word-cascade/cover.png",
+            "sha256": "39f2ac11f33f0f496c2a400347f66240cb1c39d8b5cee3fd7878e81c6822d26d",
+            "bytes": 13764
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/word-cascade/en.typebook.zip",
+        "sha256": "601fd25ca09c8bbfa141c3db0834caeaa24f950095f69eccaa1d725f2008fcbe",
+        "bytes": 41185
+      },
+      "zh-CN": {
+        "path": "apps/word-cascade/zh-CN.typebook.zip",
+        "sha256": "d48b4a8c736417fa8741f6ff35a1f74866031a07f1e3cb46cda2d7e7647d7bbc",
+        "bytes": 41020
+      },
+      "ja": {
+        "path": "apps/word-cascade/ja.typebook.zip",
+        "sha256": "3e4d65cee61d5ffdabacc3330b94c5cba194d31e91ebf0042e3733531a5062ca",
+        "bytes": 41092
+      }
+    },
+    "cover": {
+      "path": "apps/word-cascade/cover.svg",
+      "sha256": "3b718ee24989dfc9894a5e8e5a5238e0e24c96159636b23ea28309ad7a2e77d9",
+      "bytes": 2664
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
   }
 ]
