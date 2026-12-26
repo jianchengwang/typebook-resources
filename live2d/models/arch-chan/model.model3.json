@@ -1,0 +1,85 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "model.moc3",
+    "Textures": [
+      "atlas.png"
+    ],
+    "Physics": "model.physics3.json",
+    "DisplayInfo": "model.cdi3.json",
+    "Expressions": [
+      {
+        "Name": "Mouse.exp3.json",
+        "File": "Mouse.exp3.json"
+      }
+    ],
+    "Motions": {
+      "TypeBookLesson": [
+        {
+          "File": "motions/nod.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.19
+        },
+        {
+          "File": "motions/point.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.19
+        }
+      ],
+      "TypeBookLessonStill": [
+        {
+          "File": "motions/nod-pose.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "motions/point-pose.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "TypeBookExpression": [
+        {
+          "File": "motions/delight.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.19
+        },
+        {
+          "File": "motions/wink.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.19
+        }
+      ],
+      "TypeBookExpressionStill": [
+        {
+          "File": "motions/delight-pose.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "motions/wink-pose.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ],
+  "HitAreas": []
+}

@@ -16,7 +16,7 @@ its own application repository.
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 5 packages, 27 activities and 69 ready-to-use examples in English, simplified Chinese and Japanese |
 | [Featured apps](apps/README.md) | Eleven copyable web apps, each with complete English, Chinese and Japanese sources |
-| Live2D models | 11 models, 203 files |
+| Live2D models | 12 models, 220 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 
 Original books:
@@ -210,6 +210,7 @@ The full resource set is approximately 415 MiB. Live2D files account for about
 browser runtimes, books, dictionaries, study packages, demo and starter
 texts, and Lafei (`live2d:7`). Original Gutenberg HTML and RDF audit sources are retained in the full
 repository but excluded from the default practice bundle. Other models can be loaded on demand. The three original children’s study partners are not default models.
+[Arch-chan](live2d/models/arch-chan/SOURCE.md), a CC0 character by RavioliMavioli, is also available on demand with four paired motions.
 
 TypeBook's resource import dialog follows this public repository's `main` by
 default, with a pinned commit as a fallback, and verifies downloaded catalogs and
