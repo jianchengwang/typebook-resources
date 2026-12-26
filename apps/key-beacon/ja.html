@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>次のキー</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--page);font:1rem/1.55 system-ui,sans-serif}
+main{margin:auto;max-width:50rem;padding:clamp(16px,4vw,40px);overflow-wrap:anywhere}
+header,.pager,footer,.numbers,.actions{display:flex;align-items:center;justify-content:space-between;gap:.65rem}
+header{color:var(--accent);justify-content:flex-start;padding-block-end:.9rem;border-bottom:1px solid var(--edge)}
+img{width:60px;border-radius:.23rem}h1,p{margin:0}h1{font:600 clamp(1.35rem,4vw,1.8rem)/1.25 Georgia,serif}
+summary{min-height:44px;cursor:pointer;padding-block:.6rem}
+nav{display:grid;max-height:45dvh;overflow-y:auto;gap:.3rem;margin-bottom:.8rem}
+nav button{text-align:start}button{font:inherit;color:inherit;background:transparent;border:1px solid var(--edge);border-radius:.55rem;min-height:44px;padding:.4rem .86rem;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}button:enabled:hover,button[aria-current],.actions button:first-child{color:var(--page);background:var(--accent);border-color:transparent}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+article{font:1.26rem/1.82 Georgia,serif;overflow-wrap:anywhere}
+footer{padding-top:1.25rem;border-top:1px solid var(--edge);margin-top:1.6rem;flex-wrap:wrap}
+main:has(nav button:only-child) :is(footer,details:has(nav)){display:none}
+@media(max-width:440px){button{font-size:.89rem;padding:.4rem .65rem}img{width:44px} article{font-size:1.14rem}}
+textarea,article{width:100%;padding:.9rem;background:var(--card);font:1.1rem/1.72 ui-monospace,monospace;white-space:pre-wrap;tab-size:2;border-radius:.55rem;color:inherit;border:1px solid var(--edge)}
+textarea{resize:vertical;max-height:40vh}label{font-size:.875rem;margin:1rem 0 .4rem;display:block}
+[data-part=correct]{color:var(--accent)}
+[data-part=incorrect]{text-decoration:underline wavy #d34948;background:#dd474732}
+mark{background:var(--accent);color:var(--page)}
+[data-slot=feedback]{color:var(--accent);min-height:1.7rem;font-size:.9rem}
+.actions{margin-block:.65rem;flex-wrap:wrap}
+.numbers{font-variant-numeric:tabular-nums}
+body{--page:#23253c;--ink:#f1f0ff;--accent:#ffcf91;--edge:#67698b;--card:#191b30;color-scheme:dark}
+.beacon{text-align:center;margin-block:1rem;padding-block:1rem;border-bottom:1px solid var(--edge)}
+.beacon small{color:var(--accent);letter-spacing:.16em}
+.queue{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.85rem;margin:1rem 0;font:clamp(1.08rem,3vw,1.62rem)/1.25 ui-monospace,monospace;min-width:0}
+.queue span{overflow:hidden;white-space:pre;text-align:left;min-width:0;color:#d1d1ee}
+.queue span:first-child{display:flex;justify-content:flex-end;color:#a2a4c6}
+.queue strong{display:grid;place-items:center;font-size:clamp(2.8rem,9vw,4.75rem);width:1.55em;height:1.55em;border-radius:.26em;background:var(--accent);color:var(--page);box-shadow:0 5px #bf805e}
+details{margin-top:1.4rem}
+</style></head><body><main data-tb="app" data-state-file="data.json" data-surface="typing@1">
+<header><img data-asset="cover.png" alt=""><h1 data-slot="title"></h1></header>
+<section class="beacon">
+<small>次のキー</small>
+<div class="queue"><span data-slot="history"></span><strong data-slot="key"></strong><span data-slot="upcoming"></span></div>
+<div class="numbers"><span data-slot="progress"></span><span data-slot="accuracy"></span></div>
+</section>
+<label for="write">点灯したキーを入力 · ␣ 空白 · ↵ 改行</label>
+<textarea id="write" data-slot="input" aria-label="ここに入力" spellcheck="false" autocapitalize="off" autocomplete="off" rows="2"></textarea>
+<div data-slot="feedback" role="status"></div>
+<div class="actions"><button data-slot="retry" type="button">最初のミスから再開</button>
+<button data-slot="restart" type="button">最初から</button></div>
+<details><summary>原文と見比べる</summary><article data-slot="text"></article></details>
+</main></body></html>

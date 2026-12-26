@@ -1,0 +1,69 @@
+{
+  "route": "station",
+  "review": false,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "stop": 0,
+  "active": true,
+  "errors": [],
+  "score": 0,
+  "line": "Does this train stop at York?",
+  "choices": [
+    "stop",
+    "this train",
+    "at York?",
+    "Does"
+  ],
+  "picks": [],
+  "solved": false,
+  "feedback": "idle",
+  "clue": "この列車がヨークに停まるか尋ねよう。",
+  "tip": "Does の後に主語を置き、動詞は原形の stop にします。",
+  "explain": false,
+  "assembled": "",
+  "filled": 0,
+  "length": 4,
+  "empty": true,
+  "canUndo": false,
+  "number": 1,
+  "total": 8,
+  "segment": 0,
+  "last": false,
+  "tiles": [
+    {
+      "label": "stop",
+      "present": true,
+      "free": true,
+      "hint": false
+    },
+    {
+      "label": "this train",
+      "present": true,
+      "free": true,
+      "hint": false
+    },
+    {
+      "label": "at York?",
+      "present": true,
+      "free": true,
+      "hint": false
+    },
+    {
+      "label": "Does",
+      "present": true,
+      "free": true,
+      "hint": false
+    }
+  ],
+  "missCount": 0,
+  "hasReview": false,
+  "clean": 8
+}

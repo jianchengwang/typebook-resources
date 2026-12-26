@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-26-reading-and-speaking",
+  "revision": "2026-12-26-reading-panels-and-games",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -33,7 +33,7 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 437,
-      "sha256": "ce9a379fa7e7b1aabd40572a333d4fd127ae768e781604991941d35d4fb31178"
+      "sha256": "e43a6126f3a62c17e20cb49b652280f23513ac16a8e8b06c4f0b2461943aef4c"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -47,15 +47,15 @@
     },
     "apps": {
       "path": "catalogs/apps.json",
-      "bytes": 63336,
-      "sha256": "3c9bd1a04162b5897c15f5f39550a37167cdc708fcc8bb83fa6bbe8b38c14944"
+      "bytes": 100766,
+      "sha256": "2444771f1d7210d6a5f293122d405d5636bf5824e11facabc0a43aff328b2f58"
     }
   },
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 339363,
-      "sha256": "675bf42121a88ea7c7b9e90ed90ae178a8d8969c2a5abd0f8897d0be4a64f6a0"
+      "bytes": 343959,
+      "sha256": "141587f902480fcc8b4c83ff5d817a5ec1dd95edfd0c60bd99c4868ccd1a0972"
     }
   },
   "counts": {
@@ -75,9 +75,9 @@
     "courses": 22,
     "speaking_lessons": 288,
     "skills": 9,
-    "apps": 14
+    "apps": 22
   },
-  "total_bytes": 438109113,
+  "total_bytes": 439534851,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 435485,
-    "sha256": "b027316f76b5a048fde4c1609103ace7c511202ffa4d9541cc643c237990ad41"
+    "bytes": 440477,
+    "sha256": "c970f04c37bda8551ee0b70191e02b6d03044e1a45c88ca06a7b85a7e1cd8acd"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 1337999,
-    "sha256": "59e35044c243bdac406b83228e05d54a19efcbdfc2f0205735a32cd109afdbb6"
+    "bytes": 1363310,
+    "sha256": "3e59bc85a30714b5dd826cb114e6f1a0301aae0cd6cda752a68f9b9aed00e06a"
   }
 }

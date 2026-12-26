@@ -153,10 +153,12 @@ class FeaturedCatalogTest(unittest.TestCase):
         catalog = apps.build(ROOT)
         self.assertEqual(catalog, read(apps.CATALOG))
         profile = read('profiles/default.json')
-        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit','word-switch-sprint','word-trail','word-cascade'])
+        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit','word-switch-sprint','word-trail','word-cascade',
+                'night-reader', 'paragraph-lens', 'key-beacon', 'proof-desk',
+                'echo-room', 'message-workshop', 'sentence-express', 'pair-cafe'])
         inventory = {f['path']: f for f in load_manifest(ROOT)['files']}
         refs = list(apps.source_refs(catalog))
-        self.assertEqual(len(refs), 215)
+        self.assertEqual(len(refs), 343)
         for path in {ref['path'] for ref in refs}:
             self.assertEqual(profile['files'].count(path), 1)
         self.assertNotIn('workspaces', profile)
@@ -190,7 +192,9 @@ class FeaturedCatalogTest(unittest.TestCase):
 
     def test_route_packages_have_scoped_standalone_examples_in_all_locales(self):
         catalog = {row['slug']: row for row in apps.build(ROOT)}
-        for slug, surface in [('chapter-atlas', 'reading@1'), ('typing-studio', 'typing@1')]:
+        for slug, surface in [('chapter-atlas', 'reading@1'), ('typing-studio', 'typing@1'),
+                              ('night-reader', 'reading@1'), ('paragraph-lens', 'reading@1'),
+                              ('proof-desk', 'typing@1'), ('key-beacon', 'typing@1')]:
             row = catalog[slug]
             self.assertEqual(row['surface'], surface)
             for locale in apps.LOCALES:
@@ -202,8 +206,13 @@ class FeaturedCatalogTest(unittest.TestCase):
                     self.assertLess(len(files['surface-example.json']['data'].encode()), 5120)
                     if surface == 'reading@1':
                         self.assertGreater(len(set(c['text'] for c in example['chapters'])), 1)
-                    else:
+                    elif slug == 'typing-studio':
                         self.assertIn('<details class="copy" open>', entry['content']['html'])
+                    else:
+                        self.assertIn('data-slot="retry"',entry['content']['html'])
+                        self.assertIn('data-slot="input"',entry['content']['html'])
+                        extra = 'key' if slug == 'key-beacon' else 'errors'
+                        self.assertIn('data-slot="' + extra + '"',entry['content']['html'])
 
     def test_invalid_slot_or_active_markup_cannot_be_catalogued(self):
         html = (ROOT / 'apps/typing-studio/en.html').read_text()

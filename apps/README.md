@@ -18,6 +18,20 @@
 | 对照打字台 | [下载](typing-studio/zh-CN.typebook.zip) | [Download](typing-studio/en.typebook.zip) | [ダウンロード](typing-studio/ja.typebook.zip) |
 | 词锋冒险 | [下载](word-trail/zh-CN.typebook.zip) | [Download](word-trail/en.typebook.zip) | [ダウンロード](word-trail/ja.typebook.zip) |
 | 字母轨道 | [下载](word-orbit/zh-CN.typebook.zip) | [Download](word-orbit/en.typebook.zip) | [ダウンロード](word-orbit/ja.typebook.zip) |
+| 三轨冲刺 | [下载](word-switch-sprint/zh-CN.typebook.zip) | [Download](word-switch-sprint/en.typebook.zip) | [ダウンロード](word-switch-sprint/ja.typebook.zip) |
+| 单词消消乐 | [下载](word-cascade/zh-CN.typebook.zip) | [Download](word-cascade/en.typebook.zip) | [ダウンロード](word-cascade/ja.typebook.zip) |
+| 月下阅读 | [下载](night-reader/zh-CN.typebook.zip) | [Download](night-reader/en.typebook.zip) | [ダウンロード](night-reader/ja.typebook.zip) |
+| 逐段精读 | [下载](paragraph-lens/zh-CN.typebook.zip) | [Download](paragraph-lens/en.typebook.zip) | [ダウンロード](paragraph-lens/ja.typebook.zip) |
+| 单键聚焦 | [下载](key-beacon/zh-CN.typebook.zip) | [Download](key-beacon/en.typebook.zip) | [ダウンロード](key-beacon/ja.typebook.zip) |
+| 错键修订台 | [下载](proof-desk/zh-CN.typebook.zip) | [Download](proof-desk/en.typebook.zip) | [ダウンロード](proof-desk/ja.typebook.zip) |
+| 节奏跟读室 | [下载](echo-room/zh-CN.typebook.zip) | [Download](echo-room/en.typebook.zip) | [ダウンロード](echo-room/ja.typebook.zip) |
+| 英文消息工坊 | [下载](message-workshop/zh-CN.typebook.zip) | [Download](message-workshop/en.typebook.zip) | [ダウンロード](message-workshop/ja.typebook.zip) |
+| 拼句列车 | [下载](sentence-express/zh-CN.typebook.zip) | [Download](sentence-express/en.typebook.zip) | [ダウンロード](sentence-express/ja.typebook.zip) |
+| 搭配咖啡馆 | [下载](pair-cafe/zh-CN.typebook.zip) | [Download](pair-cafe/en.typebook.zip) | [ダウンロード](pair-cafe/ja.typebook.zip) |
+
+在阅读设置或打字设置中，选择官方面板并点「导入并启用」，即可在当前文章试用。章节阅览室、月下阅读、逐段精读共用阅读正文。对照打字台、单键聚焦、错键修订台共用输入与校对服务。点击「使用内置视图」可以随时退出自定义面板。面板在本机保存，可在应用库中编辑副本。
+
+节奏跟读室有 12 句分段练习，英文消息工坊有 8 个写作场景。拼句列车与搭配咖啡馆可在手机上直接点选。打开工作区的 examples.json 可以改用自己的练习内容。
 
 | 应用 | 第一次可以试试 | 完整源文件 |
 | --- | --- | --- |

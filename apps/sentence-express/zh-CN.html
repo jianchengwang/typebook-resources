@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拼句列车</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e5f0ed;color:#193e51;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:52rem;margin:auto;padding:clamp(.7rem,3.2vw,2rem);overflow-wrap:anywhere}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;min-height:44px;padding:.45rem .85rem;background:#fffdfa;border:1px solid #9cb2b4;border-radius:.55rem;font-size:.925rem;font-weight:650;touch-action:manipulation}
+h1,h2,p{margin:0}
+header{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding-bottom:1rem}
+header img{width:clamp(6rem,30%,11rem);border-radius:.6rem;aspect-ratio:320/162}
+h1{font:700 clamp(1.52rem,5.5vw,2.7rem)/1.09 Georgia,serif;letter-spacing:-.025em}
+header p{font-size:.88rem;margin-top:.42rem;color:#36596a}
+nav,.controls,.tools,.final-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}
+nav{margin-bottom:.85rem}
+nav>span,.rail>span,.answer>span:not(.empty),.suggest{display:none}
+nav button{flex:1;color:#335561;border-radius:1.8rem;background:transparent}
+nav:has([data-show="route=station"]:not([hidden])) .station,nav:has([data-show="route=town"]:not([hidden])) .town,nav:has([data-show="route=coast"]:not([hidden])) .coast,.primary{background:#174657;border-color:#174657;color:#fffdf5}
+button:focus-visible{outline:3px solid #af451d;outline-offset:3px}
+button:active{transform:translateY(2px)}
+@media (hover:hover){button:hover{border-color:#164658;box-shadow:0 0 0 1px #184657}}
+.pass{background:#fffdf6;border-radius:1.1rem;box-shadow:0 3px 0 #b7d0cc;border:1px solid #abc6c5;overflow:hidden}
+.station-board{background:#194555;color:#fffaf0;display:flex;gap:.65rem;align-items:center;padding:.85rem 1.3rem;font-size:.89rem;font-weight:650;font-variant-numeric:tabular-nums}
+.count{color:#fcd485;white-space:nowrap}
+.rail{--p:0%;display:flex;align-items:center;justify-content:space-between;position:relative;flex:1;height:2.4rem;margin:0 .8rem}
+.rail:before{content:"";position:absolute;inset:calc(50% - 1px) 0 auto;height:2px;background:#80aaad}
+.rail i{display:block;width:.5rem;height:.5rem;border-radius:50%;background:#c7dcdb;position:relative}
+.engine{position:absolute;left:var(--p);top:50%;transform:translate(-50%,-50%);width:37px;height:31px;z-index:1}
+.rail:has([data-show="segment=1"]:not([hidden])){--p:14.5%}
+.rail:has([data-show="segment=2"]:not([hidden])){--p:28.7%}
+.rail:has([data-show="segment=3"]:not([hidden])){--p:42.9%}
+.rail:has([data-show="segment=4"]:not([hidden])){--p:57.1%}
+.rail:has([data-show="segment=5"]:not([hidden])){--p:71.3%}
+.rail:has([data-show="segment=6"]:not([hidden])){--p:85.5%}
+.rail:has([data-show="segment=7"]:not([hidden])){--p:100%}
+.content{padding:clamp(.85rem,3.3vw,1.6rem)}
+.clue{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:1rem}
+h2{font-size:clamp(1rem,.84rem + .85vw,1.32rem);line-height:1.4;text-wrap:pretty}
+.clue button{flex:none;display:grid;place-items:center;background:#edf4ee;border:0;width:44px;padding:0;color:#1f5757}
+.answer{min-height:5.8rem;border-bottom:2px dashed #c8c9b4;padding:.8rem 1rem;background:#f6f3e7;display:flex;align-items:center;gap:.6rem;justify-content:space-between}
+.answer output{font:600 clamp(1.23rem,3vw,1.62rem)/1.34 Georgia,serif;color:#143e4c}
+.answer small{color:#526863;flex:none;align-self:end;font-size:.84rem;font-variant-numeric:tabular-nums}
+.answer .empty{font-size:1rem;color:#62726c}
+.answer:has([data-show="solved"]:not([hidden])){background:#ddf2e1;border-color:#6eae8f}
+.answer:has([data-show="feedback=miss"]:not([hidden])){background:#fff1d8;border-color:#d09465}
+.status{margin:.9rem 0;font-size:.9rem;line-height:1.5;color:#36596a}
+.status strong{display:block;color:#975028}
+.status .right{color:#24734f}
+.pieces{display:grid;gap:.7rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.piece{display:grid;min-height:3.6rem}
+.piece:has(button:not([hidden])) .stub{visibility:hidden}
+.piece>*{grid-area:1/1;display:grid;place-items:center;padding:.55rem .35rem;border-radius:.5rem;line-height:1.23;font-size:1.08rem}
+.piece button{position:relative;background:#fffefa;border-color:#73959d;box-shadow:0 3px 0 #a9c5c7;font-weight:500}
+.piece button b{font-weight:650}
+.piece button:active{box-shadow:0 1px 0 #799da0}
+.piece .stub{color:#567777;background:#edf2eb;border:1px dashed #b4ccbf}
+.piece:has(.suggest:not([hidden])) button{background:#ffdfa3;border-color:#b55a20;box-shadow:0 3px 0 #d88952}
+.controls,.tools,.final-actions{margin-top:1.15rem}
+.controls button,.tools button{flex:1}
+.controls button:last-child{margin-left:auto;color:#516a70}
+.controls .unavailable{display:grid;align-items:center;text-align:center;font-weight:600;color:#677777;min-height:44px;flex:1;padding:.45rem .85rem;font-size:.925rem;border:1px solid #d5e0da;border-radius:.55rem}
+.tools .primary{flex:1.5}
+.results{padding:1.85rem clamp(.9rem,4vw,2.4rem);text-align:center}
+.results h2{font:700 1.6rem/1.2 Georgia,serif}
+.results p{margin-top:.7rem}
+.results .score{font:700 2.4rem/1.1 Georgia,serif;color:#217255}
+.final-actions{justify-content:center}
+.review-note{color:#83431b;background:#ffe3b4;font-size:.86rem;font-weight:650;padding:.35rem 1rem;text-align:center}
+@media(prefers-reduced-motion:no-preference){.engine{transition:left .45s cubic-bezier(.25,.8,.38,.97)}.answer{transition:background-color .18s}.piece button{transition:transform .08s,box-shadow .08s}}
+@media(max-width:30rem){
+  header{padding-block:.15rem .7rem}header img{width:5.6rem}
+  header p{font-size:.8rem;margin-top:.25rem;line-height:1.4}
+  nav{gap:.35rem;margin-bottom:.65rem}nav button,.controls button,.controls .unavailable,.tools button{font-size:.85rem;padding:.42rem .35rem}
+  .station-board{font-size:.8rem;padding:.35rem .75rem}
+  .clue{margin-bottom:.6rem}.content{padding:.75rem}
+  .answer{min-height:4.8rem;padding:.68rem}.answer .empty{font-size:.9rem}
+  .status{margin:.66rem 0;font-size:.84rem}
+  .pieces{gap:.55rem}.piece{min-height:3.08rem}.piece>*{font-size:.99rem}
+  .controls,.tools{gap:.32rem;margin-top:.88rem}
+}
+@media(max-width:22rem){header img{width:4.5rem}h1{font-size:1.3rem}.station-board{gap:.35rem}.rail{margin-inline:.86rem}.rail i{width:.33rem;height:.33rem}.engine{width:25px}.piece>*{font-size:.93rem}}
+@media(min-width:34rem){.pieces:has([data-show="tiles.4.present"]:not([hidden])){grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:34rem) and (max-height:31rem){
+  main{padding:.6rem .85rem;display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:.45rem}
+  header,nav{margin:0;padding:0}h1{font-size:1.32rem}header img,header p{display:none}
+  .pass{grid-column:1/-1}.station-board{padding:.1rem .8rem}
+  .content{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto;gap:.4rem .8rem;padding:.6rem .8rem}
+  .clue,.status{margin:0}.clue,.status,.answer{grid-column:1}
+  .pieces{grid-column:2;grid-row:1/3;gap:.45rem}
+  .piece{min-height:44px}.piece>*{font-size:.9rem;padding:.22rem}
+  .controls,.tools{grid-column:2;grid-row:3;margin:0;align-self:center;gap:.35rem}
+  .controls button,.controls .unavailable,.tools button{font-size:.83rem;padding:.25rem}
+  .answer{min-height:3rem;padding:.45rem .55rem}.answer output{font-size:1.09rem}h2{font-size:.95rem}
+  .status{font-size:.8rem}
+}
+</style>
+</head>
+<body>
+<main data-tb="app" data-state-file="data.json">
+<header>
+  <div><h1>拼句列车</h1>
+  <p>按顺序点词块，拼出完整句子。</p></div>
+  <img data-asset="cover.png" alt="">
+</header>
+<nav aria-label="线路选择">
+  <span data-show="route=station" hidden aria-hidden="true"></span>
+  <span data-show="route=town" hidden aria-hidden="true"></span>
+  <span data-show="route=coast" hidden aria-hidden="true"></span>
+  <button type="button" class="station" data-tb="update" data-action="route-station">车站</button>
+  <button type="button" class="town" data-tb="update" data-action="route-town">城镇</button>
+  <button type="button" class="coast" data-tb="update" data-action="route-coast">海岸</button>
+</nav>
+<article class="pass">
+  <div class="station-board">
+    <span>站点 <b data-bind="number"></b>/<b data-bind="total"></b></span>
+    <div class="rail" aria-hidden="true">
+      <span data-show="segment=1"></span><span data-show="segment=2"></span><span data-show="segment=3"></span><span data-show="segment=4"></span><span data-show="segment=5"></span><span data-show="segment=6"></span><span data-show="segment=7"></span>
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      <svg class="engine" viewBox="0 0 38 32" fill="#ffce77">
+        <path d="M2 5h16v4h-2v6h8v-5h-2V7h10v3h-2v5q5 0 5 7v2h-33z"/>
+        <path fill="#184456" d="M6 10h7v6H6z"/>
+        <circle cx="10" cy="24" r="6" fill="#fff7d0" stroke="#174657" stroke-width="2"/>
+        <circle cx="27" cy="24" r="5" fill="#fff7d0" stroke="#174657" stroke-width="2"/>
+        <path d="M10 24h17" stroke="#c56345" stroke-width="2"/>
+      </svg>
+    </div>
+    <span class="count">已拼对 <b data-bind="score"></b></span>
+  </div>
+  <p class="review-note" data-show="review">错题专列</p>
+  <section class="content" data-show="active">
+    <div class="clue">
+      <h2 data-bind="clue"></h2>
+      <button type="button" data-tb="speak" data-from="line" aria-label="听完整句子">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4 6 9H3v6h3l5 5ZM15 8c2 2 2 6 0 8m3-11c4 3 4 11 0 14"/></svg>
+      </button>
+    </div>
+    <div class="answer" aria-live="polite">
+      <span data-show="solved"></span><span data-show="feedback=miss"></span>
+      <span data-show="empty" class="empty">从下面选词块</span>
+      <output lang="en" data-show="empty=false" data-bind="assembled"></output>
+      <small data-show="solved=false"><b data-bind="filled"></b>/<b data-bind="length"></b></small>
+    </div>
+    <div class="status" role="status" aria-atomic="true">
+      <span data-show="feedback=idle">可以先听一句，也可以直接拼。</span>
+      <span data-show="feedback=building">选完最后一个词块会自动检查。</span>
+      <strong data-show="feedback=miss">把退回的词块重新排一下。</strong>
+      <strong data-show="feedback=hint">下一步选金色词块。</strong>
+      <strong class="right" data-show="solved">拼对了，出发！</strong>
+      <p data-show="explain" data-bind="tip"></p>
+    </div>
+    <div class="pieces" data-show="solved=false" lang="en">
+      <div class="piece" data-show="tiles.0.present">
+        <span class="stub" aria-hidden="true" data-bind="tiles.0.label"></span>
+        <button type="button" data-tb="update" data-action="pick-0" data-show="tiles.0.free"><i class="suggest" data-show="tiles.0.hint" aria-hidden="true"></i><b data-bind="tiles.0.label"></b></button>
+      </div>
+      <div class="piece" data-show="tiles.1.present">
+        <span class="stub" aria-hidden="true" data-bind="tiles.1.label"></span>
+        <button type="button" data-tb="update" data-action="pick-1" data-show="tiles.1.free"><i class="suggest" data-show="tiles.1.hint" aria-hidden="true"></i><b data-bind="tiles.1.label"></b></button>
+      </div>
+      <div class="piece" data-show="tiles.2.present">
+        <span class="stub" aria-hidden="true" data-bind="tiles.2.label"></span>
+        <button type="button" data-tb="update" data-action="pick-2" data-show="tiles.2.free"><i class="suggest" data-show="tiles.2.hint" aria-hidden="true"></i><b data-bind="tiles.2.label"></b></button>
+      </div>
+      <div class="piece" data-show="tiles.3.present">
+        <span class="stub" aria-hidden="true" data-bind="tiles.3.label"></span>
+        <button type="button" data-tb="update" data-action="pick-3" data-show="tiles.3.free"><i class="suggest" data-show="tiles.3.hint" aria-hidden="true"></i><b data-bind="tiles.3.label"></b></button>
+      </div>
+      <div class="piece" data-show="tiles.4.present">
+        <span class="stub" aria-hidden="true" data-bind="tiles.4.label"></span>
+        <button type="button" data-tb="update" data-action="pick-4" data-show="tiles.4.free"><i class="suggest" data-show="tiles.4.hint" aria-hidden="true"></i><b data-bind="tiles.4.label"></b></button>
+      </div>
+      <div class="piece" data-show="tiles.5.present">
+        <span class="stub" aria-hidden="true" data-bind="tiles.5.label"></span>
+        <button type="button" data-tb="update" data-action="pick-5" data-show="tiles.5.free"><i class="suggest" data-show="tiles.5.hint" aria-hidden="true"></i><b data-bind="tiles.5.label"></b></button>
+      </div>
+    </div>
+    <div class="controls" data-show="solved=false">
+      <span class="unavailable" data-show="canUndo=false" aria-hidden="true">撤销</span>
+      <button type="button" data-tb="update" data-action="undo" data-show="canUndo">撤销</button>
+      <button type="button" data-tb="update" data-action="hint">提示</button>
+      <button type="button" data-tb="update" data-action="skip">跳过</button>
+    </div>
+    <div class="tools" data-show="solved">
+      <button type="button" data-tb="type" data-from="line">跟打本句</button>
+      <button type="button" data-tb="update" class="primary" data-action="next"><span data-show="last=false">下一站 →</span><span data-show="last">查看成绩 →</span></button>
+    </div>
+  </section>
+  <section class="results" data-show="active=false" aria-live="polite">
+    <h2>到达终点</h2>
+    <p class="score"><b data-bind="clean"></b> / <b data-bind="total"></b></p>
+    <p>一次拼对且未使用提示的句子</p>
+    <div class="final-actions">
+      <button type="button" class="primary" data-tb="update" data-action="review" data-show="hasReview">重练难点 · <b data-bind="missCount"></b></button>
+      <button type="button" data-tb="update" data-action="again">再来一轮</button>
+      <button type="button" data-tb="update" data-action="another">下一条路线 →</button>
+    </div>
+  </section>
+</article>
+</main>
+<script type="text/typebook">
+const s=TypeBook.storage.load()
+const deck=TypeBook.files.json("examples.json")
+const a=TypeBook.action
+const routes=["station","town","coast"]
+const text=(v,n)=>typeof v==="string"&&v.trim().length>0&&v.length<=n
+if(!Array.isArray(deck)||!deck.length||deck.length>90||
+   deck.some(q=>!q||!routes.includes(q.route)||!text(q.clue,180)||!text(q.tip,250)||
+     !Array.isArray(q.parts)||q.parts.length<3||q.parts.length>6||!q.parts.every(v=>text(v,40))))throw Error()
+const indices=r=>deck.map((q,i)=>q.route===r?i:-1).filter(i=>i>=0)
+const available=routes.filter(r=>indices(r).length)
+function shuffle(array){
+  for(let i=array.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1))
+    ;[array[i],array[j]]=[array[j],array[i]]
+  }
+  return array
+}
+function station(){
+  const q=deck[s.order[s.stop]]
+  s.line=q.parts.join(" ")
+  s.choices=shuffle(q.parts.slice())
+  if(s.choices.join(" ")===s.line)s.choices.push(s.choices.shift())
+  s.picks=[]
+  s.solved=false
+  s.feedback="idle"
+}
+function ride(route,review){
+  s.route=available.includes(route)?route:available[0]
+  s.review=!!review
+  s.order=review?review.slice():indices(s.route)
+  if(a==="again"||review)shuffle(s.order)
+  s.stop=0
+  s.active=true
+  s.errors=[]
+  s.score=0
+  station()
+}
+function mark(){
+  const id=s.order[s.stop]
+  if(!s.errors.includes(id))s.errors.push(id)
+}
+function advance(){
+  if(s.stop+1===s.order.length){s.active=false;return}
+  s.stop++
+  station()
+}
+if(!Array.isArray(s.order)||!s.order.length||s.order.some(i=>!deck[i]||deck[i].route!==s.route)||
+   !deck[s.order[s.stop]]||deck[s.order[s.stop]].parts.join(" ")!==s.line){
+  ride(s.route)
+}else if(a.startsWith("route-")){
+  const route=a.slice(6)
+  if(route!==s.route||s.review||!s.active)ride(route)
+}else if(a==="another"){
+  ride(available[(available.indexOf(s.route)+1)%available.length])
+}else if(a==="again"){
+  ride(s.route)
+}else if(a==="review"&&s.errors.length&&!s.active){
+  ride(s.route,s.errors)
+}else if(s.active){
+  const target=deck[s.order[s.stop]].parts
+  if(a==="next"&&s.solved)advance()
+  else if(!s.solved){
+    if(a==="undo"){
+      s.picks.pop()
+      s.feedback=s.picks.length?"building":"idle"
+    }else if(a==="skip"){
+      mark()
+      advance()
+    }else if(a==="hint"){
+      mark()
+      while(s.picks.some((id,i)=>s.choices[id]!==target[i]))s.picks.pop()
+      s.feedback="hint"
+    }else if(/^pick-[0-5]$/.test(a)){
+      const id=Number(a.slice(-1))
+      if(s.choices[id]&&!s.picks.includes(id)){
+        s.picks.push(id)
+        s.feedback="building"
+        if(s.picks.length===target.length){
+          const bad=s.picks.findIndex((k,i)=>s.choices[k]!==target[i])
+          if(bad<0){
+            s.score++
+            s.solved=true
+            s.feedback="done"
+          }else{
+            mark()
+            s.picks.splice(bad)
+            s.feedback="miss"
+          }
+        }
+      }
+    }
+  }
+}
+const q=deck[s.order[s.stop]]
+s.clue=q.clue
+s.tip=q.tip
+s.explain=["done","miss","hint"].includes(s.feedback)
+s.assembled=s.picks.map(i=>s.choices[i]).join(" ")
+s.filled=s.picks.length
+s.length=q.parts.length
+s.empty=!s.filled
+s.canUndo=!!s.filled
+s.number=s.stop+1
+s.total=s.order.length
+s.segment=s.active?Math.round(7*s.stop/Math.max(1,s.total-1)):7
+s.last=s.number===s.total
+s.tiles=s.choices.map((label,i)=>({label,present:true,free:!s.picks.includes(i),hint:s.feedback==="hint"&&label===q.parts[s.filled]}))
+s.missCount=s.errors.length
+s.hasReview=s.missCount>0
+s.clean=s.total-s.missCount
+TypeBook.storage.save(s)
+</script>
+</body>
+</html>

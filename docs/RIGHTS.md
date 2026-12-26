@@ -112,3 +112,11 @@ official RDF metadata, source checksums and license notice. The source declares
 public domain in the USA. Check local law and the source conditions before
 redistribution. The original line-art covers and multilingual editorial introductions
 do not reuse publisher artwork or translated passages.
+
+
+### Arch-chan
+
+[Arch-chan](../live2d/models/arch-chan/SOURCE.md) is a separate CC0 1.0
+dedication by RavioliMavioli. The original license is retained with the model.
+The character is available on demand. This dedication covers neither the
+Cubism runtime nor marks associated with other projects.

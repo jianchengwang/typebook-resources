@@ -12,10 +12,10 @@ its own application repository.
 | Demo anthology | 3 original articles |
 | Additional starter articles | 3 original articles retained in the official catalog |
 | Books | 177 entries, including 17 course books and 160 library books (60 general classics, 96 English originals for young readers, 3 retained books and one 64-story anthology). 4,605 public reading sections. 100 standalone records retained for compatibility |
-| Dictionaries | 48 dictionaries, 82,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
+| Dictionaries | 57 dictionaries, 85,547 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 9 packages, 39 activities and 105 ready-to-use examples in English, simplified Chinese and Japanese |
-| [Featured apps](apps/README.md) | Eleven copyable web apps, each with complete English, Chinese and Japanese sources |
+| [Featured apps](apps/README.md) | 22 copyable web apps including six reading and typing panels, each with complete English, Chinese and Japanese sources |
 | Live2D models | 12 models, 220 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 

@@ -23,9 +23,11 @@ TAGS = set('''html head meta body title style main header section article aside 
 
 SURFACES = {
     'reading@1': {'catalog': 'nav', 'text': 'article', 'title': None, 'collection': None,
-                  'previous': 'button', 'next': 'button', 'builtin': 'button'},
+                  'previous': 'button', 'next': 'button', 'builtin': 'button',
+                  'paragraph': None, 'back-paragraph':'button', 'forward-paragraph':'button'},
     'typing@1': {'text': ('article','section','div','pre','p'), 'input': 'textarea', 'title': None, 'progress': None, 'accuracy': None,
-                 'feedback': None, 'restart': 'button', 'builtin': 'button'},
+                 'feedback': None, 'restart': 'button', 'builtin': 'button',
+                 'key': None, 'history': None, 'upcoming': None, 'errors': None, 'retry': 'button'},
 }
 
 
@@ -79,7 +81,7 @@ class Page(HTMLParser):
                     'Invalid file binding')
             self.assets.add(values['data-asset'])
         if self.surface and tag in ('button', 'textarea', 'select', 'input'):
-            require((tag == 'button' and slot in ('previous','next','restart','builtin')) or
+            require((tag == 'button' and slot in ('previous','next','restart','builtin','back-paragraph','forward-paragraph','retry')) or
                     (tag == 'textarea' and slot == 'input' and 'disabled' not in values and 'readonly' not in values
                      and (values.get('aria-label') or values.get('aria-labelledby'))),
                     'Expected a local route control')
@@ -117,6 +119,8 @@ class Page(HTMLParser):
                 'Incomplete app')
         require(self.assets == {'cover.png'}, 'Missing app illustration')
         if self.surface:
+            moves = {'back-paragraph','forward-paragraph'}
+            require(not self.slots & moves or moves <= self.slots, 'Incomplete paragraph navigation')
             keys = {'catalog', 'text'} if self.surface == 'reading@1' else {'text', 'input'}
             require(keys <= self.slots and 'script' not in self.tags, 'Incomplete route surface')
             return

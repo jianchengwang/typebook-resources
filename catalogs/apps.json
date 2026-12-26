@@ -2031,5 +2031,1193 @@
       "storage",
       "type"
     ]
+  },
+  {
+    "slug": "night-reader",
+    "kind": "app",
+    "revision": 1,
+    "surface": "reading@1",
+    "description_i18n": {
+      "en": "A quiet, dark page for long chapters. A collapsible contents list keeps the whole page for the text.",
+      "zh-CN": "适合夜读的深色书页，可收起目录，连贯阅读长章节。",
+      "ja": "長い章を落ち着いて読める暗色のページ。目次を閉じれば本文に集中できます。"
+    },
+    "name_i18n": {
+      "en": "Moonlit Reader",
+      "zh-CN": "月下阅读",
+      "ja": "月明かりの読書"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/night-reader/en.html",
+        "sha256": "9dc77d5ae2349e171c5cda066bffb258dd639b359a67354aa49359d63a4e77bb",
+        "bytes": 2531
+      },
+      "zh-CN": {
+        "path": "apps/night-reader/zh-CN.html",
+        "sha256": "48d2f169e2b024f47be210758c637f6142b3f02abc5e85e78c2783ebfe907ab5",
+        "bytes": 2526
+      },
+      "ja": {
+        "path": "apps/night-reader/ja.html",
+        "sha256": "01feb6433024ae7ec52b2f88fc607e9b9ea6cc84afea78b8039eb11906ac28d6",
+        "bytes": 2532
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/night-reader/en.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/night-reader/en.surface-example.json",
+            "sha256": "4e39b92170107ca66dfeadc86bbd665b754a1fa4b03cf5826e9d84b997100a91",
+            "bytes": 697
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/night-reader/cover.png",
+            "sha256": "30a8f01984c521e53047f98367effddedd9e6d72bf287eb271444772528c77c1",
+            "bytes": 7681
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/night-reader/zh-CN.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/night-reader/zh-CN.surface-example.json",
+            "sha256": "cb0820180c608790ed809a939ca2a1c3d908f031e7f1a62904b5ba43fca38f81",
+            "bytes": 700
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/night-reader/cover.png",
+            "sha256": "30a8f01984c521e53047f98367effddedd9e6d72bf287eb271444772528c77c1",
+            "bytes": 7681
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/night-reader/ja.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/night-reader/ja.surface-example.json",
+            "sha256": "fc7b291931ef006ee23beb284d8de18053253f78790acc4f263774ea25e6a584",
+            "bytes": 700
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/night-reader/cover.png",
+            "sha256": "30a8f01984c521e53047f98367effddedd9e6d72bf287eb271444772528c77c1",
+            "bytes": 7681
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/night-reader/en.typebook.zip",
+        "sha256": "145f4cf1ce9335254c5002ce7f49de07cb11cb50ba382f18139b86bd02a8d02c",
+        "bytes": 27029
+      },
+      "zh-CN": {
+        "path": "apps/night-reader/zh-CN.typebook.zip",
+        "sha256": "8ee4b9c3afa7b0c6a4ae0c7f606d30072d993dc5572f70ab754211bc74da0d42",
+        "bytes": 26995
+      },
+      "ja": {
+        "path": "apps/night-reader/ja.typebook.zip",
+        "sha256": "a65fe582cb58cca320a8af56c3ff55636b9dfcf63ceb39af22cd6dbd28c90d3f",
+        "bytes": 27073
+      }
+    },
+    "cover": {
+      "path": "apps/night-reader/cover.svg",
+      "sha256": "127405491d42654054d306e1dee8a71ec6c5bfa423aceebd0cfcb51b8ee545ea",
+      "bytes": 836
+    },
+    "hooks": [
+      "files"
+    ]
+  },
+  {
+    "slug": "paragraph-lens",
+    "kind": "app",
+    "revision": 1,
+    "surface": "reading@1",
+    "description_i18n": {
+      "en": "Read one paragraph at a time. Follow your place as you move forward and back through a chapter.",
+      "zh-CN": "一次只读一段，可以前后翻段，在进度中找到刚才读到的位置。",
+      "ja": "一段落ずつじっくり読みます。位置を確認しながら、前後の段落に移動できます。"
+    },
+    "name_i18n": {
+      "en": "Paragraph Lens",
+      "zh-CN": "逐段精读",
+      "ja": "段落リーダー"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/paragraph-lens/en.html",
+        "sha256": "7f5a3d1819c35ee7530bf7bf6b33359dad2434f4d1a45cfcaed6d6fb2aa3b486",
+        "bytes": 2941
+      },
+      "zh-CN": {
+        "path": "apps/paragraph-lens/zh-CN.html",
+        "sha256": "2d5d1f41d4c688cd6e46f4489fff6040ad3a0d81069a9cf0fb99585f0e6c5d4c",
+        "bytes": 2946
+      },
+      "ja": {
+        "path": "apps/paragraph-lens/ja.html",
+        "sha256": "f3d90d7338fbda9ca5783ad9a9f458f3d1d9d2a997df70ad82fcf49e506b055a",
+        "bytes": 2943
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/paragraph-lens/en.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/paragraph-lens/en.surface-example.json",
+            "sha256": "361eb3760cedbdeaa8a76f5406ee4764d22185d59f2508b46f72b84342c3510e",
+            "bytes": 514
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/paragraph-lens/cover.png",
+            "sha256": "d71ffe5539e6f4d0be3ddf9999d01cac0e38ece1c8cd90e9fd175988f921a437",
+            "bytes": 6258
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/paragraph-lens/zh-CN.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/paragraph-lens/zh-CN.surface-example.json",
+            "sha256": "8a42b4f2d4739475a1c6e40fd9abfbae4a69f398b411bc4d79a2cc499e45784b",
+            "bytes": 513
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/paragraph-lens/cover.png",
+            "sha256": "d71ffe5539e6f4d0be3ddf9999d01cac0e38ece1c8cd90e9fd175988f921a437",
+            "bytes": 6258
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/paragraph-lens/ja.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/paragraph-lens/ja.surface-example.json",
+            "sha256": "66d7366a13f0eade61bc67b749316d2914c4a73d55fb971c6b0fff8a750320a9",
+            "bytes": 516
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/paragraph-lens/cover.png",
+            "sha256": "d71ffe5539e6f4d0be3ddf9999d01cac0e38ece1c8cd90e9fd175988f921a437",
+            "bytes": 6258
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/paragraph-lens/en.typebook.zip",
+        "sha256": "d02dd909288bd3fcd82ecf7217a06ed4553ab27244ba03cf28a1375cae7581d0",
+        "bytes": 23217
+      },
+      "zh-CN": {
+        "path": "apps/paragraph-lens/zh-CN.typebook.zip",
+        "sha256": "e5c61879076bfd2de260c72b0c65d39736376284688cc52119885b606708f1e3",
+        "bytes": 23198
+      },
+      "ja": {
+        "path": "apps/paragraph-lens/ja.typebook.zip",
+        "sha256": "4d840ddfc4141b61d678a5e1c7901fdb2705533d302484c70471c2dac4a3f5c4",
+        "bytes": 23253
+      }
+    },
+    "cover": {
+      "path": "apps/paragraph-lens/cover.svg",
+      "sha256": "ba677999da81fb08f5f4ade129b3f67cc08fd9c16c964f39ba7f96f9ff08c439",
+      "bytes": 811
+    },
+    "hooks": [
+      "files"
+    ]
+  },
+  {
+    "slug": "key-beacon",
+    "kind": "app",
+    "revision": 1,
+    "surface": "typing@1",
+    "description_i18n": {
+      "en": "Keep the next character large and centered. See a short stretch of upcoming text, including spaces and line breaks.",
+      "zh-CN": "放大显示下一个按键，提前看几个字符，空格和换行也有清晰提示。",
+      "ja": "次の文字を中央に大きく表示。空白や改行も見分けながら数文字先を確認できます。"
+    },
+    "name_i18n": {
+      "en": "Key Beacon",
+      "zh-CN": "单键聚焦",
+      "ja": "次のキー"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/key-beacon/en.html",
+        "sha256": "befd066e1bbd0a18c172b8f71825c0cbf6502b1cbd2e9375f9acf214f12e932e",
+        "bytes": 4080
+      },
+      "zh-CN": {
+        "path": "apps/key-beacon/zh-CN.html",
+        "sha256": "b5b56988088313f859efe710995a40f536c63eacb33f308577fc2e1bd014152f",
+        "bytes": 4088
+      },
+      "ja": {
+        "path": "apps/key-beacon/ja.html",
+        "sha256": "868adc68af178454fdd2b03d01a4c2f2d480ebbafb0b5757acd428bfbc1e7ee1",
+        "bytes": 4106
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/key-beacon/en.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/key-beacon/en.surface-example.json",
+            "sha256": "a32b7fbbc73622fa252fe7d3babe92f9df6333480f2eb855b82ec1afd5e2a845",
+            "bytes": 256
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/key-beacon/cover.png",
+            "sha256": "d879b780860ff4d67d9422a6a8d5d2fc9af3fb3568486c128feb42cca6543923",
+            "bytes": 9882
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/key-beacon/zh-CN.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/key-beacon/zh-CN.surface-example.json",
+            "sha256": "2c6031bd1c7405cbc7029c6960f77ac3e3fbe4870473b84c64de256449e29071",
+            "bytes": 251
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/key-beacon/cover.png",
+            "sha256": "d879b780860ff4d67d9422a6a8d5d2fc9af3fb3568486c128feb42cca6543923",
+            "bytes": 9882
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/key-beacon/ja.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/key-beacon/ja.surface-example.json",
+            "sha256": "89b66a7603dffa6cc4a288805c1fbd9d468d5b964ee8d8944857a49444692976",
+            "bytes": 251
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/key-beacon/cover.png",
+            "sha256": "d879b780860ff4d67d9422a6a8d5d2fc9af3fb3568486c128feb42cca6543923",
+            "bytes": 9882
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/key-beacon/en.typebook.zip",
+        "sha256": "da2de2ad5ea1c8ad3c18b7f43f8354a1ec88049a0ee0def6d9482f6f1964e086",
+        "bytes": 33445
+      },
+      "zh-CN": {
+        "path": "apps/key-beacon/zh-CN.typebook.zip",
+        "sha256": "30bbe5f3e359a076b78be32961dee62733a5c7e5f600f0f96c0ef8144003351b",
+        "bytes": 33423
+      },
+      "ja": {
+        "path": "apps/key-beacon/ja.typebook.zip",
+        "sha256": "b246f0924a7dcb3be3d600387ffe3e185ad7a635e9226479afe098c6188ff154",
+        "bytes": 33465
+      }
+    },
+    "cover": {
+      "path": "apps/key-beacon/cover.svg",
+      "sha256": "1a0bd0c898d6c979fd59a6d924e28952ccff38751df1926f7da03e17b6cb6970",
+      "bytes": 830
+    },
+    "hooks": [
+      "files"
+    ]
+  },
+  {
+    "slug": "proof-desk",
+    "kind": "app",
+    "revision": 1,
+    "surface": "typing@1",
+    "description_i18n": {
+      "en": "Compare the original with your draft, count wrong keys and retry from the first mismatch without losing the correct part.",
+      "zh-CN": "对照原文跟打，标记错键，从第一处错误重新练习，保留已打对的部分。",
+      "ja": "原文と入力を照らし合わせ、間違いを確認。正しい部分を残して最初のミスから再開できます。"
+    },
+    "name_i18n": {
+      "en": "Proof Desk",
+      "zh-CN": "错键修订台",
+      "ja": "ミスを直す机"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/proof-desk/en.html",
+        "sha256": "66973e6e0dde5c7965acefb5559f0515e196f7171034a44eaef7ad0d9d542693",
+        "bytes": 3715
+      },
+      "zh-CN": {
+        "path": "apps/proof-desk/zh-CN.html",
+        "sha256": "d7e3868b64af5de87eb1c8d35ca1499431b9bff9011e84239afe9c14e979821b",
+        "bytes": 3732
+      },
+      "ja": {
+        "path": "apps/proof-desk/ja.html",
+        "sha256": "7df6778635821ea4a9df652a9572a49836cbc155df80f8ee7361102bdde4f45b",
+        "bytes": 3744
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/proof-desk/en.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/proof-desk/en.surface-example.json",
+            "sha256": "dd1e5ad5ba1826b3760387057075926e918ac07925d8f3287b700da8f9b874fa",
+            "bytes": 284
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/proof-desk/cover.png",
+            "sha256": "ddc2b53051daab5d3a617eb01b814dabdddb588130cad7c86dba56aeec05a505",
+            "bytes": 4506
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/proof-desk/zh-CN.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/proof-desk/zh-CN.surface-example.json",
+            "sha256": "68a84562bb614c701202b67d222ab0f80b05857e455c20aee653249a68fb72fa",
+            "bytes": 284
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/proof-desk/cover.png",
+            "sha256": "ddc2b53051daab5d3a617eb01b814dabdddb588130cad7c86dba56aeec05a505",
+            "bytes": 4506
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/proof-desk/ja.data.json",
+            "sha256": "4f2f838a43391892f745d6ff5eda62ba33cd0aba297c627d4061c671ff755474",
+            "bytes": 19
+          }
+        },
+        {
+          "kind": "text",
+          "name": "surface-example.json",
+          "body": {
+            "path": "apps/proof-desk/ja.surface-example.json",
+            "sha256": "398d9ebc4660d76a8c0e9f2f7d593e4f6b939c3d347a2deae79cde56c3370b46",
+            "bytes": 287
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/proof-desk/cover.png",
+            "sha256": "ddc2b53051daab5d3a617eb01b814dabdddb588130cad7c86dba56aeec05a505",
+            "bytes": 4506
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/proof-desk/en.typebook.zip",
+        "sha256": "6b21a6a4700abc786205d8bb5ed88d907fc05cf83f85c10bb02e9ca20bdce7a8",
+        "bytes": 18804
+      },
+      "zh-CN": {
+        "path": "apps/proof-desk/zh-CN.typebook.zip",
+        "sha256": "e3f131a03d578707f7766114c5195169159117f8c3f3f6d384637138b301b09c",
+        "bytes": 18816
+      },
+      "ja": {
+        "path": "apps/proof-desk/ja.typebook.zip",
+        "sha256": "d14140601d6a7f65c6e543cef8ec313634d72614f9ba88adf209edcf945ea875",
+        "bytes": 18880
+      }
+    },
+    "cover": {
+      "path": "apps/proof-desk/cover.svg",
+      "sha256": "f9bfe11f27654a6faa5fbfeaa07798369aeb0f68a4532d48a56bca63e561e597",
+      "bytes": 809
+    },
+    "hooks": [
+      "files"
+    ]
+  },
+  {
+    "slug": "echo-room",
+    "kind": "app",
+    "revision": 1,
+    "offline": true,
+    "description_i18n": {
+      "en": "Listen to a sentence in thought groups, shadow each phrase and try the whole line from memory. Twelve everyday situations.",
+      "zh-CN": "把一句话拆成意群来听，逐段跟读，再试着复述整句。包含 12 个生活场景。",
+      "ja": "意味のまとまりごとに聴いて復唱し、最後に一文を再現。日常の12場面で練習します。"
+    },
+    "name_i18n": {
+      "en": "Echo Room",
+      "zh-CN": "节奏跟读室",
+      "ja": "リズム音読室"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/echo-room/en.html",
+        "sha256": "b505ad7a5c549eeb3c5beb8a734bb91735da8adb721140777b4c4c3264621a14",
+        "bytes": 5444
+      },
+      "zh-CN": {
+        "path": "apps/echo-room/zh-CN.html",
+        "sha256": "46761a017b6d9a6faea8495ecf32360e6ccef3c672f2f9a7c9142d064b2792a7",
+        "bytes": 5462
+      },
+      "ja": {
+        "path": "apps/echo-room/ja.html",
+        "sha256": "2db4fe644e8963f46d97c4318e166c753a62c90c3329ce4310f8c5247aa0ed10",
+        "bytes": 5516
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/echo-room/en.data.json",
+            "sha256": "12992cf73d3caa69e61a3216d7ec42ab626e599e9f55e37e46c7d319ba928e70",
+            "bytes": 455
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/echo-room/en.examples.json",
+            "sha256": "5394513b7f66a29ffc648891008a87e21249a83fb7004396ed7240760a62ab14",
+            "bytes": 3811
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/echo-room/cover.png",
+            "sha256": "4a10be7d4f4d547ea9e9a65c95efa3c9fe3f15adbc5805ee72686215405d08b3",
+            "bytes": 4162
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/echo-room/zh-CN.data.json",
+            "sha256": "bac0f7d18c0e6c3fabfe0b78c3618dc96e73532155fa65ab2b12782c50a04422",
+            "bytes": 413
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/echo-room/zh-CN.examples.json",
+            "sha256": "d601167677d864e22d5d3a32355de168edf32eeda8662c73a0831b89f9a26ec1",
+            "bytes": 3503
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/echo-room/cover.png",
+            "sha256": "4a10be7d4f4d547ea9e9a65c95efa3c9fe3f15adbc5805ee72686215405d08b3",
+            "bytes": 4162
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/echo-room/ja.data.json",
+            "sha256": "0f181507ca82200d5e4469bc522d0bfa4659f3b63371e6a6bcbc68422fdbae21",
+            "bytes": 443
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/echo-room/ja.examples.json",
+            "sha256": "9e3abcacff00d62616e1e96957f7750a19f4bee5acfeb4be08211163cc6d5b45",
+            "bytes": 3789
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/echo-room/cover.png",
+            "sha256": "4a10be7d4f4d547ea9e9a65c95efa3c9fe3f15adbc5805ee72686215405d08b3",
+            "bytes": 4162
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/echo-room/en.typebook.zip",
+        "sha256": "7e57c631fcf5c30d52504e04a075ba454ee19f275a4934f4ec9215a65ca1283f",
+        "bytes": 29452
+      },
+      "zh-CN": {
+        "path": "apps/echo-room/zh-CN.typebook.zip",
+        "sha256": "ac3c0d22cd8689ade161118199a3519f3d841e1ff8dc485df66b14368f2d27db",
+        "bytes": 28654
+      },
+      "ja": {
+        "path": "apps/echo-room/ja.typebook.zip",
+        "sha256": "7eeb5281e0eaf07b5bb93e63f0c2f0b62646df694596a5f0c2c0a3ba3df7e64b",
+        "bytes": 29472
+      }
+    },
+    "cover": {
+      "path": "apps/echo-room/cover.svg",
+      "sha256": "dbb47e29bc3e9959c5374181abc0e3efd8df569a93a85d629138700c5c18ec55",
+      "bytes": 596
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
+  },
+  {
+    "slug": "message-workshop",
+    "kind": "app",
+    "revision": 1,
+    "offline": true,
+    "description_i18n": {
+      "en": "Build short messages from greetings, requests and closings. Compare casual and professional wording in eight situations.",
+      "zh-CN": "为 8 个场景搭配问候、请求和结尾，对照朋友间和工作中的英文措辞。",
+      "ja": "8つの場面で挨拶、依頼、結びを組み合わせ、友人向けと仕事向けの言い方を比べます。"
+    },
+    "name_i18n": {
+      "en": "Message Workshop",
+      "zh-CN": "英文消息工坊",
+      "ja": "メッセージ工房"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/message-workshop/en.html",
+        "sha256": "53c6315d68ac93a870b9ba65c30350f0239e9c30d987f1b733c24b5084811c65",
+        "bytes": 5021
+      },
+      "zh-CN": {
+        "path": "apps/message-workshop/zh-CN.html",
+        "sha256": "e4620da54a245e44e176487a1e9347bcb1dcfa14d9ed357702996abb0f3e216f",
+        "bytes": 5035
+      },
+      "ja": {
+        "path": "apps/message-workshop/ja.html",
+        "sha256": "f345c43fec925b13faa04214c33b761c7bf30a6d5b1d4e15ecd4a75bb5ad5036",
+        "bytes": 5035
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/message-workshop/en.data.json",
+            "sha256": "c38d0ef621de1b30c9f0235f175e5b75284a7c2548b9cef83c5e883c15748acb",
+            "bytes": 656
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/message-workshop/en.examples.json",
+            "sha256": "60b560027d686a8b5139a48a911855124778a84b99161f88aece1ba43c205c01",
+            "bytes": 2276
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/message-workshop/cover.png",
+            "sha256": "1c37b1e07c5428dec789c4b3304bf531a25ffe30e0f90d3df4add97433a874e8",
+            "bytes": 5307
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/message-workshop/zh-CN.data.json",
+            "sha256": "64a572219cafa34dea59e246389a855c034925cf95b563864897ec7f4d3255a3",
+            "bytes": 642
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/message-workshop/zh-CN.examples.json",
+            "sha256": "1205671b9072898e9aa48643b2b9b1b452448d6598b00be90ecc5f854e5361d9",
+            "bytes": 2205
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/message-workshop/cover.png",
+            "sha256": "1c37b1e07c5428dec789c4b3304bf531a25ffe30e0f90d3df4add97433a874e8",
+            "bytes": 5307
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/message-workshop/ja.data.json",
+            "sha256": "3181b057dfa5e74a71be557cf6aa92ccd6e0dd37c96e7a22b82ccf03bc385463",
+            "bytes": 657
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/message-workshop/ja.examples.json",
+            "sha256": "d9c98ef32a22c8e4bcef1137b1da64a81b064df9773ade8d604fefaf954319b4",
+            "bytes": 2316
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/message-workshop/cover.png",
+            "sha256": "1c37b1e07c5428dec789c4b3304bf531a25ffe30e0f90d3df4add97433a874e8",
+            "bytes": 5307
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/message-workshop/en.typebook.zip",
+        "sha256": "678d4d503333fab395eabc9422b8aa6b5e6bb16e6789ae4e4bbbcd8feaa006c6",
+        "bytes": 28756
+      },
+      "zh-CN": {
+        "path": "apps/message-workshop/zh-CN.typebook.zip",
+        "sha256": "e9cfa92867c2bdff9740c14c93fab62a67265bf42cb5279068ed6141c56e59ba",
+        "bytes": 28550
+      },
+      "ja": {
+        "path": "apps/message-workshop/ja.typebook.zip",
+        "sha256": "05643cd8d3754d200b56d1a30c0d960168052b7d1c6710825b0fa8c931ce9c54",
+        "bytes": 28881
+      }
+    },
+    "cover": {
+      "path": "apps/message-workshop/cover.svg",
+      "sha256": "e8addfaa77ab90eecf16a095e275dbd6c1235ff4be1133dc90532f7b0750fc07",
+      "bytes": 681
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
+  },
+  {
+    "slug": "sentence-express",
+    "kind": "app",
+    "revision": 1,
+    "offline": true,
+    "description_i18n": {
+      "en": "Build 24 travel sentences across three train routes. Tap the chunks in order, check the grammar and replay the stops that needed a hint.",
+      "zh-CN": "搭上三条旅行线路，把词块排成 24 句出行英语。排错时保留正确开头，看语法提示，单独重练没过关的站点。",
+      "ja": "3 路線、24 の旅の場面で英語の語句を並べよう。正しい部分を残して文法のヒントを確認し、難しかった駅だけ復習できます。"
+    },
+    "name_i18n": {
+      "en": "Sentence Express",
+      "zh-CN": "拼句列车",
+      "ja": "英作文列車"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/sentence-express/en.html",
+        "sha256": "2c2043ff61482d35e0af3bbe3b1386e96e90ec9ac232826f6395a314c7570d67",
+        "bytes": 17758
+      },
+      "zh-CN": {
+        "path": "apps/sentence-express/zh-CN.html",
+        "sha256": "cc5c58071327872fdedf864f278a7a8d9518816994ea2064caf789c1d8eae4e8",
+        "bytes": 17807
+      },
+      "ja": {
+        "path": "apps/sentence-express/ja.html",
+        "sha256": "96c96421c3d28109e9718fc506fa785f806c90e01a845b16d7a8ff9d50c1eca7",
+        "bytes": 17909
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/sentence-express/en.data.json",
+            "sha256": "ff5a3f11e466ea0d1eb149b25de4018980dac77d6b95a3d6530c6d4f32910d29",
+            "bytes": 1123
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/sentence-express/en.examples.json",
+            "sha256": "5a90d8a8e4e1e87f81d7359044559810de9024935470f648c8615b3deff750af",
+            "bytes": 6482
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/sentence-express/cover.png",
+            "sha256": "b4c00cec7cec12a1237df20c98c2cc871e1d95d9b10c6316ca2bb11b65881bb6",
+            "bytes": 11143
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/sentence-express/zh-CN.data.json",
+            "sha256": "a5f98a760e800b5943c1b9aa84f7a0f2fed907fd3949a4c1a6ce171a608ea5e2",
+            "bytes": 1120
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/sentence-express/zh-CN.examples.json",
+            "sha256": "832939b3883a37a3c68fecf347cb3fcbc55dfc24996e9a964ab18d7f75b08079",
+            "bytes": 5974
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/sentence-express/cover.png",
+            "sha256": "b4c00cec7cec12a1237df20c98c2cc871e1d95d9b10c6316ca2bb11b65881bb6",
+            "bytes": 11143
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/sentence-express/ja.data.json",
+            "sha256": "207cd48e93a1476c55622bc3566db197c44c8e639a6ac4453146ca8d210e1d89",
+            "bytes": 1151
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/sentence-express/ja.examples.json",
+            "sha256": "d8ea351380b2787290d9eea28a258cacf746ae8ecce3d87da6be0d57719c9266",
+            "bytes": 7007
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/sentence-express/cover.png",
+            "sha256": "b4c00cec7cec12a1237df20c98c2cc871e1d95d9b10c6316ca2bb11b65881bb6",
+            "bytes": 11143
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/sentence-express/en.typebook.zip",
+        "sha256": "d63c922b2a15a4a00595dacf9e3baea46b4e0691deab459dc283c40d45a5e204",
+        "bytes": 69333
+      },
+      "zh-CN": {
+        "path": "apps/sentence-express/zh-CN.typebook.zip",
+        "sha256": "1831fb5fa59908fce1e289e045d5785542f24c09240f440b3807d9b171983255",
+        "bytes": 68184
+      },
+      "ja": {
+        "path": "apps/sentence-express/ja.typebook.zip",
+        "sha256": "e2b90b368e8a20f2a9c6ca03ac357b2ec7d0d560b8cb59c53868a052a1c5d689",
+        "bytes": 70803
+      }
+    },
+    "cover": {
+      "path": "apps/sentence-express/cover.svg",
+      "sha256": "c3ea950f1aeb6f17810595d5498c9e2a2d080e9d9329b735c8e1b8c92b2fa8ab",
+      "bytes": 3051
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
+  },
+  {
+    "slug": "pair-cafe",
+    "kind": "app",
+    "revision": 1,
+    "offline": true,
+    "description_i18n": {
+      "en": "Match 24 everyday English phrases in six café rounds. Start with open cards or play from memory. Listen to examples and replay tricky rounds.",
+      "zh-CN": "在咖啡馆的六轮配对中学会 24 组日常英语搭配。明牌练习或翻牌挑战，听完整例句，再重玩出错的轮次。",
+      "ja": "カフェの全 6 ラウンドで、日常英語の 24 組の語句をペアに。表向きで練習したり、裏返して記憶に挑戦したり。例文を聴いて苦手な回を復習できます。"
+    },
+    "name_i18n": {
+      "en": "Pair Café",
+      "zh-CN": "搭配咖啡馆",
+      "ja": "ことばカフェ"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/pair-cafe/en.html",
+        "sha256": "a85fd2b0eb74d0b33a8bf87a78e3092a2c3ca3ebc53fdd5b4d0685669316c4b8",
+        "bytes": 16190
+      },
+      "zh-CN": {
+        "path": "apps/pair-cafe/zh-CN.html",
+        "sha256": "ebec69136cea07570037c6da1469223fbd52fca44b3362e0ed3bc475b63306f4",
+        "bytes": 16243
+      },
+      "ja": {
+        "path": "apps/pair-cafe/ja.html",
+        "sha256": "a3653d1c1ece47b17ec273941a871e7ae5ae58448a13d5898c9574e583cf3670",
+        "bytes": 16320
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/pair-cafe/en.data.json",
+            "sha256": "71ee629308e371f29c8ca2fd6aa5ae68cfed7d0f21cfea18980d590000d81cf9",
+            "bytes": 2191
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/pair-cafe/en.examples.json",
+            "sha256": "0e097f8dcd35e5486b464815b78d1c11a26d6033e7f3fba5682e2713e75436de",
+            "bytes": 4376
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/pair-cafe/cover.png",
+            "sha256": "a1a7cf51f63c3db703aca4eea586e551325cf3e005e27c6b040f20f7e5f00c3b",
+            "bytes": 17028
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/pair-cafe/zh-CN.data.json",
+            "sha256": "7ed6bb7f4c34f8e96146b3d5e79e59d824416d781d9313ca85c4e73a67d68753",
+            "bytes": 2191
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/pair-cafe/zh-CN.examples.json",
+            "sha256": "538ff61fb05a3de6bb0fcb95762ba678c9d8d44ae2937f41fe656630920e43ad",
+            "bytes": 4071
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/pair-cafe/cover.png",
+            "sha256": "a1a7cf51f63c3db703aca4eea586e551325cf3e005e27c6b040f20f7e5f00c3b",
+            "bytes": 17028
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/pair-cafe/ja.data.json",
+            "sha256": "7ae45f736cbc80d0a05ec33488a01394cebf878e1bed47658fd763eadc061bf3",
+            "bytes": 2194
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/pair-cafe/ja.examples.json",
+            "sha256": "52382e3137ddeecdf2cd04e3c4d3b27705d31f5e0fbd5312d896aa51b3fbf8fc",
+            "bytes": 4287
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/pair-cafe/cover.png",
+            "sha256": "a1a7cf51f63c3db703aca4eea586e551325cf3e005e27c6b040f20f7e5f00c3b",
+            "bytes": 17028
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/pair-cafe/en.typebook.zip",
+        "sha256": "b6eddfda037236ad066dfa2088a65df6c76d6d045b703830ec3080d1b8a139c0",
+        "bytes": 81002
+      },
+      "zh-CN": {
+        "path": "apps/pair-cafe/zh-CN.typebook.zip",
+        "sha256": "09ca2f0198c2730cde457ef52d84378e0b78f9e682d7dab1140a582ae3abe120",
+        "bytes": 80359
+      },
+      "ja": {
+        "path": "apps/pair-cafe/ja.typebook.zip",
+        "sha256": "2345111491351641443be3f9504456c61382888b2ff25d5ac586bc6be700dcf1",
+        "bytes": 81025
+      }
+    },
+    "cover": {
+      "path": "apps/pair-cafe/cover.svg",
+      "sha256": "cfcedd6d767b0008f6defd68d24503811560a64a8a5b62bf836cd2ccf9b39c6c",
+      "bytes": 2871
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
   }
 ]
