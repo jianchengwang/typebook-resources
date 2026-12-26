@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 10007,
+  "slug": "pg-10007-carmilla",
+  "title": "Carmilla",
+  "title_i18n": {
+    "en": "Carmilla",
+    "zh-CN": "卡米拉",
+    "ja": "カーミラ"
+  },
+  "author": "Joseph Sheridan Le Fanu",
+  "authors_catalog": "Le Fanu, Joseph Sheridan",
+  "catalog_title": "Carmilla",
+  "original_language": "en",
+  "genre": "gothic",
+  "description_i18n": {
+    "en": "A carriage accident brings a guest to Laura’s isolated home. Her face is the one Laura remembers from a childhood dream.",
+    "zh-CN": "一场马车事故给劳拉的偏僻住所带来一位客人。劳拉记得，童年的梦里出现过这张脸。",
+    "ja": "馬車の事故をきっかけに、ローラの孤独な屋敷に客が訪れる。幼い頃の夢に出てきた顔だった。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/10007/pg10007-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/10007/pg10007.rdf",
+  "text_sha256": "b48c3a33d26e8d5bf926e6109f16bd0756f4da26eaf2a33e576ce97f61a34f2b",
+  "page_sha256": "364e7edaec74dc18b33472bc884d0119096123faf3d1732edf8d56291792a7ae",
+  "extraction": {
+    "extra_heading_texts": [
+      "PROLOGUE"
+    ],
+    "end_text": "Other books by J. Sheridan LeFanu The Cock and Anchor Torlogh O’Brien The House by the Churchyard Uncle Silas Checkmate Carmilla The Wyvern Mystery Guy Deverell Ghost Stories and Tales of Mystery The Chronicles of Golden Friars In a Glass Darkly The Purcell Papers The Watcher and Other Weird Stories A Chronicle of Golden Friars and Other Stories Madam Growl’s Ghost and Other Tales of Mystery Green Tea and Other Stories Sheridan LeFanu: The Diabolic Genius Best Ghost Stories of J.S. LeFanu The Best Horror Stories The Vampire Lovers and Other Stories Ghost Stories and Mysteries The Hours After Midnight J.S. LeFanu: Ghost Stories and Mysteries Ghost and Horror Stories Green Tea and Other Ghost Stones Carmilla and Other Classic Tales of Mystery"
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1873,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 17,
+    "word_count": 27903,
+    "selected_text_sha256": "11bdb00c4b9477b9630309d6cc84be25de593de6fdeddfcd6d1c40c5d8d772ed",
+    "section_titles": [
+      "PROLOGUE",
+      "I. An Early Fright",
+      "II. A Guest",
+      "III. We Compare Notes",
+      "IV. Her Habits—A Saunter",
+      "V. A Wonderful Likeness",
+      "VI. A Very Strange Agony",
+      "VII. Descending",
+      "VIII. Search",
+      "IX. The Doctor",
+      "X. Bereaved",
+      "XI. The Story",
+      "XII. A Petition",
+      "XIII. The Woodman",
+      "XIV. The Meeting",
+      "XV. Ordeal and Execution",
+      "XVI. Conclusion"
+    ],
+    "section_count_note": "The framing prologue and 16 chapters. End before the advertisement for other titles."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Vampirism and death"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 17,
+    "word_count": 27903,
+    "kept_blocks": 667,
+    "omitted_blocks": 24,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 132,
+        "preview": "The Project Gutenberg eBook of Carmilla This eBook is for the use of anyone anywhere in the United S"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2904,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK CARMILLA *** Updated editions will replace the previous one—t"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 123,
+        "preview": "Other books by J. Sheridan LeFanu The Cock and Anchor Torlogh O’Brien The House by the Churchyard Un"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Carmilla"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "by Joseph Sheridan Le Fanu"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Copyright 1872"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "PROLOGUE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER I. An Early Fright"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER II. A Guest"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER III. We Compare Notes"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER IV. Her Habits—A Saunter"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER V. A Wonderful Likeness"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER VI. A Very Strange Agony"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER VII. Descending"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER VIII. Search"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER IX. The Doctor"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER X. Bereaved"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XI. The Story"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XII. A Petition"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XIII. The Woodman"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XIV. The Meeting"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XV. Ordeal and Execution"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER XVI. Conclusion"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "11bdb00c4b9477b9630309d6cc84be25de593de6fdeddfcd6d1c40c5d8d772ed",
+    "html_sha256": "b48c3a33d26e8d5bf926e6109f16bd0756f4da26eaf2a33e576ce97f61a34f2b",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-10007-carmilla/chapters/001.txt",
+      "sha256": "80ffdb1e22fd434cf5746df1ed471af6b2da006aea4990f64a81226055cf9b05",
+      "bytes": 1338
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/002.txt",
+      "sha256": "f860cd6c6143cc656f58328a8d98fede0e40a34a59ce923b229f6905d9aa19ab",
+      "bytes": 9399
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/003.txt",
+      "sha256": "324823486657fbc6dc376f097a00d9bd326f9198c583935c3a9450438a2839a4",
+      "bytes": 14387
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/004.txt",
+      "sha256": "bd9fbc341583e5ba7680671995766965e6b629a6b75b6ab5d8e8e0a294a3e418",
+      "bytes": 13795
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/005.txt",
+      "sha256": "56399fc7c960c33217ebb3525590dc46708223089138cfc08339e69b311b9f1d",
+      "bytes": 19667
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/006.txt",
+      "sha256": "448a38aded743cf70a1f80a0beac87480d2ca9e98228dc6dc35e9b09e7666310",
+      "bytes": 7174
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/007.txt",
+      "sha256": "03014a74226860ea0fd1f9f06665f2cec3cccfe3b59023750d0c93244102c6de",
+      "bytes": 7972
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/008.txt",
+      "sha256": "3f5e0aa9aebba7ca33ea6b48bc4db82a9cf9a183aa7944e9bdf9c29528350940",
+      "bytes": 10716
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/009.txt",
+      "sha256": "64ce43ed4b64a7c9d1bb40fd152813fba278b4040e6652e668350678660236b8",
+      "bytes": 6799
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/010.txt",
+      "sha256": "4a974840e8bc1497bc69816258329a35e1ad6c18255aad9cf3226d73573c2ec4",
+      "bytes": 9835
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/011.txt",
+      "sha256": "b1dda415c94b78218948aa06c42d548ca2b20d1048d3f35639ba29d419c2aae1",
+      "bytes": 5734
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/012.txt",
+      "sha256": "61d847701500284984a305027e423ea5999c853adb5bb1feec42469386a38af1",
+      "bytes": 8606
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/013.txt",
+      "sha256": "3845c4b6388dbca1c814e3dcf3f4b841effb5d610f3530db517fc944d3578199",
+      "bytes": 8738
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/014.txt",
+      "sha256": "fd70f175ce279ee69390200dd6d134ba2abc32a3fc224cbdd4e159a043bca202",
+      "bytes": 9507
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/015.txt",
+      "sha256": "63e626952a5fe9e1a59627b94c6c6cecb0e9470eb31876b105363c6ca69d9296",
+      "bytes": 8859
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/016.txt",
+      "sha256": "de5237978412cbd0e2defc7c56eb354b3d6bc7240138bc8456d1fcb6c9a75780",
+      "bytes": 6882
+    },
+    {
+      "path": "books/pg-10007-carmilla/chapters/017.txt",
+      "sha256": "fc95417309b994aad3a6042298ec27dd1e044814c33353c21e83032dc861afc2",
+      "bytes": 7154
+    }
+  ]
+}

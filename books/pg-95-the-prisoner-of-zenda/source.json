@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 95,
+  "slug": "pg-95-the-prisoner-of-zenda",
+  "title": "The Prisoner of Zenda",
+  "title_i18n": {
+    "en": "The Prisoner of Zenda",
+    "zh-CN": "曾达的囚徒",
+    "ja": "ゼンダ城の虜"
+  },
+  "author": "Anthony Hope",
+  "authors_catalog": "Hope, Anthony",
+  "catalog_title": "The prisoner of Zenda",
+  "original_language": "en",
+  "genre": "adventure",
+  "description_i18n": {
+    "en": "A holiday abroad takes a strange turn when Rudolf discovers that he looks exactly like a king about to be crowned.",
+    "zh-CN": "鲁道夫出国度假，意外发现自己竟和即将加冕的国王长得一模一样。",
+    "ja": "旅先でルドルフは、まもなく戴冠式を迎える国王と自分が瓜二つだと知る。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/95/pg95-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/95/pg95.rdf",
+  "text_sha256": "a9151c30d36f947adddb561abe50c322ba413a4c7741e45d5ff2c69d4e009839",
+  "page_sha256": "ab56234758f7bce3c5de795ee4c34d92eee728071863f8fc66063c446270d917",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1933,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 22,
+    "word_count": 53569,
+    "selected_text_sha256": "9f014fe0317769bd6c4ace9a9b2e830c7789c8af09712a14d9c07bd5cee34e30",
+    "section_titles": [
+      "CHAPTER 1 The Rassendylls—With a Word on the Elphbergs",
+      "CHAPTER 2 Concerning the Colour of Men’s Hair",
+      "CHAPTER 3 A Merry Evening with a Distant Relative",
+      "CHAPTER 4 The King Keeps His Appointment",
+      "CHAPTER 5 The Adventures of an Understudy",
+      "CHAPTER 6 The Secret of a Cellar",
+      "CHAPTER 7 His Majesty Sleeps in Strelsau",
+      "CHAPTER 8 A Fair Cousin and a Dark Brother",
+      "CHAPTER 9 A New Use for a Tea-table",
+      "CHAPTER 10 A Great Chance for a Villain",
+      "CHAPTER 11 Hunting a Very Big Boar",
+      "CHAPTER 12 I Receive a Visitor and Bait a Hook",
+      "CHAPTER 13 An Improvement on Jacob’s Ladder",
+      "CHAPTER 14 A Night Outside the Castle",
+      "CHAPTER 15 I Talk with a Tempter",
+      "CHAPTER 16 A Desperate Plan",
+      "CHAPTER 17 Young Rupert’s Midnight Diversions",
+      "CHAPTER 18 The Forcing of the Trap",
+      "CHAPTER 19 Face to Face in the Forest",
+      "CHAPTER 20 The Prisoner and the King",
+      "CHAPTER 21 If love were all!",
+      "CHAPTER 22 Present, Past—and Future?"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Duels and kidnapping"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 22,
+    "word_count": 53569,
+    "kept_blocks": 1717,
+    "omitted_blocks": 27,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 134,
+        "preview": "The Project Gutenberg eBook of The prisoner of Zenda This eBook is for the use of anyone anywhere in"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2907,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE PRISONER OF ZENDA *** Updated editions will replace the p"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "THE PRISONER OF ZENDA"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Anthony Hope"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "CONTENTS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "CHAPTER 1 The Rassendylls—With a Word on the Elphbergs"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "CHAPTER 2 Concerning the Colour of Men’s Hair"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "CHAPTER 3 A Merry Evening with a Distant Relative"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 4 The King Keeps his Appointment"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 5 The Adventures of an Understudy"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 6 The Secret of a Cellar"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 7 His Majesty Sleeps in Strelsau"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "CHAPTER 8 A Fair Cousin and a Dark Brother"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "CHAPTER 9 A New Use for a Tea-Table"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "CHAPTER 10 A Great Chance for a Villain"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 11 Hunting a Very Big Boar"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 10,
+        "preview": "CHAPTER 12 I Receive a Visitor and Bait a Hook"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 13 An Improvement on Jacob’s Ladder"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 14 A Night Outside the Castle"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 15 I Talk with a Tempter"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER 16 A Desperate Plan"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER 17 Young Rupert’s Midnight Diversions"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 18 The Forcing of the Trap"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "CHAPTER 19 Face to Face in the Forest"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER 20 The Prisoner and the King"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER 21 If Love Were All!"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER 22 Present, Past—and Future?"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "9f014fe0317769bd6c4ace9a9b2e830c7789c8af09712a14d9c07bd5cee34e30",
+    "html_sha256": "a9151c30d36f947adddb561abe50c322ba413a4c7741e45d5ff2c69d4e009839",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/001.txt",
+      "sha256": "7e6abb226b254935aa688f4736da85ac5351c00af96c3b6067c4889f8658f808",
+      "bytes": 12263
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/002.txt",
+      "sha256": "d5c7c5e7033b79abe85a531a54567eddad2268e713a2c813744631bcf2ac3fc7",
+      "bytes": 13354
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/003.txt",
+      "sha256": "37d326394b1ccf3689beb25b23e880476693ef9ccb25fed1c3e926159ff78164",
+      "bytes": 15434
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/004.txt",
+      "sha256": "13e2f5e88d6def6bc3a5ae4de06401c34ccf26bbea100b6459c6a0afcb54b622",
+      "bytes": 11844
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/005.txt",
+      "sha256": "320775e68844a831c5479317aa5ad0c3c859efd3b6498abe573a6635fd23b54e",
+      "bytes": 13732
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/006.txt",
+      "sha256": "b87f8e0934512a46ee7e0793ee4d0dcd1da4101c252b7fe716881f627b4bdeec",
+      "bytes": 12486
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/007.txt",
+      "sha256": "12e8c750dc2b0fca0dfca57e72b3f773114ae48df2dbc2419a9964ca1766fc7f",
+      "bytes": 12543
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/008.txt",
+      "sha256": "20b233f99d6a5084a17281bfab52a1186941dd4445d53f12f44651d36b81c8c1",
+      "bytes": 15012
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/009.txt",
+      "sha256": "58ceaa577c6998ecada9841c8042184bbcf2b488e4b964c74842e8f3d89e9c09",
+      "bytes": 14913
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/010.txt",
+      "sha256": "3833c7d25b57c2a0ff3c1c052a3c8471fa9efbacb9ec236c3e346c7bc3ab9cb4",
+      "bytes": 13769
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/011.txt",
+      "sha256": "aeb1aed5983f2d89a2c6e0493f2b4e605afb9662eb71bb490f9f227685ef8eff",
+      "bytes": 14447
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/012.txt",
+      "sha256": "967b53300859211ff188828750d80b0cf29076decdf77be402b20977e64aa7e2",
+      "bytes": 13526
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/013.txt",
+      "sha256": "dc254d9230180bae12751fa7ea5b674923c8b0f881b296f3068ca3b25b42419e",
+      "bytes": 14034
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/014.txt",
+      "sha256": "27293b565ffe0c825e2af947c746854a4baa6f33348524824ff0c05619cebb87",
+      "bytes": 13051
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/015.txt",
+      "sha256": "840997f2ae502d356d9f6ebec2bb7ff100136681141eceb99c7eaf5c3b4de012",
+      "bytes": 13094
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/016.txt",
+      "sha256": "466369d5f17e7186bfdb9054ac92e955b372df819ffd19f17532c1cf3c4922c9",
+      "bytes": 13633
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/017.txt",
+      "sha256": "d1d9e93f60886ef714eb78358af73dd30281ea1fe815be588ad33350ec8c65c8",
+      "bytes": 12751
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/018.txt",
+      "sha256": "0e1737bd14521604de8275ad318eb95724de7da9c032b85692773a8b198dbcb6",
+      "bytes": 11695
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/019.txt",
+      "sha256": "55c51bdfc8e20a82d8fd5e48768ae440e27be8ecf94aec8ed77a5152c23f44e3",
+      "bytes": 12320
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/020.txt",
+      "sha256": "5eb44df8a77990dcf95cb64322900891dfd34ed71ac86440fd4da059c20807d5",
+      "bytes": 15120
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/021.txt",
+      "sha256": "64a3d85d149408e7b832f5e9d242b321969069af9d104dca17234f300cf934a4",
+      "bytes": 13207
+    },
+    {
+      "path": "books/pg-95-the-prisoner-of-zenda/chapters/022.txt",
+      "sha256": "d0aa971cc1466296ff1018c73ed8790c8fb8b4475355e98de8ef39abe4b5ab47",
+      "bytes": 13474
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 219,
+  "slug": "pg-219-heart-of-darkness",
+  "title": "Heart of Darkness",
+  "title_i18n": {
+    "en": "Heart of Darkness",
+    "zh-CN": "黑暗之心",
+    "ja": "闇の奥"
+  },
+  "author": "Joseph Conrad",
+  "authors_catalog": "Conrad, Joseph",
+  "catalog_title": "Heart of Darkness",
+  "original_language": "en",
+  "genre": "adventure",
+  "description_i18n": {
+    "en": "On a boat at dusk, Marlow tells his companions about a journey upriver to find an elusive ivory trader.",
+    "zh-CN": "黄昏时分，马洛在船上向同伴讲起一段逆流而上的旅程。他当时要找的是一名行踪难觅的象牙商。",
+    "ja": "夕暮れの船上でマーロウが、謎の象牙商人を探して川をさかのぼった旅を仲間に語る。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/219/pg219-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/219/pg219.rdf",
+  "text_sha256": "8e717abb9476df9e8454c722ff442c714f0bff1c692500209b7b7d472d730422",
+  "page_sha256": "bfa4ea927a10223f3dd8847a1aa2347ab3921f45f8ff4de58bde03466648b238",
+  "extraction": {
+    "end_text": "Transcriber’s Notes"
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1924,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 3,
+    "word_count": 37907,
+    "selected_text_sha256": "b8df0487fb79d53eaf165e9a69b61329deeeb97c4160fdd0539db338545c1161",
+    "section_titles": [
+      "I",
+      "II",
+      "III"
+    ],
+    "section_count_note": "Three sections. End before the transcription notice."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Colonial violence and racist language"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 3,
+    "word_count": 37907,
+    "kept_blocks": 201,
+    "omitted_blocks": 10,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 134,
+        "preview": "The Project Gutenberg eBook of Heart of Darkness This eBook is for the use of anyone anywhere in the"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2906,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK HEART OF DARKNESS *** Updated editions will replace the previ"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 2,
+        "preview": "Transcriber’s Notes"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 14,
+        "preview": "New original cover art included with this eBook is granted to the public domain."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "Heart of Darkness"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Joseph Conrad"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "I"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "II"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "III"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "b8df0487fb79d53eaf165e9a69b61329deeeb97c4160fdd0539db338545c1161",
+    "html_sha256": "8e717abb9476df9e8454c722ff442c714f0bff1c692500209b7b7d472d730422",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-219-heart-of-darkness/chapters/001.txt",
+      "sha256": "d1e36054b0a471f9420471405784305a513026c3992c7ecc4a26912635fee4b3",
+      "bytes": 79690
+    },
+    {
+      "path": "books/pg-219-heart-of-darkness/chapters/002.txt",
+      "sha256": "af3effad516bc095e47d05f761bd45ef008973cd1d397dd4966c086712ee053b",
+      "bytes": 67983
+    },
+    {
+      "path": "books/pg-219-heart-of-darkness/chapters/003.txt",
+      "sha256": "3f9ea29fad445dd8d3610afb5ba67da6a70f5f0e4d92c3a690e3570c40fce00d",
+      "bytes": 66151
+    }
+  ]
+}

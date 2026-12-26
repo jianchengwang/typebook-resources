@@ -1,0 +1,487 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 1260,
+  "slug": "pg-1260-jane-eyre",
+  "title": "Jane Eyre",
+  "title_i18n": {
+    "en": "Jane Eyre",
+    "zh-CN": "简·爱",
+    "ja": "ジェイン・エア"
+  },
+  "author": "Charlotte Brontë",
+  "authors_catalog": "Brontë, Charlotte",
+  "catalog_title": "Jane Eyre: An Autobiography",
+  "original_language": "en",
+  "genre": "romance",
+  "description_i18n": {
+    "en": "Jane takes a post as a governess at Thornfield Hall, where a strange laugh echoes from the upper floor.",
+    "zh-CN": "简在桑菲尔德庄园当上家庭教师，楼上不时传来古怪的笑声。",
+    "ja": "家庭教師としてソーンフィールド館にやって来たジェイン。上の階から奇妙な笑い声が聞こえる。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/1260/pg1260-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1260/pg1260.rdf",
+  "text_sha256": "0bc6419204218b6379e5c174a6b93076897cc7ef40bd230f73fbe1e35366eef7",
+  "page_sha256": "ba071f206158320574f6b06b0620922659efa6eeffa0dfcc981b6dfacbe33b4b",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1855,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 38,
+    "word_count": 184303,
+    "selected_text_sha256": "c0dc59fe8de1415b1371b7a1955f1a519e60dc189a95fbeedc69dc619836ff08",
+    "section_titles": [
+      "CHAPTER I",
+      "CHAPTER II",
+      "CHAPTER III",
+      "CHAPTER IV",
+      "CHAPTER V",
+      "CHAPTER VI",
+      "CHAPTER VII",
+      "CHAPTER VIII",
+      "CHAPTER IX",
+      "CHAPTER X",
+      "CHAPTER XI",
+      "CHAPTER XII",
+      "CHAPTER XIII",
+      "CHAPTER XIV",
+      "CHAPTER XV",
+      "CHAPTER XVI",
+      "CHAPTER XVII",
+      "CHAPTER XVIII",
+      "CHAPTER XIX",
+      "CHAPTER XX",
+      "CHAPTER XXI",
+      "CHAPTER XXII",
+      "CHAPTER XXIII",
+      "CHAPTER XXIV",
+      "CHAPTER XXV",
+      "CHAPTER XXVI",
+      "CHAPTER XXVII",
+      "CHAPTER XXVIII",
+      "CHAPTER XXIX",
+      "CHAPTER XXX",
+      "CHAPTER XXXI",
+      "CHAPTER XXXII",
+      "CHAPTER XXXIII",
+      "CHAPTER XXXIV",
+      "CHAPTER XXXV",
+      "CHAPTER XXXVI",
+      "CHAPTER XXXVII",
+      "CHAPTER XXXVIII—CONCLUSION"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Child abuse",
+      "Confinement and mental illness"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 38,
+    "word_count": 184303,
+    "kept_blocks": 4055,
+    "omitted_blocks": 31,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 138,
+        "preview": "The Project Gutenberg eBook of Jane Eyre: An Autobiography This eBook is for the use of anyone anywh"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2907,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK JANE EYRE: AN AUTOBIOGRAPHY *** Updated editions will replace"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "JANE EYRE AN AUTOBIOGRAPHY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Charlotte Brontë"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "ILLUSTRATED BY F. H. TOWNSEND"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "London SERVICE & PATON 5 HENRIETTA STREET 1897"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 13,
+        "preview": "The Illustrations in this Volume are the copyright of SERVICE & PATON, London"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "TO W. M. THACKERAY, ESQ.,"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "This Work IS RESPECTFULLY INSCRIBED"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "BY THE AUTHOR"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "PREFACE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 27,
+        "preview": "A preface to the first edition of “Jane Eyre” being unnecessary, I gave none: this second edition de"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "My thanks are due in three quarters."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 17,
+        "preview": "To the Public, for the indulgent ear it has inclined to a plain tale with few pretensions."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 16,
+        "preview": "To the Press, for the fair field its honest suffrage has opened to an obscure aspirant."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 23,
+        "preview": "To my Publishers, for the aid their tact, their energy, their practical sense and frank liberality h"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 66,
+        "preview": "The Press and the Public are but vague personifications for me, and I must thank them in vague terms"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 94,
+        "preview": "Having thus acknowledged what I owe those who have aided and approved me, I turn to another class; a"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 40,
+        "preview": "Conventionality is not morality. Self-righteousness is not religion. To attack the first is not to a"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 81,
+        "preview": "These things and deeds are diametrically opposed: they are as distinct as is vice from virtue. Men t"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 72,
+        "preview": "The world may not like to see these ideas dissevered, for it has been accustomed to blend them; find"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 45,
+        "preview": "Ahab did not like Micaiah, because he never prophesied good concerning him, but evil; probably he li"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 119,
+        "preview": "There is a man in our own days whose words are not framed to tickle delicate ears: who, to my thinki"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 181,
+        "preview": "Why have I alluded to this man? I have alluded to him, Reader, because I think I see in him an intel"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CURRER BELL."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "December 21st, 1847."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "NOTE TO THE THIRD EDITION"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 70,
+        "preview": "I avail myself of the opportunity which a third edition of “Jane Eyre” affords me, of again addressi"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 18,
+        "preview": "This explanation will serve to rectify mistakes which may already have been made, and to prevent fut"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CURRER BELL."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "April 13th, 1848."
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "c0dc59fe8de1415b1371b7a1955f1a519e60dc189a95fbeedc69dc619836ff08",
+    "html_sha256": "0bc6419204218b6379e5c174a6b93076897cc7ef40bd230f73fbe1e35366eef7",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/001.txt",
+      "sha256": "956b07fb7db59055aa5c25985d0e6e0a40323aadc41e6ba77aa2ac3662cbaeec",
+      "bytes": 11020
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/002.txt",
+      "sha256": "d2d4406397c84a0c2250a3b7a8ee787b43fe6be5a80ed67e7e0d464220b4bc7a",
+      "bytes": 15586
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/003.txt",
+      "sha256": "379ed3c2aa4655b989bd50d0d55408ff167724cffaea5992b5dfb93f418fda4d",
+      "bytes": 17980
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/004.txt",
+      "sha256": "a709b6b7b430ba9d60b465dea39e648337c43c97f4b9b68d6df5ce3f619374ed",
+      "bytes": 32541
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/005.txt",
+      "sha256": "2734c43d351301fd0ef55dd3dcdfff94c147658ae151d64c34c85cc891e0ac16",
+      "bytes": 28216
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/006.txt",
+      "sha256": "f5a1d6aeee0bdcf23695bee9baa2d7a5f6a12069ed0273913a6cfaa0bc3d485f",
+      "bytes": 16306
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/007.txt",
+      "sha256": "0e530eaa25966810d232a0f9dad26fd071f19a6fe497f205e6b49449f5331297",
+      "bytes": 20341
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/008.txt",
+      "sha256": "31a2a5ce1e8c17446551f727b3f125915b8b16c5eb568ce7d3a07fa9ed6d06ed",
+      "bytes": 16784
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/009.txt",
+      "sha256": "7dec8a97d33335d86004ea63c163eccd0c89e755d3b00e1d03f8ee44e27d2e0d",
+      "bytes": 17998
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/010.txt",
+      "sha256": "86573a1473fb84c9ae62078287b65aa3d818b55ee17a9fddc8055ff8b7754c9e",
+      "bytes": 24361
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/011.txt",
+      "sha256": "f70e44e6aaf93b04316d230bf8de39f5d38e384628b7c51946280bd58e74f6f1",
+      "bytes": 35965
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/012.txt",
+      "sha256": "027ffaa4cb40015fa3175ec77b88d2e8a1ab4d8802064fd263edc3230174308a",
+      "bytes": 23236
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/013.txt",
+      "sha256": "1f659722c9dbd865d55279bf031fb1cf5f1af16df21b74b35b7a0a21d4a655b7",
+      "bytes": 22936
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/014.txt",
+      "sha256": "01933219d0a85a41474dd2f67ba47a8ab9d2667449f1dc6f21550ad9e57d2818",
+      "bytes": 27879
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/015.txt",
+      "sha256": "a849a6d5e29a0a040d6f58d76c49d4b61ed7bd9b14c513e8cec5e5beddf56772",
+      "bytes": 27888
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/016.txt",
+      "sha256": "741edc4e9b9a86f558e2f5b51a66c9283eb9852bfaa7345442e003e9280da12b",
+      "bytes": 21655
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/017.txt",
+      "sha256": "fa4318d9af22256a73d3fe359e2eab65d5cba2c60edc3ca55b1e657fc4539966",
+      "bytes": 45958
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/018.txt",
+      "sha256": "1f5a37f76570a124ed56ceb9cb4366a93c45d60a6965fdc50b8270553e5e9a33",
+      "bytes": 34123
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/019.txt",
+      "sha256": "e055b62441808bc5fa7f098be93682d765ac2f51d37407b1d080edcae4d13065",
+      "bytes": 21201
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/020.txt",
+      "sha256": "49a39b17b801e0c7fac16d8da38819aff1afd23bcdfd21310f35cbed10738e86",
+      "bytes": 32912
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/021.txt",
+      "sha256": "96297fcc936bca1b2aa360788dee1c8e17b95e8f78017e9c72f31d424b8746d3",
+      "bytes": 48676
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/022.txt",
+      "sha256": "190084dc1659443722aae3f84ad5433a9098482b47036ca0fc7dbb14f974f01a",
+      "bytes": 15604
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/023.txt",
+      "sha256": "9167245b10d0d9275dc474c3d73c3fa8287af9adc59742e3dbc8b55acdec10ad",
+      "bytes": 21897
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/024.txt",
+      "sha256": "66dddbd0c1fe37c6e7daf3d8aa16ed307c0d2c44ca4ff42e392adc6d962cfa38",
+      "bytes": 39491
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/025.txt",
+      "sha256": "dfe23ed2bde08c5bf02421f1a161b795efa7ff8f166ee6ac9e9950b1cde8cb05",
+      "bytes": 27614
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/026.txt",
+      "sha256": "cd59775e950337d80717c6435087fc11aebecfd06e51f154c7eda5f9ed74b598",
+      "bytes": 24173
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/027.txt",
+      "sha256": "c43b776f288bedba01d17bd69b303034e86cd85faa263c3a900e408928480ad1",
+      "bytes": 60827
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/028.txt",
+      "sha256": "fee23f59dc03c4763d193daa06b6bc4d5be15dbbe98a174fdcdc1def85b7b35c",
+      "bytes": 37670
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/029.txt",
+      "sha256": "f7d6a9abd5900c2729435dc5b0bedf92d817db4f61ead322a9c37b50d0e2182d",
+      "bytes": 25318
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/030.txt",
+      "sha256": "d9f619b476130bf6d011d3e75a7b844a01f6460ad27b09a1cda04cac1b0c5d30",
+      "bytes": 21347
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/031.txt",
+      "sha256": "4edde0b176335457aa36dd3ff982cf70078905dd5898edfeb8c4131ee6e2d540",
+      "bytes": 17265
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/032.txt",
+      "sha256": "4912e8574bbe81f8a3ba1a0ef1057f75d8a6c87783a489cc21603b64bcafb0f9",
+      "bytes": 26314
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/033.txt",
+      "sha256": "19e16b788aa61c9fa6264417831a4a3a151f91d275b81400d6d6d93036856461",
+      "bytes": 27426
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/034.txt",
+      "sha256": "9646715609818bdaf6ac5ad74007ac74b8f387c8cfff636caf68e7f21c2fed7e",
+      "bytes": 51719
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/035.txt",
+      "sha256": "3e37897cbe6df097b70eb4a266e381aba3f87fb950c206650dbc87ea4410a226",
+      "bytes": 23856
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/036.txt",
+      "sha256": "0e2060e43bf3d8f096d6edb5f428527ccd1cd65d7c0fc44e6ed6943baae5eb81",
+      "bytes": 21600
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/037.txt",
+      "sha256": "0f87e2c9d02a6d4f37c2f1712b2552f63acd2a9484c074a769ae9295df3c3447",
+      "bytes": 41452
+    },
+    {
+      "path": "books/pg-1260-jane-eyre/chapters/038.txt",
+      "sha256": "44f0105d758d4e8a3e2b35e9afa8bcb43fe3ef5df7614d605145c783d4121443",
+      "bytes": 9905
+    }
+  ]
+}

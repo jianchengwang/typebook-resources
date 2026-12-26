@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 1695,
+  "slug": "pg-1695-the-man-who-was-thursday",
+  "title": "The Man Who Was Thursday",
+  "title_i18n": {
+    "en": "The Man Who Was Thursday",
+    "zh-CN": "星期四的男人",
+    "ja": "木曜の男"
+  },
+  "author": "G. K. Chesterton",
+  "authors_catalog": "Chesterton, G. K. (Gilbert Keith)",
+  "catalog_title": "The Man Who Was Thursday: A Nightmare",
+  "original_language": "en",
+  "genre": "mystery",
+  "description_i18n": {
+    "en": "A poet turned detective infiltrates a secret council whose members take their names from the days of the week.",
+    "zh-CN": "一位转行当侦探的诗人潜入秘密委员会，里面的每个人都用星期几作代号。",
+    "ja": "詩人から探偵に転じた男が潜入した秘密会議では、全員が曜日の名を使っていた。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/1695/pg1695-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1695/pg1695.rdf",
+  "text_sha256": "2fa8199c3c2af0654fc387f8e709c529a79dc526af8caf48082dd114221d2c0f",
+  "page_sha256": "2d3739610e0b54c75252c883d0f02aed7249cfe4687cce9948b435832086cc98",
+  "extraction": {
+    "extra_heading_texts": [
+      "THE MAN WHO WAS THURSDAY A NIGHTMARE"
+    ],
+    "chapter_titles": {
+      "chap00": "To Edmund Clerihew Bentley"
+    }
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1936,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 16,
+    "word_count": 57905,
+    "selected_text_sha256": "df37a596061853756e4733dc5d2020f5199a8798bfce5ef3ac1046879660f5f4",
+    "section_titles": [
+      "To Edmund Clerihew Bentley",
+      "CHAPTER I. THE TWO POETS OF SAFFRON PARK",
+      "CHAPTER II. THE SECRET OF GABRIEL SYME",
+      "CHAPTER III. THE MAN WHO WAS THURSDAY",
+      "CHAPTER IV. THE TALE OF A DETECTIVE",
+      "CHAPTER V. THE FEAST OF FEAR",
+      "CHAPTER VI. THE EXPOSURE",
+      "CHAPTER VII. THE UNACCOUNTABLE CONDUCT OF PROFESSOR DE WORMS",
+      "CHAPTER VIII. THE PROFESSOR EXPLAINS",
+      "CHAPTER IX. THE MAN IN SPECTACLES",
+      "CHAPTER X. THE DUEL",
+      "CHAPTER XI. THE CRIMINALS CHASE THE POLICE",
+      "CHAPTER XII. THE EARTH IN ANARCHY",
+      "CHAPTER XIII. THE PURSUIT OF THE PRESIDENT",
+      "CHAPTER XIV. THE SIX PHILOSOPHERS",
+      "CHAPTER XV. THE ACCUSER"
+    ],
+    "section_count_note": "The verse dedication precedes 15 chapters. The publisher’s introductory blurb is excluded."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Anarchism and violence"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 16,
+    "word_count": 57905,
+    "kept_blocks": 1268,
+    "omitted_blocks": 26,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 147,
+        "preview": "The Project Gutenberg eBook of The Man Who Was Thursday: A Nightmare This eBook is for the use of an"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2910,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE MAN WHO WAS THURSDAY: A NIGHTMARE *** Updated editions wi"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "The Man Who Was Thursday"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "A Nightmare"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by G. K. Chesterton"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "A WILD, MAD, HILARIOUS AND PROFOUNDLY MOVING TALE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "THE MAN WHO WAS THURSDAY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "CHAPTER I. THE TWO POETS OF SAFFRON PARK"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER II. THE SECRET OF GABRIEL SYME"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER III. THE MAN WHO WAS THURSDAY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER IV. THE TALE OF A DETECTIVE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER V. THE FEAST OF FEAR"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER VI. THE EXPOSURE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "CHAPTER VII. THE UNACCOUNTABLE CONDUCT OF PROFESSOR DE WORMS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER VIII. THE PROFESSOR EXPLAINS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER IX. THE MAN IN SPECTACLES"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER X. THE DUEL"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER XI. THE CRIMINALS CHASE THE POLICE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER XII. THE EARTH IN ANARCHY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER XIII. THE PURSUIT OF THE PRESIDENT"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XIV. THE SIX PHILOSOPHERS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XV. THE ACCUSER"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "pref01",
+        "words": 8,
+        "preview": "A WILD, MAD, HILARIOUS AND PROFOUNDLY MOVING TALE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 72,
+        "preview": "It is very difficult to classify THE MAN WHO WAS THURSDAY. It is possible to say that it is a grippi"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 84,
+        "preview": "However, the reader will soon discover that it is much more than that. Carried along on the boistero"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "df37a596061853756e4733dc5d2020f5199a8798bfce5ef3ac1046879660f5f4",
+    "html_sha256": "2fa8199c3c2af0654fc387f8e709c529a79dc526af8caf48082dd114221d2c0f",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/001.txt",
+      "sha256": "e78d087991cc43fc7c76cfc568b66dd752438625ec2c2e6f7e97bcbf663ac519",
+      "bytes": 2719
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/002.txt",
+      "sha256": "ee15c3856088b5cc32857907344bc71d29952f484a5f789710758cbe361d1982",
+      "bytes": 20061
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/003.txt",
+      "sha256": "cc584028d7234de9e3252d64782f6c6cb9bbd0c8c3f197bfeac4806e60b72b19",
+      "bytes": 16242
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/004.txt",
+      "sha256": "0cd2a7e586787be775c5c3ec144861befeb2133a9e49189618c44b79d2f33c78",
+      "bytes": 21251
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/005.txt",
+      "sha256": "95ac6ea01de497e25550395d03a371313f5b4caa523ac82d56ac8185c246a10c",
+      "bytes": 20037
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/006.txt",
+      "sha256": "cdac124de70f9f05d2e4320cfdc569cad2b344edcf9c52f1e84518508429225e",
+      "bytes": 17666
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/007.txt",
+      "sha256": "a70034a8a815e0acf0039b0b1c88f44fa45631e6140664c3d8d6d3f764b4c57e",
+      "bytes": 16509
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/008.txt",
+      "sha256": "8374286248f6ee195d51ea026dae31e95165ea179bfdb2268bda0bd79c7042a8",
+      "bytes": 17908
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/009.txt",
+      "sha256": "ad1795cbf7e618e6b1a1fd6cd1b7324f38a875f6ea9aeaa886fe14c4776f9209",
+      "bytes": 24244
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/010.txt",
+      "sha256": "ba31c53b97592b721a1c482fd5fc674d629bf523f6ef625bce4acb7c109ff150",
+      "bytes": 29896
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/011.txt",
+      "sha256": "430b556d21ebc39b0d1e3b0c7513742a63aaab9f3995ecf0840d9d10bc93ba64",
+      "bytes": 30848
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/012.txt",
+      "sha256": "fecd283c26c3e8c90d844999e14b3cf2d7dd0cbdfd4633d69fd9e1870e42626f",
+      "bytes": 17061
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/013.txt",
+      "sha256": "1e37c06915fc14f89cd20aa6a94c1018f5c75e42cbbe3b65dc91adfcc17b6641",
+      "bytes": 30649
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/014.txt",
+      "sha256": "62b395b38ac9767dad38247442e2ea1025bd545488271a506b38d257fc146143",
+      "bytes": 22374
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/015.txt",
+      "sha256": "859510d4eac3846ebbf98dae466b96274f4a1baedffe314b7f90d8937d034914",
+      "bytes": 22960
+    },
+    {
+      "path": "books/pg-1695-the-man-who-was-thursday/chapters/016.txt",
+      "sha256": "2d0a01a32490a2c65a249f2eb0f7a084e345fade0888ad33dcd0275ec175bdcb",
+      "bytes": 16647
+    }
+  ]
+}

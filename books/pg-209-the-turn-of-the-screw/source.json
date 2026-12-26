@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 209,
+  "slug": "pg-209-the-turn-of-the-screw",
+  "title": "The Turn of the Screw",
+  "title_i18n": {
+    "en": "The Turn of the Screw",
+    "zh-CN": "螺丝在拧紧",
+    "ja": "ねじの回転"
+  },
+  "author": "Henry James",
+  "authors_catalog": "James, Henry",
+  "catalog_title": "The Turn of the Screw",
+  "original_language": "en",
+  "genre": "gothic",
+  "description_i18n": {
+    "en": "A governess sees a stranger on a tower. The two children in her care seem to know more than they will say.",
+    "zh-CN": "家庭教师看见塔上站着一个陌生人。她照看的两个孩子，似乎知道一些不肯说的事。",
+    "ja": "家庭教師が塔の上に見知らぬ男を見かける。預かった二人の子どもは何かを隠しているらしい。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/209/pg209-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/209/pg209.rdf",
+  "text_sha256": "8893907bd81a9a4ccbac7a649ee66a92ab231e99a27ccbff7d8873b521573eab",
+  "page_sha256": "7ef3fe4b6f2f4c770484eaed4b0788032e4def0d8daa4a91ad8534edadc3a9a7",
+  "extraction": {
+    "extra_heading_texts": [
+      "THE TURN OF THE SCREW"
+    ],
+    "chapter_titles": {
+      "intro01": "Prologue"
+    }
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1916,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 25,
+    "word_count": 42239,
+    "selected_text_sha256": "c8937378da0f143dbb5201838e60b2758ef275c383f6396e41ab90acb2a9a6d5",
+    "section_titles": [
+      "Prologue",
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "VII",
+      "VIII",
+      "IX",
+      "X",
+      "XI",
+      "XII",
+      "XIII",
+      "XIV",
+      "XV",
+      "XVI",
+      "XVII",
+      "XVIII",
+      "XIX",
+      "XX",
+      "XXI",
+      "XXII",
+      "XXIII",
+      "XXIV"
+    ],
+    "section_count_note": "The opening fireside narrative precedes 24 numbered sections."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Child endangerment",
+      "Psychological distress"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 25,
+    "word_count": 42239,
+    "kept_blocks": 811,
+    "omitted_blocks": 30,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 137,
+        "preview": "The Project Gutenberg eBook of The Turn of the Screw This eBook is for the use of anyone anywhere in"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2908,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE TURN OF THE SCREW *** Updated editions will replace the p"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "The Turn of the Screw"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Henry James"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "THE TURN OF THE SCREW"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "I"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "II"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "III"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "IV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "V"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "VI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "VII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "VIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "IX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "X"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XIV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XVI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XVII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XVIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XIX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XXI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XXII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XXIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "XXIV"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "c8937378da0f143dbb5201838e60b2758ef275c383f6396e41ab90acb2a9a6d5",
+    "html_sha256": "8893907bd81a9a4ccbac7a649ee66a92ab231e99a27ccbff7d8873b521573eab",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/001.txt",
+      "sha256": "d66b780d50386c2e8f9a5e83ad5e9ad1e0cc723bcf42df8dc6504af2eea8a70a",
+      "bytes": 15605
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/002.txt",
+      "sha256": "46d0ecdf73c420648e0212a2229c5e5167cb4972136559a19bc15707b52fa9a9",
+      "bytes": 9324
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/003.txt",
+      "sha256": "ce1b59e748f4bca27e3a6dd66c521ed9e1e02d2a802cf9c2be553d929900a2a5",
+      "bytes": 8002
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/004.txt",
+      "sha256": "e81cc544eb3c9714c226937391957bbba864250a972ba04e412e160542294908",
+      "bytes": 11538
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/005.txt",
+      "sha256": "da779d8da4ba391d35a8e2e65d3e05291b1cc399ec209594cc19224ee024f925",
+      "bytes": 11433
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/006.txt",
+      "sha256": "8342ed2cbc2f0004865eac866ae104dfd97560efb5b981fa9c07bef42e3aafcf",
+      "bytes": 7179
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/007.txt",
+      "sha256": "d853bb5254ba896c2248f50bd4d22a7f929489e0e3f765ef4270c3920ce1fc20",
+      "bytes": 15048
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/008.txt",
+      "sha256": "136eb4e262b336801aca5f6670d6d9f5b79d953c42f4a95769cf9191eef4a0e5",
+      "bytes": 8133
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/009.txt",
+      "sha256": "94bc2c6678799a977b0bf562e11c8eac50f8db53be63a11843833ca37affb32a",
+      "bytes": 11187
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/010.txt",
+      "sha256": "c5b7785f12146017c16f769382ab4f6fd2070164bc0fef39003b7cf8b902ecf9",
+      "bytes": 11013
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/011.txt",
+      "sha256": "a9ca6460f76ad391123667cedae8b9b1ebd89bede0a0bf99b78982d3f497df37",
+      "bytes": 9524
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/012.txt",
+      "sha256": "0e918b90d0974a6a81efd76982f7c5fd15420af68b01e1c53731af3e0b7634f1",
+      "bytes": 8069
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/013.txt",
+      "sha256": "254db365044d019b0a5705a071e6d98c0979bb4a13577b5751d4b7ac9f5be6b9",
+      "bytes": 6467
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/014.txt",
+      "sha256": "8addbaab1f2e7921f4c1fa2aea8bcaa2274cebad1dcd4f6e65c71e25befd589f",
+      "bytes": 11288
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/015.txt",
+      "sha256": "6a0541ebdf6738732aaf6677a80e03730609732f97d98c2cf0ec425f99723c43",
+      "bytes": 7569
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/016.txt",
+      "sha256": "5c6f3795ebfc263191c53b533f73adee3fd3aecc75446c1f681668745b4cd034",
+      "bytes": 6415
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/017.txt",
+      "sha256": "33dae2def4277b86a2e5cf8fe865489d629c0767665609cb7eeb0da8656649d7",
+      "bytes": 5576
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/018.txt",
+      "sha256": "a6f33818e5e5d63d28a7d1a163f4ddb0e2fc8cc7632f656d6a7b8ae7e61a8566",
+      "bytes": 8927
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/019.txt",
+      "sha256": "ae904576ed66573c732d4146a04799fd32c5bcddc275ce2cb7f69a3f5ef72e33",
+      "bytes": 6673
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/020.txt",
+      "sha256": "502e91cb7c8e78ef55b26cef5dff7f74262502af9f5480cde565518ce3ea8f87",
+      "bytes": 7372
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/021.txt",
+      "sha256": "fd778fee902354500f8cc4ffeb9c337a2fe27c1293a8b871a9e3653d0bf5a5a9",
+      "bytes": 9957
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/022.txt",
+      "sha256": "65b885c84e76c691895ade25247312ccdffd00f1b964fdaac2963f8fcab0471e",
+      "bytes": 11703
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/023.txt",
+      "sha256": "0064be3565822e34866e2cdacf3692895b087ccfee849d09e2ae7d040c131f69",
+      "bytes": 7937
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/024.txt",
+      "sha256": "ff338a5c832ca00ee4d4330678a267e6922747019cd4e009aac57bcca7e948c0",
+      "bytes": 7750
+    },
+    {
+      "path": "books/pg-209-the-turn-of-the-screw/chapters/025.txt",
+      "sha256": "7606bc983ebc568c8bdba1586df4700b88b0a456314227c61bf37df537dc018e",
+      "bytes": 10490
+    }
+  ]
+}

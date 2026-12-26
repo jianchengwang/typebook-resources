@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 2814,
+  "slug": "pg-2814-dubliners",
+  "title": "Dubliners",
+  "title_i18n": {
+    "en": "Dubliners",
+    "zh-CN": "都柏林人",
+    "ja": "ダブリンの市民"
+  },
+  "author": "James Joyce",
+  "authors_catalog": "Joyce, James",
+  "catalog_title": "Dubliners",
+  "original_language": "en",
+  "genre": "story-collection",
+  "description_i18n": {
+    "en": "From a boy’s trip to a bazaar to a winter dinner party, fifteen stories trace the streets and private hopes of Dublin.",
+    "zh-CN": "从男孩独自逛集市到冬日的家宴，十五篇故事写尽都柏林街巷里悄悄生长的心愿。",
+    "ja": "少年が出かけたバザーから冬の晩餐会まで、十五の短編がダブリンの街と人々の胸の内を描く。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/2814/pg2814-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2814/pg2814.rdf",
+  "text_sha256": "1b077fe1497d582f4bc215ef0585e87d43d53038a0a5e0697503679c17f1e744",
+  "page_sha256": "7df85177b93a5efa176863f8362696524f87a047ac4f3047b4036de2b9f16178",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1941,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 15,
+    "word_count": 67520,
+    "selected_text_sha256": "ac35e8b756c9bfe9e2e04a5561eba65d61bf689d1a2a07fdf32560b7cca4a39a",
+    "section_titles": [
+      "THE SISTERS",
+      "AN ENCOUNTER",
+      "ARABY",
+      "EVELINE",
+      "AFTER THE RACE",
+      "TWO GALLANTS",
+      "THE BOARDING HOUSE",
+      "A LITTLE CLOUD",
+      "COUNTERPARTS",
+      "CLAY",
+      "A PAINFUL CASE",
+      "IVY DAY IN THE COMMITTEE ROOM",
+      "A MOTHER",
+      "GRACE",
+      "THE DEAD"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Bereavement",
+      "Alcohol and domestic abuse"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 15,
+    "word_count": 67520,
+    "kept_blocks": 1677,
+    "omitted_blocks": 20,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 130,
+        "preview": "The Project Gutenberg eBook of Dubliners This eBook is for the use of anyone anywhere in the United "
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2904,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK DUBLINERS *** Updated editions will replace the previous one—"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "DUBLINERS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by James Joyce"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "The Sisters"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "An Encounter"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Araby"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Eveline"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "After the Race"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Two Gallants"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Boarding House"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "A Little Cloud"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Counterparts"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Clay"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "A Painful Case"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Ivy Day in the Committee Room"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "A Mother"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Grace"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "The Dead"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "ac35e8b756c9bfe9e2e04a5561eba65d61bf689d1a2a07fdf32560b7cca4a39a",
+    "html_sha256": "1b077fe1497d582f4bc215ef0585e87d43d53038a0a5e0697503679c17f1e744",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-2814-dubliners/chapters/001.txt",
+      "sha256": "710199808e223c64b7b91e3400fbc5ec007ea58d9a4bdc6528a96daad50c6db9",
+      "bytes": 16791
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/002.txt",
+      "sha256": "573707031353d302b6b4a57e45dae8b78e43825926c45cb0d5b3cdb18afafd6c",
+      "bytes": 17301
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/003.txt",
+      "sha256": "7520565ea0754f0c5e4379fbfc81b7b9653c1b684d8f16324651e2fba6ed0feb",
+      "bytes": 12417
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/004.txt",
+      "sha256": "52666e121cb5058312a713def6db6da1c04ace337ed067883abb9eae696f0cf0",
+      "bytes": 9722
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/005.txt",
+      "sha256": "da09bf65c5d7a4a1a789bce9c2dcc5905b92db144161cb02bc29c8d46b509707",
+      "bytes": 12679
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/006.txt",
+      "sha256": "85ce18903ecfe779d83f4e1ea8632645e422c56956a7d9cca9dd94191a7555c4",
+      "bytes": 21554
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/007.txt",
+      "sha256": "e69b4541f2dd56ce8aadfac00cc0ca8f023fda33c8dcd413f61c12199024f0e3",
+      "bytes": 15108
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/008.txt",
+      "sha256": "f0b182b34135ca0261fb74452cfbca9d62d2f7f8bafb58f60f3aa4554449025c",
+      "bytes": 27991
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/009.txt",
+      "sha256": "650991762b840d842d08d41c82d8c71083f70aefe1fba074523d2f051dac07e4",
+      "bytes": 22621
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/010.txt",
+      "sha256": "bc58c44ae0a3eb93053663703398f456d905e78a5a908684a811260e27aebcc3",
+      "bytes": 13740
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/011.txt",
+      "sha256": "a4c9c5885c9ecc3e2e464852cda6d43d2978311572a53507940811986c6ffe91",
+      "bytes": 20284
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/012.txt",
+      "sha256": "e342943581d463c721bcbebbbf4c4d84434b5e13984671a7feaf09705701131f",
+      "bytes": 29618
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/013.txt",
+      "sha256": "f3cb1c1afc7c9b03e7b3186d96b9f9e47e91da66bf3a522c4b6453fbe0e85f2a",
+      "bytes": 25521
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/014.txt",
+      "sha256": "9c53fc8d8af75811b9fc7aff0c1e6377bd80e2eede2756824eb647013551aeb6",
+      "bytes": 43643
+    },
+    {
+      "path": "books/pg-2814-dubliners/chapters/015.txt",
+      "sha256": "66c450c64a58e99ffefe6f4e76d3308106673ca3602a926def8ac837aaeec067",
+      "bytes": 87824
+    }
+  ]
+}

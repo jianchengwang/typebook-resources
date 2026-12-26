@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 4368,
+  "slug": "pg-4368-flappers-and-philosophers",
+  "title": "Flappers and Philosophers",
+  "title_i18n": {
+    "en": "Flappers and Philosophers",
+    "zh-CN": "新潮女郎与哲学家",
+    "ja": "フラッパーと哲学者"
+  },
+  "author": "F. Scott Fitzgerald",
+  "authors_catalog": "Fitzgerald, F. Scott (Francis Scott)",
+  "catalog_title": "Flappers and Philosophers",
+  "original_language": "en",
+  "genre": "story-collection",
+  "description_i18n": {
+    "en": "A yacht is boarded by pirates, a girl considers cutting her hair, and eight stories explore the risks of reinventing yourself.",
+    "zh-CN": "海盗登上游艇，女孩犹豫要不要剪短头发。八篇故事写下人们想换个活法时冒的险。",
+    "ja": "海賊に乗っ取られたヨット、髪を切ろうか迷う少女。生まれ変わろうとする人々の危うさを描く八編。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/4368/pg4368-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/4368/pg4368.rdf",
+  "text_sha256": "92a72753f45068410d0a3583238352030b482269e32a95e73ef120c76248345b",
+  "page_sha256": "95f5b59f208c49dd008717656f8ffd02f18058d2e5ee90b378891e7b0d50bfae",
+  "extraction": {
+    "heading_level": 2,
+    "heading_pattern": ".",
+    "start_id": "The_Offshore_Pirate",
+    "chapter_titles": {
+      "The_Offshore_Pirate": "The Offshore Pirate",
+      "The_Ice_Palace": "The Ice Palace",
+      "Head_and_Shoulders": "Head and Shoulders",
+      "The_Cut-Glass_Bowl": "The Cut-Glass Bowl",
+      "Bernice_Bobs_Her_Hair": "Bernice Bobs Her Hair",
+      "Benediction": "Benediction",
+      "Dalyrimple_Goes_Wrong": "Dalyrimple Goes Wrong",
+      "The_Four_Fists": "The Four Fists"
+    }
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1940,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 8,
+    "word_count": 60512,
+    "selected_text_sha256": "e318475ff44a3fa7fa0b0c44c679b5c7c0e956b3e6a2370508b40059a5b862e8",
+    "section_titles": [
+      "The Offshore Pirate",
+      "The Ice Palace",
+      "Head and Shoulders",
+      "The Cut-Glass Bowl",
+      "Bernice Bobs Her Hair",
+      "Benediction",
+      "Dalyrimple Goes Wrong",
+      "The Four Fists"
+    ],
+    "section_count_note": "All eight stories retain their internal subsections."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Period stereotypes",
+      "Violence and alcohol"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 8,
+    "word_count": 60512,
+    "kept_blocks": 2233,
+    "omitted_blocks": 14,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 135,
+        "preview": "The Project Gutenberg eBook of Flappers and Philosophers This eBook is for the use of anyone anywher"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2906,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK FLAPPERS AND PHILOSOPHERS *** Updated editions will replace t"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 7,
+        "preview": "FLAPPERS AND PHILOSOPHERS by F. SCOTT FITZGERALD"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "To Zelda"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "Contents",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Offshore Pirate"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Ice Palace"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "Head and Shoulders"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Cut-Glass Bowl"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "Bernice Bobs Her Hair"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 1,
+        "preview": "Benediction"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "Dalyrimple Goes Wrong"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Four Fists"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "FLAPPERS AND PHILOSOPHERS"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": ".",
+    "reconstruction_verified": true,
+    "selected_text_sha256": "e318475ff44a3fa7fa0b0c44c679b5c7c0e956b3e6a2370508b40059a5b862e8",
+    "html_sha256": "92a72753f45068410d0a3583238352030b482269e32a95e73ef120c76248345b",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-4368-flappers-and-philosophers/chapters/001.txt",
+      "sha256": "247a1f3d64d35218620eed3224a27a3ec6a681cf6662e95b14ab81c10fc7afc2",
+      "bytes": 60113
+    },
+    {
+      "path": "books/pg-4368-flappers-and-philosophers/chapters/002.txt",
+      "sha256": "8dd4e4a08d88f279b54a995c870984fe8324590103b18b61b422208c8c7b3d2d",
+      "bytes": 48447
+    },
+    {
+      "path": "books/pg-4368-flappers-and-philosophers/chapters/003.txt",
+      "sha256": "ccb40304d6c3274b50e74536ec98e3582dc08eb8c60deb98eaf910b6d96b1f92",
+      "bytes": 46420
+    },
+    {
+      "path": "books/pg-4368-flappers-and-philosophers/chapters/004.txt",
+      "sha256": "af8ccd8fcd7aa5cc57c109bd2b6b576974a853be9a3ab4e06d4592f4cf72d816",
+      "bytes": 42017
+    },
+    {
+      "path": "books/pg-4368-flappers-and-philosophers/chapters/005.txt",
+      "sha256": "fb11be6031df9aacabf5a38e5905c045f1c90023fca4c80a2c3054111081be91",
+      "bytes": 51201
+    },
+    {
+      "path": "books/pg-4368-flappers-and-philosophers/chapters/006.txt",
+      "sha256": "1ceece001767bcf92fbc2850a5633e0b51be9db8f5ea0183c6556d3020635209",
+      "bytes": 31667
+    },
+    {
+      "path": "books/pg-4368-flappers-and-philosophers/chapters/007.txt",
+      "sha256": "b60bce9a8388ea80908a627a84053731d96e43af09025a2582f05bfd6053917c",
+      "bytes": 34123
+    },
+    {
+      "path": "books/pg-4368-flappers-and-philosophers/chapters/008.txt",
+      "sha256": "7813f2dff7a045ba6bf38638db13073badc0b50c066b7aa2138176d74b09df3f",
+      "bytes": 33486
+    }
+  ]
+}

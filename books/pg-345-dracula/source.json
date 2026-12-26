@@ -1,0 +1,534 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 345,
+  "slug": "pg-345-dracula",
+  "title": "Dracula",
+  "title_i18n": {
+    "en": "Dracula",
+    "zh-CN": "德古拉",
+    "ja": "吸血鬼ドラキュラ"
+  },
+  "author": "Bram Stoker",
+  "authors_catalog": "Stoker, Bram",
+  "catalog_title": "Dracula",
+  "original_language": "en",
+  "genre": "gothic",
+  "description_i18n": {
+    "en": "A visitor to a remote castle discovers that the doors are locked from the outside. Letters and journals piece together what follows.",
+    "zh-CN": "荒僻古堡里的客人发现，门全都从外面锁上了。后来的事，藏在一封封信和日记里。",
+    "ja": "古城を訪れた青年は、扉が外から施錠されていることに気づく。続く出来事が手紙や日記から浮かび上がる。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/345/pg345-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/345/pg345.rdf",
+  "text_sha256": "8ccdda95ff0200a3229452c06e56f25526ceef9c782e67be2fef1e6781bda8e1",
+  "page_sha256": "a6285ab157cd126bc4a02f61ad01fb414163f6c822f8fdda5b8b5aaeeb2c2878",
+  "extraction": {
+    "extra_heading_texts": [
+      "NOTE"
+    ],
+    "end_text": "There’s More to Follow!",
+    "prefatory_sections": [
+      {
+        "title": "Opening note",
+        "text": "How these papers have been placed in sequence will be made manifest in the reading of them. All needless matters have been eliminated, so that a history almost at variance with the possibilities of later-day belief may stand forth as simple fact. There is throughout no statement of past things wherein memory may err, for all the records chosen are exactly contemporary, given from the standpoints and within the range of knowledge of those who made them."
+      }
+    ]
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1912,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 29,
+    "word_count": 160354,
+    "selected_text_sha256": "11cbd4f3f944a955c984a90e4e46deeacf055eb8d1bbdfe45d5588dfc98decd4",
+    "section_titles": [
+      "Opening note",
+      "CHAPTER I JONATHAN HARKER’S JOURNAL",
+      "CHAPTER II JONATHAN HARKER’S JOURNAL—continued",
+      "CHAPTER III JONATHAN HARKER’S JOURNAL—continued",
+      "CHAPTER IV JONATHAN HARKER’S JOURNAL—continued",
+      "CHAPTER V",
+      "CHAPTER VI MINA MURRAY’S JOURNAL",
+      "CHAPTER VII CUTTING FROM “THE DAILYGRAPH,” 8 AUGUST",
+      "CHAPTER VIII MINA MURRAY’S JOURNAL",
+      "CHAPTER IX",
+      "CHAPTER X",
+      "CHAPTER XI",
+      "CHAPTER XII DR. SEWARD’S DIARY",
+      "CHAPTER XIII DR. SEWARD’S DIARY—continued.",
+      "CHAPTER XIV MINA HARKER’S JOURNAL",
+      "CHAPTER XV DR. SEWARD’S DIARY—continued.",
+      "CHAPTER XVI DR. SEWARD’S DIARY—continued",
+      "CHAPTER XVII DR. SEWARD’S DIARY—continued",
+      "CHAPTER XVIII DR. SEWARD’S DIARY",
+      "CHAPTER XIX JONATHAN HARKER’S JOURNAL",
+      "CHAPTER XX JONATHAN HARKER’S JOURNAL",
+      "CHAPTER XXI DR. SEWARD’S DIARY",
+      "CHAPTER XXII JONATHAN HARKER’S JOURNAL",
+      "CHAPTER XXIII DR. SEWARD’S DIARY",
+      "CHAPTER XXIV DR. SEWARD’S PHONOGRAPH DIARY, SPOKEN BY VAN HELSING",
+      "CHAPTER XXV DR. SEWARD’S DIARY",
+      "CHAPTER XXVI DR. SEWARD’S DIARY",
+      "CHAPTER XXVII MINA HARKER’S JOURNAL",
+      "NOTE"
+    ],
+    "section_count_note": "The unsigned opening paragraph precedes 27 chapters and Jonathan Harker’s final note. The publisher advertisements follow the end bound."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Blood and violence",
+      "Period stereotypes"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 29,
+    "word_count": 160354,
+    "kept_blocks": 1968,
+    "omitted_blocks": 46,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 131,
+        "preview": "The Project Gutenberg eBook of Dracula This eBook is for the use of anyone anywhere in the United St"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2904,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK DRACULA *** Updated editions will replace the previous one—th"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 4,
+        "preview": "There’s More to Follow!"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 68,
+        "preview": "More stories of the sort you like; more, probably, by the author of this one; more than 500 titles a"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 16,
+        "preview": "It is a selected list; every book in it has achieved a certain measure of success."
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 30,
+        "preview": "The Grosset & Dunlap list is not only the greatest Index of Good Fiction available, it represents in"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 8,
+        "preview": "Look on the Other Side of the Wrapper!"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 14,
+        "preview": "In case the wrapper is lost write to the publishers for a complete catalog"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 6,
+        "preview": "DETECTIVE STORIES BY J. S. FLETCHER"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 13,
+        "preview": "May be had wherever books are sold. Ask for Grosset & Dunlap’s list"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 51,
+        "preview": "THE SECRET OF THE BARBICAN THE ANNEXATION SOCIETY THE WOLVES AND THE LAMB GREEN INK THE KING versus "
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 12,
+        "preview": "Ask for Complete free list of G. & D. Popular Copyrighted Fiction"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 6,
+        "preview": "GROSSET & DUNLAP, Publishers, NEW YORK"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "D R A C U L A"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "img_images_colophon.png",
+        "words": 9,
+        "preview": "by Bram Stoker NEW YORK GROSSET & DUNLAP Publishers"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 32,
+        "preview": "Copyright, 1897, in the United States of America, according to Act of Congress, by Bram Stoker [All "
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "TO MY DEAR FRIEND HOMMY-BEG"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER I. Jonathan Harker’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER II. Jonathan Harker’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER III. Jonathan Harker’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER IV. Jonathan Harker’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER V. Letters—Lucy and Mina"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER VI. Mina Murray’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "CHAPTER VII. Cutting from “The Dailygraph,” 8 August"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER VIII. Mina Murray’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER IX. Mina Murray’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER X. Mina Murray’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XI. Lucy Westenra’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XII. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XIII. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XIV. Mina Harker’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XV. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XVI. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XVII. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XVIII. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XIX. Jonathan Harker’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XX. Jonathan Harker’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XXI. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XXII. Jonathan Harker’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XXIII. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 10,
+        "preview": "CHAPTER XXIV. Dr. Seward’s Phonograph Diary, spoken by Van Helsing"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XXV. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XXVI. Dr. Seward’s Diary"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XXVII. Mina Harker’s Journal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "D R A C U L A"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "11cbd4f3f944a955c984a90e4e46deeacf055eb8d1bbdfe45d5588dfc98decd4",
+    "html_sha256": "8ccdda95ff0200a3229452c06e56f25526ceef9c782e67be2fef1e6781bda8e1",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-345-dracula/chapters/001.txt",
+      "sha256": "0ca897caa821d4c06d3ac3bf08d8132634e69eea8c16af768e809b5cd97d0f73",
+      "bytes": 457
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/002.txt",
+      "sha256": "1b37407074daed12f0aa36ec43b8b4984989a4ed9a39fb83f09ed81d0cd8065d",
+      "bytes": 30893
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/003.txt",
+      "sha256": "3c8b42b709c529a38597caee467b46e9f499f7957cda23e1497fb58ed35b0182",
+      "bytes": 28839
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/004.txt",
+      "sha256": "0954be1748258d51156a8714e138374f2210553d0eebcdf2d0a84ba4868b41b4",
+      "bytes": 30022
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/005.txt",
+      "sha256": "8dd46c2dd013977719ac1a733e5af760901c8a1035180a5aa09059f5f2063f7a",
+      "bytes": 30427
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/006.txt",
+      "sha256": "6d9215572dea8298b955d9937dd4dafcd4e10dfacb9f33a25da2be1fb536ef99",
+      "bytes": 18335
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/007.txt",
+      "sha256": "0295cff3f8678739bdd7730e3c20bb0147a772a553664b9b833b6d0f6f1908fb",
+      "bytes": 29797
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/008.txt",
+      "sha256": "7d42d30d67277a99fb402382ddb28a3e438a5eaccd575091eeb664f512292cbf",
+      "bytes": 30108
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/009.txt",
+      "sha256": "515405e45429284c3edf6afc4526f5a029769618ea1c29cff53b87a9f99dcbd1",
+      "bytes": 32943
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/010.txt",
+      "sha256": "69a64f35e1c1d924af36f2cfe4eb6a28bcef998b29fe2adfd3dcc3bce6078976",
+      "bytes": 30537
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/011.txt",
+      "sha256": "aca907dc8730ea6819e84b4995afb16f65aa14162690573135e62fa56854cab3",
+      "bytes": 31400
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/012.txt",
+      "sha256": "aad138a9b7860fb764a1dae779db5a29cf31fb9f85a1bb7cfdeeb1ca53c3db0c",
+      "bytes": 27718
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/013.txt",
+      "sha256": "149a8cdb3d00a2716bc4eb9be24f7f242f615dea32ddf817e82cf2772dcdf672",
+      "bytes": 38518
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/014.txt",
+      "sha256": "dca6d22b133e438e4ed028d1569840b1168342468f4c7980cfb5bf3bc5b2eb6c",
+      "bytes": 34803
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/015.txt",
+      "sha256": "f1c1d57a3ea99417cf61c91b6c0eda4d3eaa8e6613a619977063d90ad4ef77c9",
+      "bytes": 33299
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/016.txt",
+      "sha256": "1eeb80e567b5d6ba95521df0b000be730ce902b7fddee55a5f8d5e06aeb6b09a",
+      "bytes": 30401
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/017.txt",
+      "sha256": "6365a1de5070ade6ebbf5cf26d28141a5fa98de867bf6b0f0bb06e408cdb28cb",
+      "bytes": 24221
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/018.txt",
+      "sha256": "da08a98c9022a94e10a6cde5f0dfab5582916907d50268299b843060a50369d8",
+      "bytes": 29616
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/019.txt",
+      "sha256": "8ab23520deb17e03fd27960cb096c03d9fdd78f6ea7be806445dba7a4848b077",
+      "bytes": 36522
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/020.txt",
+      "sha256": "0cf593e1cba02d570bd31b7b315b1003c2846e07e19ccaf0c0535791ad0426a7",
+      "bytes": 29752
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/021.txt",
+      "sha256": "72c7cdad8f8d1fc40f393790a160968d9829ac9c1434ccfebce8c7de52e61312",
+      "bytes": 32070
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/022.txt",
+      "sha256": "e9119b859b8127b4cd1577b6e21b3318f440877970221eae7b7a012387738dbb",
+      "bytes": 32764
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/023.txt",
+      "sha256": "38a91097c3ca94a94485373130d43ebbe2ae81b9c6cced1186e62c2ed6a8628c",
+      "bytes": 28528
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/024.txt",
+      "sha256": "33edb3d77cfaab6ef19639face5dca9b0773b1267307b5d1c3785c050071e501",
+      "bytes": 30018
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/025.txt",
+      "sha256": "c9207be9bc278c3dbf436e404c1887236ba981639dc8ec0972fcb59d20ef8dbc",
+      "bytes": 32511
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/026.txt",
+      "sha256": "3a8ca9ec3bea11182143ea20b0d56ca88ab023b4fe542c54b6f3e07bb6a50344",
+      "bytes": 33143
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/027.txt",
+      "sha256": "52c218ae6527fea0f26d0ac4a5ef84f89ab118ef6497abceec52d952a03e1463",
+      "bytes": 37539
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/028.txt",
+      "sha256": "32577e281b4d47f24b2b7e275f02dca76d09b32f53476df0460e5408518b321e",
+      "bytes": 39166
+    },
+    {
+      "path": "books/pg-345-dracula/chapters/029.txt",
+      "sha256": "6135a90ca9a9857becdfbda0c5c4a708ef371635d7cbbdb55952cd31c5cbd2da",
+      "bytes": 1828
+    }
+  ]
+}

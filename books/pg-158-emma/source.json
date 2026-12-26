@@ -1,0 +1,840 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 158,
+  "slug": "pg-158-emma",
+  "title": "Emma",
+  "title_i18n": {
+    "en": "Emma",
+    "zh-CN": "爱玛",
+    "ja": "エマ"
+  },
+  "author": "Jane Austen",
+  "authors_catalog": "Austen, Jane",
+  "catalog_title": "Emma",
+  "original_language": "en",
+  "genre": "romance",
+  "description_i18n": {
+    "en": "Emma Woodhouse is sure she knows who should marry whom. One friendship puts her matchmaking skills to the test.",
+    "zh-CN": "爱玛确信自己最懂得谁和谁般配。结识一位新朋友后，她就有了撮合姻缘的机会。",
+    "ja": "誰と誰が結ばれれば幸せか、自分には分かると信じるエマ。新しい友人ができ、その腕を試す機会が訪れる。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/158/pg158-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/158/pg158.rdf",
+  "text_sha256": "523735a2dd01b99bc56320340e0fea974af893bac022aeec04b5579bf592cc06",
+  "page_sha256": "67851f7ad372f3ecb76cc61f81e25c4b994a835ab0440ae14392e1063f1e5139",
+  "extraction": {
+    "heading_level": 2,
+    "heading_pattern": "^(VOLUME|CHAPTER) ",
+    "chapter_titles": {
+      "chap01": "Volume 1 · Chapter 1",
+      "chap02": "Volume 1 · Chapter 2",
+      "chap03": "Volume 1 · Chapter 3",
+      "chap04": "Volume 1 · Chapter 4",
+      "chap05": "Volume 1 · Chapter 5",
+      "chap06": "Volume 1 · Chapter 6",
+      "chap07": "Volume 1 · Chapter 7",
+      "chap08": "Volume 1 · Chapter 8",
+      "chap09": "Volume 1 · Chapter 9",
+      "chap10": "Volume 1 · Chapter 10",
+      "chap11": "Volume 1 · Chapter 11",
+      "chap12": "Volume 1 · Chapter 12",
+      "chap13": "Volume 1 · Chapter 13",
+      "chap14": "Volume 1 · Chapter 14",
+      "chap15": "Volume 1 · Chapter 15",
+      "chap16": "Volume 1 · Chapter 16",
+      "chap17": "Volume 1 · Chapter 17",
+      "chap18": "Volume 1 · Chapter 18",
+      "chap19": "Volume 2 · Chapter 1",
+      "chap20": "Volume 2 · Chapter 2",
+      "chap21": "Volume 2 · Chapter 3",
+      "chap22": "Volume 2 · Chapter 4",
+      "chap23": "Volume 2 · Chapter 5",
+      "chap24": "Volume 2 · Chapter 6",
+      "chap25": "Volume 2 · Chapter 7",
+      "chap26": "Volume 2 · Chapter 8",
+      "chap27": "Volume 2 · Chapter 9",
+      "chap28": "Volume 2 · Chapter 10",
+      "chap29": "Volume 2 · Chapter 11",
+      "chap30": "Volume 2 · Chapter 12",
+      "chap31": "Volume 2 · Chapter 13",
+      "chap32": "Volume 2 · Chapter 14",
+      "chap33": "Volume 2 · Chapter 15",
+      "chap34": "Volume 2 · Chapter 16",
+      "chap35": "Volume 2 · Chapter 17",
+      "chap36": "Volume 2 · Chapter 18",
+      "chap37": "Volume 3 · Chapter 1",
+      "chap38": "Volume 3 · Chapter 2",
+      "chap39": "Volume 3 · Chapter 3",
+      "chap40": "Volume 3 · Chapter 4",
+      "chap41": "Volume 3 · Chapter 5",
+      "chap42": "Volume 3 · Chapter 6",
+      "chap43": "Volume 3 · Chapter 7",
+      "chap44": "Volume 3 · Chapter 8",
+      "chap45": "Volume 3 · Chapter 9",
+      "chap46": "Volume 3 · Chapter 10",
+      "chap47": "Volume 3 · Chapter 11",
+      "chap48": "Volume 3 · Chapter 12",
+      "chap49": "Volume 3 · Chapter 13",
+      "chap50": "Volume 3 · Chapter 14",
+      "chap51": "Volume 3 · Chapter 15",
+      "chap52": "Volume 3 · Chapter 16",
+      "chap53": "Volume 3 · Chapter 17",
+      "chap54": "Volume 3 · Chapter 18",
+      "chap55": "Volume 3 · Chapter 19"
+    }
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1817,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 55,
+    "word_count": 157437,
+    "selected_text_sha256": "b4fe416f49e52b2e9bdee45c3440425574119b4423c955e5adb154de0a625fe2",
+    "section_titles": [
+      "Volume 1 · Chapter 1",
+      "Volume 1 · Chapter 2",
+      "Volume 1 · Chapter 3",
+      "Volume 1 · Chapter 4",
+      "Volume 1 · Chapter 5",
+      "Volume 1 · Chapter 6",
+      "Volume 1 · Chapter 7",
+      "Volume 1 · Chapter 8",
+      "Volume 1 · Chapter 9",
+      "Volume 1 · Chapter 10",
+      "Volume 1 · Chapter 11",
+      "Volume 1 · Chapter 12",
+      "Volume 1 · Chapter 13",
+      "Volume 1 · Chapter 14",
+      "Volume 1 · Chapter 15",
+      "Volume 1 · Chapter 16",
+      "Volume 1 · Chapter 17",
+      "Volume 1 · Chapter 18",
+      "Volume 2 · Chapter 1",
+      "Volume 2 · Chapter 2",
+      "Volume 2 · Chapter 3",
+      "Volume 2 · Chapter 4",
+      "Volume 2 · Chapter 5",
+      "Volume 2 · Chapter 6",
+      "Volume 2 · Chapter 7",
+      "Volume 2 · Chapter 8",
+      "Volume 2 · Chapter 9",
+      "Volume 2 · Chapter 10",
+      "Volume 2 · Chapter 11",
+      "Volume 2 · Chapter 12",
+      "Volume 2 · Chapter 13",
+      "Volume 2 · Chapter 14",
+      "Volume 2 · Chapter 15",
+      "Volume 2 · Chapter 16",
+      "Volume 2 · Chapter 17",
+      "Volume 2 · Chapter 18",
+      "Volume 3 · Chapter 1",
+      "Volume 3 · Chapter 2",
+      "Volume 3 · Chapter 3",
+      "Volume 3 · Chapter 4",
+      "Volume 3 · Chapter 5",
+      "Volume 3 · Chapter 6",
+      "Volume 3 · Chapter 7",
+      "Volume 3 · Chapter 8",
+      "Volume 3 · Chapter 9",
+      "Volume 3 · Chapter 10",
+      "Volume 3 · Chapter 11",
+      "Volume 3 · Chapter 12",
+      "Volume 3 · Chapter 13",
+      "Volume 3 · Chapter 14",
+      "Volume 3 · Chapter 15",
+      "Volume 3 · Chapter 16",
+      "Volume 3 · Chapter 17",
+      "Volume 3 · Chapter 18",
+      "Volume 3 · Chapter 19"
+    ],
+    "section_count_note": "Three volumes of 18, 18 and 19 chapters. Navigation labels disambiguate repeated chapter numbers."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Class prejudice"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 55,
+    "word_count": 157437,
+    "kept_blocks": 2373,
+    "omitted_blocks": 63,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 129,
+        "preview": "The Project Gutenberg eBook of Emma This eBook is for the use of anyone anywhere in the United State"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2904,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK EMMA *** Updated editions will replace the previous one—the o"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Emma"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Jane Austen"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "VOLUME I."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER I."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER II."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER III."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER V."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER X."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "VOLUME II."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER I."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER II."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER III."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER V."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER X."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "VOLUME III."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER I."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER II."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER III."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER V."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER X."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIX."
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": "^(VOLUME|CHAPTER) ",
+    "reconstruction_verified": true,
+    "selected_text_sha256": "b4fe416f49e52b2e9bdee45c3440425574119b4423c955e5adb154de0a625fe2",
+    "html_sha256": "523735a2dd01b99bc56320340e0fea974af893bac022aeec04b5579bf592cc06",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-158-emma/chapters/001.txt",
+      "sha256": "f3f0d7a9e92f8263da31f495d02176143f56e1bb1c817e9c4f30a8ac2b0db121",
+      "bytes": 18148
+    },
+    {
+      "path": "books/pg-158-emma/chapters/002.txt",
+      "sha256": "cc80e34253bd3e531033fde99cd52af6c02144622f4ee7243a4d31a41ba681ce",
+      "bytes": 9957
+    },
+    {
+      "path": "books/pg-158-emma/chapters/003.txt",
+      "sha256": "e62ec99325dd810be7d0569c1b501d79e61cd27c6948cc2dee6d1cc2c0654c59",
+      "bytes": 10681
+    },
+    {
+      "path": "books/pg-158-emma/chapters/004.txt",
+      "sha256": "9b5a61d18d49c03a1c2b6a20b9efa2eec8f2039dd7729c8ac79955448db134c5",
+      "bytes": 19319
+    },
+    {
+      "path": "books/pg-158-emma/chapters/005.txt",
+      "sha256": "e94326fc8bfad64244374bdba0efbbff63143d7d19f610a58381d35dcbbf5db6",
+      "bytes": 10924
+    },
+    {
+      "path": "books/pg-158-emma/chapters/006.txt",
+      "sha256": "24c60f9934aba64fdf28b7faa6884ac5826b4fbc491139f9240efafa60b8d3cb",
+      "bytes": 15341
+    },
+    {
+      "path": "books/pg-158-emma/chapters/007.txt",
+      "sha256": "15e84830915b59911dcce4fc139e096786a0b4ab4fb087bee18c2c37452a7fe8",
+      "bytes": 13390
+    },
+    {
+      "path": "books/pg-158-emma/chapters/008.txt",
+      "sha256": "c49bad414e7391d4d44253358fb17370d44e9673a22c09b8632110178b4ade1a",
+      "bytes": 23665
+    },
+    {
+      "path": "books/pg-158-emma/chapters/009.txt",
+      "sha256": "f2e5ec39ee3be7fa9a7d1f077fe970d834f77e5f115f18a36acdb7116a5b5e94",
+      "bytes": 26177
+    },
+    {
+      "path": "books/pg-158-emma/chapters/010.txt",
+      "sha256": "63e76ebabcf05b1ab1d4912865ea5ff1ec078311b5bc4aaa9285d29e226a7e00",
+      "bytes": 14541
+    },
+    {
+      "path": "books/pg-158-emma/chapters/011.txt",
+      "sha256": "ec88c36949648d437ee5e34001daf7d4f44bc2c0f86e8f5434a559fd3769d446",
+      "bytes": 12198
+    },
+    {
+      "path": "books/pg-158-emma/chapters/012.txt",
+      "sha256": "1c13ce556e79cd47013fc908498ed54923bde817dc74057bcc9bdce6080be539",
+      "bytes": 17974
+    },
+    {
+      "path": "books/pg-158-emma/chapters/013.txt",
+      "sha256": "ad487a1c4bfd0224a412a7672518e7dd2ae3114f838fcfba7d8bb68adfc6a4ff",
+      "bytes": 16842
+    },
+    {
+      "path": "books/pg-158-emma/chapters/014.txt",
+      "sha256": "6ac9e7b897a1301ce732bc3aa4cb84e9d73ff7e3cd651c8155fa3421c43befc9",
+      "bytes": 13427
+    },
+    {
+      "path": "books/pg-158-emma/chapters/015.txt",
+      "sha256": "7d80a19692a3fe121b3868a4eec1bbf4ae4ecbdbb5768b7cf342944564533916",
+      "bytes": 18710
+    },
+    {
+      "path": "books/pg-158-emma/chapters/016.txt",
+      "sha256": "fdeaebe950dd0532c42eb4518d86db393f3f95c1204e38ac23dea494f99c7d91",
+      "bytes": 10737
+    },
+    {
+      "path": "books/pg-158-emma/chapters/017.txt",
+      "sha256": "ebc17c2216609da524812cc5d5289104c3629c1d43f409037950e47e28d5cf21",
+      "bytes": 6770
+    },
+    {
+      "path": "books/pg-158-emma/chapters/018.txt",
+      "sha256": "2ef9f5103259fd71795342b6dfcdd1720026c035d3ff7387e78a5ad075e8f562",
+      "bytes": 14011
+    },
+    {
+      "path": "books/pg-158-emma/chapters/019.txt",
+      "sha256": "94431f7da7d8d34969a0736785a9e0e68e29d30f4150d7e081e5e01f1d7eb9d7",
+      "bytes": 16358
+    },
+    {
+      "path": "books/pg-158-emma/chapters/020.txt",
+      "sha256": "eb1ed17a8185f6af42c70e955a912c149d3ab4e18324b10cdccf363dc64f0fd4",
+      "bytes": 13909
+    },
+    {
+      "path": "books/pg-158-emma/chapters/021.txt",
+      "sha256": "43602cd3e17e12cc03f7ae6fe93695cf351d1b85e4f6698f3a0174ae998c22d2",
+      "bytes": 21558
+    },
+    {
+      "path": "books/pg-158-emma/chapters/022.txt",
+      "sha256": "a4ec70d8f6bff33a34bbd3b818bd026ebcdb19eab6a3ed4a5446b6cf9a64ca1a",
+      "bytes": 9426
+    },
+    {
+      "path": "books/pg-158-emma/chapters/023.txt",
+      "sha256": "80c10c68f38c3da84a82698abaebd564f4b44de51872c108e163884b8319fc19",
+      "bytes": 18595
+    },
+    {
+      "path": "books/pg-158-emma/chapters/024.txt",
+      "sha256": "c20a5ff3423beed7f23d5e52ca23792568fa6f6f5b2272c8fe08fb2c698166ce",
+      "bytes": 16964
+    },
+    {
+      "path": "books/pg-158-emma/chapters/025.txt",
+      "sha256": "e7a5316d7a41f3d64b1d114a87c3bda746c45bd84d9e948c191d2bdefea63cd8",
+      "bytes": 12901
+    },
+    {
+      "path": "books/pg-158-emma/chapters/026.txt",
+      "sha256": "12c384a4d40e7306ca8b4f559468ca50f29a078b7e0e3bf3e949a25bcea359fd",
+      "bytes": 36246
+    },
+    {
+      "path": "books/pg-158-emma/chapters/027.txt",
+      "sha256": "959ee254bcb83c300cee5fccff0f87e2204cbf33f84f01f584d2e182ba5db73d",
+      "bytes": 17410
+    },
+    {
+      "path": "books/pg-158-emma/chapters/028.txt",
+      "sha256": "12bdd1afffc2ce0a03856d219b9f8524cf99a6f048eed241eefca00690cebc9b",
+      "bytes": 11279
+    },
+    {
+      "path": "books/pg-158-emma/chapters/029.txt",
+      "sha256": "90683bae60d21208cabb7215d2979dc96e817c17b5c0b094ced622094df8c5e8",
+      "bytes": 18207
+    },
+    {
+      "path": "books/pg-158-emma/chapters/030.txt",
+      "sha256": "f69fa0d38b42f4024ccf1fd2f7ffa12f465976fcafd80e1d6b484de507a7ab67",
+      "bytes": 12076
+    },
+    {
+      "path": "books/pg-158-emma/chapters/031.txt",
+      "sha256": "fe1e77943c7c3443b4b4f013684f64f103053f58ee5b105051db629b20598cc6",
+      "bytes": 11136
+    },
+    {
+      "path": "books/pg-158-emma/chapters/032.txt",
+      "sha256": "f47a182afda2f23a7285465012ebadfd1532e610b3686677d6f64f8e90d2ba48",
+      "bytes": 21213
+    },
+    {
+      "path": "books/pg-158-emma/chapters/033.txt",
+      "sha256": "bfad9ad57524f49321b1231635d74753441d45f8ed189a2d59e77bccfcfca614",
+      "bytes": 16999
+    },
+    {
+      "path": "books/pg-158-emma/chapters/034.txt",
+      "sha256": "3fb8f9bb14737218481d748cf60a933a81a55394dfe59d3720aaa8eec37270af",
+      "bytes": 17404
+    },
+    {
+      "path": "books/pg-158-emma/chapters/035.txt",
+      "sha256": "3d14ce941093f7526870d6a3a798b07e3690395fa039e1baa18084a0bcd4da49",
+      "bytes": 12130
+    },
+    {
+      "path": "books/pg-158-emma/chapters/036.txt",
+      "sha256": "5976e8976475f9db67c8470e5e0359886b3f69e23adb2fe80b8fbd7355caeff4",
+      "bytes": 15569
+    },
+    {
+      "path": "books/pg-158-emma/chapters/037.txt",
+      "sha256": "ef700956aa7521a0759c3468ff83f17330af8fbcfc342912b66c49d8fb5f57c4",
+      "bytes": 7060
+    },
+    {
+      "path": "books/pg-158-emma/chapters/038.txt",
+      "sha256": "9b8b6f3e9bace557375aed735208318692090166e3d6d7aa00735d0ed70ca61d",
+      "bytes": 25061
+    },
+    {
+      "path": "books/pg-158-emma/chapters/039.txt",
+      "sha256": "dbb8718b5e059f209c99f898e1d4c0bfb1d9a3dc148de6ec702b560b02b38232",
+      "bytes": 9724
+    },
+    {
+      "path": "books/pg-158-emma/chapters/040.txt",
+      "sha256": "460b417d8d8a23b9283fc37f41b6421f06d32ebc231210b55b0fd07478c6c9ef",
+      "bytes": 11528
+    },
+    {
+      "path": "books/pg-158-emma/chapters/041.txt",
+      "sha256": "017698c7c7b12b7db9b1dc69b1e72250de44b588b7eca8d1214322718a8591b9",
+      "bytes": 16818
+    },
+    {
+      "path": "books/pg-158-emma/chapters/042.txt",
+      "sha256": "d8ac0f4d7a53777e3ce66d29dee5f2501414d5ef5f739618d036f3aa84aea8b7",
+      "bytes": 28906
+    },
+    {
+      "path": "books/pg-158-emma/chapters/043.txt",
+      "sha256": "82ac601fca079c585a68502355604003f95d93ab0abe070414cfcd2336f8301f",
+      "bytes": 18748
+    },
+    {
+      "path": "books/pg-158-emma/chapters/044.txt",
+      "sha256": "9c203978aca6b935c4a3a9dc57284d131621bb7b33bb67c0f33a4ebff210889e",
+      "bytes": 15357
+    },
+    {
+      "path": "books/pg-158-emma/chapters/045.txt",
+      "sha256": "6db791fcbdeea42f2d67172aee868c27198a461fd74aa880fecff5a7e45d942e",
+      "bytes": 14127
+    },
+    {
+      "path": "books/pg-158-emma/chapters/046.txt",
+      "sha256": "c3fc8d7c5817727487275c3168d7266a7f92baab1530ceb84217b2851413d739",
+      "bytes": 17763
+    },
+    {
+      "path": "books/pg-158-emma/chapters/047.txt",
+      "sha256": "94b10270c8f3ccbfd4a2c517e1b8e8ffe1eeb63915f7fbd55b7e7ac18487f3e5",
+      "bytes": 24544
+    },
+    {
+      "path": "books/pg-158-emma/chapters/048.txt",
+      "sha256": "6b714d1c534428702ff449ea1b4fbc50a80b94ef56d9c2e8233d868e62079144",
+      "bytes": 17058
+    },
+    {
+      "path": "books/pg-158-emma/chapters/049.txt",
+      "sha256": "f80e31cfa2dfb851274a7579b3848dbe24195e4fa3e5b55eb18a7c221ac71f2f",
+      "bytes": 19203
+    },
+    {
+      "path": "books/pg-158-emma/chapters/050.txt",
+      "sha256": "a79734f6bd523ae7a8732754fc5d77e485edc598288b436d50d58714f4aaf7a2",
+      "bytes": 20267
+    },
+    {
+      "path": "books/pg-158-emma/chapters/051.txt",
+      "sha256": "bffcfb5bf0a75c6de62a05922104357f3a3e682f10c3d8a761d547d250a59084",
+      "bytes": 13395
+    },
+    {
+      "path": "books/pg-158-emma/chapters/052.txt",
+      "sha256": "61c21b9c1b887fe989f61af264ac31d6ce5d3b1b8794945253d9699594a68d40",
+      "bytes": 18610
+    },
+    {
+      "path": "books/pg-158-emma/chapters/053.txt",
+      "sha256": "e85366aeb39de9e5c9af0313abef385f7b0c1ae84d54e1064a31ada668fd9eda",
+      "bytes": 17419
+    },
+    {
+      "path": "books/pg-158-emma/chapters/054.txt",
+      "sha256": "208effce5ece7718e4277de375796ca7ae01c081e84fbcdcf042c651941fa2a6",
+      "bytes": 20698
+    },
+    {
+      "path": "books/pg-158-emma/chapters/055.txt",
+      "sha256": "7b5f3148992fb8f34c048d75b7548a977028338655a96a0d926db66ad5428106",
+      "bytes": 7086
+    }
+  ]
+}

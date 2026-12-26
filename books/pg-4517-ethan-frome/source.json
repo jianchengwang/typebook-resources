@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 4517,
+  "slug": "pg-4517-ethan-frome",
+  "title": "Ethan Frome",
+  "title_i18n": {
+    "en": "Ethan Frome",
+    "zh-CN": "伊坦·弗洛美",
+    "ja": "イーサン・フロム"
+  },
+  "author": "Edith Wharton",
+  "authors_catalog": "Wharton, Edith",
+  "catalog_title": "Ethan Frome",
+  "original_language": "en",
+  "genre": "society",
+  "description_i18n": {
+    "en": "Stranded by a snowstorm, a visitor to Starkfield pieces together the history of a silent man with a limp.",
+    "zh-CN": "暴雪使访客滞留在斯塔克菲尔德。他从人们的只言片语中，拼出一个沉默跛足男人的过去。",
+    "ja": "雪に閉ざされた町で、旅人が口数の少ない足の不自由な男の過去を少しずつ知っていく。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/4517/pg4517-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/4517/pg4517.rdf",
+  "text_sha256": "033babaa411289d0f7e16ee3163edd46c0c3cd82ffd643810ffaa2683ee3e1e1",
+  "page_sha256": "fd733c02043ba2be23e7e6274d8825abe0fbc3dff970ce427d0cddf1e5fd5086",
+  "extraction": {
+    "chapter_ids": [
+      "link2H_4_0001",
+      "link2H_4_0002",
+      "link2H_4_0003",
+      "link2H_4_0004",
+      "link2H_4_0005",
+      "link2H_4_0006",
+      "link2H_4_0007",
+      "link2H_4_0008",
+      "link2H_4_0009",
+      "link2H_4_0010"
+    ],
+    "chapter_titles": {
+      "link2H_4_0001": "Prologue"
+    }
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1937,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 10,
+    "word_count": 34708,
+    "selected_text_sha256": "0a8847612d4818ee6732a8d72a484c25044dd4c417548da9a9b3e2a2e7ad87a8",
+    "section_titles": [
+      "Prologue",
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "VII",
+      "VIII",
+      "IX"
+    ],
+    "section_count_note": "The opening frame precedes nine numbered chapters. The conclusion of the frame stays at the end of the ninth chapter."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Depression and attempted suicide"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 10,
+    "word_count": 34708,
+    "kept_blocks": 745,
+    "omitted_blocks": 15,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 133,
+        "preview": "The Project Gutenberg eBook of Ethan Frome This eBook is for the use of anyone anywhere in the Unite"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "CONTENTS"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "I"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "II"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "III"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "IV"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "V"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "VI"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "VII"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "VIII"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 1,
+        "preview": "IX"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2905,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK ETHAN FROME *** Updated editions will replace the previous on"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "ETHAN FROME"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "By Edith Wharton"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "ETHAN FROME"
+      }
+    ],
+    "warnings": [],
+    "heading_level": null,
+    "explicit_chapter_anchors": true,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "0a8847612d4818ee6732a8d72a484c25044dd4c417548da9a9b3e2a2e7ad87a8",
+    "html_sha256": "033babaa411289d0f7e16ee3163edd46c0c3cd82ffd643810ffaa2683ee3e1e1",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/001.txt",
+      "sha256": "b223a1288b059a2975766bddb2b430cff63c6289c18db98f813fd5345b088396",
+      "bytes": 25702
+    },
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/002.txt",
+      "sha256": "adac6a890c53e120f73640422457f8c9841ac7ab5d1f3784224a18e8f125b380",
+      "bytes": 16249
+    },
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/003.txt",
+      "sha256": "133b4570ac481dbe12d4684803d691cdb4bdc70ca1117000716d4e400db750cb",
+      "bytes": 16578
+    },
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/004.txt",
+      "sha256": "c007d055182dde4f70f1b055acf6a0afa71ab3cd5b32b3e782c33cb54c71377a",
+      "bytes": 11317
+    },
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/005.txt",
+      "sha256": "114b41d62dbfaccb1b4291a168998887200e2655ab701c7918a83843caccd154",
+      "bytes": 23215
+    },
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/006.txt",
+      "sha256": "54d1d33f939333b0205fa074d5f0bb391ef27abf71567ab40054f38ebc14f0d6",
+      "bytes": 10952
+    },
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/007.txt",
+      "sha256": "6bfa84e99b8a0187b63c5fc3802352459c93809b323e10d572599b64f925ee45",
+      "bytes": 9134
+    },
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/008.txt",
+      "sha256": "f8a41bdc8183a0ef37ba2dead0976f4e92962885a1c8efd974538b403d8bf4c8",
+      "bytes": 22922
+    },
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/009.txt",
+      "sha256": "f5e371234296e4aa925be3b6ef3a41f64fde6959dc11f557b6e00287d618571f",
+      "bytes": 16717
+    },
+    {
+      "path": "books/pg-4517-ethan-frome/chapters/010.txt",
+      "sha256": "bf8de4c751a425a2a1045b572bae6d4a1495cc4f3896bc4110d616949da1e1d9",
+      "bytes": 39834
+    }
+  ]
+}

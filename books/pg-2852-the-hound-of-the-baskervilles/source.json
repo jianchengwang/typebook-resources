@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 2852,
+  "slug": "pg-2852-the-hound-of-the-baskervilles",
+  "title": "The Hound of the Baskervilles",
+  "title_i18n": {
+    "en": "The Hound of the Baskervilles",
+    "zh-CN": "巴斯克维尔的猎犬",
+    "ja": "バスカヴィル家の犬"
+  },
+  "author": "Arthur Conan Doyle",
+  "authors_catalog": "Doyle, Arthur Conan",
+  "catalog_title": "The Hound of the Baskervilles",
+  "original_language": "en",
+  "genre": "mystery",
+  "description_i18n": {
+    "en": "A baronet dies on the edge of the moor. Beside his footprints lie the tracks of an enormous hound.",
+    "zh-CN": "一位准男爵死在荒原边缘。他的脚印旁，留着一串巨犬的足迹。",
+    "ja": "荒野の縁で准男爵が亡くなった。そばに残っていたのは、巨大な犬の足跡だった。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/2852/pg2852-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2852/pg2852.rdf",
+  "text_sha256": "3b42d20ce88ebef4e54b0c6177a234d22297b90ba62373de33f6e64e92e4dfce",
+  "page_sha256": "a2d8192573b070b5d8d0c42f2eecd3e3f791fe959a7c8a6756e1e5de6cde2fa1",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1930,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 15,
+    "word_count": 59114,
+    "selected_text_sha256": "2f70d3bd16fe46d340248033d472994e89a8ab6787ee15269610f5804a76e0c3",
+    "section_titles": [
+      "Chapter 1. Mr. Sherlock Holmes",
+      "Chapter 2. The Curse of the Baskervilles",
+      "Chapter 3. The Problem",
+      "Chapter 4. Sir Henry Baskerville",
+      "Chapter 5. Three Broken Threads",
+      "Chapter 6. Baskerville Hall",
+      "Chapter 7. The Stapletons of Merripit House",
+      "Chapter 8. First Report of Dr. Watson",
+      "Chapter 9. The Light upon the Moor [Second Report of Dr. Watson]",
+      "Chapter 10. Extract from the Diary of Dr. Watson",
+      "Chapter 11. The Man on the Tor",
+      "Chapter 12. Death on the Moor",
+      "Chapter 13. Fixing the Nets",
+      "Chapter 14. The Hound of the Baskervilles",
+      "Chapter 15. A Retrospection"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Violence and suspense"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 15,
+    "word_count": 59114,
+    "kept_blocks": 1476,
+    "omitted_blocks": 24,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 141,
+        "preview": "The Project Gutenberg eBook of The Hound of the Baskervilles This eBook is for the use of anyone any"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2908,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE HOUND OF THE BASKERVILLES *** Updated editions will repla"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "THE HOUND OF THE BASKERVILLES"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Another Adventure of Sherlock Holmes"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by A. Conan Doyle"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 29,
+        "preview": "My dear Robinson, It was to your account of a West-Country legend that this tale owes its inception."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Yours most truly, A. Conan Doyle."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Hindhead, Haslemere."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Chapter 1 Mr. Sherlock Holmes"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter 2 The Curse of the Baskervilles"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "Chapter 3 The Problem"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Chapter 4 Sir Henry Baskerville"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Chapter 5 Three Broken Threads"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "Chapter 6 Baskerville Hall"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter 7 The Stapletons of Merripit House"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter 8 First Report of Dr. Watson"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 12,
+        "preview": "Chapter 9 The Light upon the Moor [Second Report of Dr. Watson]"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "Chapter 10 Extract from the Diary of Dr. Watson"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter 11 The Man on the Tor"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Chapter 12 Death on the Moor"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Chapter 13 Fixing the Nets"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter 14 The Hound of the Baskervilles"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "Chapter 15 A Retrospection"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "2f70d3bd16fe46d340248033d472994e89a8ab6787ee15269610f5804a76e0c3",
+    "html_sha256": "3b42d20ce88ebef4e54b0c6177a234d22297b90ba62373de33f6e64e92e4dfce",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/001.txt",
+      "sha256": "51a82d866fbde6df6db5299ac8ef76359617f9b22b4f2df828956f03494c6f98",
+      "bytes": 12950
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/002.txt",
+      "sha256": "7dc2586ad7b79bea4d34939a23d003b679fb4dd2d2c315d8e63e8afa8cc5b430",
+      "bytes": 21475
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/003.txt",
+      "sha256": "18fba730a37846fb7027d6119b7f64709f5384c5e6f52039a739ef2d90e3664d",
+      "bytes": 16493
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/004.txt",
+      "sha256": "8c5e68846eb3549ee33fab16087b95e1b2e82819e5b91695b16cc178b2b6d736",
+      "bytes": 22863
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/005.txt",
+      "sha256": "43ec5da61df25d686d7abc6a7e01f6f0ece6fb06a7cbc8dad3fb3bc8b427be37",
+      "bytes": 19242
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/006.txt",
+      "sha256": "a53fe5f5b5cd09b2b7e83a8e3cdf93f4a308158860cc460b840bbb04a9db5d5d",
+      "bytes": 19291
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/007.txt",
+      "sha256": "ddec1022a1b014063395678f43b0b4877526cff8b99a4c5406ec38c9242b70bf",
+      "bytes": 27100
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/008.txt",
+      "sha256": "e1d2ca5fdb85b391038e834a4fe49934c286e588f030959e245249400de0c8f5",
+      "bytes": 14879
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/009.txt",
+      "sha256": "cd29e50bf723b9cd2dfbc39f7c6b4e1928363c41698a1f28191d612511a5e20a",
+      "bytes": 35046
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/010.txt",
+      "sha256": "0e4cf44a3d9f1871bf7d9dff03039d8d60da7b137f5b0acd40064f36df1fc731",
+      "bytes": 19477
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/011.txt",
+      "sha256": "925fe4c506f65b3cab8599bf353a89da28a1ef2020f06231bdf000e8ca6e10fb",
+      "bytes": 24773
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/012.txt",
+      "sha256": "36a27afff4474bb293ece88ec30d099a2448022bfbb8369752329e1ebca319db",
+      "bytes": 26509
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/013.txt",
+      "sha256": "32eb0e8105ba7fe543ae3ab966024c2388608195158d84f4da329fbc817ac3f8",
+      "bytes": 19003
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/014.txt",
+      "sha256": "24567e6dceacec5c65784ebc08422878585f453375e581a7f1c11e1fc3c2a7c3",
+      "bytes": 22606
+    },
+    {
+      "path": "books/pg-2852-the-hound-of-the-baskervilles/chapters/015.txt",
+      "sha256": "5b7a4fc8b6d3087b5afe9598c2af080c6306cdb453701e8ae311670aaf24eaec",
+      "bytes": 22497
+    }
+  ]
+}

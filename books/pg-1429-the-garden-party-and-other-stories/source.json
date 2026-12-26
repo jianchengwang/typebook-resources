@@ -1,0 +1,308 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 1429,
+  "slug": "pg-1429-the-garden-party-and-other-stories",
+  "title": "The Garden Party and Other Stories",
+  "title_i18n": {
+    "en": "The Garden Party and Other Stories",
+    "zh-CN": "花园茶会及其他故事",
+    "ja": "園遊会とその他の短編"
+  },
+  "author": "Katherine Mansfield",
+  "authors_catalog": "Mansfield, Katherine",
+  "catalog_title": "The Garden Party, and Other Stories",
+  "original_language": "en",
+  "genre": "story-collection",
+  "description_i18n": {
+    "en": "A garden party, a first dance, a Sunday in the park. In these fifteen stories a small detail can change the whole afternoon.",
+    "zh-CN": "花园茶会、初次参加舞会、公园里的星期日。十五个故事中，一个小细节就能改变整个下午。",
+    "ja": "園遊会、初めての舞踏会、公園の日曜日。小さな出来事が午後の景色を一変させる十五の短編。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/1429/pg1429-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1429/pg1429.rdf",
+  "text_sha256": "8b3f1b0acd7b24a2e0d0fd83ca7c38ea869c6c7725e86924c3b03be6eba77d52",
+  "page_sha256": "b77e50028a0e9e0dffc0ab85d1da11bdb4aad8a557e7cd363fc8d78c389036a6",
+  "extraction": {
+    "heading_level": 2,
+    "heading_pattern": ".",
+    "start_id": "chap01",
+    "chapter_titles": {
+      "chap01": "At the Bay",
+      "chap03": "The Daughters of the Late Colonel"
+    }
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1923,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 15,
+    "word_count": 57089,
+    "selected_text_sha256": "2a2bbd73e2aa1eba010f6a0c45dec283380030947a37698011b8dc49f3648e39",
+    "section_titles": [
+      "At the Bay",
+      "The Garden-Party",
+      "The Daughters of the Late Colonel",
+      "Mr. and Mrs. Dove",
+      "The Young Girl",
+      "Life of Ma Parker",
+      "Marriage à la Mode",
+      "The Voyage",
+      "Miss Brill",
+      "Her First Ball",
+      "The Singing Lesson",
+      "The Stranger",
+      "Bank Holiday",
+      "An Ideal Family",
+      "The Lady’s Maid"
+    ],
+    "section_count_note": "One entry per story. Short Roman-numeral subsections in At the Bay and The Daughters of the Late Colonel are kept within those stories."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Bereavement and class prejudice"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 15,
+    "word_count": 57089,
+    "kept_blocks": 1548,
+    "omitted_blocks": 23,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 143,
+        "preview": "The Project Gutenberg eBook of The Garden Party, and Other Stories This eBook is for the use of anyo"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2909,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE GARDEN PARTY, AND OTHER STORIES *** Updated editions will"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Garden Party"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "AND OTHER STORIES"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Katherine Mansfield"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 18,
+        "preview": "Montaigne dit que les hommes vont béant aux choses futures; j’ai la manie de béer aux choses passées"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "To John Middleton Murry"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "At the Bay"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "The Garden-Party"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 6,
+        "preview": "The Daughters of the Late Colonel"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "Mr. and Mrs. Dove"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Young Girl"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "Life of Ma Parker"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "Marriage à la Mode"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "The Voyage"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "Miss Brill"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "Her First Ball"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Singing Lesson"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "The Stranger"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "Bank Holiday"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "An Ideal Family"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Lady’s Maid"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": ".",
+    "reconstruction_verified": true,
+    "selected_text_sha256": "2a2bbd73e2aa1eba010f6a0c45dec283380030947a37698011b8dc49f3648e39",
+    "html_sha256": "8b3f1b0acd7b24a2e0d0fd83ca7c38ea869c6c7725e86924c3b03be6eba77d52",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/001.txt",
+      "sha256": "31412744b2640b23c4bba29732b4d1499772e5d591e45927cbd0f5331380f27a",
+      "bytes": 75408
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/002.txt",
+      "sha256": "d4ea8fe5c4f4b83f22945b2ada3da682d93373f01ad43408fa50ee59a1bca419",
+      "bytes": 30993
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/003.txt",
+      "sha256": "e9bf3f5679dc566b3d4e01a4f3848a76c1813ef5bf9e7011cb1e33ab5d6f58a8",
+      "bytes": 41409
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/004.txt",
+      "sha256": "2e9068e636151ddfb66bc3a78c677cbe51fab1a290453c2b6673b485beedb267",
+      "bytes": 18906
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/005.txt",
+      "sha256": "2e9884458c49d7d28099373a495178e72ab55de2516e4d9e19bdfbd1284e928d",
+      "bytes": 12383
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/006.txt",
+      "sha256": "7a3a45742498a5dd23fa3e523a976b9b50fa4fcf7f5de19d4d2cfc6e51807483",
+      "bytes": 14046
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/007.txt",
+      "sha256": "1ed5b4047a920edf3a41fef33ff794e5e002c983ee7a25813bd3ab5a04c88043",
+      "bytes": 22236
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/008.txt",
+      "sha256": "7d46d31ecee092ff67e3cb43dc6053be430066dd60c7cd692b01ca5645368ddf",
+      "bytes": 17755
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/009.txt",
+      "sha256": "2b0e10c4fc8b878c53b39f22a5dac1b669f8e2f280944428cea65006a6b70e71",
+      "bytes": 10917
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/010.txt",
+      "sha256": "1ad45850c9f7dece8738ae79527d84d5bf988a60c6cc81b486ecbc4c96878c1d",
+      "bytes": 14553
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/011.txt",
+      "sha256": "8601ef2c4796c31ba6888dabe1e55ca930fcdae9508a25bfd485f9cff993b5dd",
+      "bytes": 12118
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/012.txt",
+      "sha256": "2caeb222e3c128b02ce511aa4f7ef2b48d589835076bcf4a3537b69750b799e8",
+      "bytes": 25710
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/013.txt",
+      "sha256": "44a806337c4a61137537b1b0eef01270777a24e7383a354b5e9f3d3077ccdb06",
+      "bytes": 7072
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/014.txt",
+      "sha256": "98153170571efb33f8cc8020289885de4c950ebb826a6c7413fa428b08f5fbef",
+      "bytes": 14095
+    },
+    {
+      "path": "books/pg-1429-the-garden-party-and-other-stories/chapters/015.txt",
+      "sha256": "bb11d8641509dba2de3cd6e1ccfe62ec16588d4b7a523ed13766f7c5e38d3d98",
+      "bytes": 11224
+    }
+  ]
+}

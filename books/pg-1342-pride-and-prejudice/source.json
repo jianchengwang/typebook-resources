@@ -1,0 +1,1404 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 1342,
+  "slug": "pg-1342-pride-and-prejudice",
+  "title": "Pride and Prejudice",
+  "title_i18n": {
+    "en": "Pride and Prejudice",
+    "zh-CN": "傲慢与偏见",
+    "ja": "高慢と偏見"
+  },
+  "author": "Jane Austen",
+  "authors_catalog": "Austen, Jane",
+  "catalog_title": "Pride and Prejudice",
+  "original_language": "en",
+  "genre": "romance",
+  "description_i18n": {
+    "en": "At a country ball, Elizabeth overhears a slight from Mr Darcy. Their next encounters make that first impression harder to trust.",
+    "zh-CN": "乡村舞会上，伊丽莎白无意中听见达西的轻慢之言。再三相遇，她开始怀疑自己的第一印象。",
+    "ja": "田舎の舞踏会でダーシーの失礼な一言を耳にしたエリザベス。再会を重ねるうち、第一印象が揺らぎ始める。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/1342/pg1342-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1342/pg1342.rdf",
+  "text_sha256": "124e4670014127993ffbdf5de8b4233705d4b1952e96ec1dfbf78dc2c1d2c704",
+  "page_sha256": "3014ad906f60acb486614e34e5a14146754b869560f52e2c0d61db6a813db95c",
+  "extraction": {
+    "start_id": "Chapter_I",
+    "heading_level": 2,
+    "heading_pattern": "(?i)^chapter +[ivxlcdm]+\\.?$",
+    "illustrated_edition": true,
+    "end_text": "CHISWICK PRESS:—CHARLES WHITTINGHAM AND CO. TOOKS COURT, CHANCERY LANE, LONDON."
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1817,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 61,
+    "word_count": 121669,
+    "selected_text_sha256": "8d883bfcca0c1089af4bf342e81a9632b5ce16c131185fc9348078f82c4ccc13",
+    "section_titles": [
+      "Chapter I.",
+      "CHAPTER II.",
+      "CHAPTER III.",
+      "CHAPTER IV.",
+      "CHAPTER V.",
+      "CHAPTER VI.",
+      "CHAPTER VII.",
+      "CHAPTER VIII.",
+      "CHAPTER IX.",
+      "CHAPTER X.",
+      "CHAPTER XI.",
+      "CHAPTER XII.",
+      "CHAPTER XIII",
+      "CHAPTER XIV",
+      "CHAPTER XV.",
+      "CHAPTER XVI.",
+      "CHAPTER XVII.",
+      "CHAPTER XVIII.",
+      "CHAPTER XIX.",
+      "CHAPTER XX.",
+      "CHAPTER XXI.",
+      "CHAPTER XXII.",
+      "CHAPTER XXIII.",
+      "CHAPTER XXIV.",
+      "CHAPTER XXV.",
+      "CHAPTER XXVI.",
+      "CHAPTER XXVII.",
+      "CHAPTER XXVIII.",
+      "CHAPTER XXIX.",
+      "CHAPTER XXX.",
+      "CHAPTER XXXI.",
+      "CHAPTER XXXII.",
+      "CHAPTER XXXIII.",
+      "CHAPTER XXXIV.",
+      "CHAPTER XXXV.",
+      "CHAPTER XXXVI.",
+      "CHAPTER XXXVII.",
+      "CHAPTER XXXVIII.",
+      "CHAPTER XXXIX.",
+      "CHAPTER XL.",
+      "CHAPTER XLI.",
+      "CHAPTER XLII.",
+      "CHAPTER XLIII.",
+      "CHAPTER XLIV.",
+      "CHAPTER XLV.",
+      "Chapter XLVI.",
+      "CHAPTER XLVII.",
+      "CHAPTER XLVIII.",
+      "CHAPTER XLIX.",
+      "CHAPTER L.",
+      "CHAPTER LI.",
+      "CHAPTER LII.",
+      "CHAPTER LIII.",
+      "CHAPTER LIV.",
+      "CHAPTER LV.",
+      "CHAPTER LVI.",
+      "CHAPTER LVII.",
+      "CHAPTER LVIII.",
+      "CHAPTER LIX.",
+      "CHAPTER LX.",
+      "CHAPTER LXI."
+    ],
+    "section_count_note": "61 chapter headings. Caption text embedded in headings is omitted and illustrated initials, including an opening quotation mark, are retained. End before printer credit."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Class prejudice and financial pressure"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 61,
+    "word_count": 121669,
+    "kept_blocks": 2119,
+    "omitted_blocks": 160,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 153,
+        "preview": "The Project Gutenberg eBook of Pride and Prejudice This eBook is for the use of anyone anywhere in t"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 66,
+        "preview": "PREFACE. List of Illustrations. Chapter: I., II., III., IV., V., VI., VII., VIII., IX., X., XI., XII"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 12,
+        "preview": "“He came down to see the place” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "Mr. & Mrs. Bennet [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 3,
+        "preview": "“I’m the tallest”"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "“When the Party entered” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 8,
+        "preview": "“She is tolerable” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 10,
+        "preview": "“Without once opening his lips” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "“The entreaties of several” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 2,
+        "preview": "Cheerful prognostics"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 3,
+        "preview": "“The Apothecary came”"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 11,
+        "preview": "“No, no; stay where you are” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "“Protested that he never read novels” H.T Feb 94"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 10,
+        "preview": "“The officers of the ——shire” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 13,
+        "preview": "“Such very superior dancing is not often seen.” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 5,
+        "preview": "“they entered the breakfast room”"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "“Walked back with them” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 10,
+        "preview": "“So much love and eloquence” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 7,
+        "preview": "“Whenever she spoke in a low voice”"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 11,
+        "preview": "“Offended two or three young ladies” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 10,
+        "preview": "“In Conversation with the ladies” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 6,
+        "preview": "“he never failed to inform them”"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "“The gentlemen accompanied him.” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "“Accompanied by their aunt” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "“Meeting accidentally in Town” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 6,
+        "preview": "“Dawson” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 7,
+        "preview": "“They had forgotten to leave any message”"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "“I am determined never to speak of it again”"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 7,
+        "preview": "“Tenderly flirting” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 11,
+        "preview": "“To make herself agreeable to all” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 7,
+        "preview": "“I have not an instant to lose”"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 12,
+        "preview": "“To whom I have related the affair” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 13,
+        "preview": "“But perhaps you would like to read it” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 5,
+        "preview": "“Mrs. Long and her nieces.”"
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 9,
+        "preview": "“After a short survey” [Copyright 1894 by George Allen.]"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2913,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK PRIDE AND PREJUDICE *** If you enjoyed this eBook, please con"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "img_images_front.png",
+        "words": 3,
+        "preview": "PRIDE. and PREJUDICE"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 14,
+        "preview": "by Jane Austen, with a Preface by George Saintsbury and Illustrations by Hugh Thomson"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "img_images_peacock-1894.png",
+        "words": 6,
+        "preview": "Ruskin House. 156. Charing Cross Road."
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "London George Allen."
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 10,
+        "preview": "CHISWICK PRESS:—CHARLES WHITTINGHAM AND CO. TOOKS COURT, CHANCERY LANE, LONDON."
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_x",
+        "words": 282,
+        "preview": "Walt Whitman has somewhere a fine and just distinction between “loving by allowance” and “loving wit"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 157,
+        "preview": "I suppose, however, that the majority of at least competent votes would, all things considered, be d"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xi",
+        "words": 403,
+        "preview": "In the first place, the book (it may be barely necessary to remind the reader) was in its first shap"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 185,
+        "preview": "I think, however, though the thought will doubtless seem heretical to more than one school of critic"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xiii",
+        "words": 569,
+        "preview": "The characteristics of Miss Austen’s humour are so subtle and delicate that they are, perhaps, at al"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xv",
+        "words": 358,
+        "preview": "In respect of her art generally, Mr. Goldwin Smith has truly observed that “metaphor has been exhaus"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 241,
+        "preview": "For if her knowledge was not very extended, she knew two things which only genius knows. The one was"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xvii",
+        "words": 255,
+        "preview": "This Swiftian quality appears in the present novel as it appears nowhere else in the character of th"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xviii",
+        "words": 439,
+        "preview": "But the greatness of Mr. Collins could not have been so satisfactorily exhibited if his creatress ha"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xx",
+        "words": 269,
+        "preview": "The goodness of the minor characters in Pride and Prejudice has been already alluded to, and it make"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 131,
+        "preview": "The Bingleys and the Gardiners and the Lucases, Miss Darcy and Miss de Bourgh, Jane, Wickham, and th"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xxi",
+        "words": 252,
+        "preview": "Darcy has always seemed to me by far the best and most interesting of Miss Austen’s heroes; the only"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xxii",
+        "words": 342,
+        "preview": "The secret of that charm many men and not a few women, from Miss Austen herself downwards, have felt"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xxiii",
+        "words": 258,
+        "preview": "Still, all this does not explain her charm, which, taking beauty as a common form of all heroines, m"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 148,
+        "preview": "And, after all, what is the good of seeking for the reason of charm?—it is there. There were better "
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "page_xxiv",
+        "words": 2,
+        "preview": "George Saintsbury."
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 1,
+        "preview": "PAGE"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-317706099350148328",
+        "words": 1,
+        "preview": "Frontispieceiv"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4158139551392074816",
+        "words": 1,
+        "preview": "Title-pagev"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-2159644314473468455",
+        "words": 1,
+        "preview": "Dedicationvii"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5824984796302714083",
+        "words": 3,
+        "preview": "Heading to Prefaceix"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7438939577218623339",
+        "words": 5,
+        "preview": "Heading to List of Illustrationsxxv"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7426868634289438311",
+        "words": 5,
+        "preview": "Heading to Chapter I. 1"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3865734506401356071",
+        "words": 7,
+        "preview": "“He came down to see the place”2"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-776480558513108279",
+        "words": 4,
+        "preview": "Mr. and Mrs. Bennet5"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-1856644465230553153",
+        "words": 7,
+        "preview": "“I hope Mr. Bingley will like it”6"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-29926955609494536",
+        "words": 3,
+        "preview": "“I’m the tallest”9"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6401704543983618843",
+        "words": 5,
+        "preview": "“He rode a black horse”10"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7286864353122074405",
+        "words": 4,
+        "preview": "“When the party entered”12"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5598706551109554710",
+        "words": 3,
+        "preview": "“She is tolerable”15"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-1599600242986579609",
+        "words": 4,
+        "preview": "Heading to Chapter IV.18"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5087247520776487658",
+        "words": 4,
+        "preview": "Heading to Chapter V.22"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3227923966356216119",
+        "words": 5,
+        "preview": "“Without once opening his lips”24"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-2848781693307946093",
+        "words": 4,
+        "preview": "Tailpiece to Chapter V.26"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-2129859970483330333",
+        "words": 4,
+        "preview": "Heading to Chapter VI.27"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5135686527156251788",
+        "words": 4,
+        "preview": "“The entreaties of several”31"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6763531675079674340",
+        "words": 5,
+        "preview": "“A note for Miss Bennet”36"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5350391888077802128",
+        "words": 2,
+        "preview": "“Cheerful prognostics”40"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7581231251363858647",
+        "words": 3,
+        "preview": "“The apothecary came”43"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7801862648463639795",
+        "words": 3,
+        "preview": "“Covering a screen”45"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-688611756651848442",
+        "words": 7,
+        "preview": "“Mrs. Bennet and her two youngest girls”53"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4439323980296711228",
+        "words": 4,
+        "preview": "Heading to Chapter X.60"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-431870523215129479",
+        "words": 6,
+        "preview": "“No, no; stay where you are”67"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-2739463017106808720",
+        "words": 4,
+        "preview": "“Piling up the fire”69"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-8293790414691462183",
+        "words": 4,
+        "preview": "Heading to Chapter XII.75"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4167503633709662999",
+        "words": 4,
+        "preview": "Heading to Chapter XIII.78"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3898811307710662954",
+        "words": 4,
+        "preview": "Heading to Chapter XIV.84"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3189017241670028036",
+        "words": 6,
+        "preview": "“Protested that he never read novels”87"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-8614435506831458398",
+        "words": 4,
+        "preview": "Heading to Chapter XV.89"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-1539648187147545781",
+        "words": 4,
+        "preview": "Heading to Chapter XVI.95"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6487205245092206852",
+        "words": 5,
+        "preview": "“The officers of the ——shire”97"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3415752768305690191",
+        "words": 7,
+        "preview": "“Delighted to see their dear friend again”108"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5209879266224546802",
+        "words": 4,
+        "preview": "Heading to Chapter XVIII.113"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5636938849207597637",
+        "words": 8,
+        "preview": "“Such very superior dancing is not often seen”118"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3480693113748218473",
+        "words": 8,
+        "preview": "“To assure you in the most animated language”132"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7963230371300374274",
+        "words": 4,
+        "preview": "Heading to Chapter XX.139"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3056395146135047944",
+        "words": 4,
+        "preview": "“They entered the breakfast-room”143"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-1462441161949304564",
+        "words": 4,
+        "preview": "Heading to Chapter XXI.146"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-2245947420018122560",
+        "words": 4,
+        "preview": "“Walked back with them”148"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7351386394155717706",
+        "words": 4,
+        "preview": "Heading to Chapter XXII.154"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-8725337973775199819",
+        "words": 5,
+        "preview": "“So much love and eloquence”156"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-8518944380148773749",
+        "words": 6,
+        "preview": "“Protested he must be entirely mistaken”161"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4134026776961127167",
+        "words": 7,
+        "preview": "“Whenever she spoke in a low voice”166"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7850531494186189443",
+        "words": 4,
+        "preview": "Heading to Chapter XXIV.168"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6464745914466713006",
+        "words": 4,
+        "preview": "Heading to Chapter XXV.175"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-196469111303809",
+        "words": 6,
+        "preview": "“Offended two or three young ladies”177"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5278877913773445742",
+        "words": 6,
+        "preview": "“Will you come and see me?”181"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-647791088005155155",
+        "words": 3,
+        "preview": "“On the stairs”189"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-8168405714086691322",
+        "words": 3,
+        "preview": "“At the door”194"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4062786669375932091",
+        "words": 5,
+        "preview": "“In conversation with the ladies”198"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7053870981711461772",
+        "words": 10,
+        "preview": "“Lady Catherine,” said she, “you have given me a treasure”200"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3818090602065587438",
+        "words": 4,
+        "preview": "Heading to Chapter XXX.209"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-9198692236515733830",
+        "words": 6,
+        "preview": "“He never failed to inform them”211"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5848529444164807433",
+        "words": 4,
+        "preview": "“The gentlemen accompanied him”213"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4562965278764415027",
+        "words": 4,
+        "preview": "Heading to Chapter XXXI.215"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-8424896858322706828",
+        "words": 4,
+        "preview": "Heading to Chapter XXXII.221"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-8422783310522257613",
+        "words": 4,
+        "preview": "“Accompanied by their aunt”225"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7731497820998339961",
+        "words": 3,
+        "preview": "“On looking up”228"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-2223301830446430930",
+        "words": 4,
+        "preview": "Heading to Chapter XXXIV.235"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-1774890071307843433",
+        "words": 3,
+        "preview": "“Hearing herself called”243"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6802753381275775831",
+        "words": 4,
+        "preview": "Heading to Chapter XXXVI.253"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3041402716799177549",
+        "words": 4,
+        "preview": "“Meeting accidentally in town”256"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-8136749641673852333",
+        "words": 3,
+        "preview": "“His parting obeisance”261"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4794804059164381391",
+        "words": 1,
+        "preview": "“Dawson”263"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-2190448528916895465",
+        "words": 5,
+        "preview": "“The elevation of his feelings”267"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-8554818814263660756",
+        "words": 7,
+        "preview": "“They had forgotten to leave any message”270"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6806295682496315143",
+        "words": 6,
+        "preview": "“How nicely we are crammed in!”272"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-9055015149352968701",
+        "words": 4,
+        "preview": "Heading to Chapter XL.278"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5467463842980209622",
+        "words": 9,
+        "preview": "“I am determined never to speak of it again”283"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4067886032067039227",
+        "words": 6,
+        "preview": "“When Colonel Miller’s regiment went away”285"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-9069167651791077757",
+        "words": 2,
+        "preview": "“Tenderly flirting”290"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6972637195110782851",
+        "words": 5,
+        "preview": "The arrival of the Gardiners294"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-2451178369195378562",
+        "words": 5,
+        "preview": "“Conjecturing as to the date”301"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-1345214902464160832",
+        "words": 4,
+        "preview": "Heading to Chapter XLIV.318"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4427475683262951895",
+        "words": 6,
+        "preview": "“To make herself agreeable to all”321"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5947168586148471406",
+        "words": 4,
+        "preview": "“Engaged by the river”327"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-951459423671552142",
+        "words": 4,
+        "preview": "Heading to Chapter XLVI.334"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5500915518190213717",
+        "words": 7,
+        "preview": "“I have not an instant to lose”339"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3066091025051012377",
+        "words": 7,
+        "preview": "“The first pleasing earnest of their welcome”345"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6744165555727814357",
+        "words": 2,
+        "preview": "The Post359"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5521824906981223711",
+        "words": 7,
+        "preview": "“To whom I have related the affair”363"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4005358946363804742",
+        "words": 4,
+        "preview": "Heading to Chapter XLIX.368"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3411251005354309258",
+        "words": 8,
+        "preview": "“But perhaps you would like to read it”370"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4874021987793858544",
+        "words": 4,
+        "preview": "“The spiteful old ladies”377"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5196956960049588820",
+        "words": 4,
+        "preview": "“With an affectionate smile”385"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6992502020312997165",
+        "words": 7,
+        "preview": "“I am sure she did not listen”393"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-2326222300453823630",
+        "words": 4,
+        "preview": "“Mr. Darcy with him”404"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-1439670745116759080",
+        "words": 5,
+        "preview": "“Jane happened to look round”415"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7172784959856810935",
+        "words": 5,
+        "preview": "“Mrs. Long and her nieces”420"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-3628596341151782227",
+        "words": 9,
+        "preview": "“Lizzy, my dear, I want to speak to you”422"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-1696873545473410598",
+        "words": 4,
+        "preview": "Heading to Chapter LVI.431"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-1920144100742450680",
+        "words": 4,
+        "preview": "“After a short survey”434"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-6860723031805583427",
+        "words": 5,
+        "preview": "“But now it comes out”442"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-4660558551283839868",
+        "words": 5,
+        "preview": "“The efforts of his aunt”448"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-235965960589351254",
+        "words": 5,
+        "preview": "“Unable to utter a syllable”457"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-9021167555668721439",
+        "words": 3,
+        "preview": "“The obsequious civility”466"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-5538517281537152055",
+        "words": 4,
+        "preview": "Heading to Chapter LXI.472"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "id-7781251977201972870",
+        "words": 2,
+        "preview": "The End476"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 10,
+        "preview": "CHISWICK PRESS:—CHARLES WHITTINGHAM AND CO. TOOKS COURT, CHANCERY LANE, LONDON."
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": "(?i)^chapter +[ivxlcdm]+\\.?$",
+    "reconstruction_verified": true,
+    "selected_text_sha256": "8d883bfcca0c1089af4bf342e81a9632b5ce16c131185fc9348078f82c4ccc13",
+    "html_sha256": "124e4670014127993ffbdf5de8b4233705d4b1952e96ec1dfbf78dc2c1d2c704",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/001.txt",
+      "sha256": "dc92d6716c6baf2a847727dc9cd4baf3cb729ea39e6d9b12526c71e5de667dfd",
+      "bytes": 4618
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/002.txt",
+      "sha256": "43f5654572492b1f5606171e62a8821c64ed62b73869a24a33831e21515c2dcb",
+      "bytes": 4447
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/003.txt",
+      "sha256": "2945626caddfd152f1fe7e40c217261a76590f1764bf4d2d63ebdd2ebdd4b32e",
+      "bytes": 9659
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/004.txt",
+      "sha256": "a53eb13f8d9d3ed0d93d189b320562a09964431ff6d5c66b3711c9c4b0156c5f",
+      "bytes": 5992
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/005.txt",
+      "sha256": "493565e2dc1f2d1dbc0e77111ee4f0445eb18fd3294ae7a0004d1746cddd29ca",
+      "bytes": 5399
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/006.txt",
+      "sha256": "5afd8166612269173f90045a357033064f4e12308aed9ce43f20cd320c05a720",
+      "bytes": 13261
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/007.txt",
+      "sha256": "bbb12e5b0b1ab868c25bb8548045507141a53fd787f23356f9efe24b0f259e48",
+      "bytes": 11406
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/008.txt",
+      "sha256": "4f660c22aa84008f3bfcfe66532367c688b0ef25249396643ecb06604c556508",
+      "bytes": 11286
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/009.txt",
+      "sha256": "10448bd33219ffebe431a4233f455d2a3d132cd62109cf70b31bd824309d34ee",
+      "bytes": 9964
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/010.txt",
+      "sha256": "480ed91cd02f910bb53a91a76b0e561c376ccc4b0e18853712266fb6fa7dc67f",
+      "bytes": 12779
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/011.txt",
+      "sha256": "c8eb5ab2937c82ffa552e34d6ea2b55848bd96f7ec73323837c4945a931633ec",
+      "bytes": 9126
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/012.txt",
+      "sha256": "c7dae7418eac32fdb8298a13657e1325216f87b90696a436f9c44ece922503a0",
+      "bytes": 3952
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/013.txt",
+      "sha256": "e680ba89df490c675d3b3d249606424d2690b1bcf67a411bbcb850a9d417237e",
+      "bytes": 9454
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/014.txt",
+      "sha256": "aad342c68890bcd2d877cf01cd792e74f156d266d75c34124955ac0d4bdb7197",
+      "bytes": 6535
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/015.txt",
+      "sha256": "6f9a04a04ac0dfa1585d4688eef3d5f2376cbc59f364285eacc2870bffec877e",
+      "bytes": 9842
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/016.txt",
+      "sha256": "b6e2b58af01f1de5b0649934831e85d195a1f4599647729932309d9333bf4c5c",
+      "bytes": 19342
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/017.txt",
+      "sha256": "0a29240f7b72ee5cccc9dbae40e9f55ffe87906688f4f7a3cfa7cb1c21871bef",
+      "bytes": 7355
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/018.txt",
+      "sha256": "21db8a100953f384e9ce73d991048c6bfda3330fe8f18e5a2c9241d09900928f",
+      "bytes": 29542
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/019.txt",
+      "sha256": "9594e8464ad32c3b62942533f1588c995d820c003f91ff611351fcb22067d8a1",
+      "bytes": 10795
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/020.txt",
+      "sha256": "6c86d43ca20f0a779068755cbd95e9b0fa7e800122a21cd4e3f28884d31d4f26",
+      "bytes": 9334
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/021.txt",
+      "sha256": "11f7fd52f4f30dc2e1af33d09108dff69ed5e2aef1bc7c4aeebb275f408c01c5",
+      "bytes": 11432
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/022.txt",
+      "sha256": "d1abfa76916868213ab73ddcabccfdbdde5ff3765ebd8c047f436b42e4cfc7f0",
+      "bytes": 10107
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/023.txt",
+      "sha256": "9ab1821a1568ad899279a8336e90ce0695d443ffbc4f335616ac0dd8df8416de",
+      "bytes": 9394
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/024.txt",
+      "sha256": "139f11d80741442d99cc20c98d2550d2f27ab92c01886cba0524e25ac9538504",
+      "bytes": 11008
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/025.txt",
+      "sha256": "b59271205bd4dd4d0e3281161b5b187f9d82e7a2f613bb516d92117d391137ac",
+      "bytes": 8696
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/026.txt",
+      "sha256": "068934706580d6b83ba8dd6abef10ee43dc56cd66b6ab9d8b9fb4d99199fb742",
+      "bytes": 12901
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/027.txt",
+      "sha256": "8cc90cd3cba43327273f13d86ad9106fd7f02cd992daac55adf039bb52a1c3e7",
+      "bytes": 7313
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/028.txt",
+      "sha256": "436991da1d56614c63606d7214f71e32b51acde446f34453e43493006220cf25",
+      "bytes": 8322
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/029.txt",
+      "sha256": "a1313ae5840f6c7a2df9357a3f8e89b57501679ceb73dea24e35cf22c81c66bf",
+      "bytes": 13887
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/030.txt",
+      "sha256": "cb7b11ead32670d19ade26792e5c7ee573cee11703d54b75cf027bd2b55f447e",
+      "bytes": 7106
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/031.txt",
+      "sha256": "16db8ebb5ee6b555657701d378c0b72c0f66985ba16c5c9ff1423495bfb7eb08",
+      "bytes": 8916
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/032.txt",
+      "sha256": "c8614a8f89bf3439c8cd76af76b1a9bd46c2faf812fd208664eb1fc671919f2d",
+      "bytes": 8580
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/033.txt",
+      "sha256": "995bb3f444a967fdfb625930d3a2bf9e8a16d6b42e325557d0251a4e01bfa4c9",
+      "bytes": 10605
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/034.txt",
+      "sha256": "b5ce73c45211dc4fe0b607399fb542d66794cf10079a00ab8dab1ef5ff537993",
+      "bytes": 12140
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/035.txt",
+      "sha256": "d87eb36207fe84085bd8e66ca6c1d8dfc365ce64a76ea6fd5ff527e70ab826c2",
+      "bytes": 17049
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/036.txt",
+      "sha256": "06fb49869e8d8084c6d92e88b8f2ff0eb3316b2fc5f93c455ffccbdcff963721",
+      "bytes": 11860
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/037.txt",
+      "sha256": "c8b3ed55ae631f3d66dd181534974d1698293e3fa9f7233ea59e96af9027c70d",
+      "bytes": 7870
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/038.txt",
+      "sha256": "aff705e3ad961918c6b1e57e49515b5af0c7c2c6862f7062e963098594d4c309",
+      "bytes": 6026
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/039.txt",
+      "sha256": "d11efd078f548b44f20849a3ac1658989f5ef34d7678363e78168027243d0a76",
+      "bytes": 8917
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/040.txt",
+      "sha256": "13c96aab946062b39f819f716ad5feed89da1edc89cd8f7239209d43d587b94e",
+      "bytes": 9372
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/041.txt",
+      "sha256": "52885364d21c7f677262738b43883f8382623ea7edb87849ffee6bec72c3d80f",
+      "bytes": 13202
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/042.txt",
+      "sha256": "4cb47bad1cef46a82c6dc1f93279bda06ad1632fcb032da578b9986222747d28",
+      "bytes": 10703
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/043.txt",
+      "sha256": "2987371cd19790865cfb1cf1e147896b15d26e30733ebfaab29eb8709a977b1c",
+      "bytes": 27831
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/044.txt",
+      "sha256": "99b75b883b255d3a5bb4e957b5b001cf833e364c88c20a5b7ec50ec1bca14803",
+      "bytes": 13408
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/045.txt",
+      "sha256": "37ba710c6160067817ef2d64308ae6c3d51737312ec9d844b3983a3c38ae4240",
+      "bytes": 10186
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/046.txt",
+      "sha256": "a1252afdd887441d24133da063f0c04c962cbbf3b1f4f85db506461e767eb455",
+      "bytes": 17082
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/047.txt",
+      "sha256": "95b6df8102842794c213d1b3eae0708dbee0d95f234875c11074a18dda732def",
+      "bytes": 22679
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/048.txt",
+      "sha256": "87f903808ff3c360f70be9351710d5a0adb9176c746b0e442b84eea6b233c105",
+      "bytes": 12701
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/049.txt",
+      "sha256": "837bb44bc39acf4553f04d8bbb4658fc0361276b6526332b0e22b2b0c90f7b37",
+      "bytes": 12550
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/050.txt",
+      "sha256": "127733ca578ab9c08e248ed689b547625f1aeff0b771fc79601d9e2bb9f1a1f9",
+      "bytes": 12569
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/051.txt",
+      "sha256": "01916da3665830eddc5ef3773eb95ab6bfe92ac463b7c38e52e70a104b673284",
+      "bytes": 11402
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/052.txt",
+      "sha256": "189af745e0a23505de4f8dbb5713cd0c1dc847ff3abd2cd408c25d235346a448",
+      "bytes": 16688
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/053.txt",
+      "sha256": "70bd8a152c4f58e7f453ca79e0e8bf1c8abdb0c9035c6921618271799f9a807e",
+      "bytes": 16370
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/054.txt",
+      "sha256": "a80f121d85ab6a91e6f91735a80b34965c61dc705f4251019fbcce109607abe7",
+      "bytes": 8987
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/055.txt",
+      "sha256": "523c8273cb60dcd3dabacd55b0348189cef59e740e3864cf01ec33c0c8ec67f9",
+      "bytes": 13203
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/056.txt",
+      "sha256": "b3a7f212a48df9ff826c536a98a5ba44b814236d24feba3a4e021fecea388d79",
+      "bytes": 15650
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/057.txt",
+      "sha256": "f38e23871a53edd3cc4dea4b2022cca9c6e4b2c3ae322454fb12933cffd8b3e4",
+      "bytes": 9491
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/058.txt",
+      "sha256": "e59636035829c06046b4aa1e467c8fb12b7e2c16346306cb73b3d4a8982b5099",
+      "bytes": 13858
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/059.txt",
+      "sha256": "f14cca85d68f3c3d8ab4f99a034bd4872d546f6f9a8dcbd55f4c2a171266a6b2",
+      "bytes": 13781
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/060.txt",
+      "sha256": "753a691fffdfbceb030090e595fb2f457df7a5976ff346b4b07162f3eb523365",
+      "bytes": 8816
+    },
+    {
+      "path": "books/pg-1342-pride-and-prejudice/chapters/061.txt",
+      "sha256": "c6dac0f4f162f0d8d62505c6d041737decb31e40e6b647ec98f6fe7a52496d34",
+      "bytes": 7114
+    }
+  ]
+}

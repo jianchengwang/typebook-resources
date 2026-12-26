@@ -11,7 +11,7 @@ its own application repository.
 | --- | --- |
 | Demo anthology | 3 original articles |
 | Additional starter articles | 3 original articles retained in the official catalog |
-| Books | 117 entries, including 17 course books and 100 library books (96 English originals for young readers, 3 retained books and one 64-story anthology). 3,167 public reading sections. 100 standalone records retained for compatibility |
+| Books | 177 entries, including 17 course books and 160 library books (60 general classics, 96 English originals for young readers, 3 retained books and one 64-story anthology). 4,605 public reading sections. 100 standalone records retained for compatibility |
 | Dictionaries | 48 dictionaries, 82,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 5 packages, 27 activities and 69 ready-to-use examples in English, simplified Chinese and Japanese |
@@ -50,6 +50,15 @@ The [course index](catalogs/courses.json) is discoverable via `manifest.catalogs
 have three comprehension checks and three typing exercises. The reading library lists
 the separate 64-story anthology and other general reading, with no duplicate course stories.
 
+## English classics for general readers
+
+[Sixty additional English originals](docs/english-classics.md) include *Pride and
+Prejudice*, *The Adventures of Sherlock Holmes*, *The Great Gatsby*, *The Time
+Machine*, *Jane Eyre*, *Dubliners* and *The Garden Party and Other Stories*.
+The books add 1,438 reading sections and 4,503,579 words. Each has a three-language
+introduction, an editorial difficulty estimate, content notes and an original
+cover. Check the source and local rights before redistribution.
+
 ## English-original children and youth readers
 
 The new collection adds **96 complete narrative works** from pinned Project Gutenberg
@@ -73,7 +82,7 @@ workflow](docs/english-original-readers.md).
 
 ## Multilingual book titles
 
-All 117 public books and 100 archived standalone records include `title_i18n` with `en`, `zh-CN` and `ja` display titles.
+All 177 public books and 100 archived standalone records include `title_i18n` with `en`, `zh-CN` and `ja` display titles.
 The existing English `title`, chapter text and original credits are unchanged.
 See [the field contract and reproducible editing workflow](docs/book-titles.md).
 Application integration is separate; this resource update does not deploy the site.
@@ -135,6 +144,7 @@ tools/verify.py              Offline integrity and dependency checks
 tools/import_hf_readers.py   Pinned, license-checked short-reader importer
 tools/import_gutenberg_readers.py  Offline full-book importer with pinned sources
 tools/gutenberg_readers.json  96 reviewed editions, titles and chapter inventories
+tools/gutenberg_classics.json  60 general readers with multilingual introductions
 tools/hf_readers.json        Curated reading list and upstream checksums
 tools/book_titles.json       English, Chinese and Japanese book display titles
 tools/story_anthology.py     Shared-body anthology and reversible old/new ID mapping
@@ -195,10 +205,10 @@ imported copies of the official characters without reimporting them. These optio
 
 ## Recommended distribution
 
-The full resource set is approximately 351 MiB. Live2D files account for about
-211 MiB. The suggested default profile is about 96 MiB. It includes the
+The full resource set is approximately 415 MiB. Live2D files account for about
+211 MiB. The suggested default profile is about 128 MiB. It includes the
 browser runtimes, books, dictionaries, study packages, demo and starter
-texts, and Lafei (`live2d:7`). Original Gutenberg HTML audit sources are retained in the full
+texts, and Lafei (`live2d:7`). Original Gutenberg HTML and RDF audit sources are retained in the full
 repository but excluded from the default practice bundle. Other models can be loaded on demand. The three original children’s study partners are not default models.
 
 TypeBook's resource import dialog follows this public repository's `main` by

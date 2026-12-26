@@ -1,0 +1,685 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 141,
+  "slug": "pg-141-mansfield-park",
+  "title": "Mansfield Park",
+  "title_i18n": {
+    "en": "Mansfield Park",
+    "zh-CN": "曼斯菲尔德庄园",
+    "ja": "マンスフィールド・パーク"
+  },
+  "author": "Jane Austen",
+  "authors_catalog": "Austen, Jane",
+  "catalog_title": "Mansfield Park",
+  "original_language": "en",
+  "genre": "romance",
+  "description_i18n": {
+    "en": "Raised among wealthy cousins, Fanny Price has learned to stay quiet. A proposal forces her to speak for herself.",
+    "zh-CN": "范妮寄居在富有的亲戚家，早已习惯了沉默。一桩求婚让她不得不为自己发声。",
+    "ja": "裕福ないとこたちの間で控えめに育ったファニー。ある求婚をきっかけに、自分の気持ちを伝える時が来る。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/141/pg141-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/141/pg141.rdf",
+  "text_sha256": "239b16120ce2ddf244c0b0fcf07bbf7a665168b2cd337e48b4b875fde835bc3f",
+  "page_sha256": "282c524d880b88fdfa28033a850ed8132f850860228a4be0520dc7c6048213fd",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1817,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 48,
+    "word_count": 159610,
+    "selected_text_sha256": "e8245682c1e7074d891cdd32c1dbb17f7880ad6aa58e1e1c709266b06007add2",
+    "section_titles": [
+      "CHAPTER I",
+      "CHAPTER II",
+      "CHAPTER III",
+      "CHAPTER IV",
+      "CHAPTER V",
+      "CHAPTER VI",
+      "CHAPTER VII",
+      "CHAPTER VIII",
+      "CHAPTER IX",
+      "CHAPTER X",
+      "CHAPTER XI",
+      "CHAPTER XII",
+      "CHAPTER XIII",
+      "CHAPTER XIV",
+      "CHAPTER XV",
+      "CHAPTER XVI",
+      "CHAPTER XVII",
+      "CHAPTER XVIII",
+      "CHAPTER XIX",
+      "CHAPTER XX",
+      "CHAPTER XXI",
+      "CHAPTER XXII",
+      "CHAPTER XXIII",
+      "CHAPTER XXIV",
+      "CHAPTER XXV",
+      "CHAPTER XXVI",
+      "CHAPTER XXVII",
+      "CHAPTER XXVIII",
+      "CHAPTER XXIX",
+      "CHAPTER XXX",
+      "CHAPTER XXXI",
+      "CHAPTER XXXII",
+      "CHAPTER XXXIII",
+      "CHAPTER XXXIV",
+      "CHAPTER XXXV",
+      "CHAPTER XXXVI",
+      "CHAPTER XXXVII",
+      "CHAPTER XXXVIII",
+      "CHAPTER XXXIX",
+      "CHAPTER XL",
+      "CHAPTER XLI",
+      "CHAPTER XLII",
+      "CHAPTER XLIII",
+      "CHAPTER XLIV",
+      "CHAPTER XLV",
+      "CHAPTER XLVI",
+      "CHAPTER XLVII",
+      "CHAPTER XLVIII"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Class and marriage pressures",
+      "References to slavery"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 48,
+    "word_count": 159610,
+    "kept_blocks": 1841,
+    "omitted_blocks": 54,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 132,
+        "preview": "The Project Gutenberg eBook of Mansfield Park This eBook is for the use of anyone anywhere in the Un"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2905,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK MANSFIELD PARK *** Updated editions will replace the previous"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "MANSFIELD PARK"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "(1814)"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "By Jane Austen"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER I"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER II"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER III"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER V"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER X"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXIV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXVI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXVII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXVIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXIX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXIV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXVI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXVII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXVIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXIX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XL"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLIV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLVI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLVII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLVIII"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "e8245682c1e7074d891cdd32c1dbb17f7880ad6aa58e1e1c709266b06007add2",
+    "html_sha256": "239b16120ce2ddf244c0b0fcf07bbf7a665168b2cd337e48b4b875fde835bc3f",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-141-mansfield-park/chapters/001.txt",
+      "sha256": "d2a219cddb1b87085592fa1d52000d3300a9476e019eef22138d370424399482",
+      "bytes": 17177
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/002.txt",
+      "sha256": "09b08e1a6dfff282ff2cfc6b744858f47b666286c31395467d974b7b66180ff6",
+      "bytes": 20855
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/003.txt",
+      "sha256": "ad25f4c4d0000e0dde52eef97282d209770456c5004fc6afde94a3f18be5018e",
+      "bytes": 20362
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/004.txt",
+      "sha256": "d5745187bf8fa68e5c702be812529311122476feca0d22962854b41ed497cb3d",
+      "bytes": 19667
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/005.txt",
+      "sha256": "2da4cb760c40c414cedf7c4cbd0e7445432c2b1415d16d3470c2a7bd32cec811",
+      "bytes": 15649
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/006.txt",
+      "sha256": "98c951084d1c6011989661c4bbe27bbc9036c40df88096d3cae7418e73751d1b",
+      "bytes": 21052
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/007.txt",
+      "sha256": "5dcda6fb0b20443d5343ec86b4f92c3c66e84491a5450241fb748a408e2b4056",
+      "bytes": 23336
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/008.txt",
+      "sha256": "5b80678a37f54c471ea5cf48b6bbb43be678c390840d44b7d98540f21ab1707d",
+      "bytes": 15894
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/009.txt",
+      "sha256": "ef16d12cdf851a5053f3a61f8cea3950d4f220d5bf82bd2a87d27ed1c8f1bfa8",
+      "bytes": 25197
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/010.txt",
+      "sha256": "ac7a293c3fec4f8bcb6d712f4a9d347d46e646d8a67e4652fea750ff50665820",
+      "bytes": 18459
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/011.txt",
+      "sha256": "9122fd3d7dda4e3cbbe903c072d54ee7f6d9a65a94d602246100d1514595cdf7",
+      "bytes": 13594
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/012.txt",
+      "sha256": "e393feaf51875531981506846453ef9cd8dc86315b705313ee6aafd76eeac95e",
+      "bytes": 12496
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/013.txt",
+      "sha256": "051d1088a34b7ba28822a21bb28704fa3c3fd32ede880d8ec526d059feaec6dd",
+      "bytes": 17562
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/014.txt",
+      "sha256": "dd3e69576cb93b12ac532cdd6a80e78ce34845cd81473ce972841bebc35bf27b",
+      "bytes": 14820
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/015.txt",
+      "sha256": "e853e27685d37907ce444ce80e6db12b4dab125d2637ddb20d8cd770f84d5eda",
+      "bytes": 21721
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/016.txt",
+      "sha256": "032905302b888b9d45e90c1c08c6cec4406ef43f5f38b7fd3607d1223c2d1ea4",
+      "bytes": 13787
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/017.txt",
+      "sha256": "91b2fb750594b7af1d1d9ceb0ea8935e4ce49eab3b441494d0afcf59eaae9d70",
+      "bytes": 11067
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/018.txt",
+      "sha256": "b67e4d807c2952d00686948f1d7f3d9be1cc33a8e1f051cdc5d0538cb4dc0698",
+      "bytes": 17257
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/019.txt",
+      "sha256": "e36b309c4f08c069e962bfdfc812b841da1737b45525345c7cc8a2845966a3cb",
+      "bytes": 23951
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/020.txt",
+      "sha256": "93947ee7fd27840fe8cfed7aad1612f26db0be7a599da310b258efaf33d0feb9",
+      "bytes": 16209
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/021.txt",
+      "sha256": "a410635db3d8db7fc80555fc0f3cf1c707034ed0d79734c5a78b8878fcf82ed2",
+      "bytes": 16896
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/022.txt",
+      "sha256": "493d3c7f5004f71e5add371b88bce84e5fde3581da5fffd5df38ad5f4f82de9a",
+      "bytes": 22669
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/023.txt",
+      "sha256": "4130e87d55ed5136d306d6e720c60694daf22347b8d8cc07637c8387dd344e99",
+      "bytes": 22394
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/024.txt",
+      "sha256": "0ae4ce6cdd5df9e241560042c4353a63d57617c174b1dfbddf8a810533c8e9ae",
+      "bytes": 17612
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/025.txt",
+      "sha256": "7dc0b410f631d46733f38be8500fd0f85190d00e9158c00d7a4e81583bd23ab5",
+      "bytes": 27142
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/026.txt",
+      "sha256": "013dbc1a16fe40f6dde6d91afa11e821e0d99f73eb51a93a5e9bc832b2709c9f",
+      "bytes": 17423
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/027.txt",
+      "sha256": "535f3cc328e0b210f802057e6a6210a91d2ae3e2ccb57c69ff15268b5e04c345",
+      "bytes": 21682
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/028.txt",
+      "sha256": "90d2ba9ffd12289908922de0e0fa41223880cfcda3888f05ae57b641c7070653",
+      "bytes": 18685
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/029.txt",
+      "sha256": "779d04a712dde9dab4aeaa7f5def5c3b0399c863d8e9c73175122358020097e8",
+      "bytes": 16151
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/030.txt",
+      "sha256": "dfd8ba2297f378b751bcffcbebda79c586399f755f613281ee1c15d6c7b77697",
+      "bytes": 13638
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/031.txt",
+      "sha256": "555639a07962c3582df1b6708ec3c24ab8be5f61694490c816c4a289eb724f63",
+      "bytes": 20541
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/032.txt",
+      "sha256": "1f9800f5bdfcc937143aada185bcd7777e2cbef5f8b46535064579f3437ceb87",
+      "bytes": 28692
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/033.txt",
+      "sha256": "a515e5bdef4f7f0f2021e7fc2851667cb240fe9267d98fc53cea2bfcce3a303d",
+      "bytes": 15897
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/034.txt",
+      "sha256": "d92e04a77c91cebb273998031a4de2999b84f0d0e07e27052d8e619278745d63",
+      "bytes": 22119
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/035.txt",
+      "sha256": "a8c715a53e3a455e72d54ad215b6335389a75f436f299c6d71b146702823611f",
+      "bytes": 20510
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/036.txt",
+      "sha256": "ac741b72700c7193f7b94c464d3785ead640efdfb08b4d00bd868f41e4c73b6e",
+      "bytes": 19218
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/037.txt",
+      "sha256": "50b7da700de0af78525d12340289d87e7ec660f031f285b83715190ed42d0a37",
+      "bytes": 17707
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/038.txt",
+      "sha256": "2234d83786715d098ad1aa56f0d98c96b1656e22a52a7a1c33428095509e1183",
+      "bytes": 26373
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/039.txt",
+      "sha256": "c2d112388568d87e871d3e2f78ddab4105263e9e05b0d0af9c4d0cde6b8be1cb",
+      "bytes": 9242
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/040.txt",
+      "sha256": "cb870b33eb90d5883b71620e7a1102ebd3a4fa0ce2da566a30d6654f4c14fdcb",
+      "bytes": 12454
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/041.txt",
+      "sha256": "2a3aa8a6848928c5bb14b6061d601d1a1af6424ef4c91cf80b5fd7112c24642f",
+      "bytes": 16620
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/042.txt",
+      "sha256": "6e640c83d2dff1495c5c422fba3fa1060385e6da373da9b92918421774f8ca78",
+      "bytes": 12080
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/043.txt",
+      "sha256": "5666257dc67aa14e535da7d447808c9ca92b1e14ba1df01499b6d3b3126eb5b3",
+      "bytes": 9808
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/044.txt",
+      "sha256": "938458581fa735bdb5733bdf71d33555221a40daada1bbaa5035f055bb803ef4",
+      "bytes": 17748
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/045.txt",
+      "sha256": "1d6b7e0775f7caa9510700422f8dcdf62f1835bd32c7fa7da2749aabc19cb954",
+      "bytes": 15984
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/046.txt",
+      "sha256": "d5965a460faf1e0401a3fd8e4221c154e72f0bca3b58f68d337deaeffd708fa9",
+      "bytes": 20747
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/047.txt",
+      "sha256": "bb0b7935622e3686e94066df52ca4212e5f04c12974ba7fc4fa1b05d16f15956",
+      "bytes": 25205
+    },
+    {
+      "path": "books/pg-141-mansfield-park/chapters/048.txt",
+      "sha256": "7546108fd3e57bbf340c2a36a9974392abed2c1c9874a3761f38d0a7494162c7",
+      "bytes": 25960
+    }
+  ]
+}

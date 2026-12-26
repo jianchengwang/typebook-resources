@@ -1,0 +1,708 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 161,
+  "slug": "pg-161-sense-and-sensibility",
+  "title": "Sense and Sensibility",
+  "title_i18n": {
+    "en": "Sense and Sensibility",
+    "zh-CN": "理智与情感",
+    "ja": "分別と多感"
+  },
+  "author": "Jane Austen",
+  "authors_catalog": "Austen, Jane",
+  "catalog_title": "Sense and Sensibility",
+  "original_language": "en",
+  "genre": "romance",
+  "description_i18n": {
+    "en": "A move to a small cottage brings two sisters very different tests of the heart. Each has her own way of keeping a secret.",
+    "zh-CN": "搬进乡间小屋后，两姐妹各自遇到感情难题。她们保守秘密的方式却截然不同。",
+    "ja": "小さな家に移った姉妹に、それぞれ恋の試練が訪れる。秘密の守り方も二人はまるで違う。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/161/pg161-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/161/pg161.rdf",
+  "text_sha256": "fb908110bd43ddb6f09729dc33ecb098a08f852ad744e08700fd591287fa41a9",
+  "page_sha256": "7774e1841dca72b66bb5eb14c845fe9059b7230ab0e66751d7df778fe89e0861",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1817,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 50,
+    "word_count": 118751,
+    "selected_text_sha256": "62ef304f2eb8388cbc0b0acc0c370e8371207832aa8acc1b04b8584fac622d61",
+    "section_titles": [
+      "CHAPTER I.",
+      "CHAPTER II.",
+      "CHAPTER III.",
+      "CHAPTER IV.",
+      "CHAPTER V.",
+      "CHAPTER VI.",
+      "CHAPTER VII.",
+      "CHAPTER VIII.",
+      "CHAPTER IX.",
+      "CHAPTER X.",
+      "CHAPTER XI.",
+      "CHAPTER XII.",
+      "CHAPTER XIII.",
+      "CHAPTER XIV.",
+      "CHAPTER XV.",
+      "CHAPTER XVI.",
+      "CHAPTER XVII.",
+      "CHAPTER XVIII.",
+      "CHAPTER XIX.",
+      "CHAPTER XX.",
+      "CHAPTER XXI.",
+      "CHAPTER XXII.",
+      "CHAPTER XXIII.",
+      "CHAPTER XXIV.",
+      "CHAPTER XXV.",
+      "CHAPTER XXVI.",
+      "CHAPTER XXVII.",
+      "CHAPTER XXVIII.",
+      "CHAPTER XXIX.",
+      "CHAPTER XXX.",
+      "CHAPTER XXXI.",
+      "CHAPTER XXXII.",
+      "CHAPTER XXXIII.",
+      "CHAPTER XXXIV.",
+      "CHAPTER XXXV.",
+      "CHAPTER XXXVI.",
+      "CHAPTER XXXVII.",
+      "CHAPTER XXXVIII.",
+      "CHAPTER XXXIX.",
+      "CHAPTER XL.",
+      "CHAPTER XLI.",
+      "CHAPTER XLII.",
+      "CHAPTER XLIII.",
+      "CHAPTER XLIV.",
+      "CHAPTER XLV.",
+      "CHAPTER XLVI.",
+      "CHAPTER XLVII.",
+      "CHAPTER XLVIII.",
+      "CHAPTER XLIX.",
+      "CHAPTER L."
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Bereavement and financial hardship"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 50,
+    "word_count": 118751,
+    "kept_blocks": 1859,
+    "omitted_blocks": 56,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 128,
+        "preview": "The Project Gutenberg eBook of Sense and Sensibility This eBook is for the use of anyone anywhere in"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2906,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK SENSE AND SENSIBILITY *** Updated editions will replace the p"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "Sense and Sensibility"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Jane Austen"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "(1811)"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER I"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER II"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER III"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER V"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER X"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXIV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXVI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXVII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXVIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXIX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXIV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXVI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXVII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXVIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXXIX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XL"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLIV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLV"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLVI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLVII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLVIII"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XLIX"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER L"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "62ef304f2eb8388cbc0b0acc0c370e8371207832aa8acc1b04b8584fac622d61",
+    "html_sha256": "fb908110bd43ddb6f09729dc33ecb098a08f852ad744e08700fd591287fa41a9",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/001.txt",
+      "sha256": "f7969c8d5d45a28bf49532e3fd4d398caf3e6c33ccbb201ad32cf604f5e7ed37",
+      "bytes": 8939
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/002.txt",
+      "sha256": "ad5b45715c9ff9828deda5c9d947982cb9903c648c3607c477a356ff18beec54",
+      "bytes": 10898
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/003.txt",
+      "sha256": "96da89aefed88d65a96e840c0da1c8085ab7e11352870fd49b487c5cc847920e",
+      "bytes": 8903
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/004.txt",
+      "sha256": "0ba41b6a5f6567960a90c1e532c52fcc41e239e91f5054a99808feb807a93204",
+      "bytes": 11100
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/005.txt",
+      "sha256": "3a076e7a1f6c49e785dcd7a910135c495fa6f4bf37628ac4bd0f9db1ca2981f4",
+      "bytes": 5866
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/006.txt",
+      "sha256": "8343f08b89de86f362498003ad10a423ba53265eac0c0510b278406784814e94",
+      "bytes": 7517
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/007.txt",
+      "sha256": "b69984dc7aa3c0f6d0a1eed2958232312d162c3d5a67dff29775430ae3b85c53",
+      "bytes": 7400
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/008.txt",
+      "sha256": "e63e5847532729873cad8f3fc8e99730b2fea0aa9fbf26002a9ee8951ad0c9d9",
+      "bytes": 7106
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/009.txt",
+      "sha256": "cdbaffb185f29f7ae7f1e6980557b89f1658af1cfe85fcd92180285ef8c278a4",
+      "bytes": 10618
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/010.txt",
+      "sha256": "90d5cbb4e2c43ab16a5e2fe171a379276685ee521a0705dd6fc3e1e94f8882c0",
+      "bytes": 12119
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/011.txt",
+      "sha256": "cebb9fcc27d1264a73a22a2bc93938f59bb56b36165d5bd20e1ff77722b2161c",
+      "bytes": 8483
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/012.txt",
+      "sha256": "d60a559dd2804a755a14795b4c5b4874f03c62372b0389be4f32e5dad278a655",
+      "bytes": 9331
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/013.txt",
+      "sha256": "3045fca12867cca02e09fe0cb5bc42c6227d92423a292bc61a5e5a7d1f75c215",
+      "bytes": 11871
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/014.txt",
+      "sha256": "d153614436791ba592b7740676b65c7aff41d956b3694985a0f80abb49f1ce87",
+      "bytes": 8484
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/015.txt",
+      "sha256": "d2fdda42a5ad4ccd82af50936bc55b515382cea62a47e59355f1f842b9ae8863",
+      "bytes": 14483
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/016.txt",
+      "sha256": "49d34469271617dd2a57ca7a5b60382c9da73083450ac8bff4bc8091439df32d",
+      "bytes": 11609
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/017.txt",
+      "sha256": "713a6d74b47085bb39e4739559495871e617e7e2597320c2b954117807b55e74",
+      "bytes": 9444
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/018.txt",
+      "sha256": "7d3fcc33b1c9479c352422b5142430b54b17848a67e181c0b352ca5280426bdb",
+      "bytes": 8831
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/019.txt",
+      "sha256": "86d944e43bf133f76f5599b75fe65d504a3bf36ec765e4bac7b492c12d8a0c8a",
+      "bytes": 16363
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/020.txt",
+      "sha256": "9b193974ba5c791aa3bee993cd66479939619f6f2eebc087426e7fdb4859661b",
+      "bytes": 13245
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/021.txt",
+      "sha256": "320f5b2c19c828497fa7683c9a44d60f71d749d12ab6f7b6ec780dd309c7605d",
+      "bytes": 16855
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/022.txt",
+      "sha256": "758e396983d429195553dae2a12fbd53e584af8f38b927f45a73a97d008ef51d",
+      "bytes": 15827
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/023.txt",
+      "sha256": "ae954e573fc4d215a2a857bcf7d7b4eed2482485b88ab0e044c9c03d6bbb2b4b",
+      "bytes": 13745
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/024.txt",
+      "sha256": "119753243b2a16de07efb73120347a9890c791bf0ff3e91db8520fad7d49094d",
+      "bytes": 11774
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/025.txt",
+      "sha256": "54d4d25ba87b9ba44d92115655dffbb75c1de16236486edcd9a3202b7d57fbff",
+      "bytes": 10938
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/026.txt",
+      "sha256": "6706bd33e59715ec3e7b78b304f65bea2f7a32ad8574c675611e23f10b19db84",
+      "bytes": 14518
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/027.txt",
+      "sha256": "8526d70b45849359a56ae2c3faadad7e7ae633059260f5df2b556322d68a0c9e",
+      "bytes": 14422
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/028.txt",
+      "sha256": "ce47549529da9fae32b5fe50595e88ec3c564453d0c49004c8cb7a9ccbf6d32f",
+      "bytes": 8382
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/029.txt",
+      "sha256": "445a2f0b2837400798c7439981bcef2601cb9467690b30fc36cc07f1981a2251",
+      "bytes": 21533
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/030.txt",
+      "sha256": "29fd08a899e06b30276c479e11a81c3f9a5ef0792751295f2248baca90a205c7",
+      "bytes": 16679
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/031.txt",
+      "sha256": "1b7ea90a52f5e2051e9418cf03c3d7061854f32644bd2b4f869516fb7a29bdf2",
+      "bytes": 21497
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/032.txt",
+      "sha256": "6399d154b4855d7f7da2afa8c64cfc76b5d12915707e8ef71bfcb22d3711a8e4",
+      "bytes": 14736
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/033.txt",
+      "sha256": "2ea87e57fb9b7201537a2c2ad78d65fd9b98eb76e61da68234239dfd22252428",
+      "bytes": 17018
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/034.txt",
+      "sha256": "91a0138805cfd1d7ca388ec74def1d2ece0db54f20b6aa4a184de22d938f6d2a",
+      "bytes": 15408
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/035.txt",
+      "sha256": "9dae9d42c04e6fe870b64250f21c7a072289a6f507bd8f59be3f2bae9317ad27",
+      "bytes": 13216
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/036.txt",
+      "sha256": "1e3be10f34f600a9fceb1b69ef5df4a819b67f8651923da3e652cc66245f6784",
+      "bytes": 17531
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/037.txt",
+      "sha256": "cb1b2abd292de1dfb2b5dbc598e00f883d8a4c9301b96a0cfd996c2b018c5c71",
+      "bytes": 24881
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/038.txt",
+      "sha256": "3e336d0c9d8813b51d186a014a2d5067a672dc043dd48aa42a428de59564b4f3",
+      "bytes": 16795
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/039.txt",
+      "sha256": "1503dfaeba5f13fd400aea9b278cd90f15cea89dfb25358169d297b83826dcf2",
+      "bytes": 11327
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/040.txt",
+      "sha256": "dcf3284fe732c0211f7c65bfce8506ce132445d30d1aace4cee9d0a49d645303",
+      "bytes": 14558
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/041.txt",
+      "sha256": "eaaf2aa6346b8c9dae8ee615da2d6e9d42a919198dedf625629a2dda49b9de70",
+      "bytes": 14703
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/042.txt",
+      "sha256": "205c2543643ad1fa68f5635b7e5debfb3d5030592594c2f4b198f87186b1eba6",
+      "bytes": 10403
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/043.txt",
+      "sha256": "3373efe21318587e9f90214aa9bb29a4057802be70239a3306c84cb74eb4db86",
+      "bytes": 19837
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/044.txt",
+      "sha256": "0a1c746f062faf0e992e84898eed5dea9fe7c7fb4d0fbd5397a01f5a469add65",
+      "bytes": 30661
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/045.txt",
+      "sha256": "67dea2c571599ace17ec26ab4a502b5053159412e199302cc91c61956f16e7a1",
+      "bytes": 12269
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/046.txt",
+      "sha256": "d06d752da17c6d71d528a12fcc4b302cd18ab25decce72e1ae9fe3c3cc642c11",
+      "bytes": 16547
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/047.txt",
+      "sha256": "38b2763d9dac621eab5c8f5a0f6164ca7865798d1c2675422dd389376a700097",
+      "bytes": 13766
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/048.txt",
+      "sha256": "a3b811be15c81ac61a4b97b4dfb5fc76b9fc20a95881bf651d8d82cac1d31a8d",
+      "bytes": 7403
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/049.txt",
+      "sha256": "0382c786d9737bada81fc25e537b06a84e81a5b7f1a068dc4f21d6561f3c8b67",
+      "bytes": 23998
+    },
+    {
+      "path": "books/pg-161-sense-and-sensibility/chapters/050.txt",
+      "sha256": "5fc47bae894b791b98bf20739b3731003401b62d92a2b4ce010d955989c8f4c4",
+      "bytes": 14576
+    }
+  ]
+}

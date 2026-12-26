@@ -1,0 +1,988 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 969,
+  "slug": "pg-969-the-tenant-of-wildfell-hall",
+  "title": "The Tenant of Wildfell Hall",
+  "title_i18n": {
+    "en": "The Tenant of Wildfell Hall",
+    "zh-CN": "荒野庄园的房客",
+    "ja": "ワイルドフェル・ホールの住人"
+  },
+  "author": "Anne Brontë",
+  "authors_catalog": "Brontë, Anne",
+  "catalog_title": "The Tenant of Wildfell Hall",
+  "original_language": "en",
+  "genre": "society",
+  "description_i18n": {
+    "en": "When a painter and her young son move into a deserted mansion, the neighbours are quick to invent a past for her.",
+    "zh-CN": "女画家带着幼子搬进一座空置已久的庄园。邻居们很快就替她编出了种种身世。",
+    "ja": "長く空き家だった館に画家と幼い息子が移り住むと、近所の人たちは彼女の過去をうわさし始める。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/969/pg969-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/969/pg969.rdf",
+  "text_sha256": "1716f2955dc18f30785c1b366c3208a3a4e0ec4cb705089075f89f46da4b2b8f",
+  "page_sha256": "2f85ead3e308237e5f7ecdff455ad7de9635ed00e12dc26853d05258c9cc0d89",
+  "extraction": {
+    "start_id": "chap01",
+    "end_text": "Printed by SPOTTISWOODE, BALLENTYNE & CO. LTD. Colchester, London & Eton, England."
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1849,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 53,
+    "word_count": 164490,
+    "selected_text_sha256": "dced6ad3074cc949216220ec603d4e8193cacfa9032aaeaf4d0839d68b424586",
+    "section_titles": [
+      "CHAPTER I",
+      "CHAPTER II",
+      "CHAPTER III",
+      "CHAPTER IV",
+      "CHAPTER V",
+      "CHAPTER VI",
+      "CHAPTER VII",
+      "CHAPTER VIII",
+      "CHAPTER IX",
+      "CHAPTER X",
+      "CHAPTER XI",
+      "CHAPTER XII",
+      "CHAPTER XIII",
+      "CHAPTER XIV",
+      "CHAPTER XV",
+      "CHAPTER XVI",
+      "CHAPTER XVII",
+      "CHAPTER XVIII",
+      "CHAPTER XIX",
+      "CHAPTER XX",
+      "CHAPTER XXI",
+      "CHAPTER XXII",
+      "CHAPTER XXIII",
+      "CHAPTER XXIV",
+      "CHAPTER XXV",
+      "CHAPTER XXVI",
+      "CHAPTER XXVII",
+      "CHAPTER XXVIII",
+      "CHAPTER XXIX",
+      "CHAPTER XXX",
+      "CHAPTER XXXI",
+      "CHAPTER XXXII",
+      "CHAPTER XXXIII",
+      "CHAPTER XXXIV",
+      "CHAPTER XXXV",
+      "CHAPTER XXXVI",
+      "CHAPTER XXXVII",
+      "CHAPTER XXXVIII",
+      "CHAPTER XXXIX",
+      "CHAPTER XL",
+      "CHAPTER XLI",
+      "CHAPTER XLII",
+      "CHAPTER XLIII",
+      "CHAPTER XLIV",
+      "CHAPTER XLV",
+      "CHAPTER XLVI",
+      "CHAPTER XLVII",
+      "CHAPTER XLVIII",
+      "CHAPTER XLIX",
+      "CHAPTER L",
+      "CHAPTER LI",
+      "CHAPTER LII",
+      "CHAPTER LIII"
+    ],
+    "section_count_note": "53 chapters. The introductory essay, preface, printer credit and the two notes referring to prefatory matter stay in the source."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Domestic abuse",
+      "Alcohol misuse"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 53,
+    "word_count": 164490,
+    "kept_blocks": 3148,
+    "omitted_blocks": 99,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 144,
+        "preview": "The Project Gutenberg eBook of The Tenant of Wildfell Hall This eBook is for the use of anyone anywh"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2908,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE TENANT OF WILDFELL HALL *** Updated editions will replace"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 5,
+        "preview": "The Tenant of Wildfell Hall"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Anne Brontë"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 7,
+        "preview": "WITH AN INTRODUCTION BY MRS HUMPHREY WARD"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 7,
+        "preview": "LONDON JOHN MURRAY, ALBEMARLE STREET, W. 1920"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 36,
+        "preview": "This Table of Contents contains the original chapter headings that were present in the first printed"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "I. A Discovery"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "II. An Interview"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "III. A Controversy"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "IV. The Party"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "V. The Studio"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "VI. Progression"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "VII. The Excursion"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "VIII. The Present"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 6,
+        "preview": "IX. A Snake in the Grass"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 6,
+        "preview": "X. A Contract and a Quarrel"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "XI. The Vicar Again"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 6,
+        "preview": "XII. A Tête-à-Tête and a Discovery"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 5,
+        "preview": "XIII. A Return to Duty"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XIV. An Assault"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 6,
+        "preview": "XV. An Encounter and its Consequences"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 5,
+        "preview": "XVI. The Warnings of Experience"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XVII. Further Warnings"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XVIII. The Miniature"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XIX. An Incident"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "XX. Persistence"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "XXI. Opinions"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "XXII. Traits of Friendship"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 5,
+        "preview": "XXIII. First Weeks of Matrimony"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXIV. First Quarrel"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXV. First Absence"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXVI. The Guests"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXVII. A Misdemeanour"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXVIII. Parental Feelings"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXIX. The Neighbour"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXX. Domestic Scenes"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXXI. Social Virtues"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "XXXII. Comparisons: Information Rejected"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXXIII. Two Evenings"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "XXXIV. Concealment"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "XXXV. Provocations"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXXVI. Dual Solitude"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "XXXVII. The Neighbour Again"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "XXXVIII. The Injured Man"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 5,
+        "preview": "XXXIX. A Scheme of Escape"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XL. A Misadventure"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 8,
+        "preview": "XLI. “Hope Springs Eternal in the Human Breast”"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XLII. A Reformation"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "XLIII. The Boundary Past"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XLIV. The Retreat"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "XLV. Reconciliation"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XLVI. Friendly Counsels"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XLVII. Startling Intelligence"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "XLVIII. Further Intelligence"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 1,
+        "preview": "XLIX."
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "L. Doubts and Disappointments"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "LI. An Unexpected Occurrence"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "LII. Fluctuations"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 2,
+        "preview": "LIII. Conclusion"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "LIST OF ILLUSTRATIONS"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "Portrait of Anne Brontë"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "Moorland Scene, Haworth"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 5,
+        "preview": "Moorland scene (with water): Haworth"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 5,
+        "preview": "Moorland scene (with cottage), Haworth"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 5,
+        "preview": "Blake Hall—The Approach (Grassdale Manor)"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "Blake Hall—Front (Grassdale Manor)"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 4,
+        "preview": "Blake Hall—Side (Grassdale Manor)"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 1,
+        "preview": "INTRODUCTION"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 95,
+        "preview": "Anne Brontë serves a twofold purpose in the study of what the Brontës wrote and were. In the first p"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 270,
+        "preview": "Many years after Anne’s death her brother-in-law protested against a supposed portrait of her, as gi"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 123,
+        "preview": "That the author of “Wildfell Hall” should ever have delighted in the Gondals, should ever have writt"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 418,
+        "preview": "But already in 1841, when we first hear of the Gondals and Solala Vernon, the material for quite oth"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 258,
+        "preview": "That story was, no doubt, the elaboration of Branwell’s diseased fancy during the three years which "
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 107,
+        "preview": "But Anne was not strong enough, her gift was not vigorous enough, to enable her thus to transmute ex"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 265,
+        "preview": "“Hers was naturally a sensitive, reserved, and dejected nature. She hated her work, but would pursue"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 55,
+        "preview": "The measure of misconstruction and abuse, therefore, which her book brought upon her she bore, says "
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 157,
+        "preview": "In spite of misconstruction and abuse, however, “Wildfell Hall” seems to have attained more immediat"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 243,
+        "preview": "And there was and is a considerable narrative ability, a sheer moral energy in “Wildfell Hall,” whic"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "fnref-1",
+        "words": 193,
+        "preview": "The same world of difference appears between her poems and those of her playfellow and comrade, Emil"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 81,
+        "preview": "There is a spot, ’mid barren hills,\nWhere winter howls, and driving rain;\nBut, if the dreary tempest"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 36,
+        "preview": "Anne’s verses, written from one of the houses where she was a governess, express precisely the same "
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 65,
+        "preview": "For yonder garden, fair and wide,\nWith groves of evergreen,\nLong winding walks, and borders trim,\nAn"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 122,
+        "preview": "A similar parallel lies between Anne’s lines “Domestic Peace,”—a sad and true reflection of the terr"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 74,
+        "preview": "And so we are brought back to the point from which we started. It is not as the writer of “Wildfell "
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 260,
+        "preview": "“When my thoughts turn to Anne,” said Charlotte many years earlier, “they always see her as a patien"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "MARY A. WARD."
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "fnref-2",
+        "words": 6,
+        "preview": "AUTHOR’S PREFACE[2] TO THE SECOND EDITION"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 145,
+        "preview": "While I acknowledge the success of the present work to have been greater than I anticipated, and the"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 199,
+        "preview": "My object in writing the following pages was not simply to amuse the Reader; neither was it to grati"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 240,
+        "preview": "As the story of “Agnes Grey” was accused of extravagant over-colouring in those very parts that were"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 253,
+        "preview": "I would not be understood to suppose that the proceedings of the unhappy scapegrace, with his few pr"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 217,
+        "preview": "One word more, and I have done. Respecting the author’s identity, I would have it to be distinctly u"
+      },
+      {
+        "reason": "before-explicit-start",
+        "source_id": "",
+        "words": 3,
+        "preview": "July 22nd, 1848."
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 12,
+        "preview": "Printed by SPOTTISWOODE, BALLENTYNE & CO. LTD. Colchester, London & Eton, England."
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 1,
+        "preview": "Footnotes:"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "fn-1",
+        "words": 15,
+        "preview": "[1] Introduction to Wuthering Heights, p. xl. “Still, as I mused the naked room,” &c."
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "fn-2",
+        "words": 22,
+        "preview": "[2] This Preface is now printed here for the first time in a collected edition of the works of the B"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "dced6ad3074cc949216220ec603d4e8193cacfa9032aaeaf4d0839d68b424586",
+    "html_sha256": "1716f2955dc18f30785c1b366c3208a3a4e0ec4cb705089075f89f46da4b2b8f",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/001.txt",
+      "sha256": "cc3c028a4ef97396e6e695b86a1902464f6eadaf49c5c35f15e281039ce3bac2",
+      "bytes": 22267
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/002.txt",
+      "sha256": "4f4154237298fb9744d0ede925bf70db1f1f081d3dd35579c7e4a546e6685a51",
+      "bytes": 11681
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/003.txt",
+      "sha256": "d2b766000e31aa587d5042d610e09701673594bd00c859f892cba7cd60fd4151",
+      "bytes": 17741
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/004.txt",
+      "sha256": "27a0a784045ab406c1ef224c8072e0674612e7eedd31dea98e444e7bb9090314",
+      "bytes": 18709
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/005.txt",
+      "sha256": "5ffb63f2a41e04a6b3312c60f1ab702800b72e83790745b4f10532a9ab565ccf",
+      "bytes": 8788
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/006.txt",
+      "sha256": "dfb4742dee5e651454dda23aee8eb0e1395a93512c8bb77348091d072a36be91",
+      "bytes": 17160
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/007.txt",
+      "sha256": "04f966ad5556823151f6afb7440ced5ba685dcba939aeafe888ca7b96f1854ca",
+      "bytes": 24399
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/008.txt",
+      "sha256": "5794c89f03a03299c7696b4336e01e4018012d76e1cb2fb23646ccccff8f3de4",
+      "bytes": 10829
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/009.txt",
+      "sha256": "e4ea7061a71d02f10b9498ac5c54e427e69c1de368543932d724aef75ad3ad39",
+      "bytes": 24580
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/010.txt",
+      "sha256": "d430848a3b375eec8a69af518c980abaeec3d05a317d635c01b0873db7146651",
+      "bytes": 10026
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/011.txt",
+      "sha256": "d5feb1493206ce5b4cbecbd6f280f1ef7b206e2cf3e8df06a6e273c28ff27245",
+      "bytes": 9963
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/012.txt",
+      "sha256": "060eeffa387723837ab9d18190431440685e376dcafea2c0718a2e25277f2ef6",
+      "bytes": 20543
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/013.txt",
+      "sha256": "f82c69f256fc86142d369326864a00b44efdcc1e1af521f0059abdf49e3c5a50",
+      "bytes": 9498
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/014.txt",
+      "sha256": "1b6b3fdda67e957517f3f31333368eca6dca660f4e03e36f6e6398223f7c885e",
+      "bytes": 14579
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/015.txt",
+      "sha256": "9fd717685265225f233454aa57ab405ebe58220a104c8e4c8da1f790c8b88a37",
+      "bytes": 16204
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/016.txt",
+      "sha256": "1b3a9b62a218f3507b182c2d0fc8e9185a9e528ecca089d33174af0fa022cfa0",
+      "bytes": 25744
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/017.txt",
+      "sha256": "96f4efe6269e11d2f9440957420fdcf9f56c1d729c529e3c6f751b8ac343c026",
+      "bytes": 17120
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/018.txt",
+      "sha256": "e9f3b257ad33b79b872ee2f6d0325ecb90fa0f5cf062a3b07819ba0e1e6216a9",
+      "bytes": 26039
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/019.txt",
+      "sha256": "593710dc0dd99142119f52b9dd4f02b6d6f7f204f0159c9354c7296937b6b8ed",
+      "bytes": 12332
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/020.txt",
+      "sha256": "c9556885164dc60d4e6d44f2910cfb7353976f695ceecd595e989e3e5d0faa6f",
+      "bytes": 16586
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/021.txt",
+      "sha256": "6eafa6346bc618834b8c7229c87c7df85ab023fca29c5a1630c0dda1be7def23",
+      "bytes": 9705
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/022.txt",
+      "sha256": "cc7c8f307b4126e9b094bb7752e33bd9ad570e6bf24e07e5f49da933fad20ef4",
+      "bytes": 32728
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/023.txt",
+      "sha256": "cfafcfa6cd0078f92f011cb9c858959cbca819d9a6149a7035cd6acd5e80bcc4",
+      "bytes": 11312
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/024.txt",
+      "sha256": "a4bdceb8ddf45a3f4b1488fa0dd80c0b4d17c0a58482e982a834980043bd5674",
+      "bytes": 17819
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/025.txt",
+      "sha256": "b943a446cbc0b5743e1d744f5cc9c98fb5918ed682d5719be7cdc84689254c57",
+      "bytes": 23466
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/026.txt",
+      "sha256": "3ee4bfde80c6944e218fb3448c95ccea81fe60d25930311e6c3411f4a7163141",
+      "bytes": 6003
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/027.txt",
+      "sha256": "fea2e86778f824b502f4ad15b9dbc96f6ad32a457c2abc7aac15ce2cc739f841",
+      "bytes": 13573
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/028.txt",
+      "sha256": "f906bc612d1589bc43aa45dfd6bf4d3ac7c28367d8f4655f229abfc69ae24158",
+      "bytes": 6332
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/029.txt",
+      "sha256": "74f216833b2cf4acdd9f8363750aab2765b379d02dfea109810e7af97a48d393",
+      "bytes": 12510
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/030.txt",
+      "sha256": "7cd4926615eb115bae82e5eaa64c130e75be0583695a6b00f99d244ea0c51127",
+      "bytes": 24065
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/031.txt",
+      "sha256": "d6730e715e51c49bfd00e84a4d97d4dc6e98d16bd1e07ba77297fe5306732a8b",
+      "bytes": 25626
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/032.txt",
+      "sha256": "ef55dbcc8018ad236d57147900f466c68a8e7e54d396da04269ffe424e607b43",
+      "bytes": 25963
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/033.txt",
+      "sha256": "7e33ccaecff10f63ee31eea239d9ea8716ee1005a24a0e647b13b01f09bce4d8",
+      "bytes": 27114
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/034.txt",
+      "sha256": "8b5145128d7d05934f7905170a6e09203d1a0d1ef49b015125a64695457d2f85",
+      "bytes": 10225
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/035.txt",
+      "sha256": "3de3a05f084caca9120faa5605cb00644e9cb88cdbd6abdfc7b62ecde2363307",
+      "bytes": 12663
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/036.txt",
+      "sha256": "457f1d6cad4a238ea00e942bc4e025580ffe36d31cbd345c97e353fa916737d0",
+      "bytes": 10413
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/037.txt",
+      "sha256": "d56c0ec253c5ce49555f6aa6d1dafc8ea3527f00397a2c010ef995dc4d1f5102",
+      "bytes": 22854
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/038.txt",
+      "sha256": "58bcb2e0cfd33878b715a631a2be96763a37f032846219663cb7321185788465",
+      "bytes": 18039
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/039.txt",
+      "sha256": "a91cfc0e01a8910bf753325201d06d5e18f112ccc5d86c0ee3a5a51478862ba8",
+      "bytes": 29103
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/040.txt",
+      "sha256": "fed39d5ff10570a966688cee0ddebaf92f671c543190e836138d022667ee9dd7",
+      "bytes": 9541
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/041.txt",
+      "sha256": "76f23d96c817673f517b1bf69a5244ef5822c94e5b8bf3f711c3fcb8456460f3",
+      "bytes": 15653
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/042.txt",
+      "sha256": "720ea78b5db7ddaa786831ddd786ec8ce46f877e5a7dea92cabd579b017adfcd",
+      "bytes": 10118
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/043.txt",
+      "sha256": "e9ba2e3fc5e4337ad8cd11c576e2a1685c7e7162df700320a73559b2eb67f2b1",
+      "bytes": 14247
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/044.txt",
+      "sha256": "9106df61bdcae7f7891d69762143a239c04b04e01777c5368268e6496e882ceb",
+      "bytes": 17209
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/045.txt",
+      "sha256": "9cf14720e182002ad3a3b34905cdb315038ac380550ec8b657aa8c3e3a45db23",
+      "bytes": 32475
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/046.txt",
+      "sha256": "95a815cff60a34c047f9548dd30bd39fca8f3ec35018bfc73fa89e273e2e61ed",
+      "bytes": 14857
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/047.txt",
+      "sha256": "24bd310fb71cb5fe86c852c872bb9cc41679e918ae85fff08cdfeb93dbf616f9",
+      "bytes": 26834
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/048.txt",
+      "sha256": "3bc18be42b5852de70b7870313edb9b72a3edefed9569c58d51ab8a306817942",
+      "bytes": 11850
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/049.txt",
+      "sha256": "21fb0236e4d03d3b137acd23ea015eb190f1dd8f4c95600b2826a28378eab6cc",
+      "bytes": 22039
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/050.txt",
+      "sha256": "2e333007ea606ffa3d2a0c5eb1e402c7ee3df28c95278311af6c532f1e50ada4",
+      "bytes": 20915
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/051.txt",
+      "sha256": "2814d302d5e07a6c92eeb07af1e7f0d9cab0bc9122b41bfa5e1843444fc0e643",
+      "bytes": 19334
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/052.txt",
+      "sha256": "e6d2ce4014a9f4b7f61df92f77d82e401e504392c679e9465d3b486bfb70ed09",
+      "bytes": 12860
+    },
+    {
+      "path": "books/pg-969-the-tenant-of-wildfell-hall/chapters/053.txt",
+      "sha256": "b6a6a4ac9fb1ace7705879c787ad5ec267273d5836b46f889f20969d6b6123db",
+      "bytes": 27528
+    }
+  ]
+}

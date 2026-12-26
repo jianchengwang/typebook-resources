@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-26-live2d-expressions",
+  "revision": "2026-12-26-english-classics",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -12,8 +12,8 @@
     },
     "books": {
       "path": "catalogs/books.json",
-      "bytes": 3703948,
-      "sha256": "e3e030dc4a94eb97e52f837894d28389a38bf91d38dad4ca652f2635e7d1377d"
+      "bytes": 5074216,
+      "sha256": "0c52f17df77a31bb589d09dd90438ffc3852fc58256ff48b455f3ffdc0d958da"
     },
     "collections": {
       "path": "catalogs/collections.json",
@@ -33,7 +33,7 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 437,
-      "sha256": "785d0649fad3d016a114dd2ca764745a8dc941da3ee2e16c07ecf98da0b92031"
+      "sha256": "1e47795dfd34bd5b26e22d19e304205a6b49c3f543800e7ccf7a4d1445af3aa1"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -54,16 +54,16 @@
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 247951,
-      "sha256": "74a297e2545951083b87d844a257bc09704a04e75031331b1902e846793dcb4e"
+      "bytes": 338966,
+      "sha256": "8e6a15316455fd965bb9b950288f8cdc6110ba40493f20eaa26e9507fdaab63c"
     }
   },
   "counts": {
     "collections": 1,
     "demo_articles": 3,
     "additional_starter_articles": 3,
-    "books": 117,
-    "chapters": 3167,
+    "books": 177,
+    "chapters": 4605,
     "dictionaries": 57,
     "dictionary_entries": 85547,
     "live2d_models": 11,
@@ -71,13 +71,13 @@
     "cloudflare_objects_verified": 217,
     "archived_standalone_books": 100,
     "archived_standalone_chapters": 100,
-    "stored_chapter_payloads": 3203,
+    "stored_chapter_payloads": 4641,
     "courses": 22,
     "speaking_lessons": 288,
     "skills": 5,
     "apps": 14
   },
-  "total_bytes": 375885954,
+  "total_bytes": 435448505,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 332355,
-    "sha256": "c1741cccd67a5ad31694cbabefe06e4681892e90899693932b086d928c03ad90"
+    "bytes": 435183,
+    "sha256": "249c1758843d4912238f5c50e35a7bedb632959f39a73637564e61d6da0c5758"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 983282,
-    "sha256": "b0192bfb552621e69670b8b32b201c448c43247667274d21e838455c29f4f2d3"
+    "bytes": 1333046,
+    "sha256": "de60adc0e67cc026974b1abd89bc7c309b0d49bd2aef8b1ed74791e702fe6276"
   }
 }

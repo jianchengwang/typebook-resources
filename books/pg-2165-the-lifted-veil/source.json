@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 2165,
+  "slug": "pg-2165-the-lifted-veil",
+  "title": "The Lifted Veil",
+  "title_i18n": {
+    "en": "The Lifted Veil",
+    "zh-CN": "揭开的面纱",
+    "ja": "とばりの彼方"
+  },
+  "author": "George Eliot",
+  "authors_catalog": "Eliot, George",
+  "catalog_title": "The Lifted Veil",
+  "original_language": "en",
+  "genre": "gothic",
+  "description_i18n": {
+    "en": "Latimer can hear the thoughts of those around him. One woman remains a mystery, and he cannot look away.",
+    "zh-CN": "拉蒂默能听见旁人的心声，唯独一位女子始终是个谜，令他无法移开视线。",
+    "ja": "周囲の人の心が読めるラティマー。たった一人、心の読めない女性に強くひかれていく。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/2165/pg2165-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2165/pg2165.rdf",
+  "text_sha256": "68a928252dc5d993786d6cfbd223723844468ddc7621f2558cc20d5bfd088613",
+  "page_sha256": "05fc5cddb6750a654a0d775173edc895e27f4d2e6c882ab6c4d97fcc15722794",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1880,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 2,
+    "word_count": 17576,
+    "selected_text_sha256": "f580d58acc52b2db3c0ace76b6697f17e66d82ae6ea2090c3618e60ce20d88db",
+    "section_titles": [
+      "CHAPTER I",
+      "CHAPTER II"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Death and unsettling medical imagery"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 2,
+    "word_count": 17576,
+    "kept_blocks": 121,
+    "omitted_blocks": 4,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 131,
+        "preview": "The Project Gutenberg eBook of The Lifted Veil This eBook is for the use of anyone anywhere in the U"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2906,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE LIFTED VEIL *** Updated editions will replace the previou"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "THE LIFTED VEIL"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 25,
+        "preview": "Give me no light, great Heaven, but such as turns\nTo energy of human fellowship;\nNo powers beyond th"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "f580d58acc52b2db3c0ace76b6697f17e66d82ae6ea2090c3618e60ce20d88db",
+    "html_sha256": "68a928252dc5d993786d6cfbd223723844468ddc7621f2558cc20d5bfd088613",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-2165-the-lifted-veil/chapters/001.txt",
+      "sha256": "61bdf061e886acd88e360d1745c1501b6200e8bf232d28e1cb7c936b8b9b9027",
+      "bytes": 51457
+    },
+    {
+      "path": "books/pg-2165-the-lifted-veil/chapters/002.txt",
+      "sha256": "4dd46a721be885a2747ca8b6003c0a321bd5927d031bbabdb9fd1c05c3593c50",
+      "bytes": 47822
+    }
+  ]
+}

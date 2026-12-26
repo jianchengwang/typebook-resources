@@ -104,3 +104,11 @@ worldwide license or a conclusion based solely on noncommercial use. See
 or publisher covers are used as practice assets. The new SVG covers and localized
 display labels do not license unrelated translated editions. Existing resource
 rights are unchanged.
+
+## English classics for general readers
+
+The [60 general classics](english-classics.md) each retain their own source HTML,
+official RDF metadata, source checksums and license notice. The source declares
+public domain in the USA. Check local law and the source conditions before
+redistribution. The original line-art covers and multilingual editorial introductions
+do not reuse publisher artwork or translated passages.

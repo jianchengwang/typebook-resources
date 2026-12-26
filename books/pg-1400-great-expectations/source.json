@@ -1,0 +1,817 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 1400,
+  "slug": "pg-1400-great-expectations",
+  "title": "Great Expectations",
+  "title_i18n": {
+    "en": "Great Expectations",
+    "zh-CN": "远大前程",
+    "ja": "大いなる遺産"
+  },
+  "author": "Charles Dickens",
+  "authors_catalog": "Dickens, Charles",
+  "catalog_title": "Great Expectations",
+  "original_language": "en",
+  "genre": "society",
+  "description_i18n": {
+    "en": "A boy meets an escaped convict on the marshes. Years later, a secret benefactor offers him a new life in London.",
+    "zh-CN": "少年皮普在沼泽地遇到一名逃犯。多年后，神秘恩人给了他去伦敦开始新生活的机会。",
+    "ja": "沼地で脱獄囚と出会った少年ピップ。数年後、名も知れぬ恩人がロンドンでの新生活を持ちかける。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/1400/pg1400-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1400/pg1400.rdf",
+  "text_sha256": "414e67ec7531995995c1a9048b0b5264445f451f6524e50821ea08c9cfe0d3e9",
+  "page_sha256": "4d1e738eca4be54f87019f5fe8de647b94a05cbc1d7d42968c6ed4b23ce137ef",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1870,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 59,
+    "word_count": 184336,
+    "selected_text_sha256": "01e8976e0f140fd212482fb673b17d401a0c78bbb6569b65cf1d3303bf33ae2a",
+    "section_titles": [
+      "Chapter I.",
+      "Chapter II.",
+      "Chapter III.",
+      "Chapter IV.",
+      "Chapter V.",
+      "Chapter VI.",
+      "Chapter VII.",
+      "Chapter VIII.",
+      "Chapter IX.",
+      "Chapter X.",
+      "Chapter XI.",
+      "Chapter XII.",
+      "Chapter XIII.",
+      "Chapter XIV.",
+      "Chapter XV.",
+      "Chapter XVI.",
+      "Chapter XVII.",
+      "Chapter XVIII.",
+      "Chapter XIX.",
+      "Chapter XX.",
+      "Chapter XXI.",
+      "Chapter XXII.",
+      "Chapter XXIII.",
+      "Chapter XXIV.",
+      "Chapter XXV.",
+      "Chapter XXVI.",
+      "Chapter XXVII.",
+      "Chapter XXVIII.",
+      "Chapter XXIX.",
+      "Chapter XXX.",
+      "Chapter XXXI.",
+      "Chapter XXXII.",
+      "Chapter XXXIII.",
+      "Chapter XXXIV.",
+      "Chapter XXXV.",
+      "Chapter XXXVI.",
+      "Chapter XXXVII.",
+      "Chapter XXXVIII.",
+      "Chapter XXXIX.",
+      "Chapter XL.",
+      "Chapter XLI.",
+      "Chapter XLII.",
+      "Chapter XLIII.",
+      "Chapter XLIV.",
+      "Chapter XLV.",
+      "Chapter XLVI.",
+      "Chapter XLVII.",
+      "Chapter XLVIII.",
+      "Chapter XLIX.",
+      "Chapter L.",
+      "Chapter LI.",
+      "Chapter LII.",
+      "Chapter LIII.",
+      "Chapter LIV.",
+      "Chapter LV.",
+      "Chapter LVI.",
+      "Chapter LVII.",
+      "Chapter LVIII.",
+      "Chapter LIX."
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Child abuse",
+      "Crime and violence"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 59,
+    "word_count": 184336,
+    "kept_blocks": 3894,
+    "omitted_blocks": 65,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 132,
+        "preview": "The Project Gutenberg eBook of Great Expectations This eBook is for the use of anyone anywhere in th"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2905,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK GREAT EXPECTATIONS *** Updated editions will replace the prev"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Great Expectations"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "[1867 Edition]"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Charles Dickens"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter I."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter II."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter III."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter IV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter V."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter VI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter VII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter VIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter IX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter X."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XIV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XVI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XVII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XVIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XIX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXIV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXVI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXVII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXVIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXIX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXXI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXXII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXXIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXXIV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXXV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXXVI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXXVII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXXVIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XXXIX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XL."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XLI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XLII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XLIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XLIV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XLV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XLVI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XLVII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XLVIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter XLIX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter L."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter LI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter LII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter LIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter LIV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter LV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter LVI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter LVII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter LVIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Chapter LIX."
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "01e8976e0f140fd212482fb673b17d401a0c78bbb6569b65cf1d3303bf33ae2a",
+    "html_sha256": "414e67ec7531995995c1a9048b0b5264445f451f6524e50821ea08c9cfe0d3e9",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-1400-great-expectations/chapters/001.txt",
+      "sha256": "70d3b8601fa03ed682d0add030ce6fdb4635c895456a2e923fc54a6dc9b12f76",
+      "bytes": 9863
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/002.txt",
+      "sha256": "02c54c4ee3157effc059b0ce363bae699aa4e0f0af2a9b97502c77cc80baaba0",
+      "bytes": 18690
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/003.txt",
+      "sha256": "46136d81af07c88604eeddc2a387e7967796ef1fe1d3e8a3ee8bdf48a4b172e7",
+      "bytes": 10458
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/004.txt",
+      "sha256": "0693409979489ca67bc39c2e67cae92733e4d346eb286063ff3f66edd4931c41",
+      "bytes": 18963
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/005.txt",
+      "sha256": "6b3002d85bbaef8ba3a43ae7242317a77d779b09a2e0695b3863b80ae9fd5ae7",
+      "bytes": 22919
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/006.txt",
+      "sha256": "92190cd5875bda04003947f7387eab31fbe3691ce1f0b30c2c5002c1881956f1",
+      "bytes": 4149
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/007.txt",
+      "sha256": "85a0c5f83311ee6ca305564f7ef26621c55b7577f69062e564627f99d6f6188b",
+      "bytes": 22064
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/008.txt",
+      "sha256": "8e322654f921231117766492b640e10126e720c3f6359b70bdf61a2299dc6f84",
+      "bytes": 25661
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/009.txt",
+      "sha256": "e1c3c71fc6fe79e097db871917c9ca66bd9436485e3432d7bb9977a7edd843ae",
+      "bytes": 14830
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/010.txt",
+      "sha256": "4cf55256e453f367586fb9b19ff23342c31d6b8687907cf62363d1600ccef015",
+      "bytes": 13877
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/011.txt",
+      "sha256": "858f99cf7df14b6010021e935cc6517cce74f4644d90ef1aaac74d317816aa29",
+      "bytes": 29379
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/012.txt",
+      "sha256": "951793baa680f9794d3c586416675ebac3da6bdc73ecf00c2086fed3f8fa88c6",
+      "bytes": 12252
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/013.txt",
+      "sha256": "0454d5379eef34b4d1a702f3d2b912f18c990f71b8bb1e93e27ea1da8b253dd8",
+      "bytes": 16046
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/014.txt",
+      "sha256": "2a448abe497c0c4864c86d5f8910ef9cbeba11bb51f060ea68b622c5670b2547",
+      "bytes": 4328
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/015.txt",
+      "sha256": "24d42d3ffad3024ec1099098e4040fc3d122c7d9e232ac2e4c13a9b713579a7f",
+      "bytes": 23581
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/016.txt",
+      "sha256": "766ffa580216628a13044b0e6867d9ebbca4b5576661c58b07079cc720729e2a",
+      "bytes": 10590
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/017.txt",
+      "sha256": "c6170daf3249a28830d02fc8f3875b356435a1cbf7c2661fddea500bad3acd2c",
+      "bytes": 18146
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/018.txt",
+      "sha256": "5545941fa3a8e3d545ef3a3bb60048b4fd14b21b3900337d1d22643720d33ba8",
+      "bytes": 27937
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/019.txt",
+      "sha256": "71fea1460892b0a53836b04f28e064a5d63ca41b2476a474a4c3418111f3225d",
+      "bytes": 31286
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/020.txt",
+      "sha256": "f5436cc76925b7c97eb38a620c2cfc95ee5b5e6125f63a8f10514e7fec457a51",
+      "bytes": 17460
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/021.txt",
+      "sha256": "39b664d62cb91b1a26df07431f88da8b1867de00fa5877266baa0d06f1a1b194",
+      "bytes": 9743
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/022.txt",
+      "sha256": "45c919e44a0931e0093d973c0bea49bdebca7e360aa391ba0cccb40d141ee3f3",
+      "bytes": 27623
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/023.txt",
+      "sha256": "6e2f2dc96f5985178625d917ae88f94465be326d460290692fd2ad08af5ca1a2",
+      "bytes": 17992
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/024.txt",
+      "sha256": "dcc76011b7ee34edec2160425e38ee177fc64880383a2dc1ec1d6c261b4b8eef",
+      "bytes": 13019
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/025.txt",
+      "sha256": "de7b2f15c85235b9628ab2e4c8770e42ee3c3cdcd336c9d2c63f40852effc99c",
+      "bytes": 16327
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/026.txt",
+      "sha256": "ad02edca23c7187fbd643bc16b4a8b7836161557a6289e91fa24f73e5d1001b0",
+      "bytes": 15642
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/027.txt",
+      "sha256": "8666a0cb8c17db450b43424bece75a691756c2dc5265955925f68b7aed9ff207",
+      "bytes": 16702
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/028.txt",
+      "sha256": "3bf9ee04895738a226ae6c1c080ce8ac51ff28ccad0adfb19b2852890ec328d8",
+      "bytes": 13420
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/029.txt",
+      "sha256": "30a470a047de5dc63593aa0c74d5a3f81eb5a5c50846cf4765d6987b8dd83f95",
+      "bytes": 26670
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/030.txt",
+      "sha256": "e1c1ca0f6398a56c0341dbcc39cc5c0f32cc9fd3827a81a0e3630018540073a9",
+      "bytes": 18743
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/031.txt",
+      "sha256": "eaa2f55c48de50930e2bdbd396eb8350e4eaa1de4f8e808e25969347fd2e7cbb",
+      "bytes": 12171
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/032.txt",
+      "sha256": "72c3c2f553ddb7647c632f98f1d402e31030f0b8be54104d5c2f707656d782e9",
+      "bytes": 12424
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/033.txt",
+      "sha256": "e4e1d5db088b2aca6993b77615f1e733a5daa697bfbb62316134995be75b815a",
+      "bytes": 14815
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/034.txt",
+      "sha256": "e85980179f93dcfd2ba59e0212f8071b011c902d24c6b0b550f8127747ba8419",
+      "bytes": 13068
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/035.txt",
+      "sha256": "429a895eba3f67bac59d364c6cf5d0a81c9160743d23a87734c4e2ed23215342",
+      "bytes": 16626
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/036.txt",
+      "sha256": "0ce891da5e8d80facb3c022e3cdc736398deca6327362e6c6c18371c02285caa",
+      "bytes": 14216
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/037.txt",
+      "sha256": "43982a6afa195e90fbb1225785f51288ae6ebbfea639770e4b23a22f31aeb97a",
+      "bytes": 15734
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/038.txt",
+      "sha256": "fe1cb5d4d2fdbffd96a7a899053c4a036845e13a3ad1bd920bbde4ab5687c446",
+      "bytes": 27024
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/039.txt",
+      "sha256": "df7c51d2014cf902092f141e77fc098c3e48e13fd4b676c12c930ac682bd8459",
+      "bytes": 25802
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/040.txt",
+      "sha256": "ab2ade23701f5dde9220ae1c8591e0b0c44841c3a225552005dabd46cb26e208",
+      "bytes": 28423
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/041.txt",
+      "sha256": "97b3085a88972e3348e9f348253c62b0e9f77daa1e475cdeb0e68d106a9b4186",
+      "bytes": 11816
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/042.txt",
+      "sha256": "6285446834938365228e617a3ab83fedb6ceab7e65e7a33998a585bd89122f4f",
+      "bytes": 15923
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/043.txt",
+      "sha256": "ab9e35e03387c2d95725e2460dc526931b28df1d78b9992f89f0ac19107558a8",
+      "bytes": 10756
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/044.txt",
+      "sha256": "d9e2e7ef15053f634ff2c05325bd6e2e44183d54daff09cd6b2d64711d4fa06d",
+      "bytes": 15613
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/045.txt",
+      "sha256": "7f0679a852543765c07e2662d27d1ab8b5185bcf46d3fe2eb13f4f40c08b0472",
+      "bytes": 16290
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/046.txt",
+      "sha256": "8538257e0432e54edac4adc8b9696f358fc78c2b00b35a1bc13da0e13114789b",
+      "bytes": 16524
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/047.txt",
+      "sha256": "f642ed61a72b3127df6fdc049412f93afad4c0ab966dfd22c755bca5679dd375",
+      "bytes": 13923
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/048.txt",
+      "sha256": "658f29d4b1eb4cfe51584d0c57fc57468a454ef0c413a3267641353bd24dc1c5",
+      "bytes": 14999
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/049.txt",
+      "sha256": "bad839209e8764153937df01e2c1ffe35feebfa6834249aa3ac0ed6807bfd0ab",
+      "bytes": 19112
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/050.txt",
+      "sha256": "ced79e516afad15e1ef21dff67616281dd3a3cc240db68713b2956aa86239ecb",
+      "bytes": 8304
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/051.txt",
+      "sha256": "e32904016b8284d6d4aa04234b1e43660ada4c42a33374fdcf0fc1f9dc19675e",
+      "bytes": 16649
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/052.txt",
+      "sha256": "8bb666b3a5e3a88eb9133fdba2f51cb6b36d67e85f396019b78088e709911300",
+      "bytes": 11131
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/053.txt",
+      "sha256": "b05c3e6c3d31ec701224788bf19f1b3b309eceeca111f5b542f6cca90293646e",
+      "bytes": 27766
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/054.txt",
+      "sha256": "e8dc9a535cc473891e6188f11576b951085414883360f274f18767d675ebebaf",
+      "bytes": 30590
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/055.txt",
+      "sha256": "c237db2cc869763750347ad00b12c92e60fb1d3343abc590d5c7ca722269f35b",
+      "bytes": 15759
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/056.txt",
+      "sha256": "4fe14e000c0eab5e35881361c65528e18b023e8dded253d1f9a8126f376113de",
+      "bytes": 11744
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/057.txt",
+      "sha256": "f43edc6eaba8ddfa5c8704df9c7e5c5c662b5b0664ef5acfda92e6a2827c9c99",
+      "bytes": 26002
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/058.txt",
+      "sha256": "44842f2a1c89fc4fc0043bf49b8886c75838e7ac7d533db7315b377b912ac943",
+      "bytes": 16567
+    },
+    {
+      "path": "books/pg-1400-great-expectations/chapters/059.txt",
+      "sha256": "20eff524c57d729a79fa50660936862b81ea03ab59f4745d0f849c5212071771",
+      "bytes": 7859
+    }
+  ]
+}

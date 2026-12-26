@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 139,
+  "slug": "pg-139-the-lost-world",
+  "title": "The Lost World",
+  "title_i18n": {
+    "en": "The Lost World",
+    "zh-CN": "失落的世界",
+    "ja": "失われた世界"
+  },
+  "author": "Arthur Conan Doyle",
+  "authors_catalog": "Doyle, Arthur Conan",
+  "catalog_title": "The Lost World",
+  "original_language": "en",
+  "genre": "adventure",
+  "description_i18n": {
+    "en": "A reporter joins an expedition to a South American plateau where prehistoric creatures may still roam.",
+    "zh-CN": "年轻记者随考察队登上南美高原，寻找可能依然生活在那里的史前生物。",
+    "ja": "記者が南米の台地に向かう探検隊に加わる。そこには今も太古の生き物がいるという。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/139/pg139-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/139/pg139.rdf",
+  "text_sha256": "5c00e94b910fd23c2866cc7199d19077a3c1e1f2a198eea1d0d3c0198242cc86",
+  "page_sha256": "7a1df58f22c407c130096f25661b30e7d885d8ad495f8fd9a67c149b94b4c14e",
+  "extraction": {
+    "prefatory_sections": [
+      {
+        "title": "Foreword",
+        "text": "Mr. E. D. Malone desires to state that both the injunction for restraint and the libel action have been withdrawn unreservedly by Professor G. E. Challenger, who, being satisfied that no criticism or comment in this book is meant in an offensive spirit, has guaranteed that he will place no impediment to its publication and circulation."
+      }
+    ]
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1930,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 17,
+    "word_count": 75602,
+    "selected_text_sha256": "1a0e52a696c75ab8802f8a0e1c6cf2c3ce494e367577273b27b3540ebcbf05ce",
+    "section_titles": [
+      "Foreword",
+      "CHAPTER I — \"There Are Heroisms All Round Us\"",
+      "CHAPTER II — \"Try Your Luck with Professor Challenger\"",
+      "CHAPTER III — \"He is a Perfectly Impossible Person\"",
+      "CHAPTER IV — \"It's Just the very Biggest Thing in the World\"",
+      "CHAPTER V — \"Question!\"",
+      "CHAPTER VI — \"I was the Flail of the Lord\"",
+      "CHAPTER VII — \"To-morrow we Disappear into the Unknown\"",
+      "CHAPTER VIII — \"The Outlying Pickets of the New World\"",
+      "CHAPTER IX — \"Who could have Foreseen it?\"",
+      "CHAPTER X — \"The most Wonderful Things have Happened\"",
+      "CHAPTER XI — \"For once I was the Hero\"",
+      "CHAPTER XII — \"It was Dreadful in the Forest\"",
+      "CHAPTER XIII — \"A Sight which I shall Never Forget\"",
+      "CHAPTER XIV — \"Those Were the Real Conquests\"",
+      "CHAPTER XV — \"Our Eyes have seen Great Wonders\"",
+      "CHAPTER XVI — \"A Procession! A Procession!\""
+    ],
+    "section_count_note": "Malone’s fictional foreword precedes 16 chapters."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Colonial and racial stereotypes",
+      "Animal peril"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 17,
+    "word_count": 75602,
+    "kept_blocks": 1224,
+    "omitted_blocks": 29,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 139,
+        "preview": "The Project Gutenberg eBook of The Lost World This eBook is for the use of anyone anywhere in the Un"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2906,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE LOST WORLD *** Updated editions will replace the previous"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "THE LOST WORLD"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 27,
+        "preview": "I have wrought my simple plan\nIf I give one hour of joy\nTo the boy who's half a man,\nOr the man who'"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Lost World"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "By"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "SIR ARTHUR CONAN DOYLE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "COPYRIGHT, 1912"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Foreword"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "CHAPTER"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "I. \"THERE ARE HEROISMS ALL ROUND US\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "II. \"TRY YOUR LUCK WITH PROFESSOR CHALLENGER\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "III. \"HE IS A PERFECTLY IMPOSSIBLE PERSON\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 10,
+        "preview": "IV. \"IT'S JUST THE VERY BIGGEST THING IN THE WORLD\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "V. \"QUESTION!\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "VI. \"I WAS THE FLAIL OF THE LORD\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "VII. \"TO-MORROW WE DISAPPEAR INTO THE UNKNOWN\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "VIII. \"THE OUTLYING PICKETS OF THE NEW WORLD\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "IX. \"WHO COULD HAVE FORESEEN IT?\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "X. \"THE MOST WONDERFUL THINGS HAVE HAPPENED\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "XI. \"FOR ONCE I WAS THE HERO\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "XII. \"IT WAS DREADFUL IN THE FOREST\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "XIII. \"A SIGHT I SHALL NEVER FORGET\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "XIV. \"THOSE WERE THE REAL CONQUESTS\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "XV. \"OUR EYES HAVE SEEN GREAT WONDERS\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "XVI. \"A PROCESSION! A PROCESSION!\""
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "THE LOST WORLD"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Lost World"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "1a0e52a696c75ab8802f8a0e1c6cf2c3ce494e367577273b27b3540ebcbf05ce",
+    "html_sha256": "5c00e94b910fd23c2866cc7199d19077a3c1e1f2a198eea1d0d3c0198242cc86",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-139-the-lost-world/chapters/001.txt",
+      "sha256": "c6ce0d8308b5e12e35e2ba8dc160469a09879301086cff6c5371e044164ffc97",
+      "bytes": 338
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/002.txt",
+      "sha256": "928098325b449d4b8e686ebb20398922d43c5bf3672cbcc36b2ea9defa280d0e",
+      "bytes": 11186
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/003.txt",
+      "sha256": "d96b54f62c98c6d7cf7319a833e917383994c85bf9c5351144f40215820ce858",
+      "bytes": 13368
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/004.txt",
+      "sha256": "4c517adfcacd577b765461acd63f14c640b5ef5ec74d3588d13f5be67101c16e",
+      "bytes": 13421
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/005.txt",
+      "sha256": "12f1c1899faeb84b5fa6dbace20610b077a83091089bb539e9d7356ea1c39452",
+      "bytes": 30323
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/006.txt",
+      "sha256": "9cbb8cd2297d0bc260993eedfebce6a27a60a63f1e577dcaa5613d65fff514ea",
+      "bytes": 25461
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/007.txt",
+      "sha256": "466579835f18266c1513b038bb67fd6116706cfa9ac10d28894cd93b2479f769",
+      "bytes": 18683
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/008.txt",
+      "sha256": "9555f1bb4294497e02b29aca49876c9818ab93b5d2b229f67c8a9554dc13bf99",
+      "bytes": 19593
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/009.txt",
+      "sha256": "b1cae7c9744372a3f6c83fb6a45e5b596f8a3b0a9c3c78c6ee231463c15e5a51",
+      "bytes": 25231
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/010.txt",
+      "sha256": "750896f01aab2d4adf6ba23c4f6957a7a3b5571ddef9342ea0e9664c3fe0c749",
+      "bytes": 44816
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/011.txt",
+      "sha256": "1140dcccb8270a4a566d311e8cc84af4d90b0e859083543a060399ad75aeeb11",
+      "bytes": 27571
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/012.txt",
+      "sha256": "3d0d050887f032f7a60e41f878b5ec01a2e7b46c3a51b5bbd9d8ee13eb4866b1",
+      "bytes": 30999
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/013.txt",
+      "sha256": "cd48c3093ef7558e5831b6275fc69be65eeba103e7d55dbd57deb3ee19442bf7",
+      "bytes": 30678
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/014.txt",
+      "sha256": "f2098e4d10cb8011ed6a539dcd3442d74f369f8cadddc00b549c19d2b4e2f2bc",
+      "bytes": 29321
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/015.txt",
+      "sha256": "2cd3dfcab07ed68d62ca4d152d32abe1d4a1fa0180294630cda8d7b085eabf80",
+      "bytes": 29315
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/016.txt",
+      "sha256": "5fed60706681c8b3cf2f154ba8366cea3066d8fd712c6c5945664a0ef5c09aa3",
+      "bytes": 32480
+    },
+    {
+      "path": "books/pg-139-the-lost-world/chapters/017.txt",
+      "sha256": "baf62ff44decb8db2c4811c22a7e46d1ef384fb4671eea3cb39d963662ed9219",
+      "bytes": 36409
+    }
+  ]
+}

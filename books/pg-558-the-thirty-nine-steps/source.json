@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 558,
+  "slug": "pg-558-the-thirty-nine-steps",
+  "title": "The Thirty-Nine Steps",
+  "title_i18n": {
+    "en": "The Thirty-Nine Steps",
+    "zh-CN": "三十九级台阶",
+    "ja": "三十九階段"
+  },
+  "author": "John Buchan",
+  "authors_catalog": "Buchan, John",
+  "catalog_title": "The Thirty-Nine Steps",
+  "original_language": "en",
+  "genre": "adventure",
+  "description_i18n": {
+    "en": "A stranger knocks on Richard Hannay’s door with a secret. Days later, Hannay is running across Scotland with a coded notebook.",
+    "zh-CN": "陌生人带着秘密敲开理查德·汉内的门。几天后，汉内揣着一本密码笔记，在苏格兰踏上逃亡之路。",
+    "ja": "秘密を抱えた男がハネイの家を訪ねる。数日後、ハネイは暗号の手帳を携えスコットランドを逃げ回っていた。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/558/pg558-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/558/pg558.rdf",
+  "text_sha256": "29091d6a9b87357ed77d22f4f4943ca9eebd420372f202651586ed6ffddec015",
+  "page_sha256": "7b169470bb716a029ed9eb29ab4fa9ef4c318d3993cbdf13b071ac03224e106e",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1940,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 10,
+    "word_count": 40780,
+    "selected_text_sha256": "16a08661d110d97987ead50e7f756e7e100b7eb71f76d9eadce2edb36f5a8089",
+    "section_titles": [
+      "Chapter I. The Man Who Died",
+      "Chapter II. The Milkman Sets Out on his Travels",
+      "Chapter III. The Adventure of the Literary Innkeeper",
+      "Chapter IV. The Adventure of the Radical Candidate",
+      "Chapter V. The Adventure of the Spectacled Roadman",
+      "Chapter VI. The Adventure of the Bald Archaeologist",
+      "Chapter VII. The Dry-Fly Fisherman",
+      "Chapter VIII. The Coming of the Black Stone",
+      "Chapter IX. The Thirty-Nine Steps",
+      "Chapter X. Various Parties Converging on the Sea"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Violence and antisemitic stereotypes"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 10,
+    "word_count": 40780,
+    "kept_blocks": 721,
+    "omitted_blocks": 20,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 141,
+        "preview": "The Project Gutenberg eBook of The Thirty-Nine Steps This eBook is for the use of anyone anywhere in"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2906,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE THIRTY-NINE STEPS *** Updated editions will replace the p"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Thirty-Nine Steps"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by John Buchan"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Chapter I The Man Who Died"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "Chapter II The Milkman Sets Out on his Travels"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "Chapter III The Adventure of the Literary Innkeeper"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "Chapter IV The Adventure of the Radical Candidate"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "Chapter V The Adventure of the Spectacled Roadman"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "Chapter VI The Adventure of the Bald Archaeologist"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Chapter VII The Dry-Fly Fisherman"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "Chapter VIII The Coming of the Black Stone"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Chapter IX The Thirty-Nine Steps"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "Chapter X Various Parties Converging on the Sea"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "TO THOMAS ARTHUR NELSON (LOTHIAN AND BORDER HORSE)"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "My Dear Tommy,"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 102,
+        "preview": "You and I have long cherished an affection for that elemental type of tale which Americans call the "
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "J.B."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Sept. 1915"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "16a08661d110d97987ead50e7f756e7e100b7eb71f76d9eadce2edb36f5a8089",
+    "html_sha256": "29091d6a9b87357ed77d22f4f4943ca9eebd420372f202651586ed6ffddec015",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/001.txt",
+      "sha256": "00d2c31bddf5c0df7bb9a9db9a7e3bc664a36905cf7727c23053083cb9e16f68",
+      "bytes": 24333
+    },
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/002.txt",
+      "sha256": "de7932ae16bcdfaedb5f583ee91189d4424817cc08872191e5d0cf5ae65c17e1",
+      "bytes": 13008
+    },
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/003.txt",
+      "sha256": "aeb9904fa3083a66731c52a23ede17398beb3667ff89f8e8a4bc8f240cf5b732",
+      "bytes": 24674
+    },
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/004.txt",
+      "sha256": "327278ffdd8e25f9b034a48ff4d2501ec6a52c758173eda6a2e0286ce45d104b",
+      "bytes": 23066
+    },
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/005.txt",
+      "sha256": "241dade074a813438e52e8a6fc5afb526c85513759d01b7af22e3a453c8aec10",
+      "bytes": 18834
+    },
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/006.txt",
+      "sha256": "dcd4cfb65ce5123e90f2059cbedf6bd531e1a7d480cf55c15fb7b5b11d698885",
+      "bytes": 31843
+    },
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/007.txt",
+      "sha256": "6a113576da23a7b495d833eac9c07d67fd6d382945e35e41994509b9944846ef",
+      "bytes": 22018
+    },
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/008.txt",
+      "sha256": "006fd9f21e1791a1bf78c6acbaf952b187756d81ff9af96a9646fa0f41e9abe4",
+      "bytes": 15725
+    },
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/009.txt",
+      "sha256": "6f960d973318de79ac13e5941cb8e567f8b0fb2a27465733c47239c29b800839",
+      "bytes": 14015
+    },
+    {
+      "path": "books/pg-558-the-thirty-nine-steps/chapters/010.txt",
+      "sha256": "597a31c89f650fded64b98449cc4b242ca7af22a675259895564a388f7643b31",
+      "bytes": 29234
+    }
+  ]
+}

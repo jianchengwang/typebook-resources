@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 64317,
+  "slug": "pg-64317-the-great-gatsby",
+  "title": "The Great Gatsby",
+  "title_i18n": {
+    "en": "The Great Gatsby",
+    "zh-CN": "了不起的盖茨比",
+    "ja": "グレート・ギャツビー"
+  },
+  "author": "F. Scott Fitzgerald",
+  "authors_catalog": "Fitzgerald, F. Scott (Francis Scott)",
+  "catalog_title": "The Great Gatsby",
+  "original_language": "en",
+  "genre": "society",
+  "description_i18n": {
+    "en": "Nick moves next door to a man who throws lavish parties but spends his evenings gazing across the bay at a green light.",
+    "zh-CN": "尼克的新邻居常常大摆宴席，自己却常望着海湾对岸的一盏绿灯。",
+    "ja": "ニックの隣人は豪華なパーティーを開きながら、夜になると入り江の向こうの緑の灯を見つめている。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/64317/pg64317-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/64317/pg64317.rdf",
+  "text_sha256": "9d22b9302dc67dd5cb26138f176301beac9fc1c6b1f422e404f525fd70f7db24",
+  "page_sha256": "5c9bd380bc79fe2aba3269dfb602d51dedad1b15a15fccc0733ed18b2130ab73",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1940,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 9,
+    "word_count": 48071,
+    "selected_text_sha256": "5eb1102360bf97237ab694e6e1e1a43295532eea44ea6351d48aa91ff9175ef8",
+    "section_titles": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "VII",
+      "VIII",
+      "IX"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Alcohol and violence",
+      "Racist language"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 9,
+    "word_count": 48071,
+    "kept_blocks": 1625,
+    "omitted_blocks": 6,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 151,
+        "preview": "The Project Gutenberg eBook of The Great Gatsby This eBook is for the use of anyone anywhere in the "
+      },
+      {
+        "reason": "navigation-or-illustration",
+        "source_id": "",
+        "words": 12,
+        "preview": "Table of Contents I II III IV V VI VII VIII IX"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2913,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE GREAT GATSBY *** If you enjoyed this eBook, please consid"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "The Great Gatsby by F. Scott Fitzgerald"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "Once again to Zelda"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 33,
+        "preview": "Then wear the gold hat, if that will move her;\nIf you can bounce high, bounce for her too,\nTill she "
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "5eb1102360bf97237ab694e6e1e1a43295532eea44ea6351d48aa91ff9175ef8",
+    "html_sha256": "9d22b9302dc67dd5cb26138f176301beac9fc1c6b1f422e404f525fd70f7db24",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-64317-the-great-gatsby/chapters/001.txt",
+      "sha256": "b25a9792e3378ec9da04b90fc552a337d0501fea3b0bb6b3cd6ad82cfe0fc8dd",
+      "bytes": 33864
+    },
+    {
+      "path": "books/pg-64317-the-great-gatsby/chapters/002.txt",
+      "sha256": "a4e8f473b61ce536e3986986fa86b437e668b58d37c369d74e4c966fea30bdc7",
+      "bytes": 24471
+    },
+    {
+      "path": "books/pg-64317-the-great-gatsby/chapters/003.txt",
+      "sha256": "64ebad7237dc0fcb3bb3881103e83e78c80a85b8463e7ea72e487601e68e7480",
+      "bytes": 33452
+    },
+    {
+      "path": "books/pg-64317-the-great-gatsby/chapters/004.txt",
+      "sha256": "4818222dd0c298ee6cda15b7603a52b151147d42f21a950c652fdc3ddaee1127",
+      "bytes": 31362
+    },
+    {
+      "path": "books/pg-64317-the-great-gatsby/chapters/005.txt",
+      "sha256": "222a792021227955f904acf57859a883a448c3ebffc4161b3ff0066be0e1e034",
+      "bytes": 24399
+    },
+    {
+      "path": "books/pg-64317-the-great-gatsby/chapters/006.txt",
+      "sha256": "0e1658f7a4e84873cf75a93b3244855be1899754497dd39aaa9ad99bb264b7bd",
+      "bytes": 23571
+    },
+    {
+      "path": "books/pg-64317-the-great-gatsby/chapters/007.txt",
+      "sha256": "9cdb2a7f830c5bf419279d2dd40d224fa4f05d5843ae2960829dbedb73f6bbfd",
+      "bytes": 51473
+    },
+    {
+      "path": "books/pg-64317-the-great-gatsby/chapters/008.txt",
+      "sha256": "2f79fdb3f42528cd500f0c0493df4e9b3f00d2e6c2917ef1ac8938086c1e4c8c",
+      "bytes": 25603
+    },
+    {
+      "path": "books/pg-64317-the-great-gatsby/chapters/009.txt",
+      "sha256": "4155906998f773ae1f4fcb23ad3cdc5812c5cdbbc9fca808fcdd9d211fdd9abb",
+      "bytes": 29040
+    }
+  ]
+}

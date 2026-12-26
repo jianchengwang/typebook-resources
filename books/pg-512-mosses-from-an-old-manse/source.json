@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 512,
+  "slug": "pg-512-mosses-from-an-old-manse",
+  "title": "Mosses from an Old Manse",
+  "title_i18n": {
+    "en": "Mosses from an Old Manse",
+    "zh-CN": "古宅青苔",
+    "ja": "古い牧師館の苔"
+  },
+  "author": "Nathaniel Hawthorne",
+  "authors_catalog": "Hawthorne, Nathaniel",
+  "catalog_title": "Mosses from an old manse",
+  "original_language": "en",
+  "genre": "story-collection",
+  "description_i18n": {
+    "en": "A scientist fixates on a tiny birthmark and a traveller walks into the woods at dusk. Hawthorne gathers haunting tales and sketches from New England.",
+    "zh-CN": "科学家执意要消除一块小小的胎记，旅人在黄昏走进树林。霍桑写下新英格兰的诡谲故事与生活随笔。",
+    "ja": "小さなあざに執着する科学者、夕暮れの森へ入る旅人。ホーソーンがニューイングランドを舞台に綴る怪奇譚と随筆。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/512/pg512-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/512/pg512.rdf",
+  "text_sha256": "e068a2de982ca7236d119272924caa0a80090632d314ba78edc1483072d196e5",
+  "page_sha256": "c7765558f9387d99f4480f546ecfb14c1a393dbcb75465140cce6d0ee8975275",
+  "extraction": {
+    "chapter_titles": {
+      "chap22": "PASSAGES FROM A RELINQUISHED WORK",
+      "chap23": "SKETCHES FROM MEMORY"
+    }
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1864,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 26,
+    "word_count": 156822,
+    "selected_text_sha256": "8eeb1c6fbac6ae3948677d864e0c338be1e0c4f9f6000a79b9b37cf5a0cf1003",
+    "section_titles": [
+      "THE OLD MANSE — The Author makes the Reader acquainted with his Abode.",
+      "THE BIRTHMARK",
+      "A SELECT PARTY",
+      "YOUNG GOODMAN BROWN",
+      "RAPPACCINI’S DAUGHTER",
+      "MRS. BULLFROG",
+      "FIRE WORSHIP",
+      "BUDS AND BIRD VOICES",
+      "MONSIEUR DU MIROIR",
+      "THE HALL OF FANTASY",
+      "THE CELESTIAL RAILROAD",
+      "THE PROCESSION OF LIFE",
+      "FEATHERTOP: A MORALIZED LEGEND",
+      "THE NEW ADAM AND EVE",
+      "EGOTISM; OR, THE BOSOM SERPENT",
+      "THE CHRISTMAS BANQUET — FROM THE UNPUBLISHED “ALLEGORIES OF THE HEART.”",
+      "DROWNE’S WOODEN IMAGE",
+      "THE INTELLIGENCE OFFICE",
+      "ROGER MALVIN’S BURIAL",
+      "P.’S CORRESPONDENCE",
+      "EARTH’S HOLOCAUST",
+      "PASSAGES FROM A RELINQUISHED WORK",
+      "SKETCHES FROM MEMORY",
+      "THE OLD APPLE DEALER",
+      "THE ARTIST OF THE BEAUTIFUL",
+      "A VIRTUOSO’S COLLECTION"
+    ],
+    "section_count_note": "26 tales and sketches. Internal subtitles remain in the text."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Religious intolerance",
+      "Death and disturbing experiments"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 26,
+    "word_count": 156822,
+    "kept_blocks": 1564,
+    "omitted_blocks": 31,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 137,
+        "preview": "The Project Gutenberg eBook of Mosses from an old manse This eBook is for the use of anyone anywhere"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2908,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK MOSSES FROM AN OLD MANSE *** Updated editions will replace th"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Mosses from an Old Manse"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Nathaniel Hawthorne"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Old Manse"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "The Birthmark"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "A Select Party"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "Young Goodman Brown"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Rappaccini’s Daughter"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Mrs. Bullfrog"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Fire Worship"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "Buds and Bird Voices"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "Monsieur du Miroir"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "The Hall of Fantasy"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Celestial Railroad"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "The Procession of Life"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "Feathertop: A Moralized Legend"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "The New Adam and Eve"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Egotism; or, The Bosom Serpent"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Christmas Banquet"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "Drowne’s Wooden Image"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Intelligence Office"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "Roger Malvin’s Burial"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "P.’s Correspondence"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Earth’s Holocaust"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Passages from a Relinquished Work"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "Sketches from Memory"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "The Old Apple Dealer"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "The Artist of the Beautiful"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "A Virtuoso’s Collection"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "8eeb1c6fbac6ae3948677d864e0c338be1e0c4f9f6000a79b9b37cf5a0cf1003",
+    "html_sha256": "e068a2de982ca7236d119272924caa0a80090632d314ba78edc1483072d196e5",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/001.txt",
+      "sha256": "ebcbd410181884d1077734b8ee29dfe0db46a5c67f58e3e6700efd2e660dda2f",
+      "bytes": 62145
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/002.txt",
+      "sha256": "e9b461404ab240bdbd1c834ee3409cc47f2e688d68f7ffc17f1de6b736603854",
+      "bytes": 38229
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/003.txt",
+      "sha256": "8a2b8de66cd6ba0980e66081a8a84c38fd3ae9e657e059c297256288d46a8548",
+      "bytes": 31368
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/004.txt",
+      "sha256": "6300ca71a7f97464a439dafe2e6954758ee0786dc1ece8fd0a22ed995bc00c54",
+      "bytes": 29685
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/005.txt",
+      "sha256": "677f9a1952f42dd4d2e291f00ec05032e9c85ab6b1b20a48112cceb73ed7d835",
+      "bytes": 66471
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/006.txt",
+      "sha256": "1a847d7e06bdb2ef24ebcc579de56064909c26f819eb3a846f9892ceb4d6835f",
+      "bytes": 15877
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/007.txt",
+      "sha256": "cb0ee430fbda8a8bda02427236a45e2024a8aeb09186520bb562d32228389dbc",
+      "bytes": 17618
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/008.txt",
+      "sha256": "fbb287191b7e1c7b91ddb6b3afff277e97fbb3499e336009ee7682e26800cda3",
+      "bytes": 19633
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/009.txt",
+      "sha256": "d543df20f63ee4a9b122e8181901ffadb7a46e0fd28b412ad1d24c1c5c1d2939",
+      "bytes": 24302
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/010.txt",
+      "sha256": "236aa7b60b7b8e3788462218a69337200c68c4e73f466a94018a9c7b6eafd7e4",
+      "bytes": 25893
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/011.txt",
+      "sha256": "f829d5333fbc2ada7eb60a55bfe8eee1a6532fa2e9a377a3a0437458de29536e",
+      "bytes": 39161
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/012.txt",
+      "sha256": "71d2668f77dc387b8c9bbf9c0991c237de23fade786aa4020ea8827412bae889",
+      "bytes": 30167
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/013.txt",
+      "sha256": "bde9a1532a066d5a179ae958abd3de3faab5a78d63e29aa73d9f70ac0843fa12",
+      "bytes": 44497
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/014.txt",
+      "sha256": "3e32d9381df559f64a6a4593eea7171050692d2edc67285cb5754432a1282970",
+      "bytes": 39337
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/015.txt",
+      "sha256": "b312b743a8c812b643d2fe859b206d8474ecaf6a9e13eb4899943f0c037f437e",
+      "bytes": 30013
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/016.txt",
+      "sha256": "d6c76bd4a6d59166251a610a3aa098fa172dee257966de171aa04c2f99ddfeb6",
+      "bytes": 41659
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/017.txt",
+      "sha256": "d6aafb0e259749dce3122aecb7f63dffe62fb4435e4d88bdfbba97e248737ceb",
+      "bytes": 27521
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/018.txt",
+      "sha256": "84adcc7d59f24baade165d46843c04f31e0a10165d5cecd98699b9c572034200",
+      "bytes": 29876
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/019.txt",
+      "sha256": "2e355009d3688da30b897e52de71f3bdc03dca54f775e8999751b22da7ce3480",
+      "bytes": 44870
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/020.txt",
+      "sha256": "e6011077e3b109a942bc309780b984d596b2301449a3b5529b1e81ee701e4dbc",
+      "bytes": 38278
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/021.txt",
+      "sha256": "ad4e5533d1143b579496f565ded6b70d4aee2919dc3505305158468f41e3de72",
+      "bytes": 44347
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/022.txt",
+      "sha256": "575c8340646858e228a6ec8bb7ab68381c8f4cc9fc998b4cfaa037f3898941f8",
+      "bytes": 31153
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/023.txt",
+      "sha256": "c72fcd628e9ad22a0804397f4f3be1c7d7bf4c83bb7d35037e60aab49fb13214",
+      "bytes": 31870
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/024.txt",
+      "sha256": "f1ca0267934ffadc53af087a4c36f00cfa861690dd11baf6600da1b7bf559cb3",
+      "bytes": 14521
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/025.txt",
+      "sha256": "165f817a82586846600c961362a3e3448f118057bfd69139cb9d289e1a4606bb",
+      "bytes": 54888
+    },
+    {
+      "path": "books/pg-512-mosses-from-an-old-manse/chapters/026.txt",
+      "sha256": "467778e25b067d40d2226d53a249c78fd71cbb248fd582de30e48d2526bceeed",
+      "bytes": 37747
+    }
+  ]
+}

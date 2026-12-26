@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 394,
+  "slug": "pg-394-cranford",
+  "title": "Cranford",
+  "title_i18n": {
+    "en": "Cranford",
+    "zh-CN": "克兰福德",
+    "ja": "クランフォード"
+  },
+  "author": "Elizabeth Gaskell",
+  "authors_catalog": "Gaskell, Elizabeth Cleghorn",
+  "catalog_title": "Cranford",
+  "original_language": "en",
+  "genre": "society",
+  "description_i18n": {
+    "en": "In Cranford the ladies have rules for visiting, serving tea and making very little money look like enough.",
+    "zh-CN": "在克兰福德，女士们对拜访和待茶都有一套规矩，连怎样用拮据的预算过得体面也大有讲究。",
+    "ja": "クランフォードの婦人たちには訪問やお茶の作法がある。乏しい家計で体面を保つにも心得がいる。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/394/pg394-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/394/pg394.rdf",
+  "text_sha256": "783db8d11c5241bf4f165f623a4ff18a456dd8dd149916519fc2bcff61cd07fd",
+  "page_sha256": "f36b3a3d036c1be6e6401a377d6ff77ef3fbc10fb1e54f2f7171844e847880bd",
+  "extraction": {
+    "end_text": "PRINTED BY TURNBULL AND SPEARS, EDINBURGH"
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1865,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 16,
+    "word_count": 70487,
+    "selected_text_sha256": "8c1501568f72710274726db9b677e6af3e734ff64c2f51c8ef1bcf72216bbf7e",
+    "section_titles": [
+      "CHAPTER I. OUR SOCIETY",
+      "CHAPTER II. THE CAPTAIN",
+      "CHAPTER III. A LOVE AFFAIR OF LONG AGO",
+      "CHAPTER IV. A VISIT TO AN OLD BACHELOR",
+      "CHAPTER V. OLD LETTERS",
+      "CHAPTER VI. POOR PETER",
+      "CHAPTER VII. VISITING",
+      "CHAPTER VIII. “YOUR LADYSHIP”",
+      "CHAPTER IX. SIGNOR BRUNONI",
+      "CHAPTER X. THE PANIC",
+      "CHAPTER XI. SAMUEL BROWN",
+      "CHAPTER XII. ENGAGED TO BE MARRIED",
+      "CHAPTER XIII. STOPPED PAYMENT",
+      "CHAPTER XIV. FRIENDS IN NEED",
+      "CHAPTER XV. A HAPPY RETURN",
+      "CHAPTER XVI. PEACE TO CRANFORD"
+    ],
+    "section_count_note": "16 chapters. End before printer credit."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Bereavement and financial hardship"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 16,
+    "word_count": 70487,
+    "kept_blocks": 692,
+    "omitted_blocks": 51,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 135,
+        "preview": "The Project Gutenberg eBook of Cranford This eBook is for the use of anyone anywhere in the United S"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2904,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK CRANFORD *** Updated editions will replace the previous one—t"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 6,
+        "preview": "PRINTED BY TURNBULL AND SPEARS, EDINBURGH"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "CRANFORD"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by Elizabeth Cleghorn Gaskell"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "With twenty-five coloured illustrations by C. E. Brock"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "1904"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 13,
+        "preview": "London. J. M. Dent & Co. New York. E. P. Dutton & Co."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "CONTENTS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER I. OUR SOCIETY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER II. THE CAPTAIN"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "CHAPTER III. A LOVE AFFAIR OF LONG AGO"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "CHAPTER IV. A VISIT TO AN OLD BACHELOR"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER V. OLD LETTERS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER VI. POOR PETER"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER VII. VISITING"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER VIII. “YOUR LADYSHIP”"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER IX. SIGNOR BRUNONI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER X. THE PANIC"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XI. SAMUEL BROWN"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER XII. ENGAGED TO BE MARRIED"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XIII. STOPPED PAYMENT"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XIV. FRIENDS IN NEED"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XV. A HAPPY RETURN"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XVI. PEACE TO CRANFORD"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "LIST OF ILLUSTRATIONS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "“Oh, sir! Can you be Peter?”"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "A magnificent family red silk umbrella"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Meekly going to her pasture"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Endeavouring to beguile her into conversation"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "She brought the affrighted carter ... into the drawing-room"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "“With his arm round Miss Jessie’s waist!”"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Mr Holbrook ... bade us good-bye"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Now, what colour are ash-buds in March?"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 12,
+        "preview": "I made use of the time to think of many other things"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "“Confound the woman!”"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 12,
+        "preview": "The temptation of the comfortable arm-chair had been too much for her"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Mr Mulliner"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "We gave her a tea-spoonful of currant jelly"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "Afraid of matrimonial reports"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Asked him to take care of us"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "Slaughterous and indiscriminate directions"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Would stretch out their little arms"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "“What do you think, Miss Matty?”"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Standing over him like a bold dragoon"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 11,
+        "preview": "“You must give me your note, Mr Dobson, if you please”"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "“Please, ma’am, he wants to marry me off hand”"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "Miss Matty and I sat assenting to accounts"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Smiling glory ... and becoming blushes"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "I went to call Miss Matty"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 18,
+        "preview": "Most of the three-colour blocks used in this book have been made by the Graphic Photo-Engraving Co.,"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "8c1501568f72710274726db9b677e6af3e734ff64c2f51c8ef1bcf72216bbf7e",
+    "html_sha256": "783db8d11c5241bf4f165f623a4ff18a456dd8dd149916519fc2bcff61cd07fd",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-394-cranford/chapters/001.txt",
+      "sha256": "9d431ccfc8075f13ca7061eecbc1ca33bca15f19110367622efca53ba1d4e2e7",
+      "bytes": 22226
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/002.txt",
+      "sha256": "295c07b36b57c890f8da6611fb88efcadda438e0986e1b9e07770ec958d7cfab",
+      "bytes": 31000
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/003.txt",
+      "sha256": "f3750233cf6c5a66856f88612ba48ea5e659cca04d97c0912b30457bf377bee7",
+      "bytes": 19005
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/004.txt",
+      "sha256": "7f96c9a2afe5acec085acbf4f4965651773d2450d5f0a3f887e3f3b89a80a028",
+      "bytes": 23067
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/005.txt",
+      "sha256": "d3b3ce1a09bc0c91e985d6951183a986db05ccb9cdb66d4ade6321ef6c080340",
+      "bytes": 22962
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/006.txt",
+      "sha256": "32f654eac9b5bc05dc0cda64945bd3a647da2e7db0535cb49d21e0b989ed1263",
+      "bytes": 24849
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/007.txt",
+      "sha256": "f8b21e2ce3284ace37ac7cf32e095d43d39d339088b5d81badca08c9a3e25182",
+      "bytes": 21744
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/008.txt",
+      "sha256": "dc0c0029873cdce0347f93eaebe26c74cd150bea1af1c603ea469aa1f7f2cb20",
+      "bytes": 27710
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/009.txt",
+      "sha256": "4f3789e45db792557efe67cf444194bcd453279e00998dca3297b3e53fe2f549",
+      "bytes": 20794
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/010.txt",
+      "sha256": "896a7f56682e1746a06fdc4179aa36378a77811a9a9b783a0024dbdb9a9e6074",
+      "bytes": 30067
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/011.txt",
+      "sha256": "c94acb277e6a410c8b5ed3a79168eca7de9f381d4e87d56bbf23f2b195d110f3",
+      "bytes": 24454
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/012.txt",
+      "sha256": "d9ead20d5c3ab881e847acdfe0cbbd02545a32b55aaf613d7fcea87d383d26a4",
+      "bytes": 17359
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/013.txt",
+      "sha256": "589a9ce4055d01308c6e1bd0b715e9cf5c6b10f215c35eaa16d953c980d1fc2d",
+      "bytes": 23590
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/014.txt",
+      "sha256": "ccecd7d6f9286366e6fc6c8fb9dcf68a8ef883885cf6e7730ef6eb8baed9b63e",
+      "bytes": 37464
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/015.txt",
+      "sha256": "038756c3e9233e0237618ea052d132d1676926e9f0483618ce0e4f19262cc0cf",
+      "bytes": 26742
+    },
+    {
+      "path": "books/pg-394-cranford/chapters/016.txt",
+      "sha256": "0f77b6250f65cd44fa4d954671ad44f1e0b534e070c51263ccd39687baad1be6",
+      "bytes": 16204
+    }
+  ]
+}

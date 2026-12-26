@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 269,
+  "slug": "pg-269-beasts-and-super-beasts",
+  "title": "Beasts and Super-Beasts",
+  "title_i18n": {
+    "en": "Beasts and Super-Beasts",
+    "zh-CN": "野兽与超级野兽",
+    "ja": "けものと超けもの"
+  },
+  "author": "Saki",
+  "authors_catalog": "Saki",
+  "catalog_title": "Beasts and Super-Beasts",
+  "original_language": "en",
+  "genre": "story-collection",
+  "description_i18n": {
+    "en": "A girl spins a story about an open window, and a nervous visitor believes her. Thirty-six tales turn polite conversation into mischief.",
+    "zh-CN": "一个女孩对着敞开的窗户编了个故事，紧张的访客信以为真。三十六篇短故事里，客套话常常藏着恶作剧。",
+    "ja": "開いた窓をめぐる少女の作り話を、気の弱い客が信じ込む。礼儀正しい会話の裏にいたずらが潜む三十六編。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/269/pg269-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/269/pg269.rdf",
+  "text_sha256": "5bd5fc41ac3bfc17ea40acb0f1e7bab02c1683103686f7e02d1e3593f99234bd",
+  "page_sha256": "a75160a3d1c1f28e9a636b17b5ca7fd3fc8da532107eca96c5a0136cf32031bf",
+  "extraction": {
+    "start_text": "THE SHE-WOLF"
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1916,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 36,
+    "word_count": 61673,
+    "selected_text_sha256": "0d1d212742f56e34b8334322dadd2a6e1ed83255c4984fc4780452498affd897",
+    "section_titles": [
+      "THE SHE-WOLF",
+      "LAURA",
+      "THE BOAR-PIG",
+      "THE BROGUE",
+      "THE HEN",
+      "THE OPEN WINDOW",
+      "THE TREASURE SHIP",
+      "THE COBWEB",
+      "THE LULL",
+      "THE UNKINDEST BLOW",
+      "THE ROMANCERS",
+      "THE SCHARTZ-METTERKLUME METHOD",
+      "THE SEVENTH PULLET",
+      "THE BLIND SPOT",
+      "DUSK",
+      "A TOUCH OF REALISM",
+      "COUSIN TERESA",
+      "THE YARKAND MANNER",
+      "THE BYZANTINE OMELETTE",
+      "THE FEAST OF NEMESIS",
+      "THE DREAMER",
+      "THE QUINCE TREE",
+      "THE FORBIDDEN BUZZARDS",
+      "THE STAKE",
+      "CLOVIS ON PARENTAL RESPONSIBILITIES",
+      "A HOLIDAY TASK",
+      "THE STALLED OX",
+      "THE STORY-TELLER",
+      "A DEFENSIVE DIAMOND",
+      "THE ELK",
+      "“DOWN PENS”",
+      "THE NAME-DAY",
+      "THE LUMBER ROOM",
+      "FUR",
+      "THE PHILANTHROPIST AND THE HAPPY CAT",
+      "ON APPROVAL"
+    ],
+    "section_count_note": "Thirty-six stories follow the author’s publication credits."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Dark humour",
+      "Animal cruelty and period stereotypes"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 36,
+    "word_count": 61673,
+    "kept_blocks": 1353,
+    "omitted_blocks": 9,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 141,
+        "preview": "The Project Gutenberg eBook of Beasts and Super-Beasts This eBook is for the use of anyone anywhere "
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2906,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK BEASTS AND SUPER-BEASTS *** Updated editions will replace the"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 15,
+        "preview": "Transcribed from the 1914 John Lane, The Bodley Head edition by David Price, email ccx074@pglaf.org"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 3,
+        "preview": "BEASTS AND SUPER-BEASTS"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 5,
+        "preview": "By H. H. MUNRO (“SAKI”)"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 16,
+        "preview": "LONDON: JOHN LANE THE BODLEY HEAD NEW YORK: JOHN LANE COMPANY TORONTO: BELL & COCKBURN MCMXIV"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 2,
+        "preview": "AUTHOR’S NOTE"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 48,
+        "preview": "“The Open Window,” “The Schartz-Metterklume Method,” and “Clovis on Parental Responsibilities,” orig"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 3,
+        "preview": "H. H. M."
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "0d1d212742f56e34b8334322dadd2a6e1ed83255c4984fc4780452498affd897",
+    "html_sha256": "5bd5fc41ac3bfc17ea40acb0f1e7bab02c1683103686f7e02d1e3593f99234bd",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/001.txt",
+      "sha256": "adaabb33b8843d4f3cc1d3a6e33fdbfa0adc72a13b97383fef89e527ffa2a4cf",
+      "bytes": 13560
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/002.txt",
+      "sha256": "cb975e4916c6e22e8b372213993e5b18a85b40c8c4b8e1bd7d6c8ec4831c7589",
+      "bytes": 9853
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/003.txt",
+      "sha256": "7e2fa3f698e4ffbda7cda973ec25c257fae06cde029438ce2f79ffd783acf0ae",
+      "bytes": 10248
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/004.txt",
+      "sha256": "578bb58375de44b7eda5d24e808e26479fbfe0977538056b9af6e90717bf33cb",
+      "bytes": 11040
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/005.txt",
+      "sha256": "e2244edb092f3348c9d3bfececf154af002c79bd72327d28f82b444284e90930",
+      "bytes": 10975
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/006.txt",
+      "sha256": "3fcf3a3a5942f555154f7458263c31d4abf7dff63065646fb956bfdfb1c0a57a",
+      "bytes": 7016
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/007.txt",
+      "sha256": "6bcb00083c38ac3b412923891d8507b108443d84d09dfea3c79361f02061fa0a",
+      "bytes": 7835
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/008.txt",
+      "sha256": "d6f8c1a0f55ec6af0a3837d35bc532f4cb9a7a4fa2f4ec1cac9602315ff18de5",
+      "bytes": 11934
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/009.txt",
+      "sha256": "257dd2d54c1ca1be1674d5e6d81897a0101ab1b20f9b5dd8cdefb3e6d80ce07b",
+      "bytes": 10801
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/010.txt",
+      "sha256": "0a5c22846f6ff016fa76a722b7dcef47d0d38bf03769a46f49c116a27dd3839f",
+      "bytes": 9172
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/011.txt",
+      "sha256": "de2120ddcae087a6a73b0a0f15ec1efa4a3d72a055cd3e1abd1cbaa476dde992",
+      "bytes": 8139
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/012.txt",
+      "sha256": "0b6b289dfb8ed5d29eecebcbb74439457b1711df8e22c1e39654d8e096a7e109",
+      "bytes": 10774
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/013.txt",
+      "sha256": "668cab53f0e043e8a665d2f04823caa15c3502837a219af65869658ead4691f4",
+      "bytes": 13238
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/014.txt",
+      "sha256": "8beedcacb4f5f8531fa8eb9166b8105a7de4899d2c1b6c680716cb7f82413133",
+      "bytes": 9574
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/015.txt",
+      "sha256": "2e7ec5932a9f8b35d66c8f773f8298327b153956c036b22daf2d3c2e3df14fd7",
+      "bytes": 9602
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/016.txt",
+      "sha256": "d9ff05fddbab6b9ceb63278b3ffac3c96f087ccffb091a6b32f2475533e60868",
+      "bytes": 11533
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/017.txt",
+      "sha256": "1f59cac5e77cf30e62143cb9352e1528fbf5d24d39df63cc8fa616d8123cec99",
+      "bytes": 9270
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/018.txt",
+      "sha256": "d41aaf4b1e8bffaca8e6ea239d713034778cf77e7650cb4fcd8ce64744476895",
+      "bytes": 10638
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/019.txt",
+      "sha256": "eb0ca7035e823f09d07277e55f631d647459d00d0ac9e0cd5f1006eae04267d0",
+      "bytes": 9236
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/020.txt",
+      "sha256": "194bfeabcc3fc7471f22c95a9c7088a64d43d754f5f22057406a4a205af8a334",
+      "bytes": 8547
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/021.txt",
+      "sha256": "5067d5f823a1d28350b0a9400f695fdaf9c7ac7126af799c7421442f6583e550",
+      "bytes": 8661
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/022.txt",
+      "sha256": "020344dfdd41d25ecbe56368787b9642fe321595f1a27c0e03d5c7af61a14888",
+      "bytes": 7735
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/023.txt",
+      "sha256": "621c20e3d202273450df7d01670eabf7352d067d59cbc106219875a51233cb41",
+      "bytes": 9102
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/024.txt",
+      "sha256": "3157f2070eab2a2bc6f216f49a95560aaa806dbb1067121c93600f5efba848be",
+      "bytes": 8500
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/025.txt",
+      "sha256": "f607d229d978f9608b0b5441c16e4d0b45dfa527b23dd0783095a0676e6682ba",
+      "bytes": 6196
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/026.txt",
+      "sha256": "4e68f6bdda0cd85580117091504b84d41845655c54c147585ce7a19a6aca46fc",
+      "bytes": 11138
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/027.txt",
+      "sha256": "b15fc1edff05df8f4f7f38274b55d0095422a23008138227834e6d1401202878",
+      "bytes": 10635
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/028.txt",
+      "sha256": "18417ea324eb045cb41b3f9779961ee8fef0e32e5fc922f6244b094529efbf78",
+      "bytes": 11295
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/029.txt",
+      "sha256": "0a20a00551e3a78b57170439dada513b3dc0dc402dd2bfae4395fb372f706932",
+      "bytes": 9848
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/030.txt",
+      "sha256": "be390ef18bf4c2c66663d2bc57070e1fd6a710ecf9bf0f23ce37d51bdeb89e04",
+      "bytes": 11109
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/031.txt",
+      "sha256": "987b05b679df5de36df21324adc5b03cc97a2855ff4c39333d67c37bea3cec63",
+      "bytes": 8582
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/032.txt",
+      "sha256": "f30539b736c3715627fc14133992415d27458dd7782a86e27cd705119a1ace66",
+      "bytes": 11876
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/033.txt",
+      "sha256": "1c5296b97631440c1f039404715f15db0d228425b18892f7529889d979e28db5",
+      "bytes": 12708
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/034.txt",
+      "sha256": "5bf58714028de697acd84e15bfe06fafc8cbeb922390ae46b64610ee46b95e52",
+      "bytes": 10143
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/035.txt",
+      "sha256": "027cc28978c4449a54119d7ed8d020f816dc5e789cda58768ebbb4fc20e5f2cb",
+      "bytes": 10474
+    },
+    {
+      "path": "books/pg-269-beasts-and-super-beasts/chapters/036.txt",
+      "sha256": "0c00bbf7e8f1924a662c197aa01cd62f01873d0fba005436a1b769ff45424f17",
+      "bytes": 11776
+    }
+  ]
+}

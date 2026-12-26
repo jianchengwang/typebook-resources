@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 208,
+  "slug": "pg-208-daisy-miller",
+  "title": "Daisy Miller",
+  "title_i18n": {
+    "en": "Daisy Miller",
+    "zh-CN": "黛西·米勒",
+    "ja": "デイジー・ミラー"
+  },
+  "author": "Henry James",
+  "authors_catalog": "James, Henry",
+  "catalog_title": "Daisy Miller: A Study",
+  "original_language": "en",
+  "genre": "romance",
+  "description_i18n": {
+    "en": "At a lakeside hotel in Switzerland, Winterbourne meets an American visitor who ignores the rules everyone else takes for granted.",
+    "zh-CN": "在瑞士湖边的旅馆里，温特伯恩结识了一位美国姑娘。她对旁人习以为常的社交规矩毫不在意。",
+    "ja": "スイスの湖畔のホテルで、ウィンターボーンは社交界の常識にとらわれないアメリカ人女性と出会う。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/208/pg208-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/208/pg208.rdf",
+  "text_sha256": "30f0ab78d022bfa57214327805b05660952d2812767b09968775acd9398e6272",
+  "page_sha256": "7beb5253885cfcfae857f1621728169cebfd46187161682fbc5fc5dd57bf1230",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1916,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 2,
+    "word_count": 21298,
+    "selected_text_sha256": "3cacc103a35b85b68a6078bcd7376eb0d8276462ef65d39d8347daf7d667643b",
+    "section_titles": [
+      "PART I",
+      "PART II"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Social exclusion and illness"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 2,
+    "word_count": 21298,
+    "kept_blocks": 537,
+    "omitted_blocks": 8,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 139,
+        "preview": "The Project Gutenberg eBook of Daisy Miller: A Study This eBook is for the use of anyone anywhere in"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2907,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK DAISY MILLER: A STUDY *** Updated editions will replace the p"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "DAISY MILLER: A STUDY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "IN TWO PARTS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "By Henry James"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 13,
+        "preview": "The text is that of the first American appearance in book form, 1879."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "PART I PART II"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "3cacc103a35b85b68a6078bcd7376eb0d8276462ef65d39d8347daf7d667643b",
+    "html_sha256": "30f0ab78d022bfa57214327805b05660952d2812767b09968775acd9398e6272",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-208-daisy-miller/chapters/001.txt",
+      "sha256": "fa974d7b94f1280e9d59449c1a165f00405c47f4433bf509403846015455fb6b",
+      "bytes": 58302
+    },
+    {
+      "path": "books/pg-208-daisy-miller/chapters/002.txt",
+      "sha256": "c921a5c0c6f5477ae67a31a2f74e2607f6462d025f735be73a6ad04310b6d5f2",
+      "bytes": 68140
+    }
+  ]
+}

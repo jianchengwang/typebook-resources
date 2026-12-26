@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 1661,
+  "slug": "pg-1661-the-adventures-of-sherlock-holmes",
+  "title": "The Adventures of Sherlock Holmes",
+  "title_i18n": {
+    "en": "The Adventures of Sherlock Holmes",
+    "zh-CN": "福尔摩斯探案集",
+    "ja": "シャーロック・ホームズの冒険"
+  },
+  "author": "Arthur Conan Doyle",
+  "authors_catalog": "Doyle, Arthur Conan",
+  "catalog_title": "The Adventures of Sherlock Holmes",
+  "original_language": "en",
+  "genre": "mystery",
+  "description_i18n": {
+    "en": "A photograph, a battered hat and a mysterious whistle lead Holmes and Watson into twelve separate cases.",
+    "zh-CN": "一张照片、一顶旧帽子、一声神秘的口哨，带你走进福尔摩斯和华生的十二桩案子。",
+    "ja": "一枚の写真、古びた帽子、謎の口笛。ホームズとワトソンが十二の事件に挑む。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/1661/pg1661-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1661/pg1661.rdf",
+  "text_sha256": "02932f024deef2245d91362af5220f367c2c2dd5ba55bffd750a9015e7d5d7ae",
+  "page_sha256": "79f7ebdf3453472604f1e9ba6d643a2d78cc607afd0845bc821652da201d14fb",
+  "extraction": {
+    "chapter_titles": {
+      "chap01": "I. A SCANDAL IN BOHEMIA"
+    }
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1930,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 12,
+    "word_count": 104424,
+    "selected_text_sha256": "51eafecfae148aa30cad16f8c2ec6e5fd63e8c496b15d867b56321563ca864ae",
+    "section_titles": [
+      "I. A SCANDAL IN BOHEMIA",
+      "II. THE RED-HEADED LEAGUE",
+      "III. A CASE OF IDENTITY",
+      "IV. THE BOSCOMBE VALLEY MYSTERY",
+      "V. THE FIVE ORANGE PIPS",
+      "VI. THE MAN WITH THE TWISTED LIP",
+      "VII. THE ADVENTURE OF THE BLUE CARBUNCLE",
+      "VIII. THE ADVENTURE OF THE SPECKLED BAND",
+      "IX. THE ADVENTURE OF THE ENGINEER’S THUMB",
+      "X. THE ADVENTURE OF THE NOBLE BACHELOR",
+      "XI. THE ADVENTURE OF THE BERYL CORONET",
+      "XII. THE ADVENTURE OF THE COPPER BEECHES"
+    ],
+    "section_count_note": "One section per story. Roman subsections of A Scandal in Bohemia stay in the story."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Crime and violence",
+      "Period stereotypes"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 12,
+    "word_count": 104424,
+    "kept_blocks": 2538,
+    "omitted_blocks": 18,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 144,
+        "preview": "The Project Gutenberg eBook of The Adventures of Sherlock Holmes This eBook is for the use of anyone"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2908,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE ADVENTURES OF SHERLOCK HOLMES *** Updated editions will r"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "id-3275305016522580697",
+        "words": 16,
+        "preview": "THERE IS AN ILLUSTRATED EDITION OF THIS TITLE WHICH MAY VIEWED AT EBOOK [ #48320 ]"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "The Adventures of Sherlock Holmes"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by Arthur Conan Doyle"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "I. A Scandal in Bohemia"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "II. The Red-Headed League"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "III. A Case of Identity"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "IV. The Boscombe Valley Mystery"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "V. The Five Orange Pips"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "VI. The Man with the Twisted Lip"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "VII. The Adventure of the Blue Carbuncle"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "VIII. The Adventure of the Speckled Band"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "IX. The Adventure of the Engineer’s Thumb"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "X. The Adventure of the Noble Bachelor"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "XI. The Adventure of the Beryl Coronet"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "XII. The Adventure of the Copper Beeches"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "51eafecfae148aa30cad16f8c2ec6e5fd63e8c496b15d867b56321563ca864ae",
+    "html_sha256": "02932f024deef2245d91362af5220f367c2c2dd5ba55bffd750a9015e7d5d7ae",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/001.txt",
+      "sha256": "19abc73ee539cc18943c2eb7eb8c4da68a5f7dc6129c52d2e4f520bf223fe473",
+      "bytes": 47702
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/002.txt",
+      "sha256": "ec5f0e7048a1ef17772619718af59667e592c41773cee2ab3ab8aeffcb8eb52d",
+      "bytes": 50537
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/003.txt",
+      "sha256": "0f4e2fbb08bd9bdc6dc995396b947e8e3bb0dedfddbb7823b7d6da8bc8ea9b0e",
+      "bytes": 38736
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/004.txt",
+      "sha256": "80a3537380cda94c61b6e2e9a65b2d1a724abed1737f76d5e5783704de7b13d3",
+      "bytes": 52451
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/005.txt",
+      "sha256": "c091354ce97c044a2be3e07e25d70df28039dce29d13aeb4b1a8304cf2da17a5",
+      "bytes": 40381
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/006.txt",
+      "sha256": "b2b290297168a58fd44506c9d1c84904b01781d988df09dc3f2a0d22e13f380e",
+      "bytes": 50237
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/007.txt",
+      "sha256": "66d237786fe48fa2d81ba02d396d143a260626d534c8b7e0e56d59a08948fc6a",
+      "bytes": 43308
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/008.txt",
+      "sha256": "f53bfbb2b9dbf74f43fb27206cdfd80ae87422873456664ac60d68fd8bbafbd6",
+      "bytes": 54095
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/009.txt",
+      "sha256": "bafcd0566e3fa282402d86135420854f4aa102224f0b12cff712c140fa096a57",
+      "bytes": 45637
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/010.txt",
+      "sha256": "01608a92b4cc173f0891e8febb1bcc2cc6c69900cf8d441001a8c7423e19e950",
+      "bytes": 45290
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/011.txt",
+      "sha256": "70a8daa73d4d4567a97b3c51a5eca9a965612a28fbbf11baed5f4ce153db40fa",
+      "bytes": 52119
+    },
+    {
+      "path": "books/pg-1661-the-adventures-of-sherlock-holmes/chapters/012.txt",
+      "sha256": "9d4978d6f284eacbbd9b24b1c2062a32383e05b20ff63190377d1766b1be7d94",
+      "bytes": 54224
+    }
+  ]
+}

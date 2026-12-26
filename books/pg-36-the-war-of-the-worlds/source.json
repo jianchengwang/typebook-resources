@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 36,
+  "slug": "pg-36-the-war-of-the-worlds",
+  "title": "The War of the Worlds",
+  "title_i18n": {
+    "en": "The War of the Worlds",
+    "zh-CN": "世界大战",
+    "ja": "宇宙戦争"
+  },
+  "author": "H. G. Wells",
+  "authors_catalog": "Wells, H. G. (Herbert George)",
+  "catalog_title": "The war of the worlds",
+  "original_language": "en",
+  "genre": "science-fiction",
+  "description_i18n": {
+    "en": "A cylinder falls from the sky onto an English common. As the crowd gathers, its lid begins to turn.",
+    "zh-CN": "一个圆筒从天而降，落在英国一片公地上。人群围拢时，筒盖开始转动。",
+    "ja": "英国の原っぱに空から円筒が落ちてきた。人が集まり始めると、ふたがゆっくりと回り出す。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/36/pg36-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/36/pg36.rdf",
+  "text_sha256": "f408373033bed787db130d8db51d4df41861001ad27802a51b4b66527297f66b",
+  "page_sha256": "2be6c17ec949030863fa860158f4757dd7fa7a80e13ff7cf197e47fea708083f",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1946,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 27,
+    "word_count": 59882,
+    "selected_text_sha256": "73b9119453b5615be102b1a3b64d2e3327885e46b9ba871799640484b4dd371c",
+    "section_titles": [
+      "BOOK ONE THE COMING OF THE MARTIANS — I. THE EVE OF THE WAR.",
+      "II. THE FALLING STAR.",
+      "III. ON HORSELL COMMON.",
+      "IV. THE CYLINDER OPENS.",
+      "V. THE HEAT-RAY.",
+      "VI. THE HEAT-RAY IN THE CHOBHAM ROAD.",
+      "VII. HOW I REACHED HOME.",
+      "VIII. FRIDAY NIGHT.",
+      "IX. THE FIGHTING BEGINS.",
+      "X. IN THE STORM.",
+      "XI. AT THE WINDOW.",
+      "XII. WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON.",
+      "XIII. HOW I FELL IN WITH THE CURATE.",
+      "XIV. IN LONDON.",
+      "XV. WHAT HAD HAPPENED IN SURREY.",
+      "XVI. THE EXODUS FROM LONDON.",
+      "XVII. THE “THUNDER CHILD”.",
+      "BOOK TWO THE EARTH UNDER THE MARTIANS. — I. UNDER FOOT.",
+      "II. WHAT WE SAW FROM THE RUINED HOUSE.",
+      "III. THE DAYS OF IMPRISONMENT.",
+      "IV. THE DEATH OF THE CURATE.",
+      "V. THE STILLNESS.",
+      "VI. THE WORK OF FIFTEEN DAYS.",
+      "VII. THE MAN ON PUTNEY HILL.",
+      "VIII. DEAD LONDON.",
+      "IX. WRECKAGE.",
+      "X. THE EPILOGUE."
+    ],
+    "section_count_note": "Two book titles stay with the first chapter of the corresponding book."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "War and mass casualties"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 27,
+    "word_count": 59882,
+    "kept_blocks": 912,
+    "omitted_blocks": 35,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 135,
+        "preview": "The Project Gutenberg eBook of The war of the worlds This eBook is for the use of anyone anywhere in"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2908,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE WAR OF THE WORLDS *** Updated editions will replace the p"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "The War of the Worlds"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by H. G. Wells"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 40,
+        "preview": "‘But who shall dwell in these worlds if they be inhabited?\n. . . Are we or they Lords of the World? "
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "BOOK ONE.—THE COMING OF THE MARTIANS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "I. THE EVE OF THE WAR."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "II. THE FALLING STAR."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "III. ON HORSELL COMMON."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "IV. THE CYLINDER OPENS."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "V. THE HEAT-RAY."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "VI. THE HEAT-RAY IN THE CHOBHAM ROAD."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "VII. HOW I REACHED HOME."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "VIII. FRIDAY NIGHT."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "IX. THE FIGHTING BEGINS."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "X. IN THE STORM."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XI. AT THE WINDOW."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 11,
+        "preview": "XII. WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "XIII. HOW I FELL IN WITH THE CURATE."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "XIV. IN LONDON."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "XV. WHAT HAD HAPPENED IN SURREY."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "XVI. THE EXODUS FROM LONDON."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XVII. THE “THUNDER CHILD”."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "BOOK TWO.—THE EARTH UNDER THE MARTIANS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "I. UNDER FOOT."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "II. WHAT WE SAW FROM THE RUINED HOUSE."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "III. THE DAYS OF IMPRISONMENT."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "IV. THE DEATH OF THE CURATE."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "V. THE STILLNESS."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "VI. THE WORK OF FIFTEEN DAYS."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "VII. THE MAN ON PUTNEY HILL."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "VIII. DEAD LONDON."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "IX. WRECKAGE."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "X. THE EPILOGUE."
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "73b9119453b5615be102b1a3b64d2e3327885e46b9ba871799640484b4dd371c",
+    "html_sha256": "f408373033bed787db130d8db51d4df41861001ad27802a51b4b66527297f66b",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/001.txt",
+      "sha256": "ed2520456610a58f748914acec2bb08156045d240b9b22ca4e36bb4a1f45abdd",
+      "bytes": 12744
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/002.txt",
+      "sha256": "b0ad2ea5bd3bba3fa69336e16e1c9cea65e631ce317675a47602665fcf4bb066",
+      "bytes": 7477
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/003.txt",
+      "sha256": "41d9f17d2645479a8ae3259ae7ecb56d165c67ceb4a079bf167e8b2644ba9373",
+      "bytes": 5669
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/004.txt",
+      "sha256": "4ec74043fac136b5e2bea7d280267e49e6bb2aeb16ee3ea0c0a1fdc1402022b4",
+      "bytes": 6374
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/005.txt",
+      "sha256": "78a3e590df7059fb0300e64946ef15a9e5bb13d8064fff23563b8c60dbc80b09",
+      "bytes": 8265
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/006.txt",
+      "sha256": "738e2913b851fa2b4ce7eb074e8164a719f6cb669d068c9db9464702fcf2b17a",
+      "bytes": 4799
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/007.txt",
+      "sha256": "202c4867abe640a9bd102425e706d74b9febc7ba243dc33f94b7792144ec002d",
+      "bytes": 7385
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/008.txt",
+      "sha256": "ec94ff5204873c4a8cabe17e146b3accbb5ab80a8b4054ef18446ecd819e312e",
+      "bytes": 5601
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/009.txt",
+      "sha256": "42fbfc2b6bd00be611595a4e9677e6f5cbc130d4843f6cd8c789678812e4319a",
+      "bytes": 11653
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/010.txt",
+      "sha256": "26e6aa844913927591ab97ffab951b897bbc0af32ac6dcfda0ebe5611656f4e1",
+      "bytes": 12201
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/011.txt",
+      "sha256": "ea55fb663621cc29261e2e05ed8f982541e815c68153782127c930241ccf662c",
+      "bytes": 11048
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/012.txt",
+      "sha256": "ea88b2069ef12ee8497a78f6341880bc1a204fcddb24d47574eb403b86d7616b",
+      "bytes": 21860
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/013.txt",
+      "sha256": "215f14566cee819d6c0cc5a7ad920ff8e959b3c3ae78eab400b04360694cfd8b",
+      "bytes": 10225
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/014.txt",
+      "sha256": "d998e8bb8d68d35fa7f4af9c882e42451ccf5cc82b469a7a366d7c39bdbd2e6a",
+      "bytes": 22126
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/015.txt",
+      "sha256": "c2bc6f2950d278b9d098c4bbe0195171adcfafed576e833147f5d1762a93a8dc",
+      "bytes": 16133
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/016.txt",
+      "sha256": "e7ae93c9e5a5e3133374864849bc5f6e2e9c6655b9d557d5b41a37b4e5734ede",
+      "bytes": 24880
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/017.txt",
+      "sha256": "83c3291772c038cf5be37520dcca2e3a85b757dedefe91bd8f958329e66d2c99",
+      "bytes": 18926
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/018.txt",
+      "sha256": "d73f5c37cb4c0fa031dfaeeaaa5cf1cbfafdfb15759215d145fa7cfbe9d69ffc",
+      "bytes": 14455
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/019.txt",
+      "sha256": "40ef2bbe1a0da8b2657e25dd8961f02d0a4e86b8b82229a40365bd8b8355c3ac",
+      "bytes": 19310
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/020.txt",
+      "sha256": "0b6213ec1f3f80c1c1ec61e3d99c7b709caf41022b048bebd040dc1c00514a86",
+      "bytes": 10872
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/021.txt",
+      "sha256": "a5f365066a4163b56a3f47e465ede63332c4a0bee1f17efd86d57e4d509a5284",
+      "bytes": 8817
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/022.txt",
+      "sha256": "f63c9b66307152662fb37165413e2d1976700df2028d9a8ec1fc78dc38645f93",
+      "bytes": 5276
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/023.txt",
+      "sha256": "ec8febc9d91770970b223fdd3f31d134a9ed71138fabeaa2ee87de97635703c5",
+      "bytes": 6886
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/024.txt",
+      "sha256": "66d10a04abdf3ddd5b0a699e8d4c543e5878dc3aeaa5e682b5475110b274bc3a",
+      "bytes": 31182
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/025.txt",
+      "sha256": "26b979087b7fd9d9693db052a2c5cf65fc9eeed3cacf864c5756729c5d4aa061",
+      "bytes": 17109
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/026.txt",
+      "sha256": "6b0dc652fac90578d3af67f88e2402fab23f423f7d5bc4a6f809dd41f6af53d5",
+      "bytes": 10227
+    },
+    {
+      "path": "books/pg-36-the-war-of-the-worlds/chapters/027.txt",
+      "sha256": "c03aa41ef85d155ddaec93d59caff894d7740c82f39693df9b66443ba4b44b25",
+      "bytes": 7682
+    }
+  ]
+}

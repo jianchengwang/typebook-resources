@@ -1,0 +1,670 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 98,
+  "slug": "pg-98-a-tale-of-two-cities",
+  "title": "A Tale of Two Cities",
+  "title_i18n": {
+    "en": "A Tale of Two Cities",
+    "zh-CN": "双城记",
+    "ja": "二都物語"
+  },
+  "author": "Charles Dickens",
+  "authors_catalog": "Dickens, Charles",
+  "catalog_title": "A Tale of Two Cities",
+  "original_language": "en",
+  "genre": "society",
+  "description_i18n": {
+    "en": "A banker crosses the Channel with a message about a man long thought dead. London and Paris are on the brink of upheaval.",
+    "zh-CN": "一个众人以为早已死去的人有了音讯。银行职员带着消息渡过海峡，伦敦和巴黎的剧变即将来临。",
+    "ja": "死んだと思われていた男の知らせを携え、銀行員が海峡を渡る。ロンドンとパリに激動の時代が迫る。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/98/pg98-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/98/pg98.rdf",
+  "text_sha256": "528bf6810d2d0eed6df26dcfe4b30d419202143fc0e37366b59c89bb3441584c",
+  "page_sha256": "8d1bae16496df1a4eda117483e280af52e6f4a89b0fc8a6a5d98d94116a9e7d3",
+  "extraction": {
+    "heading_level": 2,
+    "heading_pattern": "^(Book the|CHAPTER) ",
+    "illustrated_edition": true
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1870,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 45,
+    "word_count": 135636,
+    "selected_text_sha256": "084312ac1785a2b3d083b167db5054f5d19bc2800d5126920f54f8d4fccbba5e",
+    "section_titles": [
+      "Book the First—Recalled to Life — CHAPTER I. The Period",
+      "CHAPTER II. The Mail",
+      "CHAPTER III. The Night Shadows",
+      "CHAPTER IV. The Preparation",
+      "CHAPTER V. The Wine-shop",
+      "CHAPTER VI. The Shoemaker",
+      "Book the Second—the Golden Thread — CHAPTER I. Five Years Later",
+      "CHAPTER II. A Sight",
+      "CHAPTER III. A Disappointment",
+      "CHAPTER IV. Congratulatory",
+      "CHAPTER V. The Jackal",
+      "CHAPTER VI. Hundreds of People",
+      "CHAPTER VII. Monseigneur in Town",
+      "CHAPTER VIII. Monseigneur in the Country",
+      "CHAPTER IX. The Gorgon’s Head",
+      "CHAPTER X. Two Promises",
+      "CHAPTER XI. A Companion Picture",
+      "CHAPTER XII. The Fellow of Delicacy",
+      "CHAPTER XIII. The Fellow of No Delicacy",
+      "CHAPTER XIV. The Honest Tradesman",
+      "CHAPTER XV. Knitting",
+      "CHAPTER XVI. Still Knitting",
+      "CHAPTER XVII. One Night",
+      "CHAPTER XVIII. Nine Days",
+      "CHAPTER XIX. An Opinion",
+      "CHAPTER XX. A Plea",
+      "CHAPTER XXI. Echoing Footsteps",
+      "CHAPTER XXII. The Sea Still Rises",
+      "CHAPTER XXIII. Fire Rises",
+      "CHAPTER XXIV. Drawn to the Loadstone Rock",
+      "Book the Third—the Track of a Storm — CHAPTER I. In Secret",
+      "CHAPTER II. The Grindstone",
+      "CHAPTER III. The Shadow",
+      "CHAPTER IV. Calm in Storm",
+      "CHAPTER V. The Wood-Sawyer",
+      "CHAPTER VI. Triumph",
+      "CHAPTER VII. A Knock at the Door",
+      "CHAPTER VIII. A Hand at Cards",
+      "CHAPTER IX. The Game Made",
+      "CHAPTER X. The Substance of the Shadow",
+      "CHAPTER XI. Dusk",
+      "CHAPTER XII. Darkness",
+      "CHAPTER XIII. Fifty-two",
+      "CHAPTER XIV. The Knitting Done",
+      "CHAPTER XV. The Footsteps Die Out For Ever"
+    ],
+    "section_count_note": "Books of 6, 24 and 15 chapters. The book headings belong with their opening chapters. Image links labelled Original are omitted."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Revolution and executions"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 45,
+    "word_count": 135636,
+    "kept_blocks": 3307,
+    "omitted_blocks": 54,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 140,
+        "preview": "The Project Gutenberg eBook of A Tale of Two Cities This eBook is for the use of anyone anywhere in "
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2908,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK A TALE OF TWO CITIES *** Updated editions will replace the pr"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "A TALE OF TWO CITIES"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "A STORY OF THE FRENCH REVOLUTION"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "By Charles Dickens"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Book the First—Recalled to Life"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER I. The Period"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER II. The Mail"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER III. The Night Shadows"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER IV. The Preparation"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER V. The Wine-shop"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER VI. The Shoemaker"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "Book the Second—the Golden Thread"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER I. Five Years Later"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER II. A Sight"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER III. A Disappointment"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER IV. Congratulatory"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER V. The Jackal"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER VI. Hundreds of People"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER VII. Monseigneur in Town"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER VIII. Monseigneur in the Country"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER IX. The Gorgon’s Head"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER X. Two Promises"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XI. A Companion Picture"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER XII. The Fellow of Delicacy"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER XIII. The Fellow of No Delicacy"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XIV. The Honest Tradesman"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER XV. Knitting"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XVI. Still Knitting"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XVII. One Night"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XVIII. Nine Days"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XIX. An Opinion"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XX. A Plea"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XXI. Echoing Footsteps"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER XXII. The Sea Still Rises"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER XXIII. Fire Rises"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER XXIV. Drawn to the Loadstone Rock"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Book the Third—the Track of a Storm"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER I. In Secret"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER II. The Grindstone"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER III. The Shadow"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER IV. Calm in Storm"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "CHAPTER V. The Wood-Sawyer"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER VI. Triumph"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER VII. A Knock at the Door"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "CHAPTER VIII. A Hand at Cards"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER IX. The Game Made"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "CHAPTER X. The Substance of the Shadow"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER XI. Dusk"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER XII. Darkness"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "CHAPTER XIII. Fifty-two"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "CHAPTER XIV. The Knitting Done"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "CHAPTER XV. The Footsteps Die Out For Ever"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": "^(Book the|CHAPTER) ",
+    "reconstruction_verified": true,
+    "selected_text_sha256": "084312ac1785a2b3d083b167db5054f5d19bc2800d5126920f54f8d4fccbba5e",
+    "html_sha256": "528bf6810d2d0eed6df26dcfe4b30d419202143fc0e37366b59c89bb3441584c",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/001.txt",
+      "sha256": "ad5ee10e7dc686298ce53c0df1b5b737ce172fb0f63ba0fc05c0b3d71d08e193",
+      "bytes": 5847
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/002.txt",
+      "sha256": "2d752fc99227e783dfef7e471477ca02254816f057aa123276d04afc71768076",
+      "bytes": 11492
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/003.txt",
+      "sha256": "def35e581b5fd0f58cc9bbfb1421e5967a1042a18c75ef17a0a9a84f4d702d25",
+      "bytes": 9090
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/004.txt",
+      "sha256": "890a379416c5e1cba62e49bbf0ea33cad2149b33f59d450e3d7c3ccb862fd7ea",
+      "bytes": 24851
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/005.txt",
+      "sha256": "0c1d0d27c494564af57b2bacb243735282435d3d661f3093f5c77752a2574637",
+      "bytes": 23706
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/006.txt",
+      "sha256": "62ab47910d7cc6b513f1a3f0bff18a836a4e5162d6977a7bbe67c0e3d8f4fd24",
+      "bytes": 22489
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/007.txt",
+      "sha256": "366dc4d380a4dd88f8523c73e9a644aa34beb7a9aa713e11d143665608e58506",
+      "bytes": 13971
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/008.txt",
+      "sha256": "c990022f928dde6723b684c5b9fbdd8ba66ba6ba8b334b1fa5a0038c0cab1e93",
+      "bytes": 13518
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/009.txt",
+      "sha256": "9680f56f7fdcf74deed0ed2bcf12948de1aa2c3ed7ec4852210fffaa3c2dba64",
+      "bytes": 27985
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/010.txt",
+      "sha256": "0f718a89778054e77edce909936889eeca28d5de67c1b095de196d2136f19fe2",
+      "bytes": 12835
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/011.txt",
+      "sha256": "41f183edef8afd9f879f819c80a4e4024c257caa2f3e41642ec146d039a10165",
+      "bytes": 12136
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/012.txt",
+      "sha256": "008725c6820555576e68ba420f0dfddaf7423b5cffb84ebb39a35fdd22e9cff0",
+      "bytes": 26189
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/013.txt",
+      "sha256": "591e8a8fed1ada6ebdeeb10b309500403873ea1efe51d21be547da4b584f6b2e",
+      "bytes": 19313
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/014.txt",
+      "sha256": "e12d60a8bde4275d8c31acfd2fcad978bfa87e837e5f09d830f61b996425dc01",
+      "bytes": 10740
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/015.txt",
+      "sha256": "e0a204da161518ad2bb6e7ce762d21f2da000946dbc13eed37ee924ff74e4964",
+      "bytes": 23251
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/016.txt",
+      "sha256": "a22161ef03dd425bc53cf3c9bcc0495a0342a0d408c54bde6d00f6332ed01cda",
+      "bytes": 16229
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/017.txt",
+      "sha256": "3e96615c07a8abfaf0cb465287b30a0ad0990e61c484c6913888beb9bc2f0b7c",
+      "bytes": 7802
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/018.txt",
+      "sha256": "f07fe7759bbf464b60ca1dcb35cf2e47ec430492bb70424e70dae37e55cc8d94",
+      "bytes": 14479
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/019.txt",
+      "sha256": "834fc1c5adc16c99a58ef8f173dafc5012e5d96c1d6b8bd813618c9bfddcf987",
+      "bytes": 9922
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/020.txt",
+      "sha256": "3d21c6ca75c7401baf211646a578bfbc128c2ddf0b0b8c607dc66af7a51ed5ee",
+      "bytes": 22419
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/021.txt",
+      "sha256": "d60fcd42a7e24da09f42a26573bf8af1c206654aedadaa604f96cc0fb7a50ab9",
+      "bytes": 23764
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/022.txt",
+      "sha256": "4aa7b0240b7fdfbe6a01c049224f202df103f48d85221f588412dd51b86490ee",
+      "bytes": 22611
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/023.txt",
+      "sha256": "36d611baa6f418b048f337c55eaddf63ef3188ffebf5f8a33e1ef1980d3730a5",
+      "bytes": 10364
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/024.txt",
+      "sha256": "59f9ba7d5ef823793bb1a749d27a66433969c3f59dae5200323b7e6c4cc31b6c",
+      "bytes": 13396
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/025.txt",
+      "sha256": "693823aa2e8b5b0fb293d53fc067df855d86612ede48abc43a1f84c096fc5668",
+      "bytes": 15821
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/026.txt",
+      "sha256": "18f5beda61d27b107aa46420692300871b9fbe99a4471a1dc3df04af32260027",
+      "bytes": 7354
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/027.txt",
+      "sha256": "42b2722d202c88b182c139bb424e43f30cc81e34f798fdfd672832c239a4f6e9",
+      "bytes": 24296
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/028.txt",
+      "sha256": "84d43d1cc18c03a8187b8fee11c20495546c26924deaad48102777884ac875b3",
+      "bytes": 11582
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/029.txt",
+      "sha256": "1c86365142d102ca154350952463a6acd8c390cc226fe5ebf2b8764750be4f5a",
+      "bytes": 15135
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/030.txt",
+      "sha256": "743b92bb7a0055decc1afd787c088d49fa2778418cda4a1611b267918056fac9",
+      "bytes": 25071
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/031.txt",
+      "sha256": "59493a98afc4ff047ffddae3838b4a75d186d16436a8a5acc11026db4945beec",
+      "bytes": 24626
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/032.txt",
+      "sha256": "a22a6757e3ac7a2cfc47fc3667b300257e6393c4fec39d431ac20f0d84018670",
+      "bytes": 13953
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/033.txt",
+      "sha256": "3cff7ec31eef37b41d144bab7864b65fda8a69455097f9148b27395354a2b87a",
+      "bytes": 9916
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/034.txt",
+      "sha256": "978d96c7141060bc4101fe746774076abe4391a40fc9e11dcdad83f93b3ad404",
+      "bytes": 11940
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/035.txt",
+      "sha256": "3bba86b87204e62e16186d22ab80b466bae9817cc9c0a5dc6fb931b1319fff35",
+      "bytes": 12913
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/036.txt",
+      "sha256": "cf2a9e4b097ad2c8b5196725df5b7e663010051a6306a1c84e68ecfce5584e32",
+      "bytes": 14258
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/037.txt",
+      "sha256": "0b19e1e0fe46f96927d7f71639a9881e699be3a2d944fb021242be6c12b9f92c",
+      "bytes": 10696
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/038.txt",
+      "sha256": "e384324be8cae6494c4b8a57d929c229f3e18fe32733f147252b9deca0148d35",
+      "bytes": 26771
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/039.txt",
+      "sha256": "44f0316793dc14ce843806c155a9f3d78830882a4852bd5990d1b67e85b31f1f",
+      "bytes": 26220
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/040.txt",
+      "sha256": "1bdb3e6110381331af19654b090c350f01ae296391e86fe0743bb632c4c531f8",
+      "bytes": 31548
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/041.txt",
+      "sha256": "f4c034f096c466e34530f295c62f6ea15db96751f9c4e65e5620ad33dfadb8c5",
+      "bytes": 7928
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/042.txt",
+      "sha256": "43f1af17a6c7ab2df9fdb7f328010755fb720485e87a4c88c5c5a126ae635ef9",
+      "bytes": 17940
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/043.txt",
+      "sha256": "375c92ed6f97014c07ab3e0a46df33e5bb14fbaf1958f9a86f678565a3315204",
+      "bytes": 24733
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/044.txt",
+      "sha256": "7d066f1abd85421cdfb5befb11388ce5377d45259905129408d8016cd83f99fc",
+      "bytes": 26377
+    },
+    {
+      "path": "books/pg-98-a-tale-of-two-cities/chapters/045.txt",
+      "sha256": "6784048f4e20f4b4c4a91159b9dba8eec7180a5efe5d2fcda4e6a2f89269884f",
+      "bytes": 12282
+    }
+  ]
+}

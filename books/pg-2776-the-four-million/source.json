@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 2776,
+  "slug": "pg-2776-the-four-million",
+  "title": "The Four Million",
+  "title_i18n": {
+    "en": "The Four Million",
+    "zh-CN": "四百万",
+    "ja": "四百万"
+  },
+  "author": "O. Henry",
+  "authors_catalog": "Henry, O.",
+  "catalog_title": "The Four Million",
+  "original_language": "en",
+  "genre": "story-collection",
+  "description_i18n": {
+    "en": "A young couple have almost no money for Christmas presents. Their story, “The Gift of the Magi,” is one of twenty-five glimpses of New York.",
+    "zh-CN": "一对年轻夫妻几乎没钱给彼此买圣诞礼物。《麦琪的礼物》和另外二十四篇故事，带你走进纽约街头。",
+    "ja": "クリスマスの贈り物を買うお金がほとんどない若い夫婦。「賢者の贈り物」を含む二十五編がニューヨークの街を映す。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/2776/pg2776-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2776/pg2776.rdf",
+  "text_sha256": "0517f70a2d481c59a9b05acef5a1bfe8f84711829fd6d3427b0dba1b29d11652",
+  "page_sha256": "65c6cc0878539c6003044fd31b616afc252b7533844dc07c9f5349d57019787b",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1910,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 25,
+    "word_count": 51826,
+    "selected_text_sha256": "b97b7bb879b62d8cc27f18375a2725fcb8953175128f9a79b903929fce9c7df2",
+    "section_titles": [
+      "TOBIN’S PALM",
+      "THE GIFT OF THE MAGI",
+      "A COSMOPOLITE IN A CAFÉ",
+      "BETWEEN ROUNDS",
+      "THE SKYLIGHT ROOM",
+      "A SERVICE OF LOVE",
+      "THE COMING-OUT OF MAGGIE",
+      "MAN ABOUT TOWN",
+      "THE COP AND THE ANTHEM",
+      "AN ADJUSTMENT OF NATURE",
+      "MEMOIRS OF A YELLOW DOG",
+      "THE LOVE-PHILTRE OF IKEY SCHOENSTEIN",
+      "MAMMON AND THE ARCHER",
+      "SPRINGTIME À LA CARTE",
+      "THE GREEN DOOR",
+      "FROM THE CABBY’S SEAT",
+      "AN UNFINISHED STORY",
+      "THE CALIPH, CUPID AND THE CLOCK",
+      "SISTERS OF THE GOLDEN CIRCLE",
+      "THE ROMANCE OF A BUSY BROKER",
+      "AFTER TWENTY YEARS",
+      "LOST ON DRESS PARADE",
+      "BY COURIER",
+      "THE FURNISHED ROOM",
+      "THE BRIEF DÉBUT OF TILDY"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Poverty and period stereotypes"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 25,
+    "word_count": 51826,
+    "kept_blocks": 1133,
+    "omitted_blocks": 30,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 139,
+        "preview": "The Project Gutenberg eBook of The Four Million This eBook is for the use of anyone anywhere in the "
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2906,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE FOUR MILLION *** Updated editions will replace the previo"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Four Million"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by O. Henry"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "TOBIN’S PALM"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "THE GIFT OF THE MAGI"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "A COSMOPOLITE IN A CAFÉ"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "BETWEEN ROUNDS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "THE SKYLIGHT ROOM"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "A SERVICE OF LOVE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "THE COMING-OUT OF MAGGIE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "MAN ABOUT TOWN"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "THE COP AND THE ANTHEM"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "AN ADJUSTMENT OF NATURE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "MEMOIRS OF A YELLOW DOG"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "THE LOVE-PHILTRE OF IKEY SCHOENSTEIN"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "MAMMON AND THE ARCHER"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "SPRINGTIME À LA CARTE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "THE GREEN DOOR"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "FROM THE CABBY’S SEAT"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "AN UNFINISHED STORY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "THE CALIPH, CUPID AND THE CLOCK"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "SISTERS OF THE GOLDEN CIRCLE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "THE ROMANCE OF A BUSY BROKER"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "AFTER TWENTY YEARS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "LOST ON DRESS PARADE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "BY COURIER"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "THE FURNISHED ROOM"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "THE BRIEF DÉBUT OF TILDY"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "b97b7bb879b62d8cc27f18375a2725fcb8953175128f9a79b903929fce9c7df2",
+    "html_sha256": "0517f70a2d481c59a9b05acef5a1bfe8f84711829fd6d3427b0dba1b29d11652",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-2776-the-four-million/chapters/001.txt",
+      "sha256": "7ae921e02bd9e41389f5987f3bd9c677c59bae1d06baa485f22a3c8b5652542d",
+      "bytes": 15791
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/002.txt",
+      "sha256": "47b8f94d65251e7baddad73b20b45004024555158c63b8d545a9cc414b69ff70",
+      "bytes": 11463
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/003.txt",
+      "sha256": "1a5412a61fde7fcd64a230cc8d54ba89e9e9b670f1717644a5b83ae2da1ba585",
+      "bytes": 11413
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/004.txt",
+      "sha256": "130f5f8c5f92c4297f86faf41c026d27ddacc1fc2f25bb38b6bacbf4e08cde8e",
+      "bytes": 11922
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/005.txt",
+      "sha256": "b9925070e5ff8cd8adc4a6d2d2de0d50b1b7df99e15afbbd564fbb9a5aa1587c",
+      "bytes": 12963
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/006.txt",
+      "sha256": "f1115fb9fb4b569c0113dfea01b95a2a9e3194d1b5769feab2c70bdf0a3dde72",
+      "bytes": 11878
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/007.txt",
+      "sha256": "910a935809e04a18c5ae2de04d6a46182ca389bbeb02645562e9557bbe9d97c2",
+      "bytes": 14635
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/008.txt",
+      "sha256": "9432028d7aae2ddca052fac3373172b17a8742040c84831a60a61cc29dc246c1",
+      "bytes": 9655
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/009.txt",
+      "sha256": "5114cb5c65f9d36bf6d04b692f30e087058dd7c2cbd0aaf62d226232acd6bc50",
+      "bytes": 13287
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/010.txt",
+      "sha256": "74e2791bbf6f4d2196e8acd3c361b2ca54cdd1d2e0d39e92bc8b6d6b70128bc3",
+      "bytes": 10739
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/011.txt",
+      "sha256": "b8f4e669396583f1d0fee44f790dd2f13f11bd18475a4f9c9045a09db499a0d1",
+      "bytes": 9828
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/012.txt",
+      "sha256": "efd0c35975f86dae032f3e5cb3ff381cae9d1fea721a1e05dcd3563161604f34",
+      "bytes": 10037
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/013.txt",
+      "sha256": "8bc4eb0400705b14e41bb92e5393b956452435a6bf98ab7cfcbe8a63947dc386",
+      "bytes": 13238
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/014.txt",
+      "sha256": "1a40ead18b71550ba736a697070637453756bae9fa2c1afbbc493364293cf45a",
+      "bytes": 12594
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/015.txt",
+      "sha256": "256ad51d5205fd51fe5e9a7c0b84c6ea00dfdcde44071e9fd8f76d53d4444cfd",
+      "bytes": 15603
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/016.txt",
+      "sha256": "5fffd23eb0089b08b06c0951a8dc2557c06f6ff2efd02df93f67c62132630bd0",
+      "bytes": 9857
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/017.txt",
+      "sha256": "9b3df594afe409b43332169c44de981919b5fe8b2f976b354d5fadb270cc031e",
+      "bytes": 13195
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/018.txt",
+      "sha256": "5cc12d8fcf6ac4575c44bb50ab1d84a21ea7a211e2050fbbbec8890cb5c792aa",
+      "bytes": 12841
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/019.txt",
+      "sha256": "0c988f1686cfb65fe7373c37d96921199598d89421102e56162afeff77999fa2",
+      "bytes": 12549
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/020.txt",
+      "sha256": "66f41281fdee688b674310155fb9f02c7a04f3bf645559af40aee4892a3b5093",
+      "bytes": 8134
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/021.txt",
+      "sha256": "1d726fec15a5d05030a96736a36dac6dea815d52b2d79965e2fa96ebf48285a4",
+      "bytes": 6986
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/022.txt",
+      "sha256": "e0201fd36325e080b6ceacacf2bd41d10bb3af669cff09a696cfbae0d62c01a1",
+      "bytes": 13122
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/023.txt",
+      "sha256": "40c2226915fe5d5e0bd2d36f3b7e6da184656eb2f1b259854ea0161e4c44706e",
+      "bytes": 7652
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/024.txt",
+      "sha256": "8526c6c737471f07cd04016076f70d7acd312e78a799f38527a057ea205beaee",
+      "bytes": 14081
+    },
+    {
+      "path": "books/pg-2776-the-four-million/chapters/025.txt",
+      "sha256": "4e2e9b7fe0b59f994e5aada046f05079ae777396daba7ed433452ff77de06984",
+      "bytes": 12479
+    }
+  ]
+}

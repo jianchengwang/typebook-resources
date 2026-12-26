@@ -17,9 +17,12 @@ from html.parser import HTMLParser
 from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, recover_transaction,
                               require, resource_files, safe_path, sha256, transaction_directory)
 from gutenberg_text import extract_book
+import gutenberg_classics as classics
 
 IMPORT_ID = 'gutenberg-english-youth-v1'
-SUPPORT = {'tools/import_gutenberg_readers.py', 'tools/gutenberg_text.py',
+CLASSICS_CONFIG = 'tools/gutenberg_classics.json'
+SUPPORT = {CLASSICS_CONFIG, 'tools/gutenberg_classics.py', 'docs/english-classics.md',
+           'tests/test_gutenberg_classics.py', 'tools/import_gutenberg_readers.py', 'tools/gutenberg_text.py',
            'tools/gutenberg_readers.json', 'tests/test_gutenberg_readers.py',
            'tests/test_gutenberg_text.py', 'docs/english-original-readers.md'}
 
@@ -37,17 +40,17 @@ def plaintext(value):
     return re.sub(r'\n\s*\n\s*\n+', '\n\n', ''.join(p.parts)).strip()
 
 def source_bytes(root, cache, book, suffix):
-    if cache is not None:
+    if cache is not None and (cache / f'{book["gutenberg_id"]}{suffix}').exists():
         path=cache / f'{book["gutenberg_id"]}{suffix}'
     else:
-        path=safe_path(root, f'books/{book["slug"]}/' + {'.html':'original.html','.page.html':'catalog.html'}[suffix])
+        path=safe_path(root, f'books/{book["slug"]}/' + {'.html':'original.html','.page.html':'catalog.html','.rdf':'catalog.rdf'}[suffix])
     data=path.read_bytes()
     expected=book['text_sha256' if suffix=='.html' else 'page_sha256']
     require(sha256(data)==expected, 'Pinned source mismatch: '+str(path))
     return data
 
-def validate_config(config):
-    require(config.get('schema_version')==1 and config.get('import_id')==IMPORT_ID, 'Invalid reader configuration')
+def validate_config(config, import_id=IMPORT_ID):
+    require(config.get('schema_version')==1 and config.get('import_id')==import_id, 'Invalid reader configuration')
     books=config['books']; require(bool(books), 'No readers selected')
     require(len({b['gutenberg_id'] for b in books})==len(books), 'Duplicate source edition')
     require(len({b['slug'] for b in books})==len(books), 'Duplicate book folder')
@@ -62,7 +65,10 @@ def validate_config(config):
         require(all(isinstance(x,str) and x.strip()==x and x for x in b['title_i18n'].values()), 'Empty title')
         for key in ('page_sha256','text_sha256'):
             require(re.fullmatch('[0-9a-f]{64}',b[key]), 'Missing source pin')
-        require(b['text_url'].startswith('https://www.gutenberg.org/'), 'Unexpected text source')
+        if import_id == classics.IMPORT_ID:
+            classics.validate_classic(b)
+        else:
+            require(b['text_url'].startswith('https://www.gutenberg.org/'), 'Unexpected text source')
 
 def cover(title,author,words):
     lines=textwrap.wrap(title, width=27)
@@ -76,9 +82,14 @@ def cover(title,author,words):
             f'<g font-family="serif" fill="#223c42"><text x="42" y="65" font-size="15">ENGLISH ORIGINAL READERS</text>{rendered}{names}'
             f'<text x="42" y="605" font-size="14">{words:,} words · Original English text</text></g></svg>\n').encode()
 
-def build_book(root,cache,b):
-    raw=source_bytes(root,cache,b,'.html'); page=source_bytes(root,cache,b,'.page.html')
-    require('Public domain in the USA.' in page.decode('utf-8'), 'Source page no longer declares US public domain')
+def build_book(root,cache,b,import_id=IMPORT_ID):
+    classic = import_id == classics.IMPORT_ID
+    raw = source_bytes(root, cache, b, '.html')
+    page = source_bytes(root, cache, b, '.rdf' if classic else '.page.html')
+    if classic:
+        classics.validate_edition(b, page, raw)
+    else:
+        require('Public domain in the USA.' in page.decode('utf-8'), 'Source page no longer declares US public domain')
     result=extract_book(raw.decode('utf-8-sig'), **b.get('extraction',{}))
     segments=result['chapters']
     require(len(segments)==b['completeness']['section_count'], 'Section count mismatch: '+b['title'])
@@ -89,12 +100,12 @@ def build_book(root,cache,b):
     require(words==b['completeness']['word_count'], 'Word count mismatch: '+b['title'])
     require(words>=5000, 'Unexpectedly short full reader: '+b['title'])
     folder='books/'+b['slug']; ident=900000+b['gutenberg_id']; outputs={}
-    outputs[folder+'/original.html']=raw; outputs[folder+'/catalog.html']=page
+    outputs[folder+'/original.html']=raw; outputs[folder+('/catalog.rdf' if classic else '/catalog.html')]=page
     footer=re.search(r'<(?:section|div|footer)[^>]+id=["\']pg-footer["\'][^>]*>(.*)',raw.decode('utf-8-sig'),re.S|re.I)
     # Keep an exact original HTML too; license transcription is a convenience copy.
     require(footer is not None, 'Missing full source license footer: '+b['title'])
     license_text=plaintext(footer.group(1))
-    require('FULL PROJECT GUTENBERG LICENSE' in license_text.upper(), 'Missing Gutenberg license')
+    require(re.search('FULL PROJECT GUTENBERG™? LICENSE', license_text.upper()), 'Missing Gutenberg license')
     require(len(license_text)>10000, 'Truncated license footer')
     notice=(f'# {b["title"]}\n\nAuthor: {b["author"]}.\n\n'
             f'Source: https://www.gutenberg.org/ebooks/{b["gutenberg_id"]}\n\n'
@@ -117,8 +128,15 @@ def build_book(root,cache,b):
                          'license_label':'Public domain in the USA; Project Gutenberg source terms',
                          'license_url':f'https://www.gutenberg.org/ebooks/{b["gutenberg_id"]}',
                          'source_section_id':c.get('source_id')})
-    artwork=cover(b['title'],b['author'],words);outputs[folder+'/cover.svg']=artwork
-    source={'schema_version':1,'import_id':IMPORT_ID,**b,'extraction_diagnostics':result.get('diagnostics',{}),
+    if classic:
+        # Keep human-facing links stable. Mirror URLs and chapter anchors are retained
+        # in the pinned source metadata and source_section_id respectively.
+        for c in chapters:
+            c.update(source_url=c['license_url'],
+                     attribution=b['author'] + '. Source edition from Project Gutenberg.',
+                     adaptation_note='Full narrative in plain text. See source.json for extraction notes.')
+    artwork=classics.cover(b) if classic else cover(b['title'],b['author'],words);outputs[folder+'/cover.svg']=artwork
+    source={'schema_version':1,'import_id':import_id,**b,'extraction_diagnostics':result.get('diagnostics',{}),
             'adaptation':'Plain text extraction only. No abridgement, simplification or generated replacement narrative.',
             'cover':'New typographic cover; no source artwork used.',
             'chapter_bodies':[c['body'] for c in chapters]}
@@ -134,20 +152,29 @@ def build_book(root,cache,b):
           'word_count':words,'chapter_count':len(chapters),'revision':1,'license_status':'verified-public-domain-us',
           'license':{'id':'Public-domain-US','label':'Public domain in the USA; check local law','url':f'https://www.gutenberg.org/ebooks/{b["gutenberg_id"]}'},
           'cover':body_ref(folder+'/cover.svg',artwork),'chapters':chapters,'practice':practice,
-          'source':{'import_id':IMPORT_ID,'kind':'project-gutenberg','gutenberg_id':b['gutenberg_id'],'path':folder+'/source.json',
+          'source':{'import_id':import_id,'kind':'project-gutenberg','gutenberg_id':b['gutenberg_id'],'path':folder+'/source.json',
                     'url':f'https://www.gutenberg.org/ebooks/{b["gutenberg_id"]}'}}
+    if classic:
+        book.update(genre=b['genre'], tags=json.dumps(['english-original', 'classics', b['genre']]),
+                    description=b['description_i18n']['en'], description_i18n=b['description_i18n'])
     return book,outputs
 
 def make_plan(root,config,cache=None):
+    collection = json.loads((root / CLASSICS_CONFIG).read_text())
     validate_config(config)
+    validate_config(collection, classics.IMPORT_ID)
+    editions = [(b, c['import_id']) for c in (config, collection) for b in c['books']]
+    require(len({b['gutenberg_id'] for b, _ in editions}) == len(editions), 'Duplicate source edition')
+    require(len({b['slug'] for b, _ in editions}) == len(editions), 'Duplicate book folder')
+    require(len({b['title'].casefold() for b, _ in editions}) == len(editions), 'Duplicate reader title')
     manifest=load_manifest(root); recorded={x['path']:x for x in manifest['files']}
     public=json.loads((root/'catalogs/books.json').read_text())
-    owned=[b for b in public if b.get('source',{}).get('import_id')==IMPORT_ID]
+    owned=[b for b in public if b.get('source',{}).get('import_id') in {IMPORT_ID, classics.IMPORT_ID}]
     others=[b for b in public if b not in owned]
     archive=json.loads((root/'catalogs/standalone-readers.json').read_text())
     outputs={};new=[]
-    for b in config['books']:
-        book,files=build_book(root,cache,b);new.append(book);outputs.update(files)
+    for b, import_id in editions:
+        book,files=build_book(root,cache,b,import_id);new.append(book);outputs.update(files)
     require({b['id'] for b in owned}<={b['id'] for b in new}, 'Removing imported readers is not supported')
     require(not {b['id'] for b in new}&{b['id'] for b in others+archive}, 'Book ID collision')
     chapter_ids=[c['id'] for b in new+others+archive for c in b['chapters']]
@@ -166,14 +193,14 @@ def make_plan(root,config,cache=None):
                    stored_chapter_payloads=len({c['body']['path'] for b in books+archive for c in b['chapters']}))
     outputs['catalogs/summary.json']=json_bytes(summary)
     profile=json.loads((root/'profiles/default.json').read_text());profile['books']=[b['id'] for b in books]
-    # Source HTML remains available on demand but is not part of the default practice bundle.
-    profile['files']=sorted(set(profile['files'])|{p for p in outputs if p.startswith('books/') and not p.endswith('.html')})
+    # Source HTML and RDF remain available on demand but is not part of the default practice bundle.
+    profile['files']=sorted(set(profile['files'])|{p for p in outputs if p.startswith('books/') and not p.endswith(('.html', '.rdf'))})
     profile['payload_bytes']=sum(len(outputs[p]) if p in outputs else safe_path(root,p).stat().st_size for p in profile['files'])
     outputs['profiles/default.json']=json_bytes(profile)
     actual={p.relative_to(root).as_posix() for p in resource_files(root)}
     require(not set(recorded)-actual-set(outputs), 'Missing previously recorded files')
     require(not actual-set(recorded)-set(outputs)-SUPPORT, 'Unexpected untracked files: '+str(actual-set(recorded)-set(outputs)-SUPPORT))
-    owned_folders={'books/'+b['slug']+'/' for b in config['books']}
+    owned_folders={'books/'+b['slug']+'/': import_id for b, import_id in editions}
     for p,data in outputs.items():
         current=safe_path(root,p)
         if current.exists() and current.read_bytes()!=data and p.startswith('books/'):
@@ -184,22 +211,23 @@ def make_plan(root,config,cache=None):
         current=safe_path(root,p);require(not current.is_symlink(), 'Symlinked resource')
         data=outputs[p] if p in outputs else current.read_bytes()
         item=dict(recorded.get(p,{}));item.update(path=p,bytes=len(data),sha256=sha256(data))
-        item.setdefault('content_type',{'.txt':'text/plain','.html':'text/html','.json':'application/json','.svg':'image/svg+xml','.md':'text/markdown','.py':'text/x-python'}.get(current.suffix,'application/octet-stream'))
+        item.setdefault('content_type',{'.rdf':'application/rdf+xml','.txt':'text/plain','.html':'text/html','.json':'application/json','.svg':'image/svg+xml','.md':'text/markdown','.py':'text/x-python'}.get(current.suffix,'application/octet-stream'))
         item.setdefault('category','book' if p.startswith('books/') else 'documentation' if p.startswith('docs/') else 'tooling')
-        if any(p.startswith(f) for f in owned_folders):
-            folder=next(f for f in owned_folders if p.startswith(f))
-            item['source']={'kind':'curated-gutenberg-import','import_id':IMPORT_ID,'provenance':folder+'source.json'}
+        folder = '/'.join(p.split('/')[:2]) + '/'
+        if folder in owned_folders:
+            item['source']={'kind':'curated-gutenberg-import','import_id':owned_folders[folder],'provenance':folder+'source.json'}
         files.append(item)
     changed=any(not (root/p).exists() or (root/p).read_bytes()!=data for p,data in outputs.items())
     manifest.update(counts=summary,files=files,total_bytes=sum(f['bytes'] for f in files))
-    if changed: manifest['revision']=config['revision']
+    if changed: manifest['revision']=collection['revision']
     finish_manifest(manifest, outputs)
     return outputs
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);m=p.add_mutually_exclusive_group()
     m.add_argument('--write',action='store_true');m.add_argument('--check',action='store_true')
-    p.add_argument('--source-cache',type=pathlib.Path)
+    p.add_argument('--source-cache',type=pathlib.Path,
+                   help='Optional directory of pinned files to use before the in-repository sources')
     p.add_argument('--recover',action='store_true',help='Recover an interrupted atomic write')
     args=p.parse_args()
     if args.recover:
@@ -211,7 +239,8 @@ def main():
     if args.check: require(not changed, 'Rebuild differs: '+str(changed))
     if args.write: apply_plan(ROOT,plan,changed)
     print(json.dumps({'status':'ok','mode':'write' if args.write else 'check' if args.check else 'dry-run',
-                      'new_collection_books':len(config['books']),'changed_files':len(changed)},indent=2))
+                      'new_collection_books':len(config['books']),
+                      'classics':len(json.loads((ROOT / CLASSICS_CONFIG).read_text())['books']),'changed_files':len(changed)},indent=2))
 if __name__=='__main__':
     try: main()
     except (ValueError,KeyError,OSError) as e:

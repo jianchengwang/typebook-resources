@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 308,
+  "slug": "pg-308-three-men-in-a-boat",
+  "title": "Three Men in a Boat",
+  "title_i18n": {
+    "en": "Three Men in a Boat",
+    "zh-CN": "三人同舟",
+    "ja": "ボートの三人男"
+  },
+  "author": "Jerome K. Jerome",
+  "authors_catalog": "Jerome, Jerome K. (Jerome Klapka)",
+  "catalog_title": "Three men in a boat (to say nothing of the dog)",
+  "original_language": "en",
+  "genre": "adventure",
+  "description_i18n": {
+    "en": "Three friends and a dog set off up the Thames for a rest. Even packing the hamper proves an expedition.",
+    "zh-CN": "三个朋友带着一条狗，打算划船去泰晤士河上游休假。光是收拾野餐篮就够他们忙活了。",
+    "ja": "友人三人と犬一匹が骨休めにテムズ川をさかのぼる。ところが出発前の荷造りから大騒ぎ。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/308/pg308-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/308/pg308.rdf",
+  "text_sha256": "dd46eb21d4d91756ceabe506e01674859a9b3cb4b23e233cc9f6215a735cf29d",
+  "page_sha256": "cc9cfa8a78642cec8feda30d578e536373240cdd9216abcea177f054c4e0dda5",
+  "extraction": {
+    "end_text": "Footnotes.",
+    "omit_note_ids": [
+      "footnote287",
+      "footnote311"
+    ]
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1927,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 19,
+    "word_count": 66258,
+    "selected_text_sha256": "e05835d589f47d45a0194168dc74d61d73e5b39302ea1eddf6378e5385ee871d",
+    "section_titles": [
+      "CHAPTER I.",
+      "CHAPTER II.",
+      "CHAPTER III.",
+      "CHAPTER IV.",
+      "CHAPTER V.",
+      "CHAPTER VI.",
+      "CHAPTER VII.",
+      "CHAPTER VIII.",
+      "CHAPTER IX.",
+      "CHAPTER X.",
+      "CHAPTER XI.",
+      "CHAPTER XII.",
+      "CHAPTER XIII.",
+      "CHAPTER XIV.",
+      "CHAPTER XV.",
+      "CHAPTER XVI.",
+      "CHAPTER XVII.",
+      "CHAPTER XVIII.",
+      "CHAPTER XIX."
+    ],
+    "section_count_note": "19 chapters. Two numbered asides and their references remain in the source edition."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Period humour",
+      "References to drowning"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 19,
+    "word_count": 66258,
+    "kept_blocks": 1412,
+    "omitted_blocks": 13,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 159,
+        "preview": "The Project Gutenberg eBook of Three men in a boat (to say nothing of the dog) This eBook is for the"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2914,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THREE MEN IN A BOAT (TO SAY NOTHING OF THE DOG) *** Updated e"
+      },
+      {
+        "reason": "explicit-text-bound",
+        "source_id": "",
+        "words": 1,
+        "preview": "Footnotes."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 11,
+        "preview": "THREE MEN IN A BOAT (to say nothing of the dog)."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by JEROME K. JEROME"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 11,
+        "preview": "author of “idle thoughts of an idle fellow,” “stage land,” etc."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "Illustrations by A. Frederics."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "BRISTOL J. W. Arrowsmith, 11 Quay Street"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "LONDON Simpkin, Marshall, Hamilton, Kent & Co. Limited"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "1889 All rights reserved"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "PREFACE."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 148,
+        "preview": "The chief beauty of this book lies not so much in its literary style, or in the extent and usefulnes"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "London, August, 1889."
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "e05835d589f47d45a0194168dc74d61d73e5b39302ea1eddf6378e5385ee871d",
+    "html_sha256": "dd46eb21d4d91756ceabe506e01674859a9b3cb4b23e233cc9f6215a735cf29d",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/001.txt",
+      "sha256": "cdb8d4792c6007c086f0a06ea90febbb972f10a49b997e9f1edf534976d95218",
+      "bytes": 19500
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/002.txt",
+      "sha256": "0cadaa1333e567ff7d6a63c7381fce1b570d6bfdb56f941578fab70b9725cd73",
+      "bytes": 12240
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/003.txt",
+      "sha256": "15175c08b0a262da1a9f73260a78eda325b7f62352058eaa8a0123001b0db9ed",
+      "bytes": 14896
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/004.txt",
+      "sha256": "7425bcf3c7e7a939a9289b29e40985c54d04fcb3b2c4de5ad9d4e6a6aaef94bc",
+      "bytes": 20451
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/005.txt",
+      "sha256": "9b611fb839c948ae02f3d6ca9cc60b02ea4c577cff1365ac4e76e5ea8be69f6e",
+      "bytes": 16952
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/006.txt",
+      "sha256": "15a05ad5e67dbaa021968a3939e7a0d2a74e70dab1a51bbf14f07ac16683e8ff",
+      "bytes": 21520
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/007.txt",
+      "sha256": "ba86762e43d86979f3b8cf5437a54fe6e069e871072407a994d301fcd73fd648",
+      "bytes": 17683
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/008.txt",
+      "sha256": "3bf7e54db4c499d35b6bda4446fbb02d75e13a1c9f9a8194126ebf4e544eff3d",
+      "bytes": 22983
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/009.txt",
+      "sha256": "57e7a82dc00403b47d10771f84072864d03ed2cc14c80edc5e6d81e641292779",
+      "bytes": 20616
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/010.txt",
+      "sha256": "88e86691d586461806d268330353e23bd15ee437eb7592ce4b021a6f401215f8",
+      "bytes": 18811
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/011.txt",
+      "sha256": "f363583e41770ff45c87e0d86b22f5b6e52073a70df305a2e1d6eec7f494f519",
+      "bytes": 21075
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/012.txt",
+      "sha256": "d32ca7658e5864e03f0630f99f315df858d6a14e3f3322d26973172ae7cb0ccc",
+      "bytes": 24150
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/013.txt",
+      "sha256": "ad1ec0c43a17cc8d52cb6c279cf85e3369e3e299a75fd79db3a78a8aec87738a",
+      "bytes": 25262
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/014.txt",
+      "sha256": "27aad7ac1bb4d0f4c6d446748e2f35430b2c827423d5437fd85094cd6b1af2bf",
+      "bytes": 22792
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/015.txt",
+      "sha256": "86965943cd72ed5fec8cee42fcf29bced41f7573a477244c817dc671fe9321cc",
+      "bytes": 27715
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/016.txt",
+      "sha256": "2faf23529f665d3a5ba4d88ae83815a551685d3eb3631c7a2c10c5db454a4985",
+      "bytes": 7522
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/017.txt",
+      "sha256": "810ecff53017fe47bb9b044ac0396798700b0c2fce872534932df549292bee6e",
+      "bytes": 15081
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/018.txt",
+      "sha256": "f5de862db546d477f30ac0a93aef0abe649fe1baf62155d74d9ddba8a4c747a2",
+      "bytes": 13598
+    },
+    {
+      "path": "books/pg-308-three-men-in-a-boat/chapters/019.txt",
+      "sha256": "f363a16bcaf05358e40f64ca45ae2a265757cc15672e9bdf08f094520d95f55f",
+      "bytes": 18383
+    }
+  ]
+}

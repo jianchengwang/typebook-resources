@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 43,
+  "slug": "pg-43-strange-case-of-dr-jekyll-and-mr-hyde",
+  "title": "Strange Case of Dr. Jekyll and Mr. Hyde",
+  "title_i18n": {
+    "en": "Strange Case of Dr. Jekyll and Mr. Hyde",
+    "zh-CN": "化身博士",
+    "ja": "ジキル博士とハイド氏"
+  },
+  "author": "Robert Louis Stevenson",
+  "authors_catalog": "Stevenson, Robert Louis",
+  "catalog_title": "The strange case of Dr. Jekyll and Mr. Hyde",
+  "original_language": "en",
+  "genre": "gothic",
+  "description_i18n": {
+    "en": "A lawyer finds an alarming name in a friend’s will and follows the trail to a neglected London doorway.",
+    "zh-CN": "律师在朋友的遗嘱里发现一个令人不安的名字，追查到伦敦一扇破旧的门前。",
+    "ja": "友人の遺言書に不穏な名前を見つけた弁護士が、ロンドンの古びた扉にたどり着く。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/43/pg43-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/43/pg43.rdf",
+  "text_sha256": "fbaffa615dcc44f4f230f9e3847a48f8dac501a3793d82d3f45eb4ffc763b4f2",
+  "page_sha256": "c0e681b4d2b3410d05c203df13929ee1603d6ed5a231db05dee3244a417ffb6d",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1894,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 10,
+    "word_count": 25573,
+    "selected_text_sha256": "f170a46bc6b32732471477d23dc6c57eaca7e23f07bc7d5ca8dc1ecced805d8c",
+    "section_titles": [
+      "STORY OF THE DOOR",
+      "SEARCH FOR MR. HYDE",
+      "DR. JEKYLL WAS QUITE AT EASE",
+      "THE CAREW MURDER CASE",
+      "INCIDENT OF THE LETTER",
+      "INCIDENT OF DR. LANYON",
+      "INCIDENT AT THE WINDOW",
+      "THE LAST NIGHT",
+      "DR. LANYON’S NARRATIVE",
+      "HENRY JEKYLL’S FULL STATEMENT OF THE CASE"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Violence and suicide"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 10,
+    "word_count": 25573,
+    "kept_blocks": 349,
+    "omitted_blocks": 15,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 150,
+        "preview": "The Project Gutenberg eBook of The strange case of Dr. Jekyll and Mr. Hyde This eBook is for the use"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2912,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE STRANGE CASE OF DR. JEKYLL AND MR. HYDE *** Updated editi"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "The Strange Case Of Dr. Jekyll And Mr. Hyde"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by Robert Louis Stevenson"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "STORY OF THE DOOR"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "SEARCH FOR MR. HYDE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "DR. JEKYLL WAS QUITE AT EASE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "THE CAREW MURDER CASE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "INCIDENT OF THE LETTER"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "INCIDENT OF DR. LANYON"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "INCIDENT AT THE WINDOW"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "THE LAST NIGHT"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "DR. LANYON’S NARRATIVE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "HENRY JEKYLL’S FULL STATEMENT OF THE CASE"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "f170a46bc6b32732471477d23dc6c57eaca7e23f07bc7d5ca8dc1ecced805d8c",
+    "html_sha256": "fbaffa615dcc44f4f230f9e3847a48f8dac501a3793d82d3f45eb4ffc763b4f2",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/001.txt",
+      "sha256": "4188a0de5a10c42764764520fccf1e1a2cb49947fcf65c94e69de197f6c90717",
+      "bytes": 12999
+    },
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/002.txt",
+      "sha256": "f33fbaad96116244ba5be79423da46100a75a081d09b853bc3dcb249c703618e",
+      "bytes": 16369
+    },
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/003.txt",
+      "sha256": "44c9b5e651991e6c8d83399d8adb9485b5fc53dd48fae33d342310ba6b8bb2dd",
+      "bytes": 4393
+    },
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/004.txt",
+      "sha256": "ca812f1d13767ff7f096db791324ac633fa47abb3298064c86be05dd5f8671ff",
+      "bytes": 9268
+    },
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/005.txt",
+      "sha256": "b5527cec9b4229c013e0f76bbb657d4f6eddc67aba328694baf6cb2aacd3a207",
+      "bytes": 9192
+    },
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/006.txt",
+      "sha256": "125dd64a3c0fccd527e75362345af3b7c2560915984ce87b464e75d14bc591cd",
+      "bytes": 8143
+    },
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/007.txt",
+      "sha256": "dd0fbf50ddc500e493c343a0d87597dbaffe289e0977a7f27c46b721c0487877",
+      "bytes": 3059
+    },
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/008.txt",
+      "sha256": "fcf2a396fc3a8c9cae73e60764d4d9fc2d7e6515f3cf0e72daa79dacb0b4d188",
+      "bytes": 24294
+    },
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/009.txt",
+      "sha256": "4a591ad4ccdfd621aba6dc3a2738e144f7b15d22369f134333a07f53679d4b16",
+      "bytes": 15181
+    },
+    {
+      "path": "books/pg-43-strange-case-of-dr-jekyll-and-mr-hyde/chapters/010.txt",
+      "sha256": "d07430f9d65c97e4c893326a6922553e2d93ba1014e0ae266c7a6d930cce6aa2",
+      "bytes": 37770
+    }
+  ]
+}

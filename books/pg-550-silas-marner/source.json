@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 550,
+  "slug": "pg-550-silas-marner",
+  "title": "Silas Marner",
+  "title_i18n": {
+    "en": "Silas Marner",
+    "zh-CN": "织工马南",
+    "ja": "サイラス・マーナー"
+  },
+  "author": "George Eliot",
+  "authors_catalog": "Eliot, George",
+  "catalog_title": "Silas Marner",
+  "original_language": "en",
+  "genre": "society",
+  "description_i18n": {
+    "en": "A recluse loses his hoard of gold. One winter night he finds a golden-haired child asleep beside his hearth.",
+    "zh-CN": "独居的织工丢了积攒的金币。一个冬夜，他发现炉边睡着一个金发小女孩。",
+    "ja": "ひとり暮らしの織工がためた金貨を失う。冬のある晩、暖炉のそばで金髪の女の子が眠っているのを見つける。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/550/pg550-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/550/pg550.rdf",
+  "text_sha256": "8b024cf8e2ab36cf70f4b4a34b79c8912ef3f9508449d2b93fc718f9fd424a97",
+  "page_sha256": "6fd591ece00774f7c3b660fc5ae44549586d9f1fece71771dbf1f83b2645911f",
+  "extraction": {
+    "extra_heading_texts": [
+      "PART I.",
+      "PART II.",
+      "CONCLUSION"
+    ]
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1880,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 22,
+    "word_count": 70897,
+    "selected_text_sha256": "9c5c3ac16a516ba474da587cf24d429d0aff444c72d9b8ba4650abb7228aaf4a",
+    "section_titles": [
+      "PART I. — CHAPTER I.",
+      "CHAPTER II.",
+      "CHAPTER III.",
+      "CHAPTER IV.",
+      "CHAPTER V.",
+      "CHAPTER VI.",
+      "CHAPTER VII.",
+      "CHAPTER VIII.",
+      "CHAPTER IX.",
+      "CHAPTER X.",
+      "CHAPTER XI.",
+      "CHAPTER XII.",
+      "CHAPTER XIII.",
+      "CHAPTER XIV.",
+      "CHAPTER XV.",
+      "PART II. — CHAPTER XVI.",
+      "CHAPTER XVII.",
+      "CHAPTER XVIII.",
+      "CHAPTER XIX.",
+      "CHAPTER XX.",
+      "CHAPTER XXI.",
+      "CONCLUSION"
+    ],
+    "section_count_note": "Two parts, 21 numbered chapters and the Conclusion."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Bereavement",
+      "Child neglect"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 22,
+    "word_count": 70897,
+    "kept_blocks": 837,
+    "omitted_blocks": 33,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 125,
+        "preview": "The Project Gutenberg eBook of Silas Marner This eBook is for the use of anyone anywhere in the Unit"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2905,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK SILAS MARNER *** Updated editions will replace the previous o"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Silas Marner"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "The Weaver of Raveloe"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by George Eliot"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "(Mary Anne Evans)"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "1861"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 22,
+        "preview": "“A child, more than all other gifts That earth can offer to declining man, Brings hope with it, and "
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "PART ONE."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER I."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER II."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER III."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER V."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER VIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER IX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER X."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XV."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "PART TWO."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XVIII."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XIX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XX."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "CHAPTER XXI."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "CONCLUSION"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "9c5c3ac16a516ba474da587cf24d429d0aff444c72d9b8ba4650abb7228aaf4a",
+    "html_sha256": "8b024cf8e2ab36cf70f4b4a34b79c8912ef3f9508449d2b93fc718f9fd424a97",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-550-silas-marner/chapters/001.txt",
+      "sha256": "3a787729b6bdd71f88cfe91b9febabf1da928794316a0a0beefa543867c985e4",
+      "bytes": 25129
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/002.txt",
+      "sha256": "1d8c4c399d424b229a450fd8bcad3af361042938378e6f0b06eb4edffab7438c",
+      "bytes": 17911
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/003.txt",
+      "sha256": "6ab41fa52f7beebc5ca2686886f3dfc89c938743de33fe6f8f67a3a37766282b",
+      "bytes": 25252
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/004.txt",
+      "sha256": "e94a1c3a1fc1f2931527f332e698f7f57e146f959b237a9e8b51eddc97d6ea71",
+      "bytes": 15895
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/005.txt",
+      "sha256": "f0ae0f7aa677604c7b16bef756cf0989c662bdae8209200f00957e27e13c4cf2",
+      "bytes": 11044
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/006.txt",
+      "sha256": "ede6478b8c5d7f9d9e01f6507ff0dd5cd87306c16010713122c356ab441a3873",
+      "bytes": 22388
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/007.txt",
+      "sha256": "89c38f97d44601fb79cd8b0cceb5619b3a6eeb2bede8da637b319e3a1b596bb6",
+      "bytes": 11445
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/008.txt",
+      "sha256": "9871e6b50be1a40ce9f32bfd2922063e06afcd77625b910a24eb415956eeb7cf",
+      "bytes": 18240
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/009.txt",
+      "sha256": "c7cdd89b41d374d2f1ed0c40723f3772876be515fcc41119c633dae27d2254df",
+      "bytes": 15116
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/010.txt",
+      "sha256": "d3a12bc0404988fad6f8529f444c795b7517979d64f941cad3ccbf9c739662e7",
+      "bytes": 33027
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/011.txt",
+      "sha256": "d45b0bb6f5d359c47434b6ba51f4a610215fcedc4d2ccbeffcd14eecd25a99bc",
+      "bytes": 43269
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/012.txt",
+      "sha256": "4eb190977b2c461b72c53f0c4b0466a389a65b326bfcb8138306c50ff30d87b8",
+      "bytes": 13680
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/013.txt",
+      "sha256": "4982674b1fffdd21e8c5d2020086087ec3fceb2c5ff604bf0066d5c1a6fd526e",
+      "bytes": 16263
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/014.txt",
+      "sha256": "4811e0817605a2b70c07209f2983a682acde7357ec6da75f14edbb2df4e77989",
+      "bytes": 28421
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/015.txt",
+      "sha256": "80fb42c299e0fb1a9076e3c775c0046ed9afd48d7219c265b03a49f78ef6c85d",
+      "bytes": 2478
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/016.txt",
+      "sha256": "76587b3480c045de6608035aa99b99e05a510503ea5f977003d68bbcca2d0e48",
+      "bytes": 33401
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/017.txt",
+      "sha256": "156d510f0fe36e8844fe446310669ee7a929ee9a1b819f68c6356d0b9ae52286",
+      "bytes": 23338
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/018.txt",
+      "sha256": "9e5f2b73f53e06413e888aacfe8543405dbfa59018904be4b0be0b3c2157f1c5",
+      "bytes": 7321
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/019.txt",
+      "sha256": "31b9fe73ecb86f031a7717c046bc21626794dec5efa981b45df5a9dccb91865f",
+      "bytes": 20658
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/020.txt",
+      "sha256": "5b1abdd231cfdf25a972989f09f7376ba51bca7006d73b226a802e48f7709800",
+      "bytes": 4644
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/021.txt",
+      "sha256": "9836f0828db79c15f5e75ab0b5c3a544136abe269d860aa425825b96e14b1329",
+      "bytes": 7309
+    },
+    {
+      "path": "books/pg-550-silas-marner/chapters/022.txt",
+      "sha256": "dc94bcf9ab8a9d5e2e4bb8ecc467b71f2c8ebd6a3861f312e844d16093a7a60f",
+      "bytes": 5423
+    }
+  ]
+}

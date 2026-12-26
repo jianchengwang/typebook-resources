@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 35,
+  "slug": "pg-35-the-time-machine",
+  "title": "The Time Machine",
+  "title_i18n": {
+    "en": "The Time Machine",
+    "zh-CN": "时间机器",
+    "ja": "タイム・マシン"
+  },
+  "author": "H. G. Wells",
+  "authors_catalog": "Wells, H. G. (Herbert George)",
+  "catalog_title": "The Time Machine",
+  "original_language": "en",
+  "genre": "science-fiction",
+  "description_i18n": {
+    "en": "A dinner guest brings back two strange flowers from the distant future. The story of their origin begins in his laboratory.",
+    "zh-CN": "一位晚宴来客从遥远的未来带回两朵奇花。它们的来历，要从一间实验室讲起。",
+    "ja": "晩餐の席に現れた男が遠い未来から持ち帰った二輪の花。その物語は実験室から始まる。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/35/pg35-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/35/pg35.rdf",
+  "text_sha256": "d9051edbcb9c7f5f3f54bbcdacadb3e9cd66588a169ec2481c36923818a64bd9",
+  "page_sha256": "db575f729781f2ad9ce771529a900b78530e70a13f822b722fb5438959b61f8f",
+  "extraction": {
+    "extra_heading_texts": [
+      "Epilogue"
+    ]
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1946,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 17,
+    "word_count": 32378,
+    "selected_text_sha256": "6bcdb157f8dd6a150705e84c0f6f85a381afecba578d10007090d464bd37f15e",
+    "section_titles": [
+      "I. Introduction",
+      "II. The Machine",
+      "III. The Time Traveller Returns",
+      "IV. Time Travelling",
+      "V. In the Golden Age",
+      "VI. The Sunset of Mankind",
+      "VII. A Sudden Shock",
+      "VIII. Explanation",
+      "IX. The Morlocks",
+      "X. When Night Came",
+      "XI. The Palace of Green Porcelain",
+      "XII. In the Darkness",
+      "XIII. The Trap of the White Sphinx",
+      "XIV. The Further Vision",
+      "XV. The Time Traveller’s Return",
+      "XVI. After the Story",
+      "Epilogue"
+    ],
+    "section_count_note": "Sixteen numbered chapters followed by the Epilogue."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Peril and violence"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 17,
+    "word_count": 32378,
+    "kept_blocks": 324,
+    "omitted_blocks": 23,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 129,
+        "preview": "The Project Gutenberg eBook of The Time Machine This eBook is for the use of anyone anywhere in the "
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2906,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE TIME MACHINE *** Updated editions will replace the previo"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Time Machine"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "An Invention"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by H. G. Wells"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "CONTENTS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "I Introduction"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "II The Machine"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "III The Time Traveller Returns"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "IV Time Travelling"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "V In the Golden Age"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "VI The Sunset of Mankind"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "VII A Sudden Shock"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "VIII Explanation"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "IX The Morlocks"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "X When Night Came"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "XI The Palace of Green Porcelain"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XII In the Darkness"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "XIII The Trap of the White Sphinx"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XIV The Further Vision"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "XV The Time Traveller’s Return"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XVI After the Story"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Epilogue"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "6bcdb157f8dd6a150705e84c0f6f85a381afecba578d10007090d464bd37f15e",
+    "html_sha256": "d9051edbcb9c7f5f3f54bbcdacadb3e9cd66588a169ec2481c36923818a64bd9",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-35-the-time-machine/chapters/001.txt",
+      "sha256": "5aa12bad0480cd83bb481d7b785ced5fceadaa5ad569291fc8cdec7cacf13654",
+      "bytes": 10109
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/002.txt",
+      "sha256": "d6edb8589a52ea94b9fc3dcda4051f0138e854b1848f63edd53eff4217a8f399",
+      "bytes": 7703
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/003.txt",
+      "sha256": "5a3dda5de8edfec06bb124ee46b1de41481121a6be11ceca9b79e9b8cbd19ff0",
+      "bytes": 11405
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/004.txt",
+      "sha256": "b4376f28b8eac0f7ebe571699a12c115bbc5a8e45df2a23de15ba545598c58d9",
+      "bytes": 11737
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/005.txt",
+      "sha256": "9c3612198ea6338da54059213d18ca62302f724071a0b50d4495e4e6f8763426",
+      "bytes": 9369
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/006.txt",
+      "sha256": "948c7667ebc1a3f5e80986e97c1a37107ce9d500a93570bb2c55f5888179fc6b",
+      "bytes": 12660
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/007.txt",
+      "sha256": "ebdecc316c6961f5e8a874fef680fc832714ce1f527f9f6977213ed33e193759",
+      "bytes": 12579
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/008.txt",
+      "sha256": "ff053377fc5f4313cf1095265d8dab13c682a45588340d02719074abaeb8e7ec",
+      "bytes": 23492
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/009.txt",
+      "sha256": "370703ef0a37ed715ff2a85edf4fbebda5faec57e0665f90e1028a67b5aa9600",
+      "bytes": 11859
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/010.txt",
+      "sha256": "0b564a56081779fd1535cbc025bc8650b89bd8f50bf16ec480787a227719b524",
+      "bytes": 13820
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/011.txt",
+      "sha256": "bbbf4b7e8c8475d70d61334e2a8049265a3c6372c73eecc44ca6554682091a24",
+      "bytes": 13762
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/012.txt",
+      "sha256": "3ae460af299cac29a13a5bf0c7914834d5e24b042b4ff7022839ff64cc2c349d",
+      "bytes": 14032
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/013.txt",
+      "sha256": "18fdb934c6f570cceca4fc75448e1b10c4ee83289d9c78acbb8fc1008a23e3ed",
+      "bytes": 5997
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/014.txt",
+      "sha256": "227a6a39dbad1bb43cec7bea6a708ce82693fc173e4f49f83618482d1075a341",
+      "bytes": 10463
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/015.txt",
+      "sha256": "ce5ff962d917bfe7f5533a47796dafa2affdbda24150969a40508d512ac19215",
+      "bytes": 2679
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/016.txt",
+      "sha256": "30e1f173c17e53ea107dcabd9ae2a4ea83130c11ee4dcb1f10941c8e9e6500a4",
+      "bytes": 7650
+    },
+    {
+      "path": "books/pg-35-the-time-machine/chapters/017.txt",
+      "sha256": "5247ab0f8b4fd753560efd7e1fa083566617a9a2c3f3002aa475a3dd845be8d3",
+      "bytes": 1555
+    }
+  ]
+}

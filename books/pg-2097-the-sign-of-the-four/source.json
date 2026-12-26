@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 2097,
+  "slug": "pg-2097-the-sign-of-the-four",
+  "title": "The Sign of the Four",
+  "title_i18n": {
+    "en": "The Sign of the Four",
+    "zh-CN": "四签名",
+    "ja": "四つの署名"
+  },
+  "author": "Arthur Conan Doyle",
+  "authors_catalog": "Doyle, Arthur Conan",
+  "catalog_title": "The Sign of the Four",
+  "original_language": "en",
+  "genre": "mystery",
+  "description_i18n": {
+    "en": "Every year an unknown sender posts Mary Morstan a pearl. Then a letter arrives asking her to meet.",
+    "zh-CN": "每年都有人匿名寄给玛丽·摩斯坦一颗珍珠。这一次，一同寄来的还有一封邀约信。",
+    "ja": "毎年、差出人不明の真珠がメアリーのもとに届く。ある日、今度は会いたいという手紙が届く。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/2097/pg2097-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2097/pg2097.rdf",
+  "text_sha256": "f039848fb7196dc54db16b63588fdbd8b9c782d0431f255b4ca292ce394cb509",
+  "page_sha256": "a163cab0116fa9c18ad100c944540e89de7e5e5aa3b10595b422100588492905",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1930,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 12,
+    "word_count": 43002,
+    "selected_text_sha256": "c90b79fdb043a66c70dbfa634aa8229ed84b2e57e55008d90b95a1e301b36cdf",
+    "section_titles": [
+      "Chapter I The Science of Deduction",
+      "Chapter II The Statement of the Case",
+      "Chapter III In Quest of a Solution",
+      "Chapter IV The Story of the Bald-Headed Man",
+      "Chapter V The Tragedy of Pondicherry Lodge",
+      "Chapter VI Sherlock Holmes Gives a Demonstration",
+      "Chapter VII The Episode of the Barrel",
+      "Chapter VIII The Baker Street Irregulars",
+      "Chapter IX A Break in the Chain",
+      "Chapter X The End of the Islander",
+      "Chapter XI The Great Agra Treasure",
+      "Chapter XII The Strange Story of Jonathan Small"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Colonial stereotypes",
+      "Drug use and violence"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 12,
+    "word_count": 43002,
+    "kept_blocks": 785,
+    "omitted_blocks": 17,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 135,
+        "preview": "The Project Gutenberg eBook of The Sign of the Four This eBook is for the use of anyone anywhere in "
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2908,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE SIGN OF THE FOUR *** Updated editions will replace the pr"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "The Sign of the Four"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by Arthur Conan Doyle"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Chapter I. The Science of Deduction"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter II. The Statement of the Case"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter III. In Quest of a Solution"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "Chapter IV. The Story of the Bald-Headed Man"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter V. The Tragedy of Pondicherry Lodge"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter VI. Sherlock Holmes Gives a Demonstration"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter VII. The Episode of the Barrel"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Chapter VIII. The Baker Street Irregulars"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter IX. A Break in the Chain"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "Chapter X. The End of the Islander"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "Chapter XI. The Great Agra Treasure"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "Chapter XII. The Strange Story of Jonathan Small"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "c90b79fdb043a66c70dbfa634aa8229ed84b2e57e55008d90b95a1e301b36cdf",
+    "html_sha256": "f039848fb7196dc54db16b63588fdbd8b9c782d0431f255b4ca292ce394cb509",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/001.txt",
+      "sha256": "0c76cf390f6502d5917f5f3cf9352c52cf72210a941345967e3cb5357804b6d0",
+      "bytes": 16909
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/002.txt",
+      "sha256": "84ca812ec198b5cf49b5aa564097e418308b8892fe3fba48c02e66b10d7531af",
+      "bytes": 10569
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/003.txt",
+      "sha256": "d300f2a85571c87dabde89570177f6d48d542a4f5af3a9159f68ed9c1098b36d",
+      "bytes": 9860
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/004.txt",
+      "sha256": "8fc158b70ced515a9d6edd2a20cf46c0c884547dfb0680524a947766ba051d5a",
+      "bytes": 21004
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/005.txt",
+      "sha256": "6abd749e8a3ca58d13107cbdec46a277a816ce2a4a8449eaec82bf32872e9a70",
+      "bytes": 14437
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/006.txt",
+      "sha256": "32c80c02c6ee342c1d75929f491e26cda777349c337eb757b63c6260d69e8cbe",
+      "bytes": 17457
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/007.txt",
+      "sha256": "fe81c7b03b42f27c77a2278d7669cd236bc8d7032201000745df98bb756e19ed",
+      "bytes": 23471
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/008.txt",
+      "sha256": "f8dbeb13161c9a2db78ff2355fe27184b7275c9d54122d6fa2a4ba75c8b5dce4",
+      "bytes": 18946
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/009.txt",
+      "sha256": "b7855cc104ad4cf5222de71cfc6b7f31cef313385534daa2726bc71976bb66f7",
+      "bytes": 19724
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/010.txt",
+      "sha256": "e4fa3cb55e6a34d4f0d1e875b4a6001f31aa7d7b6fcd64ae2dbda2a33289e2d0",
+      "bytes": 18235
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/011.txt",
+      "sha256": "fa966a3b686724ca4e5fb503edbf208aa89715105ec8398985842a9ded42999a",
+      "bytes": 11648
+    },
+    {
+      "path": "books/pg-2097-the-sign-of-the-four/chapters/012.txt",
+      "sha256": "c566037235683042de857a16510231c380ffc25713169b7cfaef40093b29cae1",
+      "bytes": 53839
+    }
+  ]
+}

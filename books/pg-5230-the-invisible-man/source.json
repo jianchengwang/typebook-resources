@@ -1,0 +1,460 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 5230,
+  "slug": "pg-5230-the-invisible-man",
+  "title": "The Invisible Man",
+  "title_i18n": {
+    "en": "The Invisible Man",
+    "zh-CN": "隐形人",
+    "ja": "透明人間"
+  },
+  "author": "H. G. Wells",
+  "authors_catalog": "Wells, H. G. (Herbert George)",
+  "catalog_title": "The Invisible Man: A Grotesque Romance",
+  "original_language": "en",
+  "genre": "science-fiction",
+  "description_i18n": {
+    "en": "A guest wrapped in bandages takes a room at a village inn and insists on complete privacy.",
+    "zh-CN": "一个浑身缠着绷带的陌生人住进村里的小旅店，要求谁也别来打扰。",
+    "ja": "全身を包帯で覆った旅人が村の宿に部屋を借り、誰も近づけないようにと頼む。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/5230/pg5230-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/5230/pg5230.rdf",
+  "text_sha256": "de494e15f67eec72deef1dd33296e5a770e82c323bed2a5affa9af8c009b86b8",
+  "page_sha256": "9f17eb9ca30de1bcb90e35461d030ec66077dd178f27e07b0c8fec31790b7fa0",
+  "extraction": {
+    "extra_heading_texts": [
+      "THE EPILOGUE"
+    ]
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1946,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 29,
+    "word_count": 48339,
+    "selected_text_sha256": "a31aeba897a6695fffc750ac00315efe4117cb9cd6494024ca7f3563e63d98c6",
+    "section_titles": [
+      "CHAPTER I. THE STRANGE MAN’S ARRIVAL",
+      "CHAPTER II. MR. TEDDY HENFREY’S FIRST IMPRESSIONS",
+      "CHAPTER III. THE THOUSAND AND ONE BOTTLES",
+      "CHAPTER IV. MR. CUSS INTERVIEWS THE STRANGER",
+      "CHAPTER V. THE BURGLARY AT THE VICARAGE",
+      "CHAPTER VI. THE FURNITURE THAT WENT MAD",
+      "CHAPTER VII. THE UNVEILING OF THE STRANGER",
+      "CHAPTER VIII. IN TRANSIT",
+      "CHAPTER IX. MR. THOMAS MARVEL",
+      "CHAPTER X. MR. MARVEL’S VISIT TO IPING",
+      "CHAPTER XI. IN THE “COACH AND HORSES”",
+      "CHAPTER XII. THE INVISIBLE MAN LOSES HIS TEMPER",
+      "CHAPTER XIII. MR. MARVEL DISCUSSES HIS RESIGNATION",
+      "CHAPTER XIV. AT PORT STOWE",
+      "CHAPTER XV. THE MAN WHO WAS RUNNING",
+      "CHAPTER XVI. IN THE “JOLLY CRICKETERS”",
+      "CHAPTER XVII. DR. KEMP’S VISITOR",
+      "CHAPTER XVIII. THE INVISIBLE MAN SLEEPS",
+      "CHAPTER XIX. CERTAIN FIRST PRINCIPLES",
+      "CHAPTER XX. AT THE HOUSE IN GREAT PORTLAND STREET",
+      "CHAPTER XXI. IN OXFORD STREET",
+      "CHAPTER XXII. IN THE EMPORIUM",
+      "CHAPTER XXIII. IN DRURY LANE",
+      "CHAPTER XXIV. THE PLAN THAT FAILED",
+      "CHAPTER XXV. THE HUNTING OF THE INVISIBLE MAN",
+      "CHAPTER XXVI. THE WICKSTEED MURDER",
+      "CHAPTER XXVII. THE SIEGE OF KEMP’S HOUSE",
+      "CHAPTER XXVIII. THE HUNTER HUNTED",
+      "THE EPILOGUE"
+    ],
+    "section_count_note": "Twenty-eight chapters followed by the Epilogue. The source’s uncertain reading “[rope?]” is retained."
+  },
+  "practice": {
+    "reading_level": "accessible",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Violence and persecution"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 29,
+    "word_count": 48339,
+    "kept_blocks": 1139,
+    "omitted_blocks": 35,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 141,
+        "preview": "The Project Gutenberg eBook of The Invisible Man: A Grotesque Romance This eBook is for the use of a"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2909,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE INVISIBLE MAN: A GROTESQUE ROMANCE *** Updated editions w"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "The Invisible Man"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "A Grotesque Romance"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "by H. G. Wells"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "I. The strange Man’s Arrival"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "II. Mr. Teddy Henfrey’s first Impressions"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "III. The thousand and one Bottles"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "IV. Mr. Cuss interviews the Stranger"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "V. The Burglary at the Vicarage"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "VI. The Furniture that went mad"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "VII. The Unveiling of the Stranger"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "VIII. In Transit"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "IX. Mr. Thomas Marvel"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "X. Mr. Marvel’s Visit to Iping"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "XI. In the “Coach and Horses”"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "XII. The invisible Man loses his Temper"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "XIII. Mr. Marvel discusses his Resignation"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XIV. At Port Stowe"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "XV. The Man who was running"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "XVI. In the “Jolly Cricketers”"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XVII. Dr. Kemp’s Visitor"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "XVIII. The invisible Man sleeps"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XIX. Certain first Principles"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 8,
+        "preview": "XX. At the House in Great Portland Street"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XXI. In Oxford Street"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XXII. In the Emporium"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XXIII. In Drury Lane"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "XXIV. The Plan that failed"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 7,
+        "preview": "XXV. The Hunting of the invisible Man"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XXVI. The Wicksteed Murder"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 6,
+        "preview": "XXVII. The Siege of Kemp’s House"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XXVIII. The Hunter hunted"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "The Epilogue"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "a31aeba897a6695fffc750ac00315efe4117cb9cd6494024ca7f3563e63d98c6",
+    "html_sha256": "de494e15f67eec72deef1dd33296e5a770e82c323bed2a5affa9af8c009b86b8",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/001.txt",
+      "sha256": "5edacfec746f6f3a1805c9d337ef694ef8733da272541be8db5949bd5ed76c22",
+      "bytes": 11248
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/002.txt",
+      "sha256": "495d0f22e779b493b7116fefeb594ca16816ff37be0abdbc8e576a415a2f1af2",
+      "bytes": 10112
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/003.txt",
+      "sha256": "8b070b77463e149670824ed660cab8330e8382a7cc4cf6ee7142da99753993ca",
+      "bytes": 10367
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/004.txt",
+      "sha256": "ec421c33611e9188646f908ea0259fc976e9ba42fdd58a2b34094b13a6c98043",
+      "bytes": 12799
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/005.txt",
+      "sha256": "4d9a738191ec303578b1cba35529c18ce21efbe9c53cefa9ab67786931fbdc38",
+      "bytes": 4339
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/006.txt",
+      "sha256": "09b6bd641ed9c09ccc3c3e9f52e2dabc0c6739d065689750257e91678eb58fbb",
+      "bytes": 7823
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/007.txt",
+      "sha256": "89bc903f71e59579356894851ba1521bc97b35f77012ece9ab41597d091ea4b2",
+      "bytes": 16694
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/008.txt",
+      "sha256": "5358b362120f76afbbd2ca0cfdcb16a814f1d2b245af14ca6b0356329428a201",
+      "bytes": 955
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/009.txt",
+      "sha256": "7b7f9d3e0625af38e09f0c8eb7f08a7b8d6d8e9c7b8e5e197c527cfebfd85f35",
+      "bytes": 10940
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/010.txt",
+      "sha256": "5c7e9246d574ae379533f23314d087a454d8ad9e6b955a4b688c10ee0aa8caab",
+      "bytes": 5818
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/011.txt",
+      "sha256": "9a99ceaaec2462d4ec79ed789a3018e2c8f1da9192b8958792acce5d35ce0df4",
+      "bytes": 6406
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/012.txt",
+      "sha256": "25891496d223c14a92a59659b71754c8efbbca735b9b08ce1d82344f8b181f9c",
+      "bytes": 10004
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/013.txt",
+      "sha256": "7b73e1636b34c0694a618b0fb4dbfb9b74dd439039ea56bfc484b2e0b8f3beec",
+      "bytes": 4257
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/014.txt",
+      "sha256": "05cb6c97b9a8df2e267f8fcd9652c9468ca45e1d5ab53b9a7c7f72a2175f96f0",
+      "bytes": 10852
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/015.txt",
+      "sha256": "849342a8f11a16537075de0427a4f73403f765c56498638ad9a44953f799d586",
+      "bytes": 3562
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/016.txt",
+      "sha256": "421ce2611858064bbbb75d521bb1b995e5909f9f1a4c01e12042a628e8b9893d",
+      "bytes": 7489
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/017.txt",
+      "sha256": "1383aaf734ba4ffbb6948c221c3853946c64a226d07201ad9336950768bc5edd",
+      "bytes": 14527
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/018.txt",
+      "sha256": "7655d1e4ff10f5865573f94b083a6018a54c81e852b05a935f130bf2eb076bc5",
+      "bytes": 7356
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/019.txt",
+      "sha256": "6a505dbb6373f268d61ee869cc877588448ee6347dc0f4a5d8bf89bdff17a1e6",
+      "bytes": 10512
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/020.txt",
+      "sha256": "4e4cd05f47f6a91ca5d39d19d96e89b9c0d651dd8088ad58ebfd3e3d1080cb0e",
+      "bytes": 19096
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/021.txt",
+      "sha256": "4fb61f909e90c6963f1f54d4f86ef7161ab0555e84813d7b84a4182c13d4b408",
+      "bytes": 9792
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/022.txt",
+      "sha256": "58e004b1623af5349c4100557f7200acbd39c1e2527247e4c99de19048715b92",
+      "bytes": 12095
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/023.txt",
+      "sha256": "4ef71d89ed6b15f2b3ab6bb62cf3bdd7fa52c935b1f32d4aaf2c3aa2a7cfc3de",
+      "bytes": 18598
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/024.txt",
+      "sha256": "a731218ee5842626401e97ca1e62a800f39cc8cd307976f4f67085e84c54e777",
+      "bytes": 7863
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/025.txt",
+      "sha256": "5a259079893dae0a974941b67f9bbe82638181c4f0d261d89028ce3eead0daa2",
+      "bytes": 3919
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/026.txt",
+      "sha256": "faf31444ae2f24553c28918cd2915f1d8ca2176632816ea0ddb181daff92dc97",
+      "bytes": 9088
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/027.txt",
+      "sha256": "8dcc4c59dc27946c22b159aa7a24b73a4591360f9a329b073a12bcffdc98d5c5",
+      "bytes": 16845
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/028.txt",
+      "sha256": "342eb2d011fa0a269fd3da531692568a9b5acc47ed76d60f430e9b9fea0a5d51",
+      "bytes": 12353
+    },
+    {
+      "path": "books/pg-5230-the-invisible-man/chapters/029.txt",
+      "sha256": "e418780d63703dec0b00a31f79ab3ce4772645ad1720cca11df02e8b745832c6",
+      "bytes": 3723
+    }
+  ]
+}

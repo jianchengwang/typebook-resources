@@ -1,6 +1,6 @@
 # Multilingual book titles
 
-The 117 public entries in `catalogs/books.json` and 100 compatibility entries in
+The 177 public entries in `catalogs/books.json` and 100 compatibility entries in
 `catalogs/standalone-readers.json` include an additive `title_i18n` object:
 
 ```json
@@ -45,8 +45,11 @@ pin and manifest checksums when adopting this catalog.
 
 ## Editing and reproducing
 
-`tools/book_titles.json` is the single editorial source, keyed by stable book
-ID. Edit its Chinese/Japanese title values, then regenerate:
+`tools/book_titles.json` maps localized titles to stable book IDs. For the
+[general classics](english-classics.md) and [youth books](english-original-readers.md),
+update the matching selection file and the title map together, then run
+`python3 tools/import_gutenberg_readers.py --write`. For the original books and
+standalone stories, edit the Chinese/Japanese values and regenerate with:
 
 ```sh
 python3 tools/import_hf_readers.py --write --offline

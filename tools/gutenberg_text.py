@@ -241,7 +241,8 @@ def extract_book(html, *, start_id=None, end_id=None, chapter_ids=None,
                  heading_level=None, heading_pattern=None, start_text=None, end_text=None,
                  chapter_texts=None, prefatory_sections=(), chapter_titles=None,
                  end_text_occurrence=None, extra_heading_texts=(),
-                 exclude_ids=(), min_chapter_words=20):
+                 exclude_ids=(), min_chapter_words=20, illustrated_edition=False,
+                 omit_note_ids=(), omit_page_labels=()):
     """Return ``{'chapters': [...], 'diagnostics': {...}}`` from an HTML edition.
 
     ``start_id`` is inclusive; ``end_id`` is exclusive. ``chapter_ids`` gives
@@ -253,7 +254,11 @@ def extract_book(html, *, start_id=None, end_id=None, chapter_ids=None,
     a repeated end label needs an explicit one-based ``end_text_occurrence``.
     ``prefatory_sections`` restores exact single source blocks before the main
     narrative. ``chapter_titles`` maps selected source IDs to editorial display
-    titles only, without changing their source text.
+    titles only, without changing their source text. Caution: the opt-in
+    illustrated_edition mode is for editions that embed illustration captions
+    inside chapter headings, include standalone image links or use image
+    initials with opening punctuation. The edition-specific omit_note_ids and
+    omit_page_labels selectors require exact, unique matches.
     Warnings require editorial review; they are never silently treated as proof
     of completeness. Gutenberg markers are required unless both bounds supplied.
     """
@@ -272,7 +277,38 @@ def extract_book(html, *, start_id=None, end_id=None, chapter_ids=None,
     raw_text = _text(bodies[0])
     if not (START.search(raw_text) and END.search(raw_text)) and not (start_id and end_id):
         raise ExtractionError('Missing Gutenberg start/end marker; explicit bounds required')
+    for ident in omit_note_ids:
+        marker = [n for n in nodes if n.tag == 'a' and n.attrs.get('href') == '#' + ident]
+        note = [n for n in nodes if n.id == ident]
+        if len(marker) != 1 or len(note) != 1 or not re.fullmatch(r'\[\d+\]', _text(marker[0])):
+            raise ExtractionError('Expected one numbered note and reference: ' + ident)
+        paragraph = next((p for p in _ancestors(note[0]) if 'footnote' in _tokens(p)), None)
+        if paragraph is None or not _text(paragraph).startswith(_text(marker[0])):
+            raise ExtractionError('Reference does not match footnote: ' + ident)
+        marker[0].children.clear()
+        paragraph.children.clear()
+    if illustrated_edition:
+        for node in nodes:
+            if node.tag == 'a' and (node.attrs.get('href') or '').startswith('images/') and _text(node) == 'Original':
+                node.children.clear()
+            if 'caption' in _tokens(node) and any(
+                    p.tag in {'h1', 'h2', 'h3', 'h4', 'h5', 'h6'} for p in _ancestors(node.parent)):
+                node.children.clear()
+            if node.tag == 'img' and 'letra' in _tokens(node.parent):
+                alt = (node.attrs.get('alt') or '').strip()
+                if re.fullmatch(r'[“‘"][A-Z]', alt):
+                    node.parent.children = [alt if child is node else child for child in node.parent.children]
     blocks, omitted = _flatten(bodies[0])
+    for label in omit_page_labels:
+        matches = [b for b in blocks if b['text'] == label]
+        if not re.fullmatch(r'\d+', label) or len(matches) != 1 or 'pg_body_wrapper' not in _tokens(matches[0]['node']):
+            raise ExtractionError('Expected one isolated page label: ' + label)
+        blocks.remove(matches[0])
+        omitted.append({'reason': 'isolated-page-label', 'source_id': matches[0]['source_id'], 'words': 1, 'preview': label})
+    if illustrated_edition:
+        for block in blocks:
+            if block['tag'].startswith('h'):
+                block['text'] = re.sub(r'^(CHAPTER)([IVXLCDM]+\.?)$', r'\1 \2', block['text'])
     if not blocks:
         raise ExtractionError('No readable blocks')
     starts = [i for i, b in enumerate(blocks) if START.search(b['text'])]

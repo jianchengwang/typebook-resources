@@ -20,7 +20,7 @@ class GutenbergReaderTests(unittest.TestCase):
     def test_reviewed_configuration_and_unique_books(self):
         reader.validate_config(self.config)
         self.assertEqual(len(self.config['books']),96)
-        self.assertEqual(len([b for b in self.public if b.get('source', {}).get('import_id') != 'typebook-learning-series-v1']), 100)
+        self.assertEqual(len([b for b in self.public if b.get('source', {}).get('import_id') != 'typebook-learning-series-v1']), 160)
         self.assertEqual(len({b['title'] for b in self.config['books']}),96)
 
     def test_unreviewed_entries_and_foreign_original_rejected(self):

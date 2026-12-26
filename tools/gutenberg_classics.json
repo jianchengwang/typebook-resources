@@ -1,0 +1,4808 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "revision": "2026-12-26-english-classics",
+  "source": "Project Gutenberg mirror and per-edition RDF metadata",
+  "selection_note": "Complete English-original narratives for general readers. Editorial difficulty is relative to this collection. Rights designations refer to the USA only.",
+  "books": [
+    {
+      "gutenberg_id": 1342,
+      "slug": "pg-1342-pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "title_i18n": {
+        "en": "Pride and Prejudice",
+        "zh-CN": "傲慢与偏见",
+        "ja": "高慢と偏見"
+      },
+      "author": "Jane Austen",
+      "authors_catalog": "Austen, Jane",
+      "catalog_title": "Pride and Prejudice",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "At a country ball, Elizabeth overhears a slight from Mr Darcy. Their next encounters make that first impression harder to trust.",
+        "zh-CN": "乡村舞会上，伊丽莎白无意中听见达西的轻慢之言。再三相遇，她开始怀疑自己的第一印象。",
+        "ja": "田舎の舞踏会でダーシーの失礼な一言を耳にしたエリザベス。再会を重ねるうち、第一印象が揺らぎ始める。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/1342/pg1342-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1342/pg1342.rdf",
+      "text_sha256": "124e4670014127993ffbdf5de8b4233705d4b1952e96ec1dfbf78dc2c1d2c704",
+      "page_sha256": "3014ad906f60acb486614e34e5a14146754b869560f52e2c0d61db6a813db95c",
+      "extraction": {
+        "start_id": "Chapter_I",
+        "heading_level": 2,
+        "heading_pattern": "(?i)^chapter +[ivxlcdm]+\\.?$",
+        "illustrated_edition": true,
+        "end_text": "CHISWICK PRESS:—CHARLES WHITTINGHAM AND CO. TOOKS COURT, CHANCERY LANE, LONDON."
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1817,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 61,
+        "word_count": 121669,
+        "selected_text_sha256": "8d883bfcca0c1089af4bf342e81a9632b5ce16c131185fc9348078f82c4ccc13",
+        "section_titles": [
+          "Chapter I.",
+          "CHAPTER II.",
+          "CHAPTER III.",
+          "CHAPTER IV.",
+          "CHAPTER V.",
+          "CHAPTER VI.",
+          "CHAPTER VII.",
+          "CHAPTER VIII.",
+          "CHAPTER IX.",
+          "CHAPTER X.",
+          "CHAPTER XI.",
+          "CHAPTER XII.",
+          "CHAPTER XIII",
+          "CHAPTER XIV",
+          "CHAPTER XV.",
+          "CHAPTER XVI.",
+          "CHAPTER XVII.",
+          "CHAPTER XVIII.",
+          "CHAPTER XIX.",
+          "CHAPTER XX.",
+          "CHAPTER XXI.",
+          "CHAPTER XXII.",
+          "CHAPTER XXIII.",
+          "CHAPTER XXIV.",
+          "CHAPTER XXV.",
+          "CHAPTER XXVI.",
+          "CHAPTER XXVII.",
+          "CHAPTER XXVIII.",
+          "CHAPTER XXIX.",
+          "CHAPTER XXX.",
+          "CHAPTER XXXI.",
+          "CHAPTER XXXII.",
+          "CHAPTER XXXIII.",
+          "CHAPTER XXXIV.",
+          "CHAPTER XXXV.",
+          "CHAPTER XXXVI.",
+          "CHAPTER XXXVII.",
+          "CHAPTER XXXVIII.",
+          "CHAPTER XXXIX.",
+          "CHAPTER XL.",
+          "CHAPTER XLI.",
+          "CHAPTER XLII.",
+          "CHAPTER XLIII.",
+          "CHAPTER XLIV.",
+          "CHAPTER XLV.",
+          "Chapter XLVI.",
+          "CHAPTER XLVII.",
+          "CHAPTER XLVIII.",
+          "CHAPTER XLIX.",
+          "CHAPTER L.",
+          "CHAPTER LI.",
+          "CHAPTER LII.",
+          "CHAPTER LIII.",
+          "CHAPTER LIV.",
+          "CHAPTER LV.",
+          "CHAPTER LVI.",
+          "CHAPTER LVII.",
+          "CHAPTER LVIII.",
+          "CHAPTER LIX.",
+          "CHAPTER LX.",
+          "CHAPTER LXI."
+        ],
+        "section_count_note": "61 chapter headings. Caption text embedded in headings is omitted and illustrated initials, including an opening quotation mark, are retained. End before printer credit."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Class prejudice and financial pressure"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 1661,
+      "slug": "pg-1661-the-adventures-of-sherlock-holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "title_i18n": {
+        "en": "The Adventures of Sherlock Holmes",
+        "zh-CN": "福尔摩斯探案集",
+        "ja": "シャーロック・ホームズの冒険"
+      },
+      "author": "Arthur Conan Doyle",
+      "authors_catalog": "Doyle, Arthur Conan",
+      "catalog_title": "The Adventures of Sherlock Holmes",
+      "original_language": "en",
+      "genre": "mystery",
+      "description_i18n": {
+        "en": "A photograph, a battered hat and a mysterious whistle lead Holmes and Watson into twelve separate cases.",
+        "zh-CN": "一张照片、一顶旧帽子、一声神秘的口哨，带你走进福尔摩斯和华生的十二桩案子。",
+        "ja": "一枚の写真、古びた帽子、謎の口笛。ホームズとワトソンが十二の事件に挑む。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/1661/pg1661-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1661/pg1661.rdf",
+      "text_sha256": "02932f024deef2245d91362af5220f367c2c2dd5ba55bffd750a9015e7d5d7ae",
+      "page_sha256": "79f7ebdf3453472604f1e9ba6d643a2d78cc607afd0845bc821652da201d14fb",
+      "extraction": {
+        "chapter_titles": {
+          "chap01": "I. A SCANDAL IN BOHEMIA"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1930,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 12,
+        "word_count": 104424,
+        "selected_text_sha256": "51eafecfae148aa30cad16f8c2ec6e5fd63e8c496b15d867b56321563ca864ae",
+        "section_titles": [
+          "I. A SCANDAL IN BOHEMIA",
+          "II. THE RED-HEADED LEAGUE",
+          "III. A CASE OF IDENTITY",
+          "IV. THE BOSCOMBE VALLEY MYSTERY",
+          "V. THE FIVE ORANGE PIPS",
+          "VI. THE MAN WITH THE TWISTED LIP",
+          "VII. THE ADVENTURE OF THE BLUE CARBUNCLE",
+          "VIII. THE ADVENTURE OF THE SPECKLED BAND",
+          "IX. THE ADVENTURE OF THE ENGINEER’S THUMB",
+          "X. THE ADVENTURE OF THE NOBLE BACHELOR",
+          "XI. THE ADVENTURE OF THE BERYL CORONET",
+          "XII. THE ADVENTURE OF THE COPPER BEECHES"
+        ],
+        "section_count_note": "One section per story. Roman subsections of A Scandal in Bohemia stay in the story."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Crime and violence",
+          "Period stereotypes"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 35,
+      "slug": "pg-35-the-time-machine",
+      "title": "The Time Machine",
+      "title_i18n": {
+        "en": "The Time Machine",
+        "zh-CN": "时间机器",
+        "ja": "タイム・マシン"
+      },
+      "author": "H. G. Wells",
+      "authors_catalog": "Wells, H. G. (Herbert George)",
+      "catalog_title": "The Time Machine",
+      "original_language": "en",
+      "genre": "science-fiction",
+      "description_i18n": {
+        "en": "A dinner guest brings back two strange flowers from the distant future. The story of their origin begins in his laboratory.",
+        "zh-CN": "一位晚宴来客从遥远的未来带回两朵奇花。它们的来历，要从一间实验室讲起。",
+        "ja": "晩餐の席に現れた男が遠い未来から持ち帰った二輪の花。その物語は実験室から始まる。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/35/pg35-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/35/pg35.rdf",
+      "text_sha256": "d9051edbcb9c7f5f3f54bbcdacadb3e9cd66588a169ec2481c36923818a64bd9",
+      "page_sha256": "db575f729781f2ad9ce771529a900b78530e70a13f822b722fb5438959b61f8f",
+      "extraction": {
+        "extra_heading_texts": [
+          "Epilogue"
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1946,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 17,
+        "word_count": 32378,
+        "selected_text_sha256": "6bcdb157f8dd6a150705e84c0f6f85a381afecba578d10007090d464bd37f15e",
+        "section_titles": [
+          "I. Introduction",
+          "II. The Machine",
+          "III. The Time Traveller Returns",
+          "IV. Time Travelling",
+          "V. In the Golden Age",
+          "VI. The Sunset of Mankind",
+          "VII. A Sudden Shock",
+          "VIII. Explanation",
+          "IX. The Morlocks",
+          "X. When Night Came",
+          "XI. The Palace of Green Porcelain",
+          "XII. In the Darkness",
+          "XIII. The Trap of the White Sphinx",
+          "XIV. The Further Vision",
+          "XV. The Time Traveller’s Return",
+          "XVI. After the Story",
+          "Epilogue"
+        ],
+        "section_count_note": "Sixteen numbered chapters followed by the Epilogue."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Peril and violence"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 1260,
+      "slug": "pg-1260-jane-eyre",
+      "title": "Jane Eyre",
+      "title_i18n": {
+        "en": "Jane Eyre",
+        "zh-CN": "简·爱",
+        "ja": "ジェイン・エア"
+      },
+      "author": "Charlotte Brontë",
+      "authors_catalog": "Brontë, Charlotte",
+      "catalog_title": "Jane Eyre: An Autobiography",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "Jane takes a post as a governess at Thornfield Hall, where a strange laugh echoes from the upper floor.",
+        "zh-CN": "简在桑菲尔德庄园当上家庭教师，楼上不时传来古怪的笑声。",
+        "ja": "家庭教師としてソーンフィールド館にやって来たジェイン。上の階から奇妙な笑い声が聞こえる。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/1260/pg1260-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1260/pg1260.rdf",
+      "text_sha256": "0bc6419204218b6379e5c174a6b93076897cc7ef40bd230f73fbe1e35366eef7",
+      "page_sha256": "ba071f206158320574f6b06b0620922659efa6eeffa0dfcc981b6dfacbe33b4b",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1855,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 38,
+        "word_count": 184303,
+        "selected_text_sha256": "c0dc59fe8de1415b1371b7a1955f1a519e60dc189a95fbeedc69dc619836ff08",
+        "section_titles": [
+          "CHAPTER I",
+          "CHAPTER II",
+          "CHAPTER III",
+          "CHAPTER IV",
+          "CHAPTER V",
+          "CHAPTER VI",
+          "CHAPTER VII",
+          "CHAPTER VIII",
+          "CHAPTER IX",
+          "CHAPTER X",
+          "CHAPTER XI",
+          "CHAPTER XII",
+          "CHAPTER XIII",
+          "CHAPTER XIV",
+          "CHAPTER XV",
+          "CHAPTER XVI",
+          "CHAPTER XVII",
+          "CHAPTER XVIII",
+          "CHAPTER XIX",
+          "CHAPTER XX",
+          "CHAPTER XXI",
+          "CHAPTER XXII",
+          "CHAPTER XXIII",
+          "CHAPTER XXIV",
+          "CHAPTER XXV",
+          "CHAPTER XXVI",
+          "CHAPTER XXVII",
+          "CHAPTER XXVIII",
+          "CHAPTER XXIX",
+          "CHAPTER XXX",
+          "CHAPTER XXXI",
+          "CHAPTER XXXII",
+          "CHAPTER XXXIII",
+          "CHAPTER XXXIV",
+          "CHAPTER XXXV",
+          "CHAPTER XXXVI",
+          "CHAPTER XXXVII",
+          "CHAPTER XXXVIII—CONCLUSION"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Child abuse",
+          "Confinement and mental illness"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 84,
+      "slug": "pg-84-frankenstein",
+      "title": "Frankenstein",
+      "title_i18n": {
+        "en": "Frankenstein",
+        "zh-CN": "弗兰肯斯坦",
+        "ja": "フランケンシュタイン"
+      },
+      "author": "Mary Shelley",
+      "authors_catalog": "Shelley, Mary Wollstonecraft",
+      "catalog_title": "Frankenstein; or, The modern Prometheus",
+      "original_language": "en",
+      "genre": "gothic",
+      "description_i18n": {
+        "en": "An Arctic explorer rescues a scientist from the ice and hears the story of the creature he brought to life.",
+        "zh-CN": "北极探险家从冰原上救起一名科学家，听他讲述自己亲手赋予生命的造物。",
+        "ja": "北極の氷の上で探検家が救った科学者は、自分が命を吹き込んだ生き物について語り始める。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/84/pg84-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/84/pg84.rdf",
+      "text_sha256": "dd35c9c027172790d2860d25cc81712d68d67a0c0d9e3f3f5c98b69491271806",
+      "page_sha256": "451fc0b40fdb63569dbeec6fb7144a99824ad9daf3688b4f4e9f1e43108d1929",
+      "extraction": {
+        "heading_level": 2,
+        "heading_pattern": "^(Letter|Chapter) [0-9]+$"
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1851,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 28,
+        "word_count": 74975,
+        "selected_text_sha256": "55776f8eb6f63cebb345784d22627ab57825ca6bc0f1628e08f2b59cbd0c6089",
+        "section_titles": [
+          "Letter 1",
+          "Letter 2",
+          "Letter 3",
+          "Letter 4",
+          "Chapter 1",
+          "Chapter 2",
+          "Chapter 3",
+          "Chapter 4",
+          "Chapter 5",
+          "Chapter 6",
+          "Chapter 7",
+          "Chapter 8",
+          "Chapter 9",
+          "Chapter 10",
+          "Chapter 11",
+          "Chapter 12",
+          "Chapter 13",
+          "Chapter 14",
+          "Chapter 15",
+          "Chapter 16",
+          "Chapter 17",
+          "Chapter 18",
+          "Chapter 19",
+          "Chapter 20",
+          "Chapter 21",
+          "Chapter 22",
+          "Chapter 23",
+          "Chapter 24"
+        ],
+        "section_count_note": "Four opening letters followed by 24 chapters. The closing continuation of Walton’s letters remains in chapter 24."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Grief and violence"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 64317,
+      "slug": "pg-64317-the-great-gatsby",
+      "title": "The Great Gatsby",
+      "title_i18n": {
+        "en": "The Great Gatsby",
+        "zh-CN": "了不起的盖茨比",
+        "ja": "グレート・ギャツビー"
+      },
+      "author": "F. Scott Fitzgerald",
+      "authors_catalog": "Fitzgerald, F. Scott (Francis Scott)",
+      "catalog_title": "The Great Gatsby",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "Nick moves next door to a man who throws lavish parties but spends his evenings gazing across the bay at a green light.",
+        "zh-CN": "尼克的新邻居常常大摆宴席，自己却常望着海湾对岸的一盏绿灯。",
+        "ja": "ニックの隣人は豪華なパーティーを開きながら、夜になると入り江の向こうの緑の灯を見つめている。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/64317/pg64317-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/64317/pg64317.rdf",
+      "text_sha256": "9d22b9302dc67dd5cb26138f176301beac9fc1c6b1f422e404f525fd70f7db24",
+      "page_sha256": "5c9bd380bc79fe2aba3269dfb602d51dedad1b15a15fccc0733ed18b2130ab73",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1940,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 9,
+        "word_count": 48071,
+        "selected_text_sha256": "5eb1102360bf97237ab694e6e1e1a43295532eea44ea6351d48aa91ff9175ef8",
+        "section_titles": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Alcohol and violence",
+          "Racist language"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 2852,
+      "slug": "pg-2852-the-hound-of-the-baskervilles",
+      "title": "The Hound of the Baskervilles",
+      "title_i18n": {
+        "en": "The Hound of the Baskervilles",
+        "zh-CN": "巴斯克维尔的猎犬",
+        "ja": "バスカヴィル家の犬"
+      },
+      "author": "Arthur Conan Doyle",
+      "authors_catalog": "Doyle, Arthur Conan",
+      "catalog_title": "The Hound of the Baskervilles",
+      "original_language": "en",
+      "genre": "mystery",
+      "description_i18n": {
+        "en": "A baronet dies on the edge of the moor. Beside his footprints lie the tracks of an enormous hound.",
+        "zh-CN": "一位准男爵死在荒原边缘。他的脚印旁，留着一串巨犬的足迹。",
+        "ja": "荒野の縁で准男爵が亡くなった。そばに残っていたのは、巨大な犬の足跡だった。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/2852/pg2852-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2852/pg2852.rdf",
+      "text_sha256": "3b42d20ce88ebef4e54b0c6177a234d22297b90ba62373de33f6e64e92e4dfce",
+      "page_sha256": "a2d8192573b070b5d8d0c42f2eecd3e3f791fe959a7c8a6756e1e5de6cde2fa1",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1930,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 15,
+        "word_count": 59114,
+        "selected_text_sha256": "2f70d3bd16fe46d340248033d472994e89a8ab6787ee15269610f5804a76e0c3",
+        "section_titles": [
+          "Chapter 1. Mr. Sherlock Holmes",
+          "Chapter 2. The Curse of the Baskervilles",
+          "Chapter 3. The Problem",
+          "Chapter 4. Sir Henry Baskerville",
+          "Chapter 5. Three Broken Threads",
+          "Chapter 6. Baskerville Hall",
+          "Chapter 7. The Stapletons of Merripit House",
+          "Chapter 8. First Report of Dr. Watson",
+          "Chapter 9. The Light upon the Moor [Second Report of Dr. Watson]",
+          "Chapter 10. Extract from the Diary of Dr. Watson",
+          "Chapter 11. The Man on the Tor",
+          "Chapter 12. Death on the Moor",
+          "Chapter 13. Fixing the Nets",
+          "Chapter 14. The Hound of the Baskervilles",
+          "Chapter 15. A Retrospection"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Violence and suspense"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 209,
+      "slug": "pg-209-the-turn-of-the-screw",
+      "title": "The Turn of the Screw",
+      "title_i18n": {
+        "en": "The Turn of the Screw",
+        "zh-CN": "螺丝在拧紧",
+        "ja": "ねじの回転"
+      },
+      "author": "Henry James",
+      "authors_catalog": "James, Henry",
+      "catalog_title": "The Turn of the Screw",
+      "original_language": "en",
+      "genre": "gothic",
+      "description_i18n": {
+        "en": "A governess sees a stranger on a tower. The two children in her care seem to know more than they will say.",
+        "zh-CN": "家庭教师看见塔上站着一个陌生人。她照看的两个孩子，似乎知道一些不肯说的事。",
+        "ja": "家庭教師が塔の上に見知らぬ男を見かける。預かった二人の子どもは何かを隠しているらしい。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/209/pg209-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/209/pg209.rdf",
+      "text_sha256": "8893907bd81a9a4ccbac7a649ee66a92ab231e99a27ccbff7d8873b521573eab",
+      "page_sha256": "7ef3fe4b6f2f4c770484eaed4b0788032e4def0d8daa4a91ad8534edadc3a9a7",
+      "extraction": {
+        "extra_heading_texts": [
+          "THE TURN OF THE SCREW"
+        ],
+        "chapter_titles": {
+          "intro01": "Prologue"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1916,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 25,
+        "word_count": 42239,
+        "selected_text_sha256": "c8937378da0f143dbb5201838e60b2758ef275c383f6396e41ab90acb2a9a6d5",
+        "section_titles": [
+          "Prologue",
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV",
+          "XVI",
+          "XVII",
+          "XVIII",
+          "XIX",
+          "XX",
+          "XXI",
+          "XXII",
+          "XXIII",
+          "XXIV"
+        ],
+        "section_count_note": "The opening fireside narrative precedes 24 numbered sections."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Child endangerment",
+          "Psychological distress"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 2814,
+      "slug": "pg-2814-dubliners",
+      "title": "Dubliners",
+      "title_i18n": {
+        "en": "Dubliners",
+        "zh-CN": "都柏林人",
+        "ja": "ダブリンの市民"
+      },
+      "author": "James Joyce",
+      "authors_catalog": "Joyce, James",
+      "catalog_title": "Dubliners",
+      "original_language": "en",
+      "genre": "story-collection",
+      "description_i18n": {
+        "en": "From a boy’s trip to a bazaar to a winter dinner party, fifteen stories trace the streets and private hopes of Dublin.",
+        "zh-CN": "从男孩独自逛集市到冬日的家宴，十五篇故事写尽都柏林街巷里悄悄生长的心愿。",
+        "ja": "少年が出かけたバザーから冬の晩餐会まで、十五の短編がダブリンの街と人々の胸の内を描く。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/2814/pg2814-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2814/pg2814.rdf",
+      "text_sha256": "1b077fe1497d582f4bc215ef0585e87d43d53038a0a5e0697503679c17f1e744",
+      "page_sha256": "7df85177b93a5efa176863f8362696524f87a047ac4f3047b4036de2b9f16178",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1941,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 15,
+        "word_count": 67520,
+        "selected_text_sha256": "ac35e8b756c9bfe9e2e04a5561eba65d61bf689d1a2a07fdf32560b7cca4a39a",
+        "section_titles": [
+          "THE SISTERS",
+          "AN ENCOUNTER",
+          "ARABY",
+          "EVELINE",
+          "AFTER THE RACE",
+          "TWO GALLANTS",
+          "THE BOARDING HOUSE",
+          "A LITTLE CLOUD",
+          "COUNTERPARTS",
+          "CLAY",
+          "A PAINFUL CASE",
+          "IVY DAY IN THE COMMITTEE ROOM",
+          "A MOTHER",
+          "GRACE",
+          "THE DEAD"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Bereavement",
+          "Alcohol and domestic abuse"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 36,
+      "slug": "pg-36-the-war-of-the-worlds",
+      "title": "The War of the Worlds",
+      "title_i18n": {
+        "en": "The War of the Worlds",
+        "zh-CN": "世界大战",
+        "ja": "宇宙戦争"
+      },
+      "author": "H. G. Wells",
+      "authors_catalog": "Wells, H. G. (Herbert George)",
+      "catalog_title": "The war of the worlds",
+      "original_language": "en",
+      "genre": "science-fiction",
+      "description_i18n": {
+        "en": "A cylinder falls from the sky onto an English common. As the crowd gathers, its lid begins to turn.",
+        "zh-CN": "一个圆筒从天而降，落在英国一片公地上。人群围拢时，筒盖开始转动。",
+        "ja": "英国の原っぱに空から円筒が落ちてきた。人が集まり始めると、ふたがゆっくりと回り出す。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/36/pg36-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/36/pg36.rdf",
+      "text_sha256": "f408373033bed787db130d8db51d4df41861001ad27802a51b4b66527297f66b",
+      "page_sha256": "2be6c17ec949030863fa860158f4757dd7fa7a80e13ff7cf197e47fea708083f",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1946,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 27,
+        "word_count": 59882,
+        "selected_text_sha256": "73b9119453b5615be102b1a3b64d2e3327885e46b9ba871799640484b4dd371c",
+        "section_titles": [
+          "BOOK ONE THE COMING OF THE MARTIANS — I. THE EVE OF THE WAR.",
+          "II. THE FALLING STAR.",
+          "III. ON HORSELL COMMON.",
+          "IV. THE CYLINDER OPENS.",
+          "V. THE HEAT-RAY.",
+          "VI. THE HEAT-RAY IN THE CHOBHAM ROAD.",
+          "VII. HOW I REACHED HOME.",
+          "VIII. FRIDAY NIGHT.",
+          "IX. THE FIGHTING BEGINS.",
+          "X. IN THE STORM.",
+          "XI. AT THE WINDOW.",
+          "XII. WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON.",
+          "XIII. HOW I FELL IN WITH THE CURATE.",
+          "XIV. IN LONDON.",
+          "XV. WHAT HAD HAPPENED IN SURREY.",
+          "XVI. THE EXODUS FROM LONDON.",
+          "XVII. THE “THUNDER CHILD”.",
+          "BOOK TWO THE EARTH UNDER THE MARTIANS. — I. UNDER FOOT.",
+          "II. WHAT WE SAW FROM THE RUINED HOUSE.",
+          "III. THE DAYS OF IMPRISONMENT.",
+          "IV. THE DEATH OF THE CURATE.",
+          "V. THE STILLNESS.",
+          "VI. THE WORK OF FIFTEEN DAYS.",
+          "VII. THE MAN ON PUTNEY HILL.",
+          "VIII. DEAD LONDON.",
+          "IX. WRECKAGE.",
+          "X. THE EPILOGUE."
+        ],
+        "section_count_note": "Two book titles stay with the first chapter of the corresponding book."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "War and mass casualties"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 43,
+      "slug": "pg-43-strange-case-of-dr-jekyll-and-mr-hyde",
+      "title": "Strange Case of Dr. Jekyll and Mr. Hyde",
+      "title_i18n": {
+        "en": "Strange Case of Dr. Jekyll and Mr. Hyde",
+        "zh-CN": "化身博士",
+        "ja": "ジキル博士とハイド氏"
+      },
+      "author": "Robert Louis Stevenson",
+      "authors_catalog": "Stevenson, Robert Louis",
+      "catalog_title": "The strange case of Dr. Jekyll and Mr. Hyde",
+      "original_language": "en",
+      "genre": "gothic",
+      "description_i18n": {
+        "en": "A lawyer finds an alarming name in a friend’s will and follows the trail to a neglected London doorway.",
+        "zh-CN": "律师在朋友的遗嘱里发现一个令人不安的名字，追查到伦敦一扇破旧的门前。",
+        "ja": "友人の遺言書に不穏な名前を見つけた弁護士が、ロンドンの古びた扉にたどり着く。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/43/pg43-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/43/pg43.rdf",
+      "text_sha256": "fbaffa615dcc44f4f230f9e3847a48f8dac501a3793d82d3f45eb4ffc763b4f2",
+      "page_sha256": "c0e681b4d2b3410d05c203df13929ee1603d6ed5a231db05dee3244a417ffb6d",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1894,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 10,
+        "word_count": 25573,
+        "selected_text_sha256": "f170a46bc6b32732471477d23dc6c57eaca7e23f07bc7d5ca8dc1ecced805d8c",
+        "section_titles": [
+          "STORY OF THE DOOR",
+          "SEARCH FOR MR. HYDE",
+          "DR. JEKYLL WAS QUITE AT EASE",
+          "THE CAREW MURDER CASE",
+          "INCIDENT OF THE LETTER",
+          "INCIDENT OF DR. LANYON",
+          "INCIDENT AT THE WINDOW",
+          "THE LAST NIGHT",
+          "DR. LANYON’S NARRATIVE",
+          "HENRY JEKYLL’S FULL STATEMENT OF THE CASE"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Violence and suicide"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 2097,
+      "slug": "pg-2097-the-sign-of-the-four",
+      "title": "The Sign of the Four",
+      "title_i18n": {
+        "en": "The Sign of the Four",
+        "zh-CN": "四签名",
+        "ja": "四つの署名"
+      },
+      "author": "Arthur Conan Doyle",
+      "authors_catalog": "Doyle, Arthur Conan",
+      "catalog_title": "The Sign of the Four",
+      "original_language": "en",
+      "genre": "mystery",
+      "description_i18n": {
+        "en": "Every year an unknown sender posts Mary Morstan a pearl. Then a letter arrives asking her to meet.",
+        "zh-CN": "每年都有人匿名寄给玛丽·摩斯坦一颗珍珠。这一次，一同寄来的还有一封邀约信。",
+        "ja": "毎年、差出人不明の真珠がメアリーのもとに届く。ある日、今度は会いたいという手紙が届く。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/2097/pg2097-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2097/pg2097.rdf",
+      "text_sha256": "f039848fb7196dc54db16b63588fdbd8b9c782d0431f255b4ca292ce394cb509",
+      "page_sha256": "a163cab0116fa9c18ad100c944540e89de7e5e5aa3b10595b422100588492905",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1930,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 12,
+        "word_count": 43002,
+        "selected_text_sha256": "c90b79fdb043a66c70dbfa634aa8229ed84b2e57e55008d90b95a1e301b36cdf",
+        "section_titles": [
+          "Chapter I The Science of Deduction",
+          "Chapter II The Statement of the Case",
+          "Chapter III In Quest of a Solution",
+          "Chapter IV The Story of the Bald-Headed Man",
+          "Chapter V The Tragedy of Pondicherry Lodge",
+          "Chapter VI Sherlock Holmes Gives a Demonstration",
+          "Chapter VII The Episode of the Barrel",
+          "Chapter VIII The Baker Street Irregulars",
+          "Chapter IX A Break in the Chain",
+          "Chapter X The End of the Islander",
+          "Chapter XI The Great Agra Treasure",
+          "Chapter XII The Strange Story of Jonathan Small"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Colonial stereotypes",
+          "Drug use and violence"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 105,
+      "slug": "pg-105-persuasion",
+      "title": "Persuasion",
+      "title_i18n": {
+        "en": "Persuasion",
+        "zh-CN": "劝导",
+        "ja": "説得"
+      },
+      "author": "Jane Austen",
+      "authors_catalog": "Austen, Jane",
+      "catalog_title": "Persuasion",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "Eight years after Anne ends an engagement, the naval officer she once loved returns to her circle.",
+        "zh-CN": "安妮听从劝告解除婚约。八年后，她曾爱过的海军军官又回到了她身边。",
+        "ja": "周囲に説得されて婚約を解消したアン。八年後、かつて愛した海軍士官と再会する。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/105/pg105-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/105/pg105.rdf",
+      "text_sha256": "c8d0c3e1d47ef801288ed6ac171f873fa924a68e6c39ade38430d2f23b2cbb64",
+      "page_sha256": "f2e2b323b546246544a1de9c570d80302bfe3b90a0deaf0efe42ec2159dd3594",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1817,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 24,
+        "word_count": 83281,
+        "selected_text_sha256": "ff09ec209e1bfb4394d7d88f7a6e9524800040244957d012faf7142d94dda262",
+        "section_titles": [
+          "CHAPTER I.",
+          "CHAPTER II.",
+          "CHAPTER III.",
+          "CHAPTER IV.",
+          "CHAPTER V.",
+          "CHAPTER VI.",
+          "CHAPTER VII.",
+          "CHAPTER VIII.",
+          "CHAPTER IX.",
+          "CHAPTER X.",
+          "CHAPTER XI.",
+          "CHAPTER XII.",
+          "CHAPTER XIII.",
+          "CHAPTER XIV.",
+          "CHAPTER XV.",
+          "CHAPTER XVI.",
+          "CHAPTER XVII.",
+          "CHAPTER XVIII.",
+          "CHAPTER XIX.",
+          "CHAPTER XX.",
+          "CHAPTER XXI.",
+          "CHAPTER XXII.",
+          "CHAPTER XXIII.",
+          "CHAPTER XXIV."
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Class and marriage pressures"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 161,
+      "slug": "pg-161-sense-and-sensibility",
+      "title": "Sense and Sensibility",
+      "title_i18n": {
+        "en": "Sense and Sensibility",
+        "zh-CN": "理智与情感",
+        "ja": "分別と多感"
+      },
+      "author": "Jane Austen",
+      "authors_catalog": "Austen, Jane",
+      "catalog_title": "Sense and Sensibility",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "A move to a small cottage brings two sisters very different tests of the heart. Each has her own way of keeping a secret.",
+        "zh-CN": "搬进乡间小屋后，两姐妹各自遇到感情难题。她们保守秘密的方式却截然不同。",
+        "ja": "小さな家に移った姉妹に、それぞれ恋の試練が訪れる。秘密の守り方も二人はまるで違う。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/161/pg161-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/161/pg161.rdf",
+      "text_sha256": "fb908110bd43ddb6f09729dc33ecb098a08f852ad744e08700fd591287fa41a9",
+      "page_sha256": "7774e1841dca72b66bb5eb14c845fe9059b7230ab0e66751d7df778fe89e0861",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1817,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 50,
+        "word_count": 118751,
+        "selected_text_sha256": "62ef304f2eb8388cbc0b0acc0c370e8371207832aa8acc1b04b8584fac622d61",
+        "section_titles": [
+          "CHAPTER I.",
+          "CHAPTER II.",
+          "CHAPTER III.",
+          "CHAPTER IV.",
+          "CHAPTER V.",
+          "CHAPTER VI.",
+          "CHAPTER VII.",
+          "CHAPTER VIII.",
+          "CHAPTER IX.",
+          "CHAPTER X.",
+          "CHAPTER XI.",
+          "CHAPTER XII.",
+          "CHAPTER XIII.",
+          "CHAPTER XIV.",
+          "CHAPTER XV.",
+          "CHAPTER XVI.",
+          "CHAPTER XVII.",
+          "CHAPTER XVIII.",
+          "CHAPTER XIX.",
+          "CHAPTER XX.",
+          "CHAPTER XXI.",
+          "CHAPTER XXII.",
+          "CHAPTER XXIII.",
+          "CHAPTER XXIV.",
+          "CHAPTER XXV.",
+          "CHAPTER XXVI.",
+          "CHAPTER XXVII.",
+          "CHAPTER XXVIII.",
+          "CHAPTER XXIX.",
+          "CHAPTER XXX.",
+          "CHAPTER XXXI.",
+          "CHAPTER XXXII.",
+          "CHAPTER XXXIII.",
+          "CHAPTER XXXIV.",
+          "CHAPTER XXXV.",
+          "CHAPTER XXXVI.",
+          "CHAPTER XXXVII.",
+          "CHAPTER XXXVIII.",
+          "CHAPTER XXXIX.",
+          "CHAPTER XL.",
+          "CHAPTER XLI.",
+          "CHAPTER XLII.",
+          "CHAPTER XLIII.",
+          "CHAPTER XLIV.",
+          "CHAPTER XLV.",
+          "CHAPTER XLVI.",
+          "CHAPTER XLVII.",
+          "CHAPTER XLVIII.",
+          "CHAPTER XLIX.",
+          "CHAPTER L."
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Bereavement and financial hardship"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 345,
+      "slug": "pg-345-dracula",
+      "title": "Dracula",
+      "title_i18n": {
+        "en": "Dracula",
+        "zh-CN": "德古拉",
+        "ja": "吸血鬼ドラキュラ"
+      },
+      "author": "Bram Stoker",
+      "authors_catalog": "Stoker, Bram",
+      "catalog_title": "Dracula",
+      "original_language": "en",
+      "genre": "gothic",
+      "description_i18n": {
+        "en": "A visitor to a remote castle discovers that the doors are locked from the outside. Letters and journals piece together what follows.",
+        "zh-CN": "荒僻古堡里的客人发现，门全都从外面锁上了。后来的事，藏在一封封信和日记里。",
+        "ja": "古城を訪れた青年は、扉が外から施錠されていることに気づく。続く出来事が手紙や日記から浮かび上がる。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/345/pg345-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/345/pg345.rdf",
+      "text_sha256": "8ccdda95ff0200a3229452c06e56f25526ceef9c782e67be2fef1e6781bda8e1",
+      "page_sha256": "a6285ab157cd126bc4a02f61ad01fb414163f6c822f8fdda5b8b5aaeeb2c2878",
+      "extraction": {
+        "extra_heading_texts": [
+          "NOTE"
+        ],
+        "end_text": "There’s More to Follow!",
+        "prefatory_sections": [
+          {
+            "title": "Opening note",
+            "text": "How these papers have been placed in sequence will be made manifest in the reading of them. All needless matters have been eliminated, so that a history almost at variance with the possibilities of later-day belief may stand forth as simple fact. There is throughout no statement of past things wherein memory may err, for all the records chosen are exactly contemporary, given from the standpoints and within the range of knowledge of those who made them."
+          }
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1912,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 29,
+        "word_count": 160354,
+        "selected_text_sha256": "11cbd4f3f944a955c984a90e4e46deeacf055eb8d1bbdfe45d5588dfc98decd4",
+        "section_titles": [
+          "Opening note",
+          "CHAPTER I JONATHAN HARKER’S JOURNAL",
+          "CHAPTER II JONATHAN HARKER’S JOURNAL—continued",
+          "CHAPTER III JONATHAN HARKER’S JOURNAL—continued",
+          "CHAPTER IV JONATHAN HARKER’S JOURNAL—continued",
+          "CHAPTER V",
+          "CHAPTER VI MINA MURRAY’S JOURNAL",
+          "CHAPTER VII CUTTING FROM “THE DAILYGRAPH,” 8 AUGUST",
+          "CHAPTER VIII MINA MURRAY’S JOURNAL",
+          "CHAPTER IX",
+          "CHAPTER X",
+          "CHAPTER XI",
+          "CHAPTER XII DR. SEWARD’S DIARY",
+          "CHAPTER XIII DR. SEWARD’S DIARY—continued.",
+          "CHAPTER XIV MINA HARKER’S JOURNAL",
+          "CHAPTER XV DR. SEWARD’S DIARY—continued.",
+          "CHAPTER XVI DR. SEWARD’S DIARY—continued",
+          "CHAPTER XVII DR. SEWARD’S DIARY—continued",
+          "CHAPTER XVIII DR. SEWARD’S DIARY",
+          "CHAPTER XIX JONATHAN HARKER’S JOURNAL",
+          "CHAPTER XX JONATHAN HARKER’S JOURNAL",
+          "CHAPTER XXI DR. SEWARD’S DIARY",
+          "CHAPTER XXII JONATHAN HARKER’S JOURNAL",
+          "CHAPTER XXIII DR. SEWARD’S DIARY",
+          "CHAPTER XXIV DR. SEWARD’S PHONOGRAPH DIARY, SPOKEN BY VAN HELSING",
+          "CHAPTER XXV DR. SEWARD’S DIARY",
+          "CHAPTER XXVI DR. SEWARD’S DIARY",
+          "CHAPTER XXVII MINA HARKER’S JOURNAL",
+          "NOTE"
+        ],
+        "section_count_note": "The unsigned opening paragraph precedes 27 chapters and Jonathan Harker’s final note. The publisher advertisements follow the end bound."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Blood and violence",
+          "Period stereotypes"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 174,
+      "slug": "pg-174-the-picture-of-dorian-gray",
+      "title": "The Picture of Dorian Gray",
+      "title_i18n": {
+        "en": "The Picture of Dorian Gray",
+        "zh-CN": "道林·格雷的画像",
+        "ja": "ドリアン・グレイの肖像"
+      },
+      "author": "Oscar Wilde",
+      "authors_catalog": "Wilde, Oscar",
+      "catalog_title": "The Picture of Dorian Gray",
+      "original_language": "en",
+      "genre": "gothic",
+      "description_i18n": {
+        "en": "Dorian wishes his portrait could age in his place. Soon he notices a subtle change in the painted face.",
+        "zh-CN": "道林许愿让画像替自己衰老。不久，他察觉画中人的神情有了细微变化。",
+        "ja": "自分の代わりに肖像画が年を取ればいいと願うドリアン。やがて絵の表情にわずかな変化が現れる。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/174/pg174-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/174/pg174.rdf",
+      "text_sha256": "82ca9779e55fcbb34166bb73edee1366dde53ae55ffb193f69c402786b3aaf7e",
+      "page_sha256": "404077e05b5e5a7600c80107dae249e83e1bd9f99f207ad41408a1301b3a0c73",
+      "extraction": {
+        "extra_heading_texts": [
+          "THE PREFACE"
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1900,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 21,
+        "word_count": 78928,
+        "selected_text_sha256": "73a4f76cd67a8801c78ee2131f68bc3f3ab53e5aada95701fb7464a0e9c1605e",
+        "section_titles": [
+          "THE PREFACE",
+          "CHAPTER I.",
+          "CHAPTER II.",
+          "CHAPTER III.",
+          "CHAPTER IV.",
+          "CHAPTER V.",
+          "CHAPTER VI.",
+          "CHAPTER VII.",
+          "CHAPTER VIII.",
+          "CHAPTER IX.",
+          "CHAPTER X.",
+          "CHAPTER XI.",
+          "CHAPTER XII.",
+          "CHAPTER XIII.",
+          "CHAPTER XIV.",
+          "CHAPTER XV.",
+          "CHAPTER XVI.",
+          "CHAPTER XVII.",
+          "CHAPTER XVIII.",
+          "CHAPTER XIX.",
+          "CHAPTER XX."
+        ],
+        "section_count_note": "Wilde’s literary preface precedes 20 numbered chapters."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Violence and suicide"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 5230,
+      "slug": "pg-5230-the-invisible-man",
+      "title": "The Invisible Man",
+      "title_i18n": {
+        "en": "The Invisible Man",
+        "zh-CN": "隐形人",
+        "ja": "透明人間"
+      },
+      "author": "H. G. Wells",
+      "authors_catalog": "Wells, H. G. (Herbert George)",
+      "catalog_title": "The Invisible Man: A Grotesque Romance",
+      "original_language": "en",
+      "genre": "science-fiction",
+      "description_i18n": {
+        "en": "A guest wrapped in bandages takes a room at a village inn and insists on complete privacy.",
+        "zh-CN": "一个浑身缠着绷带的陌生人住进村里的小旅店，要求谁也别来打扰。",
+        "ja": "全身を包帯で覆った旅人が村の宿に部屋を借り、誰も近づけないようにと頼む。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/5230/pg5230-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/5230/pg5230.rdf",
+      "text_sha256": "de494e15f67eec72deef1dd33296e5a770e82c323bed2a5affa9af8c009b86b8",
+      "page_sha256": "9f17eb9ca30de1bcb90e35461d030ec66077dd178f27e07b0c8fec31790b7fa0",
+      "extraction": {
+        "extra_heading_texts": [
+          "THE EPILOGUE"
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1946,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 29,
+        "word_count": 48339,
+        "selected_text_sha256": "a31aeba897a6695fffc750ac00315efe4117cb9cd6494024ca7f3563e63d98c6",
+        "section_titles": [
+          "CHAPTER I. THE STRANGE MAN’S ARRIVAL",
+          "CHAPTER II. MR. TEDDY HENFREY’S FIRST IMPRESSIONS",
+          "CHAPTER III. THE THOUSAND AND ONE BOTTLES",
+          "CHAPTER IV. MR. CUSS INTERVIEWS THE STRANGER",
+          "CHAPTER V. THE BURGLARY AT THE VICARAGE",
+          "CHAPTER VI. THE FURNITURE THAT WENT MAD",
+          "CHAPTER VII. THE UNVEILING OF THE STRANGER",
+          "CHAPTER VIII. IN TRANSIT",
+          "CHAPTER IX. MR. THOMAS MARVEL",
+          "CHAPTER X. MR. MARVEL’S VISIT TO IPING",
+          "CHAPTER XI. IN THE “COACH AND HORSES”",
+          "CHAPTER XII. THE INVISIBLE MAN LOSES HIS TEMPER",
+          "CHAPTER XIII. MR. MARVEL DISCUSSES HIS RESIGNATION",
+          "CHAPTER XIV. AT PORT STOWE",
+          "CHAPTER XV. THE MAN WHO WAS RUNNING",
+          "CHAPTER XVI. IN THE “JOLLY CRICKETERS”",
+          "CHAPTER XVII. DR. KEMP’S VISITOR",
+          "CHAPTER XVIII. THE INVISIBLE MAN SLEEPS",
+          "CHAPTER XIX. CERTAIN FIRST PRINCIPLES",
+          "CHAPTER XX. AT THE HOUSE IN GREAT PORTLAND STREET",
+          "CHAPTER XXI. IN OXFORD STREET",
+          "CHAPTER XXII. IN THE EMPORIUM",
+          "CHAPTER XXIII. IN DRURY LANE",
+          "CHAPTER XXIV. THE PLAN THAT FAILED",
+          "CHAPTER XXV. THE HUNTING OF THE INVISIBLE MAN",
+          "CHAPTER XXVI. THE WICKSTEED MURDER",
+          "CHAPTER XXVII. THE SIEGE OF KEMP’S HOUSE",
+          "CHAPTER XXVIII. THE HUNTER HUNTED",
+          "THE EPILOGUE"
+        ],
+        "section_count_note": "Twenty-eight chapters followed by the Epilogue. The source’s uncertain reading “[rope?]” is retained."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Violence and persecution"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 768,
+      "slug": "pg-768-wuthering-heights",
+      "title": "Wuthering Heights",
+      "title_i18n": {
+        "en": "Wuthering Heights",
+        "zh-CN": "呼啸山庄",
+        "ja": "嵐が丘"
+      },
+      "author": "Emily Brontë",
+      "authors_catalog": "Brontë, Emily",
+      "catalog_title": "Wuthering Heights",
+      "original_language": "en",
+      "genre": "gothic",
+      "description_i18n": {
+        "en": "Snow traps a visitor on the Yorkshire moors. A diary and a housekeeper’s memories draw him into a family feud.",
+        "zh-CN": "大雪把访客困在约克郡荒原。一册日记和管家的回忆，将他引入两家人的恩怨。",
+        "ja": "雪で足止めされた旅人が、日記と家政婦の回想を通じて荒野に暮らす二つの家族の因縁を知る。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/768/pg768-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/768/pg768.rdf",
+      "text_sha256": "b02d1acede20a934a1424301ea70230342281eba60a736e61730fd979fa54b74",
+      "page_sha256": "d73313791e7265cebd55a7c661f62b394052e991e696c1b87e0e02cde67db03b",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1848,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 34,
+        "word_count": 115940,
+        "selected_text_sha256": "3b4acf9d1c27cbe705641ec33ac6468ded925a8b2743d12be71873a6e6ee0524",
+        "section_titles": [
+          "CHAPTER I",
+          "CHAPTER II",
+          "CHAPTER III",
+          "CHAPTER IV",
+          "CHAPTER V",
+          "CHAPTER VI",
+          "CHAPTER VII",
+          "CHAPTER VIII",
+          "CHAPTER IX",
+          "CHAPTER X",
+          "CHAPTER XI",
+          "CHAPTER XII",
+          "CHAPTER XIII",
+          "CHAPTER XIV",
+          "CHAPTER XV",
+          "CHAPTER XVI",
+          "CHAPTER XVII",
+          "CHAPTER XVIII",
+          "CHAPTER XIX",
+          "CHAPTER XX",
+          "CHAPTER XXI",
+          "CHAPTER XXII",
+          "CHAPTER XXIII",
+          "CHAPTER XXIV",
+          "CHAPTER XXV",
+          "CHAPTER XXVI",
+          "CHAPTER XXVII",
+          "CHAPTER XXVIII",
+          "CHAPTER XXIX",
+          "CHAPTER XXX",
+          "CHAPTER XXXI",
+          "CHAPTER XXXII",
+          "CHAPTER XXXIII",
+          "CHAPTER XXXIV"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Domestic abuse",
+          "Bereavement"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 139,
+      "slug": "pg-139-the-lost-world",
+      "title": "The Lost World",
+      "title_i18n": {
+        "en": "The Lost World",
+        "zh-CN": "失落的世界",
+        "ja": "失われた世界"
+      },
+      "author": "Arthur Conan Doyle",
+      "authors_catalog": "Doyle, Arthur Conan",
+      "catalog_title": "The Lost World",
+      "original_language": "en",
+      "genre": "adventure",
+      "description_i18n": {
+        "en": "A reporter joins an expedition to a South American plateau where prehistoric creatures may still roam.",
+        "zh-CN": "年轻记者随考察队登上南美高原，寻找可能依然生活在那里的史前生物。",
+        "ja": "記者が南米の台地に向かう探検隊に加わる。そこには今も太古の生き物がいるという。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/139/pg139-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/139/pg139.rdf",
+      "text_sha256": "5c00e94b910fd23c2866cc7199d19077a3c1e1f2a198eea1d0d3c0198242cc86",
+      "page_sha256": "7a1df58f22c407c130096f25661b30e7d885d8ad495f8fd9a67c149b94b4c14e",
+      "extraction": {
+        "prefatory_sections": [
+          {
+            "title": "Foreword",
+            "text": "Mr. E. D. Malone desires to state that both the injunction for restraint and the libel action have been withdrawn unreservedly by Professor G. E. Challenger, who, being satisfied that no criticism or comment in this book is meant in an offensive spirit, has guaranteed that he will place no impediment to its publication and circulation."
+          }
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1930,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 17,
+        "word_count": 75602,
+        "selected_text_sha256": "1a0e52a696c75ab8802f8a0e1c6cf2c3ce494e367577273b27b3540ebcbf05ce",
+        "section_titles": [
+          "Foreword",
+          "CHAPTER I — \"There Are Heroisms All Round Us\"",
+          "CHAPTER II — \"Try Your Luck with Professor Challenger\"",
+          "CHAPTER III — \"He is a Perfectly Impossible Person\"",
+          "CHAPTER IV — \"It's Just the very Biggest Thing in the World\"",
+          "CHAPTER V — \"Question!\"",
+          "CHAPTER VI — \"I was the Flail of the Lord\"",
+          "CHAPTER VII — \"To-morrow we Disappear into the Unknown\"",
+          "CHAPTER VIII — \"The Outlying Pickets of the New World\"",
+          "CHAPTER IX — \"Who could have Foreseen it?\"",
+          "CHAPTER X — \"The most Wonderful Things have Happened\"",
+          "CHAPTER XI — \"For once I was the Hero\"",
+          "CHAPTER XII — \"It was Dreadful in the Forest\"",
+          "CHAPTER XIII — \"A Sight which I shall Never Forget\"",
+          "CHAPTER XIV — \"Those Were the Real Conquests\"",
+          "CHAPTER XV — \"Our Eyes have seen Great Wonders\"",
+          "CHAPTER XVI — \"A Procession! A Procession!\""
+        ],
+        "section_count_note": "Malone’s fictional foreword precedes 16 chapters."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Colonial and racial stereotypes",
+          "Animal peril"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 158,
+      "slug": "pg-158-emma",
+      "title": "Emma",
+      "title_i18n": {
+        "en": "Emma",
+        "zh-CN": "爱玛",
+        "ja": "エマ"
+      },
+      "author": "Jane Austen",
+      "authors_catalog": "Austen, Jane",
+      "catalog_title": "Emma",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "Emma Woodhouse is sure she knows who should marry whom. One friendship puts her matchmaking skills to the test.",
+        "zh-CN": "爱玛确信自己最懂得谁和谁般配。结识一位新朋友后，她就有了撮合姻缘的机会。",
+        "ja": "誰と誰が結ばれれば幸せか、自分には分かると信じるエマ。新しい友人ができ、その腕を試す機会が訪れる。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/158/pg158-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/158/pg158.rdf",
+      "text_sha256": "523735a2dd01b99bc56320340e0fea974af893bac022aeec04b5579bf592cc06",
+      "page_sha256": "67851f7ad372f3ecb76cc61f81e25c4b994a835ab0440ae14392e1063f1e5139",
+      "extraction": {
+        "heading_level": 2,
+        "heading_pattern": "^(VOLUME|CHAPTER) ",
+        "chapter_titles": {
+          "chap01": "Volume 1 · Chapter 1",
+          "chap02": "Volume 1 · Chapter 2",
+          "chap03": "Volume 1 · Chapter 3",
+          "chap04": "Volume 1 · Chapter 4",
+          "chap05": "Volume 1 · Chapter 5",
+          "chap06": "Volume 1 · Chapter 6",
+          "chap07": "Volume 1 · Chapter 7",
+          "chap08": "Volume 1 · Chapter 8",
+          "chap09": "Volume 1 · Chapter 9",
+          "chap10": "Volume 1 · Chapter 10",
+          "chap11": "Volume 1 · Chapter 11",
+          "chap12": "Volume 1 · Chapter 12",
+          "chap13": "Volume 1 · Chapter 13",
+          "chap14": "Volume 1 · Chapter 14",
+          "chap15": "Volume 1 · Chapter 15",
+          "chap16": "Volume 1 · Chapter 16",
+          "chap17": "Volume 1 · Chapter 17",
+          "chap18": "Volume 1 · Chapter 18",
+          "chap19": "Volume 2 · Chapter 1",
+          "chap20": "Volume 2 · Chapter 2",
+          "chap21": "Volume 2 · Chapter 3",
+          "chap22": "Volume 2 · Chapter 4",
+          "chap23": "Volume 2 · Chapter 5",
+          "chap24": "Volume 2 · Chapter 6",
+          "chap25": "Volume 2 · Chapter 7",
+          "chap26": "Volume 2 · Chapter 8",
+          "chap27": "Volume 2 · Chapter 9",
+          "chap28": "Volume 2 · Chapter 10",
+          "chap29": "Volume 2 · Chapter 11",
+          "chap30": "Volume 2 · Chapter 12",
+          "chap31": "Volume 2 · Chapter 13",
+          "chap32": "Volume 2 · Chapter 14",
+          "chap33": "Volume 2 · Chapter 15",
+          "chap34": "Volume 2 · Chapter 16",
+          "chap35": "Volume 2 · Chapter 17",
+          "chap36": "Volume 2 · Chapter 18",
+          "chap37": "Volume 3 · Chapter 1",
+          "chap38": "Volume 3 · Chapter 2",
+          "chap39": "Volume 3 · Chapter 3",
+          "chap40": "Volume 3 · Chapter 4",
+          "chap41": "Volume 3 · Chapter 5",
+          "chap42": "Volume 3 · Chapter 6",
+          "chap43": "Volume 3 · Chapter 7",
+          "chap44": "Volume 3 · Chapter 8",
+          "chap45": "Volume 3 · Chapter 9",
+          "chap46": "Volume 3 · Chapter 10",
+          "chap47": "Volume 3 · Chapter 11",
+          "chap48": "Volume 3 · Chapter 12",
+          "chap49": "Volume 3 · Chapter 13",
+          "chap50": "Volume 3 · Chapter 14",
+          "chap51": "Volume 3 · Chapter 15",
+          "chap52": "Volume 3 · Chapter 16",
+          "chap53": "Volume 3 · Chapter 17",
+          "chap54": "Volume 3 · Chapter 18",
+          "chap55": "Volume 3 · Chapter 19"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1817,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 55,
+        "word_count": 157437,
+        "selected_text_sha256": "b4fe416f49e52b2e9bdee45c3440425574119b4423c955e5adb154de0a625fe2",
+        "section_titles": [
+          "Volume 1 · Chapter 1",
+          "Volume 1 · Chapter 2",
+          "Volume 1 · Chapter 3",
+          "Volume 1 · Chapter 4",
+          "Volume 1 · Chapter 5",
+          "Volume 1 · Chapter 6",
+          "Volume 1 · Chapter 7",
+          "Volume 1 · Chapter 8",
+          "Volume 1 · Chapter 9",
+          "Volume 1 · Chapter 10",
+          "Volume 1 · Chapter 11",
+          "Volume 1 · Chapter 12",
+          "Volume 1 · Chapter 13",
+          "Volume 1 · Chapter 14",
+          "Volume 1 · Chapter 15",
+          "Volume 1 · Chapter 16",
+          "Volume 1 · Chapter 17",
+          "Volume 1 · Chapter 18",
+          "Volume 2 · Chapter 1",
+          "Volume 2 · Chapter 2",
+          "Volume 2 · Chapter 3",
+          "Volume 2 · Chapter 4",
+          "Volume 2 · Chapter 5",
+          "Volume 2 · Chapter 6",
+          "Volume 2 · Chapter 7",
+          "Volume 2 · Chapter 8",
+          "Volume 2 · Chapter 9",
+          "Volume 2 · Chapter 10",
+          "Volume 2 · Chapter 11",
+          "Volume 2 · Chapter 12",
+          "Volume 2 · Chapter 13",
+          "Volume 2 · Chapter 14",
+          "Volume 2 · Chapter 15",
+          "Volume 2 · Chapter 16",
+          "Volume 2 · Chapter 17",
+          "Volume 2 · Chapter 18",
+          "Volume 3 · Chapter 1",
+          "Volume 3 · Chapter 2",
+          "Volume 3 · Chapter 3",
+          "Volume 3 · Chapter 4",
+          "Volume 3 · Chapter 5",
+          "Volume 3 · Chapter 6",
+          "Volume 3 · Chapter 7",
+          "Volume 3 · Chapter 8",
+          "Volume 3 · Chapter 9",
+          "Volume 3 · Chapter 10",
+          "Volume 3 · Chapter 11",
+          "Volume 3 · Chapter 12",
+          "Volume 3 · Chapter 13",
+          "Volume 3 · Chapter 14",
+          "Volume 3 · Chapter 15",
+          "Volume 3 · Chapter 16",
+          "Volume 3 · Chapter 17",
+          "Volume 3 · Chapter 18",
+          "Volume 3 · Chapter 19"
+        ],
+        "section_count_note": "Three volumes of 18, 18 and 19 chapters. Navigation labels disambiguate repeated chapter numbers."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Class prejudice"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 98,
+      "slug": "pg-98-a-tale-of-two-cities",
+      "title": "A Tale of Two Cities",
+      "title_i18n": {
+        "en": "A Tale of Two Cities",
+        "zh-CN": "双城记",
+        "ja": "二都物語"
+      },
+      "author": "Charles Dickens",
+      "authors_catalog": "Dickens, Charles",
+      "catalog_title": "A Tale of Two Cities",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "A banker crosses the Channel with a message about a man long thought dead. London and Paris are on the brink of upheaval.",
+        "zh-CN": "一个众人以为早已死去的人有了音讯。银行职员带着消息渡过海峡，伦敦和巴黎的剧变即将来临。",
+        "ja": "死んだと思われていた男の知らせを携え、銀行員が海峡を渡る。ロンドンとパリに激動の時代が迫る。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/98/pg98-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/98/pg98.rdf",
+      "text_sha256": "528bf6810d2d0eed6df26dcfe4b30d419202143fc0e37366b59c89bb3441584c",
+      "page_sha256": "8d1bae16496df1a4eda117483e280af52e6f4a89b0fc8a6a5d98d94116a9e7d3",
+      "extraction": {
+        "heading_level": 2,
+        "heading_pattern": "^(Book the|CHAPTER) ",
+        "illustrated_edition": true
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1870,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 45,
+        "word_count": 135636,
+        "selected_text_sha256": "084312ac1785a2b3d083b167db5054f5d19bc2800d5126920f54f8d4fccbba5e",
+        "section_titles": [
+          "Book the First—Recalled to Life — CHAPTER I. The Period",
+          "CHAPTER II. The Mail",
+          "CHAPTER III. The Night Shadows",
+          "CHAPTER IV. The Preparation",
+          "CHAPTER V. The Wine-shop",
+          "CHAPTER VI. The Shoemaker",
+          "Book the Second—the Golden Thread — CHAPTER I. Five Years Later",
+          "CHAPTER II. A Sight",
+          "CHAPTER III. A Disappointment",
+          "CHAPTER IV. Congratulatory",
+          "CHAPTER V. The Jackal",
+          "CHAPTER VI. Hundreds of People",
+          "CHAPTER VII. Monseigneur in Town",
+          "CHAPTER VIII. Monseigneur in the Country",
+          "CHAPTER IX. The Gorgon’s Head",
+          "CHAPTER X. Two Promises",
+          "CHAPTER XI. A Companion Picture",
+          "CHAPTER XII. The Fellow of Delicacy",
+          "CHAPTER XIII. The Fellow of No Delicacy",
+          "CHAPTER XIV. The Honest Tradesman",
+          "CHAPTER XV. Knitting",
+          "CHAPTER XVI. Still Knitting",
+          "CHAPTER XVII. One Night",
+          "CHAPTER XVIII. Nine Days",
+          "CHAPTER XIX. An Opinion",
+          "CHAPTER XX. A Plea",
+          "CHAPTER XXI. Echoing Footsteps",
+          "CHAPTER XXII. The Sea Still Rises",
+          "CHAPTER XXIII. Fire Rises",
+          "CHAPTER XXIV. Drawn to the Loadstone Rock",
+          "Book the Third—the Track of a Storm — CHAPTER I. In Secret",
+          "CHAPTER II. The Grindstone",
+          "CHAPTER III. The Shadow",
+          "CHAPTER IV. Calm in Storm",
+          "CHAPTER V. The Wood-Sawyer",
+          "CHAPTER VI. Triumph",
+          "CHAPTER VII. A Knock at the Door",
+          "CHAPTER VIII. A Hand at Cards",
+          "CHAPTER IX. The Game Made",
+          "CHAPTER X. The Substance of the Shadow",
+          "CHAPTER XI. Dusk",
+          "CHAPTER XII. Darkness",
+          "CHAPTER XIII. Fifty-two",
+          "CHAPTER XIV. The Knitting Done",
+          "CHAPTER XV. The Footsteps Die Out For Ever"
+        ],
+        "section_count_note": "Books of 6, 24 and 15 chapters. The book headings belong with their opening chapters. Image links labelled Original are omitted."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Revolution and executions"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 1400,
+      "slug": "pg-1400-great-expectations",
+      "title": "Great Expectations",
+      "title_i18n": {
+        "en": "Great Expectations",
+        "zh-CN": "远大前程",
+        "ja": "大いなる遺産"
+      },
+      "author": "Charles Dickens",
+      "authors_catalog": "Dickens, Charles",
+      "catalog_title": "Great Expectations",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "A boy meets an escaped convict on the marshes. Years later, a secret benefactor offers him a new life in London.",
+        "zh-CN": "少年皮普在沼泽地遇到一名逃犯。多年后，神秘恩人给了他去伦敦开始新生活的机会。",
+        "ja": "沼地で脱獄囚と出会った少年ピップ。数年後、名も知れぬ恩人がロンドンでの新生活を持ちかける。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/1400/pg1400-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1400/pg1400.rdf",
+      "text_sha256": "414e67ec7531995995c1a9048b0b5264445f451f6524e50821ea08c9cfe0d3e9",
+      "page_sha256": "4d1e738eca4be54f87019f5fe8de647b94a05cbc1d7d42968c6ed4b23ce137ef",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1870,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 59,
+        "word_count": 184336,
+        "selected_text_sha256": "01e8976e0f140fd212482fb673b17d401a0c78bbb6569b65cf1d3303bf33ae2a",
+        "section_titles": [
+          "Chapter I.",
+          "Chapter II.",
+          "Chapter III.",
+          "Chapter IV.",
+          "Chapter V.",
+          "Chapter VI.",
+          "Chapter VII.",
+          "Chapter VIII.",
+          "Chapter IX.",
+          "Chapter X.",
+          "Chapter XI.",
+          "Chapter XII.",
+          "Chapter XIII.",
+          "Chapter XIV.",
+          "Chapter XV.",
+          "Chapter XVI.",
+          "Chapter XVII.",
+          "Chapter XVIII.",
+          "Chapter XIX.",
+          "Chapter XX.",
+          "Chapter XXI.",
+          "Chapter XXII.",
+          "Chapter XXIII.",
+          "Chapter XXIV.",
+          "Chapter XXV.",
+          "Chapter XXVI.",
+          "Chapter XXVII.",
+          "Chapter XXVIII.",
+          "Chapter XXIX.",
+          "Chapter XXX.",
+          "Chapter XXXI.",
+          "Chapter XXXII.",
+          "Chapter XXXIII.",
+          "Chapter XXXIV.",
+          "Chapter XXXV.",
+          "Chapter XXXVI.",
+          "Chapter XXXVII.",
+          "Chapter XXXVIII.",
+          "Chapter XXXIX.",
+          "Chapter XL.",
+          "Chapter XLI.",
+          "Chapter XLII.",
+          "Chapter XLIII.",
+          "Chapter XLIV.",
+          "Chapter XLV.",
+          "Chapter XLVI.",
+          "Chapter XLVII.",
+          "Chapter XLVIII.",
+          "Chapter XLIX.",
+          "Chapter L.",
+          "Chapter LI.",
+          "Chapter LII.",
+          "Chapter LIII.",
+          "Chapter LIV.",
+          "Chapter LV.",
+          "Chapter LVI.",
+          "Chapter LVII.",
+          "Chapter LVIII.",
+          "Chapter LIX."
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Child abuse",
+          "Crime and violence"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 730,
+      "slug": "pg-730-oliver-twist",
+      "title": "Oliver Twist",
+      "title_i18n": {
+        "en": "Oliver Twist",
+        "zh-CN": "雾都孤儿",
+        "ja": "オリヴァー・ツイスト"
+      },
+      "author": "Charles Dickens",
+      "authors_catalog": "Dickens, Charles",
+      "catalog_title": "Oliver Twist",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "After asking for more food at the workhouse, Oliver finds himself on the road to London and in the company of a young pickpocket.",
+        "zh-CN": "在济贫院多要了一碗粥后，奥利弗走上去伦敦的路，遇到了一个少年扒手。",
+        "ja": "救貧院で食事のおかわりを求めたオリヴァーは、やがてロンドンへ向かい、すりの少年と出会う。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/730/pg730-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/730/pg730.rdf",
+      "text_sha256": "04821a2ef9f35f85c67c9a2afc6b779ecf388798afb037da92bcd5d0b3c36af6",
+      "page_sha256": "f3ba014cd9df7e5c0bd2a8b876cd0b72b44661e2e741abede52df8e1abf2b433",
+      "extraction": {
+        "chapter_titles": {
+          "chap01": "Chapter 1",
+          "chap02": "Chapter 2",
+          "chap03": "Chapter 3",
+          "chap04": "Chapter 4",
+          "chap05": "Chapter 5",
+          "chap06": "Chapter 6",
+          "chap07": "Chapter 7",
+          "chap08": "Chapter 8",
+          "chap09": "Chapter 9",
+          "chap10": "Chapter 10",
+          "chap11": "Chapter 11",
+          "chap12": "Chapter 12",
+          "chap13": "Chapter 13",
+          "chap14": "Chapter 14",
+          "chap15": "Chapter 15",
+          "chap16": "Chapter 16",
+          "chap17": "Chapter 17",
+          "chap18": "Chapter 18",
+          "chap19": "Chapter 19",
+          "chap20": "Chapter 20",
+          "chap21": "Chapter 21",
+          "chap22": "Chapter 22",
+          "chap23": "Chapter 23",
+          "chap24": "Chapter 24",
+          "chap25": "Chapter 25",
+          "chap26": "Chapter 26",
+          "chap27": "Chapter 27",
+          "chap28": "Chapter 28",
+          "chap29": "Chapter 29",
+          "chap30": "Chapter 30",
+          "chap31": "Chapter 31",
+          "chap32": "Chapter 32",
+          "chap33": "Chapter 33",
+          "chap34": "Chapter 34",
+          "chap35": "Chapter 35",
+          "chap36": "Chapter 36",
+          "chap37": "Chapter 37",
+          "chap38": "Chapter 38",
+          "chap39": "Chapter 39",
+          "chap40": "Chapter 40",
+          "chap41": "Chapter 41",
+          "chap42": "Chapter 42",
+          "chap43": "Chapter 43",
+          "chap44": "Chapter 44",
+          "chap45": "Chapter 45",
+          "chap46": "Chapter 46",
+          "chap47": "Chapter 47",
+          "chap48": "Chapter 48",
+          "chap49": "Chapter 49",
+          "chap50": "Chapter 50",
+          "chap51": "Chapter 51",
+          "chap52": "Chapter 52",
+          "chap53": "Chapter 53"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1870,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 53,
+        "word_count": 157175,
+        "selected_text_sha256": "1adb4bc6aa3fd07f96f987bb98ec0b5bad9b57c670761872c48f5c11b56464a6",
+        "section_titles": [
+          "Chapter 1",
+          "Chapter 2",
+          "Chapter 3",
+          "Chapter 4",
+          "Chapter 5",
+          "Chapter 6",
+          "Chapter 7",
+          "Chapter 8",
+          "Chapter 9",
+          "Chapter 10",
+          "Chapter 11",
+          "Chapter 12",
+          "Chapter 13",
+          "Chapter 14",
+          "Chapter 15",
+          "Chapter 16",
+          "Chapter 17",
+          "Chapter 18",
+          "Chapter 19",
+          "Chapter 20",
+          "Chapter 21",
+          "Chapter 22",
+          "Chapter 23",
+          "Chapter 24",
+          "Chapter 25",
+          "Chapter 26",
+          "Chapter 27",
+          "Chapter 28",
+          "Chapter 29",
+          "Chapter 30",
+          "Chapter 31",
+          "Chapter 32",
+          "Chapter 33",
+          "Chapter 34",
+          "Chapter 35",
+          "Chapter 36",
+          "Chapter 37",
+          "Chapter 38",
+          "Chapter 39",
+          "Chapter 40",
+          "Chapter 41",
+          "Chapter 42",
+          "Chapter 43",
+          "Chapter 44",
+          "Chapter 45",
+          "Chapter 46",
+          "Chapter 47",
+          "Chapter 48",
+          "Chapter 49",
+          "Chapter 50",
+          "Chapter 51",
+          "Chapter 52",
+          "Chapter 53"
+        ],
+        "section_count_note": "All 53 chapters. The compact navigation labels do not replace the full headings in the reading text."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Child exploitation",
+          "Antisemitic language and violence"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 14522,
+      "slug": "pg-14522-the-canterville-ghost",
+      "title": "The Canterville Ghost",
+      "title_i18n": {
+        "en": "The Canterville Ghost",
+        "zh-CN": "坎特维尔的幽灵",
+        "ja": "カンタヴィルの幽霊"
+      },
+      "author": "Oscar Wilde",
+      "authors_catalog": "Wilde, Oscar",
+      "catalog_title": "The Canterville Ghost",
+      "original_language": "en",
+      "genre": "gothic",
+      "description_i18n": {
+        "en": "An old English ghost tries to terrify the American family that has bought his home. They offer him oil for his chains.",
+        "zh-CN": "英国古堡的幽灵想吓吓新搬来的美国家庭，他们却递来一瓶润滑油，劝他给锁链上点油。",
+        "ja": "英国の古城を買ったアメリカ人一家を脅かそうとする幽霊。ところが一家は鎖に差す油を差し出す。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/14522/pg14522-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/14522/pg14522.rdf",
+      "text_sha256": "cccc57650839faeb2ca79caa1e1f85ee8f9193ded265527c22f02c2bd6bbd9b4",
+      "page_sha256": "eb5ab63addeccda6d817fe53f881a853eb7236667e8f7d1aadca2ac75aa6fed6",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1900,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 7,
+        "word_count": 11294,
+        "selected_text_sha256": "44db1aed07a5f98a9390d1e0bccd9ebee06cf2909452d8a8f751c41eaad686de",
+        "section_titles": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Ghosts and references to murder"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 946,
+      "slug": "pg-946-lady-susan",
+      "title": "Lady Susan",
+      "title_i18n": {
+        "en": "Lady Susan",
+        "zh-CN": "苏珊夫人",
+        "ja": "レディ・スーザン"
+      },
+      "author": "Jane Austen",
+      "authors_catalog": "Austen, Jane",
+      "catalog_title": "Lady Susan",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "Read the same visit through different letters as a charming widow makes plans for herself and her daughter.",
+        "zh-CN": "一位迷人的寡妇正为自己和女儿筹谋婚事。在不同人的信中，同一次拜访有了截然不同的说法。",
+        "ja": "魅力的な未亡人が自分と娘の縁談を進める。同じ訪問が手紙の書き手によってまるで違って見える。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/946/pg946-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/946/pg946.rdf",
+      "text_sha256": "6e36a1fb6482b65dcb1e10a27c2a326686469d512599f1d0ed0ee18f9c1a329b",
+      "page_sha256": "1f0645ef9f69d903131b1fd1a3d9ab86179fa1aac7bf540cccee7c10a3902cd9",
+      "extraction": {
+        "extra_heading_texts": [
+          "CONCLUSION"
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1817,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 42,
+        "word_count": 23044,
+        "selected_text_sha256": "17bd5408cbcacee40a5102eb1d30eef958eee63b3b932181aa2020501646cb38",
+        "section_titles": [
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV",
+          "XVI",
+          "XVII",
+          "XVIII",
+          "XIX",
+          "XX",
+          "XXI",
+          "XXII",
+          "XXIII",
+          "XXIV",
+          "XXV",
+          "XXVI",
+          "XXVII",
+          "XXVIII",
+          "XXIX",
+          "XXX",
+          "XXXI",
+          "XXXII",
+          "XXXIII",
+          "XXXIV",
+          "XXXV",
+          "XXXVI",
+          "XXXVII",
+          "XXXVIII",
+          "XXXIX",
+          "XL",
+          "XLI",
+          "CONCLUSION"
+        ],
+        "section_count_note": "Forty-one letters and a conclusion."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Manipulation and marriage pressure"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 1429,
+      "slug": "pg-1429-the-garden-party-and-other-stories",
+      "title": "The Garden Party and Other Stories",
+      "title_i18n": {
+        "en": "The Garden Party and Other Stories",
+        "zh-CN": "花园茶会及其他故事",
+        "ja": "園遊会とその他の短編"
+      },
+      "author": "Katherine Mansfield",
+      "authors_catalog": "Mansfield, Katherine",
+      "catalog_title": "The Garden Party, and Other Stories",
+      "original_language": "en",
+      "genre": "story-collection",
+      "description_i18n": {
+        "en": "A garden party, a first dance, a Sunday in the park. In these fifteen stories a small detail can change the whole afternoon.",
+        "zh-CN": "花园茶会、初次参加舞会、公园里的星期日。十五个故事中，一个小细节就能改变整个下午。",
+        "ja": "園遊会、初めての舞踏会、公園の日曜日。小さな出来事が午後の景色を一変させる十五の短編。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/1429/pg1429-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1429/pg1429.rdf",
+      "text_sha256": "8b3f1b0acd7b24a2e0d0fd83ca7c38ea869c6c7725e86924c3b03be6eba77d52",
+      "page_sha256": "b77e50028a0e9e0dffc0ab85d1da11bdb4aad8a557e7cd363fc8d78c389036a6",
+      "extraction": {
+        "heading_level": 2,
+        "heading_pattern": ".",
+        "start_id": "chap01",
+        "chapter_titles": {
+          "chap01": "At the Bay",
+          "chap03": "The Daughters of the Late Colonel"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1923,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 15,
+        "word_count": 57089,
+        "selected_text_sha256": "2a2bbd73e2aa1eba010f6a0c45dec283380030947a37698011b8dc49f3648e39",
+        "section_titles": [
+          "At the Bay",
+          "The Garden-Party",
+          "The Daughters of the Late Colonel",
+          "Mr. and Mrs. Dove",
+          "The Young Girl",
+          "Life of Ma Parker",
+          "Marriage à la Mode",
+          "The Voyage",
+          "Miss Brill",
+          "Her First Ball",
+          "The Singing Lesson",
+          "The Stranger",
+          "Bank Holiday",
+          "An Ideal Family",
+          "The Lady’s Maid"
+        ],
+        "section_count_note": "One entry per story. Short Roman-numeral subsections in At the Bay and The Daughters of the Late Colonel are kept within those stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Bereavement and class prejudice"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 558,
+      "slug": "pg-558-the-thirty-nine-steps",
+      "title": "The Thirty-Nine Steps",
+      "title_i18n": {
+        "en": "The Thirty-Nine Steps",
+        "zh-CN": "三十九级台阶",
+        "ja": "三十九階段"
+      },
+      "author": "John Buchan",
+      "authors_catalog": "Buchan, John",
+      "catalog_title": "The Thirty-Nine Steps",
+      "original_language": "en",
+      "genre": "adventure",
+      "description_i18n": {
+        "en": "A stranger knocks on Richard Hannay’s door with a secret. Days later, Hannay is running across Scotland with a coded notebook.",
+        "zh-CN": "陌生人带着秘密敲开理查德·汉内的门。几天后，汉内揣着一本密码笔记，在苏格兰踏上逃亡之路。",
+        "ja": "秘密を抱えた男がハネイの家を訪ねる。数日後、ハネイは暗号の手帳を携えスコットランドを逃げ回っていた。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/558/pg558-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/558/pg558.rdf",
+      "text_sha256": "29091d6a9b87357ed77d22f4f4943ca9eebd420372f202651586ed6ffddec015",
+      "page_sha256": "7b169470bb716a029ed9eb29ab4fa9ef4c318d3993cbdf13b071ac03224e106e",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1940,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 10,
+        "word_count": 40780,
+        "selected_text_sha256": "16a08661d110d97987ead50e7f756e7e100b7eb71f76d9eadce2edb36f5a8089",
+        "section_titles": [
+          "Chapter I. The Man Who Died",
+          "Chapter II. The Milkman Sets Out on his Travels",
+          "Chapter III. The Adventure of the Literary Innkeeper",
+          "Chapter IV. The Adventure of the Radical Candidate",
+          "Chapter V. The Adventure of the Spectacled Roadman",
+          "Chapter VI. The Adventure of the Bald Archaeologist",
+          "Chapter VII. The Dry-Fly Fisherman",
+          "Chapter VIII. The Coming of the Black Stone",
+          "Chapter IX. The Thirty-Nine Steps",
+          "Chapter X. Various Parties Converging on the Sea"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Violence and antisemitic stereotypes"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 95,
+      "slug": "pg-95-the-prisoner-of-zenda",
+      "title": "The Prisoner of Zenda",
+      "title_i18n": {
+        "en": "The Prisoner of Zenda",
+        "zh-CN": "曾达的囚徒",
+        "ja": "ゼンダ城の虜"
+      },
+      "author": "Anthony Hope",
+      "authors_catalog": "Hope, Anthony",
+      "catalog_title": "The prisoner of Zenda",
+      "original_language": "en",
+      "genre": "adventure",
+      "description_i18n": {
+        "en": "A holiday abroad takes a strange turn when Rudolf discovers that he looks exactly like a king about to be crowned.",
+        "zh-CN": "鲁道夫出国度假，意外发现自己竟和即将加冕的国王长得一模一样。",
+        "ja": "旅先でルドルフは、まもなく戴冠式を迎える国王と自分が瓜二つだと知る。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/95/pg95-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/95/pg95.rdf",
+      "text_sha256": "a9151c30d36f947adddb561abe50c322ba413a4c7741e45d5ff2c69d4e009839",
+      "page_sha256": "ab56234758f7bce3c5de795ee4c34d92eee728071863f8fc66063c446270d917",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1933,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 22,
+        "word_count": 53569,
+        "selected_text_sha256": "9f014fe0317769bd6c4ace9a9b2e830c7789c8af09712a14d9c07bd5cee34e30",
+        "section_titles": [
+          "CHAPTER 1 The Rassendylls—With a Word on the Elphbergs",
+          "CHAPTER 2 Concerning the Colour of Men’s Hair",
+          "CHAPTER 3 A Merry Evening with a Distant Relative",
+          "CHAPTER 4 The King Keeps His Appointment",
+          "CHAPTER 5 The Adventures of an Understudy",
+          "CHAPTER 6 The Secret of a Cellar",
+          "CHAPTER 7 His Majesty Sleeps in Strelsau",
+          "CHAPTER 8 A Fair Cousin and a Dark Brother",
+          "CHAPTER 9 A New Use for a Tea-table",
+          "CHAPTER 10 A Great Chance for a Villain",
+          "CHAPTER 11 Hunting a Very Big Boar",
+          "CHAPTER 12 I Receive a Visitor and Bait a Hook",
+          "CHAPTER 13 An Improvement on Jacob’s Ladder",
+          "CHAPTER 14 A Night Outside the Castle",
+          "CHAPTER 15 I Talk with a Tempter",
+          "CHAPTER 16 A Desperate Plan",
+          "CHAPTER 17 Young Rupert’s Midnight Diversions",
+          "CHAPTER 18 The Forcing of the Trap",
+          "CHAPTER 19 Face to Face in the Forest",
+          "CHAPTER 20 The Prisoner and the King",
+          "CHAPTER 21 If love were all!",
+          "CHAPTER 22 Present, Past—and Future?"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Duels and kidnapping"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 873,
+      "slug": "pg-873-a-house-of-pomegranates",
+      "title": "A House of Pomegranates",
+      "title_i18n": {
+        "en": "A House of Pomegranates",
+        "zh-CN": "石榴之家",
+        "ja": "ざくろの家"
+      },
+      "author": "Oscar Wilde",
+      "authors_catalog": "Wilde, Oscar",
+      "catalog_title": "A House of Pomegranates",
+      "original_language": "en",
+      "genre": "story-collection",
+      "description_i18n": {
+        "en": "A young king dreams of the people who made his robe. Four fairy tales ask what beauty costs.",
+        "zh-CN": "年轻的国王梦见为他织造王袍的人。四篇童话都在追问，美丽需要付出什么代价。",
+        "ja": "若い王は自分の衣を織った人々の夢を見る。美しさの代償を問う四つの童話。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/873/pg873-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/873/pg873.rdf",
+      "text_sha256": "c67a7a66e2119d3ac6bea813871807ce39dc263228ec21673fa8a27bc4e1c3f8",
+      "page_sha256": "dcbd73c0d9a532aa1c36ac1540f09d06f7f2d85e6ecb2932e51143c482533fb0",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1900,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 4,
+        "word_count": 33090,
+        "selected_text_sha256": "694edc339cc88556df8567c18fa3609da219fa679f3e3910b744b7e2ff03e016",
+        "section_titles": [
+          "THE YOUNG KING",
+          "THE BIRTHDAY OF THE INFANTA",
+          "THE FISHERMAN AND HIS SOUL",
+          "THE STAR-CHILD"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Cruelty and loss"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 10007,
+      "slug": "pg-10007-carmilla",
+      "title": "Carmilla",
+      "title_i18n": {
+        "en": "Carmilla",
+        "zh-CN": "卡米拉",
+        "ja": "カーミラ"
+      },
+      "author": "Joseph Sheridan Le Fanu",
+      "authors_catalog": "Le Fanu, Joseph Sheridan",
+      "catalog_title": "Carmilla",
+      "original_language": "en",
+      "genre": "gothic",
+      "description_i18n": {
+        "en": "A carriage accident brings a guest to Laura’s isolated home. Her face is the one Laura remembers from a childhood dream.",
+        "zh-CN": "一场马车事故给劳拉的偏僻住所带来一位客人。劳拉记得，童年的梦里出现过这张脸。",
+        "ja": "馬車の事故をきっかけに、ローラの孤独な屋敷に客が訪れる。幼い頃の夢に出てきた顔だった。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/10007/pg10007-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/10007/pg10007.rdf",
+      "text_sha256": "b48c3a33d26e8d5bf926e6109f16bd0756f4da26eaf2a33e576ce97f61a34f2b",
+      "page_sha256": "364e7edaec74dc18b33472bc884d0119096123faf3d1732edf8d56291792a7ae",
+      "extraction": {
+        "extra_heading_texts": [
+          "PROLOGUE"
+        ],
+        "end_text": "Other books by J. Sheridan LeFanu The Cock and Anchor Torlogh O’Brien The House by the Churchyard Uncle Silas Checkmate Carmilla The Wyvern Mystery Guy Deverell Ghost Stories and Tales of Mystery The Chronicles of Golden Friars In a Glass Darkly The Purcell Papers The Watcher and Other Weird Stories A Chronicle of Golden Friars and Other Stories Madam Growl’s Ghost and Other Tales of Mystery Green Tea and Other Stories Sheridan LeFanu: The Diabolic Genius Best Ghost Stories of J.S. LeFanu The Best Horror Stories The Vampire Lovers and Other Stories Ghost Stories and Mysteries The Hours After Midnight J.S. LeFanu: Ghost Stories and Mysteries Ghost and Horror Stories Green Tea and Other Ghost Stones Carmilla and Other Classic Tales of Mystery"
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1873,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 17,
+        "word_count": 27903,
+        "selected_text_sha256": "11bdb00c4b9477b9630309d6cc84be25de593de6fdeddfcd6d1c40c5d8d772ed",
+        "section_titles": [
+          "PROLOGUE",
+          "I. An Early Fright",
+          "II. A Guest",
+          "III. We Compare Notes",
+          "IV. Her Habits—A Saunter",
+          "V. A Wonderful Likeness",
+          "VI. A Very Strange Agony",
+          "VII. Descending",
+          "VIII. Search",
+          "IX. The Doctor",
+          "X. Bereaved",
+          "XI. The Story",
+          "XII. A Petition",
+          "XIII. The Woodman",
+          "XIV. The Meeting",
+          "XV. Ordeal and Execution",
+          "XVI. Conclusion"
+        ],
+        "section_count_note": "The framing prologue and 16 chapters. End before the advertisement for other titles."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Vampirism and death"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 269,
+      "slug": "pg-269-beasts-and-super-beasts",
+      "title": "Beasts and Super-Beasts",
+      "title_i18n": {
+        "en": "Beasts and Super-Beasts",
+        "zh-CN": "野兽与超级野兽",
+        "ja": "けものと超けもの"
+      },
+      "author": "Saki",
+      "authors_catalog": "Saki",
+      "catalog_title": "Beasts and Super-Beasts",
+      "original_language": "en",
+      "genre": "story-collection",
+      "description_i18n": {
+        "en": "A girl spins a story about an open window, and a nervous visitor believes her. Thirty-six tales turn polite conversation into mischief.",
+        "zh-CN": "一个女孩对着敞开的窗户编了个故事，紧张的访客信以为真。三十六篇短故事里，客套话常常藏着恶作剧。",
+        "ja": "開いた窓をめぐる少女の作り話を、気の弱い客が信じ込む。礼儀正しい会話の裏にいたずらが潜む三十六編。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/269/pg269-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/269/pg269.rdf",
+      "text_sha256": "5bd5fc41ac3bfc17ea40acb0f1e7bab02c1683103686f7e02d1e3593f99234bd",
+      "page_sha256": "a75160a3d1c1f28e9a636b17b5ca7fd3fc8da532107eca96c5a0136cf32031bf",
+      "extraction": {
+        "start_text": "THE SHE-WOLF"
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1916,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 36,
+        "word_count": 61673,
+        "selected_text_sha256": "0d1d212742f56e34b8334322dadd2a6e1ed83255c4984fc4780452498affd897",
+        "section_titles": [
+          "THE SHE-WOLF",
+          "LAURA",
+          "THE BOAR-PIG",
+          "THE BROGUE",
+          "THE HEN",
+          "THE OPEN WINDOW",
+          "THE TREASURE SHIP",
+          "THE COBWEB",
+          "THE LULL",
+          "THE UNKINDEST BLOW",
+          "THE ROMANCERS",
+          "THE SCHARTZ-METTERKLUME METHOD",
+          "THE SEVENTH PULLET",
+          "THE BLIND SPOT",
+          "DUSK",
+          "A TOUCH OF REALISM",
+          "COUSIN TERESA",
+          "THE YARKAND MANNER",
+          "THE BYZANTINE OMELETTE",
+          "THE FEAST OF NEMESIS",
+          "THE DREAMER",
+          "THE QUINCE TREE",
+          "THE FORBIDDEN BUZZARDS",
+          "THE STAKE",
+          "CLOVIS ON PARENTAL RESPONSIBILITIES",
+          "A HOLIDAY TASK",
+          "THE STALLED OX",
+          "THE STORY-TELLER",
+          "A DEFENSIVE DIAMOND",
+          "THE ELK",
+          "“DOWN PENS”",
+          "THE NAME-DAY",
+          "THE LUMBER ROOM",
+          "FUR",
+          "THE PHILANTHROPIST AND THE HAPPY CAT",
+          "ON APPROVAL"
+        ],
+        "section_count_note": "Thirty-six stories follow the author’s publication credits."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Dark humour",
+          "Animal cruelty and period stereotypes"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 4368,
+      "slug": "pg-4368-flappers-and-philosophers",
+      "title": "Flappers and Philosophers",
+      "title_i18n": {
+        "en": "Flappers and Philosophers",
+        "zh-CN": "新潮女郎与哲学家",
+        "ja": "フラッパーと哲学者"
+      },
+      "author": "F. Scott Fitzgerald",
+      "authors_catalog": "Fitzgerald, F. Scott (Francis Scott)",
+      "catalog_title": "Flappers and Philosophers",
+      "original_language": "en",
+      "genre": "story-collection",
+      "description_i18n": {
+        "en": "A yacht is boarded by pirates, a girl considers cutting her hair, and eight stories explore the risks of reinventing yourself.",
+        "zh-CN": "海盗登上游艇，女孩犹豫要不要剪短头发。八篇故事写下人们想换个活法时冒的险。",
+        "ja": "海賊に乗っ取られたヨット、髪を切ろうか迷う少女。生まれ変わろうとする人々の危うさを描く八編。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/4368/pg4368-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/4368/pg4368.rdf",
+      "text_sha256": "92a72753f45068410d0a3583238352030b482269e32a95e73ef120c76248345b",
+      "page_sha256": "95f5b59f208c49dd008717656f8ffd02f18058d2e5ee90b378891e7b0d50bfae",
+      "extraction": {
+        "heading_level": 2,
+        "heading_pattern": ".",
+        "start_id": "The_Offshore_Pirate",
+        "chapter_titles": {
+          "The_Offshore_Pirate": "The Offshore Pirate",
+          "The_Ice_Palace": "The Ice Palace",
+          "Head_and_Shoulders": "Head and Shoulders",
+          "The_Cut-Glass_Bowl": "The Cut-Glass Bowl",
+          "Bernice_Bobs_Her_Hair": "Bernice Bobs Her Hair",
+          "Benediction": "Benediction",
+          "Dalyrimple_Goes_Wrong": "Dalyrimple Goes Wrong",
+          "The_Four_Fists": "The Four Fists"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1940,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 8,
+        "word_count": 60512,
+        "selected_text_sha256": "e318475ff44a3fa7fa0b0c44c679b5c7c0e956b3e6a2370508b40059a5b862e8",
+        "section_titles": [
+          "The Offshore Pirate",
+          "The Ice Palace",
+          "Head and Shoulders",
+          "The Cut-Glass Bowl",
+          "Bernice Bobs Her Hair",
+          "Benediction",
+          "Dalyrimple Goes Wrong",
+          "The Four Fists"
+        ],
+        "section_count_note": "All eight stories retain their internal subsections."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Period stereotypes",
+          "Violence and alcohol"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 73,
+      "slug": "pg-73-the-red-badge-of-courage",
+      "title": "The Red Badge of Courage",
+      "title_i18n": {
+        "en": "The Red Badge of Courage",
+        "zh-CN": "红色英勇勋章",
+        "ja": "赤い武功章"
+      },
+      "author": "Stephen Crane",
+      "authors_catalog": "Crane, Stephen",
+      "catalog_title": "The Red Badge of Courage: An Episode of the American Civil War",
+      "original_language": "en",
+      "genre": "adventure",
+      "description_i18n": {
+        "en": "A young recruit waits for his first battle in the American Civil War, wondering whether he will stand his ground or run.",
+        "zh-CN": "美国内战中，一个新兵等着第一次上战场。他想知道自己会坚守阵地，还是转身逃跑。",
+        "ja": "南北戦争で初陣を待つ若い兵士は、その場に踏みとどまれるか、それとも逃げ出すかと自問する。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/73/pg73-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/73/pg73.rdf",
+      "text_sha256": "b1fd5c97ba4942df99ef3f2c1d1222c1c3ce6c837163d123c5545addf8e80c73",
+      "page_sha256": "d43f72503de0230c5d6b2a9419518d6eae4c516d36f2fb010b850e4fecb2bfe2",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1900,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 24,
+        "word_count": 46028,
+        "selected_text_sha256": "2d4d5d027d29e4ec8f988905ddcb68332fae7d3512f47607fd7ad78e417219e9",
+        "section_titles": [
+          "Chapter I.",
+          "Chapter II.",
+          "Chapter III.",
+          "Chapter IV.",
+          "Chapter V.",
+          "Chapter VI.",
+          "Chapter VII.",
+          "Chapter VIII.",
+          "Chapter IX.",
+          "Chapter X.",
+          "Chapter XI.",
+          "Chapter XII.",
+          "Chapter XIII.",
+          "Chapter XIV.",
+          "Chapter XV.",
+          "Chapter XVI.",
+          "Chapter XVII.",
+          "Chapter XVIII.",
+          "Chapter XIX.",
+          "Chapter XX.",
+          "Chapter XXI.",
+          "Chapter XXII.",
+          "Chapter XXIII.",
+          "Chapter XXIV."
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "War and graphic injuries"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 208,
+      "slug": "pg-208-daisy-miller",
+      "title": "Daisy Miller",
+      "title_i18n": {
+        "en": "Daisy Miller",
+        "zh-CN": "黛西·米勒",
+        "ja": "デイジー・ミラー"
+      },
+      "author": "Henry James",
+      "authors_catalog": "James, Henry",
+      "catalog_title": "Daisy Miller: A Study",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "At a lakeside hotel in Switzerland, Winterbourne meets an American visitor who ignores the rules everyone else takes for granted.",
+        "zh-CN": "在瑞士湖边的旅馆里，温特伯恩结识了一位美国姑娘。她对旁人习以为常的社交规矩毫不在意。",
+        "ja": "スイスの湖畔のホテルで、ウィンターボーンは社交界の常識にとらわれないアメリカ人女性と出会う。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/208/pg208-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/208/pg208.rdf",
+      "text_sha256": "30f0ab78d022bfa57214327805b05660952d2812767b09968775acd9398e6272",
+      "page_sha256": "7beb5253885cfcfae857f1621728169cebfd46187161682fbc5fc5dd57bf1230",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1916,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 2,
+        "word_count": 21298,
+        "selected_text_sha256": "3cacc103a35b85b68a6078bcd7376eb0d8276462ef65d39d8347daf7d667643b",
+        "section_titles": [
+          "PART I",
+          "PART II"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Social exclusion and illness"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 2165,
+      "slug": "pg-2165-the-lifted-veil",
+      "title": "The Lifted Veil",
+      "title_i18n": {
+        "en": "The Lifted Veil",
+        "zh-CN": "揭开的面纱",
+        "ja": "とばりの彼方"
+      },
+      "author": "George Eliot",
+      "authors_catalog": "Eliot, George",
+      "catalog_title": "The Lifted Veil",
+      "original_language": "en",
+      "genre": "gothic",
+      "description_i18n": {
+        "en": "Latimer can hear the thoughts of those around him. One woman remains a mystery, and he cannot look away.",
+        "zh-CN": "拉蒂默能听见旁人的心声，唯独一位女子始终是个谜，令他无法移开视线。",
+        "ja": "周囲の人の心が読めるラティマー。たった一人、心の読めない女性に強くひかれていく。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/2165/pg2165-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2165/pg2165.rdf",
+      "text_sha256": "68a928252dc5d993786d6cfbd223723844468ddc7621f2558cc20d5bfd088613",
+      "page_sha256": "05fc5cddb6750a654a0d775173edc895e27f4d2e6c882ab6c4d97fcc15722794",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1880,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 2,
+        "word_count": 17576,
+        "selected_text_sha256": "f580d58acc52b2db3c0ace76b6697f17e66d82ae6ea2090c3618e60ce20d88db",
+        "section_titles": [
+          "CHAPTER I",
+          "CHAPTER II"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Death and unsettling medical imagery"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 974,
+      "slug": "pg-974-the-secret-agent",
+      "title": "The Secret Agent",
+      "title_i18n": {
+        "en": "The Secret Agent",
+        "zh-CN": "秘密特工",
+        "ja": "密偵"
+      },
+      "author": "Joseph Conrad",
+      "authors_catalog": "Conrad, Joseph",
+      "catalog_title": "The Secret Agent: A Simple Tale",
+      "original_language": "en",
+      "genre": "mystery",
+      "description_i18n": {
+        "en": "A London shopkeeper has a second job as a spy. An order involving Greenwich Observatory brings the danger home.",
+        "zh-CN": "伦敦一家小店的老板还有一重间谍身份。一道与格林尼治天文台有关的命令，把危险引进了家门。",
+        "ja": "ロンドンの商店主にはスパイという裏の顔がある。グリニッジ天文台に関わる命令が家族に危険をもたらす。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/974/pg974-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/974/pg974.rdf",
+      "text_sha256": "bbb147f3c0c139f5e75a4357e7f9539baa8489b5721c399e975d3bbdb9c04dda",
+      "page_sha256": "95c8c39cfa5f70df53c412aeb44591870471b516b262ff95fae8fc7cc1727cac",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1924,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 13,
+        "word_count": 90228,
+        "selected_text_sha256": "19bfc4c1836f383e8c95b1e3fa18b2c8d7d9e9e209f29742f0bc0295828d6578",
+        "section_titles": [
+          "CHAPTER I",
+          "CHAPTER II",
+          "CHAPTER III",
+          "CHAPTER IV",
+          "CHAPTER V",
+          "CHAPTER VI",
+          "CHAPTER VII",
+          "CHAPTER VIII",
+          "CHAPTER IX",
+          "CHAPTER X",
+          "CHAPTER XI",
+          "CHAPTER XII",
+          "CHAPTER XIII"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Political violence and suicide"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 2776,
+      "slug": "pg-2776-the-four-million",
+      "title": "The Four Million",
+      "title_i18n": {
+        "en": "The Four Million",
+        "zh-CN": "四百万",
+        "ja": "四百万"
+      },
+      "author": "O. Henry",
+      "authors_catalog": "Henry, O.",
+      "catalog_title": "The Four Million",
+      "original_language": "en",
+      "genre": "story-collection",
+      "description_i18n": {
+        "en": "A young couple have almost no money for Christmas presents. Their story, “The Gift of the Magi,” is one of twenty-five glimpses of New York.",
+        "zh-CN": "一对年轻夫妻几乎没钱给彼此买圣诞礼物。《麦琪的礼物》和另外二十四篇故事，带你走进纽约街头。",
+        "ja": "クリスマスの贈り物を買うお金がほとんどない若い夫婦。「賢者の贈り物」を含む二十五編がニューヨークの街を映す。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/2776/pg2776-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/2776/pg2776.rdf",
+      "text_sha256": "0517f70a2d481c59a9b05acef5a1bfe8f84711829fd6d3427b0dba1b29d11652",
+      "page_sha256": "65c6cc0878539c6003044fd31b616afc252b7533844dc07c9f5349d57019787b",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1910,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 25,
+        "word_count": 51826,
+        "selected_text_sha256": "b97b7bb879b62d8cc27f18375a2725fcb8953175128f9a79b903929fce9c7df2",
+        "section_titles": [
+          "TOBIN’S PALM",
+          "THE GIFT OF THE MAGI",
+          "A COSMOPOLITE IN A CAFÉ",
+          "BETWEEN ROUNDS",
+          "THE SKYLIGHT ROOM",
+          "A SERVICE OF LOVE",
+          "THE COMING-OUT OF MAGGIE",
+          "MAN ABOUT TOWN",
+          "THE COP AND THE ANTHEM",
+          "AN ADJUSTMENT OF NATURE",
+          "MEMOIRS OF A YELLOW DOG",
+          "THE LOVE-PHILTRE OF IKEY SCHOENSTEIN",
+          "MAMMON AND THE ARCHER",
+          "SPRINGTIME À LA CARTE",
+          "THE GREEN DOOR",
+          "FROM THE CABBY’S SEAT",
+          "AN UNFINISHED STORY",
+          "THE CALIPH, CUPID AND THE CLOCK",
+          "SISTERS OF THE GOLDEN CIRCLE",
+          "THE ROMANCE OF A BUSY BROKER",
+          "AFTER TWENTY YEARS",
+          "LOST ON DRESS PARADE",
+          "BY COURIER",
+          "THE FURNISHED ROOM",
+          "THE BRIEF DÉBUT OF TILDY"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Poverty and period stereotypes"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 204,
+      "slug": "pg-204-the-innocence-of-father-brown",
+      "title": "The Innocence of Father Brown",
+      "title_i18n": {
+        "en": "The Innocence of Father Brown",
+        "zh-CN": "布朗神父的天真",
+        "ja": "ブラウン神父の童心"
+      },
+      "author": "G. K. Chesterton",
+      "authors_catalog": "Chesterton, G. K. (Gilbert Keith)",
+      "catalog_title": "The innocence of Father Brown",
+      "original_language": "en",
+      "genre": "mystery",
+      "description_i18n": {
+        "en": "A priest with a shabby umbrella notices what detectives miss. His twelve cases begin with a trail of misplaced sugar and salt.",
+        "zh-CN": "一位撑着破伞的神父，总能留意到侦探忽略的细节。十二桩案子，从糖和盐放错位置说起。",
+        "ja": "くたびれた傘を持つ神父が、刑事の見落とした手がかりを拾う。十二の事件の始まりは、入れ替わった砂糖と塩。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/204/pg204-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/204/pg204.rdf",
+      "text_sha256": "b8ed762f4e8df31ca1e763f1180d10500c2324a8c178ba5ade5b74a0563c84be",
+      "page_sha256": "36e2f5d5c1b385e278f61ab28edec090f406195f4c5f3b33e25e5e1e24e5ae66",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1936,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 12,
+        "word_count": 78855,
+        "selected_text_sha256": "e6c8da48fdd64651e73d3c055cfca56508c2d5d4c2b1e38d01df44ed73a9a753",
+        "section_titles": [
+          "The Blue Cross",
+          "The Secret Garden",
+          "The Queer Feet",
+          "The Flying Stars",
+          "The Invisible Man",
+          "The Honour of Israel Gow",
+          "The Wrong Shape",
+          "The Sins of Prince Saradine",
+          "The Hammer of God",
+          "The Eye of Apollo",
+          "The Sign of the Broken Sword",
+          "The Three Tools of Death"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Murder and religious themes"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 367,
+      "slug": "pg-367-the-country-of-the-pointed-firs",
+      "title": "The Country of the Pointed Firs",
+      "title_i18n": {
+        "en": "The Country of the Pointed Firs",
+        "zh-CN": "尖枞树之乡",
+        "ja": "とがったモミの木の国"
+      },
+      "author": "Sarah Orne Jewett",
+      "authors_catalog": "Jewett, Sarah Orne",
+      "catalog_title": "The Country of the Pointed Firs",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "A writer returns to a fishing village on the Maine coast for the summer and rents a small schoolhouse to work in.",
+        "zh-CN": "作家重返缅因州海边的渔村度夏，租下一间小校舍写作，渐渐听到了村民们的往事。",
+        "ja": "夏を過ごすためメイン州の漁村に戻った作家は、小さな校舎を書斎に借り、村人たちの昔話に耳を傾ける。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/367/pg367-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/367/pg367.rdf",
+      "text_sha256": "4d6a306e40f1c40314d8e45c030208609977d5e72ecff51cfb7572b23145a796",
+      "page_sha256": "181ea2a9315a40f8c64438f4677e1a80a500771b670819b7355c870e90baf3ed",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1909,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 21,
+        "word_count": 41970,
+        "selected_text_sha256": "0107f3d255426877d4a326f82ecff184e4cbf12cbdc32e3630456dabc29c370d",
+        "section_titles": [
+          "I. The Return",
+          "II. Mrs. Todd",
+          "III. The Schoolhouse",
+          "IV. At the Schoolhouse Window",
+          "V. Captain Littlepage",
+          "VI. The Waiting Place",
+          "VII. The Outer Island",
+          "VIII. Green Island",
+          "IX. William",
+          "X. Where Pennyroyal Grew",
+          "XI. The Old Singers",
+          "XII. A Strange Sail",
+          "XIII. Poor Joanna",
+          "XIV. The Hermitage",
+          "XV. On Shell-heap Island",
+          "XVI. The Great Expedition",
+          "XVII. A Country Road",
+          "XVIII. The Bowden Reunion",
+          "XIX. The Feast's End",
+          "XX. Along Shore",
+          "XXI. The Backward View"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Bereavement",
+          "Regional dialect"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 3289,
+      "slug": "pg-3289-the-valley-of-fear",
+      "title": "The Valley of Fear",
+      "title_i18n": {
+        "en": "The Valley of Fear",
+        "zh-CN": "恐怖谷",
+        "ja": "恐怖の谷"
+      },
+      "author": "Arthur Conan Doyle",
+      "authors_catalog": "Doyle, Arthur Conan",
+      "catalog_title": "The Valley of Fear",
+      "original_language": "en",
+      "genre": "mystery",
+      "description_i18n": {
+        "en": "A coded warning reaches Baker Street too late. An English manor and an American mining town share a dangerous secret.",
+        "zh-CN": "一封送到贝克街的密码警告来迟了。英国庄园与美国矿镇之间，藏着一个危险的秘密。",
+        "ja": "ベーカー街に届いた暗号の警告は遅すぎた。英国の屋敷と米国の鉱山町を危険な秘密が結ぶ。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/3289/pg3289-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/3289/pg3289.rdf",
+      "text_sha256": "99a34f08c37eb12be2b01f2639e4f7da9cd83f3d22087945434f4d6d1260a5d2",
+      "page_sha256": "82c90f48cbd1160bfbb33322277b239e223c8a71ed6a417be993d9cffdc3ac18",
+      "extraction": {
+        "heading_level": 2,
+        "heading_pattern": "^(PART |Chapter |Epilogue$)"
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1930,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 15,
+        "word_count": 57517,
+        "selected_text_sha256": "90ee4d9669877f1065bf1b1747911e6c83804c8ba4cebe59b83923687d62bb07",
+        "section_titles": [
+          "PART I The Tragedy of Birlstone — Chapter I The Warning",
+          "Chapter II Sherlock Holmes Discourses",
+          "Chapter III The Tragedy of Birlstone",
+          "Chapter IV Darkness",
+          "Chapter V The People of the Drama",
+          "Chapter VI A Dawning Light",
+          "Chapter VII The Solution",
+          "PART II The Scowrers — Chapter I The Man",
+          "Chapter II The Bodymaster",
+          "Chapter III Lodge 341, Vermissa",
+          "Chapter IV The Valley of Fear",
+          "Chapter V The Darkest Hour",
+          "Chapter VI Danger",
+          "Chapter VII The Trapping of Birdy Edwards",
+          "Epilogue"
+        ],
+        "section_count_note": "Two parts of seven chapters followed by the Epilogue."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Murder and political violence"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 541,
+      "slug": "pg-541-the-age-of-innocence",
+      "title": "The Age of Innocence",
+      "title_i18n": {
+        "en": "The Age of Innocence",
+        "zh-CN": "纯真年代",
+        "ja": "エイジ・オブ・イノセンス"
+      },
+      "author": "Edith Wharton",
+      "authors_catalog": "Wharton, Edith",
+      "catalog_title": "The Age of Innocence",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "Newland Archer knows every rule of New York society. At the opera one evening, a woman in a blue dress makes him question them.",
+        "zh-CN": "纽兰·阿切尔熟知纽约上流社会的一切规矩。一个歌剧之夜，一位穿蓝裙的女子让他开始重新审视这些规矩。",
+        "ja": "ニューヨーク社交界の作法を熟知するアーチャー。オペラの夜、青いドレスの女性が彼の常識を揺さぶる。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/541/pg541-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/541/pg541.rdf",
+      "text_sha256": "5270e52ac54770bc17353612c971ea2071f01f2c725c1ba0cf33c37275437c3a",
+      "page_sha256": "1af4e266f65a8a5bafbb5a07631e4e83f39e88d7fb33fe3c00b558848648b17d",
+      "extraction": {
+        "chapter_ids": [
+          "chap01",
+          "chap02",
+          "chap03",
+          "chap04",
+          "chap05",
+          "chap06",
+          "chap07",
+          "chap08",
+          "chap09",
+          "chap10",
+          "chap11",
+          "chap12",
+          "chap13",
+          "chap14",
+          "chap15",
+          "chap16",
+          "chap17",
+          "chap18",
+          "chap19",
+          "chap20",
+          "chap21",
+          "chap22",
+          "chap23",
+          "chap24",
+          "chap25",
+          "chap26",
+          "chap27",
+          "chap28",
+          "chap29",
+          "chap30",
+          "chap31",
+          "chap32",
+          "chap33",
+          "chap34"
+        ],
+        "end_text": "A Note on the Text",
+        "omit_page_labels": [
+          "8"
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1937,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 34,
+        "word_count": 101246,
+        "selected_text_sha256": "30eb5d3829a2ad8795ed0a20346d7b2c62afb0f6545789fe2f4917bd0b33303d",
+        "section_titles": [
+          "Book I — I.",
+          "II.",
+          "III.",
+          "IV.",
+          "V.",
+          "VI.",
+          "VII.",
+          "VIII.",
+          "IX.",
+          "X.",
+          "XI.",
+          "XII.",
+          "XIII.",
+          "XIV.",
+          "XV.",
+          "XVI.",
+          "XVII.",
+          "XVIII.",
+          "Book II — XIX.",
+          "XX.",
+          "XXI.",
+          "XXII.",
+          "XXIII.",
+          "XXIV.",
+          "XXV.",
+          "XXVI.",
+          "XXVII.",
+          "XXVIII.",
+          "XXIX.",
+          "XXX.",
+          "XXXI.",
+          "XXXII.",
+          "XXXIII.",
+          "XXXIV."
+        ],
+        "section_count_note": "Both books, 34 chapters. An isolated page digit is excluded between two paragraphs. End before the textual editor’s note."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Marriage and social exclusion"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 121,
+      "slug": "pg-121-northanger-abbey",
+      "title": "Northanger Abbey",
+      "title_i18n": {
+        "en": "Northanger Abbey",
+        "zh-CN": "诺桑觉寺",
+        "ja": "ノーサンガー・アビー"
+      },
+      "author": "Jane Austen",
+      "authors_catalog": "Austen, Jane",
+      "catalog_title": "Northanger Abbey",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "Catherine reads Gothic novels by the armful. An invitation to an old abbey gives her imagination plenty of material.",
+        "zh-CN": "凯瑟琳醉心于哥特小说。一封去古老修道院做客的邀请，让她的想象力有了用武之地。",
+        "ja": "ゴシック小説に夢中のキャサリンが古い修道院に招かれ、想像を膨らませていく。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/121/pg121-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/121/pg121.rdf",
+      "text_sha256": "59d6d2f34d129f8cd9e2dbfa1dff34fda798aa6914d684c6060f301b62d7848b",
+      "page_sha256": "976a21a42441b088bd565d7cdae9fabce35f41ecebf4b2eccaf6f40994afb8bd",
+      "extraction": {
+        "end_text": "A NOTE ON THE TEXT",
+        "omit_note_ids": [
+          "fn-1"
+        ],
+        "start_id": "link2HCH0001"
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1817,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 31,
+        "word_count": 76923,
+        "selected_text_sha256": "2c4b6d050279bedc9c3c558a7e3d8907c26e366cd9b1f3324cc813c135310e82",
+        "section_titles": [
+          "CHAPTER 1",
+          "CHAPTER 2",
+          "CHAPTER 3",
+          "CHAPTER 4",
+          "CHAPTER 5",
+          "CHAPTER 6",
+          "CHAPTER 7",
+          "CHAPTER 8",
+          "CHAPTER 9",
+          "CHAPTER 10",
+          "CHAPTER 11",
+          "CHAPTER 12",
+          "CHAPTER 13",
+          "CHAPTER 14",
+          "CHAPTER 15",
+          "CHAPTER 16",
+          "CHAPTER 17",
+          "CHAPTER 18",
+          "CHAPTER 19",
+          "CHAPTER 20",
+          "CHAPTER 21",
+          "CHAPTER 22",
+          "CHAPTER 23",
+          "CHAPTER 24",
+          "CHAPTER 25",
+          "CHAPTER 26",
+          "CHAPTER 27",
+          "CHAPTER 28",
+          "CHAPTER 29",
+          "CHAPTER 30",
+          "CHAPTER 31"
+        ],
+        "section_count_note": "31 narrative chapters. One numbered reference to Richardson and the editorial note are reserved for the source edition."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Courtship and class prejudice"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 141,
+      "slug": "pg-141-mansfield-park",
+      "title": "Mansfield Park",
+      "title_i18n": {
+        "en": "Mansfield Park",
+        "zh-CN": "曼斯菲尔德庄园",
+        "ja": "マンスフィールド・パーク"
+      },
+      "author": "Jane Austen",
+      "authors_catalog": "Austen, Jane",
+      "catalog_title": "Mansfield Park",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "Raised among wealthy cousins, Fanny Price has learned to stay quiet. A proposal forces her to speak for herself.",
+        "zh-CN": "范妮寄居在富有的亲戚家，早已习惯了沉默。一桩求婚让她不得不为自己发声。",
+        "ja": "裕福ないとこたちの間で控えめに育ったファニー。ある求婚をきっかけに、自分の気持ちを伝える時が来る。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/141/pg141-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/141/pg141.rdf",
+      "text_sha256": "239b16120ce2ddf244c0b0fcf07bbf7a665168b2cd337e48b4b875fde835bc3f",
+      "page_sha256": "282c524d880b88fdfa28033a850ed8132f850860228a4be0520dc7c6048213fd",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1817,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 48,
+        "word_count": 159610,
+        "selected_text_sha256": "e8245682c1e7074d891cdd32c1dbb17f7880ad6aa58e1e1c709266b06007add2",
+        "section_titles": [
+          "CHAPTER I",
+          "CHAPTER II",
+          "CHAPTER III",
+          "CHAPTER IV",
+          "CHAPTER V",
+          "CHAPTER VI",
+          "CHAPTER VII",
+          "CHAPTER VIII",
+          "CHAPTER IX",
+          "CHAPTER X",
+          "CHAPTER XI",
+          "CHAPTER XII",
+          "CHAPTER XIII",
+          "CHAPTER XIV",
+          "CHAPTER XV",
+          "CHAPTER XVI",
+          "CHAPTER XVII",
+          "CHAPTER XVIII",
+          "CHAPTER XIX",
+          "CHAPTER XX",
+          "CHAPTER XXI",
+          "CHAPTER XXII",
+          "CHAPTER XXIII",
+          "CHAPTER XXIV",
+          "CHAPTER XXV",
+          "CHAPTER XXVI",
+          "CHAPTER XXVII",
+          "CHAPTER XXVIII",
+          "CHAPTER XXIX",
+          "CHAPTER XXX",
+          "CHAPTER XXXI",
+          "CHAPTER XXXII",
+          "CHAPTER XXXIII",
+          "CHAPTER XXXIV",
+          "CHAPTER XXXV",
+          "CHAPTER XXXVI",
+          "CHAPTER XXXVII",
+          "CHAPTER XXXVIII",
+          "CHAPTER XXXIX",
+          "CHAPTER XL",
+          "CHAPTER XLI",
+          "CHAPTER XLII",
+          "CHAPTER XLIII",
+          "CHAPTER XLIV",
+          "CHAPTER XLV",
+          "CHAPTER XLVI",
+          "CHAPTER XLVII",
+          "CHAPTER XLVIII"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Class and marriage pressures",
+          "References to slavery"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 767,
+      "slug": "pg-767-agnes-grey",
+      "title": "Agnes Grey",
+      "title_i18n": {
+        "en": "Agnes Grey",
+        "zh-CN": "艾格妮丝·格雷",
+        "ja": "アグネス・グレイ"
+      },
+      "author": "Anne Brontë",
+      "authors_catalog": "Brontë, Anne",
+      "catalog_title": "Agnes Grey",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "To help her family, Agnes becomes a governess. Her first pupils have ideas of their own about who is in charge.",
+        "zh-CN": "为了补贴家用，艾格妮丝当上了家庭教师。可她的第一批学生对谁该听谁的另有看法。",
+        "ja": "家計を助けるため家庭教師になったアグネス。ところが教え子たちは、自分たちこそが主人だと思っていた。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/767/pg767-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/767/pg767.rdf",
+      "text_sha256": "6d3d969bbfec871bb792a0b0bf7ccda7b5a83edd768d2e1110857ceda99c1fbc",
+      "page_sha256": "efc22bd01daa1dba566cac8a252e36c4dadff0ac2617a27eb63ece601b47959c",
+      "extraction": {
+        "end_text": "Spottiswode & Co. Ltd., Printers, London. Colchester and Eton."
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1849,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 25,
+        "word_count": 67711,
+        "selected_text_sha256": "947c5c6cccc60a5b73adc4af4931e7837a69092b1a5e2ff8f07ffeeb95426991",
+        "section_titles": [
+          "CHAPTER I. THE PARSONAGE",
+          "CHAPTER II. FIRST LESSONS IN THE ART OF INSTRUCTION",
+          "CHAPTER III. A FEW MORE LESSONS",
+          "CHAPTER IV. THE GRANDMAMMA",
+          "CHAPTER V. THE UNCLE",
+          "CHAPTER VI. THE PARSONAGE AGAIN",
+          "CHAPTER VII. HORTON LODGE",
+          "CHAPTER VIII. THE “COMING OUT”",
+          "CHAPTER IX. THE BALL",
+          "CHAPTER X. THE CHURCH",
+          "CHAPTER XI. THE COTTAGERS",
+          "CHAPTER XII. THE SHOWER",
+          "CHAPTER XIII. THE PRIMROSES",
+          "CHAPTER XIV. THE RECTOR",
+          "CHAPTER XV. THE WALK",
+          "CHAPTER XVI. THE SUBSTITUTION",
+          "CHAPTER XVII. CONFESSIONS",
+          "CHAPTER XVIII. MIRTH AND MOURNING",
+          "CHAPTER XIX. THE LETTER",
+          "CHAPTER XX. THE FAREWELL",
+          "CHAPTER XXI. THE SCHOOL",
+          "CHAPTER XXII. THE VISIT",
+          "CHAPTER XXIII. THE PARK",
+          "CHAPTER XXIV. THE SANDS",
+          "CHAPTER XXV. CONCLUSION"
+        ],
+        "section_count_note": "25 chapters. End before printer credit."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Mistreatment of workers",
+          "Animal cruelty"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 969,
+      "slug": "pg-969-the-tenant-of-wildfell-hall",
+      "title": "The Tenant of Wildfell Hall",
+      "title_i18n": {
+        "en": "The Tenant of Wildfell Hall",
+        "zh-CN": "荒野庄园的房客",
+        "ja": "ワイルドフェル・ホールの住人"
+      },
+      "author": "Anne Brontë",
+      "authors_catalog": "Brontë, Anne",
+      "catalog_title": "The Tenant of Wildfell Hall",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "When a painter and her young son move into a deserted mansion, the neighbours are quick to invent a past for her.",
+        "zh-CN": "女画家带着幼子搬进一座空置已久的庄园。邻居们很快就替她编出了种种身世。",
+        "ja": "長く空き家だった館に画家と幼い息子が移り住むと、近所の人たちは彼女の過去をうわさし始める。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/969/pg969-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/969/pg969.rdf",
+      "text_sha256": "1716f2955dc18f30785c1b366c3208a3a4e0ec4cb705089075f89f46da4b2b8f",
+      "page_sha256": "2f85ead3e308237e5f7ecdff455ad7de9635ed00e12dc26853d05258c9cc0d89",
+      "extraction": {
+        "start_id": "chap01",
+        "end_text": "Printed by SPOTTISWOODE, BALLENTYNE & CO. LTD. Colchester, London & Eton, England."
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1849,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 53,
+        "word_count": 164490,
+        "selected_text_sha256": "dced6ad3074cc949216220ec603d4e8193cacfa9032aaeaf4d0839d68b424586",
+        "section_titles": [
+          "CHAPTER I",
+          "CHAPTER II",
+          "CHAPTER III",
+          "CHAPTER IV",
+          "CHAPTER V",
+          "CHAPTER VI",
+          "CHAPTER VII",
+          "CHAPTER VIII",
+          "CHAPTER IX",
+          "CHAPTER X",
+          "CHAPTER XI",
+          "CHAPTER XII",
+          "CHAPTER XIII",
+          "CHAPTER XIV",
+          "CHAPTER XV",
+          "CHAPTER XVI",
+          "CHAPTER XVII",
+          "CHAPTER XVIII",
+          "CHAPTER XIX",
+          "CHAPTER XX",
+          "CHAPTER XXI",
+          "CHAPTER XXII",
+          "CHAPTER XXIII",
+          "CHAPTER XXIV",
+          "CHAPTER XXV",
+          "CHAPTER XXVI",
+          "CHAPTER XXVII",
+          "CHAPTER XXVIII",
+          "CHAPTER XXIX",
+          "CHAPTER XXX",
+          "CHAPTER XXXI",
+          "CHAPTER XXXII",
+          "CHAPTER XXXIII",
+          "CHAPTER XXXIV",
+          "CHAPTER XXXV",
+          "CHAPTER XXXVI",
+          "CHAPTER XXXVII",
+          "CHAPTER XXXVIII",
+          "CHAPTER XXXIX",
+          "CHAPTER XL",
+          "CHAPTER XLI",
+          "CHAPTER XLII",
+          "CHAPTER XLIII",
+          "CHAPTER XLIV",
+          "CHAPTER XLV",
+          "CHAPTER XLVI",
+          "CHAPTER XLVII",
+          "CHAPTER XLVIII",
+          "CHAPTER XLIX",
+          "CHAPTER L",
+          "CHAPTER LI",
+          "CHAPTER LII",
+          "CHAPTER LIII"
+        ],
+        "section_count_note": "53 chapters. The introductory essay, preface, printer credit and the two notes referring to prefatory matter stay in the source."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Domestic abuse",
+          "Alcohol misuse"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 550,
+      "slug": "pg-550-silas-marner",
+      "title": "Silas Marner",
+      "title_i18n": {
+        "en": "Silas Marner",
+        "zh-CN": "织工马南",
+        "ja": "サイラス・マーナー"
+      },
+      "author": "George Eliot",
+      "authors_catalog": "Eliot, George",
+      "catalog_title": "Silas Marner",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "A recluse loses his hoard of gold. One winter night he finds a golden-haired child asleep beside his hearth.",
+        "zh-CN": "独居的织工丢了积攒的金币。一个冬夜，他发现炉边睡着一个金发小女孩。",
+        "ja": "ひとり暮らしの織工がためた金貨を失う。冬のある晩、暖炉のそばで金髪の女の子が眠っているのを見つける。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/550/pg550-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/550/pg550.rdf",
+      "text_sha256": "8b024cf8e2ab36cf70f4b4a34b79c8912ef3f9508449d2b93fc718f9fd424a97",
+      "page_sha256": "6fd591ece00774f7c3b660fc5ae44549586d9f1fece71771dbf1f83b2645911f",
+      "extraction": {
+        "extra_heading_texts": [
+          "PART I.",
+          "PART II.",
+          "CONCLUSION"
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1880,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 22,
+        "word_count": 70897,
+        "selected_text_sha256": "9c5c3ac16a516ba474da587cf24d429d0aff444c72d9b8ba4650abb7228aaf4a",
+        "section_titles": [
+          "PART I. — CHAPTER I.",
+          "CHAPTER II.",
+          "CHAPTER III.",
+          "CHAPTER IV.",
+          "CHAPTER V.",
+          "CHAPTER VI.",
+          "CHAPTER VII.",
+          "CHAPTER VIII.",
+          "CHAPTER IX.",
+          "CHAPTER X.",
+          "CHAPTER XI.",
+          "CHAPTER XII.",
+          "CHAPTER XIII.",
+          "CHAPTER XIV.",
+          "CHAPTER XV.",
+          "PART II. — CHAPTER XVI.",
+          "CHAPTER XVII.",
+          "CHAPTER XVIII.",
+          "CHAPTER XIX.",
+          "CHAPTER XX.",
+          "CHAPTER XXI.",
+          "CONCLUSION"
+        ],
+        "section_count_note": "Two parts, 21 numbered chapters and the Conclusion."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Bereavement",
+          "Child neglect"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 4276,
+      "slug": "pg-4276-north-and-south",
+      "title": "North and South",
+      "title_i18n": {
+        "en": "North and South",
+        "zh-CN": "南方与北方",
+        "ja": "北と南"
+      },
+      "author": "Elizabeth Gaskell",
+      "authors_catalog": "Gaskell, Elizabeth Cleghorn",
+      "catalog_title": "North and South",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "A move from a southern village to an industrial town brings Margaret into conflict with a mill owner during a strike.",
+        "zh-CN": "玛格丽特从南方村庄搬到北方工业城镇。工人罢工时，她和一位纺织厂主有了正面冲突。",
+        "ja": "南部の村から北部の工業都市に移り住んだマーガレットは、ストライキのさなかに工場主と対立する。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/4276/pg4276-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/4276/pg4276.rdf",
+      "text_sha256": "9c66428f76f6813b27978f5be98857d636b39d4ba18cb1180ef1bf1b44090e58",
+      "page_sha256": "419eaa3551435c2994f8e0bf84009bc20e0dcd472dac759d2be3bbb7722454b8",
+      "extraction": {
+        "end_text": "THE END. THE WALTER SCOTT PRESS, NEWCASTLE-ON TYNE."
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1865,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 52,
+        "word_count": 180779,
+        "selected_text_sha256": "8c51c65588b7c3ed0733dc0967b1845261065709cfb7040df3dd65a236613685",
+        "section_titles": [
+          "CHAPTER I. “HASTE TO THE WEDDING.”",
+          "CHAPTER II. ROSES AND THORNS.",
+          "CHAPTER III. “THE MORE HASTE THE WORSE SPEED.”",
+          "CHAPTER IV. DOUBTS AND DIFFICULTIES.",
+          "CHAPTER V. DECISION.",
+          "CHAPTER VI. FAREWELL.",
+          "CHAPTER VII. NEW SCENES AND FACES.",
+          "CHAPTER VIII. HOME SICKNESS.",
+          "CHAPTER IX. DRESSING FOR TEA.",
+          "CHAPTER X. WROUGHT IRON AND GOLD.",
+          "CHAPTER XI. FIRST IMPRESSIONS.",
+          "CHAPTER XII. MORNING CALLS.",
+          "CHAPTER XIII. SOFT BREEZE IN A SULTRY PLACE.",
+          "CHAPTER XIV. THE MEETING.",
+          "CHAPTER XV MASTERS AND MEN.",
+          "CHAPTER XVI. THE SHADOW OF DEATH.",
+          "CHAPTER XVII. WHAT IS A STRIKE?",
+          "CHAPTER XVIII. LIKES AND DISLIKES.",
+          "CHAPTER XIX. ANGEL VISITS.",
+          "CHAPTER XX. MEN AND GENTLEMEN.",
+          "CHAPTER XXI. THE DARK NIGHT.",
+          "CHAPTER XXII. A BLOW AND ITS CONSEQUENCES.",
+          "CHAPTER XXIII. MISTAKES.",
+          "CHAPTER XXIV. MISTAKES CLEARED UP.",
+          "CHAPTER XXV. FREDERICK.",
+          "CHAPTER XXVI. MOTHER AND SON",
+          "CHAPTER XXVII. FRUIT-PIECE.",
+          "CHAPTER XXVIII. COMFORT IN SORROW.",
+          "CHAPTER XXIX. A RAY OF SUNSHINE.",
+          "CHAPTER XXX. HOME AT LAST.",
+          "CHAPTER XXXI. “SHOULD AULD ACQUAINTANCE BE FORGOT.”",
+          "CHAPTER XXXII. MISCHANCES.",
+          "CHAPTER XXXIII. PEACE.",
+          "CHAPTER XXXIV. FALSE AND TRUE.",
+          "CHAPTER XXXV. EXPIATION.",
+          "CHAPTER XXXVI. UNION NOT ALWAYS STRENGTH.",
+          "CHAPTER XXXVII. LOOKING SOUTH.",
+          "CHAPTER XXXVIII. PROMISES FULFILLED.",
+          "CHAPTER XXXIX. MAKING FRIENDS.",
+          "CHAPTER XL. OUT OF TUNE.",
+          "CHAPTER XLI. THE JOURNEY’S END.",
+          "CHAPTER XLII. ALONE! ALONE!",
+          "CHAPTER XLIII. MARGARET’S FLITTIN’.",
+          "CHAPTER XLIV. EASE NOT PEACE.",
+          "CHAPTER XLV. NOT ALL A DREAM.",
+          "CHAPTER XLVI. ONCE AND NOW.",
+          "CHAPTER XLVII. SOMETHING WANTING.",
+          "CHAPTER XLVIII. “NE’ER TO BE FOUND AGAIN.”",
+          "CHAPTER XLIX. BREATHING TRANQUILLITY.",
+          "CHAPTER L CHANGES AT MILTON.",
+          "CHAPTER LI. MEETING AGAIN.",
+          "CHAPTER LII. “PACK CLOUDS AWAY.”"
+        ],
+        "section_count_note": "52 chapters with their epigraphs. End before the combined closing imprint."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Labour unrest",
+          "Illness and bereavement"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 394,
+      "slug": "pg-394-cranford",
+      "title": "Cranford",
+      "title_i18n": {
+        "en": "Cranford",
+        "zh-CN": "克兰福德",
+        "ja": "クランフォード"
+      },
+      "author": "Elizabeth Gaskell",
+      "authors_catalog": "Gaskell, Elizabeth Cleghorn",
+      "catalog_title": "Cranford",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "In Cranford the ladies have rules for visiting, serving tea and making very little money look like enough.",
+        "zh-CN": "在克兰福德，女士们对拜访和待茶都有一套规矩，连怎样用拮据的预算过得体面也大有讲究。",
+        "ja": "クランフォードの婦人たちには訪問やお茶の作法がある。乏しい家計で体面を保つにも心得がいる。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/394/pg394-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/394/pg394.rdf",
+      "text_sha256": "783db8d11c5241bf4f165f623a4ff18a456dd8dd149916519fc2bcff61cd07fd",
+      "page_sha256": "f36b3a3d036c1be6e6401a377d6ff77ef3fbc10fb1e54f2f7171844e847880bd",
+      "extraction": {
+        "end_text": "PRINTED BY TURNBULL AND SPEARS, EDINBURGH"
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1865,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 16,
+        "word_count": 70487,
+        "selected_text_sha256": "8c1501568f72710274726db9b677e6af3e734ff64c2f51c8ef1bcf72216bbf7e",
+        "section_titles": [
+          "CHAPTER I. OUR SOCIETY",
+          "CHAPTER II. THE CAPTAIN",
+          "CHAPTER III. A LOVE AFFAIR OF LONG AGO",
+          "CHAPTER IV. A VISIT TO AN OLD BACHELOR",
+          "CHAPTER V. OLD LETTERS",
+          "CHAPTER VI. POOR PETER",
+          "CHAPTER VII. VISITING",
+          "CHAPTER VIII. “YOUR LADYSHIP”",
+          "CHAPTER IX. SIGNOR BRUNONI",
+          "CHAPTER X. THE PANIC",
+          "CHAPTER XI. SAMUEL BROWN",
+          "CHAPTER XII. ENGAGED TO BE MARRIED",
+          "CHAPTER XIII. STOPPED PAYMENT",
+          "CHAPTER XIV. FRIENDS IN NEED",
+          "CHAPTER XV. A HAPPY RETURN",
+          "CHAPTER XVI. PEACE TO CRANFORD"
+        ],
+        "section_count_note": "16 chapters. End before printer credit."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Bereavement and financial hardship"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 1033,
+      "slug": "pg-1033-rose-o-the-river",
+      "title": "Rose o’ the River",
+      "title_i18n": {
+        "en": "Rose o’ the River",
+        "zh-CN": "河畔的罗丝",
+        "ja": "川辺のローズ"
+      },
+      "author": "Kate Douglas Wiggin",
+      "authors_catalog": "Wiggin, Kate Douglas Smith",
+      "catalog_title": "Rose o' the River",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "A young woman on a Maine riverbank wonders what lies beyond her village and the future everyone has planned for her.",
+        "zh-CN": "缅因州河畔的罗丝想知道，走出村庄，走出旁人安排的未来，还会遇见什么。",
+        "ja": "メイン州の川辺で暮らすローズは、村と周囲が決めた将来の向こうに何があるのかと思いを巡らせる。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/1033/pg1033-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1033/pg1033.rdf",
+      "text_sha256": "1f13694cf10449eabb8d61e788228140cf95977e295723c6e529370f3b129b01",
+      "page_sha256": "8959a68c2300a2e09dd43057befc494647a1f599d6a0c554ba505f042ea8c274",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1923,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 15,
+        "word_count": 27369,
+        "selected_text_sha256": "b54adb0b0a09758b0e84e585280804b71392a7e2cff1566baecf4ce14679a66a",
+        "section_titles": [
+          "THE PINE AND THE ROSE",
+          "OLD KENNEBEC",
+          "THE EDGEWOOD “DRIVE”",
+          "“BLASPHEMIOUS SWEARIN’”",
+          "THE GAME OF JACKSTRAWS",
+          "HEARTS AND OTHER HEARTS",
+          "THE LITTLE HOUSE",
+          "THE GARDEN OF EDEN",
+          "THE SERPENT",
+          "THE TURQUOISE RING",
+          "ROSE SEES THE WORLD",
+          "GOLD AND PINCHBECK",
+          "A COUNTRY CHEVALIER",
+          "HOUSEBREAKING",
+          "THE DREAM ROOM"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Courtship and regional dialect"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 4517,
+      "slug": "pg-4517-ethan-frome",
+      "title": "Ethan Frome",
+      "title_i18n": {
+        "en": "Ethan Frome",
+        "zh-CN": "伊坦·弗洛美",
+        "ja": "イーサン・フロム"
+      },
+      "author": "Edith Wharton",
+      "authors_catalog": "Wharton, Edith",
+      "catalog_title": "Ethan Frome",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "Stranded by a snowstorm, a visitor to Starkfield pieces together the history of a silent man with a limp.",
+        "zh-CN": "暴雪使访客滞留在斯塔克菲尔德。他从人们的只言片语中，拼出一个沉默跛足男人的过去。",
+        "ja": "雪に閉ざされた町で、旅人が口数の少ない足の不自由な男の過去を少しずつ知っていく。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/4517/pg4517-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/4517/pg4517.rdf",
+      "text_sha256": "033babaa411289d0f7e16ee3163edd46c0c3cd82ffd643810ffaa2683ee3e1e1",
+      "page_sha256": "fd733c02043ba2be23e7e6274d8825abe0fbc3dff970ce427d0cddf1e5fd5086",
+      "extraction": {
+        "chapter_ids": [
+          "link2H_4_0001",
+          "link2H_4_0002",
+          "link2H_4_0003",
+          "link2H_4_0004",
+          "link2H_4_0005",
+          "link2H_4_0006",
+          "link2H_4_0007",
+          "link2H_4_0008",
+          "link2H_4_0009",
+          "link2H_4_0010"
+        ],
+        "chapter_titles": {
+          "link2H_4_0001": "Prologue"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1937,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 10,
+        "word_count": 34708,
+        "selected_text_sha256": "0a8847612d4818ee6732a8d72a484c25044dd4c417548da9a9b3e2a2e7ad87a8",
+        "section_titles": [
+          "Prologue",
+          "I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX"
+        ],
+        "section_count_note": "The opening frame precedes nine numbered chapters. The conclusion of the frame stays at the end of the ninth chapter."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Depression and attempted suicide"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 1695,
+      "slug": "pg-1695-the-man-who-was-thursday",
+      "title": "The Man Who Was Thursday",
+      "title_i18n": {
+        "en": "The Man Who Was Thursday",
+        "zh-CN": "星期四的男人",
+        "ja": "木曜の男"
+      },
+      "author": "G. K. Chesterton",
+      "authors_catalog": "Chesterton, G. K. (Gilbert Keith)",
+      "catalog_title": "The Man Who Was Thursday: A Nightmare",
+      "original_language": "en",
+      "genre": "mystery",
+      "description_i18n": {
+        "en": "A poet turned detective infiltrates a secret council whose members take their names from the days of the week.",
+        "zh-CN": "一位转行当侦探的诗人潜入秘密委员会，里面的每个人都用星期几作代号。",
+        "ja": "詩人から探偵に転じた男が潜入した秘密会議では、全員が曜日の名を使っていた。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/1695/pg1695-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/1695/pg1695.rdf",
+      "text_sha256": "2fa8199c3c2af0654fc387f8e709c529a79dc526af8caf48082dd114221d2c0f",
+      "page_sha256": "2d3739610e0b54c75252c883d0f02aed7249cfe4687cce9948b435832086cc98",
+      "extraction": {
+        "extra_heading_texts": [
+          "THE MAN WHO WAS THURSDAY A NIGHTMARE"
+        ],
+        "chapter_titles": {
+          "chap00": "To Edmund Clerihew Bentley"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1936,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 16,
+        "word_count": 57905,
+        "selected_text_sha256": "df37a596061853756e4733dc5d2020f5199a8798bfce5ef3ac1046879660f5f4",
+        "section_titles": [
+          "To Edmund Clerihew Bentley",
+          "CHAPTER I. THE TWO POETS OF SAFFRON PARK",
+          "CHAPTER II. THE SECRET OF GABRIEL SYME",
+          "CHAPTER III. THE MAN WHO WAS THURSDAY",
+          "CHAPTER IV. THE TALE OF A DETECTIVE",
+          "CHAPTER V. THE FEAST OF FEAR",
+          "CHAPTER VI. THE EXPOSURE",
+          "CHAPTER VII. THE UNACCOUNTABLE CONDUCT OF PROFESSOR DE WORMS",
+          "CHAPTER VIII. THE PROFESSOR EXPLAINS",
+          "CHAPTER IX. THE MAN IN SPECTACLES",
+          "CHAPTER X. THE DUEL",
+          "CHAPTER XI. THE CRIMINALS CHASE THE POLICE",
+          "CHAPTER XII. THE EARTH IN ANARCHY",
+          "CHAPTER XIII. THE PURSUIT OF THE PRESIDENT",
+          "CHAPTER XIV. THE SIX PHILOSOPHERS",
+          "CHAPTER XV. THE ACCUSER"
+        ],
+        "section_count_note": "The verse dedication precedes 15 chapters. The publisher’s introductory blurb is excluded."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Anarchism and violence"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 160,
+      "slug": "pg-160-the-awakening-and-selected-short-stories",
+      "title": "The Awakening and Selected Short Stories",
+      "title_i18n": {
+        "en": "The Awakening and Selected Short Stories",
+        "zh-CN": "觉醒及短篇小说选",
+        "ja": "目覚めと短編集"
+      },
+      "author": "Kate Chopin",
+      "authors_catalog": "Chopin, Kate",
+      "catalog_title": "The Awakening, and Selected Short Stories",
+      "original_language": "en",
+      "genre": "society",
+      "description_i18n": {
+        "en": "During a summer on the Louisiana coast, Edna learns to swim and starts asking what she wants. Eight short pieces follow the novel.",
+        "zh-CN": "在路易斯安那海滨度夏时，埃德娜学会了游泳，也开始追问自己究竟想要什么。长篇之后另收八篇短作。",
+        "ja": "ルイジアナの海辺で泳ぎを覚えたエドナは、自分が何を望んでいるのかを考え始める。長編の後に八つの短い作品を収録。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/160/pg160-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/160/pg160.rdf",
+      "text_sha256": "8d1f14b4c368f4e1b211fd566320019cf84c1b0274d83b1534b76ddfef405ad2",
+      "page_sha256": "adfd63284061922e5d4848f199825a39495ebdec41b7ea1531f271a7f4e94851",
+      "extraction": {
+        "chapter_ids": [
+          "link2H_4_0001",
+          "link2H_4_0003",
+          "link2H_4_0004",
+          "link2H_4_0005",
+          "link2H_4_0006",
+          "link2H_4_0007",
+          "link2H_4_0008",
+          "link2H_4_0009",
+          "link2H_4_0010",
+          "link2H_4_0011",
+          "link2H_4_0012",
+          "link2H_4_0013",
+          "link2H_4_0014",
+          "link2H_4_0015",
+          "link2H_4_0016",
+          "link2H_4_0017",
+          "link2H_4_0018",
+          "link2H_4_0019",
+          "link2H_4_0020",
+          "link2H_4_0021",
+          "link2H_4_0022",
+          "link2H_4_0023",
+          "link2H_4_0024",
+          "link2H_4_0025",
+          "link2H_4_0026",
+          "link2H_4_0027",
+          "link2H_4_0028",
+          "link2H_4_0029",
+          "link2H_4_0030",
+          "link2H_4_0031",
+          "link2H_4_0032",
+          "link2H_4_0033",
+          "link2H_4_0034",
+          "link2H_4_0035",
+          "link2H_4_0036",
+          "link2H_4_0037",
+          "link2H_4_0038",
+          "link2H_4_0039",
+          "link2H_4_0040",
+          "link2H_4_0041",
+          "link2H_4_0042",
+          "link2H_4_0047",
+          "link2H_4_0048",
+          "link2H_4_0049",
+          "link2H_4_0050",
+          "link2H_4_0051",
+          "link2H_4_0054"
+        ],
+        "chapter_titles": {
+          "link2H_4_0041": "BEYOND THE BAYOU",
+          "link2H_4_0042": "MA’AME PÉLAGIE",
+          "link2H_4_0047": "DÉSIRÉE’S BABY",
+          "link2H_4_0048": "A RESPECTABLE WOMAN",
+          "link2H_4_0049": "THE KISS",
+          "link2H_4_0050": "A PAIR OF SILK STOCKINGS",
+          "link2H_4_0051": "THE LOCKET",
+          "link2H_4_0054": "A REFLECTION"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1904,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 47,
+        "word_count": 63950,
+        "selected_text_sha256": "dd65b9c0705a045d3ad9fac854fd0d5613a8aec14449227145484d66ab553d18",
+        "section_titles": [
+          "THE AWAKENING — I",
+          "II",
+          "III",
+          "IV",
+          "V",
+          "VI",
+          "VII",
+          "VIII",
+          "IX",
+          "X",
+          "XI",
+          "XII",
+          "XIII",
+          "XIV",
+          "XV",
+          "XVI",
+          "XVII",
+          "XVIII",
+          "XIX",
+          "XX",
+          "XXI",
+          "XXII",
+          "XXIII",
+          "XXIV",
+          "XXV",
+          "XXVI",
+          "XXVII",
+          "XXVIII",
+          "XXIX",
+          "XXX",
+          "XXXI",
+          "XXXII",
+          "XXXIII",
+          "XXXIV",
+          "XXXV",
+          "XXXVI",
+          "XXXVII",
+          "XXXVIII",
+          "XXXIX",
+          "BEYOND THE BAYOU",
+          "MA’AME PÉLAGIE",
+          "DÉSIRÉE’S BABY",
+          "A RESPECTABLE WOMAN",
+          "THE KISS",
+          "A PAIR OF SILK STOCKINGS",
+          "THE LOCKET",
+          "A REFLECTION"
+        ],
+        "section_count_note": "39 chapters of The Awakening followed by eight shorter works, with their internal divisions intact."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Infidelity and suicide",
+          "Racism and slavery"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 339,
+      "slug": "pg-339-old-indian-days",
+      "title": "Old Indian Days",
+      "title_i18n": {
+        "en": "Old Indian Days",
+        "zh-CN": "达科他往事",
+        "ja": "ダコタの昔語り"
+      },
+      "author": "Charles A. Eastman",
+      "authors_catalog": "Eastman, Charles A.",
+      "catalog_title": "Old Indian Days",
+      "original_language": "en",
+      "genre": "story-collection",
+      "description_i18n": {
+        "en": "In fifteen stories, Dakota writer Ohiyesa recounts acts of courage, courtship and peacemaking on the northern plains.",
+        "zh-CN": "达科他作家奥希耶萨用十五个故事，讲述北方平原上人们求爱、展现勇气与促成和解的往事。",
+        "ja": "ダコタの作家オヒイェサが、北の大平原での恋や勇気、争いを収めた人々の姿を十五の物語に描く。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/339/pg339-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/339/pg339.rdf",
+      "text_sha256": "864436328fdc24248862b15334253e887477eafff8dfce6de18549247dbaca3b",
+      "page_sha256": "61ba57412115839493be17491b8e0fc0c303319b8a92c1c14c9607dfb3899033",
+      "extraction": {
+        "chapter_ids": [
+          "link2H_PART",
+          "link2H_4_0005",
+          "link2H_4_0006",
+          "link2H_4_0009",
+          "link2H_4_0010",
+          "link2H_4_0011",
+          "link2H_4_0012",
+          "link2H_PART2",
+          "link2H_4_0015",
+          "link2H_4_0016",
+          "link2H_4_0017",
+          "link2H_4_0018",
+          "link2H_4_0019",
+          "link2H_4_0020",
+          "link2H_4_0021"
+        ],
+        "chapter_titles": {
+          "link2H_PART": "Part One · The Love of Antelope",
+          "link2H_4_0006": "III. The Singing Spirit",
+          "link2H_PART2": "Part Two · Winona, the Woman-Child"
+        },
+        "end_text": "GLOSSARY"
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1939,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 15,
+        "word_count": 48121,
+        "selected_text_sha256": "f3e839a54ff967ab5269e4c7d8d7ec44aeaf219506eaa519b006ea3b47eaa130",
+        "section_titles": [
+          "Part One · The Love of Antelope",
+          "II. THE MADNESS OF BALD EAGLE",
+          "III. The Singing Spirit",
+          "IV. THE FAMINE",
+          "V. THE CHIEF SOLDIER",
+          "VI. THE WHITE MAN’S ERRAND",
+          "VII. THE GRAVE OF THE DOG",
+          "Part Two · Winona, the Woman-Child",
+          "II. WINONA, THE CHILD-WOMAN",
+          "III. SNANA’S FAWN",
+          "IV. SHE-WHO-HAS-A-SOUL",
+          "V. THE PEACE-MAKER",
+          "VI. BLUE SKY",
+          "VII. THE FAITHFULNESS OF LONG EARS",
+          "VIII. THE WAR MAIDEN"
+        ],
+        "section_count_note": "Two parts containing seven and eight stories. Numbered story subdivisions stay together. End before the glossary."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "War and displacement",
+          "Historical language for Indigenous peoples"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 676,
+      "slug": "pg-676-the-battle-of-life",
+      "title": "The Battle of Life",
+      "title_i18n": {
+        "en": "The Battle of Life",
+        "zh-CN": "人生的战斗",
+        "ja": "人生の戦い"
+      },
+      "author": "Charles Dickens",
+      "authors_catalog": "Dickens, Charles",
+      "catalog_title": "The Battle of Life",
+      "original_language": "en",
+      "genre": "romance",
+      "description_i18n": {
+        "en": "Two sisters live in an orchard on an old battlefield. One evening, a homecoming celebration takes an unexpected turn.",
+        "zh-CN": "姐妹俩住在古战场上的一座果园里。一个傍晚，为迎接故人归来而办的庆祝会突生变故。",
+        "ja": "かつての戦場にある果樹園で暮らす姉妹。ある晩、帰郷を祝う集まりが思わぬ展開を迎える。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/676/pg676-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/676/pg676.rdf",
+      "text_sha256": "c6ea64109f39a909a79001b524c8b0820cc0496a1d6a408787dce6f0bae457c3",
+      "page_sha256": "5a61a715d4f9f7ecdb5b9843c0c9565b97e4355be1b0dd904250caab14f8fd5a",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1870,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 3,
+        "word_count": 29447,
+        "selected_text_sha256": "02dc2281d79bc4ac8a395a5641ee94045d36f4af86612cad204518656d273961",
+        "section_titles": [
+          "Part the First",
+          "Part the Second",
+          "Part the Third"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "War and family separation"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 308,
+      "slug": "pg-308-three-men-in-a-boat",
+      "title": "Three Men in a Boat",
+      "title_i18n": {
+        "en": "Three Men in a Boat",
+        "zh-CN": "三人同舟",
+        "ja": "ボートの三人男"
+      },
+      "author": "Jerome K. Jerome",
+      "authors_catalog": "Jerome, Jerome K. (Jerome Klapka)",
+      "catalog_title": "Three men in a boat (to say nothing of the dog)",
+      "original_language": "en",
+      "genre": "adventure",
+      "description_i18n": {
+        "en": "Three friends and a dog set off up the Thames for a rest. Even packing the hamper proves an expedition.",
+        "zh-CN": "三个朋友带着一条狗，打算划船去泰晤士河上游休假。光是收拾野餐篮就够他们忙活了。",
+        "ja": "友人三人と犬一匹が骨休めにテムズ川をさかのぼる。ところが出発前の荷造りから大騒ぎ。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/308/pg308-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/308/pg308.rdf",
+      "text_sha256": "dd46eb21d4d91756ceabe506e01674859a9b3cb4b23e233cc9f6215a735cf29d",
+      "page_sha256": "cc9cfa8a78642cec8feda30d578e536373240cdd9216abcea177f054c4e0dda5",
+      "extraction": {
+        "end_text": "Footnotes.",
+        "omit_note_ids": [
+          "footnote287",
+          "footnote311"
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1927,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 19,
+        "word_count": 66258,
+        "selected_text_sha256": "e05835d589f47d45a0194168dc74d61d73e5b39302ea1eddf6378e5385ee871d",
+        "section_titles": [
+          "CHAPTER I.",
+          "CHAPTER II.",
+          "CHAPTER III.",
+          "CHAPTER IV.",
+          "CHAPTER V.",
+          "CHAPTER VI.",
+          "CHAPTER VII.",
+          "CHAPTER VIII.",
+          "CHAPTER IX.",
+          "CHAPTER X.",
+          "CHAPTER XI.",
+          "CHAPTER XII.",
+          "CHAPTER XIII.",
+          "CHAPTER XIV.",
+          "CHAPTER XV.",
+          "CHAPTER XVI.",
+          "CHAPTER XVII.",
+          "CHAPTER XVIII.",
+          "CHAPTER XIX."
+        ],
+        "section_count_note": "19 chapters. Two numbered asides and their references remain in the source edition."
+      },
+      "practice": {
+        "reading_level": "accessible",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Period humour",
+          "References to drowning"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 62,
+      "slug": "pg-62-a-princess-of-mars",
+      "title": "A Princess of Mars",
+      "title_i18n": {
+        "en": "A Princess of Mars",
+        "zh-CN": "火星公主",
+        "ja": "火星のプリンセス"
+      },
+      "author": "Edgar Rice Burroughs",
+      "authors_catalog": "Burroughs, Edgar Rice",
+      "catalog_title": "A princess of Mars",
+      "original_language": "en",
+      "genre": "science-fiction",
+      "description_i18n": {
+        "en": "John Carter takes shelter in an Arizona cave and wakes beneath the two moons of Mars, where a single leap carries him astonishingly far.",
+        "zh-CN": "约翰·卡特躲进亚利桑那州的山洞，醒来却看见火星的两颗月亮。在这里，他轻轻一跳就能跃出很远。",
+        "ja": "アリゾナの洞窟に逃げ込んだジョン・カーターが目覚めると、頭上には火星の二つの月。ひと跳びで驚くほど遠くまで進める。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/62/pg62-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/62/pg62.rdf",
+      "text_sha256": "4c638693312d5c859c5c73c855ee25cafecd26294bcbd2db6c633b60986156d3",
+      "page_sha256": "5ca8a6f15de7f317f1d277dd0eebf7648329181705663209d0890d27ca662737",
+      "extraction": {
+        "extra_heading_texts": [
+          "FOREWORD"
+        ],
+        "omit_note_ids": [
+          "fn1"
+        ]
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1950,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 29,
+        "word_count": 67081,
+        "selected_text_sha256": "d854a88cb8cd2f50d17027b14998f9f4379ba425fe4b92fa33345333209bb9f8",
+        "section_titles": [
+          "FOREWORD",
+          "CHAPTER I ON THE ARIZONA HILLS",
+          "CHAPTER II THE ESCAPE OF THE DEAD",
+          "CHAPTER III MY ADVENT ON MARS",
+          "CHAPTER IV A PRISONER",
+          "CHAPTER V I ELUDE MY WATCH DOG",
+          "CHAPTER VI A FIGHT THAT WON FRIENDS",
+          "CHAPTER VII CHILD-RAISING ON MARS",
+          "CHAPTER VIII A FAIR CAPTIVE FROM THE SKY",
+          "CHAPTER IX I LEARN THE LANGUAGE",
+          "CHAPTER X CHAMPION AND CHIEF",
+          "CHAPTER XI WITH DEJAH THORIS",
+          "CHAPTER XII A PRISONER WITH POWER",
+          "CHAPTER XIII LOVE-MAKING ON MARS",
+          "CHAPTER XIV A DUEL TO THE DEATH",
+          "CHAPTER XV SOLA TELLS ME HER STORY",
+          "CHAPTER XVI WE PLAN ESCAPE",
+          "CHAPTER XVII A COSTLY RECAPTURE",
+          "CHAPTER XVIII CHAINED IN WARHOON",
+          "CHAPTER XIX BATTLING IN THE ARENA",
+          "CHAPTER XX IN THE ATMOSPHERE FACTORY",
+          "CHAPTER XXI AN AIR SCOUT FOR ZODANGA",
+          "CHAPTER XXII I FIND DEJAH",
+          "CHAPTER XXIII LOST IN THE SKY",
+          "CHAPTER XXIV TARS TARKAS FINDS A FRIEND",
+          "CHAPTER XXV THE LOOTING OF ZODANGA",
+          "CHAPTER XXVI THROUGH CARNAGE TO JOY",
+          "CHAPTER XXVII FROM JOY TO DEATH",
+          "CHAPTER XXVIII AT THE ARIZONA CAVE"
+        ],
+        "section_count_note": "The framing foreword precedes 28 chapters. One explanatory note on the term radium remains in the source edition."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "War and racial stereotypes"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 220,
+      "slug": "pg-220-the-secret-sharer",
+      "title": "The Secret Sharer",
+      "title_i18n": {
+        "en": "The Secret Sharer",
+        "zh-CN": "秘密分享者",
+        "ja": "秘密の共有者"
+      },
+      "author": "Joseph Conrad",
+      "authors_catalog": "Conrad, Joseph",
+      "catalog_title": "The Secret Sharer",
+      "original_language": "en",
+      "genre": "adventure",
+      "description_i18n": {
+        "en": "On his first command, a captain finds a stranger hanging from the ship’s ladder in the middle of the night.",
+        "zh-CN": "年轻船长第一次独立掌船。半夜，他发现舷梯上攀着一个陌生人。",
+        "ja": "初めて船を任された若い船長が、真夜中に船のはしごにしがみつく見知らぬ男を発見する。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/220/pg220-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/220/pg220.rdf",
+      "text_sha256": "0e66d9ac02a88a336731c2bc44185bc0b11ea34853c9d51881226ec86e198dad",
+      "page_sha256": "1fb6d9c9af30f70f66e4b8c6d5d64db818e4b753188e3f9a392672020760de69",
+      "extraction": {},
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1924,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 2,
+        "word_count": 16535,
+        "selected_text_sha256": "bf3322e65b3f413d41ad2b6f5243da9cc6506e0fb5802c52b64639f4c36bf9e0",
+        "section_titles": [
+          "I",
+          "II"
+        ],
+        "section_count_note": "Reading sections follow the source chapters or complete stories."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Violence at sea"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 512,
+      "slug": "pg-512-mosses-from-an-old-manse",
+      "title": "Mosses from an Old Manse",
+      "title_i18n": {
+        "en": "Mosses from an Old Manse",
+        "zh-CN": "古宅青苔",
+        "ja": "古い牧師館の苔"
+      },
+      "author": "Nathaniel Hawthorne",
+      "authors_catalog": "Hawthorne, Nathaniel",
+      "catalog_title": "Mosses from an old manse",
+      "original_language": "en",
+      "genre": "story-collection",
+      "description_i18n": {
+        "en": "A scientist fixates on a tiny birthmark and a traveller walks into the woods at dusk. Hawthorne gathers haunting tales and sketches from New England.",
+        "zh-CN": "科学家执意要消除一块小小的胎记，旅人在黄昏走进树林。霍桑写下新英格兰的诡谲故事与生活随笔。",
+        "ja": "小さなあざに執着する科学者、夕暮れの森へ入る旅人。ホーソーンがニューイングランドを舞台に綴る怪奇譚と随筆。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/512/pg512-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/512/pg512.rdf",
+      "text_sha256": "e068a2de982ca7236d119272924caa0a80090632d314ba78edc1483072d196e5",
+      "page_sha256": "c7765558f9387d99f4480f546ecfb14c1a393dbcb75465140cce6d0ee8975275",
+      "extraction": {
+        "chapter_titles": {
+          "chap22": "PASSAGES FROM A RELINQUISHED WORK",
+          "chap23": "SKETCHES FROM MEMORY"
+        }
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1864,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 26,
+        "word_count": 156822,
+        "selected_text_sha256": "8eeb1c6fbac6ae3948677d864e0c338be1e0c4f9f6000a79b9b37cf5a0cf1003",
+        "section_titles": [
+          "THE OLD MANSE — The Author makes the Reader acquainted with his Abode.",
+          "THE BIRTHMARK",
+          "A SELECT PARTY",
+          "YOUNG GOODMAN BROWN",
+          "RAPPACCINI’S DAUGHTER",
+          "MRS. BULLFROG",
+          "FIRE WORSHIP",
+          "BUDS AND BIRD VOICES",
+          "MONSIEUR DU MIROIR",
+          "THE HALL OF FANTASY",
+          "THE CELESTIAL RAILROAD",
+          "THE PROCESSION OF LIFE",
+          "FEATHERTOP: A MORALIZED LEGEND",
+          "THE NEW ADAM AND EVE",
+          "EGOTISM; OR, THE BOSOM SERPENT",
+          "THE CHRISTMAS BANQUET — FROM THE UNPUBLISHED “ALLEGORIES OF THE HEART.”",
+          "DROWNE’S WOODEN IMAGE",
+          "THE INTELLIGENCE OFFICE",
+          "ROGER MALVIN’S BURIAL",
+          "P.’S CORRESPONDENCE",
+          "EARTH’S HOLOCAUST",
+          "PASSAGES FROM A RELINQUISHED WORK",
+          "SKETCHES FROM MEMORY",
+          "THE OLD APPLE DEALER",
+          "THE ARTIST OF THE BEAUTIFUL",
+          "A VIRTUOSO’S COLLECTION"
+        ],
+        "section_count_note": "26 tales and sketches. Internal subtitles remain in the text."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Religious intolerance",
+          "Death and disturbing experiments"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 219,
+      "slug": "pg-219-heart-of-darkness",
+      "title": "Heart of Darkness",
+      "title_i18n": {
+        "en": "Heart of Darkness",
+        "zh-CN": "黑暗之心",
+        "ja": "闇の奥"
+      },
+      "author": "Joseph Conrad",
+      "authors_catalog": "Conrad, Joseph",
+      "catalog_title": "Heart of Darkness",
+      "original_language": "en",
+      "genre": "adventure",
+      "description_i18n": {
+        "en": "On a boat at dusk, Marlow tells his companions about a journey upriver to find an elusive ivory trader.",
+        "zh-CN": "黄昏时分，马洛在船上向同伴讲起一段逆流而上的旅程。他当时要找的是一名行踪难觅的象牙商。",
+        "ja": "夕暮れの船上でマーロウが、謎の象牙商人を探して川をさかのぼった旅を仲間に語る。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/219/pg219-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/219/pg219.rdf",
+      "text_sha256": "8e717abb9476df9e8454c722ff442c714f0bff1c692500209b7b7d472d730422",
+      "page_sha256": "bfa4ea927a10223f3dd8847a1aa2347ab3921f45f8ff4de58bde03466648b238",
+      "extraction": {
+        "end_text": "Transcriber’s Notes"
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1924,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 3,
+        "word_count": 37907,
+        "selected_text_sha256": "b8df0487fb79d53eaf165e9a69b61329deeeb97c4160fdd0539db338545c1161",
+        "section_titles": [
+          "I",
+          "II",
+          "III"
+        ],
+        "section_count_note": "Three sections. End before the transcription notice."
+      },
+      "practice": {
+        "reading_level": "advanced",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Colonial violence and racist language"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    },
+    {
+      "gutenberg_id": 32,
+      "slug": "pg-32-herland",
+      "title": "Herland",
+      "title_i18n": {
+        "en": "Herland",
+        "zh-CN": "她乡",
+        "ja": "フェミニジア"
+      },
+      "author": "Charlotte Perkins Gilman",
+      "authors_catalog": "Gilman, Charlotte Perkins",
+      "catalog_title": "Herland",
+      "original_language": "en",
+      "genre": "science-fiction",
+      "description_i18n": {
+        "en": "Three explorers reach an isolated country inhabited entirely by women. Their hosts have a great many questions for them.",
+        "zh-CN": "三位探险者来到一个居民全是女性的隔绝国度。这里的主人也有许多问题想问他们。",
+        "ja": "三人の探検家が女性だけで暮らす国にたどり着く。出迎えた人々にも、彼らに尋ねたいことが山ほどあった。"
+      },
+      "text_url": "https://gutenberg.pglaf.org/cache/epub/32/pg32-images.html",
+      "catalog_url": "https://gutenberg.pglaf.org/cache/epub/32/pg32.rdf",
+      "text_sha256": "653c434a652a33197088da405c5f53537e89fe69d18eeac32dd13aeb510c2a9f",
+      "page_sha256": "13387606a30c707501b9834f5518377e6a822d62db207c0ce4f767951a61ed2c",
+      "extraction": {
+        "end_text": "Transcriber’s Notes"
+      },
+      "rights": {
+        "reviewed": true,
+        "source_status": "Public domain in the USA.",
+        "author_death_year": 1935,
+        "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+      },
+      "completeness": {
+        "reviewed": true,
+        "section_count": 12,
+        "word_count": 52152,
+        "selected_text_sha256": "7ae8af7c43a4ec1e9874613d7fa7cfef81741781ac78a2f89d8421e6c28c9d63",
+        "section_titles": [
+          "CHAPTER 1. A Not Unnatural Enterprise",
+          "CHAPTER 2. Rash Advances",
+          "CHAPTER 3. A Peculiar Imprisonment",
+          "CHAPTER 4. Our Venture",
+          "CHAPTER 5. A Unique History",
+          "CHAPTER 6. Comparisons Are Odious",
+          "CHAPTER 7. Our Growing Modesty",
+          "CHAPTER 8. The Girls of Herland",
+          "CHAPTER 9. Our Relations and Theirs",
+          "CHAPTER 10. Their Religions and Our Marriages",
+          "CHAPTER 11. Our Difficulties",
+          "CHAPTER 12. Expelled"
+        ],
+        "section_count_note": "12 chapters. End before the transcription notice."
+      },
+      "practice": {
+        "reading_level": "intermediate",
+        "not_cefr_tested": true,
+        "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+        "content_notes": [
+          "Gender stereotypes",
+          "Eugenics and sexual coercion"
+        ]
+      },
+      "retrieved_on": "2026-12-26"
+    }
+  ]
+}

@@ -13,8 +13,9 @@ stories under 100 words as well as non-narrative picture-book rhymes, pattern dr
 and vocabulary cards were filtered out, leaving complete narrative folktales, fables
 and everyday stories. All original 100 short readers remain fully preserved in
 `catalogs/standalone-readers.json` for compatibility. The four original books now
-expose 90 chapters. The reading library offers 2,351 chapters across 100 books.
-The course index links to another 210 chapters in 17 paired courses.
+expose 90 chapters. With [60 general classics](english-classics.md), the reading library now
+offers 3,789 reading sections across 160 books. The course index links to
+another 816 chapters in 17 paired courses.
 
 ## Structure and rights
 

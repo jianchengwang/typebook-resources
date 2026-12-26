@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 768,
+  "slug": "pg-768-wuthering-heights",
+  "title": "Wuthering Heights",
+  "title_i18n": {
+    "en": "Wuthering Heights",
+    "zh-CN": "呼啸山庄",
+    "ja": "嵐が丘"
+  },
+  "author": "Emily Brontë",
+  "authors_catalog": "Brontë, Emily",
+  "catalog_title": "Wuthering Heights",
+  "original_language": "en",
+  "genre": "gothic",
+  "description_i18n": {
+    "en": "Snow traps a visitor on the Yorkshire moors. A diary and a housekeeper’s memories draw him into a family feud.",
+    "zh-CN": "大雪把访客困在约克郡荒原。一册日记和管家的回忆，将他引入两家人的恩怨。",
+    "ja": "雪で足止めされた旅人が、日記と家政婦の回想を通じて荒野に暮らす二つの家族の因縁を知る。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/768/pg768-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/768/pg768.rdf",
+  "text_sha256": "b02d1acede20a934a1424301ea70230342281eba60a736e61730fd979fa54b74",
+  "page_sha256": "d73313791e7265cebd55a7c661f62b394052e991e696c1b87e0e02cde67db03b",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1848,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 34,
+    "word_count": 115940,
+    "selected_text_sha256": "3b4acf9d1c27cbe705641ec33ac6468ded925a8b2743d12be71873a6e6ee0524",
+    "section_titles": [
+      "CHAPTER I",
+      "CHAPTER II",
+      "CHAPTER III",
+      "CHAPTER IV",
+      "CHAPTER V",
+      "CHAPTER VI",
+      "CHAPTER VII",
+      "CHAPTER VIII",
+      "CHAPTER IX",
+      "CHAPTER X",
+      "CHAPTER XI",
+      "CHAPTER XII",
+      "CHAPTER XIII",
+      "CHAPTER XIV",
+      "CHAPTER XV",
+      "CHAPTER XVI",
+      "CHAPTER XVII",
+      "CHAPTER XVIII",
+      "CHAPTER XIX",
+      "CHAPTER XX",
+      "CHAPTER XXI",
+      "CHAPTER XXII",
+      "CHAPTER XXIII",
+      "CHAPTER XXIV",
+      "CHAPTER XXV",
+      "CHAPTER XXVI",
+      "CHAPTER XXVII",
+      "CHAPTER XXVIII",
+      "CHAPTER XXIX",
+      "CHAPTER XXX",
+      "CHAPTER XXXI",
+      "CHAPTER XXXII",
+      "CHAPTER XXXIII",
+      "CHAPTER XXXIV"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Domestic abuse",
+      "Bereavement"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 34,
+    "word_count": 115940,
+    "kept_blocks": 1976,
+    "omitted_blocks": 4,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 128,
+        "preview": "The Project Gutenberg eBook of Wuthering Heights This eBook is for the use of anyone anywhere in the"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2905,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK WUTHERING HEIGHTS *** Updated editions will replace the previ"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Wuthering Heights"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Emily Brontë"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "3b4acf9d1c27cbe705641ec33ac6468ded925a8b2743d12be71873a6e6ee0524",
+    "html_sha256": "b02d1acede20a934a1424301ea70230342281eba60a736e61730fd979fa54b74",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/001.txt",
+      "sha256": "5f249f02b61007de0cad5995edfafd6212e82e6abbe9143b3c100ef1da8f61d8",
+      "bytes": 11415
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/002.txt",
+      "sha256": "91f34c2414526e9cf1d83c37644985fac7a28c1ff9785a21cb320c7e0aad02a7",
+      "bytes": 19524
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/003.txt",
+      "sha256": "fcf3355a34276881ad1eb50dd46ca88b72d07736a71513c9a7150fa6b4cf79c7",
+      "bytes": 27715
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/004.txt",
+      "sha256": "a181fa9ff961e661b733abb2e6a16025f60525e34782b664e0c304ff24ef7789",
+      "bytes": 14973
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/005.txt",
+      "sha256": "b846412c17640b7d5889e6a5e7f4b77b40ba69b984ef4cab2e23380437f1d0c5",
+      "bytes": 7770
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/006.txt",
+      "sha256": "acbb5134d60af844dc807579ba69bb96c6dfc2a5d5a668a00bfc08df300fc65e",
+      "bytes": 14813
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/007.txt",
+      "sha256": "918f575bc8344e66b6a0b2459670330fa02fa635d44a9e8fc28bcee67a6a2764",
+      "bytes": 22829
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/008.txt",
+      "sha256": "64bba4187793cee53f3c5607d36f5d095ae28c1ddd99e88da32f05c67c277243",
+      "bytes": 19581
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/009.txt",
+      "sha256": "c3a89f22c0698e5ff5aabb6106d2b3494de1ef3d72461115caa3015d5e890195",
+      "bytes": 34364
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/010.txt",
+      "sha256": "2ea9bfd3c26d1b86df1fa951362c43516a072add8b6936d726ae4a83aa0321a6",
+      "bytes": 36702
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/011.txt",
+      "sha256": "7d54b1e5057cf3529df8863b8f4725737ee3b412f02e9e33daeee00e2599b5ec",
+      "bytes": 23338
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/012.txt",
+      "sha256": "a4e7b4a22b838c79c4f0a6e3323f36d81be191863b2eea5ac8a7838518fbd387",
+      "bytes": 27968
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/013.txt",
+      "sha256": "a4e50d7a4a18fdfc06c9e0e69739211de38d26f9426ca711d3203aaa7a203699",
+      "bytes": 24245
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/014.txt",
+      "sha256": "f096a161b7ecb12c6d651c7774f0350706847b486b9a4b6935556cc8a381b761",
+      "bytes": 18822
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/015.txt",
+      "sha256": "cb9c207132d1aac641923087f2ba07e7b68f443bfd9a027439f9d2bb3a1e7be4",
+      "bytes": 17449
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/016.txt",
+      "sha256": "977e0f43ae79330704448df78bf568a5b0f894814d308fcad8d3d730a7436d65",
+      "bytes": 9935
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/017.txt",
+      "sha256": "e283a91b6a29c4145f00e443729dfc338ccfbdfb4e1817d58252fd4bb258fa9e",
+      "bytes": 38694
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/018.txt",
+      "sha256": "c9202e94dde0cf31d258c3679cec6194271b82a1d9a3fc38598a90ca13053821",
+      "bytes": 20597
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/019.txt",
+      "sha256": "cb7ecc9a5358c928df0e19debfd3eb6f3ac46c6d9918f81570b32a6a8f707143",
+      "bytes": 9073
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/020.txt",
+      "sha256": "f3e4d075bf2204ef67b39465cc7904f7ca5f4053fb2ad25e246ba2784ca15e7d",
+      "bytes": 12485
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/021.txt",
+      "sha256": "6068230d5ad3b9d22fedf07f61d1ffa46a6fb66427093173f3a8a3a3b8e8b8e4",
+      "bytes": 36266
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/022.txt",
+      "sha256": "d4110924c8fbf68f11aa2553beba9683f03b03d4e5d88f75106cedcbc7c98e0c",
+      "bytes": 13216
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/023.txt",
+      "sha256": "e721c5370ca5ed62af1ac07efbb04136341358eefb952255bf7fef35c90bef69",
+      "bytes": 16605
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/024.txt",
+      "sha256": "d91f9dd3b2e4603138f2213c6571d5f4157f2e861d6d882fc91cb36443289712",
+      "bytes": 21524
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/025.txt",
+      "sha256": "66138581ca94e45a8ee1cfd729ced57e4b661c7c7059170fd2a71ac6ddb85f6b",
+      "bytes": 8009
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/026.txt",
+      "sha256": "da21370fbd699730666c2c45cd8f2ad75f0b564185413fd7c60e336739dafca4",
+      "bytes": 8770
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/027.txt",
+      "sha256": "08d1c0e202aa3acf23d396d4283ecb29ef508ad680f96eabaa7d4b3c886e7b84",
+      "bytes": 25935
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/028.txt",
+      "sha256": "505cb2e0bcf189d1a80160c8486eb1edfddeb7c420c48d1b458be18a22aa25a1",
+      "bytes": 14603
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/029.txt",
+      "sha256": "eb76705d6ba4e2d673c0addb2605743187ab888ab69f368e4a9ab6144a8fe682",
+      "bytes": 12487
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/030.txt",
+      "sha256": "9885cd85b1b074065bd946ccf5d2f5620e2dc2bef1fd83a547093697c47cc430",
+      "bytes": 13184
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/031.txt",
+      "sha256": "e0dc38a1909caeb2dfa5aa5975cf032379d556c20eb70ab24522aad071afdc34",
+      "bytes": 12086
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/032.txt",
+      "sha256": "4cf09878d73436ca0b0b4d8ba0ff325e1ac9975edb8f921a77637cdbbea7c72c",
+      "bytes": 23338
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/033.txt",
+      "sha256": "b04bee6a1cf4b1b6e7aa80ab90722a1083e65e4862cfde4585de0b25adb91006",
+      "bytes": 17851
+    },
+    {
+      "path": "books/pg-768-wuthering-heights/chapters/034.txt",
+      "sha256": "043f7a27ad1c8de3098c087a6a10d898654c1b5c7f1350f214cb3319560e75b2",
+      "bytes": 24733
+    }
+  ]
+}

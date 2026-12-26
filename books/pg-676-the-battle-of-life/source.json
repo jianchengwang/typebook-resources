@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 676,
+  "slug": "pg-676-the-battle-of-life",
+  "title": "The Battle of Life",
+  "title_i18n": {
+    "en": "The Battle of Life",
+    "zh-CN": "人生的战斗",
+    "ja": "人生の戦い"
+  },
+  "author": "Charles Dickens",
+  "authors_catalog": "Dickens, Charles",
+  "catalog_title": "The Battle of Life",
+  "original_language": "en",
+  "genre": "romance",
+  "description_i18n": {
+    "en": "Two sisters live in an orchard on an old battlefield. One evening, a homecoming celebration takes an unexpected turn.",
+    "zh-CN": "姐妹俩住在古战场上的一座果园里。一个傍晚，为迎接故人归来而办的庆祝会突生变故。",
+    "ja": "かつての戦場にある果樹園で暮らす姉妹。ある晩、帰郷を祝う集まりが思わぬ展開を迎える。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/676/pg676-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/676/pg676.rdf",
+  "text_sha256": "c6ea64109f39a909a79001b524c8b0820cc0496a1d6a408787dce6f0bae457c3",
+  "page_sha256": "5a61a715d4f9f7ecdb5b9843c0c9565b97e4355be1b0dd904250caab14f8fd5a",
+  "extraction": {},
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1870,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 3,
+    "word_count": 29447,
+    "selected_text_sha256": "02dc2281d79bc4ac8a395a5641ee94045d36f4af86612cad204518656d273961",
+    "section_titles": [
+      "Part the First",
+      "Part the Second",
+      "Part the Third"
+    ],
+    "section_count_note": "Reading sections follow the source chapters or complete stories."
+  },
+  "practice": {
+    "reading_level": "intermediate",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "War and family separation"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 3,
+    "word_count": 29447,
+    "kept_blocks": 716,
+    "omitted_blocks": 4,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 150,
+        "preview": "The Project Gutenberg eBook of The Battle of Life This eBook is for the use of anyone anywhere in th"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2907,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK THE BATTLE OF LIFE *** Updated editions will replace the prev"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 20,
+        "preview": "Transcribed from the 1867/68 Chapman and Hall Works of Charles Dickens, Volume 4, Christmas Books by"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "THE BATTLE OF LIFE"
+      }
+    ],
+    "warnings": [],
+    "heading_level": 2,
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "02dc2281d79bc4ac8a395a5641ee94045d36f4af86612cad204518656d273961",
+    "html_sha256": "c6ea64109f39a909a79001b524c8b0820cc0496a1d6a408787dce6f0bae457c3",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-676-the-battle-of-life/chapters/001.txt",
+      "sha256": "8f8c218fdef349abcc1a66bb81def482d1850eee495e27d38b694c93fd4cdc01",
+      "bytes": 50202
+    },
+    {
+      "path": "books/pg-676-the-battle-of-life/chapters/002.txt",
+      "sha256": "3cb17f3688821d2ffbf71e52d85e31c2d3fdaf30ec637144026a71198f2d2776",
+      "bytes": 66714
+    },
+    {
+      "path": "books/pg-676-the-battle-of-life/chapters/003.txt",
+      "sha256": "b6243e533df9dced68e759e1cdb2d8611b72d038a7c45a69a521c0e8cf2240c9",
+      "bytes": 55022
+    }
+  ]
+}

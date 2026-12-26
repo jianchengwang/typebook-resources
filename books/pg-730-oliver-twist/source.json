@@ -1,0 +1,807 @@
+{
+  "schema_version": 1,
+  "import_id": "gutenberg-english-classics-v1",
+  "gutenberg_id": 730,
+  "slug": "pg-730-oliver-twist",
+  "title": "Oliver Twist",
+  "title_i18n": {
+    "en": "Oliver Twist",
+    "zh-CN": "雾都孤儿",
+    "ja": "オリヴァー・ツイスト"
+  },
+  "author": "Charles Dickens",
+  "authors_catalog": "Dickens, Charles",
+  "catalog_title": "Oliver Twist",
+  "original_language": "en",
+  "genre": "society",
+  "description_i18n": {
+    "en": "After asking for more food at the workhouse, Oliver finds himself on the road to London and in the company of a young pickpocket.",
+    "zh-CN": "在济贫院多要了一碗粥后，奥利弗走上去伦敦的路，遇到了一个少年扒手。",
+    "ja": "救貧院で食事のおかわりを求めたオリヴァーは、やがてロンドンへ向かい、すりの少年と出会う。"
+  },
+  "text_url": "https://gutenberg.pglaf.org/cache/epub/730/pg730-images.html",
+  "catalog_url": "https://gutenberg.pglaf.org/cache/epub/730/pg730.rdf",
+  "text_sha256": "04821a2ef9f35f85c67c9a2afc6b779ecf388798afb037da92bcd5d0b3c36af6",
+  "page_sha256": "f3ba014cd9df7e5c0bd2a8b876cd0b72b44661e2e741abede52df8e1abf2b433",
+  "extraction": {
+    "chapter_titles": {
+      "chap01": "Chapter 1",
+      "chap02": "Chapter 2",
+      "chap03": "Chapter 3",
+      "chap04": "Chapter 4",
+      "chap05": "Chapter 5",
+      "chap06": "Chapter 6",
+      "chap07": "Chapter 7",
+      "chap08": "Chapter 8",
+      "chap09": "Chapter 9",
+      "chap10": "Chapter 10",
+      "chap11": "Chapter 11",
+      "chap12": "Chapter 12",
+      "chap13": "Chapter 13",
+      "chap14": "Chapter 14",
+      "chap15": "Chapter 15",
+      "chap16": "Chapter 16",
+      "chap17": "Chapter 17",
+      "chap18": "Chapter 18",
+      "chap19": "Chapter 19",
+      "chap20": "Chapter 20",
+      "chap21": "Chapter 21",
+      "chap22": "Chapter 22",
+      "chap23": "Chapter 23",
+      "chap24": "Chapter 24",
+      "chap25": "Chapter 25",
+      "chap26": "Chapter 26",
+      "chap27": "Chapter 27",
+      "chap28": "Chapter 28",
+      "chap29": "Chapter 29",
+      "chap30": "Chapter 30",
+      "chap31": "Chapter 31",
+      "chap32": "Chapter 32",
+      "chap33": "Chapter 33",
+      "chap34": "Chapter 34",
+      "chap35": "Chapter 35",
+      "chap36": "Chapter 36",
+      "chap37": "Chapter 37",
+      "chap38": "Chapter 38",
+      "chap39": "Chapter 39",
+      "chap40": "Chapter 40",
+      "chap41": "Chapter 41",
+      "chap42": "Chapter 42",
+      "chap43": "Chapter 43",
+      "chap44": "Chapter 44",
+      "chap45": "Chapter 45",
+      "chap46": "Chapter 46",
+      "chap47": "Chapter 47",
+      "chap48": "Chapter 48",
+      "chap49": "Chapter 49",
+      "chap50": "Chapter 50",
+      "chap51": "Chapter 51",
+      "chap52": "Chapter 52",
+      "chap53": "Chapter 53"
+    }
+  },
+  "rights": {
+    "reviewed": true,
+    "source_status": "Public domain in the USA.",
+    "author_death_year": 1870,
+    "evidence": "catalog.rdf contains the edition’s US rights declaration, English language, author and dates. original.html contains the full license."
+  },
+  "completeness": {
+    "reviewed": true,
+    "section_count": 53,
+    "word_count": 157175,
+    "selected_text_sha256": "1adb4bc6aa3fd07f96f987bb98ec0b5bad9b57c670761872c48f5c11b56464a6",
+    "section_titles": [
+      "Chapter 1",
+      "Chapter 2",
+      "Chapter 3",
+      "Chapter 4",
+      "Chapter 5",
+      "Chapter 6",
+      "Chapter 7",
+      "Chapter 8",
+      "Chapter 9",
+      "Chapter 10",
+      "Chapter 11",
+      "Chapter 12",
+      "Chapter 13",
+      "Chapter 14",
+      "Chapter 15",
+      "Chapter 16",
+      "Chapter 17",
+      "Chapter 18",
+      "Chapter 19",
+      "Chapter 20",
+      "Chapter 21",
+      "Chapter 22",
+      "Chapter 23",
+      "Chapter 24",
+      "Chapter 25",
+      "Chapter 26",
+      "Chapter 27",
+      "Chapter 28",
+      "Chapter 29",
+      "Chapter 30",
+      "Chapter 31",
+      "Chapter 32",
+      "Chapter 33",
+      "Chapter 34",
+      "Chapter 35",
+      "Chapter 36",
+      "Chapter 37",
+      "Chapter 38",
+      "Chapter 39",
+      "Chapter 40",
+      "Chapter 41",
+      "Chapter 42",
+      "Chapter 43",
+      "Chapter 44",
+      "Chapter 45",
+      "Chapter 46",
+      "Chapter 47",
+      "Chapter 48",
+      "Chapter 49",
+      "Chapter 50",
+      "Chapter 51",
+      "Chapter 52",
+      "Chapter 53"
+    ],
+    "section_count_note": "All 53 chapters. The compact navigation labels do not replace the full headings in the reading text."
+  },
+  "practice": {
+    "reading_level": "advanced",
+    "not_cefr_tested": true,
+    "language_note": "Original English. Relative difficulty is an editorial guide, independent of age or content suitability.",
+    "content_notes": [
+      "Child exploitation",
+      "Antisemitic language and violence"
+    ]
+  },
+  "retrieved_on": "2026-12-26",
+  "extraction_diagnostics": {
+    "chapter_count": 53,
+    "word_count": 157175,
+    "kept_blocks": 3887,
+    "omitted_blocks": 60,
+    "omitted": [
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-header",
+        "words": 136,
+        "preview": "The Project Gutenberg eBook of Oliver Twist This eBook is for the use of anyone anywhere in the Unit"
+      },
+      {
+        "reason": "gutenberg-apparatus",
+        "source_id": "pg-footer",
+        "words": 2905,
+        "preview": "*** END OF THE PROJECT GUTENBERG EBOOK OLIVER TWIST *** Updated editions will replace the previous o"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 2,
+        "preview": "Oliver Twist"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "OR"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "THE PARISH BOY’S PROGRESS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "by Charles Dickens"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 1,
+        "preview": "Contents"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 17,
+        "preview": "I TREATS OF THE PLACE WHERE OLIVER TWIST WAS BORN AND OF THE CIRCUMSTANCES ATTENDING HIS BIRTH"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "II TREATS OF OLIVER TWIST’S GROWTH, EDUCATION, AND BOARD"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 18,
+        "preview": "III RELATES HOW OLIVER TWIST WAS VERY NEAR GETTING A PLACE WHICH WOULD NOT HAVE BEEN A SINECURE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 13,
+        "preview": "IV OLIVER, BEING OFFERED ANOTHER PLACE, MAKES HIS FIRST ENTRY INTO PUBLIC LIFE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 23,
+        "preview": "V OLIVER MINGLES WITH NEW ASSOCIATES. GOING TO A FUNERAL FOR THE FIRST TIME, HE FORMS AN UNFAVOURABL"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 16,
+        "preview": "VI OLIVER, BEING GOADED BY THE TAUNTS OF NOAH, ROUSES INTO ACTION, AND RATHER ASTONISHES HIM"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "VII OLIVER CONTINUES REFRACTORY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 16,
+        "preview": "VIII OLIVER WALKS TO LONDON. HE ENCOUNTERS ON THE ROAD A STRANGE SORT OF YOUNG GENTLEMAN"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 13,
+        "preview": "IX CONTAINING FURTHER PARTICULARS CONCERNING THE PLEASANT OLD GENTLEMAN, AND HIS HOPEFUL PUPILS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 29,
+        "preview": "X OLIVER BECOMES BETTER ACQUAINTED WITH THE CHARACTERS OF HIS NEW ASSOCIATES; AND PURCHASES EXPERIEN"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 19,
+        "preview": "XI TREATS OF MR. FANG THE POLICE MAGISTRATE; AND FURNISHES A SLIGHT SPECIMEN OF HIS MODE OF ADMINIST"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 29,
+        "preview": "XII IN WHICH OLIVER IS TAKEN BETTER CARE OF THAN HE EVER WAS BEFORE. AND IN WHICH THE NARRATIVE REVE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 22,
+        "preview": "XIII SOME NEW ACQUAINTANCES ARE INTRODUCED TO THE INTELLIGENT READER, CONNECTED WITH WHOM VARIOUS PL"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 28,
+        "preview": "XIV COMPRISING FURTHER PARTICULARS OF OLIVER’S STAY AT MR. BROWNLOW’S, WITH THE REMARKABLE PREDICTIO"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 16,
+        "preview": "XV SHOWING HOW VERY FOND OF OLIVER TWIST, THE MERRY OLD JEW AND MISS NANCY WERE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 14,
+        "preview": "XVI RELATES WHAT BECAME OF OLIVER TWIST, AFTER HE HAD BEEN CLAIMED BY NANCY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 15,
+        "preview": "XVII OLIVER’S DESTINY CONTINUING UNPROPITIOUS, BRINGS A GREAT MAN TO LONDON TO INJURE HIS REPUTATION"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 14,
+        "preview": "XVIII HOW OLIVER PASSED HIS TIME IN THE IMPROVING SOCIETY OF HIS REPUTABLE FRIENDS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 11,
+        "preview": "XIX IN WHICH A NOTABLE PLAN IS DISCUSSED AND DETERMINED ON"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 10,
+        "preview": "XX WHEREIN OLIVER IS DELIVERED OVER TO MR. WILLIAM SIKES"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXI THE EXPEDITION"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "XXII THE BURGLARY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 27,
+        "preview": "XXIII WHICH CONTAINS THE SUBSTANCE OF A PLEASANT CONVERSATION BETWEEN MR. BUMBLE AND A LADY; AND SHO"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 21,
+        "preview": "XXIV TREATS ON A VERY POOR SUBJECT, BUT IS A SHORT ONE, AND MAY BE FOUND OF IMPORTANCE IN THIS HISTO"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 10,
+        "preview": "XXV WHEREIN THIS HISTORY REVERTS TO MR. FAGIN AND COMPANY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 21,
+        "preview": "XXVI IN WHICH A MYSTERIOUS CHARACTER APPEARS UPON THE SCENE; AND MANY THINGS, INSEPARABLE FROM THIS "
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 15,
+        "preview": "XXVII ATONES FOR THE UNPOLITENESS OF A FORMER CHAPTER; WHICH DESERTED A LADY, MOST UNCEREMONIOUSLY"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "XXVIII LOOKS AFTER OLIVER, AND PROCEEDS WITH HIS ADVENTURES"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 15,
+        "preview": "XXIX HAS AN INTRODUCTORY ACCOUNT OF THE INMATES OF THE HOUSE, TO WHICH OLIVER RESORTED"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 9,
+        "preview": "XXX RELATES WHAT OLIVER’S NEW VISITORS THOUGHT OF HIM"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "XXXI INVOLVES A CRITICAL POSITION"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 13,
+        "preview": "XXXII OF THE HAPPY LIFE OLIVER BEGAN TO LEAD WITH HIS KIND FRIENDS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 13,
+        "preview": "XXXIII WHEREIN THE HAPPINESS OF OLIVER AND HIS FRIENDS, EXPERIENCES A SUDDEN CHECK"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 24,
+        "preview": "XXXIV CONTAINS SOME INTRODUCTORY PARTICULARS RELATIVE TO A YOUNG GENTLEMAN WHO NOW ARRIVES UPON THE "
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 19,
+        "preview": "XXXV CONTAINING THE UNSATISFACTORY RESULT OF OLIVER’S ADVENTURE; AND A CONVERSATION OF SOME IMPORTAN"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 40,
+        "preview": "XXXVI IS A VERY SHORT ONE, AND MAY APPEAR OF NO GREAT IMPORTANCE IN ITS PLACE, BUT IT SHOULD BE READ"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 14,
+        "preview": "XXXVII IN WHICH THE READER MAY PERCEIVE A CONTRAST, NOT UNCOMMON IN MATRIMONIAL CASES"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 19,
+        "preview": "XXXVIII CONTAINING AN ACCOUNT OF WHAT PASSED BETWEEN MR. AND MRS. BUMBLE, AND MR. MONKS, AT THEIR NO"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 24,
+        "preview": "XXXIX INTRODUCES SOME RESPECTABLE CHARACTERS WITH WHOM THE READER IS ALREADY ACQUAINTED, AND SHOWS H"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 12,
+        "preview": "XL A STRANGE INTERVIEW, WHICH IS A SEQUEL TO THE LAST CHAMBER"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 13,
+        "preview": "XLI CONTAINING FRESH DISCOVERIES, AND SHOWING THAT SUPRISES, LIKE MISFORTUNES, SELDOM COME ALONE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 18,
+        "preview": "XLII AN OLD ACQUAINTANCE OF OLIVER’S, EXHIBITING DECIDED MARKS OF GENIUS, BECOMES A PUBLIC CHARACTER"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 11,
+        "preview": "XLIII WHEREIN IS SHOWN HOW THE ARTFUL DODGER GOT INTO TROUBLE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 15,
+        "preview": "XLIV THE TIME ARRIVES FOR NANCY TO REDEEM HER PLEDGE TO ROSE MAYLIE. SHE FAILS."
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 11,
+        "preview": "XLV NOAH CLAYPOLE IS EMPLOYED BY FAGIN ON A SECRET MISSION"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 4,
+        "preview": "XLVI THE APPOINTMENT KEPT"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "XLVII FATAL CONSEQUENCES"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "XLVIII THE FLIGHT OF SIKES"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 16,
+        "preview": "XLIX MONKS AND MR. BROWNLOW AT LENGTH MEET. THEIR CONVERSATION, AND THE INTELLIGENCE THAT INTERRUPTS"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "L THE PURSUIT AND ESCAPE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 22,
+        "preview": "LI AFFORDING AN EXPLANATION OF MORE MYSTERIES THAN ONE, AND COMPREHENDING A PROPOSAL OF MARRIAGE WIT"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 5,
+        "preview": "LII FAGIN’S LAST NIGHT ALIVE"
+      },
+      {
+        "reason": "before-first-heading",
+        "source_id": "",
+        "words": 3,
+        "preview": "LIII AND LAST"
+      }
+    ],
+    "warnings": [],
+    "heading_level": "mixed-chapter-headings",
+    "explicit_chapter_anchors": false,
+    "heading_pattern": null,
+    "reconstruction_verified": true,
+    "selected_text_sha256": "1adb4bc6aa3fd07f96f987bb98ec0b5bad9b57c670761872c48f5c11b56464a6",
+    "html_sha256": "04821a2ef9f35f85c67c9a2afc6b779ecf388798afb037da92bcd5d0b3c36af6",
+    "parser_recoveries": [],
+    "completeness_note": "Reconstruction checks selected source blocks only; source edition and chapter inventory require review."
+  },
+  "adaptation": "Plain text extraction only. No abridgement, simplification or generated replacement narrative.",
+  "cover": "New typographic cover; no source artwork used.",
+  "chapter_bodies": [
+    {
+      "path": "books/pg-730-oliver-twist/chapters/001.txt",
+      "sha256": "db5a35f8d8d7aeafe3df899b58b0c3963d66ac4dea3f34c188123be6f43fe00f",
+      "bytes": 6347
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/002.txt",
+      "sha256": "6b9aa38d97d6a4f2dc31f7fae782c46b54dc32aab4e050ac68bc064d149ea4af",
+      "bytes": 22724
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/003.txt",
+      "sha256": "c1440280e289dd87ef134c6e9dd38c211130e1c7aaf0c3e6d685363b300d0eba",
+      "bytes": 18309
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/004.txt",
+      "sha256": "0f1cd2bc1c7c901543ecf4a1e1b1e68844ef88644cb15d4299122abfe768a20a",
+      "bytes": 15081
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/005.txt",
+      "sha256": "a49f971173e9a7df0f4b7f9b25b240adeff317a49b23fb89e0782d1ab0385efb",
+      "bytes": 23524
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/006.txt",
+      "sha256": "a0a4dd98c350ce8dca46d65799af8ae76d8b80fc3ca97bc1076a06e5f1c6812b",
+      "bytes": 10348
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/007.txt",
+      "sha256": "15b30ba050f22a6c333a78380d03c7f901d4e9260531e5f87d570a64662fc9bd",
+      "bytes": 13581
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/008.txt",
+      "sha256": "e85c5b926020db5d772a67517b3c4edd4cb748923dc66fc3e25b4cd3ff84ed5c",
+      "bytes": 18259
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/009.txt",
+      "sha256": "a0d9bb8eff872ca68233d5e5867568b058f2ee24dea8d03954fde84a869db63e",
+      "bytes": 13334
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/010.txt",
+      "sha256": "f265ced3684d109f15bfd7d0ed3a347857931e487df0621e30bea7cd0d130b85",
+      "bytes": 10530
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/011.txt",
+      "sha256": "5ea29729a403e53607d37b5131fc3302efee8a8888b7060339278724d5b1b91b",
+      "bytes": 15322
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/012.txt",
+      "sha256": "059f6571a60484c29014ebe482a4bee992d470271091b31a709885202c05ecea",
+      "bytes": 19872
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/013.txt",
+      "sha256": "a50b9a4a9f484b455e2bde6347bd119a96a83f218be101ebf21e105b43c32ce3",
+      "bytes": 16598
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/014.txt",
+      "sha256": "e2725ffecf480cd776a13f65e6f75f096cacb324746b7699606cf7fd59f63d74",
+      "bytes": 22489
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/015.txt",
+      "sha256": "ebed31b7acc0b59b4174c3d35e4fa30a64def60b92d3f1a7ff2ddc36824505ff",
+      "bytes": 13644
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/016.txt",
+      "sha256": "c4be99601f318b65c0f3dd7ed69ba5a1cf74158e646fce84aa32432319814516",
+      "bytes": 20401
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/017.txt",
+      "sha256": "49a60359d137cfa73674746cc807dd371e848cded4f101a280beb29b20843f2b",
+      "bytes": 18983
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/018.txt",
+      "sha256": "edb84883f758b1c7238c2571333ebb6a34bea2c4ebb1e46d30a2f3f814a14f50",
+      "bytes": 17506
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/019.txt",
+      "sha256": "1471aab9a11c640ba5e404767f929858077145fe64a7cf1f39c29940b213f1e0",
+      "bytes": 19520
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/020.txt",
+      "sha256": "d434339f2a5a965bf6859f0c1358278b55cc99195c738841b78e10d226f2c49e",
+      "bytes": 16857
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/021.txt",
+      "sha256": "104dd27b1ec3cc1f93c390b2c48f2622c14ec0767896654be6e0f2bf52bb00c4",
+      "bytes": 12455
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/022.txt",
+      "sha256": "b60d48bcd5707864dd1f345a31acf9697d1ed18027b1d1a17a7abe786746e7ef",
+      "bytes": 14356
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/023.txt",
+      "sha256": "8f2a8e1990f4814df030f0d40c265402bde635f8654ae64e7642571629bdd2e1",
+      "bytes": 16052
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/024.txt",
+      "sha256": "3e62c5e52bfb5ffb064d590cbbce2335541e004666eac61f893bab1fb6917a8c",
+      "bytes": 11318
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/025.txt",
+      "sha256": "bc9144dcb42ca91fe1bc0ad56cc2292a80ac2586a1798854dbce7ba7003bbcc3",
+      "bytes": 13080
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/026.txt",
+      "sha256": "ba4b8b5bafe6c9dc54b33122bc81e083ad1bcc56d7f5189a4f3a8c5f8b104031",
+      "bytes": 25851
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/027.txt",
+      "sha256": "7589e2bb63c932402bac5a535c1685513801ae02a3452c9667387343f883b647",
+      "bytes": 15262
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/028.txt",
+      "sha256": "f1f24254c6613320b325cde3951067af254b6907d9598e07d8a04c277738e640",
+      "bytes": 19874
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/029.txt",
+      "sha256": "18318535a72b84924c01c680e3c79b1202fda38cafdbcd7162082b813872dce5",
+      "bytes": 7974
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/030.txt",
+      "sha256": "fdd33cd1765ec817c5dddd6226522565c0d54e8f4589fa57622dfde5819ec46f",
+      "bytes": 13504
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/031.txt",
+      "sha256": "2fa49e92b9a5b9140a1c0944ac35d06defed65938a7096e75f80526e2030e50b",
+      "bytes": 23215
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/032.txt",
+      "sha256": "36025de60d0017ba5e4141c1ad917a3d034c6aec24e82ad532cccf46d5e8bfa4",
+      "bytes": 19110
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/033.txt",
+      "sha256": "313efbc266b66162e7655c5b36b1675f2106c0e199cb3a8f645b932235258793",
+      "bytes": 18471
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/034.txt",
+      "sha256": "e2326f750905f854d685dbd4cb4045d00a8f5789d31689e48b9c342dacbb9bc3",
+      "bytes": 21218
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/035.txt",
+      "sha256": "463c577c3d1630297e45de5bbc4122150bfb7d2d8b4c406d0084c675e70dfc92",
+      "bytes": 15922
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/036.txt",
+      "sha256": "fdf3280c466e3ce850968891964bf4a1409f6ffe2759a26a7b180814bea75b71",
+      "bytes": 5676
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/037.txt",
+      "sha256": "d1630989eed8245520b4b966e3dd346a10ae4dfc1a9996838562f0a50c3ff26e",
+      "bytes": 21183
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/038.txt",
+      "sha256": "8ec6f7aa3f1bff32f03be13dd2f470a7e06db9c26ed2052ef308393c64989a16",
+      "bytes": 21090
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/039.txt",
+      "sha256": "cb6f99d9e6e2516c6605d26e28255900f4f393c0593bc98c2c8c7a739e1d1ac7",
+      "bytes": 30524
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/040.txt",
+      "sha256": "ab10d5ec309e345d2ba0d46ea8882b30d5a638ce11adab9e4528a2394ee02161",
+      "bytes": 14109
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/041.txt",
+      "sha256": "ab7404678cb20e5a5fe81e6d28417806959b5cd4cd47edc18271f86439e9f0d5",
+      "bytes": 20699
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/042.txt",
+      "sha256": "a96b3bb00c465c06a3a9a34c5d48640c1c545eb6d8c9d903341f9f5217f9ab0f",
+      "bytes": 21758
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/043.txt",
+      "sha256": "510bb66ae148d048c2647313d23d2a509509f3b9ae59c9947854baef086d158c",
+      "bytes": 21945
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/044.txt",
+      "sha256": "4056d127e80e21d9b68fd3a899e36f7ff62fdd4d199c5300411dfd8ff6944e0c",
+      "bytes": 13585
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/045.txt",
+      "sha256": "85c475d683f590703da0b0f79490a1e7343cd473fb5104fa5e3fa496d5a14048",
+      "bytes": 6982
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/046.txt",
+      "sha256": "9324f0e45109875ea9aac8ac7e0e51eb933757cb3c02ca4e0f72ce5691a41ae4",
+      "bytes": 20214
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/047.txt",
+      "sha256": "2e0e745a461dc96f9cb88301c7ad1a9ad75307889ccd0adb7e80d80a1c515664",
+      "bytes": 14310
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/048.txt",
+      "sha256": "8d88b7f3dda249682e08d2553b0d723b7e882919c9becb79e859ce6bf46adbbd",
+      "bytes": 19390
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/049.txt",
+      "sha256": "eba78944865317945c67b988bf1f9dc5f951ccaf62c8fc85cfe53d9a730bd806",
+      "bytes": 20278
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/050.txt",
+      "sha256": "108f4d2b1936a3dea17f645523ff70bcf0eb2a48f44aa0eafb26bf295488cace",
+      "bytes": 23998
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/051.txt",
+      "sha256": "9f88897264da86419ea5efc445df8453bf5ab5f12669775c388ab542a27c2fca",
+      "bytes": 27251
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/052.txt",
+      "sha256": "608687872097600ca6c0d0e52a08639a3d413ff55385f280ef01ea14d2514f0f",
+      "bytes": 18392
+    },
+    {
+      "path": "books/pg-730-oliver-twist/chapters/053.txt",
+      "sha256": "f7df44729d7f1ea9801e9f4c724a1b71e41c760d9907dbcba8cc7fe4599e355e",
+      "bytes": 8966
+    }
+  ]
+}
