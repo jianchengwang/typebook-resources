@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-25-word-orbit-motion",
+  "revision": "2026-12-26-live2d-expressions",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -27,13 +27,13 @@
     },
     "live2d": {
       "path": "catalogs/live2d.json",
-      "bytes": 4770,
-      "sha256": "2e69ecbc61a426b21b0398dd2302d4d250141ed1d5fa94dde85084551ea76d92"
+      "bytes": 4779,
+      "sha256": "2f44bc15d9f17bf17e98fe41e2d95cbaea98c3c3aeb84df47e86338cc83d41ed"
     },
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 437,
-      "sha256": "7f39a9b54b6e42e1a4f368b7b1bc37a0ab83acf9bec6120f61c2957e23113167"
+      "sha256": "785d0649fad3d016a114dd2ca764745a8dc941da3ee2e16c07ecf98da0b92031"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -55,7 +55,7 @@
     "default": {
       "path": "profiles/default.json",
       "bytes": 247951,
-      "sha256": "7fda6b04d9206f746820237a32bd5aaa5b0536868041509b9f1b2aaae3f47a8b"
+      "sha256": "74a297e2545951083b87d844a257bc09704a04e75031331b1902e846793dcb4e"
     }
   },
   "counts": {
@@ -67,7 +67,7 @@
     "dictionaries": 57,
     "dictionary_entries": 85547,
     "live2d_models": 11,
-    "live2d_files": 179,
+    "live2d_files": 203,
     "cloudflare_objects_verified": 217,
     "archived_standalone_books": 100,
     "archived_standalone_chapters": 100,
@@ -77,7 +77,7 @@
     "skills": 5,
     "apps": 14
   },
-  "total_bytes": 375730238,
+  "total_bytes": 375885954,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 331673,
-    "sha256": "034a87432ec6585984fec3488a88754a78326b6c89cc160a0c2ceb51e1d80067"
+    "bytes": 332355,
+    "sha256": "c1741cccd67a5ad31694cbabefe06e4681892e90899693932b086d928c03ad90"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 980775,
-    "sha256": "a60a473b9de541cf2b54450ca3f4c9d608fb0f4487e887888aaa76a348ac2a3e"
+    "bytes": 983282,
+    "sha256": "b0192bfb552621e69670b8b32b201c448c43247667274d21e838455c29f4f2d3"
   }
 }

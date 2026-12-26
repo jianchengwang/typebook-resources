@@ -16,7 +16,7 @@ its own application repository.
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
 | Study skills | 5 packages, 27 activities and 69 ready-to-use examples in English, simplified Chinese and Japanese |
 | [Featured apps](apps/README.md) | Eleven copyable web apps, each with complete English, Chinese and Japanese sources |
-| Live2D models | 11 models, 191 files |
+| Live2D models | 11 models, 203 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 
 Original books:
@@ -184,6 +184,12 @@ a letter, point and lift a book page, or raise a magnifier and hold out a hand.
 The magnifier and its grip now turn together at the frog’s elbow, without stretching.
 Each gesture uses its own Cubism parameter, plays once only on request and returns
 to idle; with reduced motion the same control shows a still pose instead.
+Two additional facial performances per character use the paired
+`TypeBookExpression` and `TypeBookExpressionStill` groups. All three smile
+with their eyes, and each has a second expression (a wink, a thoughtful pause,
+or a moment of discovery). Their original watercolor textures are unchanged.
+The head meshes now have 625 vertices each, with secondary movement at the
+ears, hair and sprout. Existing hand actions retain their slots.
 A normal TypeBook reload upgrades previously
 imported copies of the official characters without reimporting them. These optional profiles do not replace Lafei or change existing choices.
 

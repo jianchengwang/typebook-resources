@@ -48,6 +48,30 @@
           "FadeInTime": 0,
           "FadeOutTime": 0
         }
+      ],
+      "TypeBookExpression": [
+        {
+          "File": "motions/delight.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.18
+        },
+        {
+          "File": "motions/wink.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.18
+        }
+      ],
+      "TypeBookExpressionStill": [
+        {
+          "File": "motions/delight-pose.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "motions/wink-pose.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
       ]
     }
   },
