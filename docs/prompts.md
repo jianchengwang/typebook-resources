@@ -1,6 +1,6 @@
 # Study skill packages
 
-[The study catalog](../catalogs/skills.json) lists five installable packages.
+[The study catalog](../catalogs/skills.json) lists nine installable packages.
 Each record identifies a command, a revision, an activity count and two files.
 Check each file's relative path, byte length and SHA-256 before loading it.
 
@@ -11,7 +11,7 @@ Check each file's relative path, byte length and SHA-256 before loading it.
   of `en`, `zh-CN` and `ja`. The object's `type` matches the activity's `output`.
   Open it directly with the matching widget or artifact renderer.
 
-Once installed, 23 of the 27 activities can open an example without a model or
+Once installed, 35 of the 39 activities can open an example without a model or
 network request. The host supplies the controls, grading, game engine and
 speech. Listening needs an available voice. Generating new content or sending
 an optional follow-up to a model is a separate action.
@@ -27,6 +27,10 @@ in English.
 | --- | --- | --- |
 | `/english` | Open the hotel cards and corrections. Compare “two night” with “two nights”. Rebuild the request from the sentence chunks. | The four-question quiz distinguishes leaving bags from picking them up. Enter `nights`, arrange “Could I leave my bags here until three?” and choose “I'll pick them up at three.” Check each explanation. |
 | `/english` | Open the verb timeline. Predict the verb for an action in progress, move to “Right now”, then choose the river. Listen and type the sentence. | See “Right now, I am taking a photo by the river.” Replace `I` with `Mia` before revealing “Right now, Mia is taking a photo by the river.” Changing place alone preserves the verb. |
+| `/novel` | Read the ferry scene one line at a time. Separate the evidence from your prediction, then unpack the final sentence. | The three pieces of evidence support a limited inference. The reader cannot tell who marked the timetable or why. The chunks reconstruct the original sentence exactly. |
+| `/roleplay` | Listen to the bicycle shop worker and try your own reply before revealing a model. Move the slider to the proposed time. | The next task uses the new time. Ask for clarification, negotiate a solution and identify a useful reply in a different situation. |
+| `/repair` | Compare the questions and statements, then try the three new exercises. | The corrected examples preserve the meaning. The retry combines a choice, a missing word and a sentence to put in order. |
+| `/listening` | Listen before showing the transcript. Identify the new departure time, platform and seat. | The answers are 9:50, platform 13 and seat 16. The platform comes first. Switching announcements hides the previous transcript and explanation. |
 | `/typing` | Type the bakery story, focus drill and dialogue. | The title stays outside the typing area. The three bodies contain 60, 51 and 62 English words. The drill revisits `bake`, `wait` and `share`. Dialogue turns start on separate lines. |
 | `/create` | Turn the storybook pages, present the puddle slides and swap the names on the umbrella whiteboard. | Follow Mia's paper boat from launch to rescue in five pages. Translations appear only in Chinese and Japanese editions. The slides distinguish observation from prediction. The board opens on its own and shows who lends to whom. |
 | `/create` | On the umbrella page, offer a pen, then ask to borrow it. | The first choice explains the mistake. The retry succeeds. Both verbs are available as game cards. Listen, type and save target the selected English sentence. The question and image controls prepare editable prompts for confirmation. |
@@ -89,6 +93,9 @@ label and `{time.verb}` reads the selected option's `verb` field. Give all
 options in one control the same fields and distinct labels.
 
 Use `example` for a complete English sentence that can be spoken and typed.
+For a listening task, add `"listenFirst":true` to its `example` block. A reader
+can play the audio and reveal the transcript independently. Keep the answer
+out of the visible question, label and hint. The host starts no audio on load.
 Use `text` for a short explanation and `reveal` for a transfer task with a
 hidden answer. A `columns` block can group two or three of these leaves.
 Keep the task usable on a narrow screen. Check each combination for sense
@@ -123,8 +130,8 @@ without any HTML sample or slide instructions.
 
 Increment the revision of each changed package. Keep `skill.json` within
 100,000 bytes and its guide within 12,000 bytes. Run the checks from the
-repository root. A clean rebuild has five skill packages, 69 localized
-examples and seven editable web apps in three languages.
+repository root. A clean rebuild has nine skill packages with 105 localized
+examples across three languages.
 
 ```sh
 python3 tools/rebuild_skills.py --write

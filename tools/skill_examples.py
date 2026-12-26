@@ -83,6 +83,9 @@ def explore(example):
     def leaf(block):
         require(isinstance(block, dict) and block.get("type") in ("text", "example", "reveal"),
                 "Expected a text, example or reveal block")
+        if "listenFirst" in block:
+            require(block["type"] == "example" and block["listenFirst"] is True, "Invalid listening example")
+            block = {key: value for key, value in block.items() if key != "listenFirst"}
         row(block, type=7, text=400, **({"label": 80} if block["type"] == "reveal" else {}))
         def longest(match):
             key, field = match[1], match[2] or "label"

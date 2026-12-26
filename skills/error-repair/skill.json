@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "id": "error-repair",
+  "revision": 1,
+  "command": "repair",
+  "title_i18n": {
+    "en": "Fix recurring mistakes",
+    "zh-CN": "常见错句复练",
+    "ja": "くり返すミスの復習"
+  },
+  "description_i18n": {
+    "en": "Find one pattern across several sentences, see how it changes and try it again in a different situation.",
+    "zh-CN": "从几句英文中找出共同的错因，比较句型变化，再换一个场景检验自己。",
+    "ja": "複数の文に共通する間違いを見つけ、形の変化を確かめて、別の場面でもう一度試します。"
+  },
+  "example_i18n": {
+    "en": "I didn’t saw the sign. Did we missed the bus? Why did she left so early?",
+    "zh-CN": "这几句有什么共同问题？I didn’t saw the sign. Did we missed the bus? Why did she left so early?",
+    "ja": "この三文に共通するミスは何ですか。I didn’t saw the sign. Did we missed the bus? Why did she left so early?"
+  },
+  "activities": [
+    {
+      "id": "pattern",
+      "title_i18n": {
+        "en": "Find the pattern",
+        "zh-CN": "找出共同错因",
+        "ja": "共通点を探す"
+      },
+      "output": "correction",
+      "instruction": "Use the learner’s supplied sentences to identify one repeated error. Preserve the wording and intended meaning. For each correction name the precise cue, make the smallest useful edit and offer a concrete self-check. Ask for a short sample when it is missing.",
+      "demo_i18n": {
+        "en": {
+          "type": "correction",
+          "title": "Which verb carries the past?",
+          "items": [
+            {
+              "original": "I didn’t saw the sign.",
+              "revised": "I didn’t see the sign.",
+              "why": "In “I saw the sign”, saw marks the past. In the negative, didn’t already marks it. Say didn’t, then use see."
+            },
+            {
+              "original": "Did we missed the bus?",
+              "revised": "Did we miss the bus?",
+              "why": "The question starts with Did. Look past the subject we and check the next verb. Drop the extra -ed from missed."
+            },
+            {
+              "original": "Why did she left so early?",
+              "revised": "Why did she leave so early?",
+              "why": "Why comes before did, but the pattern stays the same. After did she, use the base form leave. The plain statement would be “She left early.”"
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "correction",
+          "title": "谁来表示过去？",
+          "items": [
+            {
+              "original": "I didn’t saw the sign.",
+              "revised": "I didn’t see the sign.",
+              "why": "肯定句 I saw the sign 用 saw 表示过去。否定句中 didn’t 已经表示过去，后面的动词用原形 see。"
+            },
+            {
+              "original": "Did we missed the bus?",
+              "revised": "Did we miss the bus?",
+              "why": "开头的 Did 已经表示过去。越过主语 we 看后面的动词，把 missed 多出来的 -ed 去掉。"
+            },
+            {
+              "original": "Why did she left so early?",
+              "revised": "Why did she leave so early?",
+              "why": "Why 虽然放在 did 前面，规则仍然一样。did she 后接原形 leave。改回陈述句时可以说 She left early."
+            }
+          ]
+        },
+        "ja": {
+          "type": "correction",
+          "title": "過去を示す動詞はどれ？",
+          "items": [
+            {
+              "original": "I didn’t saw the sign.",
+              "revised": "I didn’t see the sign.",
+              "why": "肯定文 I saw the sign では saw が過去を示します。否定文では didn’t が過去を示すので、後ろは原形の see です。"
+            },
+            {
+              "original": "Did we missed the bus?",
+              "revised": "Did we miss the bus?",
+              "why": "文頭の Did が過去を示します。主語の we の次の動詞に注目して、missed から -ed を取りましょう。"
+            },
+            {
+              "original": "Why did she left so early?",
+              "revised": "Why did she leave so early?",
+              "why": "Why が did の前にあっても同じです。did she の後ろには原形 leave を使います。普通の肯定文なら She left early. です。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "contrast",
+      "title_i18n": {
+        "en": "Change the sentence",
+        "zh-CN": "变换句型",
+        "ja": "文の形を変える"
+      },
+      "output": "explore",
+      "instruction": "Build a one-variable contrast for the selected mistake. Keep the meaning and vocabulary stable while one feature changes. Give each position a short diagnostic cue, a correct spoken example and a hidden transfer example using a different verb or noun.",
+      "demo_i18n": {
+        "en": {
+          "type": "explore",
+          "title": "One trip, three sentence forms",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Start with “Sam took the train.” Switch the form. Decide which word now carries the past. Then try the same change with “Mina found the keys.”"
+            },
+            {
+              "type": "tabs",
+              "id": "form",
+              "label": "Sentence form",
+              "options": [
+                {
+                  "label": "Statement",
+                  "line": "Sam took the train.",
+                  "cue": "There is no helper verb. Took marks the past.",
+                  "test": "Mina found the keys."
+                },
+                {
+                  "label": "Negative",
+                  "line": "Sam didn’t take the train.",
+                  "cue": "Didn’t marks the past. Take returns to its base form.",
+                  "test": "Mina didn’t find the keys."
+                },
+                {
+                  "label": "Question",
+                  "line": "Did Sam take the train?",
+                  "cue": "Did goes before Sam and carries the past. Take stays in the base form.",
+                  "test": "Did Mina find the keys?"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{form.line}"
+            },
+            {
+              "type": "text",
+              "text": "{form.cue}"
+            },
+            {
+              "type": "reveal",
+              "label": "Check your sentence about Mina",
+              "text": "{form.test}"
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "explore",
+          "title": "一次出行，三种句型",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "从 Sam took the train. 开始切换句型。找出哪个词表示过去，再用 Mina found the keys. 做相同变换。"
+            },
+            {
+              "type": "tabs",
+              "id": "form",
+              "label": "句型",
+              "options": [
+                {
+                  "label": "肯定句",
+                  "line": "Sam took the train.",
+                  "cue": "这里没有助动词，过去时由 took 表示。",
+                  "test": "Mina found the keys."
+                },
+                {
+                  "label": "否定句",
+                  "line": "Sam didn’t take the train.",
+                  "cue": "didn’t 表示过去，take 恢复原形。",
+                  "test": "Mina didn’t find the keys."
+                },
+                {
+                  "label": "疑问句",
+                  "line": "Did Sam take the train?",
+                  "cue": "Did 放在 Sam 前面表示过去，take 仍用原形。",
+                  "test": "Did Mina find the keys?"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{form.line}"
+            },
+            {
+              "type": "text",
+              "text": "{form.cue}"
+            },
+            {
+              "type": "reveal",
+              "label": "核对米娜的例句",
+              "text": "{form.test}"
+            }
+          ]
+        },
+        "ja": {
+          "type": "explore",
+          "title": "同じ移動を三つの文型で",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Sam took the train. から文の形を変えます。どの語が過去を示すか考え、Mina found the keys. でも同じ変化を試しましょう。"
+            },
+            {
+              "type": "tabs",
+              "id": "form",
+              "label": "文の形",
+              "options": [
+                {
+                  "label": "肯定文",
+                  "line": "Sam took the train.",
+                  "cue": "ここには助動詞がありません。took が過去を示します。",
+                  "test": "Mina found the keys."
+                },
+                {
+                  "label": "否定文",
+                  "line": "Sam didn’t take the train.",
+                  "cue": "didn’t が過去を示し、take は原形に戻ります。",
+                  "test": "Mina didn’t find the keys."
+                },
+                {
+                  "label": "疑問文",
+                  "line": "Did Sam take the train?",
+                  "cue": "Did が Sam の前で過去を示します。take は原形のままです。",
+                  "test": "Did Mina find the keys?"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{form.line}"
+            },
+            {
+              "type": "text",
+              "text": "{form.cue}"
+            },
+            {
+              "type": "reveal",
+              "label": "ミナの文を確認する",
+              "text": "{form.test}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "retry",
+      "title_i18n": {
+        "en": "Try a new context",
+        "zh-CN": "换个场景再练",
+        "ja": "別の場面で試す"
+      },
+      "output": "practice",
+      "instruction": "Test the same underlying pattern in new contexts with a controlled choice, a constrained blank or a short reorder. Keep hints free of the answer. Provide one concrete reason and a quick self-check after each response.",
+      "demo_i18n": {
+        "en": {
+          "type": "practice",
+          "title": "A shift at the bakery",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "Ask whether the baker made enough bread yesterday.",
+              "options": [
+                "Did the baker made enough bread yesterday?",
+                "Did the baker make enough bread yesterday?",
+                "Does the baker make enough bread every day?"
+              ],
+              "answer": "Did the baker make enough bread yesterday?",
+              "hint": "Check where the past is marked. Match the time in the question.",
+              "why": "Did marks the past, so make stays in the base form. “Every day” asks about a habit."
+            },
+            {
+              "kind": "fill",
+              "prompt": "Use the right form of buy. We didn’t ___ any flour yesterday.",
+              "answers": [
+                "buy"
+              ],
+              "hint": "Check the helper immediately before the gap.",
+              "why": "Didn’t already tells us about the past. Use buy here. In a positive sentence you could say “We bought flour.”"
+            },
+            {
+              "kind": "order",
+              "prompt": "Ask why the shop closed early. Start with the question word.",
+              "order": [
+                "Why",
+                "did",
+                "the shop",
+                "close",
+                "early?"
+              ],
+              "hint": "Place the past-tense helper before the subject.",
+              "why": "Why did the shop close early? Did comes before the subject. Close follows it in the base form."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "practice",
+          "title": "面包店的一天",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "问面包师昨天有没有做够面包。",
+              "options": [
+                "Did the baker made enough bread yesterday?",
+                "Did the baker make enough bread yesterday?",
+                "Does the baker make enough bread every day?"
+              ],
+              "answer": "Did the baker make enough bread yesterday?",
+              "hint": "核对时间，再找表示过去的那个词。",
+              "why": "Did 已表示过去，make 保持原形。every day 问的是习惯。"
+            },
+            {
+              "kind": "fill",
+              "prompt": "把 buy 改成合适的形式。We didn’t ___ any flour yesterday.",
+              "answers": [
+                "buy"
+              ],
+              "hint": "留意空格前的助动词。",
+              "why": "didn’t 已经交代过去，所以空格填 buy。肯定句可以说 We bought flour."
+            },
+            {
+              "kind": "order",
+              "prompt": "问店铺为什么提早关门。把疑问词放在开头。",
+              "order": [
+                "Why",
+                "did",
+                "the shop",
+                "close",
+                "early?"
+              ],
+              "hint": "表示过去的助动词要放在主语前。",
+              "why": "Why did the shop close early? 先放 did，再放主语 the shop，后面接原形 close。"
+            }
+          ]
+        },
+        "ja": {
+          "type": "practice",
+          "title": "パン屋での一日",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "パン職人が昨日十分なパンを焼いたか尋ねます。",
+              "options": [
+                "Did the baker made enough bread yesterday?",
+                "Did the baker make enough bread yesterday?",
+                "Does the baker make enough bread every day?"
+              ],
+              "answer": "Did the baker make enough bread yesterday?",
+              "hint": "尋ねたい時点と、過去を示す語を確認しましょう。",
+              "why": "Did が過去を示すので make は原形です。every day は習慣を尋ねる言い方です。"
+            },
+            {
+              "kind": "fill",
+              "prompt": "buy を適切な形にしてください。We didn’t ___ any flour yesterday.",
+              "answers": [
+                "buy"
+              ],
+              "hint": "空欄の直前の助動詞に注目しましょう。",
+              "why": "didn’t で過去だとわかるので、ここは buy です。肯定文なら We bought flour. と言えます。"
+            },
+            {
+              "kind": "order",
+              "prompt": "店がなぜ早く閉まったか尋ねます。疑問詞から始めましょう。",
+              "order": [
+                "Why",
+                "did",
+                "the shop",
+                "close",
+                "early?"
+              ],
+              "hint": "過去を示す助動詞を主語の前に置きます。",
+              "why": "Why did the shop close early? では did が主語の前に、原形の close が主語の後に来ます。"
+            }
+          ]
+        }
+      },
+      "sizes": [
+        2,
+        3,
+        5
+      ]
+    }
+  ]
+}

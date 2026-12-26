@@ -14,7 +14,7 @@ its own application repository.
 | Books | 177 entries, including 17 course books and 160 library books (60 general classics, 96 English originals for young readers, 3 retained books and one 64-story anthology). 4,605 public reading sections. 100 standalone records retained for compatibility |
 | Dictionaries | 48 dictionaries, 82,295 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
-| Study skills | 5 packages, 27 activities and 69 ready-to-use examples in English, simplified Chinese and Japanese |
+| Study skills | 9 packages, 39 activities and 105 ready-to-use examples in English, simplified Chinese and Japanese |
 | [Featured apps](apps/README.md) | Eleven copyable web apps, each with complete English, Chinese and Japanese sources |
 | Live2D models | 12 models, 220 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
@@ -103,13 +103,18 @@ links all twelve pages, with instructions for editing and verification.
 ## Activity packages
 
 Choose a package from the [study catalog](catalogs/skills.json), open an
-activity, then try its built-in example. Once installed, every activity
-has an example that opens without a model request. To make a new exercise,
+activity and try an example. Once installed, 35 activities include examples
+that open without a model request. The four game design activities provide
+creation guides. To make a new exercise,
 choose a topic and level, or supply your own material.
 
 | Package | Command | Try it |
 | --- | --- | --- |
 | [English coach](skills/english-coach/SKILL.md) | `/english` | Explore tenses on a timeline, learn hotel phrases, correct a request, unpack a sentence or try a quiz |
+| [Spoiler-free reading](skills/novel-companion/SKILL.md) | `/novel` | Follow a clue, unpack one sentence and test an inference against the lines you have read |
+| [Speaking practice](skills/roleplay-studio/SKILL.md) | `/roleplay` | Arrange a replacement bike before a ferry leaves, ask a follow-up question and confirm the plan |
+| [Error repair](skills/error-repair/SKILL.md) | `/repair` | Spot a recurring mistake, contrast two forms and try a new sentence |
+| [Listening for detail](skills/listening-lab/SKILL.md) | `/listening` | Distinguish similar sounds, hear a changed departure time and practise reading a number back |
 | [Typing studio](skills/typing-coach/SKILL.md) | `/typing` | Type a bakery story, practise three recurring words or play out a dialogue |
 | [Creative studio](skills/creative-studio/SKILL.md) | `/create` | Read a storybook, present a science lesson, edit a diagram or save drafts in a reading journal |
 | [Web game development](skills/develop-web-game/SKILL.md) | `/game` | Design and refine games using TypeBook players. Play existing games in the app library. |

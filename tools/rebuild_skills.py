@@ -19,7 +19,7 @@ SUPPORT = {'tools/app_runtime.py','tests/test_app_runtime.py','apps/runtime.json
 SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
 OUTPUTS = {'flashcards': 8, 'correction': 0, 'sentence': 0, 'practice': 6, 'explore': 0, 'game': 0,
            'typing': 900, 'storybook': 12, 'slides': 12, 'whiteboard': 0, 'html': 0}
-ORDER = ('english', 'typing', 'create', 'app')
+ORDER = ('english', 'novel', 'roleplay', 'repair', 'listening', 'typing', 'create', 'app', 'game')
 HEAD = {'schema_version', 'id', 'command', 'revision', 'title_i18n', 'description_i18n'}
 RESERVED = {'story', 'type', 'board', 'ppt', 'html', 'open', 'voice', 'file', 'image', 'read',
             'draw', 'quiz', 'grammar', 'passage', 'correct', 'tale', 'include', 'skills', 'skill'}
@@ -189,7 +189,7 @@ def make_plan(root):
             entry.setdefault('category', 'documentation')
         entry.setdefault('category', 'catalog' if path in (CATALOG, featured_apps.CATALOG) else 'tooling')
     if any(not (root / p).exists() or (root / p).read_bytes() != outputs[p] for p in (CATALOG, featured_apps.CATALOG)):
-        manifest['revision'] = '2026-12-25-word-orbit-motion'
+        manifest['revision'] = '2026-12-26-reading-and-speaking'
     manifest['catalogs']['skills'] = {'path': CATALOG}
     manifest['catalogs']['apps'] = {'path': featured_apps.CATALOG}
     manifest.update(counts=summary, files=list(recorded.values()))

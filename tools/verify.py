@@ -232,7 +232,10 @@ def main():
         "articles": len(catalogs["articles"]), "collections": len(catalogs["collections"]),
         "skills": len(skills), "skill_activities": sum(row["count"] for row in skills),
         "featured_apps": len(apps), "app_sources_verified": len(app_sources),
-        "offline_skill_examples": sum(row["count"] for row in skills) * 3,
+        "offline_skill_examples": sum(
+            len(activity.get("demo_i18n", {})) for row in skills
+            for activity in json.loads((ROOT / row["body"]["path"]).read_text())["activities"]
+        ),
         "models": len(catalogs["live2d"]),
         "model_dependencies_verified": dependencies, "default_profile_bytes": profile["payload_bytes"]
     }, indent=2))

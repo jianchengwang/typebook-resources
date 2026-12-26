@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "id": "roleplay-studio",
+  "revision": 1,
+  "command": "roleplay",
+  "title_i18n": {
+    "en": "Speaking practice",
+    "zh-CN": "情景口语陪练",
+    "ja": "場面別の会話練習"
+  },
+  "description_i18n": {
+    "en": "Take one side of a conversation. Hear your partner, answer aloud and try a different plan when something changes.",
+    "zh-CN": "选一个角色，听对方怎么说，自己先开口。遇到误会或计划变化时，试试另一种回答。",
+    "ja": "片方の役になって相手の台詞を聞き、自分で返答します。聞き違いや予定の変更にも対応してみましょう。"
+  },
+  "example_i18n": {
+    "en": "My rental bike has a flat tire. I need to reach the ferry by noon. Let me ask for a replacement and confirm where to meet.",
+    "zh-CN": "租来的自行车爆胎了，我得在中午前赶到码头。请陪我练习换车并确认交接地点。",
+    "ja": "レンタサイクルがパンクしました。正午までに船着き場に着く必要があります。交換の依頼と待ち合わせ場所の確認を練習したいです。"
+  },
+  "activities": [
+    {
+      "id": "turns",
+      "title_i18n": {
+        "en": "Take your turn",
+        "zh-CN": "轮到你说",
+        "ja": "自分の番で答える"
+      },
+      "output": "explore",
+      "instruction": "Create a sequence of English partner lines using a slider. The learner must have a reason to answer each turn. Put a short speaking goal beside each line and hide one possible reply plus a fresh detail for a second try.",
+      "demo_i18n": {
+        "en": {
+          "type": "explore",
+          "title": "A flat tire before the ferry",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "You call the bike shop. Reach the ferry by noon. Play one line, say your reply aloud, then compare it with the sample. Move to the next turn when ready."
+            },
+            {
+              "type": "slider",
+              "id": "turn",
+              "label": "Your call",
+              "options": [
+                {
+                  "label": "Explain",
+                  "partner": "Harbor Bikes. How can I help?",
+                  "goal": "Say what you rented and what went wrong.",
+                  "reply": "Hi, I rented a bike this morning, and the back tire is flat.",
+                  "retry": "Try again with a broken chain."
+                },
+                {
+                  "label": "Negotiate",
+                  "partner": "We can repair it by one. Would that work?",
+                  "goal": "One is too late. Give your deadline and ask for another bike.",
+                  "reply": "I need to reach the ferry by noon. Could I get a replacement sooner?",
+                  "retry": "Try asking for a lift instead."
+                },
+                {
+                  "label": "Confirm",
+                  "partner": "We can bring a bike to the east gate at eleven thirty.",
+                  "goal": "Read the exact location and time back to the shop.",
+                  "reply": "Just to check, shall I meet you at the east gate at eleven thirty?",
+                  "retry": "Try the same check for the west gate at eleven forty."
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{turn.partner}"
+            },
+            {
+              "type": "text",
+              "text": "{turn.goal}"
+            },
+            {
+              "type": "reveal",
+              "label": "Compare your reply",
+              "text": "{turn.reply}\n{turn.retry}"
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "explore",
+          "title": "赶船前爆胎了",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "你打电话给租车店，要在中午前赶到码头。每次听一句，先自己开口，再看参考回答。准备好后进入下一轮。"
+            },
+            {
+              "type": "slider",
+              "id": "turn",
+              "label": "通话进度",
+              "options": [
+                {
+                  "label": "说明情况",
+                  "partner": "Harbor Bikes. How can I help?",
+                  "goal": "说清租的是什么，出了什么问题。",
+                  "reply": "Hi, I rented a bike this morning, and the back tire is flat.",
+                  "retry": "再试一次，这回是车链断了。"
+                },
+                {
+                  "label": "协商办法",
+                  "partner": "We can repair it by one. Would that work?",
+                  "goal": "一点来不及。说明最迟几点要到，再问能否换车。",
+                  "reply": "I need to reach the ferry by noon. Could I get a replacement sooner?",
+                  "retry": "换个办法，问对方能否送你一程。"
+                },
+                {
+                  "label": "核对安排",
+                  "partner": "We can bring a bike to the east gate at eleven thirty.",
+                  "goal": "复述具体地点和时间，向店员确认。",
+                  "reply": "Just to check, shall I meet you at the east gate at eleven thirty?",
+                  "retry": "再确认一次，改成十一点四十分在西门见。"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{turn.partner}"
+            },
+            {
+              "type": "text",
+              "text": "{turn.goal}"
+            },
+            {
+              "type": "reveal",
+              "label": "对照参考回答",
+              "text": "{turn.reply}\n{turn.retry}"
+            }
+          ]
+        },
+        "ja": {
+          "type": "explore",
+          "title": "船に乗る前にパンク",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "正午までに船着き場に行くため、自転車店に電話します。一文ずつ聞き、声に出して答えてから例を確認し、次へ進みましょう。"
+            },
+            {
+              "type": "slider",
+              "id": "turn",
+              "label": "電話の流れ",
+              "options": [
+                {
+                  "label": "状況を伝える",
+                  "partner": "Harbor Bikes. How can I help?",
+                  "goal": "何を借りて、どう困っているか伝えましょう。",
+                  "reply": "Hi, I rented a bike this morning, and the back tire is flat.",
+                  "retry": "今度はチェーンが切れたとして伝えましょう。"
+                },
+                {
+                  "label": "相談する",
+                  "partner": "We can repair it by one. Would that work?",
+                  "goal": "1時では間に合いません。期限を伝えて代わりの自転車を頼みましょう。",
+                  "reply": "I need to reach the ferry by noon. Could I get a replacement sooner?",
+                  "retry": "別の案として、車で送ってもらえるか聞きましょう。"
+                },
+                {
+                  "label": "確認する",
+                  "partner": "We can bring a bike to the east gate at eleven thirty.",
+                  "goal": "場所と時刻を復唱して、お店に確認しましょう。",
+                  "reply": "Just to check, shall I meet you at the east gate at eleven thirty?",
+                  "retry": "今度は11時40分に西門で会うことを確認しましょう。"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{turn.partner}"
+            },
+            {
+              "type": "text",
+              "text": "{turn.goal}"
+            },
+            {
+              "type": "reveal",
+              "label": "返答例と比べる",
+              "text": "{turn.reply}\n{turn.retry}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "clarify",
+      "title_i18n": {
+        "en": "Clear up a misunderstanding",
+        "zh-CN": "化解误会",
+        "ja": "聞き違いを解消する"
+      },
+      "output": "flashcards",
+      "instruction": "Make a small set of useful clarification moves. Give each move a distinct conversational purpose, an English phrase and a short contextual English example. Cover asking for a repeat, checking a detail and correcting a misunderstanding politely.",
+      "demo_i18n": {
+        "en": {
+          "type": "flashcards",
+          "title": "Keep the conversation going",
+          "items": [
+            {
+              "term": "Could you say that again?",
+              "meaning": "Ask for the whole message again when you missed it.",
+              "example": "The signal cut out. Could you say that again?"
+            },
+            {
+              "term": "Did you say … or …?",
+              "meaning": "Check just two possibilities. Stress the part that changes.",
+              "example": "Did you say the east gate or the west gate?"
+            },
+            {
+              "term": "What I meant was …",
+              "meaning": "Restate your meaning when the other person understood something else.",
+              "example": "What I meant was that I need to be there by noon."
+            },
+            {
+              "term": "Just to check, …",
+              "meaning": "Repeat the agreement and invite a correction.",
+              "example": "Just to check, are we meeting outside the station?"
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "flashcards",
+          "title": "没听清时怎么接话",
+          "items": [
+            {
+              "term": "Could you say that again?",
+              "meaning": "整句没听清时，请对方再说一次。",
+              "example": "The signal cut out. Could you say that again?"
+            },
+            {
+              "term": "Did you say … or …?",
+              "meaning": "在两种可能之间确认，重读不同的部分。",
+              "example": "Did you say the east gate or the west gate?"
+            },
+            {
+              "term": "What I meant was …",
+              "meaning": "对方理解错了时，换个说法解释自己的意思。",
+              "example": "What I meant was that I need to be there by noon."
+            },
+            {
+              "term": "Just to check, …",
+              "meaning": "复述双方的约定，请对方确认。",
+              "example": "Just to check, are we meeting outside the station?"
+            }
+          ]
+        },
+        "ja": {
+          "type": "flashcards",
+          "title": "聞き取れなくても会話を続ける",
+          "items": [
+            {
+              "term": "Could you say that again?",
+              "meaning": "話全体を聞き逃したときに、もう一度お願いする表現です。",
+              "example": "The signal cut out. Could you say that again?"
+            },
+            {
+              "term": "Did you say … or …?",
+              "meaning": "二つの候補に絞って確認します。違う部分を強調しましょう。",
+              "example": "Did you say the east gate or the west gate?"
+            },
+            {
+              "term": "What I meant was …",
+              "meaning": "相手の受け取り方が違ったときに、自分の意図を言い直します。",
+              "example": "What I meant was that I need to be there by noon."
+            },
+            {
+              "term": "Just to check, …",
+              "meaning": "決まった内容を復唱し、間違いがあれば直してもらいます。",
+              "example": "Just to check, are we meeting outside the station?"
+            }
+          ]
+        }
+      },
+      "sizes": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "detour",
+      "title_i18n": {
+        "en": "Change of plan",
+        "zh-CN": "临场应变",
+        "ja": "予定の変更に対応する"
+      },
+      "output": "practice",
+      "instruction": "Write short, independent dialogues with a specific constraint. The learner chooses a reply that solves the stated problem and addresses the partner directly. Keep distractors polite and plausible. Explain which constraint makes the reply work.",
+      "demo_i18n": {
+        "en": {
+          "type": "practice",
+          "title": "What would you say next?",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "You must leave by noon. The clerk says, “It will be ready at one.” Ask for an earlier solution.",
+              "options": [
+                "Thanks. I’ll be back at one.",
+                "Could you call me after lunch?",
+                "Is there another bike I could take now?"
+              ],
+              "answer": "Is there another bike I could take now?",
+              "hint": "Which request could get you moving in time?",
+              "why": "Taking another bike now meets the deadline. The other replies leave you waiting until after noon."
+            },
+            {
+              "kind": "choice",
+              "prompt": "The line crackles during “Meet me at the … gate.” You heard the time. Ask only about the missing detail.",
+              "options": [
+                "Which gate did you say?",
+                "Did you say eleven thirty?",
+                "What color is the bike?"
+              ],
+              "answer": "Which gate did you say?",
+              "hint": "Think about which part of the meeting place is missing.",
+              "why": "“Which gate” pinpoints the location. There is no need to check a time you already heard."
+            },
+            {
+              "kind": "choice",
+              "prompt": "“I’m at the west gate,” says the driver. You agreed on the east gate. Keep the original plan politely.",
+              "options": [
+                "I’ll walk over to the west gate.",
+                "I’m at the east gate. Could you meet me here?",
+                "Could we meet at the station tomorrow?"
+              ],
+              "answer": "I’m at the east gate. Could you meet me here?",
+              "hint": "Keep both the time and place unchanged.",
+              "why": "The second line states your location and makes a polite request. The other plans move the meeting."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "practice",
+          "title": "下一句怎么说？",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "你最晚中午得出发。店员说 “It will be ready at one.” 怎样争取更早的解决办法？",
+              "options": [
+                "Thanks. I’ll be back at one.",
+                "Could you call me after lunch?",
+                "Is there another bike I could take now?"
+              ],
+              "answer": "Is there another bike I could take now?",
+              "hint": "哪种请求能让你及时出发？",
+              "why": "现在换一辆车才赶得上。其余回答都要等到中午以后。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "电话里 “Meet me at the … gate.” 那一段有杂音。时间听清了，只确认漏掉的信息。",
+              "options": [
+                "Which gate did you say?",
+                "Did you say eleven thirty?",
+                "What color is the bike?"
+              ],
+              "answer": "Which gate did you say?",
+              "hint": "想想会面地点还缺哪条信息。",
+              "why": "Which gate 直接问清地点。已经听清的时间不用再问。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "司机说 “I’m at the west gate.” 你们约在东门。怎样礼貌地请他按原计划过来？",
+              "options": [
+                "I’ll walk over to the west gate.",
+                "I’m at the east gate. Could you meet me here?",
+                "Could we meet at the station tomorrow?"
+              ],
+              "answer": "I’m at the east gate. Could you meet me here?",
+              "hint": "时间和地点都要沿用原来的约定。",
+              "why": "说明自己在东门，再礼貌地请司机过来。另外两个回答改变了原约定。"
+            }
+          ]
+        },
+        "ja": {
+          "type": "practice",
+          "title": "次にどう答えますか",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "遅くとも正午には出発します。店員の “It will be ready at one.” に対して早めの対応を頼みましょう。",
+              "options": [
+                "Thanks. I’ll be back at one.",
+                "Could you call me after lunch?",
+                "Is there another bike I could take now?"
+              ],
+              "answer": "Is there another bike I could take now?",
+              "hint": "時間に間に合いそうな提案を探しましょう。",
+              "why": "今すぐ別の自転車に乗れば間に合います。他の返答では正午を過ぎてしまいます。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "“Meet me at the … gate.” の途中で雑音が入りました。時刻は聞こえました。不明な点だけ確認しましょう。",
+              "options": [
+                "Which gate did you say?",
+                "Did you say eleven thirty?",
+                "What color is the bike?"
+              ],
+              "answer": "Which gate did you say?",
+              "hint": "待ち合わせ場所について足りない情報を考えましょう。",
+              "why": "Which gate で場所だけを確認できます。聞こえた時刻は確認し直す必要がありません。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "運転手は “I’m at the west gate.” と言っています。東門で会う約束を丁寧に確認し、予定どおり来てもらいましょう。",
+              "options": [
+                "I’ll walk over to the west gate.",
+                "I’m at the east gate. Could you meet me here?",
+                "Could we meet at the station tomorrow?"
+              ],
+              "answer": "I’m at the east gate. Could you meet me here?",
+              "hint": "時刻も場所も変えない返答を探しましょう。",
+              "why": "東門にいると伝え、丁寧に来てもらうよう頼んでいます。他の返答では予定が変わります。"
+            }
+          ]
+        }
+      },
+      "sizes": [
+        2,
+        3,
+        5
+      ]
+    }
+  ]
+}

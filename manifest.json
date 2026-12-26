@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-26-companion-arch-chan",
+  "revision": "2026-12-26-reading-and-speaking",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -33,7 +33,7 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 437,
-      "sha256": "b31e993f66d78b5951c1acce07fb6cd4f80a4c14ebd844dda999adc49a5d4f14"
+      "sha256": "ce9a379fa7e7b1aabd40572a333d4fd127ae768e781604991941d35d4fb31178"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -42,8 +42,8 @@
     },
     "skills": {
       "path": "catalogs/skills.json",
-      "bytes": 5001,
-      "sha256": "c745a0f7dc8ded4c5073de643fc35a20882d611a185fd0d255e80b8542681b1b"
+      "bytes": 9117,
+      "sha256": "4140fa82ba4e4b89b4b4d5afeba4e32f96d2db65dd1a2e208750867ee89a0c90"
     },
     "apps": {
       "path": "catalogs/apps.json",
@@ -54,8 +54,8 @@
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 338966,
-      "sha256": "993cb9c0b81bc4e54ca0ce3eb1788e961001defa91f26b8708d910c801381174"
+      "bytes": 339363,
+      "sha256": "675bf42121a88ea7c7b9e90ed90ae178a8d8969c2a5abd0f8897d0be4a64f6a0"
     }
   },
   "counts": {
@@ -74,10 +74,10 @@
     "stored_chapter_payloads": 4641,
     "courses": 22,
     "speaking_lessons": 288,
-    "skills": 5,
+    "skills": 9,
     "apps": 14
   },
-  "total_bytes": 438013028,
+  "total_bytes": 438109113,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +92,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 435183,
-    "sha256": "249c1758843d4912238f5c50e35a7bedb632959f39a73637564e61d6da0c5758"
+    "bytes": 435485,
+    "sha256": "b027316f76b5a048fde4c1609103ace7c511202ffa4d9541cc643c237990ad41"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 1336489,
-    "sha256": "45dca711dc272bda03943dd7df2c6d46c525bed5388ed9d3e49beb7a532bb2c9"
+    "bytes": 1337999,
+    "sha256": "59e35044c243bdac406b83228e05d54a19efcbdfc2f0205735a32cd109afdbb6"
   }
 }

@@ -1,0 +1,424 @@
+{
+  "schema_version": 1,
+  "id": "novel-companion",
+  "revision": 1,
+  "command": "novel",
+  "title_i18n": {
+    "en": "Spoiler-free reading",
+    "zh-CN": "小说伴读 · 不剧透",
+    "ja": "ネタバレなしの読書"
+  },
+  "description_i18n": {
+    "en": "Unpack a difficult sentence, trace a clue or check an inference using only the lines you have read.",
+    "zh-CN": "只读你给出的片段，理清长句，找出原文线索，分辨事实和猜测。",
+    "ja": "読んだ箇所だけを使い、長い一文をほどき、手がかりを探して事実と推測を分けます。"
+  },
+  "example_i18n": {
+    "en": "No spoilers. Someone had circled two crossings in green. Although the ticket office was dark, Nell held the timetable up to the light before slipping it under the door.",
+    "zh-CN": "只看这两句，别透露后文。Someone had circled two crossings in green. Although the ticket office was dark, Nell held the timetable up to the light before slipping it under the door.",
+    "ja": "この二文だけでお願いします。Someone had circled two crossings in green. Although the ticket office was dark, Nell held the timetable up to the light before slipping it under the door."
+  },
+  "activities": [
+    {
+      "id": "clues",
+      "title_i18n": {
+        "en": "Follow a clue",
+        "zh-CN": "追踪线索",
+        "ja": "手がかりを追う"
+      },
+      "output": "explore",
+      "instruction": "Build a spoiler-free set of evidence tabs. Each tab should show one complete line from the supplied passage, pose a question and hide a defensible reading with its limit. Ask for a short excerpt if none was provided.",
+      "demo_i18n": {
+        "en": {
+          "type": "explore",
+          "title": "The last ferry",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Read the three lines in order. For each, decide what you know before you uncover the evidence."
+            },
+            {
+              "type": "tabs",
+              "id": "clue",
+              "label": "Which detail?",
+              "options": [
+                {
+                  "label": "The ferry",
+                  "line": "The last ferry was halfway across the bay.",
+                  "ask": "Did the ferry leave before this scene?",
+                  "check": "Yes. “Halfway across” puts it out on the water. We cannot tell from this line who was aboard."
+                },
+                {
+                  "label": "The ink",
+                  "line": "Someone had circled two crossings in green.",
+                  "ask": "Does this line identify the person who made the marks?",
+                  "check": "“Someone” leaves the person unnamed. Two crossings were marked, but the reason remains open."
+                },
+                {
+                  "label": "The door",
+                  "line": "Although the ticket office was dark, Nell held the timetable up to the light before slipping it under the door.",
+                  "ask": "Which action comes first? Does darkness prove the office is empty?",
+                  "check": "Nell lifts the timetable first. “Before” puts the movement under the door second. Darkness alone tells us nothing certain about the people inside."
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{clue.line}"
+            },
+            {
+              "type": "text",
+              "text": "{clue.ask}"
+            },
+            {
+              "type": "reveal",
+              "label": "Check the evidence",
+              "text": "{clue.check}"
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "explore",
+          "title": "最后一班渡船",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "依次读这三句。每读一句，先想想能确定什么，再核对依据。"
+            },
+            {
+              "type": "tabs",
+              "id": "clue",
+              "label": "看哪处细节？",
+              "options": [
+                {
+                  "label": "渡船",
+                  "line": "The last ferry was halfway across the bay.",
+                  "ask": "这一幕发生时，船已经离岸了吗？",
+                  "check": "已经离岸。halfway across 说明船已行至海湾中途，至于谁在船上，这句没有交代。"
+                },
+                {
+                  "label": "绿墨水",
+                  "line": "Someone had circled two crossings in green.",
+                  "ask": "这句话交代了是谁画的圈吗？",
+                  "check": "Someone 没有指明是谁。可以确定两趟船被圈了出来，画圈的原因也还不知道。"
+                },
+                {
+                  "label": "门缝",
+                  "line": "Although the ticket office was dark, Nell held the timetable up to the light before slipping it under the door.",
+                  "ask": "内尔先做了什么？屋里暗就能断定没人吗？",
+                  "check": "内尔先把时刻表举向亮处。before 引出后一个动作，即把时刻表从门底塞进去。仅凭光线暗，还不能确定屋里有没有人。"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{clue.line}"
+            },
+            {
+              "type": "text",
+              "text": "{clue.ask}"
+            },
+            {
+              "type": "reveal",
+              "label": "核对原文依据",
+              "text": "{clue.check}"
+            }
+          ]
+        },
+        "ja": {
+          "type": "explore",
+          "title": "最終のフェリー",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "三つの文を順番に読みます。各文から何がわかるか考えてから、根拠を確認しましょう。"
+            },
+            {
+              "type": "tabs",
+              "id": "clue",
+              "label": "どの細部を読む？",
+              "options": [
+                {
+                  "label": "フェリー",
+                  "line": "The last ferry was halfway across the bay.",
+                  "ask": "この場面で、船はもう出航していますか？",
+                  "check": "はい。halfway across から、すでに湾の途中まで進んでいるとわかります。乗客は特定できません。"
+                },
+                {
+                  "label": "緑の印",
+                  "line": "Someone had circled two crossings in green.",
+                  "ask": "印をつけた人は誰かわかりますか？",
+                  "check": "Someone とあるので、誰かは不明です。二つの便に印がついていますが、理由もまだわかりません。"
+                },
+                {
+                  "label": "ドア",
+                  "line": "Although the ticket office was dark, Nell held the timetable up to the light before slipping it under the door.",
+                  "ask": "ネルが先にしたことは何ですか。暗ければ無人だと言えますか。",
+                  "check": "ネルは先に時刻表を明かりにかざします。before 以下の動作はその後です。暗いというだけで、中に誰もいないとは言えません。"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{clue.line}"
+            },
+            {
+              "type": "text",
+              "text": "{clue.ask}"
+            },
+            {
+              "type": "reveal",
+              "label": "根拠を確認する",
+              "text": "{clue.check}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "unpack",
+      "title_i18n": {
+        "en": "Read a long sentence",
+        "zh-CN": "读懂长句",
+        "ja": "長い一文を読む"
+      },
+      "output": "sentence",
+      "instruction": "Split one supplied English sentence into meaning groups, retaining every word and mark. Identify the main action and explain how dependent clauses or pronouns attach. Stay inside the passage.",
+      "demo_i18n": {
+        "en": {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Although the ticket office was dark,",
+              "label": "Contrast",
+              "note": "Although sets up an obstacle. Read on to find what happens in spite of it."
+            },
+            {
+              "text": "Nell held the timetable",
+              "label": "Main action",
+              "note": "Nell is the person acting. The timetable is what she held."
+            },
+            {
+              "text": "up to the light",
+              "label": "Direction",
+              "note": "Read this with held. She raised the paper so that light fell on it."
+            },
+            {
+              "text": "before slipping it",
+              "label": "Next action",
+              "note": "Nell is still the subject. It stands for the timetable."
+            },
+            {
+              "text": "under the door.",
+              "label": "Destination",
+              "note": "The timetable passes through the gap at the bottom of the door."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Although the ticket office was dark,",
+              "label": "让步背景",
+              "note": "Although 引出一个不利条件。继续读，看看主人公尽管如此还是做了什么。"
+            },
+            {
+              "text": "Nell held the timetable",
+              "label": "主干动作",
+              "note": "主语是内尔，她手里拿着的是时刻表。"
+            },
+            {
+              "text": "up to the light",
+              "label": "动作方向",
+              "note": "和 held 连读。她把纸举向亮处，让光照到纸上。"
+            },
+            {
+              "text": "before slipping it",
+              "label": "接下来的动作",
+              "note": "做动作的仍是内尔，it 指代刚才的时刻表。"
+            },
+            {
+              "text": "under the door.",
+              "label": "动作落点",
+              "note": "时刻表从门底的缝隙滑了进去。"
+            }
+          ]
+        },
+        "ja": {
+          "type": "sentence",
+          "parts": [
+            {
+              "text": "Although the ticket office was dark,",
+              "label": "逆接の背景",
+              "note": "Although は不利な条件を示します。それでも何をしたのか、続きを読みます。"
+            },
+            {
+              "text": "Nell held the timetable",
+              "label": "中心の動作",
+              "note": "動作をしているのはネルで、手にしたものは時刻表です。"
+            },
+            {
+              "text": "up to the light",
+              "label": "向き",
+              "note": "held と一緒に読みます。紙に光が当たるようにかざしました。"
+            },
+            {
+              "text": "before slipping it",
+              "label": "次の動作",
+              "note": "動作の主は引き続きネルです。it は時刻表を指します。"
+            },
+            {
+              "text": "under the door.",
+              "label": "行き先",
+              "note": "時刻表をドアの下の隙間から差し入れます。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "evidence",
+      "title_i18n": {
+        "en": "Fact or inference?",
+        "zh-CN": "事实还是推测？",
+        "ja": "事実か推測か"
+      },
+      "output": "practice",
+      "instruction": "Use self-contained choice questions about the supplied lines. Each key must be proved by a word or phrase visible in its prompt. Use a reasonable but unconfirmed inference as one distractor. Explain the evidence after the attempt.",
+      "demo_i18n": {
+        "en": {
+          "type": "practice",
+          "title": "What does the page tell us?",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "The last ferry was halfway across the bay. Which claim is supported?",
+              "options": [
+                "Nell was on the ferry.",
+                "The ferry had left the shore.",
+                "The ferry was late."
+              ],
+              "answer": "The ferry had left the shore.",
+              "hint": "Look for a phrase about position.",
+              "why": "“Halfway across” places the ferry away from shore. Neither its passengers nor its timetable are described."
+            },
+            {
+              "kind": "choice",
+              "prompt": "Someone had circled two crossings in green. What can we count?",
+              "options": [
+                "The marked crossings",
+                "The people waiting",
+                "The tickets sold"
+              ],
+              "answer": "The marked crossings",
+              "hint": "Which noun follows the number?",
+              "why": "“Two” describes crossings. The sentence gives no count of customers or tickets."
+            },
+            {
+              "kind": "choice",
+              "prompt": "Although the ticket office was dark, Nell held the timetable up to the light before slipping it under the door. What did Nell slide under the door?",
+              "options": [
+                "A letter",
+                "A ticket",
+                "The timetable"
+              ],
+              "answer": "The timetable",
+              "hint": "Trace “it” back to something Nell handled.",
+              "why": "“It” refers back to “the timetable”. A ticket office may sell tickets, but Nell is never said to hold one."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "practice",
+          "title": "原文写明了什么？",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "The last ferry was halfway across the bay. 哪项有原文依据？",
+              "options": [
+                "Nell was on the ferry.",
+                "The ferry had left the shore.",
+                "The ferry was late."
+              ],
+              "answer": "The ferry had left the shore.",
+              "hint": "找表示位置的词组。",
+              "why": "halfway across 说明渡船已离岸。乘客和船是否晚点都没有提到。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "Someone had circled two crossings in green. 哪一项能确定数量？",
+              "options": [
+                "The marked crossings",
+                "The people waiting",
+                "The tickets sold"
+              ],
+              "answer": "The marked crossings",
+              "hint": "看看数字后面跟着哪个名词。",
+              "why": "two 修饰 crossings，原文没有说乘客或船票的数量。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "Although the ticket office was dark, Nell held the timetable up to the light before slipping it under the door. 内尔把什么从门底塞了进去？",
+              "options": [
+                "A letter",
+                "A ticket",
+                "The timetable"
+              ],
+              "answer": "The timetable",
+              "hint": "向前找一找，it 指的是她拿过的哪样东西？",
+              "why": "it 回指 the timetable。售票处可能卖票，但原文没有写内尔拿着票。"
+            }
+          ]
+        },
+        "ja": {
+          "type": "practice",
+          "title": "本文からわかること",
+          "questions": [
+            {
+              "kind": "choice",
+              "prompt": "The last ferry was halfway across the bay. 本文からわかるのは？",
+              "options": [
+                "Nell was on the ferry.",
+                "The ferry had left the shore.",
+                "The ferry was late."
+              ],
+              "answer": "The ferry had left the shore.",
+              "hint": "位置を示す表現を探しましょう。",
+              "why": "halfway across はすでに岸を離れたことを示します。乗客や遅れについては書かれていません。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "Someone had circled two crossings in green. 数がわかるのはどれですか。",
+              "options": [
+                "The marked crossings",
+                "The people waiting",
+                "The tickets sold"
+              ],
+              "answer": "The marked crossings",
+              "hint": "数詞の後ろにある名詞に注目しましょう。",
+              "why": "two が修飾するのは crossings です。乗客や切符の数は示されていません。"
+            },
+            {
+              "kind": "choice",
+              "prompt": "Although the ticket office was dark, Nell held the timetable up to the light before slipping it under the door. ネルがドアの下から差し入れたのは何ですか。",
+              "options": [
+                "A letter",
+                "A ticket",
+                "The timetable"
+              ],
+              "answer": "The timetable",
+              "hint": "it が指すものを、ネルが手にした物から探しましょう。",
+              "why": "it は the timetable を指します。切符売り場が出てきても、ネルが切符を持っていたとは書かれていません。"
+            }
+          ]
+        }
+      },
+      "sizes": [
+        1,
+        3,
+        5
+      ]
+    }
+  ]
+}

@@ -48,9 +48,10 @@ class StudySkillsTest(unittest.TestCase):
 
     def test_complete_and_reproducible(self):
         catalog = build_catalog(ROOT)
-        self.assertEqual([r['command'] for r in catalog], ['english', 'typing', 'create', 'app', 'game'])
-        self.assertEqual([row['count'] for row in catalog], [5, 3, 5, 10, 4])
-        revisions = {'english': 4, 'typing': 3, 'create': 5, 'app': 6, 'game': 3}
+        self.assertEqual([r['command'] for r in catalog], ['english', 'novel', 'roleplay', 'repair', 'listening', 'typing', 'create', 'app', 'game'])
+        self.assertEqual([row['count'] for row in catalog], [5, 3, 3, 3, 3, 3, 5, 10, 4])
+        revisions = {'english': 4, 'typing': 3, 'create': 5, 'app': 6, 'game': 3,
+                     'novel': 1, 'roleplay': 1, 'repair': 1, 'listening': 1}
         for row in catalog:
             self.assertGreaterEqual(row['revision'], revisions[row['command']])
             self.assertLessEqual(row['body']['bytes'], 100000)
@@ -61,8 +62,66 @@ class StudySkillsTest(unittest.TestCase):
         for path, data in make_plan(ROOT).items():
             self.assertEqual((ROOT / path).read_bytes(), data, path)
 
+    def test_reading_speaking_correction_and_listening(self):
+        self.assertEqual(sum(len(row.get('demo_i18n', {})) for row in self.examples.values()), 105)
+        for locale in ('en', 'zh-CN', 'ja'):
+            def sample(command, activity):
+                return self.examples[command, activity]['demo_i18n'][locale]
+
+            with self.subTest(locale=locale, skill='novel'):
+                clues = sample('novel', 'clues')['blocks'][1]['options']
+                sentence = sample('novel', 'unpack')['parts']
+                self.assertEqual(' '.join(part['text'] for part in sentence), clues[-1]['line'])
+                questions = sample('novel', 'evidence')['questions']
+                self.assertEqual(len(questions), len(clues))
+                for clue, question in zip(clues, questions):
+                    self.assertIn(clue['line'], question['prompt'])
+                self.assertEqual(questions[-1]['answer'], 'The timetable')
+
+            with self.subTest(locale=locale, skill='roleplay'):
+                blocks = sample('roleplay', 'turns')['blocks']
+                self.assertEqual(blocks[1]['type'], 'slider')
+                self.assertEqual(blocks[-1]['type'], 'reveal')
+                turns = blocks[1]['options']
+                self.assertEqual(len(turns), 3)
+                self.assertIn('by noon', turns[1]['reply'])
+                for field in ('partner', 'reply'):
+                    self.assertIn('east gate at eleven thirty', turns[-1][field])
+                self.assertEqual(len({turn['retry'] for turn in turns}), len(turns))
+
+            with self.subTest(locale=locale, skill='repair'):
+                changes = sample('repair', 'pattern')['items']
+                self.assertEqual([row['revised'] for row in changes],
+                                 ['I didn’t see the sign.', 'Did we miss the bus?', 'Why did she leave so early?'])
+                choice, fill, order = sample('repair', 'retry')['questions']
+                self.assertIn('baker make', choice['answer'])
+                self.assertEqual(fill['answers'], ['buy'])
+                self.assertEqual(' '.join(order['order']), 'Why did the shop close early?')
+
+            with self.subTest(locale=locale, skill='listening'):
+                pairs = sample('listening', 'listen')['words']
+                self.assertEqual([row['word'] for row in pairs],
+                                 ['ship', 'sheep', 'sit', 'seat', 'fill', 'feel', 'bin', 'bean'])
+                for row in pairs:
+                    self.assertNotIn(row['word'], (row['clue'] + ' ' + row['hint']).lower().split())
+                blocks = sample('listening', 'changes')['blocks']
+                self.assertTrue(blocks[2]['listenFirst'])
+                notices = blocks[1]['options']
+                self.assertIn('not platform thirty', notices[1]['line'])
+                self.assertIn('13', notices[1]['result'])
+                self.assertIn('16', notices[2]['result'])
+                self.assertIn('sixteen', notices[2]['line'])
+
+    def test_listen_first_is_limited_to_english_examples(self):
+        activity = self.examples['listening', 'changes']
+        for index, value in ((0, True), (2, 'true'), (2, 1), (2, {'url': 'example'})):
+            example = copy.deepcopy(activity['demo_i18n']['en'])
+            example['blocks'][index]['listenFirst'] = value
+            with self.assertRaises(ValueError):
+                validate_demo(activity, 'en', example)
+
     def test_each_demo_activity_has_three_independent_usable_examples(self):
-        self.assertEqual(len(self.examples), 27)
+        self.assertEqual(len(self.examples), 39)
         for key, activity in self.examples.items():
             if key[0] == 'game':
                 continue

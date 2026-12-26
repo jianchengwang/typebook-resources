@@ -28,6 +28,114 @@
   },
   {
     "schema_version": 1,
+    "id": "novel-companion",
+    "revision": 1,
+    "command": "novel",
+    "title_i18n": {
+      "en": "Spoiler-free reading",
+      "zh-CN": "小说伴读 · 不剧透",
+      "ja": "ネタバレなしの読書"
+    },
+    "description_i18n": {
+      "en": "Unpack a difficult sentence, trace a clue or check an inference using only the lines you have read.",
+      "zh-CN": "只读你给出的片段，理清长句，找出原文线索，分辨事实和猜测。",
+      "ja": "読んだ箇所だけを使い、長い一文をほどき、手がかりを探して事実と推測を分けます。"
+    },
+    "count": 3,
+    "body": {
+      "path": "skills/novel-companion/skill.json",
+      "sha256": "6ffcd89b2a3eb37d1e6c3d7a5045d1d6d88f479259395a1147f7d006cb198b04",
+      "bytes": 17988
+    },
+    "guide": {
+      "path": "skills/novel-companion/SKILL.md",
+      "sha256": "99a1140b7938a40f33f1a28994d0458ae5500ea2a12bdf1d0348fa6bbe455686",
+      "bytes": 3058
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "roleplay-studio",
+    "revision": 1,
+    "command": "roleplay",
+    "title_i18n": {
+      "en": "Speaking practice",
+      "zh-CN": "情景口语陪练",
+      "ja": "場面別の会話練習"
+    },
+    "description_i18n": {
+      "en": "Take one side of a conversation. Hear your partner, answer aloud and try a different plan when something changes.",
+      "zh-CN": "选一个角色，听对方怎么说，自己先开口。遇到误会或计划变化时，试试另一种回答。",
+      "ja": "片方の役になって相手の台詞を聞き、自分で返答します。聞き違いや予定の変更にも対応してみましょう。"
+    },
+    "count": 3,
+    "body": {
+      "path": "skills/roleplay-studio/skill.json",
+      "sha256": "b395a2f515a7448e4b2038e1ea3ac5471f9d9deb55a6bd29671abe7041d077f7",
+      "bytes": 19049
+    },
+    "guide": {
+      "path": "skills/roleplay-studio/SKILL.md",
+      "sha256": "a93f9b3936d2788708e9c84605f77318758dcc26bc2a4578cd9e581c08da4a9e",
+      "bytes": 2740
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "error-repair",
+    "revision": 1,
+    "command": "repair",
+    "title_i18n": {
+      "en": "Fix recurring mistakes",
+      "zh-CN": "常见错句复练",
+      "ja": "くり返すミスの復習"
+    },
+    "description_i18n": {
+      "en": "Find one pattern across several sentences, see how it changes and try it again in a different situation.",
+      "zh-CN": "从几句英文中找出共同的错因，比较句型变化，再换一个场景检验自己。",
+      "ja": "複数の文に共通する間違いを見つけ、形の変化を確かめて、別の場面でもう一度試します。"
+    },
+    "count": 3,
+    "body": {
+      "path": "skills/error-repair/skill.json",
+      "sha256": "492493adae9af14114e7daa36506de17a7645e634f058112ad04fbdb48c6ea79",
+      "bytes": 15809
+    },
+    "guide": {
+      "path": "skills/error-repair/SKILL.md",
+      "sha256": "ff3f8bac4235007d3c3d910f223c68a2c0773a47ade0d83d8fd201fbdc72e989",
+      "bytes": 2899
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "listening-lab",
+    "revision": 1,
+    "command": "listening",
+    "title_i18n": {
+      "en": "Listening for detail",
+      "zh-CN": "英语听力辨析",
+      "ja": "英語の聞き分け"
+    },
+    "description_i18n": {
+      "en": "Tell similar words apart, catch the final time in an announcement and check a detail you are unsure about.",
+      "zh-CN": "辨别相近的发音，听清广播里更正后的时间，再练习如何核对没听准的细节。",
+      "ja": "似た音の単語を区別し、アナウンスで訂正された時刻を聞き取り、不確かな点を聞き返します。"
+    },
+    "count": 3,
+    "body": {
+      "path": "skills/listening-lab/skill.json",
+      "sha256": "7fd69323e642263e733f7434bac7219b519924ac9eef9cc2a70fa542c49d5226",
+      "bytes": 19164
+    },
+    "guide": {
+      "path": "skills/listening-lab/SKILL.md",
+      "sha256": "33cbd200b557d1dc0d88d2f4f551cf2c5620b37e73dcd5790937ffcba47ac77b",
+      "bytes": 3095
+    }
+  },
+  {
+    "schema_version": 1,
     "id": "typing-coach",
     "revision": 5,
     "command": "typing",

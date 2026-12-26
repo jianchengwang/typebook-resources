@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "id": "listening-lab",
+  "revision": 1,
+  "command": "listening",
+  "title_i18n": {
+    "en": "Listening for detail",
+    "zh-CN": "英语听力辨析",
+    "ja": "英語の聞き分け"
+  },
+  "description_i18n": {
+    "en": "Tell similar words apart, catch the final time in an announcement and check a detail you are unsure about.",
+    "zh-CN": "辨别相近的发音，听清广播里更正后的时间，再练习如何核对没听准的细节。",
+    "ja": "似た音の単語を区別し、アナウンスで訂正された時刻を聞き取り、不確かな点を聞き返します。"
+  },
+  "example_i18n": {
+    "en": "Help me tell similar sounds apart at a train station. Include platforms, changed departure times and how to confirm a detail.",
+    "zh-CN": "我想在火车站听清容易混淆的发音，练习站台编号、变更后的发车时间和听不清时的确认方法。",
+    "ja": "駅で紛らわしい音を聞き分けたいです。ホーム番号、変更後の発車時刻、聞き返し方を練習させてください。"
+  },
+  "activities": [
+    {
+      "id": "listen",
+      "title_i18n": {
+        "en": "Hear the difference",
+        "zh-CN": "听音辨词",
+        "ja": "音を聞き分ける"
+      },
+      "output": "game",
+      "instruction": "Create a listening round in listen mode. Use distinct, easily spoken English targets in near-sounding pairs. Supply a meaning clue, a phonetic cue linked to a familiar anchor word and a natural sentence for each. Avoid homophones, ambiguous readings, spelling hints and clues that reveal the word.",
+      "demo_i18n": {
+        "en": {
+          "type": "game",
+          "theme": "ocean",
+          "mode": "listen",
+          "title": "Ship or sheep?",
+          "words": [
+            {
+              "word": "ship",
+              "clue": "A large vessel for carrying people or goods at sea.",
+              "hint": "Listen for the vowel in “fish”.",
+              "example": "The ship left the harbor at dawn."
+            },
+            {
+              "word": "sheep",
+              "clue": "A farm animal that grows wool.",
+              "hint": "Listen for the vowel in “green”.",
+              "example": "The sheep stood by the fence."
+            },
+            {
+              "word": "sit",
+              "clue": "Rest on a chair.",
+              "hint": "Listen for the vowel in “milk”.",
+              "example": "Please sit by the window."
+            },
+            {
+              "word": "seat",
+              "clue": "A place for one passenger on a bus.",
+              "hint": "Listen for the vowel in “key”.",
+              "example": "Is this seat free?"
+            },
+            {
+              "word": "fill",
+              "clue": "Put water in a glass until it reaches the top.",
+              "hint": "Listen for the vowel in “six”.",
+              "example": "Could you fill this glass with water?"
+            },
+            {
+              "word": "feel",
+              "clue": "Notice the texture of something with your hand.",
+              "hint": "Listen for the vowel in “tree”.",
+              "example": "I can feel the rough edge."
+            },
+            {
+              "word": "bin",
+              "clue": "A container for things you throw away.",
+              "hint": "Listen for the vowel in “thin”.",
+              "example": "The empty can goes in the recycling bin."
+            },
+            {
+              "word": "bean",
+              "clue": "A small edible seed that grows in a pod.",
+              "hint": "Listen for the vowel in “tea”.",
+              "example": "A green bean rolled off the plate."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "game",
+          "theme": "ocean",
+          "mode": "listen",
+          "title": "听到的是 ship 还是 sheep？",
+          "words": [
+            {
+              "word": "ship",
+              "clue": "在海上运人或货物的大船。",
+              "hint": "注意与 fish 相同的元音。",
+              "example": "The ship left the harbor at dawn."
+            },
+            {
+              "word": "sheep",
+              "clue": "一种身上长着羊毛的农场动物。",
+              "hint": "注意与 green 相同的元音。",
+              "example": "The sheep stood by the fence."
+            },
+            {
+              "word": "sit",
+              "clue": "把身体的重量放到椅子上。",
+              "hint": "注意与 milk 相同的元音。",
+              "example": "Please sit by the window."
+            },
+            {
+              "word": "seat",
+              "clue": "公共汽车上供一位乘客坐的位置。",
+              "hint": "注意与 key 相同的元音。",
+              "example": "Is this seat free?"
+            },
+            {
+              "word": "fill",
+              "clue": "往杯子里倒水，直到杯口。",
+              "hint": "注意与 six 相同的元音。",
+              "example": "Could you fill this glass with water?"
+            },
+            {
+              "word": "feel",
+              "clue": "用手感受物体的质地。",
+              "hint": "注意与 tree 相同的元音。",
+              "example": "I can feel the rough edge."
+            },
+            {
+              "word": "bin",
+              "clue": "用来装废弃物的容器。",
+              "hint": "注意与 thin 相同的元音。",
+              "example": "The empty can goes in the recycling bin."
+            },
+            {
+              "word": "bean",
+              "clue": "生长在豆荚里的小颗种子，可以食用。",
+              "hint": "注意与 tea 相同的元音。",
+              "example": "A green bean rolled off the plate."
+            }
+          ]
+        },
+        "ja": {
+          "type": "game",
+          "theme": "ocean",
+          "mode": "listen",
+          "title": "ship と sheep を聞き分ける",
+          "words": [
+            {
+              "word": "ship",
+              "clue": "海で人や荷物を運ぶ大きな乗り物。",
+              "hint": "fish と同じ母音を聞き取りましょう。",
+              "example": "The ship left the harbor at dawn."
+            },
+            {
+              "word": "sheep",
+              "clue": "羊毛がとれる家畜です。",
+              "hint": "green と同じ母音を聞き取りましょう。",
+              "example": "The sheep stood by the fence."
+            },
+            {
+              "word": "sit",
+              "clue": "椅子に腰を下ろす動作です。",
+              "hint": "milk と同じ母音を聞き取りましょう。",
+              "example": "Please sit by the window."
+            },
+            {
+              "word": "seat",
+              "clue": "バスで乗客一人が座る場所です。",
+              "hint": "key と同じ母音を聞き取りましょう。",
+              "example": "Is this seat free?"
+            },
+            {
+              "word": "fill",
+              "clue": "コップのふちまで水を入れる動作です。",
+              "hint": "six と同じ母音を聞き取りましょう。",
+              "example": "Could you fill this glass with water?"
+            },
+            {
+              "word": "feel",
+              "clue": "手で物の感触を確かめます。",
+              "hint": "tree と同じ母音を聞き取りましょう。",
+              "example": "I can feel the rough edge."
+            },
+            {
+              "word": "bin",
+              "clue": "捨てる物を入れる容器です。",
+              "hint": "thin と同じ母音を聞き取りましょう。",
+              "example": "The empty can goes in the recycling bin."
+            },
+            {
+              "word": "bean",
+              "clue": "さやの中で育つ、食べられる小さな種です。",
+              "hint": "tea と同じ母音を聞き取りましょう。",
+              "example": "A green bean rolled off the plate."
+            }
+          ]
+        }
+      },
+      "sizes": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "changes",
+      "title_i18n": {
+        "en": "Catch the correction",
+        "zh-CN": "听清临时变更",
+        "ja": "訂正を聞き取る"
+      },
+      "output": "explore",
+      "instruction": "Create a set of short playable English announcements. Give each speaker one clear change or contrast between two details. Prompt the learner to recall which detail applies, then reveal the useful value and the exact phrase that settles it.",
+      "demo_i18n": {
+        "en": {
+          "type": "explore",
+          "title": "Which number counts?",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Play the announcement. Say the final detail aloud before checking it. Replay and listen for the words that change the plan."
+            },
+            {
+              "type": "tabs",
+              "id": "notice",
+              "label": "Announcement",
+              "options": [
+                {
+                  "label": "Departure",
+                  "line": "The train was due to leave at nine fifteen, but it will now leave at nine fifty.",
+                  "task": "What time will the train leave?",
+                  "result": "9:50. “Was due to” introduces the old time. “But it will now leave” gives the new one. Replay fifteen and fifty."
+                },
+                {
+                  "label": "Platform",
+                  "line": "Please go to platform thirteen, not platform thirty.",
+                  "task": "Which platform should you go to?",
+                  "result": "Platform 13. “Not” rules out 30. The last number you hear can be the one to avoid."
+                },
+                {
+                  "label": "Seat",
+                  "line": "Your seat is number sixty. Sorry, I mean number sixteen.",
+                  "task": "Which seat is yours?",
+                  "result": "Seat 16. “Sorry, I mean” corrects 60. Listen for the final n in sixteen as well as the vowel."
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{notice.line}",
+              "listenFirst": true
+            },
+            {
+              "type": "text",
+              "text": "{notice.task}"
+            },
+            {
+              "type": "reveal",
+              "label": "Check the final detail",
+              "text": "{notice.result}"
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "explore",
+          "title": "到底是哪个数字？",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "播放一条广播。先说出最后有效的信息再核对。重听时，注意哪些词改变了原来的安排。"
+            },
+            {
+              "type": "tabs",
+              "id": "notice",
+              "label": "广播内容",
+              "options": [
+                {
+                  "label": "发车",
+                  "line": "The train was due to leave at nine fifteen, but it will now leave at nine fifty.",
+                  "task": "现在几点发车？",
+                  "result": "现在是 9:50 发车。was due to 引出原计划，but it will now leave 引出新时间。再听一遍 fifteen 和 fifty。"
+                },
+                {
+                  "label": "站台",
+                  "line": "Please go to platform thirteen, not platform thirty.",
+                  "task": "应该去几号站台？",
+                  "result": "去 13 号站台。not 排除了 30 号。最后听到的数字有时恰好是要排除的那个。"
+                },
+                {
+                  "label": "座位",
+                  "line": "Your seat is number sixty. Sorry, I mean number sixteen.",
+                  "task": "你的座位是几号？",
+                  "result": "在 16 号座。Sorry, I mean 更正了前面的 60。除了元音，也注意听 sixteen 末尾的 n 音。"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{notice.line}",
+              "listenFirst": true
+            },
+            {
+              "type": "text",
+              "text": "{notice.task}"
+            },
+            {
+              "type": "reveal",
+              "label": "核对最终信息",
+              "text": "{notice.result}"
+            }
+          ]
+        },
+        "ja": {
+          "type": "explore",
+          "title": "正しい数字はどれ？",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "案内を聞き、最終的な情報を声に出してから確認します。もう一度聞いて、予定を変える表現を探しましょう。"
+            },
+            {
+              "type": "tabs",
+              "id": "notice",
+              "label": "案内",
+              "options": [
+                {
+                  "label": "出発",
+                  "line": "The train was due to leave at nine fifteen, but it will now leave at nine fifty.",
+                  "task": "変更後の出発時刻は何時ですか。",
+                  "result": "9時50分です。was due to は当初の予定で、but it will now leave の後が新しい時刻です。fifteen と fifty をもう一度聞きましょう。"
+                },
+                {
+                  "label": "ホーム",
+                  "line": "Please go to platform thirteen, not platform thirty.",
+                  "task": "何番ホームに行きますか。",
+                  "result": "13番ホームです。not に続く30番は除外します。最後に聞こえた数字が正しいとは限りません。"
+                },
+                {
+                  "label": "座席",
+                  "line": "Your seat is number sixty. Sorry, I mean number sixteen.",
+                  "task": "座席は何番ですか。",
+                  "result": "16番です。Sorry, I mean で60を訂正しています。母音だけでなく sixteen の最後の n にも注目しましょう。"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "text": "{notice.line}",
+              "listenFirst": true
+            },
+            {
+              "type": "text",
+              "text": "{notice.task}"
+            },
+            {
+              "type": "reveal",
+              "label": "最終情報を確認する",
+              "text": "{notice.result}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "readback",
+      "title_i18n": {
+        "en": "Check what you heard",
+        "zh-CN": "复述核对",
+        "ja": "復唱して確認する"
+      },
+      "output": "flashcards",
+      "instruction": "Build a set of short English read-back lines for similar sounds or numbers. Give each a distinct purpose, a concrete listening cue and a fresh English sentence. Include a fallback such as saying digits separately. Never claim that a voice recording is required.",
+      "demo_i18n": {
+        "en": {
+          "type": "flashcards",
+          "title": "Read the detail back",
+          "items": [
+            {
+              "term": "Did you say thirteen or thirty?",
+              "meaning": "Check two numbers. Listen for the final n in thirteen. Stress alone can vary in a sentence.",
+              "example": "Did you say thirteen or thirty passengers?"
+            },
+            {
+              "term": "That’s one five, right?",
+              "meaning": "Read back separate digits to check a number. Say one five when you mean 15.",
+              "example": "My room is fifteen. That’s one five, right?"
+            },
+            {
+              "term": "Is that B as in book?",
+              "meaning": "Pair a letter with a familiar word when B and P sound alike over the phone.",
+              "example": "You said gate B. Is that B as in book?"
+            },
+            {
+              "term": "So the new time is nine fifty?",
+              "meaning": "Confirm the updated time. Emphasize new so the other person knows which time you need.",
+              "example": "So the new time is nine fifty? I’ll be there by nine forty."
+            }
+          ]
+        },
+        "zh-CN": {
+          "type": "flashcards",
+          "title": "把细节再确认一遍",
+          "items": [
+            {
+              "term": "Did you say thirteen or thirty?",
+              "meaning": "把两个数字一起说出来核对。注意 thirteen 末尾的 n 音，句中的重音可能变化。",
+              "example": "Did you say thirteen or thirty passengers?"
+            },
+            {
+              "term": "That’s one five, right?",
+              "meaning": "把数字逐位念出来核对。15 可以念作 one five。",
+              "example": "My room is fifteen. That’s one five, right?"
+            },
+            {
+              "term": "Is that B as in book?",
+              "meaning": "电话里 B 和 P 容易听混，可以用一个熟悉的单词确认字母。",
+              "example": "You said gate B. Is that B as in book?"
+            },
+            {
+              "term": "So the new time is nine fifty?",
+              "meaning": "核对变更后的时间。重读 new，让对方知道你在问新时间。",
+              "example": "So the new time is nine fifty? I’ll be there by nine forty."
+            }
+          ]
+        },
+        "ja": {
+          "type": "flashcards",
+          "title": "聞いた内容を復唱する",
+          "items": [
+            {
+              "term": "Did you say thirteen or thirty?",
+              "meaning": "二つの数字を挙げて確認します。thirteen の最後の n に注意しましょう。文中では強勢が変わることがあります。",
+              "example": "Did you say thirteen or thirty passengers?"
+            },
+            {
+              "term": "That’s one five, right?",
+              "meaning": "数字を一桁ずつ復唱して確認します。15 なら one five と言えます。",
+              "example": "My room is fifteen. That’s one five, right?"
+            },
+            {
+              "term": "Is that B as in book?",
+              "meaning": "電話で B と P が紛らわしいときは、身近な単語を使って文字を確かめます。",
+              "example": "You said gate B. Is that B as in book?"
+            },
+            {
+              "term": "So the new time is nine fifty?",
+              "meaning": "変更後の時刻を確認します。new を強調すると、どの時刻を尋ねているか伝わります。",
+              "example": "So the new time is nine fifty? I’ll be there by nine forty."
+            }
+          ]
+        }
+      },
+      "sizes": [
+        2,
+        4,
+        6
+      ]
+    }
+  ]
+}
