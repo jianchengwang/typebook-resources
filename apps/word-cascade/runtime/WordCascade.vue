@@ -25,7 +25,7 @@
         </div>
         <div class="report" role="status" aria-live="polite"><b>{{last?.word}}</b><span>{{message}}</span>
         <button v-if="last" type="button" @click="speak(last.word)" :aria-label="l('Hear word','听单词发音','発音を聞く')">◖))</button></div>
-        <div class="actions"><button type="button" @click="hint" :disabled="busy">✧ {{l('Hint','提示','ヒント')}}</button><button type="button" @click="resetPath" :disabled="!path.length||busy">{{l('Clear','清空','クリア')}}</button><button type="button" @click="commit" :disabled="path.length<2||busy">{{l('Harvest','收词','収穫')}} ↵</button></div>
+        <div class="actions"><button type="button" @click="hint" :disabled="busy">✧ {{l('Hint','提示','ヒント')}}</button><button type="button" @click="clear" :disabled="(!path.length&&!hints.length)||busy">{{l('Clear','清空','クリア')}}</button><button type="button" @click="commit" :disabled="path.length<2||busy">{{l('Harvest','收词','収穫')}} ↵</button></div>
         <p class="caption">{{l('Drag to collect, or tap letters and press Harvest. Trace back one tile to undo.','滑动后松手收词；也可逐格点选，按「收词」。往回滑一格即可撤回。','なぞって離すか、一文字ずつ選んで「収穫」。一つ戻ると取り消せます。')}}</p>
       </template>
     </div>
@@ -60,6 +60,7 @@ function back(){clearTimeout(timer);drag=undefined;busy.value=false;removing.val
 onBeforeUnmount(()=>{clearTimeout(timer);emit('playing',false);void stopSpeaking()})
 function discardHint(){hints.value=[];hintState.value=undefined}
 function resetPath(){path.value=[];discardHint()}
+function clear(){if(hintState.value)message.value=guide();resetPath()}
 function hint(){
  if(busy.value)return
  const next=nextHint(board.value,active.value,lastDeckWord,hintState.value)
