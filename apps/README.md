@@ -65,6 +65,10 @@
 - 打字：声明 `data-surface="typing@1"`，提供原文容器 `data-slot="text"` 和有标签的 `<textarea data-slot="input">`。可选 `title`、`progress`、`accuracy`、`feedback` 与按钮 `restart`。宿主管理输入法及逐字反馈，应用决定布局、样式和原文是否展开。
 - 独立打开时宿主使用包内 `surface-example.json`（形如 `{"title":"样例","chapters":[{"title":"第一章","text":"第一段。\n\n第二段。"}]}`）。作为替代应用时只使用当前被选中的学习材料。两个官方包都不需要模型、网络请求或自定义脚本；不写入平台成绩。
 
+## 手机游戏视图
+
+在应用唯一的 `<main data-tb="app">` 上声明 `data-presentation="game@1"`，手机打开游戏时会收起编辑工具栏，保留退出按钮。桌面依旧显示完整工具栏。可以复制「拼句列车」或「搭配咖啡馆」修改题目和界面。展示方式只影响布局，不赋予应用新的文件、模型或脚本权限。官方目录通过 `category: game` 归类，用户导入的游戏无需登记名称。
+
 ## 应用里的文件、数据和操作
 
 - 每个应用使用一份 HTML 入口。宿主读取 `<main data-tb="app" data-state-file="data.json">`，检查初始 JSON 对象，再加载这个应用的本地进度。新建副本和重置后使用初始值。页面加载不会执行自定义规则。

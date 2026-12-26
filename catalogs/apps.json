@@ -135,6 +135,7 @@
       "zh-CN": "三份英文证词，一个说不通的细节。找出矛盾，用证据破案。",
       "ja": "英語の証言を読み比べ、矛盾する一言を発見。証拠と組み合わせて謎を解こう。"
     },
+    "category": "game",
     "name_i18n": {
       "en": "Casebook",
       "zh-CN": "英语侦探社",
@@ -591,6 +592,7 @@
       "zh-CN": "听发音，看图找单词。带小蛇吃掉正确答案，挑出错词再玩一轮。",
       "ja": "発音を聴いて、絵に合う英単語を食べよう。間違えた単語だけでもう一度。"
     },
+    "category": "game",
     "name_i18n": {
       "en": "Word Snake",
       "zh-CN": "单词贪吃蛇",
@@ -869,6 +871,7 @@
       "zh-CN": "僵尸正在逼近。打出准星锁定的单词或短语，自动开枪，守住最后一道防线。",
       "ja": "迫るゾンビの英単語やフレーズを入力して自動射撃。苦手な単語だけでもう一度。"
     },
+    "category": "game",
     "name_i18n": {
       "en": "Zombie Sniper",
       "zh-CN": "僵尸狙击",
@@ -1442,6 +1445,7 @@
       "zh-CN": "转动 3D 轨道，按词义顺序点字母。32 个生活词、4 个主题，支持提示、生词收藏和专项复习。没有倒计时，无需配置模型。",
       "ja": "3D 軌道を回し、文字を順番に選ぼう。4 テーマの身近な 32 語を、ヒントや保存した単語の復習で練習。時間制限やモデル設定はありません。"
     },
+    "category": "game",
     "name_i18n": {
       "en": "Word Orbit",
       "zh-CN": "字母轨道",
@@ -1592,6 +1596,7 @@
       "zh-CN": "限时冲过三条赛道，抢在到门前切到正确释义。关卡越跑越快，错词可以再冲一轮。",
       "ja": "３レーンを疾走。ゲートまでに正しい意味を選び、加速しながら連続正解を狙おう。苦手な単語は再挑戦できます。"
     },
+    "category": "game",
     "name_i18n": {
       "en": "Word Switch Sprint",
       "zh-CN": "三轨冲刺",
@@ -1742,6 +1747,7 @@
       "zh-CN": "先学单词，再在 3D 山谷选释义打怪，连击突破首领护盾。可用官方主题、自己的词库，或用已配置的 AI 生成词库。",
       "ja": "先に単語を覚え、3D の谷で意味を選んで攻撃。連続正解で守護者の盾を破ろう。公式・自分の辞書と AI 生成に対応。"
     },
+    "category": "game",
     "name_i18n": {
       "en": "Wordblade Trail",
       "zh-CN": "词锋冒险",
@@ -1892,6 +1898,7 @@
       "zh-CN": "把相邻字母串成单词，让新字母落入花圃。可以用日常主题或自己已导入的词典，不限时。",
       "ja": "隣り合う文字をつなぎ、英単語を収穫。空いた場所には新しい文字が落ちてきます。公式テーマ・自分の辞書で遊べます。"
     },
+    "category": "game",
     "name_i18n": {
       "en": "Word Cascade",
       "zh-CN": "单词消消乐",
@@ -2930,6 +2937,7 @@
       "zh-CN": "搭上三条旅行线路，把词块排成 24 句出行英语。排错时保留正确开头，看语法提示，单独重练没过关的站点。",
       "ja": "3 路線、24 の旅の場面で英語の語句を並べよう。正しい部分を残して文法のヒントを確認し、難しかった駅だけ復習できます。"
     },
+    "category": "game",
     "name_i18n": {
       "en": "Sentence Express",
       "zh-CN": "拼句列车",
@@ -2938,18 +2946,18 @@
     "sources": {
       "en": {
         "path": "apps/sentence-express/en.html",
-        "sha256": "2c2043ff61482d35e0af3bbe3b1386e96e90ec9ac232826f6395a314c7570d67",
-        "bytes": 17758
+        "sha256": "d76bd9f41723e8651376dd88cbea3588d86feb77de1cb61fb4e6df89c8f25f45",
+        "bytes": 17785
       },
       "zh-CN": {
         "path": "apps/sentence-express/zh-CN.html",
-        "sha256": "cc5c58071327872fdedf864f278a7a8d9518816994ea2064caf789c1d8eae4e8",
-        "bytes": 17807
+        "sha256": "174842d8d9612a66c8d35102e7d04b06f8916b784cb9673b74693c25e904f52d",
+        "bytes": 17834
       },
       "ja": {
         "path": "apps/sentence-express/ja.html",
-        "sha256": "96c96421c3d28109e9718fc506fa785f806c90e01a845b16d7a8ff9d50c1eca7",
-        "bytes": 17909
+        "sha256": "c78decfc802007828efdc1b00921ea9f247ac155eb7d0e7952f72d48f89bffcf",
+        "bytes": 17936
       }
     },
     "files": {
@@ -3044,18 +3052,18 @@
     "packages": {
       "en": {
         "path": "apps/sentence-express/en.typebook.zip",
-        "sha256": "d63c922b2a15a4a00595dacf9e3baea46b4e0691deab459dc283c40d45a5e204",
-        "bytes": 69333
+        "sha256": "39711c84418a3311d21fd783a1c9f27b635a78f24130efd3d9af310bb1c43229",
+        "bytes": 69362
       },
       "zh-CN": {
         "path": "apps/sentence-express/zh-CN.typebook.zip",
-        "sha256": "1831fb5fa59908fce1e289e045d5785542f24c09240f440b3807d9b171983255",
-        "bytes": 68184
+        "sha256": "01fe2dc5cb2f7a8a0a9871d4abe3d78b654f73b106598ea11013277251456c9a",
+        "bytes": 68213
       },
       "ja": {
         "path": "apps/sentence-express/ja.typebook.zip",
-        "sha256": "e2b90b368e8a20f2a9c6ca03ac357b2ec7d0d560b8cb59c53868a052a1c5d689",
-        "bytes": 70803
+        "sha256": "1836d40165a1a9ed4ebfeba106571f5b371ab53398e6a24a2c1c42b3bfb39afd",
+        "bytes": 70832
       }
     },
     "cover": {
@@ -3080,6 +3088,7 @@
       "zh-CN": "在咖啡馆的六轮配对中学会 24 组日常英语搭配。明牌练习或翻牌挑战，听完整例句，再重玩出错的轮次。",
       "ja": "カフェの全 6 ラウンドで、日常英語の 24 組の語句をペアに。表向きで練習したり、裏返して記憶に挑戦したり。例文を聴いて苦手な回を復習できます。"
     },
+    "category": "game",
     "name_i18n": {
       "en": "Pair Café",
       "zh-CN": "搭配咖啡馆",
@@ -3088,18 +3097,18 @@
     "sources": {
       "en": {
         "path": "apps/pair-cafe/en.html",
-        "sha256": "a85fd2b0eb74d0b33a8bf87a78e3092a2c3ca3ebc53fdd5b4d0685669316c4b8",
-        "bytes": 16190
+        "sha256": "f15d7ad3a245f7a21acfd602c81c4c145029e40d67c1ee4de9d8c60ff2076790",
+        "bytes": 16217
       },
       "zh-CN": {
         "path": "apps/pair-cafe/zh-CN.html",
-        "sha256": "ebec69136cea07570037c6da1469223fbd52fca44b3362e0ed3bc475b63306f4",
-        "bytes": 16243
+        "sha256": "3895cf0e6d7c9cce39ed2323768a30158d645dd025a4d74fbc73ac77937f41ba",
+        "bytes": 16270
       },
       "ja": {
         "path": "apps/pair-cafe/ja.html",
-        "sha256": "a3653d1c1ece47b17ec273941a871e7ae5ae58448a13d5898c9574e583cf3670",
-        "bytes": 16320
+        "sha256": "c47fb5f326363cda7ae53d581ccdda21760b9587b0ffccbe6e0ca89387307a78",
+        "bytes": 16347
       }
     },
     "files": {
@@ -3194,18 +3203,18 @@
     "packages": {
       "en": {
         "path": "apps/pair-cafe/en.typebook.zip",
-        "sha256": "b6eddfda037236ad066dfa2088a65df6c76d6d045b703830ec3080d1b8a139c0",
-        "bytes": 81002
+        "sha256": "6f90da9ada671e69e6733991b2c6b80108cedd721d91ec6539dc427fc1a08f9f",
+        "bytes": 81031
       },
       "zh-CN": {
         "path": "apps/pair-cafe/zh-CN.typebook.zip",
-        "sha256": "09ca2f0198c2730cde457ef52d84378e0b78f9e682d7dab1140a582ae3abe120",
-        "bytes": 80359
+        "sha256": "a012cb1b025e8d0c470f52f65f4ccedf28ce56b0aec098d887f3b7d473a59816",
+        "bytes": 80388
       },
       "ja": {
         "path": "apps/pair-cafe/ja.typebook.zip",
-        "sha256": "2345111491351641443be3f9504456c61382888b2ff25d5ac586bc6be700dcf1",
-        "bytes": 81025
+        "sha256": "6c258acb44f486549080a7eb5fabf5c5cea06351061201d0ea586ded4ad060bf",
+        "bytes": 81054
       }
     },
     "cover": {

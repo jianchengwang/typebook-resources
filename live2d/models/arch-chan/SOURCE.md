@@ -10,5 +10,9 @@ This integration is independent and carries no endorsement.
 The original compiled model, texture, display metadata, mouse expression
 and hair physics are unchanged. Paths were shortened for deployment.
 TypeBook added blink and lip-sync parameter groups, four paired motions
-(nod, point, smile and wink) with reduced-motion poses, and a portrait
+(nod, glance aside, smile and wink) with reduced-motion poses, and a portrait
 rendered with Cubism. The partner is optional and loads on selection.
+
+The player suppresses the optional mouse overlay on every frame. It draws
+an extra hand independently of the resting arm. The second lesson slot
+uses the eye and head movement of the point clip with that overlay hidden.

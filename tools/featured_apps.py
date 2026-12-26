@@ -62,6 +62,9 @@ class Page(HTMLParser):
             require(values.get('data-tb') == 'app', 'Missing application')
             require(values.get('data-state-file') == 'data.json' and 'data-state' not in values,
                     'Expected the workspace data file')
+        if 'data-presentation' in values:
+            require(tag == 'main' and 'data-surface' not in values and values['data-presentation'] == 'game@1',
+                    'Unknown or incompatible presentation')
         if 'data-surface' in values:
             self.surface = values['data-surface']
             require(tag == 'main' and self.surface in SURFACES, 'Unknown route surface')
@@ -222,6 +225,9 @@ def build(root, write=False):
         if 'offline' in row:
             require(offline is True and not surface, 'Invalid offline practice declaration')
         keys = {'slug','description_i18n','kind','revision'} | ({'surface'} if surface else set()) | ({'offline'} if offline else set())
+        if 'category' in row:
+            require(row['category'] == 'game' and not surface, 'Invalid app category')
+            keys.add('category')
         require(set(row)==keys and row['kind']=='app' and
                 type(row['revision']) is int and row['revision']>0, 'Invalid app metadata')
         slug = row['slug']
@@ -236,6 +242,8 @@ def build(root, write=False):
         require(template.is_file() and not template.is_symlink() and not template.parent.is_symlink()
                 and not template.parent.parent.is_symlink(), 'Invalid template')
         source = template.read_text(encoding='utf-8')
+        if 'data-presentation=' in source:
+            require(row.get('category') == 'game', 'Game presentation requires game category')
         if '@wordOrbitReducer@' in source:
             require(slug == 'word-orbit' and offline, 'Only Word Orbit embeds its portable game rules')
             rules = safe_path(root, f'apps/{slug}/runtime/rules.mjs').read_text(encoding='utf-8')

@@ -149,6 +149,21 @@ class AppSourcesTest(unittest.TestCase):
         self.assertEqual(samples[0], samples[1])
 
 class FeaturedCatalogTest(unittest.TestCase):
+    def test_game_filter_and_phone_presentation_are_independent(self):
+        rows = json.loads((ROOT / apps.CATALOG).read_text())
+        games = [row for row in rows if row.get('category') == 'game']
+        self.assertEqual(len(games), 9)
+        self.assertTrue(all('surface' not in row for row in games))
+        for lang in apps.LOCALES:
+            portable = [row['slug'] for row in rows
+                        if 'data-presentation="game@1"' in (ROOT / row['sources'][lang]['path']).read_text()]
+            self.assertCountEqual(portable, ['sentence-express', 'pair-cafe'])
+        for tag in ['<main data-tb="app" data-state-file="data.json" data-presentation="game@2">',
+                    '<main data-tb="app" data-state-file="data.json" data-presentation="game@1" data-surface="typing@1">',
+                    '<section data-presentation="game@1">']:
+            with self.assertRaises(ValueError):
+                apps.Page().feed(tag)
+
     def test_default_profile_includes_each_standalone_page_once(self):
         catalog = apps.build(ROOT)
         self.assertEqual(catalog, read(apps.CATALOG))
