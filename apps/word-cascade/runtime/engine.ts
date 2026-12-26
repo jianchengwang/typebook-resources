@@ -30,8 +30,14 @@ export function factory(rng:Rng=Math.random){
     const flipX=rng()<.5,flipY=rng()<.5,transpose=rng()<.5
     const snake=range.map(i=>{let y=i>>2,x=y%2?3-(i%4):i%4;if(flipX)x=3-x;if(flipY)y=3-y;return transpose?4*x+y:4*y+x})
     if(rng()<.5)snake.reverse()
-    const start=Math.floor(rng()*(17-target.word.length))
-    ;[...target.word].forEach((ch,i)=>{b[snake[start+i]].ch=ch})
+    // Seed several distinct harvests, not a board that must be replaced after the first word.
+    let free=16,offset=0,item:Entry|undefined=target
+    const seen=new Set<string>()
+    while(item){const w=item.word;seen.add(w);[...w].forEach((ch,i)=>{b[snake[offset+i]].ch=ch})
+      offset+=w.length;free-=w.length
+      const more=deck.filter(e=>!seen.has(e.word)&&e.word.length<=free)
+      item=more.length?sample(more,rng):undefined
+    }
     return b
   }
   function fall(board:Piece[],path:number[],deck:Entry[]){const next=board.slice(),gone=new Set(path),pool=letters(deck)
@@ -40,6 +46,21 @@ export function factory(rng:Rng=Math.random){
     return next
   }
   function refill(board:Piece[],path:number[],deck:Entry[]){const fallen=fall(board,path,deck),avoid=spell(board,path)
-    return solution(fallen,deck,avoid)?{board:fallen,reshuffled:false}:{board:fresh(deck,avoid),reshuffled:true}}
+    if(solution(fallen,deck,avoid))return {board:fallen,reshuffled:false}
+    // Shape only the newly falling letters into a viable path if chance left none.
+    // Existing pieces retain letter, identity and position. A full redeal is the last resort.
+    const old=new Set(board.map(t=>t.id)),route:number[]=[]
+    const ordered=[...deck.filter(e=>e.word!==avoid),...deck.filter(e=>e.word===avoid)].sort((a,b)=>a.word.length-b.word.length)
+    for(const {word} of ordered){
+      let budget=3500
+      function fit(i:number,p:number,mask:number):boolean{
+        if(--budget<0||mask&(1<<i)||old.has(fallen[i].id)&&fallen[i].ch!==word[p])return false
+        route.push(i)
+        if(p===word.length-1||neighbors[i].some(j=>fit(j,p+1,mask|(1<<i))))return true
+        route.pop();return false
+      }
+      if(range.some(i=>fit(i,0,0))){route.forEach((i,p)=>{if(!old.has(fallen[i].id))fallen[i].ch=word[p]});return {board:fallen,reshuffled:false}}
+    }
+    return {board:fresh(deck,avoid),reshuffled:true}}
   return {fresh,fall,refill}
 }
