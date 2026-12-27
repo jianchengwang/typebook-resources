@@ -13,7 +13,7 @@ its own application repository.
 | Additional starter articles | 3 original articles retained in the official catalog |
 | Books | 177 entries, including 17 course books and 160 library books (60 general classics, 96 English originals for young readers, 3 retained books and one 64-story anthology). 4,605 public reading sections. 100 standalone records retained for compatibility |
 | Dictionaries | 57 dictionaries, 85,547 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
-| Courses | 22 courses with 1,392 lessons across 17 reading pairs, 4 dialogue collections and a 288-lesson adult speaking course |
+| Courses | 23 courses with 1,680 lessons across 17 reading pairs, 4 dialogue collections, 288 adult speaking lessons and 288 NGSL vocabulary lessons |
 | Study skills | 9 packages, 39 activities and 105 ready-to-use examples in English, simplified Chinese and Japanese |
 | [Featured apps](apps/README.md) | 22 copyable web apps including six reading and typing panels, each with complete English, Chinese and Japanese sources |
 | Live2D models | 12 models, 220 files |
@@ -41,6 +41,8 @@ bytes. Git attributes disable newline conversion for payload files.
 ## Courses
 
 The [course index](catalogs/courses.json) is discoverable via `manifest.catalogs.courses`. The adult course *Everyday English in Action* covers 8 stages of 36 lessons, with 1,152 learner turns and 288 new situations for independent replies. Each lesson highlights two common words and an expression from the conversation. See [the syllabus and vocabulary audit](docs/learning-series.md#everyday-english-in-action). Its payloads are separate from all book and dictionary entries. Append-only updates keep published lesson IDs, original texts and unit checksums stable.
+
+[NGSL · Words in Context](docs/ngsl-course.md) opens the adult path. The 288 readings cover all 2,809 ranked NGSL 1.2 headwords and 52 supplementary entries with contextual meanings, related words, phrases and translated examples. The first lesson is available as a sample in the course index.
 
 ## Learning series
 

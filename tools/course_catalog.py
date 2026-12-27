@@ -1,6 +1,7 @@
 """Publish a course index independently of the original reading and dictionary catalogs."""
 import json
 import re
+import ngsl_course
 from xml.etree import ElementTree
 
 from import_hf_readers import body_ref, require, safe_path
@@ -8,7 +9,7 @@ from learning_series import localized, clean, SCENES, AUDIENCES, BANDS, SOURCE
 
 CATALOG = 'catalogs/courses.json'
 SPEAKING = 'courses/everyday-speaking/'
-SUPPORT = {'tools/course_catalog.py', 'tools/check_speaking_vocabulary.py',
+SUPPORT = ngsl_course.SUPPORT | {'tools/course_catalog.py', 'tools/check_speaking_vocabulary.py',
            'tests/test_course_catalog.py', SPEAKING + 'about.json'}
 
 
@@ -81,7 +82,7 @@ def speaking_course(root):
             and all(len({t[lang] for t in titles}) == len(titles) for lang in titles[0]),
             'Duplicate scenario, title or transfer prompt')
     return {
-        'id': 'course:' + about['slug'], **about, 'mode': 'speaking', 'stages': {'adults': 1},
+        'id': 'course:' + about['slug'], **about, 'mode': 'speaking', 'stages': {'adults': 2},
         'lesson_count': len(titles), 'titles': titles, 'units': units, 'cover': body_ref(path, cover),
     }, files
 
@@ -142,7 +143,9 @@ def build(root, books, dictionaries, generated=None):
     config = json.loads(safe_path(root, SOURCE).read_text())
     curriculum = {c['slug']: c['sections'] for c in config['books'] + config['dialogues']}
     spoken, files = speaking_course(root)
-    result = [spoken]
+    vocabulary, packs = ngsl_course.build(root, generated)
+    files |= packs
+    result = [spoken, vocabulary]
     lookup = {row['id']: row for row in dictionaries}
     for row in [*books, *(d for d in dictionaries if d['practice'].get('dialogue'))]:
         guide = row['practice']
@@ -161,7 +164,7 @@ def build(root, books, dictionaries, generated=None):
         sections = curriculum[slug]
         materials = study_materials(root, slug, row if mode == 'paired' else None, lookup[links['dictionary_id']],
                                     titles, sections, generated, files)
-        stages = {a: step + int(a == 'adults') for a, step in guide.get('stages', {}).items()}
+        stages = {a: step + (2 if a == 'adults' else 0) for a, step in guide.get('stages', {}).items()}
         result.append({
             'id': 'course:' + slug, 'slug': slug, 'mode': mode, **links,
             'title_i18n': row['title_i18n'], 'description_i18n': row['description_i18n'],

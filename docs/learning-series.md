@@ -1,8 +1,8 @@
 # Courses and companion dictionaries
 
-The 22 entries in `catalogs/courses.json` have stable slugs, translations, audiences, scenes, lesson titles, covers and optional path positions. A paired entry points to a book and a dictionary. A dialogue entry points to a standalone exercise collection. The speaking course has its own unit files. Use these references to keep course study separate from general-purpose reading and dictionary pickers. Older clients can keep using their existing book and dictionary catalogs and continue from the same local records.
+The 23 entries in `catalogs/courses.json` have stable slugs, translations, audiences, scenes, lesson titles, covers and optional path positions. A paired entry points to a book and a dictionary. A dialogue entry points to a standalone exercise collection. The speaking course has its own unit files. Use these references to keep course study separate from general-purpose reading and dictionary pickers. Older clients can keep using their existing book and dictionary catalogs and continue from the same local records.
 
-There are 1,392 lessons in the catalog. The 17 reading courses have 48 chapters each, including a collected edition of First Readers. Each chapter pairs a complete reading with three typing items drawn from the text. A learner can type a word, meet it in a phrase, then type the full sentence. A multiple-choice question points back to a passage and introduces a word in context. Each First Readers chapter includes three questions with evidence from the story.
+There are 1,680 lessons in the catalog, including 288 [NGSL lessons](ngsl-course.md). The 17 reading courses have 48 chapters each, including a collected edition of First Readers. Each chapter pairs a complete reading with three typing items drawn from the text. A learner can type a word, meet it in a phrase, then type the full sentence. A multiple-choice question points back to a passage and introduces a word in context. Each First Readers chapter includes three questions with evidence from the story.
 
 The people, institutions, research observations, prices, travel arrangements, correspondence and project data in the new readings are fictional classroom examples. Age and difficulty labels are editorial starting points. They carry no formal proficiency certification.
 
@@ -13,7 +13,7 @@ The people, institutions, research observations, prices, travel arrangements, co
 | Children | First Readers, The Pocket Zoo, At Home with Kit, Room Nine, The Midnight Tram |
 | Teens | Can We Talk?, Everyday English, The Midnight Tram, The Signal at Six, The School Paper, Write It Your Way |
 | College | Everyday English, First Term, On Exchange, My First Internship, In the Meeting Room, The Writing Lab, The Working Inbox |
-| Adults | Everyday English in Action, Everyday English, The People Upstairs, On Exchange, My First Internship, In the Meeting Room, The Working Inbox, The Writing Lab |
+| Adults | NGSL · Words in Context, Everyday English in Action, Everyday English, The People Upstairs, On Exchange, My First Internship, In the Meeting Room, The Working Inbox, The Writing Lab |
 
 A book can be useful to several age groups. Each path refers to the same book and dictionary IDs, so overlapping paths need only one copy. The classes include conversation, school, campus life, family, work, travel, writing and stories.
 
@@ -53,7 +53,7 @@ These overlapping counts describe the two highlighted words per lesson only. The
 
 For the 816 readings the same audit counts just the single word that introduces each set of typing exercises. Of these, 780 appear on NGSL, 543 on NGSL-Spoken and 784 on either list. Among the 606 new readings, 604 focus words appear on at least one list. The two exceptions are “scarf” and “spicy”. In the four dialogue courses the script checks the individual word forms inside each focus phrase. A match on one word makes no claim about the frequency of the whole expression.
 
-The adult path begins at step 1 with this course. The index advances adult paired steps by one while keeping the original edition numbers intact. Other paths are unchanged. Dialogue collections can supplement any stage in their audience group.
+The adult path begins with NGSL at step 1, followed by this speaking course at step 2. The index advances adult paired steps by two while keeping the original edition numbers intact. Other paths are unchanged. Dialogue collections can supplement any stage in their audience group.
 
 ## Standalone dialogues
 

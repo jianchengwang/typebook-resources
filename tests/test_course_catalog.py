@@ -25,10 +25,10 @@ class CourseCatalogTests(unittest.TestCase):
     def test_index_reuses_existing_ids_without_duplicate_entries(self):
         rows, files = courses.build(ROOT, self.books, self.dicts)
         self.assertEqual(rows, self.rows)
-        self.assertEqual([c['mode'] for c in rows], ['speaking'] + ['paired'] * 17 + ['dialogue'] * 4)
+        self.assertEqual([c['mode'] for c in rows], ['speaking', 'vocabulary'] + ['paired'] * 17 + ['dialogue'] * 4)
         self.assertEqual({b['id'] for b in self.books}, {c['book_id'] for c in rows if 'book_id' in c})
         self.assertEqual({d['id'] for d in self.dicts}, {c['dictionary_id'] for c in rows if 'dictionary_id' in c})
-        self.assertEqual(len(files), 66)
+        self.assertEqual(len(files), 68)
         self.assertTrue(files <= set(read('profiles/default.json')['files']))
         for row in rows:
             self.assertEqual(len(row['titles']), row['lesson_count'])
@@ -37,10 +37,10 @@ class CourseCatalogTests(unittest.TestCase):
         self.assertNotIn('book_id', rows[0])
 
     def test_every_section_has_a_transfer_task_and_verified_materials(self):
-        self.assertEqual(sum(c['lesson_count'] for c in self.rows), 1392)
+        self.assertEqual(sum(c['lesson_count'] for c in self.rows), 1680)
         seen = set()
         books = {b['id']: b for b in self.books}
-        for course in self.rows[1:]:
+        for course in self.rows[2:]:
             paired = course['mode'] == 'paired'
             count = 48 if paired else 72
             self.assertEqual(course['lesson_count'], count)
@@ -76,14 +76,15 @@ class CourseCatalogTests(unittest.TestCase):
         self.assertEqual(len(seen), 96)
 
     def test_progressive_paths_and_unmodified_edition_numbers(self):
-        for age, length in zip(('children', 'teens', 'college', 'adults'), (5, 6, 7, 8)):
+        for age, length in zip(('children', 'teens', 'college', 'adults'), (5, 6, 7, 9)):
             steps = sorted(c['stages'][age] for c in self.rows if age in c['stages'])
             self.assertEqual(steps, list(range(1, length + 1)))
-        self.assertEqual(self.rows[0]['stages'], {'adults': 1})
+        self.assertEqual(self.rows[0]['stages'], {'adults': 2})
+        self.assertEqual(self.rows[1]['stages'], {'adults': 1})
         original = {b['id']: b['practice']['stages'] for b in self.books}
         for course in self.rows:
             if 'book_id' in course and 'adults' in course['stages']:
-                self.assertEqual(course['stages']['adults'], original[course['book_id']]['adults'] + 1)
+                self.assertEqual(course['stages']['adults'], original[course['book_id']]['adults'] + 2)
 
     def test_units_contain_complete_alternating_dialogues_and_unseen_tasks(self):
         course = self.rows[0]

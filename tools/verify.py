@@ -121,6 +121,10 @@ def main():
         verify_body(row['cover'])
         if row['mode'] == 'paired':
             verify_body(row['materials']['chapters'])
+        if row['mode'] == 'vocabulary':
+            verify_body(row['vocabulary']['body'])
+            require(row['vocabulary']['count'] == catalogs['summary']['vocabulary_headwords']
+                    and row['lesson_count'] == catalogs['summary']['vocabulary_lessons'], 'Vocabulary coverage mismatch')
         for unit in row.get('units', []):
             verify_body(unit['body'])
 

@@ -9,6 +9,7 @@ from import_hf_readers import (ROOT, apply_plan, body_ref, json_bytes, require,
 from manifest_io import finish_manifest, load_manifest
 import learning_series as courses
 import course_catalog
+import ngsl_course
 
 SUPPORT = {'tools/rebuild_first_readers.py', 'tests/test_first_readers.py', 'docs/first-readers.md'}
 
@@ -65,6 +66,8 @@ def make_plan(root):
         titles['books'][book['id']] = book['title_i18n']
     summary = read('catalogs/summary.json')
     summary.update(courses=len(index), speaking_lessons=sum(c['lesson_count'] for c in index if c['mode'] == 'speaking'),
+                   vocabulary_lessons=sum(c['lesson_count'] for c in index if c['mode'] == 'vocabulary'),
+                   vocabulary_headwords=sum(c['vocabulary']['count'] for c in index if c['mode'] == 'vocabulary'),
                    books=len(books), dictionaries=len(dictionaries),
                    dictionary_entries=sum(d['word_count'] for d in dictionaries),
                    chapters=sum(b['chapter_count'] for b in books),
@@ -100,13 +103,19 @@ def make_plan(root):
         item.update(body_ref(path, data))
         if not item.get('content_type'):
             item['content_type'] = {'.txt': 'text/plain', '.svg': 'image/svg+xml', '.json': 'application/json',
-                                    '.py': 'text/x-python', '.md': 'text/markdown'}[disk.suffix]
+                                    '.py': 'text/x-python', '.md': 'text/markdown', '.csv': 'text/csv'}[disk.suffix]
         item.setdefault('category', 'documentation' if path.startswith('docs/') else 'tooling')
         if path == course_catalog.CATALOG:
             item.update(category='catalog')
         if path in sessions and path.startswith(course_catalog.SPEAKING):
             item.update(category='course', source={'kind': 'typebook-original', 'import_id': course_import,
                                                    'provenance': course_catalog.SPEAKING + 'about.json'})
+        elif path == ngsl_course.PACK:
+            item.update(category='course', source={'kind':'adapted-ngsl', 'import_id':'ngsl-1.2-course',
+                                                   'provenance':'docs/ngsl-course.md'})
+        elif path == ngsl_course.COVER:
+            item.update(category='course', source={'kind':'typebook-original', 'import_id':'ngsl-1.2-course',
+                                                   'provenance':'docs/ngsl-course.md'})
         elif path in sessions:
             item.update(category='course', source={'kind': 'typebook-original', 'import_id': courses.SERIES,
                                                    'provenance': courses.SOURCE})
@@ -117,7 +126,8 @@ def make_plan(root):
         files.append(item)
     if (books != previous or dictionaries != previous_dicts or
             recorded.get(course_catalog.CATALOG, {}).get('sha256') != sha256(generated[course_catalog.CATALOG])):
-        manifest['revision'] = revision
+        manifest['revision'] = (ngsl_course.REVISION if recorded.get(ngsl_course.PACK, {}).get('sha256')
+                                != sha256(generated[ngsl_course.PACK]) else revision)
     manifest['catalogs']['courses'] = {'path': course_catalog.CATALOG}
     manifest.update(counts=summary, files=files)
     finish_manifest(manifest, outputs)

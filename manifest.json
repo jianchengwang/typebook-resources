@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-26-reading-panels-and-games",
+  "revision": "2026-12-27-ngsl-core",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -32,13 +32,13 @@
     },
     "summary": {
       "path": "catalogs/summary.json",
-      "bytes": 437,
-      "sha256": "e43a6126f3a62c17e20cb49b652280f23513ac16a8e8b06c4f0b2461943aef4c"
+      "bytes": 498,
+      "sha256": "7ec4d0ab9829942415c840ee9dabdbcf057f939260faadf13a31f99a6144532a"
     },
     "courses": {
       "path": "catalogs/courses.json",
-      "bytes": 525739,
-      "sha256": "9bcdfd2287f012e17cfcc5a32f4f56e937eae59b34cffc4147a85fd1f8f3e218"
+      "bytes": 645557,
+      "sha256": "1312db29a2df5043e09914debd280063409d0eb467a51887c63868b780a1bedd"
     },
     "skills": {
       "path": "catalogs/skills.json",
@@ -54,8 +54,8 @@
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 343959,
-      "sha256": "acd6c22e4a59756e00e8993c98b396b1da39ea42d7f865e984cb8eedfbad2747"
+      "bytes": 344056,
+      "sha256": "cb3e5c8e61632c00017cd6ee610114429f2c1c419a29742c8aa94b08317058a7"
     }
   },
   "counts": {
@@ -72,12 +72,14 @@
     "archived_standalone_books": 100,
     "archived_standalone_chapters": 100,
     "stored_chapter_payloads": 4641,
-    "courses": 22,
+    "courses": 23,
     "speaking_lessons": 288,
     "skills": 9,
-    "apps": 22
+    "apps": 22,
+    "vocabulary_lessons": 288,
+    "vocabulary_headwords": 2861
   },
-  "total_bytes": 439543705,
+  "total_bytes": 442313769,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -92,12 +94,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 440477,
-    "sha256": "c970f04c37bda8551ee0b70191e02b6d03044e1a45c88ca06a7b85a7e1cd8acd"
+    "bytes": 440731,
+    "sha256": "af2540d9a65eef9e493646caf3037e7a45d0424318960e09befacea21fed9687"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 1363311,
-    "sha256": "adc1ee036fde15d24644d8c8bfc7fae50fcb5e6875438bd5dbb95603da8452cf"
+    "bytes": 1365322,
+    "sha256": "44d6590ba602ae9f3e0139d728ed3a31d6b4803f9ea1c0f4da0143ddaaad6a98"
   }
 }

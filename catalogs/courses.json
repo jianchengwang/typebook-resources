@@ -189,7 +189,7 @@
     ],
     "mode": "speaking",
     "stages": {
-      "adults": 1
+      "adults": 2
     },
     "lesson_count": 288,
     "titles": [
@@ -3801,6 +3801,5363 @@
       "sha256": "9fccc0078ef5635a1b3b65c6fa1b3c6eefb337d6e1d4ca0ee45564a5cfd3e817",
       "bytes": 1174
     }
+  },
+  {
+    "id": "course:ngsl-core",
+    "slug": "ngsl-core",
+    "mode": "vocabulary",
+    "title_i18n": {
+      "en": "NGSL · Words in Context",
+      "zh-CN": "NGSL 高频词系统课",
+      "ja": "NGSL 頻出語を文脈で学ぶ"
+    },
+    "description_i18n": {
+      "en": "Study all 2,809 NGSL 1.2 words in frequency order and 52 extra words for dates and numbers. Compare related words, learn phrases and examples, then read a story using every word in the lesson.",
+      "zh-CN": "按词频学完 NGSL 1.2 全部 2,809 个词头，另有 52 个星期、月份和数字补充词。每课约 10 词，辨析用法，学习词块和例句，再读一篇用到本课所有词的短文。",
+      "ja": "NGSL 1.2 の全 2,809 語を頻度順に学び、日付と数の補足 52 語も練習します。1 課約 10 語ずつ、関連語との違い、フレーズ、例文を学び、全ての学習語を短文で読み直します。"
+    },
+    "audiences": [
+      "adults"
+    ],
+    "scenes": [
+      "vocabulary",
+      "daily",
+      "work"
+    ],
+    "difficulty": "beginner",
+    "stages": {
+      "adults": 1
+    },
+    "sections": [
+      {
+        "units": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "goal": {
+          "en": "Build a sentence",
+          "zh-CN": "搭起句子骨架",
+          "ja": "文の骨組みをつかむ"
+        },
+        "title": {
+          "en": "Ranks 1–300",
+          "zh-CN": "词频 1–300",
+          "ja": "頻度順位 1–300"
+        }
+      },
+      {
+        "units": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "goal": {
+          "en": "Describe everyday life",
+          "zh-CN": "描述日常生活",
+          "ja": "暮らしを表現する"
+        },
+        "title": {
+          "en": "Ranks 301–600",
+          "zh-CN": "词频 301–600",
+          "ja": "頻度順位 301–600"
+        }
+      },
+      {
+        "units": [
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "goal": {
+          "en": "Explain a choice",
+          "zh-CN": "解释选择和原因",
+          "ja": "選択と理由を伝える"
+        },
+        "title": {
+          "en": "Ranks 601–900",
+          "zh-CN": "词频 601–900",
+          "ja": "頻度順位 601–900"
+        }
+      },
+      {
+        "units": [
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "goal": {
+          "en": "Work and travel",
+          "zh-CN": "工作与出行",
+          "ja": "仕事と移動"
+        },
+        "title": {
+          "en": "Ranks 901–1200",
+          "zh-CN": "词频 901–1200",
+          "ja": "頻度順位 901–1200"
+        }
+      },
+      {
+        "units": [
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "goal": {
+          "en": "People and places",
+          "zh-CN": "人物与地点",
+          "ja": "人と場所"
+        },
+        "title": {
+          "en": "Ranks 1201–1500",
+          "zh-CN": "词频 1201–1500",
+          "ja": "頻度順位 1201–1500"
+        }
+      },
+      {
+        "units": [
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "goal": {
+          "en": "Compare ideas",
+          "zh-CN": "比较不同观点",
+          "ja": "考えを比べる"
+        },
+        "title": {
+          "en": "Ranks 1501–1800",
+          "zh-CN": "词频 1501–1800",
+          "ja": "頻度順位 1501–1800"
+        }
+      },
+      {
+        "units": [
+          31,
+          32,
+          33,
+          34,
+          35
+        ],
+        "goal": {
+          "en": "Read a short report",
+          "zh-CN": "读懂简短报道",
+          "ja": "短い記事を読む"
+        },
+        "title": {
+          "en": "Ranks 1801–2100",
+          "zh-CN": "词频 1801–2100",
+          "ja": "頻度順位 1801–2100"
+        }
+      },
+      {
+        "units": [
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "goal": {
+          "en": "Notice shades of meaning",
+          "zh-CN": "体会细微词义",
+          "ja": "意味の違いに気づく"
+        },
+        "title": {
+          "en": "Ranks 2101–2400",
+          "zh-CN": "词频 2101–2400",
+          "ja": "頻度順位 2101–2400"
+        }
+      },
+      {
+        "units": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "goal": {
+          "en": "Read independently",
+          "zh-CN": "独立阅读与复习",
+          "ja": "一人で読み、復習する"
+        },
+        "title": {
+          "en": "Ranks 2401–2760",
+          "zh-CN": "词频 2401–2760",
+          "ja": "頻度順位 2401–2760"
+        }
+      },
+      {
+        "units": [
+          47,
+          48
+        ],
+        "goal": {
+          "en": "Finish the list and practice dates and numbers",
+          "zh-CN": "完成主表，练习日期与数字",
+          "ja": "本編の仕上げと日付・数の練習"
+        },
+        "title": {
+          "en": "Ranks 2,761–2,809 + supplement",
+          "zh-CN": "词频 2,761–2,809 和补充词",
+          "ja": "頻度順位 2,761–2,809 と補足語"
+        }
+      }
+    ],
+    "lesson_count": 288,
+    "titles": [
+      {
+        "en": "A key for the new place",
+        "zh-CN": "新家的钥匙",
+        "ja": "新居の鍵"
+      },
+      {
+        "en": "The table by the window",
+        "zh-CN": "靠窗的那张桌子",
+        "ja": "窓際のテーブル"
+      },
+      {
+        "en": "A parcel at the gate",
+        "zh-CN": "门口的包裹",
+        "ja": "門の前の荷物"
+      },
+      {
+        "en": "A quiet table",
+        "zh-CN": "找个清静的座位",
+        "ja": "静かな席"
+      },
+      {
+        "en": "A cake for someone new",
+        "zh-CN": "给新同事的蛋糕",
+        "ja": "新しい仲間へのケーキ"
+      },
+      {
+        "en": "The shop upstairs",
+        "zh-CN": "楼上的小店",
+        "ja": "二階の店"
+      },
+      {
+        "en": "The old sewing machine",
+        "zh-CN": "旧缝纫机",
+        "ja": "古いミシン"
+      },
+      {
+        "en": "A desk by the river",
+        "zh-CN": "河边的办公桌",
+        "ja": "川辺の机"
+      },
+      {
+        "en": "A lost ring",
+        "zh-CN": "丢失的戒指",
+        "ja": "なくした指輪"
+      },
+      {
+        "en": "The rain on the roof",
+        "zh-CN": "屋顶上的雨",
+        "ja": "屋根に降る雨"
+      },
+      {
+        "en": "The box at the theatre",
+        "zh-CN": "剧院里的箱子",
+        "ja": "劇場の箱"
+      },
+      {
+        "en": "Two rooms above the station",
+        "zh-CN": "车站楼上的两个房间",
+        "ja": "駅の上の二部屋"
+      },
+      {
+        "en": "A number on a napkin",
+        "zh-CN": "餐巾纸上的号码",
+        "ja": "ナプキンの番号"
+      },
+      {
+        "en": "Two paths to the lake",
+        "zh-CN": "通往湖边的两条路",
+        "ja": "湖に続く二つの道"
+      },
+      {
+        "en": "The school garden",
+        "zh-CN": "学校里的菜园",
+        "ja": "学校の菜園"
+      },
+      {
+        "en": "The game after dinner",
+        "zh-CN": "晚饭后的游戏",
+        "ja": "夕食後のゲーム"
+      },
+      {
+        "en": "Lights on the hill",
+        "zh-CN": "山坡上的灯火",
+        "ja": "丘の上の明かり"
+      },
+      {
+        "en": "The walking book",
+        "zh-CN": "会走路的书",
+        "ja": "歩いて旅する本"
+      },
+      {
+        "en": "A question on the bus",
+        "zh-CN": "公交车上的一个问题",
+        "ja": "バスで生まれた疑問"
+      },
+      {
+        "en": "The last day of the fair",
+        "zh-CN": "集市的最后一天",
+        "ja": "市の最終日"
+      },
+      {
+        "en": "A name in the paper",
+        "zh-CN": "报纸上的名字",
+        "ja": "新聞に載った名前"
+      },
+      {
+        "en": "Open on Sunday",
+        "zh-CN": "周日营业",
+        "ja": "日曜も営業"
+      },
+      {
+        "en": "A second chance for the ferry",
+        "zh-CN": "渡船的第二次机会",
+        "ja": "渡し船にもう一度チャンスを"
+      },
+      {
+        "en": "A studio for a summer",
+        "zh-CN": "一个夏天的工作室",
+        "ja": "ひと夏のアトリエ"
+      },
+      {
+        "en": "A map made by hand",
+        "zh-CN": "手绘地图",
+        "ja": "手描きの地図"
+      },
+      {
+        "en": "The room above the garage",
+        "zh-CN": "车库上面的房间",
+        "ja": "車庫の上の部屋"
+      },
+      {
+        "en": "A night at the pool",
+        "zh-CN": "夜晚的泳池",
+        "ja": "夜のプール"
+      },
+      {
+        "en": "The last line of the play",
+        "zh-CN": "戏里的最后一句台词",
+        "ja": "芝居の最後のせりふ"
+      },
+      {
+        "en": "A quieter station",
+        "zh-CN": "安静些的车站",
+        "ja": "もう少し静かな駅"
+      },
+      {
+        "en": "A party on the roof",
+        "zh-CN": "屋顶聚会",
+        "ja": "屋上のパーティー"
+      },
+      {
+        "en": "A box of broken cups",
+        "zh-CN": "一箱破杯子",
+        "ja": "割れたカップの箱"
+      },
+      {
+        "en": "When the leaves turn brown",
+        "zh-CN": "叶子变褐的时候",
+        "ja": "葉が茶色くなるとき"
+      },
+      {
+        "en": "A bottle by the gate",
+        "zh-CN": "门边的水瓶",
+        "ja": "門のそばのボトル"
+      },
+      {
+        "en": "The smallest garden",
+        "zh-CN": "最小的花园",
+        "ja": "一番小さな庭"
+      },
+      {
+        "en": "A light in the window",
+        "zh-CN": "窗前的一盏灯",
+        "ja": "窓辺の明かり"
+      },
+      {
+        "en": "A letter from the bakery",
+        "zh-CN": "面包店寄来的信",
+        "ja": "パン屋からの手紙"
+      },
+      {
+        "en": "Room for a market",
+        "zh-CN": "给市场留块地",
+        "ja": "市場をつくる場所"
+      },
+      {
+        "en": "The last two tomatoes",
+        "zh-CN": "最后两个番茄",
+        "ja": "最後のトマト二つ"
+      },
+      {
+        "en": "A street you can hear",
+        "zh-CN": "听见老街",
+        "ja": "音でたどる街並み"
+      },
+      {
+        "en": "Tickets for the final",
+        "zh-CN": "决赛门票",
+        "ja": "決勝のチケット"
+      },
+      {
+        "en": "The first rowing lesson",
+        "zh-CN": "第一堂划船课",
+        "ja": "初めてのボート教室"
+      },
+      {
+        "en": "A basket by the gate",
+        "zh-CN": "门边的一篮菜",
+        "ja": "門のそばの野菜かご"
+      },
+      {
+        "en": "A missing date",
+        "zh-CN": "看不见的日期",
+        "ja": "隠れた日付"
+      },
+      {
+        "en": "The shop above the station",
+        "zh-CN": "车站楼上的小店",
+        "ja": "駅の上の店"
+      },
+      {
+        "en": "A place at the long table",
+        "zh-CN": "长桌旁的一个位置",
+        "ja": "長いテーブルの一席"
+      },
+      {
+        "en": "A way around the chestnut tree",
+        "zh-CN": "绕开栗树的小路",
+        "ja": "栗の木をよけて"
+      },
+      {
+        "en": "A voice from the back row",
+        "zh-CN": "后排传来的声音",
+        "ja": "後ろの席から聞こえた声"
+      },
+      {
+        "en": "An easier menu to read",
+        "zh-CN": "看得明白的菜单",
+        "ja": "読みやすいメニュー"
+      },
+      {
+        "en": "A sketch on the back of a receipt",
+        "zh-CN": "收据背面的草图",
+        "ja": "レシートの裏のスケッチ"
+      },
+      {
+        "en": "The field behind the school",
+        "zh-CN": "校舍后的那块地",
+        "ja": "校舎の裏の空き地"
+      },
+      {
+        "en": "Two boys in a photograph",
+        "zh-CN": "老照片里的两个男孩",
+        "ja": "写真の中の二人の少年"
+      },
+      {
+        "en": "A second round of tasting",
+        "zh-CN": "再尝一轮",
+        "ja": "二回目の試食"
+      },
+      {
+        "en": "The mill charity run",
+        "zh-CN": "工厂慈善跑",
+        "ja": "工場のチャリティーラン"
+      },
+      {
+        "en": "A field left to grow",
+        "zh-CN": "留一片地任其生长",
+        "ja": "草を刈らない一区画"
+      },
+      {
+        "en": "A vote on the night shift",
+        "zh-CN": "夜班员工的投票",
+        "ja": "夜勤の投票"
+      },
+      {
+        "en": "A bus to the theater",
+        "zh-CN": "开往剧院的巴士",
+        "ja": "劇場行きのバス"
+      },
+      {
+        "en": "A different kind of repair bill",
+        "zh-CN": "换种方式付修理费",
+        "ja": "お金の代わりに払うもの"
+      },
+      {
+        "en": "The dancer and the tailor",
+        "zh-CN": "舞者和裁缝",
+        "ja": "踊り手と仕立屋"
+      },
+      {
+        "en": "A camera at ground level",
+        "zh-CN": "贴近地面的相机",
+        "ja": "地面すれすれのカメラ"
+      },
+      {
+        "en": "The street that changed its name",
+        "zh-CN": "改过名的街道",
+        "ja": "名前が変わった通り"
+      },
+      {
+        "en": "Five minutes on the radio",
+        "zh-CN": "电台上的五分钟",
+        "ja": "ラジオの五分間"
+      },
+      {
+        "en": "A test of local knowledge",
+        "zh-CN": "你有多了解这座城",
+        "ja": "町のこと、どこまで知ってる？"
+      },
+      {
+        "en": "Writing without a keyboard",
+        "zh-CN": "不用键盘写文章",
+        "ja": "キーボードを使わずに書く"
+      },
+      {
+        "en": "A surprise on the soccer field",
+        "zh-CN": "球场上的意外安排",
+        "ja": "サッカー場の意外な作戦"
+      },
+      {
+        "en": "Keeping the gallery open",
+        "zh-CN": "让画廊继续开门",
+        "ja": "ギャラリーの灯を守る"
+      },
+      {
+        "en": "A missing symbol on the map",
+        "zh-CN": "地图上少了一个图标",
+        "ja": "地図に足りない記号"
+      },
+      {
+        "en": "A bridge made of roots",
+        "zh-CN": "树根搭成的桥",
+        "ja": "木の根でできた橋"
+      },
+      {
+        "en": "The color of a factory town",
+        "zh-CN": "工厂小镇的颜色",
+        "ja": "工場の町の色"
+      },
+      {
+        "en": "A lesson in tying knots",
+        "zh-CN": "一堂打结课",
+        "ja": "結び方のレッスン"
+      },
+      {
+        "en": "Six rooms above a shop",
+        "zh-CN": "小店楼上的六间客房",
+        "ja": "店の上の六つの客室"
+      },
+      {
+        "en": "Who visits the pond at night?",
+        "zh-CN": "夜里谁来过池塘？",
+        "ja": "夜の池に来るのは誰？"
+      },
+      {
+        "en": "Silence in the studio",
+        "zh-CN": "演播室里的安静时刻",
+        "ja": "スタジオに静けさを"
+      },
+      {
+        "en": "Opening night at the old cinema",
+        "zh-CN": "老影院的首映之夜",
+        "ja": "古い映画館で迎える初日"
+      },
+      {
+        "en": "The view from room twelve",
+        "zh-CN": "十二号房望出去",
+        "ja": "十二号室からの眺め"
+      },
+      {
+        "en": "The last coin in the jar",
+        "zh-CN": "罐子里的最后一枚硬币",
+        "ja": "瓶の中の最後の硬貨"
+      },
+      {
+        "en": "When was this photo taken?",
+        "zh-CN": "这张照片是什么时候拍的？",
+        "ja": "この写真はいつ撮られた？"
+      },
+      {
+        "en": "One line in a movie review",
+        "zh-CN": "影评里的一句话",
+        "ja": "映画評の中の一文"
+      },
+      {
+        "en": "A wedding before noon",
+        "zh-CN": "赶在中午前举行的婚礼",
+        "ja": "お昼までに結婚式を"
+      },
+      {
+        "en": "One card for the city",
+        "zh-CN": "一张卡走遍全城",
+        "ja": "一枚のカードで街を移動"
+      },
+      {
+        "en": "The apple on the target",
+        "zh-CN": "靶子上的苹果",
+        "ja": "的の上のリンゴ"
+      },
+      {
+        "en": "Seeing the next stop",
+        "zh-CN": "下一站，看得见",
+        "ja": "次の停留所が見える"
+      },
+      {
+        "en": "A visit after the conference",
+        "zh-CN": "会后的一次参观",
+        "ja": "会議の後の見学"
+      },
+      {
+        "en": "The fish that got away",
+        "zh-CN": "溜走的那条鱼",
+        "ja": "逃げた魚"
+      },
+      {
+        "en": "The case of the frozen bar",
+        "zh-CN": "进度条怎么不动了",
+        "ja": "止まった進捗バーの謎"
+      },
+      {
+        "en": "The crew after the match",
+        "zh-CN": "赛后留下的队伍",
+        "ja": "試合後に残るチーム"
+      },
+      {
+        "en": "A game for the whole office",
+        "zh-CN": "全办公室都能玩的游戏",
+        "ja": "職場のみんなで楽しめるゲーム"
+      },
+      {
+        "en": "The message on the box",
+        "zh-CN": "箱子上的留言",
+        "ja": "箱に書かれた伝言"
+      },
+      {
+        "en": "Who gets to sing?",
+        "zh-CN": "谁来唱？",
+        "ja": "誰が歌う？"
+      },
+      {
+        "en": "Receipts in a hurry",
+        "zh-CN": "匆忙找收据",
+        "ja": "急いで探した領収書"
+      },
+      {
+        "en": "A portrait for the retiring officer",
+        "zh-CN": "送给退休警官的肖像画",
+        "ja": "退職する警察官への肖像画"
+      },
+      {
+        "en": "The forest on the game board",
+        "zh-CN": "棋盘上的森林",
+        "ja": "ボードの上の森"
+      },
+      {
+        "en": "A lesson in running a salon",
+        "zh-CN": "经营理发店的一堂课",
+        "ja": "美容室を経営するレッスン"
+      },
+      {
+        "en": "A home after dark",
+        "zh-CN": "天黑以后的家",
+        "ja": "日が暮れてからの家"
+      },
+      {
+        "en": "The green room clock",
+        "zh-CN": "演员休息室里的钟",
+        "ja": "楽屋の時計"
+      },
+      {
+        "en": "One more afternoon at the record shop",
+        "zh-CN": "唱片店里的又一个下午",
+        "ja": "レコード店で過ごす午後"
+      },
+      {
+        "en": "Facing the wrong way",
+        "zh-CN": "转错了方向",
+        "ja": "向きが逆だった"
+      },
+      {
+        "en": "The second name on the poster",
+        "zh-CN": "海报上的第二个名字",
+        "ja": "ポスターの二人目の名前"
+      },
+      {
+        "en": "A dollar for the garden",
+        "zh-CN": "花园的一美元租金",
+        "ja": "庭の賃料は一ドル"
+      },
+      {
+        "en": "The map inside the magazine",
+        "zh-CN": "杂志里的地图",
+        "ja": "雑誌の中の地図"
+      },
+      {
+        "en": "How much is a quilt worth?",
+        "zh-CN": "一条拼布被值多少钱？",
+        "ja": "キルトの価値はいくら？"
+      },
+      {
+        "en": "The last shot on film",
+        "zh-CN": "最后一个胶片镜头",
+        "ja": "フィルムで撮る最後のカット"
+      },
+      {
+        "en": "A ballroom for an afternoon",
+        "zh-CN": "借用一下午舞厅",
+        "ja": "午後だけの舞踏室"
+      },
+      {
+        "en": "A secret in the opening scene",
+        "zh-CN": "开场戏里的秘密",
+        "ja": "冒頭の場面に隠した秘密"
+      },
+      {
+        "en": "A number worth checking twice",
+        "zh-CN": "值得再核一遍的号码",
+        "ja": "もう一度確認したい番号"
+      },
+      {
+        "en": "A quieter ride home",
+        "zh-CN": "安静一点的回家路",
+        "ja": "静かな帰り道"
+      },
+      {
+        "en": "One chair too many",
+        "zh-CN": "多出来的一把椅子",
+        "ja": "椅子が一脚多い"
+      },
+      {
+        "en": "An owl on the school screen",
+        "zh-CN": "屏幕上的猫头鹰",
+        "ja": "学校の画面に映るフクロウ"
+      },
+      {
+        "en": "Water for the top floor",
+        "zh-CN": "给顶楼供水",
+        "ja": "最上階にも水を"
+      },
+      {
+        "en": "One last stop on the tour",
+        "zh-CN": "巡演的最后一站",
+        "ja": "ツアーの最後の一か所"
+      },
+      {
+        "en": "Two boarding passes for one",
+        "zh-CN": "一个人，两张登船证",
+        "ja": "一人に乗船券が二枚"
+      },
+      {
+        "en": "The train in the campaign photo",
+        "zh-CN": "竞选照片里的火车",
+        "ja": "選挙写真に写った列車"
+      },
+      {
+        "en": "One button for dinner",
+        "zh-CN": "按一个键就能点晚餐",
+        "ja": "ボタン一つで夕食を注文"
+      },
+      {
+        "en": "A quiet street in the numbers",
+        "zh-CN": "数据里的安静街道",
+        "ja": "数字に表れた静かな通り"
+      },
+      {
+        "en": "Rain on launch day",
+        "zh-CN": "新品发布那天下起了雨",
+        "ja": "発売日の雨"
+      },
+      {
+        "en": "How far is a short walk?",
+        "zh-CN": "走一小段到底有多远？",
+        "ja": "歩いてすぐってどのくらい？"
+      },
+      {
+        "en": "A cool place at the fair",
+        "zh-CN": "集市上的纳凉处",
+        "ja": "お祭りの涼みどころ"
+      },
+      {
+        "en": "A letter from the ice",
+        "zh-CN": "冰原来信",
+        "ja": "氷の大地からの便り"
+      },
+      {
+        "en": "Two pictures of the river",
+        "zh-CN": "两张河景照片",
+        "ja": "川を写した二枚の写真"
+      },
+      {
+        "en": "Rush hour at the gas station",
+        "zh-CN": "加油站的高峰时段",
+        "ja": "ガソリンスタンドのラッシュアワー"
+      },
+      {
+        "en": "My first game on defense",
+        "zh-CN": "我第一次打防守",
+        "ja": "初めての守備"
+      },
+      {
+        "en": "A red suit for the winter ball",
+        "zh-CN": "穿红西装去冬季舞会",
+        "ja": "冬の舞踏会に赤いスーツで"
+      },
+      {
+        "en": "One school between two villages",
+        "zh-CN": "两村之间的学校",
+        "ja": "二つの村の間にある学校"
+      },
+      {
+        "en": "A strip of tissue at the window",
+        "zh-CN": "窗边的一条薄纸",
+        "ja": "窓辺の細い紙切れ"
+      },
+      {
+        "en": "When the ovens went cold",
+        "zh-CN": "烤箱断电之后",
+        "ja": "オーブンの電源が落ちた日"
+      },
+      {
+        "en": "Dinner for two, at last",
+        "zh-CN": "终于学会做两人份的晚餐",
+        "ja": "やっと作れた二人分の夕食"
+      },
+      {
+        "en": "A strange bag at the airport",
+        "zh-CN": "机场里的奇怪行李",
+        "ja": "空港で気になる手荷物"
+      },
+      {
+        "en": "Lessons in exchange",
+        "zh-CN": "用一堂课换一堂课",
+        "ja": "教え合いの輪"
+      },
+      {
+        "en": "The bird in chapter six",
+        "zh-CN": "第六章里的小鸟",
+        "ja": "第六章の小鳥"
+      },
+      {
+        "en": "The first green shoots",
+        "zh-CN": "第一抹新绿",
+        "ja": "最初の芽"
+      },
+      {
+        "en": "A path to the sea",
+        "zh-CN": "通往海边的小路",
+        "ja": "海へ続く道"
+      },
+      {
+        "en": "A wedding cake on the water",
+        "zh-CN": "坐船来的婚礼蛋糕",
+        "ja": "船で届くウエディングケーキ"
+      },
+      {
+        "en": "A close call at the clinic",
+        "zh-CN": "诊所里的一场虚惊",
+        "ja": "診療所でひやり"
+      },
+      {
+        "en": "An extra stop on the winter route",
+        "zh-CN": "冬季班车多停一站",
+        "ja": "冬の送迎バスに停留所を一つ"
+      },
+      {
+        "en": "The family swimming trip",
+        "zh-CN": "全家出游去游泳",
+        "ja": "家族そろってプールへ"
+      },
+      {
+        "en": "The quietest award in the gym",
+        "zh-CN": "体育馆里最安静的奖",
+        "ja": "体育館で一番静かな賞"
+      },
+      {
+        "en": "Where the festival money went",
+        "zh-CN": "节庆收入用在了哪里",
+        "ja": "お祭りの収益の使い道"
+      },
+      {
+        "en": "A second team behind the camera",
+        "zh-CN": "镜头背后的另一支队伍",
+        "ja": "カメラの裏にもう一組"
+      },
+      {
+        "en": "Footsteps on the radio",
+        "zh-CN": "广播剧里的脚步声",
+        "ja": "ラジオドラマの足音"
+      },
+      {
+        "en": "The concert in the garden",
+        "zh-CN": "花园音乐会",
+        "ja": "庭の演奏会"
+      },
+      {
+        "en": "A free afternoon by the river",
+        "zh-CN": "河畔的自在午后",
+        "ja": "川沿いで過ごす自由な午後"
+      },
+      {
+        "en": "A letter about the old oak",
+        "zh-CN": "一封关于老橡树的信",
+        "ja": "古いオークの木をめぐる手紙"
+      },
+      {
+        "en": "The story behind a coat",
+        "zh-CN": "一件外套背后的故事",
+        "ja": "一着のコートにまつわる話"
+      },
+      {
+        "en": "Who sent the flowers?",
+        "zh-CN": "花是谁送的？",
+        "ja": "花を贈ったのは誰？"
+      },
+      {
+        "en": "A voice through the wall",
+        "zh-CN": "隔墙传来的声音",
+        "ja": "壁越しに聞こえた声"
+      },
+      {
+        "en": "The clock in the photograph",
+        "zh-CN": "照片里的钟",
+        "ja": "写真に写った時計"
+      },
+      {
+        "en": "The gold washing machine",
+        "zh-CN": "金色洗衣机",
+        "ja": "金色の洗濯機"
+      },
+      {
+        "en": "An extra chair at the table",
+        "zh-CN": "餐桌边多了一把椅子",
+        "ja": "食卓にもう一脚"
+      },
+      {
+        "en": "One shoe short",
+        "zh-CN": "少了一只鞋",
+        "ja": "片方だけの靴"
+      },
+      {
+        "en": "A room with a view",
+        "zh-CN": "有风景的房间",
+        "ja": "眺めのいい部屋"
+      },
+      {
+        "en": "A second look at the footage",
+        "zh-CN": "再看一遍录像",
+        "ja": "映像をもう一度"
+      },
+      {
+        "en": "The signal before sunrise",
+        "zh-CN": "日出前的信号",
+        "ja": "夜明け前の合図"
+      },
+      {
+        "en": "The bicycle under the stairs",
+        "zh-CN": "楼梯下的自行车",
+        "ja": "階段の下の自転車"
+      },
+      {
+        "en": "The tree planted for Mei",
+        "zh-CN": "为小梅种的树",
+        "ja": "メイの誕生記念樹"
+      },
+      {
+        "en": "A seat on the ferry",
+        "zh-CN": "渡船上的一个座位",
+        "ja": "渡し船の席"
+      },
+      {
+        "en": "The label on the juice",
+        "zh-CN": "果汁上的标签",
+        "ja": "ジュースのラベル"
+      },
+      {
+        "en": "A rule at the ice rink",
+        "zh-CN": "冰场上的一条规矩",
+        "ja": "スケートリンクの決まり"
+      },
+      {
+        "en": "A wedding in the rain",
+        "zh-CN": "雨中的婚礼",
+        "ja": "雨の中の結婚式"
+      },
+      {
+        "en": "The late shift at the library",
+        "zh-CN": "图书馆的晚班",
+        "ja": "図書館の夜間当番"
+      },
+      {
+        "en": "The road to a driving license",
+        "zh-CN": "考驾照这一路",
+        "ja": "免許を取るまでの道のり"
+      },
+      {
+        "en": "A song made of reeds",
+        "zh-CN": "芦苇的歌",
+        "ja": "アシの音色"
+      },
+      {
+        "en": "The first day at the garage",
+        "zh-CN": "修车厂的第一天",
+        "ja": "整備工場の初日"
+      },
+      {
+        "en": "A boat in a bottle",
+        "zh-CN": "瓶中船",
+        "ja": "ボトルシップ"
+      },
+      {
+        "en": "A musical on the train",
+        "zh-CN": "列车上的音乐剧",
+        "ja": "列車でミュージカル"
+      },
+      {
+        "en": "Room for one more tree",
+        "zh-CN": "还能再种一棵树",
+        "ja": "もう一本植える場所"
+      },
+      {
+        "en": "A question about the red bag",
+        "zh-CN": "关于红色提包的问题",
+        "ja": "赤いバッグをめぐる質問"
+      },
+      {
+        "en": "A portrait of a baker",
+        "zh-CN": "面包师的肖像",
+        "ja": "パン職人のポートレート"
+      },
+      {
+        "en": "The hill above the yard",
+        "zh-CN": "货场上方的山坡",
+        "ja": "車両基地の上の丘"
+      },
+      {
+        "en": "The night guard sings",
+        "zh-CN": "夜班保安唱起了歌",
+        "ja": "夜警さんが歌うとき"
+      },
+      {
+        "en": "Three minutes to make a case",
+        "zh-CN": "三分钟说服大家",
+        "ja": "持ち時間は3分"
+      },
+      {
+        "en": "One more bench on the bus route",
+        "zh-CN": "公交线上再添一张长椅",
+        "ja": "バス通りにベンチをもう一つ"
+      },
+      {
+        "en": "A protest on a plate",
+        "zh-CN": "盘子上的抗议",
+        "ja": "皿に描かれた抗議"
+      },
+      {
+        "en": "The sky above the car park",
+        "zh-CN": "停车场上方的夜空",
+        "ja": "駐車場から見上げた空"
+      },
+      {
+        "en": "A column from the coast",
+        "zh-CN": "海岸来稿",
+        "ja": "海辺からのコラム"
+      },
+      {
+        "en": "Taking the market on the road",
+        "zh-CN": "开上路的菜市场",
+        "ja": "移動市場がやってくる"
+      },
+      {
+        "en": "The missing hat",
+        "zh-CN": "消失的帽子",
+        "ja": "消えた帽子"
+      },
+      {
+        "en": "The chair left empty",
+        "zh-CN": "空着的椅子",
+        "ja": "空いたままの椅子"
+      },
+      {
+        "en": "An atlas with a gap",
+        "zh-CN": "地图册上的空白",
+        "ja": "地図帳の空白"
+      },
+      {
+        "en": "A second life for the glasshouse",
+        "zh-CN": "老温室的新生活",
+        "ja": "温室の第二の人生"
+      },
+      {
+        "en": "The judge at the cake contest",
+        "zh-CN": "蛋糕大赛的评委",
+        "ja": "ケーキ大会の審査員"
+      },
+      {
+        "en": "The smell of rain on screen",
+        "zh-CN": "屏幕上的雨味",
+        "ja": "画面に漂う雨のにおい"
+      },
+      {
+        "en": "One frame from the race",
+        "zh-CN": "比赛中的一个画面",
+        "ja": "レースの一こま"
+      },
+      {
+        "en": "A visit to the community garden",
+        "zh-CN": "走访社区菜园",
+        "ja": "市民農園を訪ねて"
+      },
+      {
+        "en": "The yellow cap at the lake",
+        "zh-CN": "湖上的黄泳帽",
+        "ja": "湖の黄色い水泳帽"
+      },
+      {
+        "en": "The aircraft in the family album",
+        "zh-CN": "家庭相册里的飞机",
+        "ja": "家族のアルバムの飛行機"
+      },
+      {
+        "en": "What the camera found on the beach",
+        "zh-CN": "镜头下的海滩发现",
+        "ja": "浜辺のカメラが捉えたもの"
+      },
+      {
+        "en": "The first reading on air",
+        "zh-CN": "第一次在电台朗读",
+        "ja": "初めての朗読放送"
+      },
+      {
+        "en": "A vote at the dinner table",
+        "zh-CN": "餐桌上的投票",
+        "ja": "食卓での投票"
+      },
+      {
+        "en": "The chessboard at the café",
+        "zh-CN": "咖啡馆里的棋盘",
+        "ja": "カフェのチェス盤"
+      },
+      {
+        "en": "Dinner after the election",
+        "zh-CN": "选举后的晚餐",
+        "ja": "選挙のあとの夕食"
+      },
+      {
+        "en": "The photograph on the last slide",
+        "zh-CN": "最后一张幻灯片上的照片",
+        "ja": "最後のスライドの写真"
+      },
+      {
+        "en": "The one runner without a time",
+        "zh-CN": "唯一没有计时成绩的跑者",
+        "ja": "記録のないランナー"
+      },
+      {
+        "en": "Two players in brown",
+        "zh-CN": "两位穿棕衣的球员",
+        "ja": "茶色いシャツの二人"
+      },
+      {
+        "en": "A pattern bigger than a wall",
+        "zh-CN": "比墙还大的图案",
+        "ja": "壁に収まらない模様"
+      },
+      {
+        "en": "A promise to save the park",
+        "zh-CN": "留住公园的约定",
+        "ja": "公園を守る約束"
+      },
+      {
+        "en": "A job in the snow",
+        "zh-CN": "雪地里的工作",
+        "ja": "雪の中の仕事"
+      },
+      {
+        "en": "The scarf that gave it away",
+        "zh-CN": "露了馅的围巾",
+        "ja": "謎を解いたマフラー"
+      },
+      {
+        "en": "The wheel that went quiet",
+        "zh-CN": "安静下来的轮子",
+        "ja": "静かになった車輪"
+      },
+      {
+        "en": "Snacks on two wheels",
+        "zh-CN": "骑车送点心",
+        "ja": "自転車でおやつを配る"
+      },
+      {
+        "en": "What turned the mill wheel?",
+        "zh-CN": "是什么带动了磨坊的水轮？",
+        "ja": "水車を回したもの"
+      },
+      {
+        "en": "The night the mountain moved",
+        "zh-CN": "山会移动的那个夜晚",
+        "ja": "山が動いた夜"
+      },
+      {
+        "en": "The people behind the prize",
+        "zh-CN": "奖项背后的人",
+        "ja": "受賞を支えた人たち"
+      },
+      {
+        "en": "A roof for the band",
+        "zh-CN": "给乐队找个落脚处",
+        "ja": "楽団の練習場所"
+      },
+      {
+        "en": "A tooth in the garden",
+        "zh-CN": "菜园里的一颗牙",
+        "ja": "菜園から出てきた歯"
+      },
+      {
+        "en": "Silver birds at the market",
+        "zh-CN": "集市上的银鸟",
+        "ja": "市場の銀の鳥"
+      },
+      {
+        "en": "The last inch of the map",
+        "zh-CN": "地图上最后一英寸",
+        "ja": "地図の最後の1インチ"
+      },
+      {
+        "en": "A second life for old uniforms",
+        "zh-CN": "旧制服的新用途",
+        "ja": "制服の第二の人生"
+      },
+      {
+        "en": "The laugh we almost cut",
+        "zh-CN": "差点被剪掉的笑声",
+        "ja": "消しかけた笑い声"
+      },
+      {
+        "en": "A buzz in the studio",
+        "zh-CN": "录音室里的嗡嗡声",
+        "ja": "スタジオの雑音"
+      },
+      {
+        "en": "The new volunteer",
+        "zh-CN": "新来的志愿者",
+        "ja": "新しいボランティア"
+      },
+      {
+        "en": "A ring around the sun",
+        "zh-CN": "太阳周围的光环",
+        "ja": "太陽の周りの光の輪"
+      },
+      {
+        "en": "The last jar of sauce",
+        "zh-CN": "最后一罐酱汁",
+        "ja": "最後のソース瓶"
+      },
+      {
+        "en": "One more boat out of the water",
+        "zh-CN": "再拖一条船上岸",
+        "ja": "もう一隻を陸へ"
+      },
+      {
+        "en": "A headline under review",
+        "zh-CN": "重审旧标题",
+        "ja": "見出しを見直す"
+      },
+      {
+        "en": "The last cup of coffee",
+        "zh-CN": "最后一杯咖啡",
+        "ja": "最後の一杯のコーヒー"
+      },
+      {
+        "en": "A pub on either bank",
+        "zh-CN": "河两岸的酒馆",
+        "ja": "川の両岸のパブ"
+      },
+      {
+        "en": "A longer walk home",
+        "zh-CN": "绕远的回家路",
+        "ja": "遠回りの帰り道"
+      },
+      {
+        "en": "A living room in the square",
+        "zh-CN": "广场上的客厅",
+        "ja": "広場に現れた居間"
+      },
+      {
+        "en": "A lift for the bakery",
+        "zh-CN": "面包房的小升降台",
+        "ja": "パン屋の小さな昇降台"
+      },
+      {
+        "en": "The sound of a villain",
+        "zh-CN": "反派的声音",
+        "ja": "悪役の声"
+      },
+      {
+        "en": "One last trick in the ring",
+        "zh-CN": "赛场上的最后一招",
+        "ja": "最後に見せた得意技"
+      },
+      {
+        "en": "A portrait for a job search",
+        "zh-CN": "求职照",
+        "ja": "求職用の写真"
+      },
+      {
+        "en": "Planets from the garden",
+        "zh-CN": "菜园里的星球",
+        "ja": "野菜畑の惑星"
+      },
+      {
+        "en": "The carving at the cave mouth",
+        "zh-CN": "洞口的木雕",
+        "ja": "洞窟の入り口の木彫り"
+      },
+      {
+        "en": "Finding the edge of the counter",
+        "zh-CN": "看清台面边缘",
+        "ja": "調理台の端が見えるように"
+      },
+      {
+        "en": "An unexpected passenger",
+        "zh-CN": "意外的乘客",
+        "ja": "思いがけない乗客"
+      },
+      {
+        "en": "Behind the clean towels",
+        "zh-CN": "干净毛巾的背后",
+        "ja": "清潔なタオルの舞台裏"
+      },
+      {
+        "en": "The cheese club votes",
+        "zh-CN": "奶酪俱乐部投票",
+        "ja": "チーズ同好会の投票"
+      },
+      {
+        "en": "Who hears the warning?",
+        "zh-CN": "谁听得到警报？",
+        "ja": "警報は誰に届く？"
+      },
+      {
+        "en": "A spare for the desert crossing",
+        "zh-CN": "穿越沙漠的备用轮胎",
+        "ja": "砂漠横断のための予備タイヤ"
+      },
+      {
+        "en": "The drip nobody noticed",
+        "zh-CN": "没人注意的滴水声",
+        "ja": "誰も気づかなかった水滴"
+      },
+      {
+        "en": "Permission for the exhibition",
+        "zh-CN": "展览的授权",
+        "ja": "展示の許可"
+      },
+      {
+        "en": "A sketch for the field guide",
+        "zh-CN": "自然图鉴里的速写",
+        "ja": "観察ガイドのためのスケッチ"
+      },
+      {
+        "en": "A second of family film",
+        "zh-CN": "家庭影片里的一秒",
+        "ja": "家族のフィルムの一秒"
+      },
+      {
+        "en": "A camera at dog level",
+        "zh-CN": "从狗的视角看世界",
+        "ja": "犬の目線で撮る"
+      },
+      {
+        "en": "A rival takes the stage",
+        "zh-CN": "对手登台",
+        "ja": "ライバルが舞台に立つ日"
+      },
+      {
+        "en": "A ticket for a hot shower",
+        "zh-CN": "一张热水淋浴券",
+        "ja": "温かいシャワーの利用券"
+      },
+      {
+        "en": "Weather without a map",
+        "zh-CN": "没有地图的天气预报",
+        "ja": "地図のない天気予報"
+      },
+      {
+        "en": "Sand at the front gate",
+        "zh-CN": "大门口的沙子",
+        "ja": "門の前の砂"
+      },
+      {
+        "en": "The league final on ice",
+        "zh-CN": "联赛决赛与冰激凌",
+        "ja": "リーグ決勝とアイスクリーム"
+      },
+      {
+        "en": "The margin at the finish",
+        "zh-CN": "终点的差距",
+        "ja": "ゴールでのわずかな差"
+      },
+      {
+        "en": "What stays in the garage",
+        "zh-CN": "车库里留下的东西",
+        "ja": "車庫に残すもの"
+      },
+      {
+        "en": "Lights on the lake",
+        "zh-CN": "湖面上的灯光",
+        "ja": "湖に浮かぶ明かり"
+      },
+      {
+        "en": "The story behind the house",
+        "zh-CN": "宅邸背后的故事",
+        "ja": "屋敷に残された歴史"
+      },
+      {
+        "en": "A hand on the rail",
+        "zh-CN": "扶手上的一只手",
+        "ja": "手すりに手を伸ばして"
+      },
+      {
+        "en": "Back on the running track",
+        "zh-CN": "重回跑道",
+        "ja": "再びトラックへ"
+      },
+      {
+        "en": "The winter parade route",
+        "zh-CN": "冬季游行路线",
+        "ja": "冬のパレードの道順"
+      },
+      {
+        "en": "A picture for a mystery novel",
+        "zh-CN": "悬疑小说的封面画",
+        "ja": "ミステリー小説の表紙絵"
+      },
+      {
+        "en": "A fountain for the clubhouse",
+        "zh-CN": "会所前的喷泉",
+        "ja": "クラブハウスの噴水"
+      },
+      {
+        "en": "Putting a price on a favor",
+        "zh-CN": "人情值多少钱",
+        "ja": "親切を値段に換算すると"
+      },
+      {
+        "en": "A circus in a suitcase",
+        "zh-CN": "行李箱里的马戏团",
+        "ja": "スーツケースに入るサーカス"
+      },
+      {
+        "en": "Twenty minutes to sing",
+        "zh-CN": "唱歌的二十分钟",
+        "ja": "歌うための20分"
+      },
+      {
+        "en": "An unexpected wedding guest",
+        "zh-CN": "婚礼上的不速之客",
+        "ja": "結婚式に現れた思いがけない客"
+      },
+      {
+        "en": "When the birds stay home",
+        "zh-CN": "鸟儿没来时",
+        "ja": "鳥が姿を見せない日"
+      },
+      {
+        "en": "A seat for the bookshop cat",
+        "zh-CN": "给书店猫留个座",
+        "ja": "本屋の猫にも一席"
+      },
+      {
+        "en": "The box under the stage",
+        "zh-CN": "舞台下的箱子",
+        "ja": "舞台の下の箱"
+      },
+      {
+        "en": "Where the milk carton goes",
+        "zh-CN": "牛奶盒该往哪儿扔",
+        "ja": "牛乳パックの行き先"
+      },
+      {
+        "en": "The shell in the square",
+        "zh-CN": "广场上的贝壳",
+        "ja": "広場の貝殻"
+      },
+      {
+        "en": "A letter from my brother",
+        "zh-CN": "哥哥的来信",
+        "ja": "兄からの手紙"
+      },
+      {
+        "en": "A second life for the shelter",
+        "zh-CN": "避难所的新生",
+        "ja": "避難所をもう一度"
+      },
+      {
+        "en": "The pianist at the ski lodge",
+        "zh-CN": "滑雪小屋里的钢琴师",
+        "ja": "山小屋のピアニスト"
+      },
+      {
+        "en": "Two sides of a coin",
+        "zh-CN": "纪念币的两面",
+        "ja": "記念硬貨の表と裏"
+      },
+      {
+        "en": "The label on the chocolate",
+        "zh-CN": "巧克力包装上的标签",
+        "ja": "チョコレートのラベル"
+      },
+      {
+        "en": "A tour of the potato factory",
+        "zh-CN": "参观土豆加工厂",
+        "ja": "ジャガイモ工場の見学"
+      },
+      {
+        "en": "A dance under the lights",
+        "zh-CN": "聚光灯下的舞步",
+        "ja": "照明の下で踊る"
+      },
+      {
+        "en": "One name, two spellings",
+        "zh-CN": "一张容得下两种姓名写法的表",
+        "ja": "二通りの名前を書ける用紙"
+      },
+      {
+        "en": "The butterfly in the envelope",
+        "zh-CN": "信封里的蝴蝶",
+        "ja": "封筒の中のチョウ"
+      },
+      {
+        "en": "A guide to the weekly walk",
+        "zh-CN": "每周徒步指南",
+        "ja": "週に一度の散歩案内"
+      },
+      {
+        "en": "The castle in the window",
+        "zh-CN": "窗户里的城堡",
+        "ja": "窓に映る城"
+      },
+      {
+        "en": "The headline that had to wait",
+        "zh-CN": "还得再等等的新闻标题",
+        "ja": "見送られた見出し"
+      },
+      {
+        "en": "A wedding toast on the hillside",
+        "zh-CN": "山坡上的婚礼祝酒词",
+        "ja": "丘の上の結婚式で乾杯"
+      },
+      {
+        "en": "Sheep at the harbor",
+        "zh-CN": "港口的羊群",
+        "ja": "港の羊たち"
+      },
+      {
+        "en": "A portrait of a pet rat",
+        "zh-CN": "宠物鼠的肖像照",
+        "ja": "ペットのネズミの肖像写真"
+      },
+      {
+        "en": "A leap into abstract art",
+        "zh-CN": "走进抽象艺术",
+        "ja": "抽象画への第一歩"
+      },
+      {
+        "en": "The bag that crossed the sea",
+        "zh-CN": "漂洋过海的皮包",
+        "ja": "海を渡ったかばん"
+      },
+      {
+        "en": "The cake in the museum café",
+        "zh-CN": "博物馆咖啡馆里的蛋糕",
+        "ja": "博物館のカフェのケーキ"
+      },
+      {
+        "en": "The shirts from the old sports club",
+        "zh-CN": "老体育俱乐部的队服",
+        "ja": "昔のスポーツクラブのユニフォーム"
+      },
+      {
+        "en": "A place for every voice",
+        "zh-CN": "让每种乡音都有一席之地",
+        "ja": "一人ひとりの声を残す場所"
+      },
+      {
+        "en": "A cough in the dark",
+        "zh-CN": "黑暗中的一声咳嗽",
+        "ja": "暗闇のせき払い"
+      },
+      {
+        "en": "Two voices in one headset",
+        "zh-CN": "耳机里的两种声音",
+        "ja": "ヘッドセットから聞こえる二つの声"
+      },
+      {
+        "en": "A rose for the place card",
+        "zh-CN": "席位卡上的玫瑰",
+        "ja": "席札に添えるバラ"
+      },
+      {
+        "en": "A seat at the Sunday table",
+        "zh-CN": "周日餐桌上的一席之地",
+        "ja": "日曜の食卓に一席"
+      },
+      {
+        "en": "A week at the bakery",
+        "zh-CN": "面包店的一周",
+        "ja": "パン屋の一週間"
+      },
+      {
+        "en": "Six months on the river",
+        "zh-CN": "河上的半年",
+        "ja": "川で過ごす半年"
+      },
+      {
+        "en": "A calendar of trees",
+        "zh-CN": "树木月历",
+        "ja": "木々のカレンダー"
+      },
+      {
+        "en": "A dinner that grew",
+        "zh-CN": "越坐越满的餐桌",
+        "ja": "人数が増える夕食会"
+      },
+      {
+        "en": "The night train",
+        "zh-CN": "夜班列车",
+        "ja": "夜行列車"
+      },
+      {
+        "en": "Seats for the concert",
+        "zh-CN": "音乐会座位",
+        "ja": "演奏会の席"
+      },
+      {
+        "en": "A long strip of paper",
+        "zh-CN": "一条很长的纸带",
+        "ja": "とても長い紙の帯"
+      }
+    ],
+    "cover": {
+      "path": "courses/ngsl-core/cover.svg",
+      "sha256": "d579057397973db9a1af733cca8459e58a0bdb1f11453918594edc3d760aaf58",
+      "bytes": 1997
+    },
+    "vocabulary": {
+      "count": 2861,
+      "ranked": 2809,
+      "attribution": {
+        "title": "New General Service List 1.2",
+        "authors": "Charles Browne, Brent Culligan, and Joseph Phillips",
+        "url": "https://www.newgeneralservicelist.com/new-general-service-list",
+        "license": "CC-BY-SA-4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "changes": "TypeBook used the NGSL 1.2 ranked and supplementary lists, normalized case, and wrote new explanations, contrasts, collocations, examples, translations and short readings. Course data is CC BY-SA 4.0.",
+        "supplement": "https://www.newgeneralservicelist.com/s/SUP_lemmatized.csv"
+      },
+      "body": {
+        "path": "courses/ngsl-core/lessons.json",
+        "sha256": "8de4a87558d3e5c9d3362dcfd9bd93a1935db00b4d9066fc9b8a425547ee5525",
+        "bytes": 1562114
+      },
+      "focus": [
+        [
+          "the",
+          "be",
+          "and",
+          "of",
+          "to",
+          "a",
+          "in",
+          "have",
+          "it",
+          "you"
+        ],
+        [
+          "he",
+          "for",
+          "they",
+          "not",
+          "that",
+          "we",
+          "on",
+          "with",
+          "this",
+          "I"
+        ],
+        [
+          "do",
+          "as",
+          "at",
+          "she",
+          "but",
+          "from",
+          "by",
+          "will",
+          "or",
+          "say"
+        ],
+        [
+          "go",
+          "so",
+          "all",
+          "if",
+          "one",
+          "would",
+          "about",
+          "can",
+          "which",
+          "there"
+        ],
+        [
+          "know",
+          "more",
+          "get",
+          "who",
+          "like",
+          "when",
+          "think",
+          "make",
+          "time",
+          "see"
+        ],
+        [
+          "what",
+          "up",
+          "some",
+          "other",
+          "out",
+          "good",
+          "people",
+          "year",
+          "take",
+          "no"
+        ],
+        [
+          "well",
+          "because",
+          "very",
+          "just",
+          "come",
+          "could",
+          "work",
+          "use",
+          "than",
+          "now"
+        ],
+        [
+          "then",
+          "also",
+          "into",
+          "only",
+          "look",
+          "want",
+          "give",
+          "first",
+          "new",
+          "way"
+        ],
+        [
+          "find",
+          "over",
+          "any",
+          "after",
+          "day",
+          "where",
+          "thing",
+          "most",
+          "should",
+          "need"
+        ],
+        [
+          "much",
+          "right",
+          "how",
+          "back",
+          "mean",
+          "even",
+          "may",
+          "here",
+          "many",
+          "such"
+        ],
+        [
+          "last",
+          "child",
+          "tell",
+          "really",
+          "call",
+          "before",
+          "company",
+          "through",
+          "down",
+          "show"
+        ],
+        [
+          "life",
+          "man",
+          "change",
+          "place",
+          "long",
+          "between",
+          "feel",
+          "too",
+          "still",
+          "problem"
+        ],
+        [
+          "write",
+          "same",
+          "lot",
+          "great",
+          "try",
+          "leave",
+          "number",
+          "both",
+          "own",
+          "part"
+        ],
+        [
+          "point",
+          "little",
+          "help",
+          "ask",
+          "meet",
+          "start",
+          "talk",
+          "something",
+          "put",
+          "another"
+        ],
+        [
+          "become",
+          "interest",
+          "country",
+          "old",
+          "each",
+          "school",
+          "late",
+          "high",
+          "different",
+          "off"
+        ],
+        [
+          "next",
+          "end",
+          "live",
+          "why",
+          "while",
+          "world",
+          "week",
+          "play",
+          "might",
+          "must"
+        ],
+        [
+          "home",
+          "never",
+          "include",
+          "course",
+          "house",
+          "report",
+          "group",
+          "case",
+          "woman",
+          "around"
+        ],
+        [
+          "book",
+          "family",
+          "seem",
+          "let",
+          "again",
+          "kind",
+          "keep",
+          "hear",
+          "system",
+          "every"
+        ],
+        [
+          "question",
+          "during",
+          "always",
+          "big",
+          "set",
+          "small",
+          "study",
+          "follow",
+          "begin",
+          "important"
+        ],
+        [
+          "since",
+          "run",
+          "under",
+          "turn",
+          "few",
+          "bring",
+          "early",
+          "hand",
+          "state",
+          "move"
+        ],
+        [
+          "money",
+          "fact",
+          "however",
+          "area",
+          "provide",
+          "name",
+          "read",
+          "friend",
+          "month",
+          "large"
+        ],
+        [
+          "business",
+          "without",
+          "information",
+          "open",
+          "order",
+          "government",
+          "word",
+          "issue",
+          "market",
+          "pay"
+        ],
+        [
+          "build",
+          "hold",
+          "service",
+          "against",
+          "believe",
+          "second",
+          "though",
+          "yes",
+          "love",
+          "increase"
+        ],
+        [
+          "job",
+          "plan",
+          "result",
+          "away",
+          "example",
+          "happen",
+          "offer",
+          "young",
+          "close",
+          "program"
+        ],
+        [
+          "lead",
+          "buy",
+          "understand",
+          "thank",
+          "far",
+          "today",
+          "hour",
+          "student",
+          "face",
+          "hope"
+        ],
+        [
+          "idea",
+          "cost",
+          "less",
+          "room",
+          "until",
+          "reason",
+          "form",
+          "spend",
+          "head",
+          "car"
+        ],
+        [
+          "learn",
+          "level",
+          "person",
+          "experience",
+          "once",
+          "member",
+          "enough",
+          "bad",
+          "city",
+          "night"
+        ],
+        [
+          "able",
+          "support",
+          "whether",
+          "line",
+          "present",
+          "side",
+          "quite",
+          "although",
+          "sure",
+          "term"
+        ],
+        [
+          "least",
+          "age",
+          "low",
+          "speak",
+          "within",
+          "process",
+          "public",
+          "often",
+          "train",
+          "possible"
+        ],
+        [
+          "actually",
+          "rather",
+          "view",
+          "together",
+          "consider",
+          "price",
+          "parent",
+          "hard",
+          "party",
+          "local"
+        ],
+        [
+          "control",
+          "already",
+          "concern",
+          "product",
+          "lose",
+          "story",
+          "almost",
+          "continue",
+          "stand",
+          "whole"
+        ],
+        [
+          "yet",
+          "rate",
+          "care",
+          "expect",
+          "effect",
+          "sort",
+          "ever",
+          "anything",
+          "cause",
+          "fall"
+        ],
+        [
+          "deal",
+          "water",
+          "send",
+          "allow",
+          "soon",
+          "watch",
+          "base",
+          "probably",
+          "suggest",
+          "past"
+        ],
+        [
+          "power",
+          "test",
+          "visit",
+          "center",
+          "grow",
+          "nothing",
+          "return",
+          "mother",
+          "walk",
+          "matter"
+        ],
+        [
+          "mind",
+          "value",
+          "office",
+          "record",
+          "stay",
+          "force",
+          "stop",
+          "several",
+          "light",
+          "develop"
+        ],
+        [
+          "remember",
+          "bit",
+          "share",
+          "real",
+          "answer",
+          "sit",
+          "figure",
+          "letter",
+          "decide",
+          "language"
+        ],
+        [
+          "subject",
+          "class",
+          "development",
+          "town",
+          "half",
+          "minute",
+          "food",
+          "break",
+          "clear",
+          "future"
+        ],
+        [
+          "either",
+          "ago",
+          "per",
+          "remain",
+          "top",
+          "among",
+          "win",
+          "color",
+          "involve",
+          "reach"
+        ],
+        [
+          "social",
+          "period",
+          "across",
+          "note",
+          "history",
+          "create",
+          "drive",
+          "along",
+          "type",
+          "sound"
+        ],
+        [
+          "eye",
+          "music",
+          "game",
+          "political",
+          "free",
+          "receive",
+          "moment",
+          "sale",
+          "policy",
+          "further"
+        ],
+        [
+          "body",
+          "require",
+          "wait",
+          "general",
+          "appear",
+          "toward",
+          "team",
+          "easy",
+          "individual",
+          "full"
+        ],
+        [
+          "black",
+          "sense",
+          "perhaps",
+          "add",
+          "rule",
+          "pass",
+          "produce",
+          "sell",
+          "short",
+          "agree"
+        ],
+        [
+          "law",
+          "everything",
+          "research",
+          "cover",
+          "paper",
+          "position",
+          "near",
+          "human",
+          "computer",
+          "situation"
+        ],
+        [
+          "staff",
+          "activity",
+          "film",
+          "morning",
+          "war",
+          "account",
+          "shop",
+          "major",
+          "someone",
+          "above"
+        ],
+        [
+          "design",
+          "event",
+          "special",
+          "sometimes",
+          "condition",
+          "carry",
+          "choose",
+          "father",
+          "decision",
+          "table"
+        ],
+        [
+          "certain",
+          "forward",
+          "main",
+          "die",
+          "bear",
+          "cut",
+          "describe",
+          "himself",
+          "available",
+          "especially"
+        ],
+        [
+          "strong",
+          "rise",
+          "girl",
+          "maybe",
+          "community",
+          "else",
+          "particular",
+          "role",
+          "join",
+          "difficult"
+        ],
+        [
+          "please",
+          "detail",
+          "difference",
+          "action",
+          "health",
+          "eat",
+          "step",
+          "true",
+          "phone",
+          "themselves"
+        ],
+        [
+          "draw",
+          "white",
+          "date",
+          "practice",
+          "model",
+          "raise",
+          "customer",
+          "front",
+          "explain",
+          "door"
+        ],
+        [
+          "outside",
+          "behind",
+          "economic",
+          "site",
+          "approach",
+          "teacher",
+          "land",
+          "charge",
+          "finally",
+          "sign"
+        ],
+        [
+          "claim",
+          "relationship",
+          "travel",
+          "enjoy",
+          "death",
+          "nice",
+          "amount",
+          "improve",
+          "picture",
+          "boy"
+        ],
+        [
+          "regard",
+          "organization",
+          "happy",
+          "couple",
+          "act",
+          "range",
+          "quality",
+          "project",
+          "round",
+          "opportunity"
+        ],
+        [
+          "road",
+          "accord",
+          "list",
+          "wish",
+          "therefore",
+          "wear",
+          "fund",
+          "rest",
+          "kid",
+          "industry"
+        ],
+        [
+          "education",
+          "measure",
+          "kill",
+          "serve",
+          "likely",
+          "certainly",
+          "national",
+          "itself",
+          "teach",
+          "field"
+        ],
+        [
+          "security",
+          "air",
+          "benefit",
+          "trade",
+          "risk",
+          "news",
+          "standard",
+          "vote",
+          "percent",
+          "focus"
+        ],
+        [
+          "stage",
+          "space",
+          "instead",
+          "realize",
+          "usually",
+          "data",
+          "single",
+          "address",
+          "performance",
+          "chance"
+        ],
+        [
+          "accept",
+          "society",
+          "technology",
+          "mention",
+          "choice",
+          "save",
+          "common",
+          "culture",
+          "total",
+          "demand"
+        ],
+        [
+          "material",
+          "limit",
+          "listen",
+          "due",
+          "wrong",
+          "foot",
+          "effort",
+          "attention",
+          "upon",
+          "check"
+        ],
+        [
+          "complete",
+          "lie",
+          "pick",
+          "reduce",
+          "personal",
+          "ground",
+          "animal",
+          "arrive",
+          "patient",
+          "current"
+        ],
+        [
+          "century",
+          "evidence",
+          "exist",
+          "similar",
+          "fight",
+          "leader",
+          "fine",
+          "street",
+          "former",
+          "contact"
+        ],
+        [
+          "particularly",
+          "wife",
+          "sport",
+          "prepare",
+          "discuss",
+          "response",
+          "voice",
+          "piece",
+          "finish",
+          "suppose"
+        ],
+        [
+          "apply",
+          "president",
+          "fire",
+          "compare",
+          "court",
+          "police",
+          "store",
+          "poor",
+          "knowledge",
+          "laugh"
+        ],
+        [
+          "arm",
+          "heart",
+          "source",
+          "employee",
+          "manage",
+          "simply",
+          "bank",
+          "firm",
+          "cell",
+          "article"
+        ],
+        [
+          "fast",
+          "attack",
+          "foreign",
+          "surprise",
+          "feature",
+          "factor",
+          "pretty",
+          "recently",
+          "affect",
+          "drop"
+        ],
+        [
+          "recent",
+          "relate",
+          "official",
+          "financial",
+          "miss",
+          "art",
+          "campaign",
+          "private",
+          "pause",
+          "everyone"
+        ],
+        [
+          "forget",
+          "page",
+          "worry",
+          "summer",
+          "drink",
+          "opinion",
+          "park",
+          "represent",
+          "key",
+          "inside"
+        ],
+        [
+          "manager",
+          "international",
+          "contain",
+          "notice",
+          "wonder",
+          "nature",
+          "structure",
+          "section",
+          "myself",
+          "exactly"
+        ],
+        [
+          "plant",
+          "paint",
+          "worker",
+          "press",
+          "whatever",
+          "necessary",
+          "region",
+          "growth",
+          "evening",
+          "influence"
+        ],
+        [
+          "respect",
+          "various",
+          "catch",
+          "thus",
+          "skill",
+          "attempt",
+          "son",
+          "simple",
+          "medium",
+          "average"
+        ],
+        [
+          "stock",
+          "management",
+          "character",
+          "bed",
+          "hit",
+          "establish",
+          "indeed",
+          "final",
+          "economy",
+          "fit"
+        ],
+        [
+          "guy",
+          "function",
+          "yesterday",
+          "image",
+          "size",
+          "behavior",
+          "addition",
+          "determine",
+          "station",
+          "population"
+        ],
+        [
+          "fail",
+          "environment",
+          "production",
+          "contract",
+          "player",
+          "comment",
+          "enter",
+          "occur",
+          "alone",
+          "significant"
+        ],
+        [
+          "drug",
+          "wall",
+          "series",
+          "direct",
+          "success",
+          "tomorrow",
+          "director",
+          "clearly",
+          "lack",
+          "review"
+        ],
+        [
+          "depend",
+          "race",
+          "recognize",
+          "window",
+          "purpose",
+          "department",
+          "gain",
+          "tree",
+          "college",
+          "argue"
+        ],
+        [
+          "board",
+          "holiday",
+          "mark",
+          "church",
+          "machine",
+          "achieve",
+          "item",
+          "prove",
+          "cent",
+          "season"
+        ],
+        [
+          "floor",
+          "stuff",
+          "wide",
+          "anyone",
+          "method",
+          "analysis",
+          "election",
+          "military",
+          "hotel",
+          "club"
+        ],
+        [
+          "below",
+          "movie",
+          "doctor",
+          "discussion",
+          "sorry",
+          "challenge",
+          "nation",
+          "nearly",
+          "statement",
+          "link"
+        ],
+        [
+          "despite",
+          "introduce",
+          "advantage",
+          "ready",
+          "marry",
+          "strike",
+          "mile",
+          "seek",
+          "ability",
+          "unit"
+        ],
+        [
+          "card",
+          "hospital",
+          "quickly",
+          "interview",
+          "agreement",
+          "release",
+          "tax",
+          "solution",
+          "capital",
+          "popular"
+        ],
+        [
+          "specific",
+          "beautiful",
+          "fear",
+          "aim",
+          "television",
+          "serious",
+          "target",
+          "degree",
+          "pull",
+          "red"
+        ],
+        [
+          "husband",
+          "access",
+          "movement",
+          "treat",
+          "identify",
+          "loss",
+          "shall",
+          "modern",
+          "pressure",
+          "bus"
+        ],
+        [
+          "treatment",
+          "conference",
+          "yourself",
+          "supply",
+          "village",
+          "worth",
+          "natural",
+          "express",
+          "indicate",
+          "attend"
+        ],
+        [
+          "brother",
+          "investment",
+          "score",
+          "organize",
+          "trip",
+          "beyond",
+          "sleep",
+          "fish",
+          "promise",
+          "potential"
+        ],
+        [
+          "energy",
+          "trouble",
+          "relation",
+          "touch",
+          "file",
+          "middle",
+          "bar",
+          "suffer",
+          "strategy",
+          "deep"
+        ],
+        [
+          "except",
+          "clean",
+          "tend",
+          "advance",
+          "fill",
+          "star",
+          "network",
+          "generally",
+          "operation",
+          "match"
+        ],
+        [
+          "avoid",
+          "seat",
+          "throw",
+          "task",
+          "normal",
+          "goal",
+          "associate",
+          "blue",
+          "positive",
+          "option"
+        ],
+        [
+          "box",
+          "huge",
+          "message",
+          "instance",
+          "style",
+          "refer",
+          "cold",
+          "push",
+          "quarter",
+          "assume"
+        ],
+        [
+          "baby",
+          "successful",
+          "sing",
+          "doubt",
+          "competition",
+          "theory",
+          "propose",
+          "reference",
+          "argument",
+          "adult"
+        ],
+        [
+          "fly",
+          "document",
+          "pattern",
+          "application",
+          "hot",
+          "obviously",
+          "unclear",
+          "bill",
+          "search",
+          "separate"
+        ],
+        [
+          "central",
+          "career",
+          "anyway",
+          "speech",
+          "dog",
+          "officer",
+          "throughout",
+          "oil",
+          "dress",
+          "profit"
+        ],
+        [
+          "guess",
+          "fun",
+          "protect",
+          "resource",
+          "science",
+          "disease",
+          "balance",
+          "damage",
+          "basis",
+          "author"
+        ],
+        [
+          "basic",
+          "encourage",
+          "hair",
+          "male",
+          "operate",
+          "reflect",
+          "exercise",
+          "useful",
+          "restaurant",
+          "income"
+        ],
+        [
+          "property",
+          "previous",
+          "dark",
+          "imagine",
+          "okay",
+          "earn",
+          "daughter",
+          "post",
+          "newspaper",
+          "define"
+        ],
+        [
+          "conclusion",
+          "clock",
+          "everybody",
+          "weekend",
+          "perform",
+          "professional",
+          "mine",
+          "debate",
+          "memory",
+          "green"
+        ],
+        [
+          "song",
+          "object",
+          "maintain",
+          "credit",
+          "ring",
+          "discover",
+          "dead",
+          "afternoon",
+          "prefer",
+          "extend"
+        ],
+        [
+          "possibility",
+          "direction",
+          "facility",
+          "variety",
+          "daily",
+          "clothes",
+          "screen",
+          "track",
+          "dance",
+          "completely"
+        ],
+        [
+          "female",
+          "responsibility",
+          "original",
+          "sister",
+          "rock",
+          "dream",
+          "nor",
+          "university",
+          "easily",
+          "agency"
+        ],
+        [
+          "dollar",
+          "garden",
+          "fix",
+          "ahead",
+          "cross",
+          "yeah",
+          "candidate",
+          "weight",
+          "legal",
+          "proposal"
+        ],
+        [
+          "version",
+          "conversation",
+          "somebody",
+          "pound",
+          "magazine",
+          "shape",
+          "sea",
+          "immediately",
+          "welcome",
+          "smile"
+        ],
+        [
+          "communication",
+          "agent",
+          "traditional",
+          "replace",
+          "judge",
+          "herself",
+          "suddenly",
+          "generation",
+          "estimate",
+          "favorite"
+        ],
+        [
+          "difficulty",
+          "purchase",
+          "shoot",
+          "announce",
+          "unless",
+          "independent",
+          "recommend",
+          "survey",
+          "majority",
+          "stick"
+        ],
+        [
+          "request",
+          "rich",
+          "wind",
+          "none",
+          "exchange",
+          "budget",
+          "famous",
+          "blood",
+          "appropriate",
+          "block"
+        ],
+        [
+          "warm",
+          "count",
+          "scene",
+          "writer",
+          "content",
+          "prevent",
+          "safe",
+          "invite",
+          "mix",
+          "element"
+        ],
+        [
+          "effective",
+          "correct",
+          "medical",
+          "admit",
+          "beat",
+          "telephone",
+          "copy",
+          "committee",
+          "aware",
+          "advice"
+        ],
+        [
+          "handle",
+          "glass",
+          "trial",
+          "stress",
+          "radio",
+          "administration",
+          "complex",
+          "text",
+          "context",
+          "ride"
+        ],
+        [
+          "directly",
+          "heavy",
+          "remove",
+          "conduct",
+          "equipment",
+          "otherwise",
+          "title",
+          "extra",
+          "executive",
+          "chair"
+        ],
+        [
+          "expensive",
+          "sample",
+          "sex",
+          "deliver",
+          "video",
+          "connection",
+          "primary",
+          "weather",
+          "collect",
+          "inform"
+        ],
+        [
+          "principle",
+          "straight",
+          "appeal",
+          "highly",
+          "trust",
+          "wonderful",
+          "flat",
+          "absolutely",
+          "flow",
+          "fair"
+        ],
+        [
+          "additional",
+          "responsible",
+          "farm",
+          "collection",
+          "hang",
+          "negative",
+          "band",
+          "relative",
+          "tour",
+          "alternative"
+        ],
+        [
+          "software",
+          "pair",
+          "ship",
+          "attitude",
+          "cheap",
+          "double",
+          "leg",
+          "observe",
+          "sentence",
+          "print"
+        ],
+        [
+          "progress",
+          "truth",
+          "nobody",
+          "examine",
+          "lay",
+          "speed",
+          "politics",
+          "reply",
+          "display",
+          "transfer"
+        ],
+        [
+          "perfect",
+          "slightly",
+          "overall",
+          "intend",
+          "user",
+          "respond",
+          "dinner",
+          "slow",
+          "regular",
+          "physical"
+        ],
+        [
+          "apart",
+          "suit",
+          "federal",
+          "reveal",
+          "percentage",
+          "peace",
+          "status",
+          "crime",
+          "decline",
+          "decade"
+        ],
+        [
+          "launch",
+          "warn",
+          "consumer",
+          "favor",
+          "dry",
+          "partner",
+          "institution",
+          "spot",
+          "horse",
+          "eventually"
+        ],
+        [
+          "heat",
+          "excite",
+          "reader",
+          "importance",
+          "distance",
+          "guide",
+          "grant",
+          "taxi",
+          "feed",
+          "pain"
+        ],
+        [
+          "sector",
+          "mistake",
+          "ensure",
+          "satisfy",
+          "chief",
+          "cool",
+          "expert",
+          "wave",
+          "south",
+          "labor"
+        ],
+        [
+          "surface",
+          "library",
+          "excellent",
+          "edge",
+          "camp",
+          "audience",
+          "lift",
+          "procedure",
+          "email",
+          "global"
+        ],
+        [
+          "struggle",
+          "advertise",
+          "select",
+          "surround",
+          "extent",
+          "river",
+          "annual",
+          "fully",
+          "contrast",
+          "roll"
+        ],
+        [
+          "reality",
+          "photograph",
+          "artist",
+          "conflict",
+          "entire",
+          "presence",
+          "crowd",
+          "corner",
+          "gas",
+          "shift"
+        ],
+        [
+          "net",
+          "category",
+          "secretary",
+          "defense",
+          "quick",
+          "cook",
+          "spread",
+          "nuclear",
+          "scale",
+          "driver"
+        ],
+        [
+          "ball",
+          "cry",
+          "introduction",
+          "requirement",
+          "north",
+          "confirm",
+          "senior",
+          "photo",
+          "refuse",
+          "transport"
+        ],
+        [
+          "emerge",
+          "map",
+          "concept",
+          "island",
+          "reform",
+          "neither",
+          "football",
+          "survive",
+          "flight",
+          "left"
+        ],
+        [
+          "solve",
+          "neighbor",
+          "background",
+          "technique",
+          "traffic",
+          "improvement",
+          "tool",
+          "consequence",
+          "circumstance",
+          "smoke"
+        ],
+        [
+          "reaction",
+          "rain",
+          "busy",
+          "lesson",
+          "brain",
+          "mass",
+          "funny",
+          "contribute",
+          "failure",
+          "schedule"
+        ],
+        [
+          "speaker",
+          "bottom",
+          "adopt",
+          "combine",
+          "mountain",
+          "waste",
+          "hide",
+          "marriage",
+          "ticket",
+          "meal"
+        ],
+        [
+          "colleague",
+          "bag",
+          "repeat",
+          "equal",
+          "expression",
+          "plus",
+          "extremely",
+          "owner",
+          "plane",
+          "commercial"
+        ],
+        [
+          "lady",
+          "duty",
+          "strength",
+          "connect",
+          "cultural",
+          "arrange",
+          "scheme",
+          "payment",
+          "unfortunately",
+          "brief"
+        ],
+        [
+          "bird",
+          "demonstrate",
+          "contribution",
+          "appreciate",
+          "chapter",
+          "secret",
+          "apparently",
+          "novel",
+          "union",
+          "burn"
+        ],
+        [
+          "trend",
+          "initial",
+          "pleasure",
+          "suggestion",
+          "critical",
+          "gather",
+          "mostly",
+          "earth",
+          "pop",
+          "essential"
+        ],
+        [
+          "desire",
+          "promote",
+          "currently",
+          "employ",
+          "path",
+          "topic",
+          "beach",
+          "attract",
+          "engage",
+          "powerful"
+        ],
+        [
+          "flower",
+          "crisis",
+          "settle",
+          "boat",
+          "aid",
+          "fan",
+          "kitchen",
+          "twice",
+          "fresh",
+          "delay"
+        ],
+        [
+          "safety",
+          "engineer",
+          "quiet",
+          "insurance",
+          "nurse",
+          "divide",
+          "length",
+          "investigation",
+          "package",
+          "somewhere"
+        ],
+        [
+          "expand",
+          "commit",
+          "obvious",
+          "jump",
+          "weapon",
+          "relatively",
+          "host",
+          "winter",
+          "district",
+          "broad"
+        ],
+        [
+          "tire",
+          "spring",
+          "spirit",
+          "lunch",
+          "actual",
+          "pool",
+          "battle",
+          "tradition",
+          "cash",
+          "hardly"
+        ],
+        [
+          "award",
+          "coach",
+          "experiment",
+          "consideration",
+          "strange",
+          "code",
+          "possibly",
+          "threat",
+          "accident",
+          "impossible"
+        ],
+        [
+          "revenue",
+          "enable",
+          "afraid",
+          "active",
+          "conclude",
+          "religious",
+          "cancer",
+          "convince",
+          "vary",
+          "environmental"
+        ],
+        [
+          "sun",
+          "healthy",
+          "blow",
+          "volume",
+          "location",
+          "invest",
+          "proceed",
+          "wash",
+          "actor",
+          "glad"
+        ],
+        [
+          "tape",
+          "whereas",
+          "opposite",
+          "stone",
+          "sum",
+          "murder",
+          "monitor",
+          "soldier",
+          "finance",
+          "hate"
+        ],
+        [
+          "egg",
+          "concert",
+          "shock",
+          "comfortable",
+          "usual",
+          "carefully",
+          "pack",
+          "recall",
+          "wine",
+          "camera"
+        ],
+        [
+          "swim",
+          "manufacture",
+          "theater",
+          "cycle",
+          "coffee",
+          "totally",
+          "museum",
+          "visitor",
+          "freedom",
+          "construction"
+        ],
+        [
+          "dear",
+          "objective",
+          "moreover",
+          "onto",
+          "historical",
+          "oppose",
+          "branch",
+          "vehicle",
+          "scientist",
+          "route"
+        ],
+        [
+          "bind",
+          "belong",
+          "taste",
+          "tonight",
+          "fashion",
+          "danger",
+          "bomb",
+          "army",
+          "dangerous",
+          "decrease"
+        ],
+        [
+          "hurt",
+          "council",
+          "editor",
+          "normally",
+          "sight",
+          "generate",
+          "gift",
+          "delivery",
+          "deny",
+          "guest"
+        ],
+        [
+          "anybody",
+          "bedroom",
+          "quote",
+          "climb",
+          "basically",
+          "violence",
+          "minister",
+          "mainly",
+          "mouth",
+          "noise"
+        ],
+        [
+          "manner",
+          "gun",
+          "square",
+          "occasion",
+          "familiar",
+          "ignore",
+          "destroy",
+          "affair",
+          "civil",
+          "locate"
+        ],
+        [
+          "citizen",
+          "temperature",
+          "gold",
+          "domestic",
+          "load",
+          "belief",
+          "troop",
+          "technical",
+          "remind",
+          "arrangement"
+        ],
+        [
+          "skin",
+          "prison",
+          "switch",
+          "acquire",
+          "corporate",
+          "fairly",
+          "wood",
+          "participate",
+          "tough",
+          "tear"
+        ],
+        [
+          "representative",
+          "capacity",
+          "border",
+          "shake",
+          "assessment",
+          "shoe",
+          "ought",
+          "ad",
+          "fee",
+          "hall"
+        ],
+        [
+          "regulation",
+          "escape",
+          "studio",
+          "proper",
+          "relax",
+          "tourist",
+          "component",
+          "afford",
+          "lawyer",
+          "suspect"
+        ],
+        [
+          "cup",
+          "description",
+          "confidence",
+          "industrial",
+          "complain",
+          "perspective",
+          "error",
+          "arrest",
+          "assess",
+          "register"
+        ],
+        [
+          "asset",
+          "signal",
+          "finger",
+          "relevant",
+          "explore",
+          "leadership",
+          "commitment",
+          "wake",
+          "necessarily",
+          "bright"
+        ],
+        [
+          "frame",
+          "slowly",
+          "bond",
+          "hire",
+          "hole",
+          "tie",
+          "internal",
+          "chain",
+          "literature",
+          "victim"
+        ],
+        [
+          "threaten",
+          "division",
+          "secure",
+          "amaze",
+          "device",
+          "birth",
+          "forest",
+          "label",
+          "root",
+          "factory"
+        ],
+        [
+          "expense",
+          "channel",
+          "investigate",
+          "recommendation",
+          "rank",
+          "typical",
+          "west",
+          "friendly",
+          "resident",
+          "provision"
+        ],
+        [
+          "concentrate",
+          "plenty",
+          "export",
+          "entirely",
+          "strongly",
+          "bridge",
+          "consist",
+          "graduate",
+          "brand",
+          "moral"
+        ],
+        [
+          "insist",
+          "combination",
+          "abuse",
+          "ice",
+          "principal",
+          "master",
+          "definitely",
+          "session",
+          "grade",
+          "nevertheless"
+        ],
+        [
+          "predict",
+          "previously",
+          "protection",
+          "largely",
+          "wed",
+          "rent",
+          "shot",
+          "appearance",
+          "reasonable",
+          "guarantee"
+        ],
+        [
+          "till",
+          "theme",
+          "judgment",
+          "odd",
+          "approve",
+          "loan",
+          "definition",
+          "elect",
+          "atmosphere",
+          "farmer"
+        ],
+        [
+          "comparison",
+          "characteristic",
+          "license",
+          "rely",
+          "narrow",
+          "succeed",
+          "identity",
+          "desk",
+          "permit",
+          "seriously"
+        ],
+        [
+          "wild",
+          "empty",
+          "commission",
+          "unique",
+          "association",
+          "instrument",
+          "investor",
+          "practical",
+          "tea",
+          "lovely"
+        ],
+        [
+          "soft",
+          "row",
+          "youth",
+          "lock",
+          "fuel",
+          "expectation",
+          "employment",
+          "celebrate",
+          "sexual",
+          "shoulder"
+        ],
+        [
+          "breath",
+          "increasingly",
+          "import",
+          "bottle",
+          "ourselves",
+          "sheet",
+          "engine",
+          "cast",
+          "notion",
+          "conservative"
+        ],
+        [
+          "journey",
+          "opposition",
+          "relief",
+          "debt",
+          "honor",
+          "outcome",
+          "blame",
+          "explanation",
+          "arise",
+          "musical"
+        ],
+        [
+          "recover",
+          "dad",
+          "stretch",
+          "declare",
+          "retire",
+          "tiny",
+          "careful",
+          "suitable",
+          "native",
+          "fruit"
+        ],
+        [
+          "analyze",
+          "witness",
+          "mail",
+          "terrible",
+          "researcher",
+          "ordinary",
+          "selection",
+          "anywhere",
+          "mental",
+          "participant"
+        ],
+        [
+          "vision",
+          "personality",
+          "specifically",
+          "fat",
+          "entry",
+          "fellow",
+          "chemical",
+          "capture",
+          "tip",
+          "discount"
+        ],
+        [
+          "peak",
+          "chairman",
+          "proportion",
+          "ear",
+          "disappear",
+          "shout",
+          "yard",
+          "constant",
+          "significantly",
+          "hill"
+        ],
+        [
+          "considerable",
+          "instruction",
+          "intelligence",
+          "ideal",
+          "folk",
+          "surely",
+          "guard",
+          "cat",
+          "somewhat",
+          "kiss"
+        ],
+        [
+          "presentation",
+          "joint",
+          "compete",
+          "poll",
+          "weak",
+          "faith",
+          "reduction",
+          "reserve",
+          "complaint",
+          "bore"
+        ],
+        [
+          "mission",
+          "somehow",
+          "tone",
+          "neighborhood",
+          "passenger",
+          "justice",
+          "phase",
+          "thin",
+          "rush",
+          "formal"
+        ],
+        [
+          "religion",
+          "employer",
+          "reject",
+          "latter",
+          "plate",
+          "ban",
+          "steal",
+          "protest",
+          "index",
+          "sad"
+        ],
+        [
+          "frequently",
+          "circle",
+          "helpful",
+          "command",
+          "attractive",
+          "sick",
+          "impression",
+          "unable",
+          "joke",
+          "sky"
+        ],
+        [
+          "column",
+          "electronic",
+          "impose",
+          "criminal",
+          "besides",
+          "properly",
+          "ancient",
+          "coast",
+          "ill",
+          "kick"
+        ],
+        [
+          "closely",
+          "multiple",
+          "yield",
+          "via",
+          "legislation",
+          "county",
+          "unlike",
+          "mobile",
+          "assistant",
+          "implement"
+        ],
+        [
+          "chart",
+          "attach",
+          "hell",
+          "everywhere",
+          "advise",
+          "household",
+          "acknowledge",
+          "reward",
+          "east",
+          "hat"
+        ],
+        [
+          "academic",
+          "voter",
+          "meanwhile",
+          "furthermore",
+          "accuse",
+          "scientific",
+          "wage",
+          "absence",
+          "construct",
+          "remark"
+        ],
+        [
+          "medicine",
+          "professor",
+          "rare",
+          "intention",
+          "dozen",
+          "settlement",
+          "gap",
+          "widely",
+          "minimum",
+          "northern"
+        ],
+        [
+          "estate",
+          "equally",
+          "expose",
+          "alive",
+          "shut",
+          "victory",
+          "resolve",
+          "critic",
+          "variable",
+          "enormous"
+        ],
+        [
+          "sweet",
+          "permanent",
+          "emotion",
+          "pursue",
+          "tall",
+          "urge",
+          "enemy",
+          "appoint",
+          "milk",
+          "talent"
+        ],
+        [
+          "smell",
+          "prior",
+          "priority",
+          "online",
+          "phrase",
+          "pilot",
+          "stable",
+          "merely",
+          "resolution",
+          "communicate"
+        ],
+        [
+          "injury",
+          "vast",
+          "exhibition",
+          "producer",
+          "regional",
+          "immediate",
+          "incident",
+          "childhood",
+          "draft",
+          "slip"
+        ],
+        [
+          "accompany",
+          "politician",
+          "angry",
+          "knock",
+          "seed",
+          "salary",
+          "illustrate",
+          "imply",
+          "breakfast",
+          "temporary"
+        ],
+        [
+          "liberal",
+          "lake",
+          "qualify",
+          "competitive",
+          "truly",
+          "hi",
+          "yellow",
+          "habit",
+          "disk",
+          "core"
+        ],
+        [
+          "emotional",
+          "aircraft",
+          "self",
+          "metal",
+          "existence",
+          "bone",
+          "panel",
+          "prime",
+          "appointment",
+          "emphasize"
+        ],
+        [
+          "maximum",
+          "effectively",
+          "elsewhere",
+          "bother",
+          "initiative",
+          "sharp",
+          "diet",
+          "motion",
+          "gray",
+          "plastic"
+        ],
+        [
+          "complicate",
+          "discipline",
+          "disappoint",
+          "boss",
+          "assumption",
+          "freeze",
+          "extreme",
+          "passage",
+          "reputation",
+          "forth"
+        ],
+        [
+          "negotiation",
+          "mechanism",
+          "coat",
+          "democracy",
+          "pocket",
+          "lucky",
+          "crash",
+          "observation",
+          "meat",
+          "concentration"
+        ],
+        [
+          "implication",
+          "deserve",
+          "unusual",
+          "defend",
+          "classic",
+          "king",
+          "interaction",
+          "repair",
+          "collapse",
+          "borrow"
+        ],
+        [
+          "fundamental",
+          "dish",
+          "abroad",
+          "soul",
+          "capable",
+          "defeat",
+          "presidential",
+          "perfectly",
+          "enhance",
+          "proud"
+        ],
+        [
+          "emergency",
+          "educational",
+          "distinguish",
+          "substantial",
+          "nearby",
+          "manufacturer",
+          "slide",
+          "valuable",
+          "personally",
+          "breast"
+        ],
+        [
+          "cope",
+          "approximately",
+          "accommodation",
+          "highlight",
+          "reporter",
+          "climate",
+          "shirt",
+          "exception",
+          "corporation",
+          "chip"
+        ],
+        [
+          "winner",
+          "encounter",
+          "brown",
+          "breathe",
+          "excuse",
+          "partly",
+          "tennis",
+          "urban",
+          "confuse",
+          "southern"
+        ],
+        [
+          "output",
+          "beauty",
+          "massive",
+          "install",
+          "calculate",
+          "mouse",
+          "mathematics",
+          "upper",
+          "creation",
+          "occupy"
+        ],
+        [
+          "outline",
+          "sufficient",
+          "update",
+          "luck",
+          "preserve",
+          "split",
+          "swing",
+          "illness",
+          "journalist",
+          "sudden"
+        ],
+        [
+          "advertisement",
+          "consistent",
+          "originally",
+          "aside",
+          "comfort",
+          "secondly",
+          "severe",
+          "gene",
+          "prospect",
+          "snow"
+        ],
+        [
+          "plot",
+          "neck",
+          "criteria",
+          "primarily",
+          "integrate",
+          "criticism",
+          "convention",
+          "bet",
+          "retain",
+          "sequence"
+        ],
+        [
+          "plain",
+          "volunteer",
+          "rural",
+          "calm",
+          "abandon",
+          "examination",
+          "silence",
+          "rapidly",
+          "efficient",
+          "revolution"
+        ],
+        [
+          "delight",
+          "spell",
+          "premise",
+          "lean",
+          "dramatic",
+          "differ",
+          "grateful",
+          "protein",
+          "bike",
+          "distribute"
+        ],
+        [
+          "intellectual",
+          "derive",
+          "crucial",
+          "unemployment",
+          "wheel",
+          "crop",
+          "minority",
+          "origin",
+          "interpretation",
+          "gentleman"
+        ],
+        [
+          "drama",
+          "landscape",
+          "educate",
+          "toy",
+          "fault",
+          "exhibit",
+          "minor",
+          "hunt",
+          "storm",
+          "thick"
+        ],
+        [
+          "achievement",
+          "negotiate",
+          "dominate",
+          "supplier",
+          "prize",
+          "typically",
+          "peer",
+          "pension",
+          "wing",
+          "acquisition"
+        ],
+        [
+          "laughter",
+          "deeply",
+          "recognition",
+          "electricity",
+          "assistance",
+          "roof",
+          "retirement",
+          "respectively",
+          "variation",
+          "ultimately"
+        ],
+        [
+          "proof",
+          "soil",
+          "smart",
+          "layer",
+          "upset",
+          "tooth",
+          "representation",
+          "preparation",
+          "dispute",
+          "agenda"
+        ],
+        [
+          "emphasis",
+          "edition",
+          "silver",
+          "entertainment",
+          "honest",
+          "undertake",
+          "retail",
+          "wire",
+          "unlikely",
+          "gay"
+        ],
+        [
+          "publication",
+          "slight",
+          "unknown",
+          "framework",
+          "zone",
+          "restrict",
+          "trace",
+          "inch",
+          "equivalent",
+          "solid"
+        ],
+        [
+          "enterprise",
+          "elderly",
+          "owe",
+          "governor",
+          "uniform",
+          "port",
+          "pitch",
+          "arrival",
+          "contemporary",
+          "gate"
+        ],
+        [
+          "ease",
+          "beer",
+          "specialist",
+          "assure",
+          "profile",
+          "mood",
+          "episode",
+          "crack",
+          "numerous",
+          "submit"
+        ],
+        [
+          "symptom",
+          "virtually",
+          "era",
+          "coverage",
+          "tension",
+          "cable",
+          "sensitive",
+          "nervous",
+          "input",
+          "isolate"
+        ],
+        [
+          "prisoner",
+          "eliminate",
+          "tight",
+          "wet",
+          "secondary",
+          "welfare",
+          "recruit",
+          "exclude",
+          "string",
+          "cloud"
+        ],
+        [
+          "persuade",
+          "inspire",
+          "grand",
+          "hence",
+          "crew",
+          "phenomenon",
+          "pupil",
+          "false",
+          "assist",
+          "restore"
+        ],
+        [
+          "formula",
+          "alter",
+          "perceive",
+          "routine",
+          "sink",
+          "stare",
+          "anymore",
+          "hero",
+          "supporter",
+          "convert"
+        ],
+        [
+          "steady",
+          "meter",
+          "truck",
+          "nose",
+          "beside",
+          "sail",
+          "disaster",
+          "pace",
+          "heavily",
+          "devote"
+        ],
+        [
+          "terrorist",
+          "justify",
+          "vital",
+          "fascinate",
+          "external",
+          "spare",
+          "whenever",
+          "depression",
+          "guilty",
+          "underlie"
+        ],
+        [
+          "mom",
+          "distinction",
+          "satisfaction",
+          "incorporate",
+          "pour",
+          "sweep",
+          "obligation",
+          "sir",
+          "evaluate",
+          "anger"
+        ],
+        [
+          "pub",
+          "perception",
+          "naturally",
+          "currency",
+          "database",
+          "initially",
+          "territory",
+          "stream",
+          "rarely",
+          "height"
+        ],
+        [
+          "apparent",
+          "western",
+          "expansion",
+          "constantly",
+          "muscle",
+          "scare",
+          "badly",
+          "everyday",
+          "boundary",
+          "ratio"
+        ],
+        [
+          "essay",
+          "scream",
+          "withdraw",
+          "pollution",
+          "disorder",
+          "furniture",
+          "symbol",
+          "apartment",
+          "demonstration",
+          "analyst"
+        ],
+        [
+          "platform",
+          "steel",
+          "cake",
+          "transform",
+          "wound",
+          "restriction",
+          "foundation",
+          "designer",
+          "strain",
+          "innovation"
+        ],
+        [
+          "album",
+          "singer",
+          "trail",
+          "trap",
+          "loose",
+          "extension",
+          "wealth",
+          "gradually",
+          "tank",
+          "evil"
+        ],
+        [
+          "remarkable",
+          "tune",
+          "grass",
+          "invitation",
+          "transition",
+          "frighten",
+          "bid",
+          "breed",
+          "extraordinary",
+          "brilliant"
+        ],
+        [
+          "adviser",
+          "stem",
+          "reverse",
+          "mode",
+          "mirror",
+          "awful",
+          "pose",
+          "adjust",
+          "creative",
+          "nowadays"
+        ],
+        [
+          "poem",
+          "agricultural",
+          "competitor",
+          "alcohol",
+          "festival",
+          "vegetable",
+          "van",
+          "confident",
+          "planet",
+          "curve"
+        ],
+        [
+          "knee",
+          "overcome",
+          "web",
+          "depth",
+          "entrance",
+          "log",
+          "giant",
+          "god",
+          "portion",
+          "substance"
+        ],
+        [
+          "extensive",
+          "interpret",
+          "independence",
+          "sugar",
+          "inner",
+          "harm",
+          "consult",
+          "pink",
+          "shadow",
+          "strip"
+        ],
+        [
+          "smooth",
+          "intervention",
+          "impress",
+          "exam",
+          "vice",
+          "radical",
+          "similarly",
+          "behave",
+          "loud",
+          "dimension"
+        ],
+        [
+          "subsequent",
+          "infection",
+          "jacket",
+          "efficiency",
+          "dirty",
+          "statistic",
+          "regularly",
+          "resort",
+          "iron",
+          "broadcast"
+        ],
+        [
+          "membership",
+          "bread",
+          "blind",
+          "pure",
+          "bloody",
+          "ally",
+          "quantity",
+          "bend",
+          "mature",
+          "briefly"
+        ],
+        [
+          "alarm",
+          "disturb",
+          "sustain",
+          "flood",
+          "poverty",
+          "crazy",
+          "cite",
+          "newly",
+          "parallel",
+          "gender"
+        ],
+        [
+          "sponsor",
+          "boot",
+          "accurate",
+          "dealer",
+          "button",
+          "burden",
+          "desert",
+          "mate",
+          "occasionally",
+          "shareholder"
+        ],
+        [
+          "bowl",
+          "discovery",
+          "resistance",
+          "bath",
+          "frequency",
+          "criticize",
+          "tap",
+          "philosophy",
+          "lip",
+          "attribute"
+        ],
+        [
+          "apologize",
+          "approval",
+          "grab",
+          "entitle",
+          "lend",
+          "involvement",
+          "exposure",
+          "conventional",
+          "digital",
+          "translate"
+        ],
+        [
+          "edit",
+          "formation",
+          "deposit",
+          "pleasant",
+          "overseas",
+          "advocate",
+          "establishment",
+          "summary",
+          "rough",
+          "pen"
+        ],
+        [
+          "recovery",
+          "seal",
+          "tube",
+          "tower",
+          "characterize",
+          "specify",
+          "exact",
+          "spin",
+          "operator",
+          "infant"
+        ],
+        [
+          "dig",
+          "drag",
+          "mount",
+          "wrap",
+          "anticipate",
+          "dependent",
+          "specialize",
+          "angle",
+          "chicken",
+          "anxiety"
+        ],
+        [
+          "virus",
+          "precisely",
+          "rival",
+          "offense",
+          "detect",
+          "teenager",
+          "admire",
+          "moderate",
+          "surgery",
+          "musician"
+        ],
+        [
+          "significance",
+          "shower",
+          "illegal",
+          "charity",
+          "universal",
+          "cigarette",
+          "constitute",
+          "adequate",
+          "consultant",
+          "historian"
+        ],
+        [
+          "cousin",
+          "visual",
+          "stupid",
+          "keen",
+          "ethnic",
+          "twin",
+          "clinical",
+          "eastern",
+          "forecast",
+          "segment"
+        ],
+        [
+          "custom",
+          "adapt",
+          "sand",
+          "cap",
+          "prompt",
+          "charm",
+          "react",
+          "lecture",
+          "venture",
+          "compound"
+        ],
+        [
+          "rescue",
+          "mess",
+          "preference",
+          "comprehensive",
+          "incentive",
+          "league",
+          "dialog",
+          "cream",
+          "rapid",
+          "cancel"
+        ],
+        [
+          "regret",
+          "dismiss",
+          "margin",
+          "beneath",
+          "opponent",
+          "resist",
+          "capability",
+          "absolute",
+          "correspond",
+          "stroke"
+        ],
+        [
+          "dare",
+          "barrier",
+          "rid",
+          "divorce",
+          "ruin",
+          "bury",
+          "counsel",
+          "tendency",
+          "frequent",
+          "motor"
+        ],
+        [
+          "survival",
+          "counter",
+          "possess",
+          "permission",
+          "valley",
+          "float",
+          "mad",
+          "greatly",
+          "visible",
+          "electric"
+        ],
+        [
+          "impressive",
+          "evolution",
+          "awareness",
+          "violent",
+          "slave",
+          "wealthy",
+          "architecture",
+          "acceptable",
+          "journal",
+          "coal"
+        ],
+        [
+          "measurement",
+          "random",
+          "successfully",
+          "depress",
+          "illustration",
+          "burst",
+          "privilege",
+          "buyer",
+          "mutual",
+          "rail"
+        ],
+        [
+          "motivate",
+          "laboratory",
+          "mortgage",
+          "promotion",
+          "passion",
+          "champion",
+          "fulfill",
+          "dust",
+          "dedicate",
+          "roughly"
+        ],
+        [
+          "skirt",
+          "province",
+          "march",
+          "evaluation",
+          "compromise",
+          "accomplish",
+          "weakness",
+          "announcement",
+          "salt",
+          "glance"
+        ],
+        [
+          "opera",
+          "contest",
+          "brush",
+          "embarrass",
+          "gallery",
+          "genetic",
+          "aggressive",
+          "chest",
+          "format",
+          "literary"
+        ],
+        [
+          "govern",
+          "embrace",
+          "praise",
+          "silent",
+          "pump",
+          "publisher",
+          "celebration",
+          "golf",
+          "compensation",
+          "classical"
+        ],
+        [
+          "weigh",
+          "versus",
+          "deficit",
+          "modify",
+          "flash",
+          "friendship",
+          "profession",
+          "literally",
+          "equation",
+          "gesture"
+        ],
+        [
+          "entertain",
+          "fantastic",
+          "assign",
+          "inflation",
+          "historic",
+          "injure",
+          "remote",
+          "therapy",
+          "orange",
+          "twist"
+        ],
+        [
+          "personnel",
+          "imagination",
+          "disagree",
+          "throat",
+          "insight",
+          "tackle",
+          "forever",
+          "exceed",
+          "expenditure",
+          "joy"
+        ],
+        [
+          "pregnant",
+          "reliable",
+          "gear",
+          "click",
+          "poet",
+          "fortune",
+          "ceremony",
+          "pile",
+          "pig",
+          "mixture"
+        ],
+        [
+          "automatically",
+          "scholar",
+          "psychological",
+          "dramatically",
+          "stake",
+          "creature",
+          "partnership",
+          "participation",
+          "clause",
+          "penalty"
+        ],
+        [
+          "chamber",
+          "fancy",
+          "poetry",
+          "chat",
+          "clothing",
+          "evolve",
+          "sake",
+          "shelf",
+          "boost",
+          "tail"
+        ],
+        [
+          "possession",
+          "abortion",
+          "curious",
+          "wooden",
+          "boom",
+          "tale",
+          "democratic",
+          "maintenance",
+          "consequently",
+          "pot"
+        ],
+        [
+          "cow",
+          "strengthen",
+          "whilst",
+          "constraint",
+          "fold",
+          "bin",
+          "undergo",
+          "potentially",
+          "scope",
+          "pretend"
+        ],
+        [
+          "diversity",
+          "allege",
+          "pride",
+          "intense",
+          "inquiry",
+          "resign",
+          "craft",
+          "strict",
+          "concrete",
+          "shell"
+        ],
+        [
+          "damn",
+          "distinct",
+          "humor",
+          "limitation",
+          "indication",
+          "stability",
+          "wise",
+          "neglect",
+          "compose",
+          "jail"
+        ],
+        [
+          "shelter",
+          "mere",
+          "carbon",
+          "regulate",
+          "cheese",
+          "trigger",
+          "pipe",
+          "destruction",
+          "guitar",
+          "flag"
+        ],
+        [
+          "piano",
+          "magic",
+          "mystery",
+          "ski",
+          "whisper",
+          "rear",
+          "menu",
+          "species",
+          "moon",
+          "presumably"
+        ],
+        [
+          "bless",
+          "airline",
+          "amendment",
+          "grandmother",
+          "jury",
+          "cooperation",
+          "civilian",
+          "composition",
+          "coin",
+          "regardless"
+        ],
+        [
+          "scan",
+          "bunch",
+          "racial",
+          "greet",
+          "hopefully",
+          "sanction",
+          "trick",
+          "paragraph",
+          "maker",
+          "chocolate"
+        ],
+        [
+          "stimulate",
+          "belt",
+          "potato",
+          "narrative",
+          "tissue",
+          "barely",
+          "invent",
+          "tourism",
+          "pro",
+          "stair"
+        ],
+        [
+          "hesitate",
+          "shine",
+          "motivation",
+          "romantic",
+          "firmly",
+          "interior",
+          "stomach",
+          "nowhere",
+          "pray",
+          "championship"
+        ],
+        [
+          "servant",
+          "immigrant",
+          "excess",
+          "complexity",
+          "liability",
+          "surprisingly",
+          "extract",
+          "implementation",
+          "bias",
+          "differently"
+        ],
+        [
+          "catalog",
+          "continuous",
+          "golden",
+          "stamp",
+          "guideline",
+          "envelope",
+          "knife",
+          "biological",
+          "consume",
+          "luxury"
+        ],
+        [
+          "weekly",
+          "wherever",
+          "bite",
+          "printer",
+          "firstly",
+          "anxious",
+          "adventure",
+          "fence",
+          "exhaust",
+          "attraction"
+        ],
+        [
+          "ocean",
+          "quietly",
+          "castle",
+          "veteran",
+          "reflection",
+          "nerve",
+          "determination",
+          "altogether",
+          "fiction",
+          "carpet"
+        ],
+        [
+          "cluster",
+          "confusion",
+          "hurry",
+          "logic",
+          "controversial",
+          "raw",
+          "grammar",
+          "revise",
+          "hint",
+          "hook"
+        ],
+        [
+          "bell",
+          "liquid",
+          "panic",
+          "uncle",
+          "rice",
+          "slope",
+          "happiness",
+          "genuine",
+          "vessel",
+          "verb"
+        ],
+        [
+          "reckon",
+          "silly",
+          "transportation",
+          "harbor",
+          "comedy",
+          "chase",
+          "storage",
+          "universe",
+          "horrible",
+          "sheep"
+        ],
+        [
+          "lover",
+          "rat",
+          "portrait",
+          "innocent",
+          "substitute",
+          "supplement",
+          "adjustment",
+          "reasonably",
+          "filter",
+          "flexible"
+        ],
+        [
+          "abstract",
+          "tent",
+          "precise",
+          "distant",
+          "stranger",
+          "shade",
+          "grain",
+          "situate",
+          "summarize",
+          "leap"
+        ],
+        [
+          "snap",
+          "probability",
+          "leather",
+          "uncertainty",
+          "swear",
+          "refugee",
+          "shore",
+          "monthly",
+          "comprise",
+          "stir"
+        ],
+        [
+          "excitement",
+          "sigh",
+          "pregnancy",
+          "experimental",
+          "institutional",
+          "slice",
+          "wander",
+          "empire",
+          "subsequently",
+          "gentle"
+        ],
+        [
+          "attendance",
+          "ownership",
+          "qualification",
+          "suspend",
+          "functional",
+          "voluntary",
+          "pale",
+          "stain",
+          "athlete",
+          "organic"
+        ],
+        [
+          "tongue",
+          "server",
+          "structural",
+          "website",
+          "fool",
+          "alongside",
+          "unite",
+          "gently",
+          "compute",
+          "wipe"
+        ],
+        [
+          "weird",
+          "gaze",
+          "fade",
+          "cough",
+          "hypothesis",
+          "royal",
+          "theoretical",
+          "curtain",
+          "mayor",
+          "darkness"
+        ],
+        [
+          "aunt",
+          "tournament",
+          "registration",
+          "fragment",
+          "listener",
+          "immigration",
+          "tender",
+          "density",
+          "ugly",
+          "module"
+        ],
+        [
+          "faithfully",
+          "autumn",
+          "cheek",
+          "attachment",
+          "holder",
+          "solar",
+          "grin",
+          "rose",
+          "noun",
+          "fortunate"
+        ],
+        [
+          "alright",
+          "lazy",
+          "hello",
+          "hunger",
+          "insure",
+          "ashamed",
+          "found",
+          "blog",
+          "thirst"
+        ],
+        [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        [
+          "January",
+          "February",
+          "March",
+          "April",
+          "May",
+          "June"
+        ],
+        [
+          "July",
+          "August",
+          "September",
+          "October",
+          "November",
+          "December"
+        ],
+        [
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "seven",
+          "eight",
+          "nine",
+          "ten"
+        ],
+        [
+          "eleven",
+          "twelve",
+          "thirteen",
+          "fourteen",
+          "fifteen",
+          "sixteen",
+          "seventeen",
+          "eighteen",
+          "nineteen",
+          "twenty"
+        ],
+        [
+          "thirty",
+          "forty",
+          "fifty",
+          "sixty",
+          "seventy",
+          "eighty",
+          "ninety"
+        ],
+        [
+          "hundred",
+          "thousand",
+          "million",
+          "billion",
+          "trillion",
+          "quadrillion",
+          "quintillion"
+        ]
+      ],
+      "preview": {
+        "number": 1,
+        "title": {
+          "en": "A key for the new place",
+          "zh-CN": "新家的钥匙",
+          "ja": "新居の鍵"
+        },
+        "words": [
+          {
+            "position": 1,
+            "rank": 1,
+            "word": "the",
+            "meaning": {
+              "en": "marks a specific thing",
+              "zh-CN": "特指双方都知道的事物",
+              "ja": "特定のものを指す"
+            },
+            "peer": "a",
+            "contrast": {
+              "en": "introduces one new thing",
+              "zh-CN": "首次提及某个不特定的人或事物",
+              "ja": "初めて話題にする一つ"
+            },
+            "chunk": "the front door",
+            "sentence": {
+              "en": "Please lock the front door.",
+              "zh-CN": "请锁好前门。",
+              "ja": "玄関のドアに鍵をかけてください。"
+            }
+          },
+          {
+            "position": 2,
+            "rank": 2,
+            "word": "be",
+            "meaning": {
+              "en": "to have a particular state",
+              "zh-CN": "处于某种状态",
+              "ja": "ある状態にある"
+            },
+            "peer": "become",
+            "contrast": {
+              "en": "to enter a new state",
+              "zh-CN": "变成，开始处于某种状态",
+              "ja": "新たな状態になる"
+            },
+            "chunk": "be careful",
+            "sentence": {
+              "en": "Be careful on the wet steps.",
+              "zh-CN": "台阶湿了，小心点。",
+              "ja": "ぬれた階段では気をつけて。"
+            }
+          },
+          {
+            "position": 3,
+            "rank": 3,
+            "word": "and",
+            "meaning": {
+              "en": "joins two things",
+              "zh-CN": "和，也",
+              "ja": "二つを並べる"
+            },
+            "peer": "or",
+            "contrast": {
+              "en": "gives a choice",
+              "zh-CN": "或者，表示选择",
+              "ja": "選択肢を示す"
+            },
+            "chunk": "tea and coffee",
+            "sentence": {
+              "en": "We serve tea and coffee all day.",
+              "zh-CN": "我们全天供应茶和咖啡。",
+              "ja": "お茶とコーヒーは一日中お出ししています。"
+            }
+          },
+          {
+            "position": 4,
+            "rank": 4,
+            "word": "of",
+            "meaning": {
+              "en": "links a part to a whole",
+              "zh-CN": "表示部分与整体的关系",
+              "ja": "部分と全体を結ぶ"
+            },
+            "peer": "from",
+            "contrast": {
+              "en": "shows where something starts",
+              "zh-CN": "来自，表示来源",
+              "ja": "起点や出どころを示す"
+            },
+            "chunk": "the end of the street",
+            "sentence": {
+              "en": "I live at the end of the street.",
+              "zh-CN": "我住在这条街的尽头。",
+              "ja": "この通りの突き当たりに住んでいます。"
+            }
+          },
+          {
+            "position": 5,
+            "rank": 5,
+            "word": "to",
+            "meaning": {
+              "en": "toward a destination",
+              "zh-CN": "到，向",
+              "ja": "行き先を示す"
+            },
+            "peer": "from",
+            "contrast": {
+              "en": "away from a starting point",
+              "zh-CN": "从，表示起点",
+              "ja": "出発点を示す"
+            },
+            "chunk": "to the station",
+            "sentence": {
+              "en": "Can we walk to the station?",
+              "zh-CN": "我们能走到车站吗？",
+              "ja": "駅まで歩いて行けますか。"
+            }
+          },
+          {
+            "position": 6,
+            "rank": 6,
+            "word": "a",
+            "meaning": {
+              "en": "one of many possible things",
+              "zh-CN": "一个，泛指",
+              "ja": "不特定の一つ"
+            },
+            "peer": "an",
+            "contrast": {
+              "en": "used before a vowel sound",
+              "zh-CN": "元音音素前用的不定冠词",
+              "ja": "母音で始まる発音の前で使う"
+            },
+            "chunk": "a spare key",
+            "sentence": {
+              "en": "I keep a spare key at work.",
+              "zh-CN": "我在单位放了一把备用钥匙。",
+              "ja": "職場に合鍵を置いています。"
+            }
+          },
+          {
+            "position": 7,
+            "rank": 7,
+            "word": "in",
+            "meaning": {
+              "en": "inside a space",
+              "zh-CN": "在里面",
+              "ja": "中に"
+            },
+            "peer": "on",
+            "contrast": {
+              "en": "touching a surface",
+              "zh-CN": "在表面上",
+              "ja": "表面に接して"
+            },
+            "chunk": "in my bag",
+            "sentence": {
+              "en": "The receipt is in my bag.",
+              "zh-CN": "收据在我包里。",
+              "ja": "レシートはかばんの中です。"
+            }
+          },
+          {
+            "position": 8,
+            "rank": 8,
+            "word": "have",
+            "meaning": {
+              "en": "to own or hold",
+              "zh-CN": "有，持有",
+              "ja": "持っている"
+            },
+            "peer": "need",
+            "contrast": {
+              "en": "to require something",
+              "zh-CN": "需要",
+              "ja": "必要とする"
+            },
+            "chunk": "have a ticket",
+            "sentence": {
+              "en": "Do you have a ticket for tonight?",
+              "zh-CN": "你有今晚的票吗？",
+              "ja": "今夜のチケットをお持ちですか。"
+            }
+          },
+          {
+            "position": 9,
+            "rank": 9,
+            "word": "it",
+            "meaning": {
+              "en": "refers to one thing already mentioned",
+              "zh-CN": "它，指已提到的事物",
+              "ja": "すでに話題に出たもの"
+            },
+            "peer": "one",
+            "contrast": {
+              "en": "another of the same kind",
+              "zh-CN": "同类中的一个",
+              "ja": "同じ種類の一つ"
+            },
+            "chunk": "take it with you",
+            "sentence": {
+              "en": "This is your copy, so take it with you.",
+              "zh-CN": "这是你的那份，带上吧。",
+              "ja": "これはあなたの分なので、持っていってください。"
+            }
+          },
+          {
+            "position": 10,
+            "rank": 10,
+            "word": "you",
+            "meaning": {
+              "en": "the person being addressed",
+              "zh-CN": "你，你们",
+              "ja": "話しかけている相手"
+            },
+            "peer": "your",
+            "contrast": {
+              "en": "belonging to you",
+              "zh-CN": "你的，你们的",
+              "ja": "相手の所有を示す"
+            },
+            "chunk": "can you help",
+            "sentence": {
+              "en": "Can you help me with this box?",
+              "zh-CN": "你能帮我搬一下这个箱子吗？",
+              "ja": "この箱を運ぶのを手伝ってもらえますか。"
+            }
+          }
+        ],
+        "paragraphs": [
+          "You have a key to the new place. It is in the small pocket of your bag. Open the front door and turn left. The room with the blue rug is yours. I will be home at six. Welcome home!"
+        ]
+      }
+    },
+    "revision": 1,
+    "license_status": "CC-BY-SA-4.0"
   },
   {
     "id": "course:first-readers",
@@ -10520,7 +15877,7 @@
     "difficulty": "advanced",
     "stages": {
       "college": 6,
-      "adults": 8
+      "adults": 9
     },
     "lesson_count": 48,
     "titles": [
@@ -11176,7 +16533,7 @@
     "difficulty": "intermediate",
     "stages": {
       "college": 4,
-      "adults": 5
+      "adults": 6
     },
     "lesson_count": 48,
     "titles": [
@@ -11833,7 +17190,7 @@
     "difficulty": "intermediate",
     "stages": {
       "college": 3,
-      "adults": 4
+      "adults": 5
     },
     "lesson_count": 48,
     "titles": [
@@ -12488,7 +17845,7 @@
     ],
     "difficulty": "beginner",
     "stages": {
-      "adults": 2,
+      "adults": 3,
       "college": 1,
       "teens": 2
     },
@@ -13144,7 +18501,7 @@
     ],
     "difficulty": "intermediate",
     "stages": {
-      "adults": 3
+      "adults": 4
     },
     "lesson_count": 48,
     "titles": [
@@ -13798,7 +19155,7 @@
     ],
     "difficulty": "intermediate",
     "stages": {
-      "adults": 6,
+      "adults": 7,
       "college": 5
     },
     "lesson_count": 48,
@@ -14453,7 +19810,7 @@
     ],
     "difficulty": "advanced",
     "stages": {
-      "adults": 7,
+      "adults": 8,
       "college": 7
     },
     "lesson_count": 48,
