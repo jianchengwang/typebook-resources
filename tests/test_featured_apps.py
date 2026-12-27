@@ -287,6 +287,10 @@ class FeaturedCatalogTest(unittest.TestCase):
             self.assertIn('data-narration="segments"', html)
             self.assertIn('data-tb="rate" data-bind="pace"', html)
             self.assertEqual(html.count('data-tb="part"'), 3)
+            self.assertIn('data-tb="listen-practice" data-action="create"', html)
+            self.assertIn('data-tb="listen-practice" data-action="mine"', html)
+            self.assertNotIn('personal', starter)
+            self.assertNotIn('lastRun', starter)
             stories = []
             for name in ('basics', 'everyday', 'insight'):
                 bank = read(f'{prefix}.{name}.json')

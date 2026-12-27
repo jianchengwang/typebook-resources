@@ -13,7 +13,7 @@ LOCALES = ('en', 'zh-CN', 'ja')
 SLUG = re.compile(r'[a-z][a-z0-9]*(?:-[a-z0-9]+)*')
 LABEL = re.compile(r'⟦([^⟦⟧\n]+)⟧')
 FIELD = re.compile(r'[A-Za-z][\w-]{0,95}', re.ASCII)
-ACTIONS = {'update', 'speak', 'type', 'ask', 'image', 'save', 'works', 'keep', 'publish-book',
+ACTIONS = {'update', 'speak', 'type', 'ask', 'image', 'save', 'works', 'keep', 'publish-book', 'listen-practice',
            'checkpoint', 'restore', 'reset'}
 TAGS = set('''html head meta body title style main header section article aside footer nav div
     h1 h2 h3 h4 span b strong i small output p em sub sup br mark time blockquote dl dd dt
@@ -135,8 +135,12 @@ class Page(HTMLParser):
         require(0 < len(self.script) <= 32000 and 'TypeBook.storage' in self.script, 'Incomplete rules')
         used = {c['data-tb'] for c in self.controls}
         if offline:
-            require({'update','speak','type'} <= used and not used & {'ask','image','publish-book'},
+            require({'update','speak','type'} <= used and not used & {'ask','image','publish-book','listen-practice'},
                     'Offline practice apps must not invoke model generation or publication')
+        elif 'listen-practice' in used:
+            require(used == {'update', 'speak', 'type', 'listen-practice'} and
+                    {c.get('data-action') for c in self.controls if c['data-tb']=='listen-practice'} == {'create', 'mine'}
+                    and 'TypeBook.result' in self.script, 'Invalid listening practice workflow')
         else:
             require(any(c.get('data-then') for c in self.controls), 'Missing model workflow')
             require({'keep','works','ask','speak','type'} <= used,

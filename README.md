@@ -102,6 +102,10 @@ Write an illustrated [storybook](apps/storybooks/en.html), compare clues in
 [Airwaves](apps/airwaves/en.html). [Listen & Read](https://app.typebook.fun/apps/listen-and-read)
 includes 24 original, three-part stories. Open just the hints or the full text,
 answer four questions, and replay the evidence before revisiting missed items.
+Choose **New practice** to select a book excerpt, paste English text or write
+a story with AI. Local gap fills need no model. The two optional AI modes
+show the destination before sending the excerpt or topic. Review the exercise
+and save it to **My passages** to practise it separately.
 The [source guide](apps/README.md) links every package and explains how to edit and verify it.
 
 ## Activity packages

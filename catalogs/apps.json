@@ -129,12 +129,11 @@
   {
     "slug": "listen-and-read",
     "kind": "app",
-    "offline": true,
-    "revision": 1,
+    "revision": 2,
     "description_i18n": {
-      "en": "Listen to 24 short stories or read one paragraph at a time. Reveal clues, answer four comprehension questions and replay the lines behind your answers.",
-      "zh-CN": "24 篇英语听力与阅读理解练习。先听三段短文，按需看关键词或原文。每篇四道题，答完可重听原句、只练错题。",
-      "ja": "英語のリスニングと読解を全24編で練習。段落ごとにヒントと本文を開き、4問に答えて根拠の文を聞き直せます。"
+      "en": "Listen to 24 stories or bring your own text. Pick an excerpt from a book, paste a passage or ask AI to write one. Check four answers against the original sentences.",
+      "zh-CN": "听读 24 篇短文，也可以引用书中选段、粘贴英文或让 AI 写一篇。每篇四题，答完重听依据，只练错题。",
+      "ja": "全24編を聞いて読む。蔵書からの引用、英文の貼り付け、AI での作成も可能です。各4問に答え、根拠を聞き直して間違えた問題を復習できます。"
     },
     "name_i18n": {
       "en": "Listen & Read",
@@ -144,18 +143,18 @@
     "sources": {
       "en": {
         "path": "apps/listen-and-read/en.html",
-        "sha256": "4f8c5f5785ee009e6ee85888aad6fe4747e24b6dac155152c7fb1b372df293ef",
-        "bytes": 42189
+        "sha256": "e574bb36fbed24bd374db2ec2861367475e8f2d0be20628490569f3779f4cf34",
+        "bytes": 45711
       },
       "zh-CN": {
         "path": "apps/listen-and-read/zh-CN.html",
-        "sha256": "caf5eebd3a19a7e92f331ca7928e39667f21b5de09a1eb06219382d33b6e6a87",
-        "bytes": 42244
+        "sha256": "094e6797b069e361f3e0eb1c957f567b8f2fcb5b1bbe0c8712e79add6e9e2893",
+        "bytes": 45780
       },
       "ja": {
         "path": "apps/listen-and-read/ja.html",
-        "sha256": "894b87140ab832420dbebbfe4fb703ad0c80b6b30ba76b9954350a8b3ef8506e",
-        "bytes": 42359
+        "sha256": "25134ef637c8e65c9605c2c8655f980839fc1380a1ea622cf8398a4c69f14480",
+        "bytes": 45910
       }
     },
     "files": {
@@ -304,18 +303,18 @@
     "packages": {
       "en": {
         "path": "apps/listen-and-read/en.typebook.zip",
-        "sha256": "75add9d4285c4f599cafd99e3bd6f8c7f9d999360dd3323be58c2fd80d78742d",
-        "bytes": 243147
+        "sha256": "caddda7744cc3e714661a09e41f9843a9126eeead13b596fa20247d66503e788",
+        "bytes": 246831
       },
       "zh-CN": {
         "path": "apps/listen-and-read/zh-CN.typebook.zip",
-        "sha256": "b923e204601a11081abca974f61d6c2d08cca4632306082c7a13dc70e2a330cf",
-        "bytes": 239656
+        "sha256": "aafd840663605a39d0602a9019f6f7a26729571cbc2f3ccb5f6eb89658fdf6d0",
+        "bytes": 243328
       },
       "ja": {
         "path": "apps/listen-and-read/ja.typebook.zip",
-        "sha256": "1addc6715f8d083025620440c25ca63c1f5f24c686cd7591fd98279665e11fa9",
-        "bytes": 244405
+        "sha256": "25d367474b7c84dede94ea58f999dab7f8406d170f4fabfa84792af7691bb35a",
+        "bytes": 248147
       }
     },
     "cover": {
@@ -325,6 +324,7 @@
     },
     "hooks": [
       "files",
+      "listen-practice",
       "speak",
       "storage",
       "type"

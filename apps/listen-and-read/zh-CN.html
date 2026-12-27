@@ -189,18 +189,37 @@ details p{margin:.25rem 0 .85rem}
  .entry svg{display:none}
 }
 @media(pointer:coarse){.type{display:none}}
+.collection-nav{justify-content:flex-start;gap:.65rem;flex-wrap:wrap}
+.collection-nav .mine{margin-inline-start:auto}
+.create{background:var(--soft);color:var(--teal);gap:.28rem;padding:.45rem .75rem}
+.attribution{margin:-.35rem 0 1rem;color:var(--muted);font-size:.89rem}
+@media(max-width:560px){
+ .collection-nav{gap:.3rem}
+ .collection-nav .count{display:none}
+ .collection-nav button{padding-inline:.4rem;font-size:.9rem}
+ .collection-nav .create{padding-inline:.65rem}
+ .attribution{font-size:.83rem;line-height:1.5}
+}
+@media(max-width:365px){
+ .collection-nav button{font-size:.84rem;padding-inline:.18rem;gap:.24rem}
+ .collection-nav .create{padding-inline:.42rem}
+}
+.edition[data-show=own]:not([hidden])+.built-in,
+.result-controls:has(>span[data-show=own]:not([hidden])) [data-action=nextStory]{display:none}
 </style>
 </head>
 <body>
 <main data-tb="app" data-state-file="data.json" data-narration="segments">
 <section id="story" tabindex="-1" data-show="screen=story">
-<nav class="topline"><button type="button" data-tb="update" data-action="library" data-narration="step" class="quiet"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M3 6h1m-1 6h1m-1 6h1"/></svg>篇目</button><span class="count"><b data-bind="done"></b> / 24 篇已练</span></nav>
+<nav class="topline collection-nav"><button type="button" data-tb="update" data-action="library" data-narration="step" class="quiet"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M3 6h1m-1 6h1m-1 6h1"/></svg>篇目</button><span class="count"><b data-bind="done"></b> / 24 篇已练</span><button type="button" data-tb="listen-practice" data-action="mine" class="quiet mine">我的短文</button><button type="button" data-tb="listen-practice" data-action="create" class="create"><svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>新建练习</button></nav>
 <header class="cover">
   <div class="intro">
-    <div class="edition"><span class="tag"><span data-show="level=0">入门</span>
+    <div class="edition" data-show="own"><span class="tag"><span data-show="personal.method=cloze">原文填空</span><span data-show="personal.method=quote">原文 · AI 出题</span><span data-show="personal.method=topic">AI 短文</span></span><span data-show="levelLabel" data-bind="levelLabel"></span><span><span data-bind="words"></span> 词</span></div>
+    <div class="edition built-in"><span class="tag"><span data-show="level=0">入门</span>
 <span data-show="level=1">进阶</span>
 <span data-show="level=2">挑战</span></span><span>№ <span data-bind="number"></span></span> · <span><span data-bind="words"></span> 词</span></div>
     <h1 data-bind="title" lang="en"></h1>
+    <p class="attribution" data-show="own" data-bind="personal.credit"></p>
     <div class="player">
       <button class="sound listen" type="button" data-tb="speak" data-from="full"><span class="original"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 3.8a.8.8 0 0 1 1.2-.7l14 8.2a.8.8 0 0 1 0 1.4l-14 8.2A.8.8 0 0 1 6 20Z"/></svg>听全文</span><span class="speaking"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><rect fill="currentColor" stroke="none" x="5" y="5" width="14" height="14" rx="2"/></svg>停止</span></button>
       <label class="speed"><select aria-label="朗读语速" data-tb="rate" data-bind="pace">
@@ -303,6 +322,7 @@ details p{margin:.25rem 0 .85rem}
   <div class="result-controls">
     <span data-show="perfect=false"><button type="button" data-tb="update" data-action="retry" data-narration="step" class="primary"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2 6M4 4v7h7"/></svg>只练错题 (<span data-bind="misses"></span>)</button></span>
     <button type="button" data-tb="update" data-action="nextStory" data-narration="step" class="continue"><span data-show="lastStory=false">下一篇</span><span data-show="lastStory">全部篇目</span><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+    <span data-show="own"><button type="button" data-tb="listen-practice" data-action="mine" class="quiet mine">我的短文</button></span>
     <button type="button" data-tb="update" data-action="restart" data-narration="step" class="text-link">重练本篇</button>
   </div>
   <h3>答案与解析</h3>
@@ -338,7 +358,7 @@ details p{margin:.25rem 0 .85rem}
 </article>
 </section>
 <section id="library" tabindex="-1" data-show="screen=library">
-<nav class="topline"><button type="button" data-tb="update" data-action="back" data-narration="step" class="quiet"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>返回本篇</button><span class="count"><b data-bind="done"></b> / 24 篇已练</span></nav>
+<nav class="topline collection-nav"><button type="button" data-tb="update" data-action="back" data-narration="step" class="quiet"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>返回本篇</button><span class="count"><b data-bind="done"></b> / 24 篇已练</span><button type="button" data-tb="listen-practice" data-action="mine" class="quiet mine">我的短文</button><button type="button" data-tb="listen-practice" data-action="create" class="create"><svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>新建练习</button></nav>
 <div class="library-head">
   <h2>选择篇目</h2>
   <div class="levels" role="group" aria-label="难度">
@@ -392,8 +412,8 @@ details p{margin:.25rem 0 .85rem}
 </section>
 </main>
 <script type="text/typebook">
-// Files stay in the workspace. Only the current view and compact, per-story
-// checkpoints enter the shared 32 KiB page save.
+// The host stores previous personal runs alongside their named works. Only
+// the current run and the 24 built-in scores share the 32 KiB page save.
 const s=TypeBook.storage.load(), action=TypeBook.action
 const levels=[TypeBook.files.json("basics.json"),TypeBook.files.json("everyday.json"),TypeBook.files.json("insight.json")]
 if(!levels.every(bank=>Array.isArray(bank) && bank.length===8))throw Error()
@@ -411,6 +431,26 @@ function deal(){
   return order
 }
 if(!integer(s.current,items.length))throw Error()
+// The host only passes a single, learner-approved work. A separate work ID
+// survives workspace exports and keeps the official 24 scores independent.
+if(action==='listening'){
+  const request=TypeBook.result
+  if(!request || !/^[a-f0-9-]{36}$/.test(request.id))throw Error()
+  if(request.op==='remove'){
+    if(s.lastRun?.id===request.id)delete s.lastRun
+    if(s.personal?.id===request.id){
+      delete s.personal
+      s.screen='resume'
+    }
+  }else{
+    if(request.op!=='open' || !request.story || !integer(request.level,3) ||
+      !['cloze','quote','topic'].includes(request.method))throw Error()
+    const {id,story,credit,level,method,record}=request
+    s.personal={id,story,credit,level,method}
+    s.lastRun={id,record:record||fresh()}
+    s.screen='resume'
+  }
+}
 if(action==='library'){
   s.shelf=Math.floor(s.current/8)
   s.screen='library'
@@ -420,16 +460,18 @@ if(/^level[0-2]$/.test(action)){
   s.screen='library'
 }
 if(/^open[0-7]$/.test(action)){
+  delete s.personal
   s.current=s.shelf*8+Number(action.slice(-1))
   s.screen='resume'
 }
-if(action==='nextStory'){
+if(action==='nextStory'&&!s.personal){
   if(s.current<items.length-1){s.current++;s.screen='resume'}
   else{s.screen='library';s.shelf=0}
 }
-const item=items[s.current],questions=item.questions
+const personal=s.personal
+const item=personal?.story||items[s.current],questions=item.questions
 if(item.paragraphs.length!==3 || item.hints.length!==3 || questions.length!==4)throw Error()
-let r=s.records[s.current]||fresh()
+let r=personal ? (s.lastRun?.id===personal.id?s.lastRun.record:fresh()) : s.records[s.current]||fresh()
 if(action==='restart'){
   r={...fresh(),best:r.best}
   s.screen='story'
@@ -485,9 +527,12 @@ if(s.screen==='quiz'){
     }
   }
 }
-s.records[s.current]=r
+if(personal)s.lastRun={id:personal.id,record:r}
+else s.records[s.current]=r
+s.own=!!personal
 s.done=Object.values(s.records).filter(record=>record.best>=0).length
-s.level=Math.floor(s.current/8)
+s.level=personal?personal.level:Math.floor(s.current/8)
+s.levelLabel=personal&&personal.method!=='cloze'?['A1–A2','B1','B2'][s.level]:''
 s.number=number(s.current)
 s.title=item.title
 s.words=size(item)
@@ -508,7 +553,7 @@ for(const field of ['question','choices','feedback','quote','picked','answer','w
 if(s.screen==='library'){
   s.rows=levels[s.shelf].map((story,i)=>{
     const at=8*s.shelf+i,record=s.records[at]
-    return {number:number(at),title:story.title,words:size(story),active:s.current===at,
+    return {number:number(at),title:story.title,words:size(story),active:!personal&&s.current===at,
       status:record?.phase==='quiz'?'started':record?.best>=0?'done':'new',best:record?.best??-1}
   })
 }
@@ -536,6 +581,12 @@ if(s.screen==='summary'){
   s.best=r.best
   s.misses=4-s.score
   s.perfect=s.score===4
+  // Paragraphs are already in the selected work. The review only displays
+  // the answer and evidence. Avoid keeping three extra copies on this screen.
+  if(personal){
+    s.full=s.p0=s.p1=s.p2=''
+    s.hints=[]
+  }
   s.report=questions.map((q,i)=>({prompt:q.prompt,correct:q.answer===r.answers[i],
     answer:q.options[q.answer],chosen:q.options[r.answers[i]],why:q.why,quote:q.quote}))
 }
