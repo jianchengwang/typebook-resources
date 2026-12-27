@@ -5,6 +5,7 @@ import json
 import pathlib
 import sys
 import featured_apps
+import site_themes
 from manifest_io import load_manifest
 from rebuild_skills import build_catalog
 from rebuild_metadata import localized_dictionaries
@@ -211,6 +212,16 @@ def main():
     require(all(path in recorded for path in profile["files"]), "Unknown default-profile file")
     require(sum(recorded[path]["bytes"] for path in profile["files"]) == profile["payload_bytes"], "Default-profile size mismatch")
     default_paths = set(profile["files"])
+    themes = site_themes.build(ROOT)
+    require(catalogs.get('themes') == themes and len(themes) == manifest['counts']['themes'],
+            'Theme catalog or checksum mismatch')
+    require({p for p in recorded if p.startswith('themes/')} == {row['body']['path'] for row in themes},
+            'Theme inventory differs from catalog')
+    defaults = [row for row in themes if row['included_in_default_profile']]
+    require(len(defaults) == 1 and profile['themes'] == [defaults[0]['id']]
+            and site_themes.CATALOG in default_paths
+            and {p for p in default_paths if p.startswith('themes/')} == {defaults[0]['body']['path']},
+            'Default profile must include exactly one theme and the catalog')
     require(profile['skills'] == [row['id'] for row in skills], 'Default profile skill mismatch')
     require(profile['apps'] == [app['slug'] for app in apps] and featured_apps.CATALOG in default_paths
             and all(ref['path'] in default_paths for ref in app_sources), 'Default profile app mismatch')
@@ -236,6 +247,7 @@ def main():
         "articles": len(catalogs["articles"]), "collections": len(catalogs["collections"]),
         "skills": len(skills), "skill_activities": sum(row["count"] for row in skills),
         "featured_apps": len(apps), "app_sources_verified": len(app_sources),
+        "themes": len(themes), "default_theme": defaults[0]['id'],
         "offline_skill_examples": sum(
             len(activity.get("demo_i18n", {})) for row in skills
             for activity in json.loads((ROOT / row["body"]["path"]).read_text())["activities"]

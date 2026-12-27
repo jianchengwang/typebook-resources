@@ -15,6 +15,7 @@ its own application repository.
 | Dictionaries | 57 dictionaries, 85,547 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 23 courses with 1,680 lessons across 17 reading pairs, 4 dialogue collections, 288 adult speaking lessons and 288 NGSL vocabulary lessons |
 | Study skills | 9 packages, 39 activities and 105 ready-to-use examples in English, simplified Chinese and Japanese |
+| [Site themes](catalogs/themes.json) | Inkwell, Sea salt, Evergreen and Terracotta. Each includes light and dark colors and three localized names. |
 | [Featured apps](apps/README.md) | 23 copyable web apps including six reading and typing panels, each with complete English, Chinese and Japanese sources |
 | Live2D models | 12 models, 220 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
@@ -215,6 +216,22 @@ The head meshes now have 625 vertices each, with secondary movement at the
 ears, hair and sprout. Existing hand actions retain their slots.
 A normal TypeBook reload upgrades previously
 imported copies of the official characters without reimporting them. These optional profiles do not replace Lafei or change existing choices.
+
+## Site themes
+
+The [appearance settings](https://app.typebook.fun/profile#appearance) use
+`manifest.catalogs.themes`. Each row gives a stable ID, three localized names,
+light and dark preview colors, and a body path with its byte length and SHA-256.
+The default profile contains the catalog and [Inkwell](themes/paper.json).
+Load the other bodies only on selection. Existing `paper`, `clean` and `sage`
+preferences keep their corresponding IDs.
+
+Each v1 file contains eight six-digit sRGB colors per mode. Themes cannot
+supply CSS rules, markup, scripts, fonts or remote URLs. Text, secondary text
+and both action colors must have at least 4.5∶1 contrast on the page,
+panel and hover background. To add a palette, follow the Inkwell format,
+add its slug to `tools/site_themes.py`, run `python3 tools/rebuild_metadata.py --write`
+and run the verification commands above. Keep personal overrides in the app.
 
 ## Recommended distribution
 

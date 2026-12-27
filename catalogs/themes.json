@@ -1,0 +1,118 @@
+[
+  {
+    "id": "theme:paper",
+    "slug": "paper",
+    "title_i18n": {
+      "en": "Inkwell",
+      "zh-CN": "暖纸蓝",
+      "ja": "生成りと藍"
+    },
+    "included_in_default_profile": true,
+    "preview": {
+      "light": {
+        "page": "#f8f6f2",
+        "panel": "#ffffff",
+        "text": "#1c1e22",
+        "accent": "#2956bb"
+      },
+      "dark": {
+        "page": "#1b1b1c",
+        "panel": "#242426",
+        "text": "#eeece8",
+        "accent": "#90afff"
+      }
+    },
+    "body": {
+      "path": "themes/paper.json",
+      "sha256": "64c61343b65dd4df39550cb9c7be95e8698b1fc8877faddf2b71cd7e04948754",
+      "bytes": 576
+    }
+  },
+  {
+    "id": "theme:clean",
+    "slug": "clean",
+    "title_i18n": {
+      "en": "Sea salt",
+      "zh-CN": "海湾",
+      "ja": "潮風"
+    },
+    "included_in_default_profile": false,
+    "preview": {
+      "light": {
+        "page": "#eff5f8",
+        "panel": "#fcfeff",
+        "text": "#142c40",
+        "accent": "#075e87"
+      },
+      "dark": {
+        "page": "#101d29",
+        "panel": "#182a39",
+        "text": "#e1f3ff",
+        "accent": "#7dd2fb"
+      }
+    },
+    "body": {
+      "path": "themes/clean.json",
+      "sha256": "e79f22cacafee28a00b3cdafea77703757279192bfc7c0b712d3625dc9810615",
+      "bytes": 565
+    }
+  },
+  {
+    "id": "theme:sage",
+    "slug": "sage",
+    "title_i18n": {
+      "en": "Evergreen",
+      "zh-CN": "松林",
+      "ja": "常緑"
+    },
+    "included_in_default_profile": false,
+    "preview": {
+      "light": {
+        "page": "#f0f4ed",
+        "panel": "#fbfcf7",
+        "text": "#1b3027",
+        "accent": "#19644e"
+      },
+      "dark": {
+        "page": "#141f1b",
+        "panel": "#1d2b25",
+        "text": "#e6f0e6",
+        "accent": "#8cd9b8"
+      }
+    },
+    "body": {
+      "path": "themes/sage.json",
+      "sha256": "ef652e357d79ac1b478861ad422054ca0a27270793fc0a1fa809222e81a35752",
+      "bytes": 565
+    }
+  },
+  {
+    "id": "theme:clay",
+    "slug": "clay",
+    "title_i18n": {
+      "en": "Terracotta",
+      "zh-CN": "陶土",
+      "ja": "テラコッタ"
+    },
+    "included_in_default_profile": false,
+    "preview": {
+      "light": {
+        "page": "#fbf1e9",
+        "panel": "#fffbf5",
+        "text": "#3d2823",
+        "accent": "#983f2c"
+      },
+      "dark": {
+        "page": "#261c1b",
+        "panel": "#322423",
+        "text": "#fbeee6",
+        "accent": "#f8aa91"
+      }
+    },
+    "body": {
+      "path": "themes/clay.json",
+      "sha256": "3c28a178d1905766e4a4f2b011ecdfab2dc77a46384ba9fbfc82824cc6109b7e",
+      "bytes": 575
+    }
+  }
+]
