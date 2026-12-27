@@ -126,8 +126,9 @@ def make_plan(root):
         files.append(item)
     if (books != previous or dictionaries != previous_dicts or
             recorded.get(course_catalog.CATALOG, {}).get('sha256') != sha256(generated[course_catalog.CATALOG])):
-        manifest['revision'] = (ngsl_course.REVISION if recorded.get(ngsl_course.PACK, {}).get('sha256')
-                                != sha256(generated[ngsl_course.PACK]) else revision)
+        previous_course = next((c for c in read(course_catalog.CATALOG) if c['slug'] == ngsl_course.SLUG), None)
+        current_course = next(c for c in index if c['slug'] == ngsl_course.SLUG)
+        manifest['revision'] = ngsl_course.REVISION if current_course != previous_course else revision
     manifest['catalogs']['courses'] = {'path': course_catalog.CATALOG}
     manifest.update(counts=summary, files=files)
     finish_manifest(manifest, outputs)

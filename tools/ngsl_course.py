@@ -149,7 +149,7 @@ def build(root, generated):
         'title_i18n': label('NGSL · Words in Context', 'NGSL 高频词系统课', 'NGSL 頻出語を文脈で学ぶ'),
         'description_i18n': label(
             'Study all 2,809 NGSL 1.2 words in frequency order and 52 extra words for dates and numbers. Compare related words, learn phrases and examples, then read a story using every word in the lesson.',
-            '按词频学完 NGSL 1.2 全部 2,809 个词头，另有 52 个星期、月份和数字补充词。每课约 10 词，辨析用法，学习词块和例句，再读一篇用到本课所有词的短文。',
+            '按词频学完 NGSL 1.2 的 2,809 个词头，再学星期、月份和数字等 52 个补充词。每课约 10 词，先对比用法、学词块和例句，再读一篇用到这些词的短文。',
             'NGSL 1.2 の全 2,809 語を頻度順に学び、日付と数の補足 52 語も練習します。1 課約 10 語ずつ、関連語との違い、フレーズ、例文を学び、全ての学習語を短文で読み直します。'),
         'audiences': ['adults'], 'scenes': ['vocabulary', 'daily', 'work'], 'difficulty': 'beginner',
         'stages': {'adults': 1}, 'sections': sections(), 'lesson_count': len(lessons),
