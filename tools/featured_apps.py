@@ -91,9 +91,13 @@ class Page(HTMLParser):
         elif tag == 'button':
             require(values.get('data-tb') in ACTIONS, 'Unknown action')
             self.controls.append(values)
-        if not self.surface and tag in {'textarea','select','input','img'} and 'data-asset' not in values:
+        # The host supplies voices. Do not store the user's device inventory in app state.
+        picker = tag == 'select' and values.get('data-tb') == 'voice'
+        if picker:
+            require(not self.surface and 'data-bind' not in values, 'Voice selection belongs to the host')
+        if not self.surface and not picker and tag in {'textarea','select','input','img'} and 'data-asset' not in values:
             require(FIELD.fullmatch(values.get('data-bind','')), 'Unbound field')
-        if not self.surface and tag in {'input','select','textarea'}:
+        if not self.surface and not picker and tag in {'input','select','textarea'}:
             self.inputs.add(values['data-bind'])
         if 'data-bind' in values:
             self.bindings.add(values['data-bind'])
@@ -257,10 +261,13 @@ def build(root, write=False):
         require(picture.startswith(b'\x89PNG\r\n\x1a\n') and
                 picture[16:24] == b'\x00\x00\x01@\x00\x00\x00\xa2', 'Invalid workspace illustration')
         data_files = ['data.json']
-        if 'TypeBook.files.json("examples.json")' in source:
-            data_files.append('examples.json')
+        # Practice banks are separate editable arrays. Only literal, local JSON names
+        # are eligible for packaging. The initial state and surface example are special.
+        banks = list(dict.fromkeys(re.findall(r'TypeBook\.files\.json\("([a-z][a-z0-9_-]{0,36}\.json)"\)', source)))
+        data_files.extend(name for name in banks if name not in {'data.json', 'surface-example.json'})
         if surface:
             data_files.append('surface-example.json')
+        require(len(data_files) + 1 <= 24, 'Too many practice banks')
         expected = {'app.html.in','cover.svg','cover.png'} | {locale+'.html' for locale in LOCALES}
         expected.update(locale+'.typebook.zip' for locale in LOCALES)
         for name in data_files:
@@ -279,22 +286,25 @@ def build(root, write=False):
             if write and (not file.exists() or file.read_bytes()!=rendered.encode()):
                 file.write_bytes(rendered.encode())
             files = row['files'][locale] = []
+            text_units = 0
             for name in data_files:
                 relative_data = f'apps/{slug}/{locale}.{name}'
                 origin = template.with_name(name+'.in')
                 require(origin.is_file() and not origin.is_symlink(), 'Missing app data template')
                 value = json.loads(localize(origin.read_text(encoding='utf-8'),locale))
                 require((name=='data.json' and isinstance(value,dict)) or
-                        (name=='examples.json' and isinstance(value,list) and value) or
+                        (name not in {'data.json','surface-example.json'} and isinstance(value,list) and value) or
                         (name=='surface-example.json' and surface_example(value)), 'Invalid JSON file')
                 body = (json.dumps(value,indent=2,ensure_ascii=False,allow_nan=False)+'\n').encode()
                 require(len(body) <= 32768, 'Oversized app data')
+                text_units += len(body.decode('utf-8').encode('utf-16le')) // 2
                 target = safe_path(root,relative_data)
                 require(not target.is_symlink(), 'Invalid file target')
                 if write and (not target.exists() or target.read_bytes()!=body):
                     target.write_bytes(body)
                 require(target.is_file() and target.read_bytes()==body, 'Regenerate '+relative_data)
                 files.append({'kind':'text','name':name,'body':body_ref(relative_data,body)})
+            require(text_units <= 120000, 'Oversized combined app data')
             files.append({'kind':'image','name':'cover.png','body':body_ref(f'apps/{slug}/cover.png',picture)})
             actions = {'files'} if surface else {'storage','files'}
             page, row['sources'][locale] = read_page(root,relative,locale,actions,surface,offline)

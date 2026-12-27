@@ -7,6 +7,7 @@
 | 精选应用 | 简体中文 | English | 日本語 |
 | --- | --- | --- | --- |
 | 故事书 | [下载](storybooks/zh-CN.typebook.zip) | [Download](storybooks/en.typebook.zip) | [ダウンロード](storybooks/ja.typebook.zip) |
+| [英语听读理解](https://app.typebook.fun/apps/listen-and-read) | [下载](listen-and-read/zh-CN.typebook.zip) | [Download](listen-and-read/en.typebook.zip) | [ダウンロード](listen-and-read/ja.typebook.zip) |
 | 英语侦探社 | [下载](casebook/zh-CN.typebook.zip) | [Download](casebook/en.typebook.zip) | [ダウンロード](casebook/ja.typebook.zip) |
 | 英语出发站 | [下载](field-trip/zh-CN.typebook.zip) | [Download](field-trip/en.typebook.zip) | [ダウンロード](field-trip/ja.typebook.zip) |
 | 英语随听台 | [下载](airwaves/zh-CN.typebook.zip) | [Download](airwaves/en.typebook.zip) | [ダウンロード](airwaves/ja.typebook.zip) |
@@ -36,6 +37,7 @@
 | 应用 | 第一次可以试试 | 完整源文件 |
 | --- | --- | --- |
 | [故事书](storybooks/README.md) | 读完灯塔旁的故事，改写结尾，给新结尾配图 | [中文](storybooks/zh-CN.html) · [English](storybooks/en.html) · [日本語](storybooks/ja.html) |
+| 英语听读理解 | 听《末班渡船》，推断男孩为什么笑，再重听能支持答案的原句 | [中文](listen-and-read/zh-CN.html) · [English](listen-and-read/en.html) · [日本語](listen-and-read/ja.html) |
 | 英语侦探社 | 比对三份证词和三条记录，找出 a quarter past six 对应的时间 | [中文](casebook/zh-CN.html) · [English](casebook/en.html) · [日本語](casebook/ja.html) |
 | 英语出发站 | 买船票，解决自行车上船的问题，用自己的话问清出发时间 | [中文](field-trip/zh-CN.html) · [English](field-trip/en.html) · [日本語](field-trip/ja.html) |
 | 英语随听台 | 收听码头晨间广播，按听到的顺序拼短语，单独重练错句 | [中文](airwaves/zh-CN.html) · [English](airwaves/en.html) · [日本語](airwaves/ja.html) |
@@ -68,6 +70,12 @@
 ## 手机游戏视图
 
 在应用唯一的 `<main data-tb="app">` 上声明 `data-presentation="game@1"`，手机打开游戏时会收起编辑工具栏，保留退出按钮。桌面依旧显示完整工具栏。可以复制「拼句列车」或「搭配咖啡馆」修改题目和界面。展示方式只影响布局，不赋予应用新的文件、模型或脚本权限。官方目录通过 `category: game` 归类，用户导入的游戏无需登记名称。
+
+## 英语听读理解
+
+[打开应用](https://app.typebook.fun/apps/listen-and-read)后可以先听全文、重听任一段，或者静音展开原文。每篇有三段，四道理解题。作答后可以重听依据、查看解释。答题中回看短文会保留当前题。完成后可展开逐题回顾，也能只练错题。每篇的答题进度与最佳成绩随本机副本保存。首次使用本地朗读引擎可能需要下载语音资源。
+
+在工作区可替换 `basics.json`、`everyday.json` 和 `insight.json` 中的篇目。每组保留 8 篇，每篇的 `paragraphs` 和 `hints` 对应 3 段正文和 3 条提示。`questions` 中每题含 3 个选项，`answer` 是从 0 开始的正确选项下标，`quote` 取自一段正文，`why` 解释理由。替换首篇时也更新 `data.json` 中的初始显示内容。建议用新副本改编，避免覆盖已经做过的题。
 
 ## 应用里的文件、数据和操作
 

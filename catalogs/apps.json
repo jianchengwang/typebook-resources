@@ -127,6 +127,210 @@
     ]
   },
   {
+    "slug": "listen-and-read",
+    "kind": "app",
+    "offline": true,
+    "revision": 1,
+    "description_i18n": {
+      "en": "Listen to 24 short stories or read one paragraph at a time. Reveal clues, answer four comprehension questions and replay the lines behind your answers.",
+      "zh-CN": "24 篇英语听力与阅读理解练习。先听三段短文，按需看关键词或原文。每篇四道题，答完可重听原句、只练错题。",
+      "ja": "英語のリスニングと読解を全24編で練習。段落ごとにヒントと本文を開き、4問に答えて根拠の文を聞き直せます。"
+    },
+    "name_i18n": {
+      "en": "Listen & Read",
+      "zh-CN": "英语听读理解",
+      "ja": "英語の聞き取りと読解"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/listen-and-read/en.html",
+        "sha256": "4f8c5f5785ee009e6ee85888aad6fe4747e24b6dac155152c7fb1b372df293ef",
+        "bytes": 42189
+      },
+      "zh-CN": {
+        "path": "apps/listen-and-read/zh-CN.html",
+        "sha256": "caf5eebd3a19a7e92f331ca7928e39667f21b5de09a1eb06219382d33b6e6a87",
+        "bytes": 42244
+      },
+      "ja": {
+        "path": "apps/listen-and-read/ja.html",
+        "sha256": "894b87140ab832420dbebbfe4fb703ad0c80b6b30ba76b9954350a8b3ef8506e",
+        "bytes": 42359
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/listen-and-read/en.data.json",
+            "sha256": "55f311b44c28e683de34565996285de2a42c8a58192be4be38d389a2d648c7af",
+            "bytes": 1159
+          }
+        },
+        {
+          "kind": "text",
+          "name": "basics.json",
+          "body": {
+            "path": "apps/listen-and-read/en.basics.json",
+            "sha256": "82401be350721f4fd69e91d7754c18355c06b7fee404972237f128a3fa82ce07",
+            "bytes": 16882
+          }
+        },
+        {
+          "kind": "text",
+          "name": "everyday.json",
+          "body": {
+            "path": "apps/listen-and-read/en.everyday.json",
+            "sha256": "b517d3ecab5a5e59a6caf2944d5f216f4919edd186c1525a08ad665121755051",
+            "bytes": 21019
+          }
+        },
+        {
+          "kind": "text",
+          "name": "insight.json",
+          "body": {
+            "path": "apps/listen-and-read/en.insight.json",
+            "sha256": "6fdf4a23b6adf3213fdc661aae801ca8e41aae24b626d2ff796cbda334108827",
+            "bytes": 24172
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/listen-and-read/cover.png",
+            "sha256": "1c84880b2e105ee20982299a2fb375776b3310fcfa6a5e33cfbd43ccf55fb263",
+            "bytes": 16323
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/listen-and-read/zh-CN.data.json",
+            "sha256": "b5bd7fa1a551603339a3450f51161f8afffd0b81626739557cf9dbe5626285b7",
+            "bytes": 1127
+          }
+        },
+        {
+          "kind": "text",
+          "name": "basics.json",
+          "body": {
+            "path": "apps/listen-and-read/zh-CN.basics.json",
+            "sha256": "711899264a764945c9478c36a2fac80567817c014635646e671a3fb5e54e6a1c",
+            "bytes": 16458
+          }
+        },
+        {
+          "kind": "text",
+          "name": "everyday.json",
+          "body": {
+            "path": "apps/listen-and-read/zh-CN.everyday.json",
+            "sha256": "c4f8c3b1611f058495e98fdf6bd544e52264ccd24e336981bc40730285554045",
+            "bytes": 20514
+          }
+        },
+        {
+          "kind": "text",
+          "name": "insight.json",
+          "body": {
+            "path": "apps/listen-and-read/zh-CN.insight.json",
+            "sha256": "c94325303acab84ed836cd0d712deef6272b09c88695de4b38b22796965b5c74",
+            "bytes": 23608
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/listen-and-read/cover.png",
+            "sha256": "1c84880b2e105ee20982299a2fb375776b3310fcfa6a5e33cfbd43ccf55fb263",
+            "bytes": 16323
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/listen-and-read/ja.data.json",
+            "sha256": "fd32a3f3d5a3c126f78185534771242b459c9ef06f729caa935b2f3b5b7b44d6",
+            "bytes": 1136
+          }
+        },
+        {
+          "kind": "text",
+          "name": "basics.json",
+          "body": {
+            "path": "apps/listen-and-read/ja.basics.json",
+            "sha256": "9f1d19c81e604cc8c29bd6137778010f75b7dc7b15b9a85d16265a751ec02340",
+            "bytes": 17174
+          }
+        },
+        {
+          "kind": "text",
+          "name": "everyday.json",
+          "body": {
+            "path": "apps/listen-and-read/ja.everyday.json",
+            "sha256": "f9ac47a9b77161275c1fe20d92dfa4981aaaa6898e6f3f52527e9739f5aa1e96",
+            "bytes": 21077
+          }
+        },
+        {
+          "kind": "text",
+          "name": "insight.json",
+          "body": {
+            "path": "apps/listen-and-read/ja.insight.json",
+            "sha256": "05c7d392adafe16aebbfb818e984e72f31fcbc49b9e7c111d5bf9bf7235b8ebe",
+            "bytes": 24283
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/listen-and-read/cover.png",
+            "sha256": "1c84880b2e105ee20982299a2fb375776b3310fcfa6a5e33cfbd43ccf55fb263",
+            "bytes": 16323
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/listen-and-read/en.typebook.zip",
+        "sha256": "75add9d4285c4f599cafd99e3bd6f8c7f9d999360dd3323be58c2fd80d78742d",
+        "bytes": 243147
+      },
+      "zh-CN": {
+        "path": "apps/listen-and-read/zh-CN.typebook.zip",
+        "sha256": "b923e204601a11081abca974f61d6c2d08cca4632306082c7a13dc70e2a330cf",
+        "bytes": 239656
+      },
+      "ja": {
+        "path": "apps/listen-and-read/ja.typebook.zip",
+        "sha256": "1addc6715f8d083025620440c25ca63c1f5f24c686cd7591fd98279665e11fa9",
+        "bytes": 244405
+      }
+    },
+    "cover": {
+      "path": "apps/listen-and-read/cover.svg",
+      "sha256": "a0de80b563ce20a5f6f60653a6db48f282aaa151ec4663f5b0c8cb9c9b2f2f37",
+      "bytes": 2848
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
+  },
+  {
     "slug": "casebook",
     "kind": "app",
     "revision": 3,

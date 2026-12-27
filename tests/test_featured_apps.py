@@ -168,12 +168,12 @@ class FeaturedCatalogTest(unittest.TestCase):
         catalog = apps.build(ROOT)
         self.assertEqual(catalog, read(apps.CATALOG))
         profile = read('profiles/default.json')
-        self.assertEqual(profile['apps'], ['storybooks', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit','word-switch-sprint','word-trail','word-cascade',
+        self.assertEqual(profile['apps'], ['storybooks', 'listen-and-read', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit','word-switch-sprint','word-trail','word-cascade',
                 'night-reader', 'paragraph-lens', 'key-beacon', 'proof-desk',
                 'echo-room', 'message-workshop', 'sentence-express', 'pair-cafe'])
         inventory = {f['path']: f for f in load_manifest(ROOT)['files']}
         refs = list(apps.source_refs(catalog))
-        self.assertEqual(len(refs), 343)
+        self.assertEqual(len(refs), 365)
         for path in {ref['path'] for ref in refs}:
             self.assertEqual(profile['files'].count(path), 1)
         self.assertNotIn('workspaces', profile)
@@ -276,6 +276,59 @@ class FeaturedCatalogTest(unittest.TestCase):
             self.assertIn('transform-style:preserve-3d', page)
             self.assertIn('prefers-reduced-motion', page)
             self.assertNotRegex(page, r'localStorage|fetch\(|audio/|data-tb="image"|data-tb="ask"')
+
+    def test_listen_and_read_bank_answers_match_each_localized_passage(self):
+        originals = []
+        for locale in apps.LOCALES:
+            prefix = f'apps/listen-and-read/{locale}'
+            starter = read(prefix + '.data.json')
+            html = (ROOT / (prefix + '.html')).read_text()
+            self.assertNotRegex(html, r'data-tb="(?:ask|image)"|fetch\(|localStorage')
+            self.assertIn('data-narration="segments"', html)
+            self.assertIn('data-tb="rate" data-bind="pace"', html)
+            self.assertEqual(html.count('data-tb="part"'), 3)
+            stories = []
+            for name in ('basics', 'everyday', 'insight'):
+                bank = read(f'{prefix}.{name}.json')
+                self.assertEqual(len(bank), 8)
+                stories.extend(bank)
+            self.assertEqual(len({row['title'] for row in stories}), 24)
+            first = stories[0]
+            self.assertEqual(starter['title'], first['title'])
+            self.assertEqual(starter['hints'], first['hints'])
+            self.assertEqual([starter[f'p{i}'] for i in range(3)], first['paragraphs'])
+            self.assertEqual(starter['full'], '\n\n'.join(first['paragraphs']))
+            self.assertEqual(starter['words'], len(starter['full'].split()))
+            self.assertEqual(starter['records'], {})
+            english = []
+            for story in stories:
+                paragraphs = story['paragraphs']
+                self.assertEqual(len(paragraphs), 3)
+                self.assertLessEqual(len('\n\n'.join(paragraphs)), 2000)
+                self.assertTrue(all(p.strip() for p in paragraphs))
+                self.assertEqual(len(story['hints']), 3)
+                for hint in story['hints']:
+                    self.assertEqual(len([s for s in hint.split('·') if s.strip()]), 2)
+                questions = story['questions']
+                self.assertEqual(len(questions), 4)
+                self.assertEqual(len({q['prompt'] for q in questions}), 4)
+                self.assertEqual(len({q['quote'] for q in questions}), 4)
+                for q in questions:
+                    with self.subTest(locale=locale, story=story['title'], question=q['prompt']):
+                        self.assertTrue(q['prompt'].endswith('?'))
+                        self.assertEqual(len(q['options']), 3)
+                        self.assertEqual(len({o.strip() for o in q['options'] if o.strip()}), 3)
+                        self.assertIs(type(q['answer']), int)
+                        self.assertIn(q['answer'], range(3))
+                        self.assertTrue(q['why'].strip())
+                        self.assertTrue(q['quote'].strip())
+                        self.assertEqual(sum(q['quote'] in p for p in paragraphs), 1)
+                        english.append((story['title'], paragraphs, q['prompt'], q['options'],
+                                        q['answer'], q['quote']))
+            self.assertEqual(len(english), 96)
+            if originals:
+                self.assertEqual(english, originals)
+            originals = english
 
     def test_featured_apps_are_portable_and_do_not_contain_personal_data(self):
         catalog = apps.build(ROOT)

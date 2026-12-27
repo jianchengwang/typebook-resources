@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英語の聞き取りと読解</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--bg:#f8f6ef;--paper:#fffefa;--ink:#16353a;--muted:#526566;--teal:#13665d;--rule:#dcded3;--primary:#115950;--soft:#e3f2e9;--warm:#fff2ce;--warm-ink:#704511;--red:#a83c26;--bad-bg:#fff0e8;--focus:#bc5727;--serif:Georgia,"Times New Roman",serif}
+@media(prefers-color-scheme:dark){:root{--bg:#112124;--paper:#182d31;--ink:#edf6f0;--muted:#b2c5c2;--teal:#8be3c1;--rule:#375151;--primary:#16655c;--soft:#24463e;--warm:#45361e;--warm-ink:#ffdfa2;--red:#ffae91;--bad-bg:#4a2b25;--focus:#ffa679}}
+body{background:var(--bg);color:var(--ink);margin:0;font:16px/1.54 system-ui,-apple-system,"PingFang SC","Hiragino Sans",sans-serif;overflow-wrap:anywhere}
+p,h1,h2,h3{margin:0}
+main{width:min(100%,950px);margin:0 auto;padding:clamp(10px,2.5vw,28px) clamp(16px,4vw,42px) 30px}
+section:focus{outline:none}
+section.narrow{max-width:690px;margin:auto}
+button,select,summary{font:inherit;color:inherit;cursor:pointer;min-height:44px;touch-action:manipulation}
+button,select{font-size:.94rem;font-weight:580;background:none;border:1px solid transparent;border-radius:12px;max-width:100%}
+button{-webkit-tap-highlight-color:transparent;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.55rem .9rem}
+svg{flex:none}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+button:active{transform:translateY(1px)}
+.topline,.player,.part-bar,.library-head,.levels,.question-tools,.question-heading,footer,.source,.result-controls,.score-panel,.listen-status,.edition,.voice,.original,.speaking{display:flex;align-items:center;gap:.7rem}
+.topline,.question-tools,.question-heading,.library-head,.score-panel,.source{justify-content:space-between}
+.topline{margin-bottom:12px}
+.quiet,.text-link{padding:.4rem .35rem;color:var(--teal);flex:none}
+.count,.sub,small{font-size:.88rem;color:var(--muted)}
+.count b{color:var(--teal);font-size:1rem}
+.cover{display:grid;grid-template-columns:minmax(0,1fr) min(38%,320px);align-items:center;gap:1.25rem;border-block:1px solid var(--rule);padding:1.25rem 0}
+.cover img{width:100%;height:auto;border-radius:16px;display:block}
+.intro{min-width:0}
+.edition{gap:.48rem;color:var(--muted);font-size:.83rem;letter-spacing:.025em;font-variant-numeric:tabular-nums}
+.tag{color:var(--teal);background:var(--soft);padding:.15rem .55rem;border-radius:6px;font-weight:650}
+h1,h2[lang=en]{font:600 clamp(1.95rem,4.3vw,2.75rem)/1.1 var(--serif);letter-spacing:-.03em;margin:.73rem 0 1.05rem;text-wrap:balance}
+.player{gap:.45rem;flex-wrap:wrap}
+.listen,.primary{background:var(--primary);color:#fff;border-color:var(--primary);font-weight:650;padding:.6rem 1.18rem;min-height:48px}
+.listen{border-radius:26px}
+.original,.speaking{gap:.4rem}
+.speaking,.sound[data-playback] .original,.preparing,.in-progress,.paused{display:none}
+.sound[data-playback] .speaking{display:inline-flex}
+.sound[data-playback]:not(.listen){color:var(--red)}
+.sound[data-playback].listen{background:#933c28;border-color:#933c28}
+#story:has([data-playback]) .directions{display:none}
+section:has([data-playback=preparing]) .preparing,#story:has([data-playback=paused]) .paused,#story:has([data-playback=playing]) .in-progress{display:inline-flex;align-items:center;gap:.4rem;color:var(--teal)}
+.pulse{display:inline-flex;align-items:center;height:20px;gap:2px}
+.pulse i{height:16px;width:3px;background:currentColor;border-radius:2px}
+.pulse i:first-child,.pulse i:last-child{height:9px}
+@media(prefers-reduced-motion:no-preference){.pulse i{animation:wave .67s ease-in-out infinite alternate}.pulse i:nth-child(2){animation-delay:-.38s}.pulse i:nth-child(3){animation-delay:-.16s}.pulse i:last-child{animation-delay:-.5s}@keyframes wave{to{transform:scaleY(.28)}}}
+.speed,.voice{position:relative;min-width:0}
+.speed::after,.voice::after{content:"";width:6px;height:6px;border:solid var(--muted);border-width:0 1.5px 1.5px 0;position:absolute;right:.64rem;top:calc(50% - 5px);transform:rotate(45deg);pointer-events:none}
+.player select{-webkit-appearance:none;appearance:none;display:block;height:44px;padding-right:1.53rem}
+.speed select{min-width:4.85rem}
+select{border:1px solid var(--rule);background-color:var(--paper);padding:0 .48rem;color:var(--ink);font-size:.88rem}
+.voice{flex:1 1 7rem;max-width:12rem;gap:0}
+.voice select{width:100%;padding-left:2rem;white-space:nowrap;text-overflow:ellipsis}
+.voice svg{position:absolute;left:.52rem;color:var(--teal);pointer-events:none}
+.listen-status{padding:.45rem 0;justify-content:space-between;color:var(--muted);font-size:.91rem}
+.passage,.question,.result{border-radius:18px;background:var(--paper);border:1px solid var(--rule)}
+.passage{overflow:hidden}
+.passage article{padding:.6rem 1.18rem}
+.passage article+article{border-top:1px solid var(--rule)}
+.passage article[data-current]{box-shadow:inset 4px 0 var(--teal);background:var(--soft)}
+.part-bar{gap:.48rem}
+.part{margin-right:auto;min-width:5.5rem;justify-content:flex-start;color:var(--teal);padding-inline:.3rem;font-size:1rem}
+.part svg{width:28px;height:28px;border-radius:50%;background:var(--soft);padding:5px}
+article[data-current] .part svg{color:#fff;background:var(--primary)}
+.tool{color:var(--muted);font-weight:520;padding:.4rem .65rem}
+.tool[aria-expanded=true]{background:var(--soft);color:var(--teal)}
+.clue{background:var(--warm);color:var(--warm-ink);padding:.46rem .85rem;border-radius:8px;font-size:.94rem;line-height:1.7;margin:.35rem 0 .44rem}
+.paragraph,.evidence p[lang=en],details p[lang=en]{max-width:65ch;font:clamp(1.18rem,2.7vw,1.34rem)/1.64 var(--serif);margin:.4rem 0 .7rem}
+footer{margin-top:1rem;justify-content:flex-end;flex-wrap:wrap}
+footer .sub{margin-right:auto}
+#quiz .preparing{margin-top:1rem;font-size:.85rem}
+.question,.result{padding:clamp(1.05rem,3.4vw,2.2rem)}
+.question-tools{border-bottom:1px solid var(--rule);padding-bottom:.4rem;color:var(--muted);font-size:.94rem}
+.question-tools strong{font-weight:520}
+.question-heading{margin:1.45rem 0;align-items:flex-start}
+.question-heading h2,.score-panel h2{margin:0;font-size:clamp(1.55rem,3.9vw,2.1rem);line-height:1.2}
+.question-heading button{min-height:40px;font-size:.88rem}
+.options{display:grid;gap:.72rem}
+.choice{text-align:left;justify-content:flex-start;gap:.9rem;padding:.9rem 1rem;border-color:var(--rule);font-size:1.05rem;line-height:1.45;font-weight:480}
+.choice b{font-size:.9rem;display:grid;place-items:center;flex:none;background:var(--soft);width:30px;height:30px;border-radius:50%;color:var(--teal)}
+.judgment .given,.judgment .key{display:flex;align-items:baseline;gap:.68rem;margin-top:.45rem}
+.key,.good,.best{color:var(--teal)}
+.bad{color:var(--red)}
+.given .bad,.key .good{font-size:.86rem;flex:none;font-weight:640}
+.evidence{border-left:3px solid var(--teal);margin-top:1.12rem;padding:.4rem 1.05rem .95rem;background:var(--soft);border-radius:0 12px 12px 0}
+.evidence .source{font-size:.86rem;color:var(--teal)}
+.evidence p[lang=en]{margin:0 0 .5rem}
+:lang(en) .suffix{display:none}
+.reason{font-size:.96rem;line-height:1.68;color:var(--muted)}
+.score-panel h2{margin:.58rem 0}
+.score{padding-left:.7rem;color:var(--teal);font:600 clamp(2.35rem,8vw,4.1rem)/1 var(--serif);white-space:nowrap}
+.score small{font:500 1.05rem system-ui}
+.result-controls{margin:1.4rem 0;border-top:1px solid var(--rule);padding-top:1.15rem;flex-wrap:wrap}
+.continue{color:var(--teal);border-color:var(--teal);min-height:48px}
+.result-controls:has(>[data-show][hidden]) .continue{color:white;background:var(--primary)}
+h3{font-size:1rem;margin-bottom:.85rem}
+details{border-top:1px solid var(--rule)}
+summary{padding:.9rem .2rem;font-weight:530;line-height:1.5;list-style-position:outside;margin-left:1.15rem}
+summary::marker{color:var(--teal)}
+details p{margin:.25rem 0 .85rem}
+.type{margin-top:.55rem}
+.library-head{margin:.8rem 0 1.3rem;flex-wrap:wrap}
+.library-head h2{font-size:1.4rem;font-weight:630}
+.levels{gap:.25rem;padding:.18rem;border:1px solid var(--rule);background:var(--paper);border-radius:13px}
+.tab{color:var(--muted);padding:.3rem .9rem;border-radius:10px}
+.tab:has([data-show]:not([hidden])){color:white;background:var(--primary)}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}
+.entry{border-color:var(--rule);text-align:left;justify-content:flex-start;background:var(--paper);gap:.7rem;padding:1rem}
+.entry:has([data-show$=".active"]:not([hidden])){border-color:var(--teal)}
+.entry .info{display:grid;gap:.28rem;margin-right:auto}
+.entry strong{font:600 1.18rem/1.25 var(--serif)}
+.entry svg,.num{color:var(--teal)}
+.num{font-size:.84rem;font-weight:580;align-self:flex-start;margin-top:.12rem;font-variant-numeric:tabular-nums}
+.entry .best{flex:none;font-size:.85rem}
+@media(hover:hover){
+ .choice:hover,.entry:hover,.tab:hover,.tool:hover,.part:hover,.quiet:hover,.text-link:hover,.continue:hover{background:var(--soft);color:var(--teal);border-color:var(--teal)}
+ .listen:hover,.primary:hover{background:#0b473f}
+}
+@media(max-width:785px){
+ .cover{grid-template-columns:minmax(0,1fr) 30%;gap:.75rem}
+ .player{grid-column:1 / -1}
+ .list{grid-template-columns:1fr;gap:.5rem}
+ .entry{padding:.85rem}
+}
+@media(max-width:670px){
+ main{padding:8px 16px 22px}
+ .topline{margin-bottom:6px}
+ .cover{position:relative;display:block;padding:.9rem 0 1rem}
+ .intro h1,.edition{max-width:calc(100% - 114px)}
+ .cover img{position:absolute;width:102px;top:1.15rem;right:0;border-radius:10px}
+ h1{font-size:clamp(1.62rem,6.9vw,2.05rem);margin:.55rem 0 .9rem}
+ .edition{font-size:.77rem;gap:.26rem;flex-wrap:wrap}
+ .tag{padding:.12rem .38rem}
+ .voice{flex:1 1 0;max-width:none;width:auto}
+ .voice select,.speed select{font-size:16px}
+ .listen,.primary{padding:.58rem .89rem;min-height:46px}
+ .part,.tool,button{font-size:.91rem}
+ .listen-status,.sub,small,.count{font-size:.83rem}
+ .listen-status{padding:.28rem 0;line-height:1.45}
+ .listen-status button{padding-inline:0;font-size:.84rem}
+ .part-bar{gap:.18rem}
+ .passage article{padding:.38rem .72rem}
+ .part,.tool{padding:.4rem .48rem;gap:.28rem}
+ .tool svg{width:16px}
+ .passage,.question,.result{border-radius:14px}
+ footer{margin-top:.8rem}
+ .question,.result{padding:.85rem}
+ .question-heading{margin:1rem 0;gap:.28rem}
+ .question-heading h2{font-size:1.46rem}
+ .question-tools .text-link,.question-heading .text-link{font-size:.82rem;padding:0 .2rem}
+ .question-heading .original,.question-heading .speaking{flex-direction:column;gap:.1rem}
+ .choice{gap:.65rem;padding:.8rem .68rem;font-size:1rem}
+ .evidence{padding:.24rem .75rem .75rem}
+ .given,.key{flex-wrap:wrap}
+ .judgment .given,.judgment .key{gap:.38rem}
+ .result-controls{gap:.5rem;margin-block:1rem}
+ .library-head{gap:.65rem;margin:.5rem 0 1rem}
+ .library-head h2{font-size:1.23rem}
+ .levels{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .tab{padding:.22rem;font-size:.85rem;gap:.15rem}
+ .type{display:none}
+}
+@media(max-width:425px){
+ .tool svg{display:none}
+ .tool{padding:.35rem .5rem}
+ .player{gap:.32rem}
+ .listen{padding:.55rem .83rem}
+ .speed select{padding-left:.26rem}
+ .voice select{padding-left:1.85rem;font-size:.89rem}
+ .voice svg{left:.4rem}
+ .part{padding-inline:.15rem}
+ .topline,.question-tools,.source,.listen-status,footer{gap:.28rem}
+ .entry{padding:.72rem;gap:.44rem}
+ .entry strong{font-size:1.08rem}
+}
+@media(max-width:365px){
+ main{padding-inline:11px}
+ .voice svg{display:none}
+ .voice select{padding-left:.36rem}
+ .player select{padding-right:1.17rem}
+ .speed select{min-width:4.3rem;font-size:.9rem}
+ .speed::after,.voice::after{right:.48rem}
+ .listen{padding-inline:.6rem;font-size:.9rem}
+ .intro h1,.edition{max-width:calc(100% - 90px)}
+ .cover img{width:84px}
+ .question,.result{padding:.72rem}
+ .tool{font-size:.86rem;padding-inline:.36rem}
+ .entry svg{display:none}
+}
+@media(pointer:coarse){.type{display:none}}
+</style>
+</head>
+<body>
+<main data-tb="app" data-state-file="data.json" data-narration="segments">
+<section id="story" tabindex="-1" data-show="screen=story">
+<nav class="topline"><button type="button" data-tb="update" data-action="library" data-narration="step" class="quiet"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M3 6h1m-1 6h1m-1 6h1"/></svg>一覧</button><span class="count"><b data-bind="done"></b> / 24 編完了</span></nav>
+<header class="cover">
+  <div class="intro">
+    <div class="edition"><span class="tag"><span data-show="level=0">初級</span>
+<span data-show="level=1">中級</span>
+<span data-show="level=2">上級</span></span><span>№ <span data-bind="number"></span></span> · <span><span data-bind="words"></span> 語</span></div>
+    <h1 data-bind="title" lang="en"></h1>
+    <div class="player">
+      <button class="sound listen" type="button" data-tb="speak" data-from="full"><span class="original"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 3.8a.8.8 0 0 1 1.2-.7l14 8.2a.8.8 0 0 1 0 1.4l-14 8.2A.8.8 0 0 1 6 20Z"/></svg>全文再生</span><span class="speaking"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><rect fill="currentColor" stroke="none" x="5" y="5" width="14" height="14" rx="2"/></svg>停止</span></button>
+      <label class="speed"><select aria-label="再生速度" data-tb="rate" data-bind="pace">
+        <option value="0.6">0.6×</option><option value="0.7">0.7×</option><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1">1.0×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option>
+      </select></label>
+      <label class="voice"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M3 16v-5a9 9 0 0 1 18 0v5M7 12H4a1 1 0 0 0-1 1v5a2 2 0 0 0 2 2h2ZM17 12h3a1 1 0 0 1 1 1v5a2 2 0 0 1-2 2h-2Z"/></svg><select data-tb="voice" data-narration="en" aria-label="読み上げ音声"></select></label>
+    </div>
+  </div>
+  <img width="320" height="162" data-asset="cover.png" alt="">
+</header>
+<div class="listen-status">
+  <span class="directions">まずは音声だけで。必要に応じて本文を開けます。</span>
+  <span class="preparing" role="status">音声を準備中…</span>
+  <span class="in-progress" role="status"><span class="pulse" aria-hidden="true"><i></i><i></i><i></i><i></i></span>再生中</span>
+  <span class="paused" role="status">一時停止中</span>
+  <button type="button" data-tb="update" data-action="all" class="text-link"><span data-show="allShown=false">全文を表示</span><span data-show="allShown">全文を隠す</span></button>
+</div>
+<div class="passage">
+<article data-tb="part">
+  <div class="part-bar">
+    <button class="sound part" type="button" data-tb="speak" data-from="p0"><span class="original"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 3.8a.8.8 0 0 1 1.2-.7l14 8.2a.8.8 0 0 1 0 1.4l-14 8.2A.8.8 0 0 1 6 20Z"/></svg>第1段落</span><span class="speaking"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><rect fill="currentColor" stroke="none" x="5" y="5" width="14" height="14" rx="2"/></svg>停止</span></button>
+    <button type="button" data-tb="update" data-action="hint0" class="tool" aria-controls="clue0"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9Zm1 4h4"/></svg><span data-show="help.0=false">ヒント</span><span data-show="help.0">閉じる</span></button>
+    <button type="button" data-tb="update" data-action="text0" class="tool" aria-controls="text0"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q5-2 10 1 5-3 10-1V5q-6-2-10 1v14"/></svg><span data-show="show.0=false">本文</span><span data-show="show.0">隠す</span></button>
+  </div>
+  <p data-show="help.0" id="clue0" class="clue" data-bind="hints.0"></p>
+  <p data-show="show.0" id="text0" lang="en" class="paragraph" data-bind="p0"></p>
+</article>
+<article data-tb="part">
+  <div class="part-bar">
+    <button class="sound part" type="button" data-tb="speak" data-from="p1"><span class="original"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 3.8a.8.8 0 0 1 1.2-.7l14 8.2a.8.8 0 0 1 0 1.4l-14 8.2A.8.8 0 0 1 6 20Z"/></svg>第2段落</span><span class="speaking"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><rect fill="currentColor" stroke="none" x="5" y="5" width="14" height="14" rx="2"/></svg>停止</span></button>
+    <button type="button" data-tb="update" data-action="hint1" class="tool" aria-controls="clue1"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9Zm1 4h4"/></svg><span data-show="help.1=false">ヒント</span><span data-show="help.1">閉じる</span></button>
+    <button type="button" data-tb="update" data-action="text1" class="tool" aria-controls="text1"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q5-2 10 1 5-3 10-1V5q-6-2-10 1v14"/></svg><span data-show="show.1=false">本文</span><span data-show="show.1">隠す</span></button>
+  </div>
+  <p data-show="help.1" id="clue1" class="clue" data-bind="hints.1"></p>
+  <p data-show="show.1" id="text1" lang="en" class="paragraph" data-bind="p1"></p>
+</article>
+<article data-tb="part">
+  <div class="part-bar">
+    <button class="sound part" type="button" data-tb="speak" data-from="p2"><span class="original"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 3.8a.8.8 0 0 1 1.2-.7l14 8.2a.8.8 0 0 1 0 1.4l-14 8.2A.8.8 0 0 1 6 20Z"/></svg>第3段落</span><span class="speaking"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><rect fill="currentColor" stroke="none" x="5" y="5" width="14" height="14" rx="2"/></svg>停止</span></button>
+    <button type="button" data-tb="update" data-action="hint2" class="tool" aria-controls="clue2"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9Zm1 4h4"/></svg><span data-show="help.2=false">ヒント</span><span data-show="help.2">閉じる</span></button>
+    <button type="button" data-tb="update" data-action="text2" class="tool" aria-controls="text2"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q5-2 10 1 5-3 10-1V5q-6-2-10 1v14"/></svg><span data-show="show.2=false">本文</span><span data-show="show.2">隠す</span></button>
+  </div>
+  <p data-show="help.2" id="clue2" class="clue" data-bind="hints.2"></p>
+  <p data-show="show.2" id="text2" lang="en" class="paragraph" data-bind="p2"></p>
+</article>
+</div>
+<footer>
+  <span class="sub">3段落 · 4問</span>
+  <button type="button" data-tb="update" data-action="quiz" data-narration="step" class="primary"><span data-show="started=false">問題に進む</span><span data-show="started"><span data-show="completed=false">問題に戻る</span><span data-show="completed">結果を見る</span></span><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+</footer>
+</section>
+<section id="quiz" class="narrow" tabindex="-1" data-show="screen=quiz">
+<nav class="topline">
+  <button type="button" data-tb="update" data-action="material" data-narration="step" class="quiet"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>本文へ</button>
+  <span class="count"><span data-show="review=false">問題</span><span data-show="review">復習</span> <b data-bind="pos"></b> / <span data-bind="total"></span></span>
+</nav>
+<article class="question">
+  <div class="question-tools">
+    <strong data-bind="title" lang="en"></strong>
+    <button class="sound text-link" type="button" data-tb="speak" data-from="full"><span class="original"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 9h4l6-5v16l-6-5H2Zm14-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>全文を聴く</span><span class="speaking"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><rect fill="currentColor" stroke="none" x="5" y="5" width="14" height="14" rx="2"/></svg>停止</span></button>
+  </div>
+  <div class="question-heading">
+    <h2 data-bind="question" lang="en"></h2>
+    <button class="sound text-link" type="button" data-tb="speak" data-from="question"><span class="original"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 9h4l6-5v16l-6-5H2Zm14-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>問題を聴く</span><span class="speaking"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><rect fill="currentColor" stroke="none" x="5" y="5" width="14" height="14" rx="2"/></svg>停止</span></button>
+  </div>
+  <div data-show="answered=false" class="options">
+<button type="button" data-tb="update" data-action="pick0" data-narration="step" class="choice"><b>A</b><span data-bind="choices.0" lang="en"></span></button>
+<button type="button" data-tb="update" data-action="pick1" data-narration="step" class="choice"><b>B</b><span data-bind="choices.1" lang="en"></span></button>
+<button type="button" data-tb="update" data-action="pick2" data-narration="step" class="choice"><b>C</b><span data-bind="choices.2" lang="en"></span></button>
+  </div>
+  <div data-show="answered" class="judgment" role="status">
+    <div class="given" data-show="correct=false">
+      <span class="bad">選んだ答え</span> <span data-bind="picked" lang="en"></span>
+    </div>
+    <div class="key">
+      <span class="good">✓ <span data-show="correct">正解です</span><span data-show="correct=false">正解</span></span> <strong data-bind="answer" lang="en"></strong>
+    </div>
+    <aside class="evidence">
+      <div class="source"><span>根拠 · 第 <b data-bind="source"></b><span class="suffix">段落</span></span>
+      <button class="sound text-link" type="button" data-tb="speak" data-from="quote"><span class="original"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M2 9h4l6-5v16l-6-5H2Zm14-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg>根拠を聴く</span><span class="speaking"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><rect fill="currentColor" stroke="none" x="5" y="5" width="14" height="14" rx="2"/></svg>停止</span></button></div>
+      <p data-bind="quote" lang="en"></p>
+      <p data-bind="why" class="reason"></p>
+    </aside>
+    <footer><button type="button" data-tb="update" data-action="advance" data-narration="step" class="primary"><span data-show="last=false">次の問題</span><span data-show="last">結果を見る</span><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></footer>
+  </div>
+  <span class="preparing" role="status">音声を準備中…</span>
+</article>
+</section>
+<section id="summary" tabindex="-1" class="narrow" data-show="screen=summary">
+<nav class="topline"><button type="button" data-tb="update" data-action="library" data-narration="step" class="quiet"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M3 6h1m-1 6h1m-1 6h1"/></svg>一覧</button><button type="button" data-tb="update" data-action="material" data-narration="step" class="quiet"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q5-2 10 1 5-3 10-1V5q-6-2-10 1v14"/></svg>読み直す</button></nav>
+<article class="result">
+  <div class="score-panel">
+    <div>
+      <span class="sub"><span data-show="support=0">ヒント・本文なし</span><span data-show="support=1">ヒントを使用</span><span data-show="support=2">本文を使用</span></span>
+      <h2 data-bind="title" lang="en"></h2>
+      <span class="best">最高 <span data-bind="best"></span> / 4</span>
+    </div>
+    <strong class="score"><span data-bind="score"></span><small> / 4</small></strong>
+  </div>
+  <div class="result-controls">
+    <span data-show="perfect=false"><button type="button" data-tb="update" data-action="retry" data-narration="step" class="primary"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2 6M4 4v7h7"/></svg>間違えた問題 (<span data-bind="misses"></span>)</button></span>
+    <button type="button" data-tb="update" data-action="nextStory" data-narration="step" class="continue"><span data-show="lastStory=false">次の作品</span><span data-show="lastStory">作品一覧</span><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+    <button type="button" data-tb="update" data-action="restart" data-narration="step" class="text-link">最初から</button>
+  </div>
+  <h3>解答と解説</h3>
+  <details data-bind="review0">
+    <summary><b data-show="report.0.correct" class="good">✓</b><b data-show="report.0.correct=false" class="bad">×</b> <span data-bind="report.0.prompt" lang="en"></span></summary>
+    <p data-show="report.0.correct=false" class="bad">選んだ答え · <span data-bind="report.0.chosen" lang="en"></span></p>
+    <p class="good">✓ <strong data-bind="report.0.answer" lang="en"></strong></p>
+    <p data-bind="report.0.quote" lang="en"></p>
+    <p data-bind="report.0.why" class="reason"></p>
+  </details>
+<details data-bind="review1">
+    <summary><b data-show="report.1.correct" class="good">✓</b><b data-show="report.1.correct=false" class="bad">×</b> <span data-bind="report.1.prompt" lang="en"></span></summary>
+    <p data-show="report.1.correct=false" class="bad">選んだ答え · <span data-bind="report.1.chosen" lang="en"></span></p>
+    <p class="good">✓ <strong data-bind="report.1.answer" lang="en"></strong></p>
+    <p data-bind="report.1.quote" lang="en"></p>
+    <p data-bind="report.1.why" class="reason"></p>
+  </details>
+<details data-bind="review2">
+    <summary><b data-show="report.2.correct" class="good">✓</b><b data-show="report.2.correct=false" class="bad">×</b> <span data-bind="report.2.prompt" lang="en"></span></summary>
+    <p data-show="report.2.correct=false" class="bad">選んだ答え · <span data-bind="report.2.chosen" lang="en"></span></p>
+    <p class="good">✓ <strong data-bind="report.2.answer" lang="en"></strong></p>
+    <p data-bind="report.2.quote" lang="en"></p>
+    <p data-bind="report.2.why" class="reason"></p>
+  </details>
+<details data-bind="review3">
+    <summary><b data-show="report.3.correct" class="good">✓</b><b data-show="report.3.correct=false" class="bad">×</b> <span data-bind="report.3.prompt" lang="en"></span></summary>
+    <p data-show="report.3.correct=false" class="bad">選んだ答え · <span data-bind="report.3.chosen" lang="en"></span></p>
+    <p class="good">✓ <strong data-bind="report.3.answer" lang="en"></strong></p>
+    <p data-bind="report.3.quote" lang="en"></p>
+    <p data-bind="report.3.why" class="reason"></p>
+  </details>
+  <button class="type text-link" type="button" data-tb="type" data-from="full">この文章でタイピング <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+</article>
+</section>
+<section id="library" tabindex="-1" data-show="screen=library">
+<nav class="topline"><button type="button" data-tb="update" data-action="back" data-narration="step" class="quiet"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>戻る</button><span class="count"><b data-bind="done"></b> / 24 編完了</span></nav>
+<div class="library-head">
+  <h2>作品を選ぶ</h2>
+  <div class="levels" role="group" aria-label="難易度">
+    <button type="button" data-tb="update" data-action="level0" class="tab">初級<span data-show="shelf=0"> ✓</span></button>
+<button type="button" data-tb="update" data-action="level1" class="tab">中級<span data-show="shelf=1"> ✓</span></button>
+<button type="button" data-tb="update" data-action="level2" class="tab">上級<span data-show="shelf=2"> ✓</span></button>
+  </div>
+</div>
+<div class="list">
+<button type="button" data-tb="update" data-action="open0" data-narration="step" class="entry"><span class="num"><span data-bind="rows.0.number"></span></span>
+   <span class="info"><strong data-bind="rows.0.title" lang="en"></strong><small><span data-bind="rows.0.words"></span> 語 <span data-show="rows.0.active"> · 選択中</span></small></span>
+   <span data-show="rows.0.status=done" class="best">✓ <span data-bind="rows.0.best"></span>/4</span>
+   <span data-show="rows.0.status=started" class="best">続き</span>
+   <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+<button type="button" data-tb="update" data-action="open1" data-narration="step" class="entry"><span class="num"><span data-bind="rows.1.number"></span></span>
+   <span class="info"><strong data-bind="rows.1.title" lang="en"></strong><small><span data-bind="rows.1.words"></span> 語 <span data-show="rows.1.active"> · 選択中</span></small></span>
+   <span data-show="rows.1.status=done" class="best">✓ <span data-bind="rows.1.best"></span>/4</span>
+   <span data-show="rows.1.status=started" class="best">続き</span>
+   <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+<button type="button" data-tb="update" data-action="open2" data-narration="step" class="entry"><span class="num"><span data-bind="rows.2.number"></span></span>
+   <span class="info"><strong data-bind="rows.2.title" lang="en"></strong><small><span data-bind="rows.2.words"></span> 語 <span data-show="rows.2.active"> · 選択中</span></small></span>
+   <span data-show="rows.2.status=done" class="best">✓ <span data-bind="rows.2.best"></span>/4</span>
+   <span data-show="rows.2.status=started" class="best">続き</span>
+   <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+<button type="button" data-tb="update" data-action="open3" data-narration="step" class="entry"><span class="num"><span data-bind="rows.3.number"></span></span>
+   <span class="info"><strong data-bind="rows.3.title" lang="en"></strong><small><span data-bind="rows.3.words"></span> 語 <span data-show="rows.3.active"> · 選択中</span></small></span>
+   <span data-show="rows.3.status=done" class="best">✓ <span data-bind="rows.3.best"></span>/4</span>
+   <span data-show="rows.3.status=started" class="best">続き</span>
+   <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+<button type="button" data-tb="update" data-action="open4" data-narration="step" class="entry"><span class="num"><span data-bind="rows.4.number"></span></span>
+   <span class="info"><strong data-bind="rows.4.title" lang="en"></strong><small><span data-bind="rows.4.words"></span> 語 <span data-show="rows.4.active"> · 選択中</span></small></span>
+   <span data-show="rows.4.status=done" class="best">✓ <span data-bind="rows.4.best"></span>/4</span>
+   <span data-show="rows.4.status=started" class="best">続き</span>
+   <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+<button type="button" data-tb="update" data-action="open5" data-narration="step" class="entry"><span class="num"><span data-bind="rows.5.number"></span></span>
+   <span class="info"><strong data-bind="rows.5.title" lang="en"></strong><small><span data-bind="rows.5.words"></span> 語 <span data-show="rows.5.active"> · 選択中</span></small></span>
+   <span data-show="rows.5.status=done" class="best">✓ <span data-bind="rows.5.best"></span>/4</span>
+   <span data-show="rows.5.status=started" class="best">続き</span>
+   <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+<button type="button" data-tb="update" data-action="open6" data-narration="step" class="entry"><span class="num"><span data-bind="rows.6.number"></span></span>
+   <span class="info"><strong data-bind="rows.6.title" lang="en"></strong><small><span data-bind="rows.6.words"></span> 語 <span data-show="rows.6.active"> · 選択中</span></small></span>
+   <span data-show="rows.6.status=done" class="best">✓ <span data-bind="rows.6.best"></span>/4</span>
+   <span data-show="rows.6.status=started" class="best">続き</span>
+   <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+<button type="button" data-tb="update" data-action="open7" data-narration="step" class="entry"><span class="num"><span data-bind="rows.7.number"></span></span>
+   <span class="info"><strong data-bind="rows.7.title" lang="en"></strong><small><span data-bind="rows.7.words"></span> 語 <span data-show="rows.7.active"> · 選択中</span></small></span>
+   <span data-show="rows.7.status=done" class="best">✓ <span data-bind="rows.7.best"></span>/4</span>
+   <span data-show="rows.7.status=started" class="best">続き</span>
+   <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
+</div>
+</section>
+</main>
+<script type="text/typebook">
+// Files stay in the workspace. Only the current view and compact, per-story
+// checkpoints enter the shared 32 KiB page save.
+const s=TypeBook.storage.load(), action=TypeBook.action
+const levels=[TypeBook.files.json("basics.json"),TypeBook.files.json("everyday.json"),TypeBook.files.json("insight.json")]
+if(!levels.every(bank=>Array.isArray(bank) && bank.length===8))throw Error()
+const items=levels.flat()
+const integer=(n,max)=>Number.isInteger(n)&&n>=0&&n<max
+const number=n=>String(n+1).padStart(2,'0')
+const size=item=>item.paragraphs.join(' ').trim().split(/\s+/).length
+const fresh=()=>({show:[false,false,false],help:[false,false,false],support:0,answers:[-1,-1,-1,-1],best:-1,phase:'story'})
+function deal(){
+  const order=[0,1,2]
+  for(let i=2;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1))
+    const saved=order[i];order[i]=order[j];order[j]=saved
+  }
+  return order
+}
+if(!integer(s.current,items.length))throw Error()
+if(action==='library'){
+  s.shelf=Math.floor(s.current/8)
+  s.screen='library'
+}
+if(/^level[0-2]$/.test(action)){
+  s.shelf=Number(action.slice(-1))
+  s.screen='library'
+}
+if(/^open[0-7]$/.test(action)){
+  s.current=s.shelf*8+Number(action.slice(-1))
+  s.screen='resume'
+}
+if(action==='nextStory'){
+  if(s.current<items.length-1){s.current++;s.screen='resume'}
+  else{s.screen='library';s.shelf=0}
+}
+const item=items[s.current],questions=item.questions
+if(item.paragraphs.length!==3 || item.hints.length!==3 || questions.length!==4)throw Error()
+let r=s.records[s.current]||fresh()
+if(action==='restart'){
+  r={...fresh(),best:r.best}
+  s.screen='story'
+}
+if(s.screen==='resume'||action==='back')s.screen=r.phase
+if(action==='material')s.screen='story'
+if(/^hint[0-2]$/.test(action)){
+  const i=Number(action.slice(-1))
+  r.help[i]=!r.help[i]
+  r.support=Math.max(1,r.support)
+}
+if(/^text[0-2]$/.test(action)){
+  const i=Number(action.slice(-1))
+  r.show[i]=!r.show[i]
+  r.support=2
+}
+if(action==='all'){
+  r.show=Array(3).fill(!r.show.every(Boolean))
+  r.support=2
+}
+const missed=()=>questions.map((q,i)=>i).filter(i=>r.answers[i]!==questions[i].answer)
+function begin(queue){
+  if(!queue.length)throw Error()
+  r.queue=queue
+  r.cursor=0
+  r.pick=-1
+  r.order=deal()
+  r.phase='quiz'
+}
+if(action==='quiz'){
+  if(r.phase==='story')begin([0,1,2,3])
+  s.screen=r.phase
+}
+if(action==='retry' && r.phase==='summary'){
+  begin(missed())
+  s.screen='quiz'
+}
+if(s.screen==='quiz'){
+  if(r.phase!=='quiz'||!integer(r.cursor,r.queue.length))throw Error()
+  if(/^pick[0-2]$/.test(action)&&r.pick===-1){
+    const i=r.queue[r.cursor]
+    r.pick=r.order[Number(action.slice(-1))]
+    r.answers[i]=r.pick
+    if(r.cursor+1===r.queue.length)r.best=Math.max(r.best,4-missed().length)
+  }
+  if(action==='advance' && r.pick!==-1){
+    if(r.cursor+1===r.queue.length){
+      s.screen=r.phase='summary'
+    }else{
+      r.cursor++
+      r.pick=-1
+      r.order=deal()
+    }
+  }
+}
+s.records[s.current]=r
+s.done=Object.values(s.records).filter(record=>record.best>=0).length
+s.level=Math.floor(s.current/8)
+s.number=number(s.current)
+s.title=item.title
+s.words=size(item)
+s.full=item.paragraphs.join('\n\n')
+;[s.p0,s.p1,s.p2]=item.paragraphs
+s.hints=item.hints
+s.help=r.help
+s.show=r.show
+s.allShown=r.show.every(Boolean)
+s.started=r.phase!=='story'
+s.completed=r.phase==='summary'
+s.lastStory=s.current===items.length-1
+s.support=r.support
+s.rows=[]
+s.report=[]
+if(s.screen!=='summary')for(let k=0;k<4;k++)s['review'+k]=false
+for(const field of ['question','choices','feedback','quote','picked','answer','why'])delete s[field]
+if(s.screen==='library'){
+  s.rows=levels[s.shelf].map((story,i)=>{
+    const at=8*s.shelf+i,record=s.records[at]
+    return {number:number(at),title:story.title,words:size(story),active:s.current===at,
+      status:record?.phase==='quiz'?'started':record?.best>=0?'done':'new',best:record?.best??-1}
+  })
+}
+if(s.screen==='quiz'){
+  const i=r.queue[r.cursor],q=questions[i]
+  s.pos=r.cursor+1
+  s.total=r.queue.length
+  s.review=s.total!==4
+  s.last=s.pos===s.total
+  s.question=q.prompt
+  s.answered=r.pick!==-1
+  s.choices=r.order.map(k=>q.options[k])
+  if(s.answered){
+    s.correct=r.pick===q.answer
+    s.picked=q.options[r.pick]
+    s.answer=q.options[q.answer]
+    s.quote=q.quote
+    s.why=q.why
+    s.source=item.paragraphs.findIndex(text=>text.includes(q.quote))+1
+    if(s.source===0)throw Error()
+  }
+}
+if(s.screen==='summary'){
+  s.score=4-missed().length
+  s.best=r.best
+  s.misses=4-s.score
+  s.perfect=s.score===4
+  s.report=questions.map((q,i)=>({prompt:q.prompt,correct:q.answer===r.answers[i],
+    answer:q.options[q.answer],chosen:q.options[r.answers[i]],why:q.why,quote:q.quote}))
+}
+TypeBook.storage.save(s)
+</script>
+</body>
+</html>

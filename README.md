@@ -15,7 +15,7 @@ its own application repository.
 | Dictionaries | 57 dictionaries, 85,547 entries including 2,448 words, chunks and sentences from the learning series and 1,728 exercises from 576 short exchanges |
 | Courses | 23 courses with 1,680 lessons across 17 reading pairs, 4 dialogue collections, 288 adult speaking lessons and 288 NGSL vocabulary lessons |
 | Study skills | 9 packages, 39 activities and 105 ready-to-use examples in English, simplified Chinese and Japanese |
-| [Featured apps](apps/README.md) | 22 copyable web apps including six reading and typing panels, each with complete English, Chinese and Japanese sources |
+| [Featured apps](apps/README.md) | 23 copyable web apps including six reading and typing panels, each with complete English, Chinese and Japanese sources |
 | Live2D models | 12 models, 220 files |
 | Browser support assets | Existing speech model, WASM/runtime files, Live2D core and other public assets |
 
@@ -99,7 +99,10 @@ Your answers, generated work and settings stay in your browser.
 Write an illustrated [storybook](apps/storybooks/en.html), compare clues in
 [Casebook](apps/casebook/en.html), practise a three-turn conversation in
 [Field Trip](apps/field-trip/en.html), or rebuild a broadcast by ear in
-[Airwaves](apps/airwaves/en.html). The [source guide](apps/README.md)
+[Airwaves](apps/airwaves/en.html). [Listen & Read](apps/listen-and-read/en.html)
+includes 24 original, three-part stories. Open just the hints or the full text,
+answer four questions, and replay the evidence before revisiting missed items.
+The [source guide](apps/README.md)
 links the 22 packages and explains how to edit and verify them.
 
 ## Activity packages
