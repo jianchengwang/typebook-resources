@@ -99,11 +99,10 @@ Your answers, generated work and settings stay in your browser.
 Write an illustrated [storybook](apps/storybooks/en.html), compare clues in
 [Casebook](apps/casebook/en.html), practise a three-turn conversation in
 [Field Trip](apps/field-trip/en.html), or rebuild a broadcast by ear in
-[Airwaves](apps/airwaves/en.html). [Listen & Read](apps/listen-and-read/en.html)
+[Airwaves](apps/airwaves/en.html). [Listen & Read](https://app.typebook.fun/apps/listen-and-read)
 includes 24 original, three-part stories. Open just the hints or the full text,
 answer four questions, and replay the evidence before revisiting missed items.
-The [source guide](apps/README.md)
-links the 22 packages and explains how to edit and verify them.
+The [source guide](apps/README.md) links every package and explains how to edit and verify it.
 
 ## Activity packages
 
