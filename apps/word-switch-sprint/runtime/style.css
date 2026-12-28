@@ -92,3 +92,7 @@
   .sprint-root[data-phase=ready] .sprint-menu{min-height:0;overflow:auto}
 }
 @media(prefers-reduced-motion:reduce){.sprint-frame *{scroll-behavior:auto!important}}
+
+.sprint-frame .sprint-sound{min-width:44px;padding:4px 7px;color:#b8ffdf;flex:none}
+.sprint-menu .sprint-source-status{margin:.7rem 0 .1rem;color:#ffd7ad}
+@media(max-height:440px){.sprint-frame .sprint-sound{min-height:33px}}

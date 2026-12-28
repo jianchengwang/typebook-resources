@@ -1,13 +1,15 @@
 import {getReadingAudioContext} from '@/platform/appVoices'
-import type {PageState} from '@/utils/pageProgress'
+import {pageCondition,pageField,type PageState} from '@/utils/pageProgress'
+import type {ArcadeVocabularySource} from '@/utils/officialArcade'
+import {orbitSourceDeck,type OrbitWord as Word} from './source'
 // @ts-expect-error Shared, dependency-free JavaScript rules also run in the portable QuickJS fallback.
 import {orbitStep} from './rules.mjs'
 import css from './style.css?inline'
 
-type Word={group:string;word:string;clue:string;example:string}
 type Tile={letter:string;show:boolean;hint:boolean}
 type OrbitState=PageState & {index:number;angle:number;pos:number;done:boolean;tiles:Tile[];feedback:string;autoNext?:boolean;soundOn?:boolean;chain?:number;pinned:number[];lastSolved?:number}
-type Host={read:()=>PageState|undefined;commit:(next:PageState)=>boolean;active:()=>boolean}
+type Host={read:()=>PageState|undefined;commit:(next:PageState)=>boolean;active:()=>boolean;
+  readSource?:()=>ArcadeVocabularySource|undefined;available?:()=>boolean}
 const tau=2*Math.PI
 const literal={
   en:['Auto next','Sound effects','Drag the rail or use ← →','Streak','Save last word','Last saved','Next word shortly','Current word complete'],
@@ -15,6 +17,14 @@ const literal={
   ja:['自動で次へ','効果音','レールをドラッグ、または ← →','連続正解','前の単語を保存','前の単語を保存済み','まもなく次の単語','単語が完成']
 }
 const delay=880
+const sourceCopy={
+  en:{type:'Type the word',notice:'Learning-source words · Saved words in this set last until you change sources or close the game.',
+    unavailable:'Choose a source with an English word of 3–7 letters, or return to the built-in scenes.'},
+  'zh-CN':{type:'跟打单词',notice:'学习资源词卡 · 本组收藏仅保留到换来源或退出游戏。',
+    unavailable:'请选含 3–7 个英文字母单词的来源，或切回内置场景。'},
+  ja:{type:'単語を入力',notice:'学習リソースの単語。ここでの保存は、資料を変更するかゲームを閉じるまでです。',
+    unavailable:'英字3〜7文字の単語を含む資料を選ぶか、内蔵の場面へ戻ってください。'}
+}
 
 // A quiet percussive click/tick. No sample download, sustained note, rhythm
 // track or audio start without an explicit game gesture.
@@ -63,6 +73,14 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
   const cells=[...root.querySelectorAll<HTMLElement>('.cell')]
   if(!board||!world||!controls||!feedback||buttons.length!==7||cells.length!==7||buttons.some(x=>!x))return
   const titles=literal[locale]||literal.en
+  const sourceLabels=sourceCopy[locale]||sourceCopy.en
+  const fieldNodes=[...root.querySelectorAll<HTMLElement>('[data-bind]')].filter(node=>!node.children.length&&!node.matches('input,details,textarea,select,img'))
+  const showNodes=[...root.querySelectorAll<HTMLElement>('[data-show]')]
+  const readButtons=[...root.querySelectorAll<HTMLButtonElement>('[data-tb=speak][data-from],[data-tb=type][data-from]')].map(node=>
+    ({node,from:node.getAttribute('data-from')!,label:node.textContent||'',text:node.getAttribute('data-text')}))
+  const notebook=root.querySelector<HTMLElement>('.notebook p'), notebookText=notebook?.textContent
+  const sourceBanner=doc.createElement('p');sourceBanner.className='orbit-source';sourceBanner.setAttribute('role','status');sourceBanner.hidden=true
+  root.querySelector('header')?.after(sourceBanner)
   const style=doc.createElement('style');style.textContent=css;doc.head.append(style)
   root.classList.add('orbit-live')
   const el=<K extends keyof HTMLElementTagNameMap>(tag:K,c?:string)=>{const node=doc.createElement(tag);if(c)node.className=c;return node}
@@ -88,6 +106,26 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
   let raf=0, phase=-.68, width=0, height=0, suppress=false, animating=false
   let drag:{id:number;x:number;phase:number;move:boolean}|undefined
   let last=host.read() as OrbitState|undefined
+  let sourceState:OrbitState|undefined,sourceDeck:Word[]|undefined,sourceKey='',unavailable=false
+  const playingDeck=()=>sourceDeck||deck
+  const currentState=()=>sourceState||(host.read() as OrbitState|undefined)
+  function drawState(state:OrbitState){
+    for(const node of fieldNodes)node.textContent=String(pageField(state,node.getAttribute('data-bind')!)??'')
+    for(const node of showNodes)node.hidden=!pageCondition(state,node.getAttribute('data-show')!)
+  }
+  function setReadButtons(state?:OrbitState){
+    for(const {node,from,label,text} of readButtons){
+      if(state){
+        node.removeAttribute('data-from')
+        node.setAttribute('data-text',String(pageField(state,from)??''))
+        if(node.getAttribute('data-tb')==='type')node.textContent=state.example===state.word?sourceLabels.type:label
+      }else{
+        node.setAttribute('data-from',from)
+        if(text===null)node.removeAttribute('data-text');else node.setAttribute('data-text',text)
+        node.textContent=label
+      }
+    }
+  }
   const motion=new Set<Animation>()
   const abortMotion=()=>{for(const animation of motion)animation.cancel();motion.clear()}
   const cancel=()=>{if(timeout!==undefined)clearTimeout(timeout);timeout=undefined;advance.hidden=true}
@@ -123,11 +161,12 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
   }
   const ro=new ResizeObserver(resize);ro.observe(board)
   function sync(){
-    const state=host.read() as OrbitState|undefined
-    if(state===last&&root?.classList.contains('orbit-ready'))return
+    const state=currentState()
+    if(state===last&&!sourceState&&root?.classList.contains('orbit-ready'))return
     last=state
     root?.classList.add('orbit-ready')
     if(!last)return
+    if(sourceState){drawState(last);setReadButtons(last)}
     // Render letters in lowercase without changing the reducer, legacy deck, or stored game.
     for(const node of root!.querySelectorAll<HTMLElement>('.orb[data-bind], .cell b[data-bind]')){
       const value=node.textContent||''
@@ -135,7 +174,7 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
     }
     auto.checked=last.autoNext!==false;audio.checked=last.soundOn!==false
     chain.textContent=titles[3]+' '+(last.chain||0)
-    const word=last.lastSolved===undefined || last.lastSolved===last.index ? undefined:deck[last.lastSolved]
+    const word=last.lastSolved===undefined || last.lastSolved===last.index ? undefined:playingDeck()[last.lastSolved]
     recent.hidden=!word
     if(word){
       const pinned=last.pinned.includes(last.lastSolved!)
@@ -144,8 +183,33 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
     }
     draw()
   }
+  function syncSource(){
+    const source=host.readSource?.()
+    const next=source?orbitSourceDeck(source):undefined
+    unavailable=host.available?.()===false||!!source&&!next?.length
+    root!.classList.toggle('orbit-source-blocked',unavailable)
+    sourceBanner.hidden=!source&&!unavailable
+    sourceBanner.textContent=unavailable?sourceLabels.unavailable:(source?.title||'')
+    const key=source&&next?.length?JSON.stringify([source.key,next]):''
+    // A loading source may briefly be undefined. This resets only the temporary deck.
+    if(key===sourceKey){
+      if(unavailable){cancel();stopRotate();abortMotion()}
+      return
+    }
+    cancel();stopRotate();abortMotion();fx.stop();drag=undefined;suppress=false;phase=-.68
+    rail.classList.remove('dragging')
+    sourceKey=key
+    const stored=host.read() as OrbitState|undefined
+    sourceDeck=key?next:undefined
+    sourceState=sourceDeck?orbitStep({index:0,pinned:[],score:0,chain:0,autoNext:stored?.autoNext,soundOn:stored?.soundOn},sourceDeck,'set-all'):undefined
+    root!.classList.toggle('orbit-sourced',!!sourceState)
+    if(notebook)notebook.textContent=sourceState?sourceLabels.notice:(notebookText||'')
+    if(!sourceState){setReadButtons();if(stored)drawState(stored)}
+    last=undefined
+    sync()
+  }
   function spin(by:number){
-    if(!host.active())return
+    if(unavailable||!host.active())return
     stopRotate()
     if(reduced.matches){ phase+=by;draw();return }
     const from=phase, start=performance.now();animating=true
@@ -182,7 +246,7 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
     advance.hidden=false;advance.textContent=titles[6]
     timeout=setTimeout(()=>{
       timeout=undefined;advance.hidden=true
-      if(!host.active()||signal.aborted||doc.visibilityState==='hidden'||host.read()!==captured||!captured.done)return
+      if(unavailable||!host.active()||signal.aborted||doc.visibilityState==='hidden'||currentState()!==captured||!captured.done)return
       run('next',false)
     },delay)
   }
@@ -193,9 +257,9 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
     ;(next||root!.querySelector<HTMLButtonElement>('footer [data-action="next"]'))?.focus({preventScroll:true})
   }
   function run(action:string, gesture:boolean, keyboard=false){
-    if(!host.active()||signal.aborted)return
+    if(unavailable||!host.active()||signal.aborted)return
     if(action==='turn-left'||action==='turn-right'){spin(action==='turn-left'?-.52:.52);return}
-    const current=host.read() as OrbitState|undefined
+    const current=currentState()
     if(!current)return
     const pick=/^tile-[0-6]$/.test(action)?Number(action.slice(-1)):-1
     if(pick>=0 && (current.done||!current.tiles[pick]?.show))return
@@ -203,8 +267,15 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
     if(['redo','next','review','toggle-auto'].includes(action)||action.startsWith('set-'))cancel()
     if(['redo','next','review'].includes(action)||action.startsWith('set-'))abortMotion()
     let next: OrbitState
-    try {next=orbitStep(current,deck,action)}catch{return}
-    if(!host.commit(next))return
+    try {next=orbitStep(current,playingDeck(),action)}catch{return}
+    if(sourceState){
+      sourceState=next
+      // Only preferences can cross into the saved built-in state. No words,
+      // score, tile position or favourites from this deck are committed.
+      const saved=host.read()
+      if(saved&&action==='toggle-sound')host.commit({...saved,soundOn:next.soundOn})
+      if(saved&&action==='toggle-auto')host.commit({...saved,autoNext:next.autoNext})
+    }else if(!host.commit(next))return
     sync()
     if(action==='toggle-sound'&&!audio.checked)fx.stop()
     if(action==='toggle-auto'&&auto.checked&&next.done)schedule()
@@ -249,7 +320,7 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
   board.addEventListener('pointerdown',()=>{suppress=false;stopRotate()},{signal})
   board.addEventListener('focusin',()=>{if(animating)stopRotate()},{signal})
   rail.addEventListener('pointerdown',e=>{
-    if(!e.isTrusted||!e.isPrimary||e.button!==0)return
+    if(unavailable||!host.active()||!e.isTrusted||!e.isPrimary||e.button!==0)return
     stopRotate();drag={id:e.pointerId,x:e.clientX,phase,move:false}
     try{rail.setPointerCapture(e.pointerId)}catch{}
   },{signal})
@@ -273,11 +344,17 @@ export function bindOrbit(doc:Document, deck:Word[], locale:keyof typeof literal
   doc.addEventListener('visibilitychange',()=>{if(doc.visibilityState==='hidden'){cancel();stopRotate()}},{signal})
   signal.addEventListener('abort',()=>{
     cancel();stopRotate();abortMotion();ro.disconnect()
-    for(const node of [status,rail,ring,style,advance,announce])node.remove()
+    for(const node of [status,rail,ring,style,advance,announce,sourceBanner])node.remove()
+    if(sourceState){
+      setReadButtons()
+      const stored=host.read() as OrbitState|undefined
+      if(stored)drawState(stored)
+      if(notebook)notebook.textContent=notebookText||''
+    }
     if(oldControl)oldControl.hidden=false
     for(const tile of tiles){tile.style.removeProperty('transform');tile.style.removeProperty('z-index')}
-    root.classList.remove('orbit-live','orbit-ready')
+    root.classList.remove('orbit-live','orbit-ready','orbit-sourced','orbit-source-blocked')
   },{once:true})
-  resize();sync()
-  return {sync, cancel}
+  resize();syncSource();sync()
+  return {sync, syncSource, cancel}
 }

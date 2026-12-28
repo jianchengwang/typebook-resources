@@ -75,3 +75,23 @@ export function factory(rng:Rng=Math.random){
     return {board:fresh(deck,avoid),reshuffled:true}}
   return {fresh,fall,refill}
 }
+
+/** Model results become ordinary local dictionaries only after preview. Keep
+ * board-incompatible rows out of the saved dictionary as well as the board. */
+export function cascadeGeneratedDeck(data:unknown,locale:string){
+  if(!data||typeof data!=='object')return
+  const {title,words:source}=data as {title?:unknown;words?:unknown}
+  const plain=(value:unknown,limit:number)=>typeof value==='string'&&value.trim().length<=limit&&
+    !/[\x00-\x1f\x7f<>\u202a-\u202e\u2066-\u2069]/.test(value.trim())?value.trim():''
+  const name=plain(title,64)
+  if(!name||!Array.isArray(source)||source.length<6||source.length>12)return
+  const seen=new Set<string>()
+  const words=source.flatMap(row=>{
+    if(!row||typeof row!=='object'||typeof row.word!=='string')return []
+    const word=row.word.trim().toLowerCase(),clue=plain(row.clue,80)
+    if(!/^[a-z]{2,10}$/.test(word)||!clue||seen.has(word))return []
+    seen.add(word)
+    return [{name:word,trans:[clue],...(locale==='ja'?{trans_ja:clue}:locale==='en'?{trans_en:clue}:{})}]
+  })
+  if(words.length>=6)return {title:name,words}
+}

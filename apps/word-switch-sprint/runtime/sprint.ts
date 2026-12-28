@@ -1,5 +1,7 @@
 // @ts-expect-error This simulation intentionally runs in node tests as well.
-import {advance,choose,gateDepth,makeRun,validateDeck} from './game.mjs'
+import {advance,choose,gateDepth,makeRun,sprintSourceDeck,validateDeck} from './game.mjs'
+import type {ArcadeVocabularySource} from '@/utils/officialArcade'
+import {createArcadeAudio} from '@/utils/arcadeAudio'
 import {track} from './track'
 import css from './style.css?inline'
 
@@ -23,6 +25,7 @@ const copy={
     pauseLabel:'Pause race',right:'Correct',late:'Too late',wrong:'Wrong lane',correct:'Answer',
     win:'Finish line!',lost:'Run over',missed:'Words to revisit',noMiss:'Every gate correct.',
     missedChoice:'You chose',review:'Missed-word run',counter:'Gate',left:'seconds left',retry:'Play again',choose:'Pick a lane',
+    sound:'Sound effects',sources:'Change word source',sourceUnavailable:'Choose a source with three short English words and distinct meanings, or use the built-in deck.',
   },
   'zh-CN':{
     title:'三轨冲刺',score:'得分',chain:'连对',lives:'生命',pause:'暂停',resume:'继续',restart:'重开',
@@ -34,6 +37,7 @@ const copy={
     pauseLabel:'暂停比赛',right:'选对了',late:'超时',wrong:'选错了',correct:'正确释义',
     win:'冲过终点！',lost:'本轮结束',missed:'回顾错词',noMiss:'这一轮全对！',
     missedChoice:'你选了',review:'错词冲刺',counter:'第',left:'秒剩余',retry:'再玩一次',choose:'选一条车道',
+    sound:'游戏音效',sources:'更换词源',sourceUnavailable:'请选至少有 3 个短英文单词且释义不同的词源，或切回内置词库。',
   },
   ja:{
     title:'英単語レーンラン',score:'スコア',chain:'連続',lives:'残り',pause:'一時停止',resume:'再開',restart:'最初から',
@@ -45,9 +49,11 @@ const copy={
     pauseLabel:'レースを一時停止',right:'正解',late:'時間切れ',wrong:'不正解',correct:'正しい意味',
     win:'ゴール！',lost:'ラン終了',missed:'復習する語',noMiss:'全問正解！',
     missedChoice:'選んだ意味',review:'苦手語ラン',counter:'ゲート',left:'秒残り',retry:'もう一度',choose:'レーンを選択',
+    sound:'ゲーム効果音',sources:'単語の出典を変更',sourceUnavailable:'意味の異なる短い英単語を3つ以上含む資料か、内蔵の単語を選んでください。',
   },
 }
-export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof copy, active:()=>boolean, signal:AbortSignal) {
+export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof copy, active:()=>boolean, signal:AbortSignal,
+  readSource:()=>ArcadeVocabularySource|undefined=()=>undefined, available:()=>boolean=()=>true) {
   const original = doc.querySelector('.sprint-fallback')?.closest<HTMLElement>('main[data-tb="app"]')
   const fallback = original?.querySelector<HTMLElement>('.sprint-fallback')
   const scope=doc.defaultView
@@ -58,6 +64,7 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   // iframe visibility and host activity checks still pause the game normally.
   const clockHost=window
   const l=copy[locale]??copy.en
+  const audio=createArcadeAudio('word-switch-sprint')
   const el = <K extends keyof HTMLElementTagNameMap>(tag:K,className?:string,text?:string)=>{
     const node=doc.createElement(tag)
     if(className)node.className=className
@@ -81,7 +88,14 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   })
   const toggle=button(l.pause,'sprint-pause',()=>pauseOrResume())
   toggle.title=l.pauseLabel
-  metrics.append(toggle);hud.append(branding,metrics)
+  const sound=button('','sprint-sound',()=>{
+    audio.setEnabled(!audio.enabled);updateSound()
+    if(audio.enabled){audio.unlock();audio.play('move')}
+  })
+  sound.title=l.sound;sound.setAttribute('aria-label',l.sound)
+  function updateSound(){sound.setAttribute('aria-pressed',String(audio.enabled));sound.textContent=audio.enabled?'♪':'×'}
+  updateSound()
+  metrics.append(sound,toggle);hud.append(branding,metrics)
   const play=el('section','sprint-piece')
   const board=el('div','sprint-board');board.setAttribute('aria-hidden','true')
   const scene=track(board)
@@ -105,20 +119,24 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   const pauseLayer=el('div','sprint-paused');pauseLayer.hidden=true
   const pauseCard=el('div','sprint-menu'), pauseButtons=el('div','sprint-buttons')
   const resumeButton=button(l.resume,'sprint-primary',()=>pauseOrResume())
-  pauseButtons.append(resumeButton,button(l.restart,'sprint-secondary',()=>start(run.mode,sessionReview)))
+  pauseButtons.append(resumeButton,button(l.restart,'sprint-secondary',()=>start(run.mode,sessionReview,true)))
   pauseCard.append(el('h2',undefined,l.paused),el('p',undefined,l.pauseText),pauseButtons)
   pauseLayer.append(pauseCard);play.append(sign,board,controls,pauseLayer)
   const launch=el('section','sprint-menu'), launchArt=el('div','sprint-menu-sub','CITY LOOP / 03')
   const startButtons=el('div','sprint-buttons')
-  startButtons.append(button(l.go,'sprint-primary',()=>start('sprint')),button(l.steady,'sprint-secondary',()=>start('steady')))
-  launch.append(launchArt,el('h2',undefined,l.intro),el('p',undefined,l.introText),startButtons,el('p','sprint-note',l.hint))
+  const first=button(l.go,'sprint-primary',()=>start('sprint'))
+  const launchMessage=el('p','sprint-source-status');launchMessage.hidden=true;launchMessage.setAttribute('role','status')
+  startButtons.append(first,button(l.steady,'sprint-secondary',()=>start('steady')))
+  launch.append(launchArt,el('h2',undefined,l.intro),el('p',undefined,l.introText),startButtons,launchMessage,el('p','sprint-note',l.hint))
   const finish=el('section','sprint-finish')
   const endTitle=el('h2'),endHeading=el('p'),missedLabel=el('h3',undefined,l.missed),list=el('ol'),endButtons=el('div','sprint-buttons')
-  const restart=button(l.newRun,'sprint-primary',()=>start(run.mode))
-  const review=button(l.repeat,'sprint-secondary',()=>start(run.mode,run.wrong.map(x=>x.word)))
-  endButtons.append(restart,review);finish.append(endTitle,endHeading,missedLabel,list,endButtons)
+  const restart=button(l.newRun,'sprint-primary',()=>start(run.mode,[],true))
+  const review=button(l.repeat,'sprint-secondary',()=>start(run.mode,run.wrong.map(x=>x.word),true))
+  const sourceButton=button(l.sources,'sprint-secondary',()=>setup())
+  endButtons.append(restart,review,sourceButton);finish.append(endTitle,endHeading,missedLabel,list,endButtons)
   frame.append(hud,play,launch,finish,live);root.append(frame)
   original.hidden=true;original.after(root);doc.head.append(style)
+  let currentDeck=deck
   let run=makeRun(deck,'sprint') as Run, paused=false, sessionReview:Item[]=[]
   let last=0, raf=0, displayedLane=1, pointer:{id:number;x:number;y:number}|undefined
   const reduced=scope.matchMedia('(prefers-reduced-motion: reduce)')
@@ -131,7 +149,9 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
     list.replaceChildren(...run.wrong.map(miss=>{
       const item=el('li'), english=el('strong',undefined,miss.word.word);english.lang='en'
       const example=el('span',undefined,miss.word.example);example.lang='en'
-      item.append(english,' · '+miss.word.meaning,example,el('span',undefined,miss.choice?l.missedChoice+': '+miss.choice.meaning:l.late))
+      item.append(english,' · '+miss.word.meaning)
+      if(miss.word.example)item.append(example)
+      item.append(el('span',undefined,miss.choice?l.missedChoice+': '+miss.choice.meaning:l.late))
       return item
     }))
     review.hidden=list.childElementCount===0;list.hidden=review.hidden
@@ -191,7 +211,11 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   function tick(now:number){
     if(!last)last=now
     const elapsed=now-last;last=now
-    if(advance(run,elapsed))paintUI(true)
+    if(advance(run,elapsed)){
+      if(run.phase==='feedback')audio.play(run.verdict==='right'?'correct':'wrong')
+      else if(run.phase==='finish')audio.play(run.lives?'finish':'wrong')
+      paintUI(true)
+    }
     const ease=reduced.matches?1:1-Math.exp(-elapsed/52)
     displayedLane+=(run.lane-displayedLane)*ease
     if(Math.abs(run.lane-displayedLane)<.001)displayedLane=run.lane
@@ -204,9 +228,26 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
     tick(now)
     if((run.phase as Phase)!=='finish')raf=clockHost.requestAnimationFrame(loop)
   }
-  function start(mode:Mode,words:Item[]=[]){
+  function setup(){
     if(!active()||doc.hidden)return
-    run=makeRun(deck,mode,words) as Run
+    cancelFrame();paused=false;sessionReview=[];displayedLane=1
+    currentDeck=deck;run=makeRun(deck,'sprint') as Run
+    launchMessage.hidden=true;paintUI();paint()
+    first.focus({preventScroll:true})
+  }
+  function start(mode:Mode,words:Item[]=[],replayCurrent=false){
+    if(!active()||doc.hidden)return
+    if(!replayCurrent){
+      const source=readSource()
+      const next=source?sprintSourceDeck(source.words):deck
+      if(!available()||next.length<3){
+        launchMessage.textContent=l.sourceUnavailable;launchMessage.hidden=false
+        return
+      }
+      currentDeck=next
+    }
+    launchMessage.hidden=true;audio.unlock()
+    run=makeRun(currentDeck,mode,words) as Run
     run.phase='running'
     cancelFrame();paused=false;sessionReview=words;displayedLane=1
     paintUI(true);scene.resize();paint();last=clockHost.performance.now()
@@ -231,7 +272,9 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
   function select(lane:number){
     if(paused||!active()||run.phase!=='running'||doc.hidden)return
     tick(clockHost.performance.now())
+    const changed=!run.picked||lane!==run.lane
     if(choose(run,lane)){
+      if(changed)audio.play('move')
       if(reduced.matches)displayedLane=run.lane
       paintUI();paint()
     }
@@ -267,7 +310,7 @@ export async function bindSprint(doc:Document, deck:Item[], locale:keyof typeof 
     }
   },{signal})
   board.addEventListener('pointercancel',()=>{pointer=undefined},{signal})
-  signal.addEventListener('abort',()=>{cancelFrame();obs.disconnect();root.remove();style.remove();original.hidden=false},{once:true})
+  signal.addEventListener('abort',()=>{cancelFrame();audio.close();obs.disconnect();root.remove();style.remove();original.hidden=false},{once:true})
   paintUI();scene.resize();paint()
   return true
 }

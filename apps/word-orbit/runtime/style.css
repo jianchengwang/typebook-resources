@@ -24,3 +24,6 @@
 @media(prefers-reduced-motion:no-preference){.orbit-track em{animation:orbit-track-shimmer 3s ease-in-out 1}@keyframes orbit-track-shimmer{to{transform:rotate(97deg);opacity:.3}}}
 
 .orbit-live .tile .orb,.orbit-live .cell b,.orbit-live .orbit-trail{text-transform:lowercase}
+
+.orbit-source{margin:.65rem 0 .2rem;padding:.45rem .66rem;border-radius:.55rem;color:#28484b;background:#e2f3e9;font-size:.85rem;font-weight:700;overflow-wrap:anywhere}
+.orbit-live.orbit-sourced > nav,.orbit-live.orbit-source-blocked > :not(header,.orbit-source){display:none!important}

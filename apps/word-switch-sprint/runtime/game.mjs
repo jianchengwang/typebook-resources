@@ -21,10 +21,32 @@ export function validateDeck(deck) {
       && typeof item.example === 'string' && item.example.length >= 10 && item.example.length <= 130
       && deck.filter(w => w.group === item.group).length === 3)
 }
+/** Convert a selected local or generated vocabulary source, not the immutable package. */
+export function sprintSourceDeck(words) {
+  const deck=[], seen=new Set(), meanings=new Set()
+  for(const item of words.slice(0,160)){
+    const word=item.word.trim().toLowerCase(), clue=item.clue.trim()
+    if(!/^[a-z]{3,12}$/.test(word)||!clue||/[\p{Cc}\p{Cf}<>]/u.test(clue)||seen.has(word))continue
+    const meaning=clue.length<=46?clue:clue.slice(0,45).trimEnd()+'…'
+    const identity=meaning.normalize('NFKC').toLowerCase().replace(/[\p{P}\p{Z}]/gu,'')
+    if(!identity||meanings.has(identity))continue
+    seen.add(word);meanings.add(identity)
+    const sample=typeof item.example==='string'?item.example.trim():''
+    const example=sample&&sample.length<=130&&!/[\p{Cc}\p{Cf}<>]/u.test(sample)?sample:''
+    deck.push({word,meaning,example,group:Math.floor(deck.length/3)})
+    if(deck.length===48)break
+  }
+  return deck.length>=3?deck:[]
+}
 export function makeRun(deck, mode, review = [], random = Math.random) {
   const words = review.length ? mix([...new Set(review)], random) : mix(deck.slice(), random).slice(0, runLength)
   const gates = words.map(word => {
-    const choices = mix(deck.filter(item => item.group === word.group), random)
+    const group=deck.filter(item=>item.group===word.group)
+    if(group.length<3){
+      const others=mix(deck.filter(item=>item.group!==word.group),random)
+      group.push(...others.slice(0,3-group.length))
+    }
+    const choices = mix(group, random)
     return {word, choices, correct:choices.indexOf(word)}
   })
   // Random every run, with no three consecutive gates in the same lane.
