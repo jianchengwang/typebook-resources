@@ -1,6 +1,7 @@
 export type Actor='aunt'|'boss'|'cousin'
 export type Reply={label:string;text:string;gloss:string;reaction:string;note:string}
 export type Scene={id:string;actor:Actor;name:string;place:string;prompt:string;gloss:string;options:Reply[]}
+export type ReplyRushBank={replyRush:1;scenes:Scene[]}
 const line=(s:unknown,max:number):s is string=>typeof s==='string'&&!!s.trim()&&s.length<=max
 const record=(v:unknown):v is Record<string,unknown>=>!!v&&typeof v==='object'&&!Array.isArray(v)
 export function readScenes(v:unknown):Scene[]{
