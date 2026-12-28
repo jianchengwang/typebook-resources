@@ -246,6 +246,22 @@ class FeaturedCatalogTest(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     apps.read_page(root,'test.html','en',surface='typing@1')
 
+    def test_sniper_lobby_leaves_launch_to_host_and_keeps_deck_actions(self):
+        for locale in apps.LOCALES:
+            prefix = f'apps/zombie-sniper/{locale}'
+            page = (ROOT / (prefix + '.html')).read_text()
+            anchor = '<div class="sniper-lobby-actions" data-sniper-lobby-actions="1"></div>'
+            self.assertEqual(page.count(anchor), 1)
+            self.assertLess(page.index('</header>'), page.index(anchor))
+            self.assertLess(page.index(anchor), page.index('class="sniper-warmup"'))
+            self.assertNotRegex(page, r'Press ▶ above|点上方|上の ▶')
+            self.assertIn('class="sniper-deck-tools"', page)
+            self.assertIn('data-tb="keep" data-from="title"', page)
+            self.assertIn('data-tb="works"', page)
+            self.assertIn('data-tb="ask" data-fields="topic" data-then="generate"', page)
+            self.assertEqual(read(prefix + '.data.json')['sniperWords'],
+                             read(prefix + '.examples.json')[0]['words'])
+
     def test_word_switch_sprint_contains_a_trilingual_deck_with_plausible_distractors(self):
         for locale in apps.LOCALES:
             base = f'apps/word-switch-sprint/{locale}'

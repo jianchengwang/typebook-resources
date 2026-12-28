@@ -44,7 +44,7 @@
 | 英语随听台 | 收听码头晨间广播，按听到的顺序拼短语，单独重练错句 | [中文](airwaves/zh-CN.html) · [English](airwaves/en.html) · [日本語](airwaves/ja.html) |
 | 单词贪吃蛇 | 选一组词，点上方播放按钮，用方向键或滑动控制小蛇。棋盘由 TypeBook 单词游戏播放器提供 | [中文](word-snake/zh-CN.html) · [English](word-snake/en.html) · [日本語](word-snake/ja.html) |
 | 追剧学英语 | 用播放器上方工具查找剧集或导入字幕，翻卡、跟打、导出 Anki 和 Markdown | [中文](episode-vocab/zh-CN.html) · [English](episode-vocab/en.html) · [日本語](episode-vocab/ja.html) |
-| 僵尸狙击 | 选择词库，点上方播放键，赶在僵尸靠近前打完目标词块 | [中文](zombie-sniper/zh-CN.html) · [English](zombie-sniper/en.html) · [日本語](zombie-sniper/ja.html) |
+| 僵尸狙击 | 选择词库后开局，赶在僵尸靠近前打完目标词块 | [中文](zombie-sniper/zh-CN.html) · [English](zombie-sniper/en.html) · [日本語](zombie-sniper/ja.html) |
 | 日志手帐 | 听一篇小记，试着用两三句话写下自己的经历 | [中文](trail-journal/zh-CN.html) · [English](trail-journal/en.html) · [日本語](trail-journal/ja.html) |
 | 字母轨道 | 转动 3D 轨道，按词义顺序点击字母；收藏错词，再练一遍 | [中文](word-orbit/zh-CN.html) · [English](word-orbit/en.html) · [日本語](word-orbit/ja.html) |
 

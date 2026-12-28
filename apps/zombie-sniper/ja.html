@@ -1,39 +1,77 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8">
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ゾンビ狙撃</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#12152b;color:#f9f7ff;font:15px/1.5 system-ui}
-main{max-width:740px;margin:auto;padding:clamp(12px,3vw,28px)}
-header,section,footer,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-header{background:#22203e;overflow:hidden;border-radius:16px}
-img{width:41%}header div{flex:1;padding:12px 12px 12px 0}
-h1,p{margin:0}h1{color:#dcff85;font-size:24px}nav,footer{margin:16px 0}
-section,details{border:1px solid #434465;background:#20233e;padding:16px;border-radius:14px}
-section div{width:100%}strong{font:700 25px monospace;color:#dbff8b;overflow-wrap:anywhere}
-small{color:#ffa778}button,input,textarea{font:inherit;padding:9px 12px;border-radius:9px;border:1px solid #56587d;color:inherit;background:#2d3153;max-width:100%}
-input,textarea{display:block;width:100%;margin:8px 0;background:#14182f}
-button,summary{cursor:pointer}button:hover,button:active{background:#4a466b}:focus-visible{outline:3px solid #ddff84}
-details{margin:10px 0}summary{color:#dcff85}label{display:block;margin-top:10px}
+*{box-sizing:border-box}body{margin:0;background:#12152b;color:#f4f5ff;font:15px/1.5 system-ui,sans-serif}
+.sniper-briefing{max-width:54rem;margin:auto;padding:clamp(.7rem,2vw,1.35rem);display:grid;gap:.7rem;overflow-wrap:anywhere}
+.sniper-briefing :is(h1,h2,p){margin:0}
+.sniper-briefing-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(8.5rem,32%);align-items:center;gap:clamp(.55rem,2vw,1.3rem);padding:clamp(.76rem,2.4vw,1.2rem);border:1px solid #47517a;border-radius:.9rem;background:linear-gradient(114deg,#252b4a,#1a203b)}
+.sniper-briefing-hero img{display:block;width:100%;height:auto;aspect-ratio:320/162;object-fit:cover;border-radius:.5rem;border:1px solid #6b7794}
+.sniper-kicker{display:block;color:#abc0dd;font:700 .68rem/1.3 ui-monospace,monospace;letter-spacing:.08em;margin-bottom:.25rem}
+.sniper-briefing h1{color:#e8ff9f;font-size:clamp(1.35rem,4.1vw,2rem);letter-spacing:-.03em;line-height:1.12;margin-bottom:.36rem}
+.sniper-briefing-hero p{color:#e0e6fb;max-width:42ch;font-size:.92rem;line-height:1.42}
+.sniper-lobby-actions:empty{display:none}
+.sniper-warmup,.sniper-deck-tools{min-width:0;border:1px solid #455075;background:#1c2240;padding:clamp(.67rem,1.55vw,1rem);border-radius:.8rem}
+.sniper-warmup{display:grid;gap:.6rem}
+.sniper-warmup-heading{display:flex;gap:.35rem .7rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+.sniper-warmup-heading h2{font-size:1rem;line-height:1.3;color:#f0f5ff}
+.sniper-warmup-heading p{font-size:.8rem;color:#c4cfe8;display:flex;gap:.4rem}
+.sniper-briefing :is(.sniper-warmup,.sniper-deck-tools) button{font:inherit;font-size:.86rem;font-weight:680;padding:.38rem .67rem;min-height:44px;border-radius:.55rem;border:1px solid #606c95;color:#ebf2ff;background:#292f52;cursor:pointer;touch-action:manipulation}
+.sniper-briefing :is(.sniper-warmup,.sniper-deck-tools) button:hover{background:#384471;color:#fff}
+.sniper-briefing :focus-visible{outline:3px solid #dcff85;outline-offset:2px}
+.sniper-deck-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem}
+.sniper-practice{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem .75rem;align-items:center;padding-top:.55rem;border-top:1px solid #465176}
+.sniper-practice p{display:flex;flex-direction:column;gap:.12rem;color:#d3ddf2}
+.sniper-practice strong{line-height:1.15;font-size:clamp(1.2rem,3.8vw,1.6rem);font-family:ui-monospace,monospace;color:#e2ffa5;overflow-wrap:anywhere}
+.sniper-practice span{font-size:.9rem}
+.sniper-warmup-buttons,.sniper-personal-buttons{display:flex;gap:.35rem;flex-wrap:wrap}
+.sniper-deck-tools summary{cursor:pointer;color:#d8e6ff;font-weight:670;min-height:44px;padding:.52rem .15rem;font-size:.91rem}
+.sniper-deck-tools:not([open]){padding-block:0}
+.sniper-deck-tools details{margin-top:.45rem;border-top:1px solid #454e75}
+.sniper-deck-tools label{display:grid;gap:.35rem;margin:.05rem 0 .48rem;color:#dce3f9;font-size:.88rem}
+.sniper-deck-tools :is(input,textarea){display:block;width:100%;min-width:0;min-height:44px;margin:0;padding:.48rem .65rem;background:#14182f;color:#f5f7ff;border:1px solid #667298;border-radius:.45rem;font:16px/1.4 system-ui,sans-serif}
+.sniper-deck-tools textarea{resize:vertical}
+.sniper-deck-tools [role=alert]{margin-top:.45rem;color:#ffb694}
+@media(max-width:515px){
+  .sniper-practice{grid-template-columns:1fr;gap:.55rem}
+  .sniper-warmup-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sniper-briefing :is(.sniper-deck-tabs,.sniper-warmup-buttons) button{padding-inline:.27rem;font-size:.8rem}
+}
+@media(max-width:400px){.sniper-briefing-hero{grid-template-columns:minmax(0,1fr) minmax(4.65rem,28%);align-items:start}.sniper-briefing-hero p{font-size:.83rem}.sniper-kicker{font-size:.59rem}}
 </style></head>
-<body><main data-tb="app" data-state-file="data.json">
-<header><img data-asset="cover.png" alt=""><div><h1>ゾンビ狙撃</h1>
-<p>上の ▶ から開始。ゾンビが迫る前に、光る英語を入力すると自動で発射。</p></div></header>
-<nav><button data-tb="update" data-action="gear">装備</button>
-<button data-tb="update" data-action="escape">脱出</button>
-<button data-tb="update" data-action="night">夜警</button></nav>
-<section><div><small data-bind="title"></small>　<small data-bind="position"></small><p><strong data-bind="word" lang="en"></strong>　<span data-bind="clue"></span></p></div>
-<button data-tb="speak" data-from="word">聴く</button>
-<button data-tb="type" data-from="word">入力練習</button>
-<button data-tb="update" data-action="next">次へ →</button></section>
-<footer><button data-tb="keep" data-from="title">セットを保存</button><button data-tb="works">保存したセット</button></footer>
+<body><main class="sniper-briefing" data-tb="app" data-state-file="data.json">
+<header class="sniper-briefing-hero">
+<div><small class="sniper-kicker">TYPEBOOK ARCADE</small>
+<h1>ゾンビ狙撃</h1>
+<p>ゾンビが迫る前に、表示された英単語やフレーズを入力。最後の文字が合うと自動で発射します。</p></div>
+<img data-asset="cover.png" alt=""></header>
+<div class="sniper-lobby-actions" data-sniper-lobby-actions="1"></div>
+<section class="sniper-warmup" aria-labelledby="sniper-warmup-heading">
+<div class="sniper-warmup-heading">
+<h2 id="sniper-warmup-heading">ウォーミングアップ</h2>
+<p><b data-bind="title"></b><span aria-hidden="true">·</span><span data-bind="position"></span></p></div>
+<nav class="sniper-deck-tabs" aria-label="内蔵セット">
+<button type="button" data-tb="update" data-action="gear">装備</button>
+<button type="button" data-tb="update" data-action="escape">脱出</button>
+<button type="button" data-tb="update" data-action="night">夜警</button>
+</nav>
+<div class="sniper-practice"><p><strong data-bind="word" lang="en"></strong><span data-bind="clue"></span></p>
+<div class="sniper-warmup-buttons">
+<button type="button" data-tb="speak" data-from="word">聴く</button>
+<button type="button" data-tb="type" data-from="word">入力練習</button>
+<button type="button" data-tb="update" data-action="next">次の単語</button>
+</div></div></section>
+<details class="sniper-deck-tools"><summary>単語セットの管理</summary>
+<div class="sniper-personal-buttons"><button type="button" data-tb="keep" data-from="title">セットを保存</button><button type="button" data-tb="works">保存したセット</button></div>
 <details><summary>自分の単語を使う</summary>
 <label>英単語やフレーズを1行に1つ、2～40件。英語は24文字以内。= の後に意味を追加できます。
 <textarea data-bind="custom" rows="5" maxlength="3500" placeholder="stay low&#10;take cover"></textarea></label>
-<button data-tb="update" data-action="custom">読み込む</button>
+<button type="button" data-tb="update" data-action="custom">読み込む</button>
 <p data-show="invalid" role="alert">件数、英字、重複を確認してください。</p></details>
 <details><summary>AI で作成</summary>
 <label>テーマや文章<input data-bind="topic" maxlength="900"></label>
-<button data-tb="ask" data-fields="topic" data-then="generate" data-text='Create 12 distinct English words or useful short phrases related to the topic. Return only JSON {"words":[{"word":"take cover","clue":"身を隠す"}]}. Each word must be at most 24 characters, English letters and single spaces only. Give a brief Japanese translation under 50 characters.'>生成</button></details>
+<button type="button" data-tb="ask" data-fields="topic" data-then="generate" data-text='Create 12 distinct English words or useful short phrases related to the topic. Return only JSON {"words":[{"word":"take cover","clue":"身を隠す"}]}. Each word must be at most 24 characters, English letters and single spaces only. Give a brief Japanese translation under 50 characters.'>生成</button></details>
+</details>
 </main><script type="text/typebook">
 const s=TypeBook.storage.load(),a=TypeBook.action
 s.invalid=false
