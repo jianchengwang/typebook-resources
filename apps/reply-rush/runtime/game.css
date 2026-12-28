@@ -43,3 +43,11 @@
 @container(max-height:395px){.rr-stage{min-height:105px}.rr-dialog{left:32%;right:3%}.rr-person{width:31%}.rr-dialog small{display:none}.rr-location{max-width:35%;font-size:9px}.rr-bar{min-height:30px}.rr-audio{min-height:28px}.rr-typing .rr-subhead{min-height:24px}.rr-typing .rr-small{min-height:24px}}
 @container(min-width:600px) and (max-height:420px){.rr-box{display:grid;grid-template-columns:1fr 1.1fr;grid-template-rows:auto 1fr;height:100%}.rr-bar{grid-column:1/-1}.rr-stage{height:100%;min-height:0;border:0;border-right:2px solid var(--ink)}.rr-console{align-self:center;max-height:100%;overflow:auto}.rr-dialog{left:43%;right:3%}.rr-person{width:49%}.rr-choices{grid-template-columns:1fr}.rr-receipt{grid-column:1/-1;overflow:auto;align-self:stretch;margin:0 auto;padding-block:.7rem}}
 @media(prefers-reduced-motion:reduce){.rr-person,.rr-fx{animation:none}.rr-fx{display:none}.rr-choice:active,.rr-next:active{transform:none}}
+/* Give the guest the foreground on tall phones; anchor the bust to the comic
+   panel edge instead of leaving a small torso floating in its center. */
+@container(max-width:600px) and (min-height:571px){
+ .rr-person{width:91%;height:auto;aspect-ratio:250/206;left:-13%;bottom:-2%}
+ .rr-dialog{left:42%;right:4%;top:16%;transform:rotate(-1.5deg)}
+ .rr-combo{left:auto;right:6%;bottom:9%}
+ .rr-fx{left:43%;top:auto;bottom:32%}
+}
