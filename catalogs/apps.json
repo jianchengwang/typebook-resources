@@ -2244,6 +2244,157 @@
     ]
   },
   {
+    "slug": "reply-rush",
+    "kind": "app",
+    "revision": 1,
+    "offline": true,
+    "description_i18n": {
+      "en": "A family dinner, a group photo, or a last-minute question at work: choose a tone and type your reply. Build a streak and see how each character responds.",
+      "zh-CN": "家宴上被问要不要添菜，开会前被临时点名：选一种语气，打出英文回复。连续打对攒连击，同一个问题还能换种回法。",
+      "ja": "家族の食卓や集合写真、会議直前のひと言。返し方を選び、英語で入力。連続入力をつなぎ、相手の反応の違いを楽しめます。"
+    },
+    "category": "game",
+    "name_i18n": {
+      "en": "Reply Rush",
+      "zh-CN": "接话急件",
+      "ja": "ひとことラッシュ"
+    },
+    "sources": {
+      "en": {
+        "path": "apps/reply-rush/en.html",
+        "sha256": "c85aec086943bd7d803a1481d0dab8dc11127d6c9e5e7f8c0fa6d18cc9de3976",
+        "bytes": 3007
+      },
+      "zh-CN": {
+        "path": "apps/reply-rush/zh-CN.html",
+        "sha256": "60b524726df4aa5c01374c342f55dcefb875eb969d9b9a97efbccd1c8f507297",
+        "bytes": 3022
+      },
+      "ja": {
+        "path": "apps/reply-rush/ja.html",
+        "sha256": "687a2328bde0fe594de86c7ef0800ce3f4ad6cb74abaa856b1fc85f59bf8d6d1",
+        "bytes": 3097
+      }
+    },
+    "files": {
+      "en": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/reply-rush/en.data.json",
+            "sha256": "288c416b10000b9c95a6345d5a582e99604a053379b2198efe4254dde3227aa3",
+            "bytes": 5699
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/reply-rush/en.examples.json",
+            "sha256": "59363f0ec2ec9bb1d8d77d889175346d373c6c39d2a01f6ba04a7829e45f7fdc",
+            "bytes": 561
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/reply-rush/cover.png",
+            "sha256": "13a3b4c9ded364496ccbb7b0bef10deb947a3b2b642abc38162e3900266973c8",
+            "bytes": 28135
+          }
+        }
+      ],
+      "zh-CN": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/reply-rush/zh-CN.data.json",
+            "sha256": "20dabd4baa0a63d09b61999705a536520d03c94caefbe1b42f79cf75c7762af9",
+            "bytes": 5840
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/reply-rush/zh-CN.examples.json",
+            "sha256": "aafa45c5e225d6c832379175aad547e4fd614a99b134269b4e43e4429fc53ef9",
+            "bytes": 563
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/reply-rush/cover.png",
+            "sha256": "13a3b4c9ded364496ccbb7b0bef10deb947a3b2b642abc38162e3900266973c8",
+            "bytes": 28135
+          }
+        }
+      ],
+      "ja": [
+        {
+          "kind": "text",
+          "name": "data.json",
+          "body": {
+            "path": "apps/reply-rush/ja.data.json",
+            "sha256": "a382e05f0277d22c21dbb06182cb1da63f491faca28007f61edef1de53fa7d9c",
+            "bytes": 6705
+          }
+        },
+        {
+          "kind": "text",
+          "name": "examples.json",
+          "body": {
+            "path": "apps/reply-rush/ja.examples.json",
+            "sha256": "89a91131e7a0beb3d5ae1f109a3c396017edad43a4b652e4daa7db9d5af765bd",
+            "bytes": 723
+          }
+        },
+        {
+          "kind": "image",
+          "name": "cover.png",
+          "body": {
+            "path": "apps/reply-rush/cover.png",
+            "sha256": "13a3b4c9ded364496ccbb7b0bef10deb947a3b2b642abc38162e3900266973c8",
+            "bytes": 28135
+          }
+        }
+      ]
+    },
+    "packages": {
+      "en": {
+        "path": "apps/reply-rush/en.typebook.zip",
+        "sha256": "7a10effae195432b2886f8ba8eaee88a1cb2a00295685b7ef1be10f8aec85f25",
+        "bytes": 95625
+      },
+      "zh-CN": {
+        "path": "apps/reply-rush/zh-CN.typebook.zip",
+        "sha256": "91deac01c8bb8265c8fd1fbe2fde0dc9dabb4f3d550ece86178d1040503a8668",
+        "bytes": 95989
+      },
+      "ja": {
+        "path": "apps/reply-rush/ja.typebook.zip",
+        "sha256": "efd3e63150c074ee9ec6c953ddcd7726c1d40cf780cc0d32f0cc59ece0a0650f",
+        "bytes": 98514
+      }
+    },
+    "cover": {
+      "path": "apps/reply-rush/cover.svg",
+      "sha256": "0341fe079e752f5800648a85a16de4eb1bde3ca8cb910748dce5b4272f9cb515",
+      "bytes": 4368
+    },
+    "hooks": [
+      "files",
+      "speak",
+      "storage",
+      "type"
+    ]
+  },
+  {
     "slug": "night-reader",
     "kind": "app",
     "revision": 1,

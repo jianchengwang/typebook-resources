@@ -1,0 +1,158 @@
+{
+  "replyRush": 1,
+  "scenes": [
+    {
+      "id": "second-helping",
+      "actor": "aunt",
+      "name": "朱恩姨妈",
+      "place": "家宴 · 一桌好菜",
+      "prompt": "Room for another slice?",
+      "gloss": "姨妈问你要不要再来一块派。",
+      "options": [
+        {
+          "label": "少来一点",
+          "text": "Just a small piece, please.",
+          "gloss": "好呀，来一小块就好。",
+          "reaction": "One tiny mountain coming up!",
+          "note": "「一座小山马上来！」用 just a small piece 礼貌地说少一点。"
+        },
+        {
+          "label": "留到晚点",
+          "text": "I'd love some later.",
+          "gloss": "我晚点想吃一块。",
+          "reaction": "I'll hide a slice for you.",
+          "note": "「我给你藏一块。」I’d love some later 听起来不是拒绝，而是晚点再吃。"
+        }
+      ]
+    },
+    {
+      "id": "one-more-slide",
+      "actor": "boss",
+      "name": "摩根 · 主管",
+      "place": "办公室 · 会前",
+      "prompt": "Can you cover the last slide?",
+      "gloss": "主管问你能不能讲最后一页幻灯片。",
+      "options": [
+        {
+          "label": "直接答应",
+          "text": "Sure, I can take it.",
+          "gloss": "没问题，这页我来讲。",
+          "reaction": "Great. I'll hand it over to you.",
+          "note": "「太好了，到时候交给你。」I can take it 表示愿意接手这一部分。"
+        },
+        {
+          "label": "争取准备时间",
+          "text": "Could I have a minute?",
+          "gloss": "能给我一分钟吗？",
+          "reaction": "Of course. I'll cover the intro.",
+          "note": "「可以，我先讲开头。」a minute 在这里表示一会儿，不必刚好六十秒。"
+        }
+      ]
+    },
+    {
+      "id": "family-photo",
+      "actor": "cousin",
+      "name": "表亲小凯",
+      "place": "窗边 · 大合照",
+      "prompt": "Can we take one more photo?",
+      "gloss": "小凯想再拍一张合照。",
+      "options": [
+        {
+          "label": "来张搞怪的",
+          "text": "Let's make a funny face!",
+          "gloss": "咱们一起做个鬼脸吧！",
+          "reaction": "Three, two... wait, that is your face!",
+          "note": "「三、二……等等，这就是你平时的表情！」make a face 指故意做出某种表情。"
+        },
+        {
+          "label": "我来掌镜",
+          "text": "I can take it this time.",
+          "gloss": "这次我来拍吧。",
+          "reaction": "Deal. Get my good side!",
+          "note": "「说定了，把我好看的那边拍进去！」这里的 take it 指拍照。"
+        }
+      ]
+    },
+    {
+      "id": "meeting-shift",
+      "actor": "boss",
+      "name": "摩根 · 主管",
+      "place": "办公室 · 临时改期",
+      "prompt": "Can we move the call to three?",
+      "gloss": "主管提议把工作通话改到三点。",
+      "options": [
+        {
+          "label": "确认时间",
+          "text": "Three works for me.",
+          "gloss": "三点我可以。",
+          "reaction": "Perfect. I'll send a new invite.",
+          "note": "「太好了，我发个新邀请。」works for me 表示这个安排适合你。"
+        },
+        {
+          "label": "提议别的时间",
+          "text": "Would four work instead?",
+          "gloss": "那改到四点可以吗？",
+          "reaction": "Four it is. I'll move it now.",
+          "note": "「那就四点，我现在改。」instead 表明你在提议用另一个时间替代。"
+        }
+      ]
+    },
+    {
+      "id": "rainy-ride",
+      "actor": "cousin",
+      "name": "表亲小凯",
+      "place": "门口 · 外面下雨",
+      "prompt": "Want a ride home?",
+      "gloss": "小凯问要不要开车送你回家。",
+      "options": [
+        {
+          "label": "接受好意",
+          "text": "Yes, that would be great.",
+          "gloss": "好呀，那太好了。",
+          "reaction": "Hop in. You can pick the music.",
+          "note": "「上车吧，歌你选。」受到帮助时可以用 that would be great 接受对方好意。"
+        },
+        {
+          "label": "道谢后婉拒",
+          "text": "Thanks, I'll take the bus.",
+          "gloss": "谢谢，我坐公交就好。",
+          "reaction": "All right. Take my umbrella, then.",
+          "note": "「行，那把我的伞带上。」先道谢，再说自己的安排，拒绝也能很友好。"
+        }
+      ]
+    },
+    {
+      "id": "take-some-home",
+      "actor": "aunt",
+      "name": "朱恩姨妈",
+      "place": "厨房 · 收拾餐桌",
+      "prompt": "Want to take some soup home?",
+      "gloss": "姨妈问你要不要带些汤回去。",
+      "options": [
+        {
+          "label": "说说怎么吃",
+          "text": "I'd love some for lunch.",
+          "gloss": "想带一点，留着当午饭。",
+          "reaction": "I'll pack you a bowl for tomorrow.",
+          "note": "「给你装一碗，留着明天吃。」for lunch 表示把它当午饭吃。"
+        },
+        {
+          "label": "让小凯带走",
+          "text": "Could you save it for Kai?",
+          "gloss": "能留给小凯吗？",
+          "reaction": "Good idea. He hasn't eaten yet.",
+          "note": "「好主意，他还没吃呢。」save it for someone 指把东西留给某人。"
+        }
+      ]
+    }
+  ],
+  "index": 0,
+  "optionIndex": 0,
+  "sample": "Just a small piece, please.",
+  "clue": "好呀，来一小块就好。",
+  "samplePrompt": "Room for another slice?",
+  "sampleReaction": "One tiny mountain coming up!",
+  "sampleSpeaker": "朱恩姨妈",
+  "sampleTone": "少来一点",
+  "sampleHint": "餐桌上：just a small piece 是客气地说「只要一小块」。"
+}

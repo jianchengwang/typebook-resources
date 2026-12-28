@@ -152,7 +152,8 @@ class FeaturedCatalogTest(unittest.TestCase):
     def test_game_filter_and_phone_presentation_are_independent(self):
         rows = json.loads((ROOT / apps.CATALOG).read_text())
         games = [row for row in rows if row.get('category') == 'game']
-        self.assertEqual(len(games), 9)
+        self.assertEqual(len(games), 10)
+        self.assertIn('reply-rush', {row['slug'] for row in games})
         self.assertTrue(all('surface' not in row for row in games))
         for lang in apps.LOCALES:
             portable = [row['slug'] for row in rows
@@ -168,12 +169,12 @@ class FeaturedCatalogTest(unittest.TestCase):
         catalog = apps.build(ROOT)
         self.assertEqual(catalog, read(apps.CATALOG))
         profile = read('profiles/default.json')
-        self.assertEqual(profile['apps'], ['storybooks', 'listen-and-read', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit','word-switch-sprint','word-trail','word-cascade',
+        self.assertEqual(profile['apps'], ['storybooks', 'listen-and-read', 'casebook', 'field-trip', 'airwaves','word-snake','episode-vocab','zombie-sniper','trail-journal','chapter-atlas','typing-studio','word-orbit','word-switch-sprint','word-trail','word-cascade','reply-rush',
                 'night-reader', 'paragraph-lens', 'key-beacon', 'proof-desk',
                 'echo-room', 'message-workshop', 'sentence-express', 'pair-cafe'])
         inventory = {f['path']: f for f in load_manifest(ROOT)['files']}
         refs = list(apps.source_refs(catalog))
-        self.assertEqual(len(refs), 365)
+        self.assertEqual(len(refs), 381)
         for path in {ref['path'] for ref in refs}:
             self.assertEqual(profile['files'].count(path), 1)
         self.assertNotIn('workspaces', profile)
@@ -260,6 +261,45 @@ class FeaturedCatalogTest(unittest.TestCase):
             with ZipFile(ROOT / (base+'.typebook.zip')) as package:
                 entry = json.loads(package.read('resources/0001.json'))
                 self.assertEqual({f['name'] for f in entry['assets']}, {'data.json','examples.json','cover.png'})
+
+    def test_reply_rush_packages_have_two_distinct_original_replies_per_scene(self):
+        baseline = None
+        for locale in apps.LOCALES:
+            prefix = f'apps/reply-rush/{locale}'
+            state = read(prefix + '.data.json')
+            self.assertEqual(state['replyRush'], 1)
+            scenes = state['scenes']
+            self.assertEqual(len({scene['id'] for scene in scenes}), 6)
+            for start in (0, 3):
+                self.assertEqual({scene['actor'] for scene in scenes[start:start + 3]},
+                                 {'aunt', 'boss', 'cousin'})
+            shared = []
+            for scene in scenes:
+                self.assertEqual(len(scene['options']), 2)
+                for field in ('text', 'reaction', 'label'):
+                    self.assertEqual(len({choice[field] for choice in scene['options']}), 2)
+                for choice in scene['options']:
+                    self.assertRegex(choice['text'], r"^[A-Za-z ,.!?']{8,38}$")
+                    self.assertTrue(choice['gloss'] and choice['note'])
+                shared.append((scene['id'], scene['prompt'], [(choice['text'], choice['reaction'])
+                               for choice in scene['options']]))
+            self.assertEqual(state['sample'], scenes[0]['options'][0]['text'])
+            if baseline is not None:
+                self.assertEqual(baseline, shared)
+            baseline = shared
+            page = (ROOT / (prefix + '.html')).read_text()
+            self.assertIn('class="reply-rush-fallback"', page)
+            self.assertIn('data-action="change-tone"', page)
+            self.assertNotRegex(page, r'data-tb="(?:ask|image|publish-book)"')
+            with ZipFile(ROOT / (prefix + '.typebook.zip')) as package:
+                entry = json.loads(package.read('resources/0001.json'))
+                files = {file['name']: file for file in entry['assets']}
+                self.assertEqual(set(files), {'data.json', 'examples.json', 'cover.png'})
+                self.assertEqual(json.loads(files['data.json']['data']), state)
+                tips = json.loads(files['examples.json']['data'])
+                self.assertEqual(len(tips), len(scenes))
+                self.assertEqual(state['sampleHint'], tips[0]['hint'])
+                self.assertTrue(all(tip['hint'].strip() for tip in tips))
 
     def test_word_orbit_carries_localized_cards_and_real_rotation(self):
         for locale in apps.LOCALES:

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reply Rush</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#24262d;background:#fff4e6;font:16px/1.5 system-ui,sans-serif}main{max-width:44rem;margin:auto;padding:clamp(14px,5vw,36px)}section{display:grid;gap:.8rem;padding:clamp(16px,5vw,30px);border:2px solid #292735;border-radius:20px;background:#fffdfa;box-shadow:5px 5px #df6393}h1,p,dl,dd{margin:0}h1{font-size:clamp(1.7rem,6vw,2.5rem);line-height:1.1}img{display:block;width:min(100%,320px);height:auto;border-radius:11px}dl{display:grid;gap:.45rem}dt{font-weight:700;font-size:.88rem;color:#55505d}dd{padding:.45rem .75rem;background:#f2e7fb;border-radius:9px;overflow-wrap:anywhere}.reply{background:#ffeeaf}.reaction{background:#dff3e9}.control{display:flex;flex-wrap:wrap;gap:.5rem}button{border:2px solid #292735;border-radius:9px;background:#f4edff;color:#292735;min-height:44px;padding:.4rem .65rem;font:700 .9rem system-ui,sans-serif}button:focus-visible{outline:3px solid #7a3563;outline-offset:3px}
+</style></head><body><main data-tb="app" data-state-file="data.json"><section class="reply-rush-fallback">
+<img data-asset="cover.png" alt="">
+<h1>Reply Rush</h1>
+<p>Open the official TypeBook game for character reactions and typing streaks. Here you can read, listen and type all six scenes.</p>
+<dl>
+<dt data-bind="sampleSpeaker"></dt><dd lang="en" data-bind="samplePrompt"></dd>
+<dt data-bind="sampleTone"></dt><dd class="reply"><strong lang="en" data-bind="sample"></strong><br><span data-bind="clue"></span></dd>
+<dt>Their response</dt><dd class="reaction" lang="en" data-bind="sampleReaction"></dd>
+</dl>
+<p data-bind="sampleHint"></p>
+<div class="control"><button type="button" data-tb="update" data-action="next">Next scene</button><button type="button" data-tb="update" data-action="change-tone">Try the other reply</button><button type="button" data-tb="speak" data-from="sample">Hear the reply</button><button type="button" data-tb="type" data-from="sample">Type the reply</button></div>
+</section><script type="text/typebook">
+const s=TypeBook.storage.load();
+const tips=TypeBook.files.json("examples.json");
+if((TypeBook.action==="next"||TypeBook.action==="change-tone")&&Array.isArray(s.scenes)&&s.scenes.length){
+  const i=Number.isInteger(s.index)&&s.index>=0&&s.index<s.scenes.length?s.index:0;
+  s.index=TypeBook.action==="next"?(i+1)%s.scenes.length:i;
+  s.optionIndex=TypeBook.action==="next"||s.optionIndex===1?0:1;
+  const scene=s.scenes[s.index];
+  const choice=scene&&Array.isArray(scene.options)&&scene.options[s.optionIndex];
+  if(choice){
+    s.sample=choice.text;
+    s.clue=choice.gloss;
+    s.samplePrompt=scene.prompt;
+    s.sampleReaction=choice.reaction;
+    s.sampleSpeaker=scene.name;
+    s.sampleTone=choice.label;
+    s.sampleHint=(Array.isArray(tips)&&tips[s.index]&&tips[s.index].hint)||"";
+    TypeBook.storage.save(s);
+  }
+}
+</script></main></body></html>

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "id": "typebook-official-resources",
-  "revision": "2026-12-27-site-themes",
+  "revision": "2026-12-28-reply-rush",
   "exported_on": "2026-11-02",
   "source_application_commit": "76344a98fc6abe4eac1b3f6c0710e80997a774a2",
   "catalogs": {
@@ -33,7 +33,7 @@
     "summary": {
       "path": "catalogs/summary.json",
       "bytes": 513,
-      "sha256": "4fc5b9480886855b00d1d61f1c6d0035ad8f4be201d17a2594701f1ebbb16ac9"
+      "sha256": "10e977024845377b2697bc026c8e846af8f055c93e3448604c554b164b6bfea8"
     },
     "courses": {
       "path": "catalogs/courses.json",
@@ -47,8 +47,8 @@
     },
     "apps": {
       "path": "catalogs/apps.json",
-      "bytes": 107629,
-      "sha256": "21e3ad0a38fba3ae44120464a4f6560295773f4c1f93a79b374bd2ed404837be"
+      "bytes": 112431,
+      "sha256": "409cb76ec7c236a0bfe55b3fa02344a5475e54f5f60b00b3e74b05ffc1d8bfbb"
     },
     "themes": {
       "path": "catalogs/themes.json",
@@ -59,8 +59,8 @@
   "profiles": {
     "default": {
       "path": "profiles/default.json",
-      "bytes": 345022,
-      "sha256": "316d3193ef0219aaf5796dd169eadcaf053d570451ebc0e70ff86c12f4cb32ae"
+      "bytes": 345556,
+      "sha256": "70fb80c392a4622940f5aa7674725f81e532f12243129e104fa9c2203ace5155"
     }
   },
   "counts": {
@@ -80,12 +80,12 @@
     "courses": 23,
     "speaking_lessons": 288,
     "skills": 9,
-    "apps": 23,
+    "apps": 24,
     "vocabulary_lessons": 288,
     "vocabulary_headwords": 2861,
     "themes": 4
   },
-  "total_bytes": 443561700,
+  "total_bytes": 443978403,
   "compatibility": {
     "archived_books": {
       "path": "catalogs/standalone-readers.json",
@@ -100,12 +100,12 @@
   },
   "file_sources": {
     "path": "catalogs/file-sources.json",
-    "bytes": 441851,
-    "sha256": "1ebee01c6b789a5247b64ab43d999ad0e925754030886ca2cb1688ddd5a9b2d4"
+    "bytes": 442594,
+    "sha256": "61ba567d1e86f5f98fed78fa6862ab2f96b6210afaef50524f5bd9aaf1350d49"
   },
   "file_inventory": {
     "path": "catalogs/files.json",
-    "bytes": 1371335,
-    "sha256": "3d61438bdd18d1c82d25687233d8c3abae81cccee0874121e98f716a9aa923bc"
+    "bytes": 1375213,
+    "sha256": "adebee0f34d18c3ff7167c248db955b71290a49cf6de557688f80f657773b030"
   }
 }

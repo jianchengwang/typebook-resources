@@ -21,6 +21,7 @@
 | 字母轨道 | [下载](word-orbit/zh-CN.typebook.zip) | [Download](word-orbit/en.typebook.zip) | [ダウンロード](word-orbit/ja.typebook.zip) |
 | 三轨冲刺 | [下载](word-switch-sprint/zh-CN.typebook.zip) | [Download](word-switch-sprint/en.typebook.zip) | [ダウンロード](word-switch-sprint/ja.typebook.zip) |
 | 单词消消乐 | [下载](word-cascade/zh-CN.typebook.zip) | [Download](word-cascade/en.typebook.zip) | [ダウンロード](word-cascade/ja.typebook.zip) |
+| [接话急件](https://app.typebook.fun/apps/reply-rush) | [下载](reply-rush/zh-CN.typebook.zip) | [Download](reply-rush/en.typebook.zip) | [ダウンロード](reply-rush/ja.typebook.zip) |
 | 月下阅读 | [下载](night-reader/zh-CN.typebook.zip) | [Download](night-reader/en.typebook.zip) | [ダウンロード](night-reader/ja.typebook.zip) |
 | 逐段精读 | [下载](paragraph-lens/zh-CN.typebook.zip) | [Download](paragraph-lens/en.typebook.zip) | [ダウンロード](paragraph-lens/ja.typebook.zip) |
 | 单键聚焦 | [下载](key-beacon/zh-CN.typebook.zip) | [Download](key-beacon/en.typebook.zip) | [ダウンロード](key-beacon/ja.typebook.zip) |
@@ -48,6 +49,8 @@
 | 字母轨道 | 转动 3D 轨道，按词义顺序点击字母；收藏错词，再练一遍 | [中文](word-orbit/zh-CN.html) · [English](word-orbit/en.html) · [日本語](word-orbit/ja.html) |
 
 「字母轨道」的旋转拼词思路参考 [cakeHU 的公开演示](https://x.com/hchunchun4/status/2136378165434175619)，画面、交互代码、词义线索和例句由 TypeBook 独立实现，不含原视频或音轨。
+
+**接话急件**（[源码](reply-rush/app.html.in)）是三轮一局的情景打字游戏。家宴、合影和临时工作消息各有两种自然的英文回法；不同回法会触发不同反应。玩法受 [Dash 的《已读乱回》演示](https://x.com/DashHuang/status/2137211945434657034) 启发，对话和视觉原创，不使用原作视频或音轨。复制后可以在 data.json 中改写六个场景；改动过的副本使用听、读和跟打预览，不加载官方原生游戏。
 
 ## 从一个可用的例子开始
 

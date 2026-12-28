@@ -1,0 +1,158 @@
+{
+  "replyRush": 1,
+  "scenes": [
+    {
+      "id": "second-helping",
+      "actor": "aunt",
+      "name": "ジューンおばさん",
+      "place": "家族の食卓",
+      "prompt": "Room for another slice?",
+      "gloss": "おばさんがパイのおかわりを勧めています。",
+      "options": [
+        {
+          "label": "少しもらう",
+          "text": "Just a small piece, please.",
+          "gloss": "小さいのをひと切れお願いします。",
+          "reaction": "One tiny mountain coming up!",
+          "note": "「はい、小さな山をひとつ！」Just a small piece で量を控えめに頼めます。"
+        },
+        {
+          "label": "あとに取っておく",
+          "text": "I'd love some later.",
+          "gloss": "あとで少しいただきたいです。",
+          "reaction": "I'll hide a slice for you.",
+          "note": "「ひと切れ取っておくね」I’d love some later なら、断り切らずあとにできます。"
+        }
+      ]
+    },
+    {
+      "id": "one-more-slide",
+      "actor": "boss",
+      "name": "モーガン（チームリーダー）",
+      "place": "オフィス・会議前",
+      "prompt": "Can you cover the last slide?",
+      "gloss": "最後のスライドを説明できるか、リーダーに聞かれました。",
+      "options": [
+        {
+          "label": "引き受ける",
+          "text": "Sure, I can take it.",
+          "gloss": "はい、私が担当します。",
+          "reaction": "Great. I'll hand it over to you.",
+          "note": "「ありがとう。そこは任せるね」I can take it は担当を引き受ける一言です。"
+        },
+        {
+          "label": "準備の時間をもらう",
+          "text": "Could I have a minute?",
+          "gloss": "少し準備する時間をもらえますか。",
+          "reaction": "Of course. I'll cover the intro.",
+          "note": "「もちろん。導入は私が話すよ」ここでの a minute は、きっちり60秒でなく短い時間です。"
+        }
+      ]
+    },
+    {
+      "id": "family-photo",
+      "actor": "cousin",
+      "name": "いとこのカイ",
+      "place": "窓辺・集合写真",
+      "prompt": "Can we take one more photo?",
+      "gloss": "いとこが集合写真をもう一枚撮りたがっています。",
+      "options": [
+        {
+          "label": "変顔で撮る",
+          "text": "Let's make a funny face!",
+          "gloss": "みんなで変顔しよう！",
+          "reaction": "Three, two... wait, that is your face!",
+          "note": "「3、2……あれ、いつもの顔じゃん！」make a face はわざと顔をしかめたり、変な顔をしたりすること。"
+        },
+        {
+          "label": "撮る側に回る",
+          "text": "I can take it this time.",
+          "gloss": "今度は私が撮るよ。",
+          "reaction": "Deal. Get my good side!",
+          "note": "「決まり！ いい角度でね」ここでの take it は「写真を撮る」の意味です。"
+        }
+      ]
+    },
+    {
+      "id": "meeting-shift",
+      "actor": "boss",
+      "name": "モーガン（チームリーダー）",
+      "place": "オフィス・予定の変更",
+      "prompt": "Can we move the call to three?",
+      "gloss": "仕事の打ち合わせを3時に変更したいそうです。",
+      "options": [
+        {
+          "label": "その時間で承諾",
+          "text": "Three works for me.",
+          "gloss": "3時で大丈夫です。",
+          "reaction": "Perfect. I'll send a new invite.",
+          "note": "「助かる。新しい招待を送るよ」works for me は「その予定で都合がよい」です。"
+        },
+        {
+          "label": "別の時間を提案",
+          "text": "Would four work instead?",
+          "gloss": "代わりに4時ではどうですか。",
+          "reaction": "Four it is. I'll move it now.",
+          "note": "「じゃあ4時で。今変更するよ」instead を添えると代案だとはっきり伝わります。"
+        }
+      ]
+    },
+    {
+      "id": "rainy-ride",
+      "actor": "cousin",
+      "name": "いとこのカイ",
+      "place": "玄関・外は雨",
+      "prompt": "Want a ride home?",
+      "gloss": "いとこが家まで車で送ろうかと聞いています。",
+      "options": [
+        {
+          "label": "乗せてもらう",
+          "text": "Yes, that would be great.",
+          "gloss": "うん、そうしてもらえると助かる。",
+          "reaction": "Hop in. You can pick the music.",
+          "note": "「乗って。曲は選んでいいよ」That would be great は好意を気持ちよく受ける返事です。"
+        },
+        {
+          "label": "お礼を言って断る",
+          "text": "Thanks, I'll take the bus.",
+          "gloss": "ありがとう、バスで帰るよ。",
+          "reaction": "All right. Take my umbrella, then.",
+          "note": "「わかった。じゃあ傘を持っていきなよ」お礼を先に伝え、代わりの予定を短く話すと自然です。"
+        }
+      ]
+    },
+    {
+      "id": "take-some-home",
+      "actor": "aunt",
+      "name": "ジューンおばさん",
+      "place": "台所・食事のあと",
+      "prompt": "Want to take some soup home?",
+      "gloss": "おばさんがスープを持って帰るか聞いています。",
+      "options": [
+        {
+          "label": "いつ食べるか伝える",
+          "text": "I'd love some for lunch.",
+          "gloss": "少しいただけるなら、お昼に食べたいです。",
+          "reaction": "I'll pack you a bowl for tomorrow.",
+          "note": "「明日のお昼用に一杯入れておくね」for lunch は昼食として食べるという意味です。"
+        },
+        {
+          "label": "カイに譲る",
+          "text": "Could you save it for Kai?",
+          "gloss": "カイのために取っておいてもらえますか。",
+          "reaction": "Good idea. He hasn't eaten yet.",
+          "note": "「いいね。カイはまだ食べていないし」save it for someone は「その人のために取っておく」です。"
+        }
+      ]
+    }
+  ],
+  "index": 0,
+  "optionIndex": 0,
+  "sample": "Just a small piece, please.",
+  "clue": "小さいのをひと切れお願いします。",
+  "samplePrompt": "Room for another slice?",
+  "sampleReaction": "One tiny mountain coming up!",
+  "sampleSpeaker": "ジューンおばさん",
+  "sampleTone": "少しもらう",
+  "sampleHint": "食卓では just a small piece で「ほんのひと切れ」と控えめに頼めます。"
+}

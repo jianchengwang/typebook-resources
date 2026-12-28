@@ -1,0 +1,158 @@
+{
+  "replyRush": 1,
+  "scenes": [
+    {
+      "id": "second-helping",
+      "actor": "aunt",
+      "name": "⟦Aunt June|朱恩姨妈|ジューンおばさん⟧",
+      "place": "⟦Family dinner|家宴 · 一桌好菜|家族の食卓⟧",
+      "prompt": "Room for another slice?",
+      "gloss": "⟦Your aunt is offering another piece of pie.|姨妈问你要不要再来一块派。|おばさんがパイのおかわりを勧めています。⟧",
+      "options": [
+        {
+          "label": "⟦Take a little|少来一点|少しもらう⟧",
+          "text": "Just a small piece, please.",
+          "gloss": "⟦Accept, but ask for a smaller slice.|好呀，来一小块就好。|小さいのをひと切れお願いします。⟧",
+          "reaction": "One tiny mountain coming up!",
+          "note": "⟦“Just a small piece” is a friendly way to ask for less.|「一座小山马上来！」用 just a small piece 礼貌地说少一点。|「はい、小さな山をひとつ！」Just a small piece で量を控えめに頼めます。⟧"
+        },
+        {
+          "label": "⟦Save it for later|留到晚点|あとに取っておく⟧",
+          "text": "I'd love some later.",
+          "gloss": "⟦Say yes for later, not now.|我晚点想吃一块。|あとで少しいただきたいです。⟧",
+          "reaction": "I'll hide a slice for you.",
+          "note": "⟦“I’d love some later” puts off the offer without a flat no.|「我给你藏一块。」I’d love some later 听起来不是拒绝，而是晚点再吃。|「ひと切れ取っておくね」I’d love some later なら、断り切らずあとにできます。⟧"
+        }
+      ]
+    },
+    {
+      "id": "one-more-slide",
+      "actor": "boss",
+      "name": "⟦Morgan · team lead|摩根 · 主管|モーガン（チームリーダー）⟧",
+      "place": "⟦Office · before the meeting|办公室 · 会前|オフィス・会議前⟧",
+      "prompt": "Can you cover the last slide?",
+      "gloss": "⟦Your lead asks you to present the final slide.|主管问你能不能讲最后一页幻灯片。|最後のスライドを説明できるか、リーダーに聞かれました。⟧",
+      "options": [
+        {
+          "label": "⟦Say yes|直接答应|引き受ける⟧",
+          "text": "Sure, I can take it.",
+          "gloss": "⟦Offer to handle that part of the presentation.|没问题，这页我来讲。|はい、私が担当します。⟧",
+          "reaction": "Great. I'll hand it over to you.",
+          "note": "⟦“I can take it” offers to take responsibility for the task.|「太好了，到时候交给你。」I can take it 表示愿意接手这一部分。|「ありがとう。そこは任せるね」I can take it は担当を引き受ける一言です。⟧"
+        },
+        {
+          "label": "⟦Ask for prep time|争取准备时间|準備の時間をもらう⟧",
+          "text": "Could I have a minute?",
+          "gloss": "⟦Ask for a short moment to get ready.|能给我一分钟吗？|少し準備する時間をもらえますか。⟧",
+          "reaction": "Of course. I'll cover the intro.",
+          "note": "⟦“A minute” can mean a short moment, not exactly sixty seconds.|「可以，我先讲开头。」a minute 在这里表示一会儿，不必刚好六十秒。|「もちろん。導入は私が話すよ」ここでの a minute は、きっちり60秒でなく短い時間です。⟧"
+        }
+      ]
+    },
+    {
+      "id": "family-photo",
+      "actor": "cousin",
+      "name": "⟦Cousin Kai|表亲小凯|いとこのカイ⟧",
+      "place": "⟦By the window · group photo|窗边 · 大合照|窓辺・集合写真⟧",
+      "prompt": "Can we take one more photo?",
+      "gloss": "⟦Your cousin wants to take another group photo.|小凯想再拍一张合照。|いとこが集合写真をもう一枚撮りたがっています。⟧",
+      "options": [
+        {
+          "label": "⟦Make it silly|来张搞怪的|変顔で撮る⟧",
+          "text": "Let's make a funny face!",
+          "gloss": "⟦Suggest a silly pose for the next shot.|咱们一起做个鬼脸吧！|みんなで変顔しよう！⟧",
+          "reaction": "Three, two... wait, that is your face!",
+          "note": "⟦“Make a face” means changing your expression on purpose.|「三、二……等等，这就是你平时的表情！」make a face 指故意做出某种表情。|「3、2……あれ、いつもの顔じゃん！」make a face はわざと顔をしかめたり、変な顔をしたりすること。⟧"
+        },
+        {
+          "label": "⟦Offer to take it|我来掌镜|撮る側に回る⟧",
+          "text": "I can take it this time.",
+          "gloss": "⟦Offer to be behind the camera this time.|这次我来拍吧。|今度は私が撮るよ。⟧",
+          "reaction": "Deal. Get my good side!",
+          "note": "⟦“Take it” here means “take the photo.”|「说定了，把我好看的那边拍进去！」这里的 take it 指拍照。|「決まり！ いい角度でね」ここでの take it は「写真を撮る」の意味です。⟧"
+        }
+      ]
+    },
+    {
+      "id": "meeting-shift",
+      "actor": "boss",
+      "name": "⟦Morgan · team lead|摩根 · 主管|モーガン（チームリーダー）⟧",
+      "place": "⟦Office · a change of plans|办公室 · 临时改期|オフィス・予定の変更⟧",
+      "prompt": "Can we move the call to three?",
+      "gloss": "⟦Your lead proposes starting the work call at three.|主管提议把工作通话改到三点。|仕事の打ち合わせを3時に変更したいそうです。⟧",
+      "options": [
+        {
+          "label": "⟦Confirm the time|确认时间|その時間で承諾⟧",
+          "text": "Three works for me.",
+          "gloss": "⟦Confirm that you are available at three.|三点我可以。|3時で大丈夫です。⟧",
+          "reaction": "Perfect. I'll send a new invite.",
+          "note": "⟦“Works for me” means the plan fits your schedule.|「太好了，我发个新邀请。」works for me 表示这个安排适合你。|「助かる。新しい招待を送るよ」works for me は「その予定で都合がよい」です。⟧"
+        },
+        {
+          "label": "⟦Suggest another time|提议别的时间|別の時間を提案⟧",
+          "text": "Would four work instead?",
+          "gloss": "⟦Politely suggest moving the call to four.|那改到四点可以吗？|代わりに4時ではどうですか。⟧",
+          "reaction": "Four it is. I'll move it now.",
+          "note": "⟦“Instead” makes it clear you’re suggesting a replacement.|「那就四点，我现在改。」instead 表明你在提议用另一个时间替代。|「じゃあ4時で。今変更するよ」instead を添えると代案だとはっきり伝わります。⟧"
+        }
+      ]
+    },
+    {
+      "id": "rainy-ride",
+      "actor": "cousin",
+      "name": "⟦Cousin Kai|表亲小凯|いとこのカイ⟧",
+      "place": "⟦At the door · rain outside|门口 · 外面下雨|玄関・外は雨⟧",
+      "prompt": "Want a ride home?",
+      "gloss": "⟦Your cousin offers to drive you home.|小凯问要不要开车送你回家。|いとこが家まで車で送ろうかと聞いています。⟧",
+      "options": [
+        {
+          "label": "⟦Accept the ride|接受好意|乗せてもらう⟧",
+          "text": "Yes, that would be great.",
+          "gloss": "⟦Accept the offer warmly.|好呀，那太好了。|うん、そうしてもらえると助かる。⟧",
+          "reaction": "Hop in. You can pick the music.",
+          "note": "⟦“That would be great” is natural when accepting a favor.|「上车吧，歌你选。」受到帮助时可以用 that would be great 接受对方好意。|「乗って。曲は選んでいいよ」That would be great は好意を気持ちよく受ける返事です。⟧"
+        },
+        {
+          "label": "⟦Decline with thanks|道谢后婉拒|お礼を言って断る⟧",
+          "text": "Thanks, I'll take the bus.",
+          "gloss": "⟦Thank your cousin and explain your plan.|谢谢，我坐公交就好。|ありがとう、バスで帰るよ。⟧",
+          "reaction": "All right. Take my umbrella, then.",
+          "note": "⟦A thank-you and a brief plan make the refusal feel friendly.|「行，那把我的伞带上。」先道谢，再说自己的安排，拒绝也能很友好。|「わかった。じゃあ傘を持っていきなよ」お礼を先に伝え、代わりの予定を短く話すと自然です。⟧"
+        }
+      ]
+    },
+    {
+      "id": "take-some-home",
+      "actor": "aunt",
+      "name": "⟦Aunt June|朱恩姨妈|ジューンおばさん⟧",
+      "place": "⟦Kitchen · packing up|厨房 · 收拾餐桌|台所・食事のあと⟧",
+      "prompt": "Want to take some soup home?",
+      "gloss": "⟦Your aunt offers you soup to bring home.|姨妈问你要不要带些汤回去。|おばさんがスープを持って帰るか聞いています。⟧",
+      "options": [
+        {
+          "label": "⟦Say how you’ll use it|说说怎么吃|いつ食べるか伝える⟧",
+          "text": "I'd love some for lunch.",
+          "gloss": "⟦Accept and say you’ll eat it for lunch.|想带一点，留着当午饭。|少しいただけるなら、お昼に食べたいです。⟧",
+          "reaction": "I'll pack you a bowl for tomorrow.",
+          "note": "⟦“For lunch” describes when you plan to have it.|「给你装一碗，留着明天吃。」for lunch 表示把它当午饭吃。|「明日のお昼用に一杯入れておくね」for lunch は昼食として食べるという意味です。⟧"
+        },
+        {
+          "label": "⟦Offer it to Kai|让小凯带走|カイに譲る⟧",
+          "text": "Could you save it for Kai?",
+          "gloss": "⟦Ask your aunt to leave the extra soup for Kai.|能留给小凯吗？|カイのために取っておいてもらえますか。⟧",
+          "reaction": "Good idea. He hasn't eaten yet.",
+          "note": "⟦“Save it for someone” means keep something for that person to have.|「好主意，他还没吃呢。」save it for someone 指把东西留给某人。|「いいね。カイはまだ食べていないし」save it for someone は「その人のために取っておく」です。⟧"
+        }
+      ]
+    }
+  ],
+  "index": 0,
+  "optionIndex": 0,
+  "sample": "Just a small piece, please.",
+  "clue": "⟦Accept, but ask for a smaller slice.|好呀，来一小块就好。|小さいのをひと切れお願いします。⟧",
+  "samplePrompt": "Room for another slice?",
+  "sampleReaction": "One tiny mountain coming up!",
+  "sampleSpeaker": "⟦Aunt June|朱恩姨妈|ジューンおばさん⟧",
+  "sampleTone": "⟦Take a little|少来一点|少しもらう⟧",
+  "sampleHint": "⟦At the table: ‘just’ softens a request for a small amount.|餐桌上：just a small piece 是客气地说「只要一小块」。|食卓では just a small piece で「ほんのひと切れ」と控えめに頼めます。⟧"
+}

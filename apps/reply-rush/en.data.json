@@ -1,0 +1,158 @@
+{
+  "replyRush": 1,
+  "scenes": [
+    {
+      "id": "second-helping",
+      "actor": "aunt",
+      "name": "Aunt June",
+      "place": "Family dinner",
+      "prompt": "Room for another slice?",
+      "gloss": "Your aunt is offering another piece of pie.",
+      "options": [
+        {
+          "label": "Take a little",
+          "text": "Just a small piece, please.",
+          "gloss": "Accept, but ask for a smaller slice.",
+          "reaction": "One tiny mountain coming up!",
+          "note": "“Just a small piece” is a friendly way to ask for less."
+        },
+        {
+          "label": "Save it for later",
+          "text": "I'd love some later.",
+          "gloss": "Say yes for later, not now.",
+          "reaction": "I'll hide a slice for you.",
+          "note": "“I’d love some later” puts off the offer without a flat no."
+        }
+      ]
+    },
+    {
+      "id": "one-more-slide",
+      "actor": "boss",
+      "name": "Morgan · team lead",
+      "place": "Office · before the meeting",
+      "prompt": "Can you cover the last slide?",
+      "gloss": "Your lead asks you to present the final slide.",
+      "options": [
+        {
+          "label": "Say yes",
+          "text": "Sure, I can take it.",
+          "gloss": "Offer to handle that part of the presentation.",
+          "reaction": "Great. I'll hand it over to you.",
+          "note": "“I can take it” offers to take responsibility for the task."
+        },
+        {
+          "label": "Ask for prep time",
+          "text": "Could I have a minute?",
+          "gloss": "Ask for a short moment to get ready.",
+          "reaction": "Of course. I'll cover the intro.",
+          "note": "“A minute” can mean a short moment, not exactly sixty seconds."
+        }
+      ]
+    },
+    {
+      "id": "family-photo",
+      "actor": "cousin",
+      "name": "Cousin Kai",
+      "place": "By the window · group photo",
+      "prompt": "Can we take one more photo?",
+      "gloss": "Your cousin wants to take another group photo.",
+      "options": [
+        {
+          "label": "Make it silly",
+          "text": "Let's make a funny face!",
+          "gloss": "Suggest a silly pose for the next shot.",
+          "reaction": "Three, two... wait, that is your face!",
+          "note": "“Make a face” means changing your expression on purpose."
+        },
+        {
+          "label": "Offer to take it",
+          "text": "I can take it this time.",
+          "gloss": "Offer to be behind the camera this time.",
+          "reaction": "Deal. Get my good side!",
+          "note": "“Take it” here means “take the photo.”"
+        }
+      ]
+    },
+    {
+      "id": "meeting-shift",
+      "actor": "boss",
+      "name": "Morgan · team lead",
+      "place": "Office · a change of plans",
+      "prompt": "Can we move the call to three?",
+      "gloss": "Your lead proposes starting the work call at three.",
+      "options": [
+        {
+          "label": "Confirm the time",
+          "text": "Three works for me.",
+          "gloss": "Confirm that you are available at three.",
+          "reaction": "Perfect. I'll send a new invite.",
+          "note": "“Works for me” means the plan fits your schedule."
+        },
+        {
+          "label": "Suggest another time",
+          "text": "Would four work instead?",
+          "gloss": "Politely suggest moving the call to four.",
+          "reaction": "Four it is. I'll move it now.",
+          "note": "“Instead” makes it clear you’re suggesting a replacement."
+        }
+      ]
+    },
+    {
+      "id": "rainy-ride",
+      "actor": "cousin",
+      "name": "Cousin Kai",
+      "place": "At the door · rain outside",
+      "prompt": "Want a ride home?",
+      "gloss": "Your cousin offers to drive you home.",
+      "options": [
+        {
+          "label": "Accept the ride",
+          "text": "Yes, that would be great.",
+          "gloss": "Accept the offer warmly.",
+          "reaction": "Hop in. You can pick the music.",
+          "note": "“That would be great” is natural when accepting a favor."
+        },
+        {
+          "label": "Decline with thanks",
+          "text": "Thanks, I'll take the bus.",
+          "gloss": "Thank your cousin and explain your plan.",
+          "reaction": "All right. Take my umbrella, then.",
+          "note": "A thank-you and a brief plan make the refusal feel friendly."
+        }
+      ]
+    },
+    {
+      "id": "take-some-home",
+      "actor": "aunt",
+      "name": "Aunt June",
+      "place": "Kitchen · packing up",
+      "prompt": "Want to take some soup home?",
+      "gloss": "Your aunt offers you soup to bring home.",
+      "options": [
+        {
+          "label": "Say how you’ll use it",
+          "text": "I'd love some for lunch.",
+          "gloss": "Accept and say you’ll eat it for lunch.",
+          "reaction": "I'll pack you a bowl for tomorrow.",
+          "note": "“For lunch” describes when you plan to have it."
+        },
+        {
+          "label": "Offer it to Kai",
+          "text": "Could you save it for Kai?",
+          "gloss": "Ask your aunt to leave the extra soup for Kai.",
+          "reaction": "Good idea. He hasn't eaten yet.",
+          "note": "“Save it for someone” means keep something for that person to have."
+        }
+      ]
+    }
+  ],
+  "index": 0,
+  "optionIndex": 0,
+  "sample": "Just a small piece, please.",
+  "clue": "Accept, but ask for a smaller slice.",
+  "samplePrompt": "Room for another slice?",
+  "sampleReaction": "One tiny mountain coming up!",
+  "sampleSpeaker": "Aunt June",
+  "sampleTone": "Take a little",
+  "sampleHint": "At the table: ‘just’ softens a request for a small amount."
+}
