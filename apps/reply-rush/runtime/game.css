@@ -76,3 +76,36 @@
 .rr-count{flex:none;white-space:nowrap}
 .rr-bar{column-gap:.35rem}
 @container(max-width:370px){.rr-bar-right{gap:.28rem}.rr-audio{min-width:34px}.rr-ai-badge{padding-inline:.25rem}}
+
+/* The touchscreen keyboard never focuses an editable field in game mode. */
+.rr-draft{margin:0;line-height:1.55;overflow-wrap:anywhere;white-space:pre-wrap}
+.rr-draft-hint{color:#505b68}
+.rr-sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(pointer:coarse){
+ .rr-switch{min-height:44px}
+ @container(min-height:571px){.rr-row button{min-height:44px}}
+}
+
+/* In short landscape, keep the message and all four key rows on screen
+   together. The prompt occupies a side pane rather than pushing keys down. */
+@media(orientation:landscape) and (pointer:coarse){
+ @container(min-width:460px) and (max-height:370px){
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-box{display:grid;grid-template-columns:minmax(0,.4fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);height:100%}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-bar{grid-column:1/-1;min-height:30px}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-stage{height:100%;min-height:0;border:0;border-inline-end:2px solid var(--ink)}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-location{max-width:calc(100% - 1rem)}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-person{width:95%;height:67%;left:3%;bottom:0}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-dialog{inset:30px .5rem auto;transform:none;z-index:1}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-dialog:before,.reply-rush[data-keys=arcade][data-phase=type] .rr-dialog small{display:none}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-dialog p{font-size:14px}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-console{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-self:center;row-gap:.17rem;column-gap:.4rem;min-width:0;width:100%;max-height:100%;padding:.35rem .55rem}
+  .reply-rush[data-keys=arcade][data-phase=type] :is(.rr-subhead,.rr-target,.rr-keys){grid-column:1/-1}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-subhead{min-height:24px;margin:0}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-target{font-size:18px;line-height:1.18;margin:0}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-input-row{grid-column:2;grid-row:3}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-draft{display:none}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-hint{grid-column:1;grid-row:3;align-self:center;margin:0}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-switch{min-height:34px}
+  .reply-rush[data-keys=arcade][data-phase=type] .rr-keys{width:100%;margin:0}
+ }
+}

@@ -47,11 +47,13 @@
               <button v-else type="button" class="rr-small" @click="backToChoice">{{l('Change reply','换个回法','選び直す')}}</button>
             </div>
             <div class="rr-target" lang="en" dir="ltr" :aria-label="reply.text"><span class="rr-done">{{reply.text.slice(0,typed.length)}}</span><mark>{{cursor===' '?'␣':cursor}}</mark><span>{{reply.text.slice(typed.length+1)}}</span></div>
-            <div class="rr-input-row"><input ref="field" class="rr-input" type="text" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" :spellcheck="false" :inputmode="systemKeys?'text':'none'" :aria-label="l('Type the reply','输入英语回复','英語で返信')" :placeholder="l('Type here…','在这里输入…','ここに入力…')" @input="input" @compositionstart="composing=true" @compositionend="compositionEnd" @keydown.enter="handleEnter">
+            <div class="rr-input-row">
+              <p v-if="touchGame" class="rr-input rr-draft" lang="en"><span v-if="typed" class="rr-sr-only" :lang="locale">{{l('Reply so far:','已输入：','入力済み：')}}</span><span v-if="typed">{{typed}}</span><span v-else class="rr-draft-hint" :lang="locale">{{l('Tap the keys below','点击下方按键','下のキーをタップ')}}</span></p>
+              <input v-else ref="field" class="rr-input" type="text" lang="en" autocomplete="off" autocapitalize="off" autocorrect="off" :spellcheck="false" :inputmode="systemKeys?'text':'none'" :aria-label="l('Type the reply','输入英语回复','英語で返信')" :placeholder="l('Type here…','在这里输入…','ここに入力…')" @input="input" @compositionstart="beginComposition" @compositionend="compositionEnd" @keydown.enter="handleEnter">
               <button class="rr-switch" type="button" @click="switchKeys">{{systemKeys?l('Game keys','游戏键盘','ゲームキー'):l('Device keys','系统键盘','端末キー')}} ⇅</button></div>
             <p class="rr-hint" role="status" :class="{miss:mistake}">{{mistake?l('Try the lit key: ','试试亮着的键：','光っているキー：')+keyName(cursor):reply.gloss}}</p>
-            <div v-if="!systemKeys" class="rr-keys" :aria-label="l('Game keyboard','游戏键盘','ゲームキーボード')">
-              <div v-for="(row,i) in rows" :key="i" class="rr-row"><button v-for="k in row" :key="k" type="button" tabindex="-1" :data-key="k" :class="{lit:k===canonical(cursor),wide:k===' ',del:k==='⌫'}" :aria-label="keyName(k)" @pointerdown.prevent @click="tap(k)">{{k===' '?l('space','空格','空白'):k}}</button></div>
+            <div v-if="!systemKeys" class="rr-keys" role="group" :aria-label="l('Game keyboard','游戏键盘','ゲームキーボード')">
+              <div v-for="(row,i) in rows" :key="i" class="rr-row"><button v-for="k in row" :key="k" type="button" :tabindex="touchGame?undefined:-1" :data-key="k" :class="{lit:k===canonical(cursor),wide:k===' ',del:k==='⌫'}" :aria-label="keyName(k)" @pointerdown="keepFieldFocus" @click="tap(k)">{{k===' '?l('space','空格','空白'):k}}</button></div>
             </div>
           </template>
 
@@ -112,6 +114,7 @@
 <script setup lang="ts">
 import {computed,ref,shallowRef,useId,nextTick,onBeforeUnmount,onMounted,watch} from 'vue'
 import {useI18n} from '@/i18n'
+import {useMediaQuery} from '@vueuse/core'
 import ReplyRushPortrait from './ReplyRushPortrait.vue'
 import {canonical,matchInput,points,readScenes,runScenes,type Reply,type Scene,type ReplyRushBank} from './engine'
 type Locale='en'|'zh-CN'|'ja'
@@ -129,6 +132,10 @@ const selected=ref(0),reply=computed(()=>scene.value?.options[selected.value])
 const typed=ref(''),cursor=computed(()=>reply.value?.text[typed.value.length]||'')
 const field=ref<HTMLInputElement>(),advance=ref<HTMLButtonElement>(),composing=ref(false)
 const systemKeys=ref(false),timed=ref(false),timeLeft=ref(35),combo=ref(0),misses=ref(0),mistake=ref(false),pulse=ref(0),hit=ref(false),sound=ref(true)
+// On touch, game mode has no editable control: inputmode="none" alone is only a hint.
+const touch=useMediaQuery('(pointer: coarse)')
+const touchGame=computed(()=>touch.value&&!systemKeys.value)
+const KEYBOARD_KEY='typebook:reply-rush-keyboard'
 const history=ref<Array<{scene:Scene;response:Reply;score:number}>>([]),total=computed(()=>history.value.reduce((s,x)=>s+x.score,0)),lastAward=computed(()=>history.value.at(-1)?.score??0)
 const rows=computed(()=>{const punctuation=[...new Set(Array.from(canonical(reply.value?.text||'')).filter(c=>!/[a-z ]/.test(c)))];return [Array.from('qwertyuiop'),Array.from('asdfghjkl'),Array.from('zxcvbnm'),[...punctuation,' ','⌫']]})
 const keyName=(k:string)=>k===' '?l('Space','空格','スペース'):k==='⌫'?l('Backspace','退格','削除'):k
@@ -222,7 +229,13 @@ function tick(){
 }
 function syncClock(){last=performance.now()}
 watch(()=>props.paused,paused=>{syncClock();if(paused)closeAI()})
-onMounted(()=>{try{sound.value=localStorage.getItem(SOUND_KEY)!=='off'}catch{/* Sound stays on by default. */}last=performance.now();ticker=setInterval(tick,150);document.addEventListener('visibilitychange',syncClock)})
+watch(field,el=>{if(el)el.value=typed.value},{flush:'post'})
+function restoreKeyboard(){
+ systemKeys.value=false
+ if(touch.value)try{systemKeys.value=localStorage.getItem(KEYBOARD_KEY)==='native'}catch{/* Use game keys for this session. */}
+}
+watch(touch,restoreKeyboard)
+onMounted(()=>{restoreKeyboard();try{sound.value=localStorage.getItem(SOUND_KEY)!=='off'}catch{/* Sound stays on by default. */}last=performance.now();ticker=setInterval(tick,150);document.addEventListener('visibilitychange',syncClock)})
 onBeforeUnmount(()=>{cancelGeneration();emit('configuring',false);transit++;clearInterval(ticker);clearTimeout(fx);document.removeEventListener('visibilitychange',syncClock);if(ctx)void ctx.close().catch(()=>{})})
 function apply(raw:string){
  if(phase.value!=='type'||props.paused||composing.value)return
@@ -238,11 +251,23 @@ function apply(raw:string){
    void nextTick(()=>{if(stamp===transit)advance.value?.focus({preventScroll:true})})
  }
 }
-function input(e:Event){if(!(e as InputEvent).isComposing&&!composing.value)apply((e.target as HTMLInputElement).value)}
-function compositionEnd(e:CompositionEvent){composing.value=false;apply((e.target as HTMLInputElement).value)}
+function fromField(e:Event){return !touchGame.value&&e.currentTarget===field.value}
+function input(e:Event){if(fromField(e)&&!(e as InputEvent).isComposing&&!composing.value)apply((e.target as HTMLInputElement).value)}
+function beginComposition(e:CompositionEvent){if(fromField(e))composing.value=true}
+function compositionEnd(e:CompositionEvent){composing.value=false;if(fromField(e))apply((e.target as HTMLInputElement).value)}
+function keepFieldFocus(e:PointerEvent){if(!touchGame.value)e.preventDefault()}
 function tap(k:string){if(!composing.value){unlockSound();apply(k==='⌫'?typed.value.slice(0,-1):typed.value+k)}}
 function handleEnter(e:KeyboardEvent){if(e.isComposing||composing.value)return;e.preventDefault()}
-function switchKeys(){systemKeys.value=!systemKeys.value;const el=field.value;if(el){el.blur();el.inputMode=systemKeys.value?'text':'none';focusField()}}
+function switchKeys(){
+ if(props.paused||phase.value!=='type')return
+ systemKeys.value=!systemKeys.value
+ const el=field.value
+ if(touch.value){
+   try{localStorage.setItem(KEYBOARD_KEY,systemKeys.value?'native':'arcade')}catch{/* Keep this session's choice. */}
+   if(!systemKeys.value){el?.blur();composing.value=false}
+   else{const stamp=transit;void nextTick(()=>{if(stamp===transit&&systemKeys.value)focusField()})}
+ }else if(el){el.blur();el.inputMode=systemKeys.value?'text':'none';focusField()}
+}
 function next(){if(props.paused||phase.value!=='sent')return;transit++;if(round.value+1>=deck.value.length){phase.value='receipt';return}round.value++;backToChoice()}
 function again(){transit++;if(!usingAI.value)run.value++;round.value=0;history.value=[];backToChoice()}
 </script>
