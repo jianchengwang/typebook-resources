@@ -541,6 +541,41 @@
     }
   },
   {
+    "id": "dict:850200",
+    "legacy_id": 850200,
+    "name": "威威的 GPT 单词本",
+    "title_i18n": {
+      "en": "Weiwei’s GPT Wordbook",
+      "zh-CN": "威威的 GPT 单词本",
+      "ja": "ウェイウェイの GPT 単語帳"
+    },
+    "description": "Ceelog 用 GPT-4 生成的英汉学习笔记，含词义、例句、搭配、词根、记忆技巧和小故事。内容可能有误，非权威辞书或儿童专用词库。可选导入，不更改默认词库。整理版：CC BY-SA 4.0。",
+    "description_i18n": {
+      "zh-CN": "Ceelog 用 GPT-4 生成的英汉学习笔记，含词义、例句、搭配、词根、记忆技巧和小故事。内容可能有误，非权威辞书或儿童专用词库。可选导入，不更改默认词库。整理版：CC BY-SA 4.0。",
+      "en": "English–Chinese study notes generated with GPT-4 by Ceelog. Meanings, examples, collocations, roots, mnemonics and stories; explanations can be inaccurate. Optional reference, not an authoritative or child-curated dictionary. Adaptation: CC BY-SA 4.0.",
+      "ja": "Ceelog が GPT-4 で作成した英中学習ノート。意味・例文・語源・連語・覚え方・短い物語を収録。誤りを含む場合があります。任意で追加できる参考資料で、権威ある辞書や児童専用の教材ではありません。CC BY-SA 4.0。"
+    },
+    "word_count": 8014,
+    "difficulty": null,
+    "revision": 1,
+    "entry_notes": true,
+    "license_status": "CC-BY-SA-4.0",
+    "attribution": {
+      "title": "威威的 GPT 单词本",
+      "authors": "Ceelog",
+      "url": "https://github.com/Ceelog/DictionaryByGPT4/tree/8c9b050b653108145a94a559c816e0e499ef1627",
+      "revision": "8c9b050b653108145a94a559c816e0e499ef1627",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Converted to TypeBook JSON, preserved spelling and distinct notes, deduplicated entries, removed unusable records, extracted concise glosses where available."
+    },
+    "body": {
+      "path": "dictionaries/weiwei-gpt-wordbook.json",
+      "sha256": "6ffe2916bba38e1ec9f35ec7fd25b8f865da1f987944de0a366556df79a30939",
+      "bytes": 15974949
+    }
+  },
+  {
     "id": "dict:850100",
     "legacy_id": 850100,
     "name": "Jobs",

@@ -37,7 +37,8 @@ class DictionaryTitleTests(unittest.TestCase):
         rows=json.loads((ROOT/'catalogs/dictionaries.json').read_text());titles=json.loads((ROOT/'tools/dictionary_titles.json').read_text())
         games = [r for r in rows if r.get('game_level', {}).get('series') == 'everyday']
         unified, = [r for r in rows if r['id']=='dict:850199']
-        original = [r for r in rows if r not in games and r != unified]
+        # The legacy catalog's counts are unchanged by later opt-in references.
+        original = [r for r in rows if r not in games and r != unified and r['id'] != 'dict:850200']
         guides = [r.get('practice', {}) for r in original]
         self.assertEqual(sum(not (g.get('series') or g.get('dialogue')) for g in guides), 27)
         self.assertEqual(sum(bool(g.get('series')) for g in guides), 17)
